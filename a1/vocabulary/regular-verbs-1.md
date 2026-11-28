@@ -102,8 +102,8 @@ Ich heiße Maria Berger.
 Wie heißen Sie?
 : What is your name?
 
-Wie hat der Film geheißen?
-: What was the film called?
+Die Straße hat früher anders geheißen.
+: The street used to have a different name.
 
 Was tust du da?
 : What are you doing there?
@@ -111,8 +111,8 @@ Was tust du da?
 Das tut mir leid.
 : I'm sorry.
 
-Was habt ihr am Wochenende getan?
-: What did you do at the weekend?
+Ich habe alles für meine Kinder getan.
+: I did everything for my children.
 
 Ich lebe schon lange in Berlin.
 : I have lived in Berlin for a long time.
@@ -138,7 +138,7 @@ Ich bin in Berlin geblieben.
 :::{admonition} Key points
 :class: note
 
-- All ten verbs are regular in the present tense: the vowel stays the same, and the endings follow one pattern.
+- All ten verbs are regular in the present tense: the vowel stays the same, and the endings follow the regular pattern.
 - Seven of them have an irregular past participle: *gekommen*, *gegangen*, *gefunden*, *gestanden*, *geheißen*, *getan* and *geblieben*.
-- *Kommen*, *gehen* and *bleiben* build the Perfekt with *sein*. The other seven use *haben*.
+- *Kommen*, *gehen* and *bleiben* build the Perfekt with *sein*. The other seven use *haben* in standard German.
 :::
