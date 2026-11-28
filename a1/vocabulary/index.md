@@ -9,7 +9,7 @@ Word packs of 10 to 15 words on one theme, each with a table of the words and se
 ```{toctree}
 :maxdepth: 1
 
-everyday-verbs-1
+regular-verbs-1
 everyday-verbs-2
 everyday-adjectives-1
 pets-and-animals-1

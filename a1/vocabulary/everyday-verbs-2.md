@@ -124,7 +124,7 @@ Er ist nach Berlin gefahren.
 - e → i: *essen, sprechen, helfen, nehmen, geben*.
 - e → ie: *sehen, lesen*.
 - The change lives only in *du* and *er/sie/es*; everything else stays regular.
-- The regular ten live in [Regular everyday verbs](/a1/vocabulary/everyday-verbs-1.md).
+- The regular ten live in [Regular verbs: Top 10](/a1/vocabulary/regular-verbs-1.md).
 :::
 
 ## Related articles
