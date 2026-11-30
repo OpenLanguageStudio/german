@@ -1,164 +1,199 @@
 ---
+target-title: Akkusativ
+skills: [a1-cases]
+tags: [accusative case]
 myst:
   html_meta:
-    description: "A1 grammar: the accusative case. The direct object, why only masculine articles change, and the everyday verbs that always take the accusative."
-    keywords: "german, german learning, a1, grammar, accusative, akkusativ, direct object, den, einen, keinen, cases"
-    "property=og:title": "Akkusativ – The Accusative Case"
-    "property=og:description": "A1 grammar: the accusative case. The direct object, why only masculine articles change, and the everyday verbs that always take the accusative."
+    description: "The German accusative at A1: the case of the direct object, where only the masculine article changes, and es gibt, which always takes the accusative."
+    keywords: "german accusative, akkusativ, direct object, den, einen, keinen, es gibt, gibt es"
+    "property=og:title": "Akkusativ: The accusative case"
+    "property=og:description": "The German accusative at A1: the case of the direct object, where only the masculine article changes, and es gibt, which always takes the accusative."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+
 (a1-grammar-cases-akkusativ)=
 # The accusative case
 
-The accusative case marks the {term}`direct object`, the person or thing that receives the action of the {term}`verb`: *Ich sehe den Bus*.
+The accusative marks the {term}`direct object`, the person or thing that the action is done to. Most everyday verbs take one.
 
-A case is the form a {term}`noun` and its article take to show their job in the sentence. At A1 the accusative changes very little. {term}`Feminine`, {term}`neuter` and {term}`plural` forms look exactly like the {term}`nominative <nominative case>`. Only the {term}`masculine` forms are new: *der* becomes *den*, *ein* becomes *einen* and *kein* becomes *keinen*. Most everyday verbs that act on something take the accusative.
+In the accusative, only the {term}`masculine` article changes. The {term}`feminine`, {term}`neuter` and {term}`plural` forms stay the same as in the {term}`nominative <nominative case>`. For example,
+
+:::{ol-examples}
+:presenters: lina
+Ich brauche {akk}`einen` Kaffee.
+: I need a coffee.
+:::
+
+Here *Kaffee* is masculine, *der Kaffee*, so *ein* becomes *einen*.
 
 :::{admonition} Prerequisites
 :class: note
-Before reading this article, make sure you are comfortable with:
-- [](#a1-grammar-cases-nominativ)
-:::
-
-## The direct object
-
-The direct object answers *wen?* (whom?) or *was?* (what?). Whoever does the action is nominative; whatever the action lands on is accusative.
-
-:::{ol-examples}
-:presenters: emilia
-Ich sehe {akk}`den Bus`.
-: I see the bus.
-
-Sie liest {akk}`ein Buch`.
-: She is reading a book.
-
-{subj}`Wer` fragt {akk}`wen`?
-: Who is asking whom?
+- [The three cases](#a1-grammar-cases-kasus-ueberblick)
 :::
 
 ## Only the masculine changes
 
-Compare the two cases. Everything stays the same except the masculine column:
-
-| | Masculine | Feminine | Neuter | Plural |
-|---|---|---|---|---|
-| Nominative | der / ein / kein | die / eine / keine | das / ein / kein | die / – / keine |
-| Accusative | **den / einen / keinen** | die / eine / keine | das / ein / kein | die / – / keine |
-
-{term}`Possessive articles <possessive article>` follow along: *mein* becomes **meinen**, *dein* becomes **deinen**, and so on.
-
-:::{ol-examples}
-:presenters: emilia
-Ich brauche {akk}`einen Stift`.
-: I need a pen.
-
-Sie sucht {akk}`ihren Schlüssel`.
-: She is looking for her key.
-
-Er hat {akk}`keinen Hunger`.
-: He is not hungry.
+:::{subtitle} Nur das Maskulinum ändert sich
 :::
 
-## Verbs that take the accusative
-
-Most everyday verbs that act on something take the accusative: *haben, brauchen, kaufen, suchen, finden, sehen, essen, trinken, nehmen, kennen, besuchen*. If you can ask *was?* after the verb, the answer is accusative.
+*Der* becomes *den*, *ein* becomes *einen* and *kein* becomes *keinen*. The {term}`possessive articles <possessive article>` add the same *-en*: *mein* becomes *meinen*, *dein* becomes *deinen*. *Die*, *das* and the plural *die* do not change. The direct object answers the question *wen?* "whom" or *was?* "what", and it does not have to come after the verb,
 
 :::{ol-examples}
-:presenters: emilia
-Wir nehmen {akk}`den Bus`.
-: We take the bus.
-
-Kennst du {akk}`den Film`?
-: Do you know the film?
+:presenters: lina
+{akk}`Den` Kaffee trinke ich schwarz.
+: I drink the coffee black.
 :::
+
+because the article *den* already shows the case.
 
 :::{tip}
-*Es gibt* (there is) always takes the accusative: *Es gibt **einen** Park.* More on this in [es gibt](#a1-grammar-verbs-es-gibt).
+The verb decides whether its {term}`object` is in the accusative. Learn each verb with its case, starting with the [top accusative verbs](#a1-vocabulary-accusative-verbs-1).
 :::
-
-:::{admonition} Common mistakes
-:class: caution
-
-- *\*Ich sehe der Mann.* → Ich sehe **den** Mann. (direct object, masculine)
-- *\*Ich habe ein Bruder.* → Ich habe **einen** Bruder. (*haben* takes the accusative)
-- *\*Sie hat keinen Zeit.* → Sie hat **keine** Zeit. (*Zeit* is feminine; only masculine takes -en)
-:::
-
-## Hear it in practice
 
 :::{audio-examples}
 :track: a1/grammar/akkusativ
-:presenters: emilia
+:presenters: lina
 :title: Der Akkusativ
 :title-en: The accusative case
 :tags: accusative case
 
+Ich brauche einen Kaffee.
+: I need a coffee.
+
+Du hast einen Termin.
+: You have an appointment.
+
+Er sucht den Schlüssel.
+: He is looking for the key.
+
+Sie kauft einen Tisch.
+: She is buying a table.
+
+Das Kind hat Durst. Es möchte einen Saft.
+: The child is thirsty. It would like a juice.
+
+Wir nehmen den Bus.
+: We're taking the bus.
+
+Ihr kennt den Weg.
+: You know the way.
+
+Sie haben einen Hund.
+: They have a dog.
+
+Haben Sie einen Stift?
+: Do you have a pen?
+
 Ich sehe den Bus.
 : I see the bus.
 
-Ich habe einen Bruder.
-: I have a brother.
+Ich liebe meinen Mann.
+: I love my husband.
 
-Sie hat eine Schwester.
-: She has a sister.
+Ich mache einen Salat.
+: I'm making a salad.
 
-Wir haben ein Auto.
-: We have a car.
+Ich habe keinen Hunger.
+: I'm not hungry.
 
-Ich brauche einen Stift.
-: I need a pen.
+Er trinkt keinen Kaffee.
+: He doesn't drink coffee.
 
-Er kauft einen Kuchen.
-: He is buying a cake.
+Den Kaffee trinke ich schwarz.
+: I drink the coffee black.
 
-Sie sucht ihren Schlüssel.
-: She is looking for her key.
+Ich nehme eine Suppe.
+: I'll have a soup.
 
-Ich nehme den Salat.
-: I'll take the salad.
+Ich nehme das Brot.
+: I'll have the bread.
 
-Wir nehmen den Bus.
-: We take the bus.
+Ich nehme die Äpfel.
+: I'll take the apples.
 
-Ich esse einen Apfel.
-: I am eating an apple.
+Wen besuchst du?
+: Who are you visiting?
 
-Er trinkt einen Kaffee.
-: He is drinking a coffee.
+Was kaufst du?
+: What are you buying?
+:::
 
-Sie liest ein Buch.
-: She is reading a book.
+## *es gibt*
 
-Ich finde den Weg nicht.
-: I can't find the way.
+:::{subtitle} there is & there are
+:::
 
-Kennst du den Film?
-: Do you know the film?
+*Es gibt* means "there is" and "there are". The form never changes, for one thing or for many, and what exists is always in the accusative: *Es gibt einen Park*. The negative uses *kein*: *Es gibt keinen Aufzug*. A question starts with *gibt es*,
 
-Ich verstehe die Frage nicht.
-: I don't understand the question.
+:::{ol-examples}
+:presenters: roman
+{verb}`Gibt` es hier {akk}`einen` Bahnhof?
+: Is there a station here?
+:::
 
-Er fragt den Lehrer.
-: He asks the teacher.
+and *noch* asks whether any is left: *Gibt es noch Kaffee?* *Gibt es …?* is the way to [ask what a hotel has](#a1-how-to-book-a-room) and to [say where things are](#a1-how-to-say-where-things-are).
 
-Wir besuchen einen Freund.
-: We are visiting a friend.
+:::{audio-examples}
+:track: a1/grammar/es-gibt
+:presenters: roman
+:title: es gibt
+:title-en: There is, there are
+:tags: accusative case
 
 Es gibt einen Park.
 : There is a park.
 
-Es gibt hier keinen Parkplatz.
-: There is no parking space here.
+Hier gibt es einen Supermarkt.
+: There is a supermarket here.
 
-Sie hat heute keinen Unterricht.
-: She has no lessons today.
+Es gibt eine Apotheke.
+: There is a pharmacy.
 
-Wen siehst du?
-: Whom do you see?
+Es gibt ein Kino.
+: There is a cinema.
 
-Was kaufst du?
-: What are you buying?
+Es gibt viele Restaurants.
+: There are many restaurants.
+
+Es gibt keinen Aufzug.
+: There is no lift.
+
+Es gibt keine Karten mehr.
+: There are no tickets left.
+
+Gibt es hier einen Bahnhof?
+: Is there a station here?
+
+Gibt es hier eine Apotheke?
+: Is there a pharmacy here?
+
+Gibt es noch Kaffee?
+: Is there any coffee left?
+
+Gibt es noch Fragen?
+: Are there any more questions?
+
+Was gibt es zum Frühstück?
+: What is there for breakfast?
+
+Es gibt Brötchen und Kaffee.
+: There are rolls and coffee.
+
+Heute gibt es Suppe.
+: There is soup today.
+
+In Berlin gibt es viele Seen.
+: There are many lakes in Berlin.
+
+Es gibt ein Problem.
+: There is a problem.
+
+Dort gibt es einen Garten.
+: There is a garden there.
+
+Im Sommer gibt es hier viele Touristen.
+: In summer there are many tourists here.
 :::
 
 ## Summary
@@ -166,14 +201,22 @@ Was kaufst du?
 :::{admonition} Key points
 :class: note
 
-- The accusative marks the direct object: ask *wen oder was?*
-- Only masculine forms change: *der* → *den*, *ein* → *einen*, *kein* → *keinen*, *mein* → *meinen*.
-- Feminine, neuter, and plural look exactly like the nominative.
-- Everyday verbs like *haben, brauchen, kaufen, sehen* take the accusative, and so does *es gibt*.
+- The {term}`accusative <accusative case>` marks the {term}`direct object`. It answers *wen?* or *was?*
+- Only the masculine changes: *den*, *einen*, *keinen*, *meinen*.
+- *Es gibt* "there is, there are" never changes and always takes the accusative: *Es gibt einen Park*.
+:::
+
+:::{admonition} Common mistakes
+:class: caution
+
+- *\*Ich habe ein Bruder.* → Ich habe **einen** Bruder. (*Bruder* is masculine, so *ein* becomes *einen*)
+- *\*Es gibt ein Park.* → Es gibt **einen** Park. (*es gibt* takes the accusative)
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-verbs-es-gibt
+a1-grammar-pronouns-personalpronomen
+a1-how-to-say-where-things-are
+a1-how-to-book-a-room
 :::
