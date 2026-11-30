@@ -5,7 +5,7 @@ tags: [word order, sentence bracket, main clause]
 myst:
   html_meta:
     description: "German word order at A1: the verb in second place, inversion, and the Satzklammer with modal verbs, the Perfekt and separable verbs."
-    keywords: "german word order, verb second, inversion, satzklammer, sentence bracket, wortstellung"
+    keywords: "german word order, inversion, satzklammer, sentence bracket, wortstellung"
     "property=og:title": "Wortstellung: Word order"
     "property=og:description": "German word order at A1: the verb in second place, inversion, and the Satzklammer with modal verbs, the Perfekt and separable verbs."
     "property=og:type": "article"
