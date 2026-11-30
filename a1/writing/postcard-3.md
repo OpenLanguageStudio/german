@@ -91,6 +91,6 @@ Anna
 ## Related articles
 
 :::{related-articles}
-a1-grammar-prepositions-fuer-akkusativ
+a1-grammar-prepositions-praepositionen-mit-kasus
 a1-how-to-talk-about-the-past
 :::

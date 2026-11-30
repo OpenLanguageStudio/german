@@ -53,7 +53,7 @@ Ich lerne seit {dativ}`einem Jahr` Deutsch.
 :::
 
 :::{tip}
-*Zu dem* usually shortens to **zum** and *zu der* to **zur**: *zum Arzt*, *zur Schule*. These {term}`contractions <contraction>` get their own page later: [Contracted Prepositions](#a1-grammar-prepositions-kurzformen).
+*Zu dem* usually shortens to **zum** and *zu der* to **zur**: *zum Arzt*, *zur Schule*. These {term}`contractions <contraction>` are on the page [Prepositions & their cases](#a1-grammar-prepositions-praepositionen-mit-kasus).
 :::
 
 ## Everyday chunks
@@ -175,5 +175,5 @@ Sie spricht mit der Lehrerin.
 ## Related articles
 
 :::{related-articles}
-a1-grammar-prepositions-lokale-praepositionen-dativ
+a1-grammar-prepositions-praepositionen-mit-kasus
 :::
