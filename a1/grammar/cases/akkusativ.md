@@ -5,7 +5,7 @@ tags: [accusative case]
 myst:
   html_meta:
     description: "The German accusative at A1: the case of the direct object, where only the masculine article changes, and es gibt, which always takes the accusative."
-    keywords: "german accusative, akkusativ, direct object, den, einen, keinen, es gibt, gibt es"
+    keywords: "akkusativ, direct object, den, einen, keinen, es gibt, gibt es"
     "property=og:title": "Akkusativ: The accusative case"
     "property=og:description": "The German accusative at A1: the case of the direct object, where only the masculine article changes, and es gibt, which always takes the accusative."
     "property=og:type": "article"
