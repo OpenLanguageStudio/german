@@ -5,7 +5,7 @@ tags: [negation, negative article, word order]
 myst:
   html_meta:
     description: "German negation at A1: kein for nouns, with all its forms, and nicht for everything else, with its place in the sentence."
-    keywords: "german negation, kein, keine, keinen, nicht, negative article, verneinung"
+    keywords: "kein, keine, keinen, nicht, negative article, verneinung"
     "property=og:title": "Verneinung: Negation"
     "property=og:description": "German negation at A1: kein for nouns, with all its forms, and nicht for everything else, with its place in the sentence."
     "property=og:type": "article"
@@ -36,16 +36,22 @@ Er hat {article}`kein` Auto.
 :::{subtitle} no or not a
 :::
 
-*Kein* means "no", "not a" or "not any". It is the {term}`negative article`. It takes the same endings as *ein*: *kein* for a {term}`masculine` or {term}`neuter` noun and *keine* for a {term}`feminine` noun. Unlike *ein*, it has a {term}`plural`, *keine*. Like *ein*, it changes with the [grammatical case](#a1-grammar-cases-kasus-ueberblick). In the {term}`accusative <accusative case>`, only the masculine form changes: *Ich habe keinen Hunger*.
+*Kein* means "no", "not a" or "not any". It is the {term}`negative article`. It takes the same endings as *ein*: *kein* for a {term}`masculine` or {term}`neuter` noun and *keine* for a {term}`feminine` noun. Unlike *ein*, it has a {term}`plural`, *keine*. Like *ein*, it changes with the [grammatical case](#a1-grammar-cases-kasus-ueberblick). In the {term}`accusative <accusative case>`, only the masculine form changes. For example,
+
+:::{ol-examples}
+:presenters: deniz
+Ich habe {article}`keinen` Hunger.
+: I'm not hungry.
+:::
 
 | | Masculine | Feminine | Neuter | Plural |
 |---|---|---|---|---|
-| Nominativ | kein | keine | kein | keine |
-| Akkusativ | keinen | keine | kein | keine |
-| Dativ | keinem | keiner | keinem | keinen |
+| Nominative | kein | keine | kein | keine |
+| Accusative | keinen | keine | kein | keine |
+| Dative | keinem | keiner | keinem | keinen |
 
 :::{important}
-German never says *nicht ein*. "Not a car" is *kein Auto*.
+To say "not a", German uses *kein*, not *nicht ein*. "Not a car" is *kein Auto*.
 :::
 
 :::{audio-examples}
@@ -117,7 +123,7 @@ Kein Problem!
 
 *Nicht* means "not". It negates a verb, an adjective, a place or a time, and a noun with *der*, *die*, *das* or *mein*. Its place in the sentence depends on what it negates.
 
-When *nicht* negates the whole statement, it goes towards the end, after the {term}`object` and after a time such as *heute*. When it negates one part, it stands right before that part: *nicht neu*, *nicht in Berlin*, *nicht mein Schlüssel*. In a {term}`Satzklammer <sentence bracket>`, it stands before the second verb part at the end. *Nicht* never stands before the {term}`conjugated <conjugation>` verb. For example,
+When *nicht* negates the whole statement, it goes towards the end, after the {term}`object` and after a time such as *heute*. When it negates one part, it stands right before that part: *nicht neu*, *nicht in Berlin*, *nicht mein Schlüssel*. In a {term}`Satzklammer <sentence bracket>`, it stands before the second verb part at the end. In a {term}`main clause`, *nicht* never stands before the {term}`conjugated <conjugation>` verb. For example,
 
 :::{ol-examples}
 :presenters: roman
@@ -215,10 +221,10 @@ A noun that would take *ein* or no article is negated with *kein*. Everything el
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Das ist nicht ein Bahnhof.* → Das ist **kein** Bahnhof. (never *nicht ein*)
+- *\*Das ist nicht ein Bahnhof.* → Das ist **kein** Bahnhof. (use *kein*, not *nicht ein*)
 - *\*Ich habe nicht Zeit.* → Ich habe **keine** Zeit. (a noun without an article takes *kein*)
 - *\*Ich habe kein Hunger.* → Ich habe **keinen** Hunger. (*Hunger* is masculine, accusative)
-- *\*Ich nicht verstehe das.* → Ich verstehe das **nicht**. (*nicht* never stands before the conjugated verb)
+- *\*Ich nicht verstehe das.* → Ich verstehe das **nicht**. (in a main clause, *nicht* does not stand before the conjugated verb)
 :::
 
 ## Related articles
