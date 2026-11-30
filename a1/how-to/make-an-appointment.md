@@ -40,7 +40,7 @@ Who the appointment is with decides the words. A doctor's practice or an office 
 
 ### Asking about a time
 
-*Passt Ihnen …?* and *Passt dir …?* both mean "Does … suit you?". The person asked is in the {term}`dative <dative case>`, so the words are *Ihnen* and *dir*. [Personal pronouns: dative](#a1-grammar-pronouns-personalpronomen-dativ) has the full set.
+*Passt Ihnen …?* and *Passt dir …?* both mean "Does … suit you?". The person asked is in the {term}`dative <dative case>`, so the words are *Ihnen* and *dir*. [Personal pronouns](#a1-grammar-pronouns-personalpronomen) has the full set.
 
 :::::{tab-set}
 
@@ -202,7 +202,7 @@ Okay. Bis Samstag!
 :class: caution
 
 - Hearing *halb neun* as 9.30. → *halb neun* is **8.30**. (learn more in [Tell the time and day](#a1-how-to-tell-the-time-and-day))
-- *\*Passt du Montag?* → Passt **dir** Montag? (the person asked is in the dative; learn more in [Personal pronouns: dative](#a1-grammar-pronouns-personalpronomen-dativ))
+- *\*Passt du Montag?* → Passt **dir** Montag? (the person asked is in the dative; learn more in [Personal pronouns](#a1-grammar-pronouns-personalpronomen))
 :::
 
 ## Related articles
@@ -210,5 +210,5 @@ Okay. Bis Samstag!
 :::{related-articles}
 a1-how-to-tell-the-time-and-day
 a1-grammar-prepositions-temporale-praepositionen
-a1-grammar-pronouns-personalpronomen-dativ
+a1-grammar-pronouns-personalpronomen
 :::

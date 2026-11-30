@@ -29,7 +29,7 @@ As in English, a request sounds friendlier as a question than as an order. Who i
 
 ### Asking
 
-*Können* is a [modal verb](#a1-grammar-verbs-koennen-muessen-wollen): it comes first in the question, and the verb for the action goes to the very end. *Bitte* can sit almost anywhere in the middle.
+*Können* is a [modal verb](#a1-grammar-verbs-modalverben): it comes first in the question, and the verb for the action goes to the very end. *Bitte* can sit almost anywhere in the middle.
 
 :::::{tab-set}
 
@@ -203,13 +203,13 @@ Bitte, gern.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Kannst du helfen mir?* → Kannst du **mir helfen**? (the action verb goes to the end; learn more in [Modal verbs können, müssen, wollen](#a1-grammar-verbs-koennen-muessen-wollen))
+- *\*Kannst du helfen mir?* → Kannst du **mir helfen**? (the action verb goes to the end; learn more in [Modal verbs](#a1-grammar-verbs-modalverben))
 - *\*Bitte helfen mir.* → **Helfen Sie mir** bitte. (the formal instruction needs *Sie*; learn more in [The imperative](#a1-grammar-verbs-imperativ))
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-verbs-koennen-muessen-wollen
+a1-grammar-verbs-modalverben
 a1-how-to-choose-between-du-and-sie
 :::

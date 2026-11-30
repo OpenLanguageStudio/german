@@ -169,7 +169,5 @@ Die Männer arbeiten heute.
 ## Related articles
 
 :::{related-articles}
-a1-grammar-articles-bestimmter-artikel
-a1-grammar-articles-unbestimmter-artikel
-a1-grammar-articles-nullartikel
+a1-grammar-articles-artikel
 :::

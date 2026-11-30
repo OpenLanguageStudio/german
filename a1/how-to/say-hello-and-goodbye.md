@@ -222,7 +222,7 @@ Ciao!
 :class: caution
 
 - *\*Gute Nacht!* when leaving a shop at 7 pm → **Schönen Abend noch!** (*Gute Nacht* belongs to bedtime)
-- *\*Wie geht es Sie?* → Wie geht es **Ihnen**? (the question takes the dative form; learn more in [Personal pronouns: dative](#a1-grammar-pronouns-personalpronomen-dativ))
+- *\*Wie geht es Sie?* → Wie geht es **Ihnen**? (the question takes the dative form; learn more in [Personal pronouns](#a1-grammar-pronouns-personalpronomen))
 - *\*Ich bin gut.* as the answer to *Wie geht's?* → **Gut, danke.** or **Mir geht's gut.** (*Ich bin gut* means "I'm good at it"; learn more in [Say how you feel](#a1-how-to-say-how-you-feel))
 :::
 
@@ -230,5 +230,5 @@ Ciao!
 
 :::{related-articles}
 a1-how-to-say-how-you-feel
-a1-grammar-pronouns-anredeformen
+a1-grammar-pronouns-personalpronomen
 :::

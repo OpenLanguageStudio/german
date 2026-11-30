@@ -98,5 +98,5 @@ Two habits are worth keeping: fill the *Betreff* line with two or three words, a
 ## Related articles
 
 :::{related-articles}
-a1-grammar-pronouns-anredeformen
+a1-grammar-pronouns-personalpronomen
 :::

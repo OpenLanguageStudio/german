@@ -10,11 +10,9 @@ Articles are the small words in front of nouns: *der*, *ein*, *kein*, *mein*, *d
 ```{toctree}
 :maxdepth: 1
 
-bestimmter-artikel
-unbestimmter-artikel
+artikel
 negativartikel
 possessivartikel
 demonstrativartikel
 interrogativartikel
-nullartikel
 ```

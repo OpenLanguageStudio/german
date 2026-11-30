@@ -152,5 +152,5 @@ Er hilft mir gern.
 
 :::{related-articles}
 a1-grammar-cases-dativ
-a1-grammar-pronouns-personalpronomen-dativ
+a1-grammar-pronouns-personalpronomen
 :::

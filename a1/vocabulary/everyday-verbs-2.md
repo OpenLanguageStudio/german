@@ -131,5 +131,5 @@ Er ist nach Berlin gefahren.
 ## Related articles
 
 :::{related-articles}
-a1-grammar-verbs-unregelmaessige-verben
+a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben
 :::

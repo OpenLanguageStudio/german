@@ -163,5 +163,5 @@ Wir können später einkaufen gehen.
 
 :::{related-articles}
 a1-grammar-verbs-trennbare-verben
-a1-grammar-verbs-koennen-muessen-wollen
+a1-grammar-verbs-modalverben
 :::

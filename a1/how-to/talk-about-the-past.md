@@ -47,7 +47,7 @@ How something was takes one word: *Es war schön*, *Ich hatte frei*. What someon
 
 ## How it was: *war* and *hatte*
 
-*War* (was) and *hatte* (had) are the past of *sein* and *haben*. German uses them where English uses *was* and *had*: *Es war schön*, *Ich hatte viel Arbeit*. [*war* and *hatte*](#a1-grammar-tenses-praeteritum-sein-haben) has all their forms.
+*War* (was) and *hatte* (had) are the past of *sein* and *haben*. German uses them where English uses *was* and *had*: *Es war schön*, *Ich hatte viel Arbeit*. [The Perfekt tense](#a1-grammar-tenses-perfekt) has all their forms.
 
 :::{ol-examples}
 :presenters: max
@@ -218,6 +218,6 @@ Ja, ich hatte viel Unterricht.
 ## Related articles
 
 :::{related-articles}
-a1-grammar-tenses-praeteritum-sein-haben
 a1-grammar-tenses-perfekt
+a1-grammar-tenses-partizip-ii
 :::

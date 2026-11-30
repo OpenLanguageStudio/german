@@ -1,93 +1,54 @@
 ---
+target-title: Imperativ
+skills: [a1-verbs]
+tags: [imperative]
 myst:
   html_meta:
-    description: "A1 grammar: the imperative. Commands and requests in the du, ihr, and Sie forms, from Komm! to Nehmen Sie Platz!"
-    keywords: "german, german learning, a1, grammar, imperative, imperativ, commands, komm, nimm, kommen Sie"
-    "property=og:title": "Imperativ – The Imperative"
-    "property=og:description": "A1 grammar: the imperative. Commands and requests in the du, ihr, and Sie forms, from Komm! to Nehmen Sie Platz!"
+    description: "The German imperative at A1: instructions and requests in the du, ihr and Sie forms, from Komm! to Nehmen Sie Platz!"
+    keywords: "german imperative, imperativ, commands, requests, komm, nimm, kommen Sie"
+    "property=og:title": "Imperativ: The imperative"
+    "property=og:description": "The German imperative at A1: instructions and requests in the du, ihr and Sie forms, from Komm! to Nehmen Sie Platz!"
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+
 (a1-grammar-verbs-imperativ)=
 # The imperative
 
-The imperative tells someone to do something: *Komm!* (come), *Warten Sie!* (wait). German has three forms, one for each way of saying *you*.
+The German {term}`imperative` asks or tells someone to do something. It has three forms, one for each German word for "you": *du*, *ihr* and *Sie*.
 
-The *du* form is the {term}`verb` without *-st* and without the {term}`pronoun`: *du kommst* becomes *Komm!* The *ihr* form is the normal verb without the pronoun: *Kommt!* The *Sie* form keeps *Sie* and puts it behind the verb: *Kommen Sie!* With *bitte* alongside, the imperative is not rude. It is how instructions, recipes and everyday requests sound.
-
-## The *du* form: the bare stem
-
-The form comes from the *du* form of the present, without *-st* and the pronoun: *du kommst* → *Komm!* Verbs with e → i keep the change, as in *Nimm*, *Iss*, *Lies* and *Sprich*. Verbs with a → ä drop the {term}`umlaut`: *du fährst*, but *Fahr!*
+The verb stands first, and *du* and *ihr* are left out. With *bitte* "please", the imperative is a polite request, not an order. For example,
 
 :::{ol-examples}
-:presenters: emilia
+:presenters: maria
 {verb}`Komm` bitte her!
 : Come here, please!
-
-{verb}`Nimm` den Bus!
-: Take the bus!
-
-{verb}`Sprich` bitte langsamer!
-: Please speak more slowly!
 :::
 
-## The *ihr* form: no pronoun
+Instructions, signs and everyday requests all use the imperative.
 
-For several people, the form is the normal *ihr* form without the pronoun: *Kommt! Wartet! Spielt!*
+## The *du* form
 
-:::{ol-examples}
-:presenters: emilia
-{verb}`Kommt` her, Kinder!
-: Come here, children!
-
-{verb}`Wartet` auf mich!
-: Wait for me!
+:::{subtitle} Die du-Form
 :::
 
-## The *Sie* form: verb first, *Sie* stays
-
-The formal imperative keeps *Sie* and flips it behind the verb: *Kommen Sie! Warten Sie!* This is the form for strangers, offices, and customers.
-
-:::{ol-examples}
-:presenters: emilia
-{verb}`Nehmen Sie` Platz!
-: Take a seat!
-
-{verb}`Warten Sie` einen Moment!
-: Wait a moment!
-:::
-
-*Sein* is irregular in all three: *Sei leise! Seid pünktlich! Seien Sie pünktlich!*
-
-:::{tip}
-{term}`Separable verbs <separable verb>` split in the imperative too: *Mach die Tür zu! Ruf mich an! Steh auf!*
-:::
-
-:::{admonition} Common mistakes
-:class: caution
-
-- *\*Kommst her!* → **Komm** her! (drop the -st)
-- *\*Nehm den Bus!* → **Nimm** den Bus! (e to i verbs keep the change)
-- *\*Fähr langsam!* → **Fahr** langsam! (no umlaut in the imperative)
-:::
-
-## Hear it in practice
+The *du* form is the present tense form for *du* without *-st* and without *du*: *du kommst* becomes *Komm!* A verb that changes *e* to *i* or *ie* keeps the change: *Nimm!*, *Iss!*, *Lies!* A verb that changes *a* to *ä* loses it: *du fährst*, but *Fahr!* *Sein* has its own form, *Sei!* A [separable verb](#a1-grammar-verbs-trennbare-verben) sends its prefix to the end: *Mach die Tür zu!* A short request with *bitte* is the way to [ask for something](#a1-how-to-make-and-answer-requests) at home or among friends.
 
 :::{audio-examples}
 :track: a1/grammar/imperativ
-:presenters: emilia
-:title: Der Imperativ
-:title-en: The imperative
-:tags: imperative
+:presenters: maria
+:title: Der Imperativ mit du
+:title-en: The imperative with du
+:tags: imperative, informal
 
 Komm bitte her!
 : Come here, please!
 
-Geh nach Hause!
-: Go home!
-
 Warte bitte!
 : Please wait!
+
+Geh nach Hause!
+: Go home!
 
 Nimm den Bus!
 : Take the bus!
@@ -101,8 +62,14 @@ Lies den Text!
 Sprich bitte langsamer!
 : Please speak more slowly!
 
+Hilf mir bitte!
+: Please help me!
+
 Fahr langsam!
 : Drive slowly!
+
+Schlaf gut!
+: Sleep well!
 
 Mach die Tür zu!
 : Close the door!
@@ -110,41 +77,113 @@ Mach die Tür zu!
 Ruf mich an!
 : Call me!
 
-Steh auf!
-: Get up!
-
 Sei bitte leise!
 : Please be quiet!
 
-Kommt her, Kinder!
-: Come here, children!
+Hör gut zu!
+: Listen carefully!
+:::
+
+## The *ihr* form
+
+:::{subtitle} Die ihr-Form
+:::
+
+The *ihr* form is the present tense form for *ihr* without *ihr*: *ihr kommt* becomes *Kommt!* There is no vowel change. *Sein* has *Seid!* This is the form for two or more friends, children or family members.
+
+:::{audio-examples}
+:track: a1/grammar/imperativ-ihr
+:presenters: deniz
+:title: Der Imperativ mit ihr
+:title-en: The imperative with ihr
+:tags: imperative, informal
+
+Kommt bitte her!
+: Come here, please!
 
 Wartet auf mich!
 : Wait for me!
 
-Seid bitte pünktlich!
-: Please be on time!
+Geht nach Hause!
+: Go home!
 
-Kommen Sie bitte mit.
-: Please come with me.
+Nehmt den Bus!
+: Take the bus!
+
+Esst euer Brot!
+: Eat your bread!
+
+Lest den Text!
+: Read the text!
+
+Sprecht bitte langsamer!
+: Please speak more slowly!
+
+Helft mir bitte!
+: Please help me!
+
+Fahrt langsam!
+: Drive slowly!
+
+Macht die Tür zu!
+: Close the door!
+
+Ruft mich an!
+: Call me!
+
+Seid bitte leise!
+: Please be quiet!
+:::
+
+## The *Sie* form
+
+:::{subtitle} Die Sie-Form
+:::
+
+The *Sie* form is the present tense form for *Sie* with the verb first: *Sie kommen* becomes *Kommen Sie!* Here *Sie* stays. *Sein* has *Seien Sie!* This is the form for strangers, customers and offices, and the form used to [give directions](#a1-how-to-ask-for-and-give-directions).
+
+:::{audio-examples}
+:track: a1/grammar/imperativ-sie
+:presenters: roman
+:title: Der Imperativ mit Sie
+:title-en: The imperative with Sie
+:tags: imperative, formal
+
+Kommen Sie bitte mit!
+: Please come along!
 
 Warten Sie einen Moment!
 : Wait a moment!
 
+Gehen Sie geradeaus!
+: Go straight ahead!
+
 Nehmen Sie Platz!
 : Take a seat!
 
-Sprechen Sie bitte langsam!
-: Please speak slowly!
+Nehmen Sie den Bus!
+: Take the bus!
+
+Sprechen Sie bitte langsamer!
+: Please speak more slowly!
+
+Helfen Sie mir bitte!
+: Please help me!
+
+Fahren Sie langsam!
+: Drive slowly!
+
+Machen Sie bitte die Tür zu!
+: Please close the door!
+
+Rufen Sie mich an!
+: Call me!
 
 Seien Sie bitte pünktlich!
-: Please be on time! (formal)
+: Please be on time!
 
-Hör gut zu!
-: Listen carefully!
-
-Schreib mir eine Nachricht!
-: Write me a message!
+Gehen Sie nach links!
+: Go left!
 :::
 
 ## Summary
@@ -152,9 +191,24 @@ Schreib mir eine Nachricht!
 :::{admonition} Key points
 :class: note
 
-- du: bare {term}`stem <verb stem>` (*Komm!*); e → i change stays (*Nimm!*), umlaut does not (*Fahr!*).
-- ihr: normal form without pronoun (*Kommt!*).
-- Sie: verb first, Sie follows (*Kommen Sie!*).
-- *Bitte* turns any command into a request.
+- *du*: the *du* form without *-st* and without *du*: *Komm!* *Nimm!* *Fahr!*
+- *ihr*: the *ihr* form without *ihr*: *Kommt!*
+- *Sie*: the verb first, then *Sie*: *Kommen Sie!*
+- *Sein*: *Sei!*, *Seid!*, *Seien Sie!*
+- *Bitte* makes the imperative a polite request.
 :::
 
+:::{admonition} Common mistakes
+:class: caution
+
+- *\*Nehm den Bus!* → **Nimm** den Bus! (the change from *e* to *i* stays)
+- *\*Fähr langsam!* → **Fahr** langsam! (the change from *a* to *ä* goes)
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-how-to-understand-signs-and-announcements
+a1-how-to-ask-for-and-give-directions
+a1-how-to-make-and-answer-requests
+:::

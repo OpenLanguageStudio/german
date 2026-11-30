@@ -82,5 +82,5 @@ lina: Ja, super! Vielen Dank, du bist der Beste. Ich bin um sechs zu Hause.
 
 :::{related-articles}
 a1-how-to-make-and-answer-requests
-a1-grammar-verbs-duerfen-sollen
+a1-grammar-verbs-modalverben
 :::

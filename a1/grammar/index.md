@@ -21,7 +21,6 @@ pronouns/index
 verbs/index
 tenses/index
 sentence-structure/index
-question-words/index
 prepositions/index
 adjectives/index
 other/index
@@ -70,13 +69,6 @@ Talking about the past with the Perfekt, and war and hatte.
 :link-type: doc
 
 Word order: the verb in second place, questions and the sentence bracket.
-:::
-
-:::{grid-item-card} Question words
-:link: question-words/index
-:link-type: doc
-
-Wer, was, wo, wann, wie and the other W-words.
 :::
 
 :::{grid-item-card} Prepositions

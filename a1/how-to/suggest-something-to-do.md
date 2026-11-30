@@ -47,7 +47,7 @@ Making suggestions in German usually means using *wir* or *uns*: *Wollen wir ins
 
 ## Suggesting with *wir*
 
-There are three everyday ways to say let's in German. *Wollen wir …?* uses *wollen* (to want), one of the [modal verbs](#a1-grammar-verbs-koennen-muessen-wollen), so the main verb goes to the end: *Wollen wir zeichnen?* It works like English *shall we*.
+There are three everyday ways to say let's in German. *Wollen wir …?* uses *wollen* (to want), one of the [modal verbs](#a1-grammar-verbs-modalverben), so the main verb goes to the end: *Wollen wir zeichnen?* It works like English *shall we*.
 
 *Gehen wir …?* puts the verb first, then *wir*, with any verb: *Spielen wir ein Videospiel?* *Lass uns …* is the closest to English *let's*: *Lass uns ins Kino gehen!*
 

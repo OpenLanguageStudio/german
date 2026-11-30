@@ -40,7 +40,7 @@ At a counter the conversation keeps the same order almost every time. The person
 | {stack}`Kann ich mit Karte zahlen? \| Can I pay by card?` | *bar* is cash |
 | {stack}`Ich möchte einen Platz reservieren. \| I'd like to reserve a seat.` | for long-distance trains; *Platz* is a seat |
 
-*Ich möchte …* is the polite way to say what one wants. [*möchten*](#a1-grammar-verbs-moechten) covers it.
+*Ich möchte …* is the polite way to say what one wants. [*möchten*](#a1-grammar-verbs-modalverben) covers it.
 
 The person selling asks the same few questions back:
 

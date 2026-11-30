@@ -65,7 +65,7 @@ Bist du krank?
 
 ### Answering
 
-*Mir geht es gut* (I'm fine) is the standard answer. *Mir* is the {term}`dative <dative case>` of *ich*, and [Personal pronouns: dative](#a1-grammar-pronouns-personalpronomen-dativ) explains it.
+*Mir geht es gut* (I'm fine) is the standard answer. *Mir* is the {term}`dative <dative case>` of *ich*, and [Personal pronouns](#a1-grammar-pronouns-personalpronomen) explains it.
 
 | Phrase | Notes |
 |---|---|
@@ -230,13 +230,13 @@ Vielen Dank.
 
 - *\*Ich bin gut.*, meaning *I'm fine* → **Mir geht es gut.** (*Ich bin gut* means *I'm good at it*)
 - *\*Ich bin kalt.* → **Mir ist kalt.** (*Ich bin kalt* means *I'm a cold person*)
-- *\*Wie geht es du?* → Wie geht es **dir**? (*dir* goes with *mir*; learn more in [Personal pronouns: dative](#a1-grammar-pronouns-personalpronomen-dativ))
+- *\*Wie geht es du?* → Wie geht es **dir**? (*dir* goes with *mir*; learn more in [Personal pronouns](#a1-grammar-pronouns-personalpronomen))
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-pronouns-personalpronomen-dativ
+a1-grammar-pronouns-personalpronomen
 a1-vocabulary-the-human-body-1
 a1-how-to-say-hello-and-goodbye
 :::

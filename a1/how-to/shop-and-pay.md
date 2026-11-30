@@ -214,7 +214,7 @@ Danke, Ihnen auch!
 - *\*Was kostet die Äpfel?* → Was **kosten** die Äpfel? (several things take *kosten*)
 - *\*ein Kilo von Äpfeln* → ein Kilo **Äpfel** (no word for "of" in quantities)
 - *\*Ich nehme der Käse.* → Ich nehme **den** Käse. (the thing taken is in the accusative; learn more in [The accusative case](#a1-grammar-cases-akkusativ))
-- *\*Kann ich haben vier Brötchen?* → Kann ich vier Brötchen **haben**? (the second verb goes to the end; learn more in [Modal verbs können, müssen, wollen](#a1-grammar-verbs-koennen-muessen-wollen))
+- *\*Kann ich haben vier Brötchen?* → Kann ich vier Brötchen **haben**? (the second verb goes to the end; learn more in [Modal verbs](#a1-grammar-verbs-modalverben))
 :::
 
 ## Related articles

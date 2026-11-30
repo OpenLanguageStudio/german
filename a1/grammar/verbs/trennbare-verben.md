@@ -1,150 +1,138 @@
 ---
+target-title: Trennbare Verben
+skills: [a1-verbs]
+tags: [separable verb, sentence bracket]
 myst:
   html_meta:
-    description: "A1 grammar: separable verbs. Why aufstehen splits into stehe ... auf, the everyday verbs that do this, and when the verb stays whole."
-    keywords: "german, german learning, a1, grammar, separable verbs, trennbare verben, aufstehen, anrufen, einkaufen, prefix"
-    "property=og:title": "Trennbare Verben – Separable Verbs"
-    "property=og:description": "A1 grammar: separable verbs. Why aufstehen splits into stehe ... auf, the everyday verbs that do this, and when the verb stays whole."
+    description: "German separable verbs at A1: why aufstehen becomes Ich stehe auf, and why the verb stays whole after a modal verb."
+    keywords: "german separable verbs, trennbare verben, aufstehen, anrufen, einkaufen, prefix"
+    "property=og:title": "Trennbare Verben: Separable verbs"
+    "property=og:description": "German separable verbs at A1: why aufstehen becomes Ich stehe auf, and why the verb stays whole after a modal verb."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+
 (a1-grammar-verbs-trennbare-verben)=
 # Separable verbs
 
-Separable verbs are built from a {term}`verb` plus a small {term}`prefix`: *auf + stehen*, *an + rufen*, *ein + kaufen*. In the {term}`present tense` the prefix breaks off and moves to the very end.
+German separable verbs are verbs with a short {term}`prefix` in front, such as *aufstehen* "get up" or *anrufen* "call". In a sentence, the prefix often moves to the end.
 
-The dictionary form looks like one word, and the sentence shows two: *aufstehen* becomes *Ich stehe um sieben Uhr auf*. A prefix is a short piece at the front of a word. The stress falls on it, so a stressed prefix is the sign that a verb separates. After a {term}`modal verb` the verb stays whole at the end: *Ich muss noch einkaufen*.
-
-## How the split works
-
-The verb part is {term}`conjugated <conjugation>` as usual, and the prefix goes to the end. Whatever else the sentence contains sits in between.
+The verb part is {term}`conjugated <conjugation>` as usual and stands second, and the prefix goes to the very end. For example,
 
 :::{ol-examples}
-:presenters: emilia
-Ich {verb}`stehe` um sieben Uhr {verb}`auf`.
-: I get up at seven o'clock. (aufstehen)
-
-Er {verb}`ruft` seine Mutter {verb}`an`.
-: He calls his mother. (anrufen)
-
-Der Kurs {verb}`fängt` um neun Uhr {verb}`an`.
-: The course starts at nine. (anfangen)
+:presenters: tobias
+Ich {verb}`stehe` um sechs Uhr {verb}`auf`.
+: I get up at six o'clock.
 :::
 
-In questions the same rule holds: verb up front, prefix at the end: *Kommst du mit?*
+The two parts frame the rest of the sentence, a pattern called the {term}`Satzklammer <sentence bracket>`. The stress is on the prefix, *AUFstehen*, *ANrufen*, so a stressed prefix shows that a verb separates.
 
-## The core set
+## The prefix at the end
 
-| Verb | Notes |
-|---|---|
-| {stack}`aufstehen \| to get up` | *Ich stehe auf.* |
-| {stack}`anrufen \| to call` | *Ich rufe dich an.* |
-| {stack}`einkaufen \| to shop` | *Wir kaufen ein.* |
-| {stack}`fernsehen \| to watch TV` | *Sie sehen fern.* |
-| {stack}`mitkommen \| to come along` | *Kommst du mit?* |
-| {stack}`anfangen \| to start` | *Der Film fängt an.* |
-| {stack}`aufmachen / zumachen \| to open / close` | *Ich mache die Tür zu.* |
-| {stack}`abholen \| to pick up` | *Ich hole dich ab.* |
-| {stack}`ankommen \| to arrive` | *Der Zug kommt an.* |
-| {stack}`mitbringen \| to bring along` | *Wir bringen Kuchen mit.* |
-
-The stress falls on the prefix: **AUF**stehen, **AN**rufen. If you hear the stress on the prefix, the verb separates.
-
-## When the verb stays whole
-
-After a modal verb the separable verb goes to the end as one unbroken {term}`infinitive`: *Ich muss noch **einkaufen***, *Ich möchte **mitkommen***.
-
-:::{ol-examples}
-:presenters: emilia
-Ich {verb}`muss` noch **einkaufen**.
-: I still have to do the shopping.
-
-Ich {verb}`möchte` morgen **mitkommen**.
-: I would like to come along tomorrow.
+:::{subtitle} Das Präfix am Ende
 :::
 
-:::{admonition} Common mistakes
-:class: caution
-
-- *\*Ich aufstehe um sieben.* → Ich **stehe** um sieben **auf**. (the prefix must split off)
-- *\*Ich rufe an dich.* → Ich rufe dich **an**. (the prefix goes last, after everything)
-- *\*Ich muss kaufe ein.* → Ich muss **einkaufen**. (whole infinitive after a modal)
-:::
-
-## Hear it in practice
+In a statement and in a question, the verb part and the prefix split. Everything else in the sentence stands between them. Separable verbs are common when people [describe a daily routine](#a1-how-to-describe-a-daily-routine) or [make a phone call](#a1-how-to-make-a-phone-call).
 
 :::{audio-examples}
 :track: a1/grammar/trennbare-verben
-:presenters: emilia
+:presenters: tobias
 :title: Trennbare Verben
 :title-en: Separable verbs
 :tags: separable verb, sentence bracket
 
-Ich stehe um sieben Uhr auf.
-: I get up at seven o'clock.
+Ich stehe um sechs Uhr auf.
+: I get up at six o'clock.
+
+Du rufst deine Mutter an.
+: You call your mother.
+
+Er kauft am Samstag ein.
+: He does the shopping on Saturday.
+
+Sie sieht abends fern.
+: She watches TV in the evening.
+
+Es fängt um acht Uhr an.
+: It starts at eight o'clock.
+
+Wir kommen um zehn Uhr an.
+: We arrive at ten o'clock.
+
+Ihr holt die Kinder ab.
+: You pick up the children.
+
+Sie bringen einen Kuchen mit.
+: They bring a cake along.
+
+Kommen Sie mit?
+: Are you coming along?
 
 Wann stehst du auf?
 : When do you get up?
 
-Ich rufe dich morgen an.
-: I'll call you tomorrow.
-
-Er ruft seine Mutter an.
-: He calls his mother.
-
-Wir kaufen am Samstag ein.
-: We do the shopping on Saturday.
-
-Kaufst du heute ein?
-: Are you shopping today?
-
-Die Kinder sehen abends fern.
-: The children watch TV in the evening.
-
 Kommst du mit?
 : Are you coming along?
-
-Ich komme gern mit.
-: I'll gladly come along.
-
-Der Kurs fängt um neun Uhr an.
-: The course starts at nine.
-
-Wann fängt der Film an?
-: When does the film start?
 
 Ich mache das Fenster auf.
 : I open the window.
 
-Machst du bitte die Tür zu?
-: Will you close the door, please?
+Der Kurs fängt um neun Uhr an.
+: The course starts at nine o'clock.
 
-Ich hole dich vom Bahnhof ab.
-: I'll pick you up from the station.
+Ich rufe dich morgen an.
+: I'll call you tomorrow.
+:::
 
-Der Zug kommt um zehn Uhr an.
-: The train arrives at ten.
+## After a modal verb
 
-Wir bringen einen Kuchen mit.
-: We'll bring a cake along.
+:::{subtitle} Nach einem Modalverb
+:::
 
-Bring bitte Brot mit!
-: Please bring bread!
+After a [modal verb](#a1-grammar-verbs-modalverben), the separable verb stays in one piece. It goes to the end as an {term}`infinitive`: *Ich muss noch einkaufen*.
 
-Ich sehe heute nicht fern.
-: I am not watching TV today.
+:::{audio-examples}
+:track: a1/grammar/trennbare-verben-modal
+:presenters: max
+:title: Trennbare Verben nach einem Modalverb
+:title-en: Separable verbs after a modal verb
+:tags: separable verb, modal verb
 
-Ich muss noch einkaufen.
-: I still have to do the shopping.
+Ich muss morgen früh aufstehen.
+: I have to get up early tomorrow.
 
-Ich möchte morgen mitkommen.
-: I would like to come along tomorrow.
+Du kannst mich anrufen.
+: You can call me.
 
-Er steht am Wochenende spät auf.
-: He gets up late at the weekend.
+Er möchte heute fernsehen.
+: He'd like to watch TV today.
 
-Rufst du mich an?
-: Will you call me?
+Sie will am Samstag einkaufen.
+: She wants to do the shopping on Saturday.
+
+Es soll um acht Uhr anfangen.
+: It's supposed to start at eight o'clock.
+
+Wir müssen noch einkaufen.
+: We still have to do the shopping.
+
+Ihr dürft mitkommen.
+: You may come along.
+
+Sie wollen die Kinder abholen.
+: They want to pick up the children.
+
+Können Sie mich morgen anrufen?
+: Could you call me tomorrow?
+
+Willst du mitkommen?
+: Do you want to come along?
+
+Ich möchte das Fenster aufmachen.
+: I'd like to open the window.
+
+Der Zug soll um zehn Uhr ankommen.
+: The train is supposed to arrive at ten o'clock.
 :::
 
 ## Summary
@@ -152,14 +140,22 @@ Rufst du mich an?
 :::{admonition} Key points
 :class: note
 
-- Present tense: verb in position 2, prefix at the very end.
-- The pattern survives questions: *Kommst du mit?*
-- After a modal, the verb stays whole at the end: *Ich muss einkaufen.*
-- Prefix stress marks a separable verb: *AUFstehen, ANrufen*.
+- The verb part stands second, and the prefix goes to the end: *Ich stehe auf*.
+- After a modal verb, the separable verb stays whole at the end: *Ich muss aufstehen*.
+- The stress is on the prefix: *AUFstehen*, *ANrufen*.
+:::
+
+:::{admonition} Common mistakes
+:class: caution
+
+- *\*Ich aufstehe um sechs.* → Ich **stehe** um sechs **auf**. (the prefix goes to the end)
+- *\*Ich muss stehe auf.* → Ich muss **aufstehen**. (after a modal verb, the verb stays whole)
 :::
 
 ## Related articles
 
 :::{related-articles}
 a1-grammar-sentence-structure-satzklammer
+a1-how-to-describe-a-daily-routine
+a1-how-to-make-a-phone-call
 :::

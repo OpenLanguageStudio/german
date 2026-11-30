@@ -20,7 +20,7 @@ Talking about work in German comes straight after the names in most first conver
 
 ### Work
 
-A job comes straight after *Ich bin*, with no word for *a*: *Ich bin Fotograf* (I'm a photographer). [The zero article](#a1-grammar-articles-nullartikel) explains when German leaves the article out. *Ich arbeite als Fotograf* says the same thing. Most jobs also have a female form in *-in*, so a woman says *Ich bin Lehrerin*. [Jobs and workplaces](#a1-vocabulary-jobs-and-workplaces-1) lists the common ones.
+A job comes straight after *Ich bin*, with no word for *a*: *Ich bin Fotograf* (I'm a photographer). *Ich arbeite als Fotograf* says the same thing. Most jobs also have a female form in *-in*, so a woman says *Ich bin Lehrerin*. [Jobs and workplaces](#a1-vocabulary-jobs-and-workplaces-1) lists the common ones.
 
 | Phrase | Notes |
 |---|---|
@@ -208,7 +208,7 @@ Ein echter Berliner!
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich bin ein Fotograf.* → Ich bin **Fotograf**. (no article before a job; learn more in [The zero article](#a1-grammar-articles-nullartikel))
+- *\*Ich bin ein Fotograf.* → Ich bin **Fotograf**. (no article before a job)
 - *\*Ich bin Lehrer.*, said by a woman → Ich bin Lehrer**in**. (most jobs have a female form)
 - *\*Ich wohne in Berlin für acht Jahre.* → Ich wohne **seit** acht Jahren in Berlin. (learn more in [Temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen))
 :::
@@ -217,6 +217,6 @@ Ein echter Berliner!
 
 :::{related-articles}
 a1-how-to-introduce-yourself
-a1-grammar-articles-nullartikel
+a1-grammar-articles-artikel
 a1-grammar-prepositions-temporale-praepositionen
 :::

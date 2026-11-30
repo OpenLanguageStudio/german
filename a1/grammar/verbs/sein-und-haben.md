@@ -1,156 +1,161 @@
 ---
+target-title: sein & haben
+skills: [a1-verbs]
+tags: [irregular verb, present tense]
 myst:
   html_meta:
-    description: "A1 grammar: sein and haben. The full present tense of German's two most important verbs and the patterns they build."
-    keywords: "german, german learning, a1, grammar, sein, haben, to be, to have, conjugation, ich bin, ich habe"
-    "property=og:title": "sein und haben – The Verbs sein and haben"
-    "property=og:description": "A1 grammar: sein and haben. The full present tense of German's two most important verbs and the patterns they build."
+    description: "German sein and haben at A1: how to conjugate the two most common German verbs, and the phrases where German says haben and English says be."
+    keywords: "german verbs, german sein, german haben, to be, to have, ich bin, ich habe, conjugation, Hunger haben"
+    "property=og:title": "sein & haben: The verbs sein and haben"
+    "property=og:description": "German sein and haben at A1: how to conjugate the two most common German verbs, and the phrases where German says haben and English says be."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+
 (a1-grammar-verbs-sein-und-haben)=
-# *sein* and *haben*
+# *sein* & *haben*
 
-*Sein* (to be) and *haben* (to have) are the two most common {term}`verbs <verb>` in German, and both are irregular. Their forms need to come automatically.
+*Sein* means "be" and *haben* means "have". They are the two most common German verbs, and almost every first sentence needs one of them.
 
-*Sein* connects a person or thing to a description: a {term}`noun`, an {term}`adjective`, an age or a place. *Haben* takes a {term}`direct object` in the {term}`accusative <accusative case>`, as in *Ich habe einen Bruder*. German also uses *haben* in some phrases where English uses *to be*: *Ich habe Hunger* means *I am hungry*. Both verbs help build the {term}`past tense` as well.
-
-## The forms of *sein*
-
-| Person | Form | Example |
-|---|---|---|
-| ich | bin | Ich bin müde. |
-| du | bist | Du bist nett. |
-| er / sie / es | ist | Er ist Lehrer. |
-| wir | sind | Wir sind zu Hause. |
-| ihr | seid | Seid ihr fertig? |
-| sie / Sie | sind | Sie sind freundlich. |
-
-*Sein* connects a person or thing to a description: a noun (*Er ist Lehrer*), an adjective (*Ich bin müde*), an age, a place.
+Both are {term}`irregular verbs <irregular verb>`, so their forms do not follow the usual pattern and are learned one by one. *Sein* says who or what someone or something is. *Haben* says what someone has, and it also appears in phrases where English uses "be". For example,
 
 :::{ol-examples}
-:presenters: emilia
-Ich {verb}`bin` müde.
-: I am tired.
-
-Wir {verb}`sind` zu Hause.
-: We are at home.
-
-{verb}`Seid` ihr fertig?
-: Are you ready?
+:presenters: deniz
+Ich {verb}`habe` Hunger.
+: I'm hungry.
 :::
 
-## The forms of *haben*
+Both verbs also help to build the past tense, the {term}`Perfekt`.
 
-| Person | Form | Example |
+## How to conjugate
+
+*Sein* changes in every form. *Haben* drops its *b* in two forms, *du hast* and *er hat*.
+
+| | sein | haben |
 |---|---|---|
-| ich | habe | Ich habe Zeit. |
-| du | hast | Hast du Hunger? |
-| er / sie / es | hat | Er hat eine Frage. |
-| wir | haben | Wir haben frei. |
-| ihr | habt | Habt ihr ein Auto? |
-| sie / Sie | haben | Sie haben Recht. |
+| ich | bin | habe |
+| du | bist | hast |
+| er, sie, es | ist | hat |
+| wir | sind | haben |
+| ihr | seid | habt |
+| sie, Sie | sind | haben |
 
-*Haben* takes a direct object in the accusative: *Ich habe **einen** Bruder.* It also carries a family of feeling-chunks where English uses "to be": *Hunger haben, Durst haben, Zeit haben, Recht haben*.
+## *sein*
 
-:::{ol-examples}
-:presenters: emilia
-{verb}`Hast` du Hunger?
-: Are you hungry?
-
-Er {verb}`hat` {akk}`eine Frage`.
-: He has a question.
-
-Wir {verb}`haben` heute frei.
-: We are off today.
+:::{subtitle} be
 :::
 
-:::{tip}
-German is hungry with *haben*, not with *sein*: *Ich habe Hunger*, never *Ich bin Hunger*. The same goes for thirst (*Durst*) and being right (*Recht*).
-:::
-
-:::{admonition} Common mistakes
-:class: caution
-
-- *\*Ich bin Hunger.* → Ich **habe** Hunger. (hunger is had, not been)
-- *\*Du bist du fertig?* → **Bist du** fertig? (question: verb first, once)
-- *\*Ihr sind* → ihr **seid**. (the one form everyone forgets)
-:::
-
-## Hear it in practice
+*Sein* means "be". It connects a person or a thing to a name, a job, an age, a place or a description. It is the verb to [introduce yourself](#a1-how-to-introduce-yourself), to [talk about work and origin](#a1-how-to-talk-about-work-and-origin) and to [say how someone feels](#a1-how-to-say-how-you-feel).
 
 :::{audio-examples}
 :track: a1/grammar/sein-und-haben
-:presenters: emilia
-:title: sein und haben
-:title-en: The verbs sein and haben
+:presenters: maria
+:title: Das Verb sein
+:title-en: The verb sein
 :tags: irregular verb, present tense
 
-ich bin, du bist, er ist
-: I am, you are, he is
-
-wir sind, ihr seid, sie sind
-: we are, you are, they are
-
-Ich bin müde.
-: I am tired.
+Ich bin Lehrerin.
+: I'm a teacher.
 
 Du bist sehr nett.
-: You are very nice.
+: You're very nice.
 
-Er ist Lehrer.
-: He is a teacher.
+Er ist zu Hause.
+: He's at home.
 
-Wir sind zu Hause.
-: We are at home.
+Sie ist müde.
+: She's tired.
 
-Seid ihr fertig?
-: Are you ready?
+Es ist kalt.
+: It's cold.
 
-Sie sind sehr freundlich.
-: You are very friendly.
+Wir sind in Berlin.
+: We're in Berlin.
+
+Ihr seid pünktlich.
+: You're on time.
+
+Sie sind im Garten.
+: They're in the garden.
+
+Sind Sie Frau Berger?
+: Are you Ms Berger?
 
 Bist du krank?
 : Are you ill?
 
-ich habe, du hast, er hat
-: I have, you have, he has
+Das Wetter ist heute schön.
+: The weather is nice today.
 
-wir haben, ihr habt, sie haben
-: we have, you have, they have
+Der Kaffee ist zu heiß.
+: The coffee is too hot.
 
-Ich habe Zeit.
-: I have time.
+Seid ihr fertig?
+: Are you ready?
 
-Hast du Hunger?
-: Are you hungry?
+Wo ist der Bahnhof?
+: Where is the station?
+:::
+
+## *haben*
+
+:::{subtitle} have
+:::
+
+*Haben* means "have". It says what someone owns or has in their life, such as a family, a pet or an appointment. It is the verb to [talk about family](#a1-how-to-talk-about-family) and to [make an appointment](#a1-how-to-make-an-appointment).
+
+:::{important}
+German uses *haben* for hunger, thirst and free time. *Ich habe Hunger* means "I'm hungry", and *Ich bin Hunger* is wrong. The same goes for *Durst haben* "be thirsty" and *Zeit haben* "be free".
+:::
+
+:::{audio-examples}
+:track: a1/grammar/sein-und-haben-have
+:presenters: deniz
+:title: Das Verb haben
+:title-en: The verb haben
+:tags: irregular verb, present tense
+
+Ich habe eine Schwester.
+: I have a sister.
+
+Du hast ein schönes Fahrrad.
+: You have a nice bike.
+
+Er hat einen Hund.
+: He has a dog.
+
+Sie hat zwei Kinder.
+: She has two children.
+
+Es hat einen Garten.
+: It has a garden.
+
+Wir haben heute frei.
+: We're off today.
+
+Ihr habt ein großes Auto.
+: You have a big car.
+
+Sie haben eine kleine Wohnung.
+: They have a small flat.
+
+Haben Sie einen Termin?
+: Do you have an appointment?
+
+Hast du morgen Zeit?
+: Are you free tomorrow?
+
+Ich habe Hunger.
+: I'm hungry.
+
+Habt ihr Durst?
+: Are you thirsty?
 
 Er hat eine Frage.
 : He has a question.
 
-Wir haben heute frei.
-: We are off today.
-
-Habt ihr ein Auto?
-: Do you have a car?
-
-Sie haben Recht.
-: You are right.
-
-Ich habe Durst.
-: I am thirsty.
-
-Sie hat zwei Katzen.
-: She has two cats.
-
-Ich bin dreißig Jahre alt.
-: I am thirty years old.
-
-Heute ist das Wetter schön.
-: Today the weather is nice.
-
-Wir haben keine Fragen.
-: We have no questions.
+Wir haben keine Zeit.
+: We don't have time.
 :::
 
 ## Summary
@@ -158,14 +163,15 @@ Wir haben keine Fragen.
 :::{admonition} Key points
 :class: note
 
-- *sein*: bin, bist, ist, sind, seid, sind. Connects to descriptions.
-- *haben*: habe, hast, hat, haben, habt, haben. Takes the accusative.
-- Feeling-chunks use haben: *Hunger, Durst, Zeit, Recht haben*.
-- Both verbs power later grammar ({term}`Perfekt`), so overlearn them now.
+- *sein* "be": *ich bin*, *du bist*, *er ist*, *wir sind*, *ihr seid*, *sie sind*.
+- *haben* "have": *ich habe*, *du hast*, *er hat*, *wir haben*, *ihr habt*, *sie haben*.
+- Hunger, thirst and free time take *haben*: *Ich habe Hunger*.
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-cases-akkusativ
+a1-grammar-tenses-perfekt
+a1-how-to-introduce-yourself
+a1-how-to-say-how-you-feel
 :::

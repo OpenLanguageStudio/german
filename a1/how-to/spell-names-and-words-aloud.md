@@ -31,7 +31,7 @@ To spell a name in German, the letters are said one by one. The speaker also nam
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Wie schreibt man das? \| How do you spell that?` | the everyday question; *man* means "one" or "people", as [man](#a1-grammar-pronouns-man) explains |
+| {stack}`Wie schreibt man das? \| How do you spell that?` | the everyday question; *man* means "one" or "people", as [Personal pronouns](#a1-grammar-pronouns-personalpronomen) explains |
 | {stack}`Können Sie das bitte buchstabieren? \| Can you spell that, please?` | {bdg-light}`formal`; with *du*: *Kannst du das buchstabieren?* |
 | {stack}`Mit D oder mit T? \| With D or with T?` | checks one letter |
 
@@ -208,5 +208,5 @@ Ja, genau.
 
 :::{related-articles}
 a1-how-to-ask-for-help-and-clarification
-a1-grammar-pronouns-man
+a1-grammar-pronouns-personalpronomen
 :::

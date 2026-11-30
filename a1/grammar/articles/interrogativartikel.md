@@ -18,7 +18,7 @@ Its endings copy the {term}`definite article`, exactly like those of *dieser*: *
 :::{admonition} Prerequisites
 :class: note
 Before reading this article, make sure you are comfortable with:
-- [](#a1-grammar-articles-bestimmter-artikel)
+- [](#a1-grammar-articles-artikel)
 - [](#a1-grammar-articles-demonstrativartikel)
 :::
 
@@ -156,5 +156,5 @@ Welches Obst isst du gern?
 ## Related articles
 
 :::{related-articles}
-a1-grammar-question-words-fragepronomen
+a1-grammar-sentence-structure-fragen
 :::
