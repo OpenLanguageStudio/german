@@ -152,5 +152,5 @@ Zum Mittagessen gibt es Nudeln.
 
 :::{related-articles}
 a1-grammar-cases-akkusativ
-a1-grammar-articles-negativartikel
+a1-grammar-sentence-structure-negation
 :::

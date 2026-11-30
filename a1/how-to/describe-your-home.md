@@ -151,7 +151,7 @@ Die Wohnung gefällt mir sehr.
 :class: caution
 
 - *\*Es gibt ein Balkon.* → Es gibt **einen** Balkon. (learn more in [Es gibt](#a1-grammar-verbs-es-gibt))
-- *\*Ich habe nicht einen Garten.* → Ich habe **keinen** Garten. (learn more in [The negative article](#a1-grammar-articles-negativartikel))
+- *\*Ich habe nicht einen Garten.* → Ich habe **keinen** Garten. (learn more in [Negation](#a1-grammar-sentence-structure-negation))
 - *\*Die Wohnung ist auf dem vierten Stock.* → Die Wohnung ist **im** vierten Stock.
 :::
 

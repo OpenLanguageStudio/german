@@ -1,121 +1,169 @@
 ---
+target-title: Verneinung
+skills: [a1-sentences, a1-nouns-and-articles]
+tags: [negation, negative article, word order]
 myst:
   html_meta:
-    description: "A1 grammar: negation with nicht and kein. Which word negates what, where nicht goes in the sentence, and the one-question decision test."
-    keywords: "german, german learning, a1, grammar, negation, nicht, kein, keine, word order, negatives"
-    "property=og:title": "Negation – nicht und kein"
-    "property=og:description": "A1 grammar: negation with nicht and kein. Which word negates what, where nicht goes in the sentence, and the one-question decision test."
+    description: "German negation at A1: kein for nouns, with all its forms, and nicht for everything else, with its place in the sentence."
+    keywords: "german negation, kein, keine, keinen, nicht, negative article, verneinung"
+    "property=og:title": "Verneinung: Negation"
+    "property=og:description": "German negation at A1: kein for nouns, with all its forms, and nicht for everything else, with its place in the sentence."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+
 (a1-grammar-sentence-structure-negation)=
-# Negation with *nicht* and *kein*
+# Negation
 
-Negation in German uses two words: *kein* negates {term}`nouns <noun>`, and *nicht* negates everything else. One question decides which word a sentence needs.
+German has two words for "not". *Kein* negates a noun, and *nicht* negates everything else.
 
-*Kein* is the word for *no* or *not a*, and it stands where a noun would have *ein* or no article at all. *Nicht* goes with {term}`verbs <verb>`, {term}`adjectives <adjective>`, and nouns that have a definite or {term}`possessive article`. *Nicht* stands directly before a word it negates, or towards the end when it negates the whole statement: *Er kommt heute nicht*.
-
-## *kein*: negating nouns
-
-Where a noun has *ein* or no article at all, its negation is *kein*. It sits in the article slot and takes the endings of *ein*.
+One question decides which word a sentence needs. A {term}`noun` that would take *ein* or no article takes *kein*. Everything else takes *nicht*: a {term}`verb`, an {term}`adjective`, a place, and a noun with *der*, *die*, *das* or *mein*. For example,
 
 :::{ol-examples}
-:presenters: emilia
-Ich habe {article}`keine` Zeit.
-: I have no time.
-
+:presenters: deniz
 Er hat {article}`kein` Auto.
 : He has no car.
-
-Ich esse {article}`kein` Fleisch.
-: I don't eat meat.
 :::
 
-## *nicht*: negating the rest
-
-Verbs, adjectives, {term}`adverbs <adverb>`, prepositional phrases, and nouns with a {term}`definite article` or possessive: all of these take *nicht*.
-
-:::{ol-examples}
-:presenters: emilia
-Ich verstehe das **nicht**.
-: I don't understand that.
-
-Das Auto ist **nicht** neu.
-: The car is not new.
-
-Das ist **nicht** mein Schlüssel.
-: That is not my key.
+:::{admonition} Prerequisites
+:class: note
+- [Definite & indefinite articles](#a1-grammar-articles-artikel)
+- [Word order](#a1-grammar-sentence-structure-wortstellung)
 :::
 
-## Where *nicht* goes
+## *kein*
 
-Negating the whole statement pushes *nicht* toward the end: *Er kommt heute nicht.* Negating one particular element puts *nicht* directly before it: *nicht neu*, *nicht in Berlin*, *nicht mein Schlüssel*. And a {term}`sentence bracket` still wins: *nicht* stands before the closing verb part: *Ich kann heute nicht kommen.*
-
-:::{ol-examples}
-:presenters: emilia
-Er kommt heute **nicht**.
-: He is not coming today.
-
-Ich wohne **nicht** in Berlin.
-: I don't live in Berlin.
-
-Ich kann heute **nicht** kommen.
-: I can't come today.
+:::{subtitle} no or not a
 :::
 
-:::{tip}
-The decision test: find what you are negating. A noun that would take *ein* or no article → *kein*. Anything else → *nicht*. Two words, one question.
+*Kein* means "no", "not a" or "not any". It is the {term}`negative article`. It takes the same endings as *ein*: *kein* for a {term}`masculine` or {term}`neuter` noun and *keine* for a {term}`feminine` noun. Unlike *ein*, it has a {term}`plural`, *keine*. Like *ein*, it changes with the [grammatical case](#a1-grammar-cases-kasus-ueberblick). In the {term}`accusative <accusative case>`, only the masculine form changes: *Ich habe keinen Hunger*.
+
+| | Masculine | Feminine | Neuter | Plural |
+|---|---|---|---|---|
+| Nominativ | kein | keine | kein | keine |
+| Akkusativ | keinen | keine | kein | keine |
+| Dativ | keinem | keiner | keinem | keinen |
+
+:::{important}
+German never says *nicht ein*. "Not a car" is *kein Auto*.
 :::
-
-:::{admonition} Common mistakes
-:class: caution
-
-- *\*Ich habe nicht Zeit.* → Ich habe **keine** Zeit. (bare noun takes kein)
-- *\*Ich nicht verstehe.* → Ich verstehe **nicht**. (nicht never stands before the {term}`conjugated <conjugation>` verb)
-- *\*Ich kann kommen nicht.* → Ich kann **nicht kommen**. (nicht before the {term}`infinitive`)
-:::
-
-## Hear it in practice
 
 :::{audio-examples}
-:track: a1/grammar/negation
-:presenters: emilia
-:title: Negation mit nicht und kein
-:title-en: Negation with nicht and kein
-:tags: negation, negative article
+:track: a1/grammar/negativartikel
+:presenters: deniz
+:title: Der Negativartikel kein
+:title-en: The negative article kein
+:tags: negative article, negation
 
-Ich habe keine Zeit.
-: I have no time.
+Ich habe keinen Hunger.
+: I'm not hungry.
+
+Du hast keine Zeit.
+: You have no time.
 
 Er hat kein Auto.
 : He has no car.
 
-Das ist keine gute Idee.
-: That is not a good idea.
+Sie hat keine Geschwister.
+: She has no siblings.
 
-Ich trinke keinen Alkohol.
-: I don't drink alcohol.
+Es ist kein Problem.
+: It is no problem.
+
+Wir haben keine Fragen.
+: We have no questions.
+
+Ihr habt kein Geld.
+: You have no money.
+
+Sie trinken keinen Alkohol.
+: They don't drink alcohol.
+
+Sie brauchen kein Ticket.
+: You don't need a ticket.
+
+Das ist kein Bahnhof.
+: That is not a train station.
+
+Das ist keine Straße.
+: That is not a street.
+
+Das sind keine Autos.
+: Those are not cars.
+
+Ich habe keinen Durst.
+: I'm not thirsty.
+
+Ich habe keine Lust.
+: I don't feel like it.
+
+Ich esse kein Fleisch.
+: I don't eat meat.
+
+Es gibt hier keine Bäckerei.
+: There is no bakery here.
 
 Wir haben keinen Zucker mehr.
 : We have no sugar left.
 
-Er isst kein Fleisch.
-: He doesn't eat meat.
+Kein Problem!
+: No problem!
+:::
 
-Sie hat keine Geschwister.
-: She has no siblings.
+## *nicht*
 
-Ich habe keinen Hunger.
-: I am not hungry.
+:::{subtitle} not
+:::
+
+*Nicht* means "not". It negates a verb, an adjective, a place or a time, and a noun with *der*, *die*, *das* or *mein*. Its place in the sentence depends on what it negates.
+
+When *nicht* negates the whole statement, it goes towards the end, after the {term}`object` and after a time such as *heute*. When it negates one part, it stands right before that part: *nicht neu*, *nicht in Berlin*, *nicht mein Schlüssel*. In a {term}`Satzklammer <sentence bracket>`, it stands before the second verb part at the end. *Nicht* never stands before the {term}`conjugated <conjugation>` verb. For example,
+
+:::{ol-examples}
+:presenters: roman
+Ich verstehe das {adv}`nicht`.
+: I don't understand that.
+
+Das Auto ist {adv}`nicht` neu.
+: The car is not new.
+
+Ich kann heute {adv}`nicht` kommen.
+: I can't come today.
+:::
+
+:::{audio-examples}
+:track: a1/grammar/negation
+:presenters: roman
+:title: Verneinung mit nicht
+:title-en: Negation with nicht
+:tags: negation, word order
 
 Ich verstehe das nicht.
 : I don't understand that.
 
-Er kommt heute nicht.
-: He is not coming today.
+Du kommst heute nicht.
+: You are not coming today.
 
-Ich arbeite nicht.
-: I don't work.
+Er arbeitet nicht.
+: He doesn't work.
+
+Sie ist nicht zu Hause.
+: She is not at home.
+
+Es ist nicht weit.
+: It is not far.
+
+Wir kommen nicht aus Spanien.
+: We don't come from Spain.
+
+Ihr wohnt nicht in Berlin.
+: You don't live in Berlin.
+
+Sie mögen das nicht.
+: They don't like that.
+
+Sie brauchen das nicht.
+: You don't need that.
 
 Das Auto ist nicht neu.
 : The car is not new.
@@ -126,41 +174,57 @@ Die Suppe ist nicht heiß.
 Ich wohne nicht in Berlin.
 : I don't live in Berlin.
 
-Wir kommen nicht aus Spanien.
-: We don't come from Spain.
+Das ist nicht mein Schlüssel.
+: That is not my key.
 
-Das mag ich nicht.
-: I don't like that.
+Das ist nicht das Rathaus.
+: That is not the town hall.
+
+Ich trinke den Kaffee nicht.
+: I'm not drinking the coffee.
 
 Ich kann heute nicht kommen.
 : I can't come today.
 
-Ich sehe heute nicht fern.
-: I am not watching TV today.
+Ich habe das nicht gemacht.
+: I didn't do that.
 
-Das ist nicht mein Schlüssel.
-: That is not my key.
+Ich sehe heute nicht fern.
+: I'm not watching TV today.
 
 Warum kommt er nicht?
 : Why isn't he coming?
-
-Kein Problem!
-: No problem!
 :::
 
 ## Summary
 
+:::{important}
+A noun that would take *ein* or no article is negated with *kein*. Everything else takes *nicht*.
+:::
+
 :::{admonition} Key points
 :class: note
 
-- *kein* negates nouns with *ein* or no article; it declines like *ein*.
-- *nicht* negates verbs, adjectives, phrases, and definite nouns.
-- Whole-sentence *nicht* drifts to the end; targeted *nicht* stands before its target.
-- In a bracket, *nicht* comes before the final verb part.
+- *kein* "no, not a" negates a {term}`noun`. It takes the endings of *ein* and has a plural, *keine*.
+- In the {term}`accusative <accusative case>`, only the masculine changes: *keinen*.
+- *nicht* "not" negates a verb, an adjective, a place and a noun with *der* or *mein*.
+- *nicht* goes towards the end for the whole statement, and right before the part it negates.
+- In a {term}`Satzklammer <sentence bracket>`, *nicht* stands before the second verb part.
+:::
+
+:::{admonition} Common mistakes
+:class: caution
+
+- *\*Das ist nicht ein Bahnhof.* → Das ist **kein** Bahnhof. (never *nicht ein*)
+- *\*Ich habe nicht Zeit.* → Ich habe **keine** Zeit. (a noun without an article takes *kein*)
+- *\*Ich habe kein Hunger.* → Ich habe **keinen** Hunger. (*Hunger* is masculine, accusative)
+- *\*Ich nicht verstehe das.* → Ich verstehe das **nicht**. (*nicht* never stands before the conjugated verb)
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-articles-negativartikel
+a1-grammar-articles-artikel
+a1-grammar-cases-akkusativ
+a1-how-to-talk-about-likes-and-dislikes
 :::

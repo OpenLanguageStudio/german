@@ -11,7 +11,6 @@ Articles are the small words in front of nouns: *der*, *ein*, *kein*, *mein*, *d
 :maxdepth: 1
 
 artikel
-negativartikel
 possessivartikel
 demonstrativartikel
 interrogativartikel
