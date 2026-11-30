@@ -10,8 +10,7 @@ Cases mark the job a noun does in a sentence: subject, direct object, or indirec
 ```{toctree}
 :maxdepth: 1
 
-nominativ
+kasus-ueberblick
 akkusativ
 dativ
-kasus-ueberblick
 ```

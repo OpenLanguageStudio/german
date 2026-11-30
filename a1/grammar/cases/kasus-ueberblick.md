@@ -1,140 +1,144 @@
 ---
+target-title: Die drei Fälle
+skills: [a1-cases]
+tags: [nominative case, accusative case, dative case]
 myst:
   html_meta:
-    description: "A1 grammar: nominative, accusative, and dative side by side. Three questions that pick the right case, with a mixed practice track."
-    keywords: "german, german learning, a1, grammar, cases, kasus, nominative, accusative, dative, overview, comparison"
-    "property=og:title": "Die Kasus – The Three Cases Compared"
-    "property=og:description": "A1 grammar: nominative, accusative, and dative side by side. Three questions that pick the right case, with a mixed practice track."
+    description: "The three German cases at A1: what a case is, the nominative as the base form, all article forms in one table, and the questions wer, wen and wem."
+    keywords: "german cases, kasus, nominative, accusative, dative, der den dem, wer wen wem"
+    "property=og:title": "Die drei Fälle: The three cases"
+    "property=og:description": "The three German cases at A1: what a case is, the nominative as the base form, all article forms in one table, and the questions wer, wen and wem."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+
 (a1-grammar-cases-kasus-ueberblick)=
-# The three cases compared
+# The three cases
 
-German has three cases at A1: {term}`nominative <nominative case>`, {term}`accusative <accusative case>` and {term}`dative <dative case>`. This page puts them side by side, because the real skill is hearing a sentence and telling which case is in use.
+A case is the form a {term}`noun` and its article take to show their role in the sentence. A1 uses three: the {term}`nominative <nominative case>`, the {term}`accusative <accusative case>` and the {term}`dative <dative case>`.
 
-A case is the form a {term}`noun` and its article take to show their job in the sentence. The nominative marks the {term}`subject`, the person or thing doing the action. The accusative marks the {term}`direct object`, the thing the action lands on. The dative appears after a small group of {term}`prepositions <preposition>`. The articles carry most of this information, so the quickest test is to find the {term}`verb` and then ask three questions.
+English shows the role of a noun mostly by its position. German shows it mostly in the article, which changes with the case. For example,
+
+:::{ol-examples}
+:presenters: tobias
+{subj}`Der` Mann kauft {akk}`einen` Apfel.
+: The man is buying an apple.
+:::
+
+Here *der* shows that the man does the buying, and *einen* shows that the apple is what he buys. The nominative marks the {term}`subject`. The accusative marks the {term}`direct object`. The dative marks the person who receives something, and it follows some {term}`prepositions <preposition>`.
 
 :::{admonition} Prerequisites
 :class: note
-Before reading this article, make sure you are comfortable with:
-- [](#a1-grammar-cases-nominativ)
-- [](#a1-grammar-cases-akkusativ)
-- [](#a1-grammar-cases-dativ)
+- [Definite & indefinite articles](#a1-grammar-articles-artikel)
 :::
 
-## All the forms in one table
+## The nominative
+
+:::{subtitle} Nominativ
+:::
+
+The nominative is the base form of a noun and its article: *der Mann*, *die Frau*, *das Kind*. A dictionary lists every noun in the nominative. The nominative marks the subject, the person or thing that does the action or that the sentence is about. The subject does not always come first. The article shows who acts, not the position,
+
+:::{ol-examples}
+:presenters: tobias
+{akk}`Den` Apfel kauft {subj}`der` Mann.
+: The man is buying the apple.
+:::
+
+and the sentence means the same as *Der Mann kauft den Apfel*. After *sein* "be" and *heißen* "be called", both sides of the verb are in the nominative: *Das ist der Bahnhof*.
+
+## The article in each case
+
+:::{subtitle} Der Artikel in jedem Fall
+:::
+
+The article changes with the case. The table shows the {term}`definite article`, *ein* and *kein* in each case. The {term}`possessive articles <possessive article>` *mein*, *dein* and the others take the same endings as *kein*.
 
 | | Masculine | Feminine | Neuter | Plural |
 |---|---|---|---|---|
-| Nominative | der / ein | die / eine | das / ein | die |
-| Accusative | **den / einen** | die / eine | das / ein | die |
-| Dative | **dem / einem** | **der / einer** | **dem / einem** | **den** (+ -n) |
+| Nominative | der, ein, kein | die, eine, keine | das, ein, kein | die, –, keine |
+| Accusative | den, einen, keinen | die, eine, keine | das, ein, kein | die, –, keine |
+| Dative | dem, einem, keinem | der, einer, keiner | dem, einem, keinem | den, –, keinen |
 
-Two observations carry most of the weight: the accusative only changes the {term}`masculine`, and the dative changes everything.
+In the [accusative](#a1-grammar-cases-akkusativ), only the {term}`masculine` changes. In the [dative](#a1-grammar-cases-dativ), every form changes, and a plural noun also adds *-n*: *mit den Kindern*.
 
-## Three questions that pick the case
+## *wer, wen & wem*
 
-1. **Who is doing it?** The subject, found with *wer oder was?*, is nominative.
-2. **What does the action land on?** The direct object, found with *wen oder was?*, is accusative.
-3. **Is there a dative preposition in front?** After *aus, bei, mit, nach, von, zu, seit*, it is dative, always.
-
-:::{ol-examples}
-:presenters: emilia
-{subj}`Der Mann` kauft {akk}`einen Apfel`.
-: The man buys an apple. (subject nominative, object accusative)
-
-Ich fahre mit {dativ}`dem Bus`.
-: I go by bus. (after *mit*, always dative)
-
-{subj}`Das Kind` hat {akk}`einen Ball`.
-: The child has a ball.
+:::{subtitle} who, whom & to whom
 :::
 
-:::{admonition} Common mistakes
-:class: caution
+Each case has its own question word. *Wer* "who" asks about the subject, in the nominative. *Wen* "whom" asks about the direct object, in the accusative. *Wem* "to whom" asks about the person in the dative. The answer is in the same case as the question: *Wen besuchst du? Ich besuche den Lehrer.* [Questions](#a1-grammar-sentence-structure-fragen) has the other question words.
 
-- *\*Ich sehe der Hund.* → Ich sehe **den** Hund. (direct object, masculine)
-- *\*Mit den Bus.* → Mit **dem** Bus. (*mit* takes the dative)
-- Reciting tables instead of asking the three questions: the questions are faster and they scale.
+:::{tip}
+Working out the {term}`object` of a sentence logically is hard and unreliable. The verb usually decides the case: *besuchen* takes the accusative, *helfen* takes the dative. Learn each verb with its case, starting with the [top accusative verbs](#a1-vocabulary-accusative-verbs-1) and the [top dative verbs](#a1-vocabulary-dative-verbs-1).
 :::
-
-## Hear it in practice
-
-The track mixes all three cases in one stream, which trains discrimination rather than one pattern at a time.
 
 :::{audio-examples}
 :track: a1/grammar/kasus-ueberblick
-:presenters: emilia
-:title: Die Kasus - Gemischt
-:title-en: The three cases mixed
+:presenters: tobias
+:title: Die drei Fälle
+:title-en: The three cases
 :tags: nominative case, accusative case, dative case
 
-Der Mann kauft einen Apfel.
-: The man buys an apple.
+Ich repariere den Stuhl.
+: I'm repairing the chair.
 
-Ich fahre mit dem Bus.
-: I go by bus.
+Du hilfst dem Kind.
+: You're helping the child.
 
-Das Hotel ist neu.
-: The hotel is new.
+Er fährt mit dem Fahrrad.
+: He goes by bike.
+
+Sie kauft einen Tisch.
+: She's buying a table.
+
+Das Fahrrad ist alt. Es gehört dem Lehrer.
+: The bike is old. It belongs to the teacher.
 
 Wir nehmen den Zug.
-: We take the train.
+: We're taking the train.
 
-Er kommt aus der Schweiz.
-: He comes from Switzerland.
+Ihr fahrt mit dem Bus.
+: You're going by bus.
 
-Das Kind hat einen Ball.
-: The child has a ball.
+Sie haben einen Garten.
+: They have a garden.
 
-Der Kaffee schmeckt gut.
-: The coffee tastes good.
+Brauchen Sie einen Stift?
+: Do you need a pen?
 
-Sie geht zum Supermarkt.
-: She is going to the supermarket.
+Der Mann kauft einen Apfel.
+: The man is buying an apple.
 
-Ich sehe den Lehrer.
-: I see the teacher.
+Den Apfel kauft der Mann.
+: The man is buying the apple.
 
-Ich wohne bei meinen Eltern.
-: I live with my parents.
+Der Stuhl ist neu.
+: The chair is new.
 
-Der Hafen ist groß.
-: The harbour is big.
+Das ist der Bahnhof.
+: That is the station.
 
-Ich habe einen Bruder.
-: I have a brother.
+Mein Freund heißt Roman.
+: My friend is called Roman.
 
-Nach der Arbeit gehe ich nach Hause.
-: After work I go home.
+Wer kommt heute?
+: Who is coming today?
 
-Wir haben kein Auto.
-: We don't have a car.
+Wen besuchst du?
+: Who are you visiting?
 
-Die Kinder spielen gern.
-: The children like playing.
+Ich besuche den Lehrer.
+: I'm visiting the teacher.
 
-Er kauft den Käse.
-: He buys the cheese.
+Wem gehört das Fahrrad?
+: Whose is the bike?
 
-Wie geht es dir?
-: How are you?
+Ich helfe meiner Frau.
+: I'm helping my wife.
 
-Es gibt einen Park.
-: There is a park.
-
-Die Lehrerin kommt aus Berlin.
-: The teacher comes from Berlin.
-
-Ich brauche einen Stift.
-: I need a pen.
-
-Sie fährt mit der Straßenbahn.
-: She takes the tram.
-
-Der Zug fährt nach Berlin.
-: The train goes to Berlin.
+Am Samstag fahre ich zum See.
+: On Saturday I go to the lake.
 :::
 
 ## Summary
@@ -142,9 +146,22 @@ Der Zug fährt nach Berlin.
 :::{admonition} Key points
 :class: note
 
-- Nominative: the subject (*wer oder was?*).
-- Accusative: the direct object (*wen oder was?*); only masculine changes.
-- Dative: automatic after *aus, bei, mit, nach, von, zu, seit*; everything changes.
-- When in doubt, find the verb first, then ask who acts and what is acted on.
+- A case is the form a {term}`noun` and its article take to show their role in the sentence.
+- The nominative is the base form and marks the subject: *der Mann*.
+- The accusative changes only the masculine: *den Mann*. The dative changes every form: *dem Mann*.
+- *Wer* asks about the nominative, *wen* about the accusative and *wem* about the dative.
 :::
 
+:::{admonition} Common mistakes
+:class: caution
+
+- *\*Das ist den Bahnhof.* → Das ist **der** Bahnhof. (*sein* takes the nominative on both sides)
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-grammar-articles-artikel
+a1-grammar-pronouns-personalpronomen
+a1-grammar-sentence-structure-fragen
+:::

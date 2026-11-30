@@ -16,7 +16,7 @@ myst:
 
 Shopping for clothes in German means asking for a size or a colour, trying something on, and saying whether it works. A friend's opinion usually comes into it too.
 
-Two {term}`verbs <verb>` do the judging. *Passen* says whether the size is right: *Die Jacke passt.* *Stehen* says whether something looks good on someone: *Das Kleid steht dir.* English splits "fit" and "suit" the same way. Both verbs name the person in the dative, *mir* or *dir*, as [Verbs with the dative](#a1-grammar-verbs-verben-mit-dativ) explains.
+Two {term}`verbs <verb>` do the judging. *Passen* says whether the size is right: *Die Jacke passt.* *Stehen* says whether something looks good on someone: *Das Kleid steht dir.* English splits "fit" and "suit" the same way. Both verbs name the person in the dative, *mir* or *dir*, like the [top dative verbs](#a1-vocabulary-dative-verbs-1).
 
 ## When to use it
 
@@ -199,7 +199,7 @@ Super, aber nicht so lange!
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Das steht dich gut.* → Das steht **dir** gut. (*stehen* and *passen* take the dative; learn more in [Verbs with the dative](#a1-grammar-verbs-verben-mit-dativ))
+- *\*Das steht dich gut.* → Das steht **dir** gut. (*stehen* and *passen* take the dative; learn more in [The dative case](#a1-grammar-cases-dativ))
 - *\*Ich probiere an die Jacke.* → Ich probiere die Jacke **an**. (the *an* goes to the end; learn more in [Separable verbs](#a1-grammar-verbs-trennbare-verben))
 :::
 
@@ -207,5 +207,5 @@ Super, aber nicht so lange!
 
 :::{related-articles}
 a1-vocabulary-clothes-and-colours-1
-a1-grammar-verbs-verben-mit-dativ
+a1-grammar-cases-dativ
 :::
