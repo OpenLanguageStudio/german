@@ -5,7 +5,7 @@ tags: [demonstrative article, question word]
 myst:
   html_meta:
     description: "German dieser and welcher at A1: this and which, their shared endings in every case, and how a question with welcher gets an answer with dieser."
-    keywords: "german dieser, german welcher, dieser diese dieses, welcher welche welches, this, which, demonstrativartikel"
+    keywords: "dieser diese dieses, this, which, demonstrativartikel"
     "property=og:title": "dieser & welcher: this & which"
     "property=og:description": "German dieser and welcher at A1: this and which, their shared endings in every case, and how a question with welcher gets an answer with dieser."
     "property=og:type": "article"
@@ -50,7 +50,7 @@ Both words take their endings from the {term}`definite article`: *der* gives *di
 :::{subtitle} this
 :::
 
-*Dieser* means "this", and *diese* in the {term}`plural` means "these". It singles out one thing, often while pointing or choosing, to [shop and pay](#a1-how-to-shop-and-pay) or to [shop for clothes](#a1-how-to-shop-for-clothes).
+*Dieser* means "this", and *diese* in the {term}`plural` means "these". It singles out one thing, often while pointing or choosing, as when you [shop and pay](#a1-how-to-shop-and-pay) or [shop for clothes](#a1-how-to-shop-for-clothes).
 
 :::{audio-examples}
 :track: a1/grammar/demonstrativartikel
@@ -110,7 +110,16 @@ Ich wohne in diesem Haus.
 :::{subtitle} which
 :::
 
-*Welcher* means "which". It asks for a choice between things that are known. It stands first in the question, together with its noun. The answer often uses *dieser* with the same ending: *Welchen Kuchen möchten Sie? Diesen, bitte.*
+*Welcher* means "which". It asks for a choice between things that are known. It stands at the start of the question, together with its noun and any {term}`preposition` before it. The answer often uses *dieser* with the same ending. For example,
+
+:::{ol-examples}
+:presenters: emilia
+{article}`Welchen` Käse möchten Sie?
+: Which cheese would you like?
+
+{article}`Diesen` Käse, bitte.
+: This cheese, please.
+:::
 
 :::{audio-examples}
 :track: a1/grammar/interrogativartikel
@@ -151,6 +160,9 @@ Welche Größe haben Sie?
 
 Welchen Käse möchten Sie?
 : Which cheese would you like?
+
+Diesen Käse, bitte.
+: This cheese, please.
 
 Welcher Zug fährt nach Köln?
 : Which train goes to Cologne?
