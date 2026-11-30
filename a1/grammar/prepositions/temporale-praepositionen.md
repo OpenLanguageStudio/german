@@ -5,7 +5,7 @@ tags: [preposition, time and dates]
 myst:
   html_meta:
     description: "German temporal prepositions at A1: um, am and im for clock times, days and months, von … bis and seit for spans, vor and nach for order."
-    keywords: "german temporal prepositions, um, am, im, von bis, seit, vor, nach, time"
+    keywords: "um, am, im, von bis, seit, vor, nach, time"
     "property=og:title": "Temporale Präpositionen: Temporal prepositions"
     "property=og:description": "German temporal prepositions at A1: um, am and im for clock times, days and months, von … bis and seit for spans, vor and nach for order."
     "property=og:type": "article"
