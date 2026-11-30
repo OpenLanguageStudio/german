@@ -5,7 +5,7 @@ tags: [preposition, dative case, accusative case]
 myst:
   html_meta:
     description: "German prepositions with a fixed case at A1: aus, bei, mit, nach, seit, von and zu take the dative, für and ohne the accusative. With zum, zur, beim, vom."
-    keywords: "german prepositions, dative prepositions, accusative prepositions, aus bei mit nach seit von zu, für, ohne, zum, zur, beim, vom"
+    keywords: "german prepositions, für, ohne, zum, zur, beim, vom"
     "property=og:title": "Präpositionen & ihre Fälle: Prepositions & their cases"
     "property=og:description": "German prepositions with a fixed case at A1: aus, bei, mit, nach, seit, von and zu take the dative, für and ohne the accusative. With zum, zur, beim, vom."
     "property=og:type": "article"
