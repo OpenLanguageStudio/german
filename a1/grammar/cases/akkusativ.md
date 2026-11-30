@@ -124,7 +124,7 @@ Was kaufst du?
 :::{subtitle} there is & there are
 :::
 
-*Es gibt* means "there is" and "there are". The form never changes, for one thing or for many, and what exists is always in the accusative: *Es gibt einen Park*. The negative uses *kein*: *Es gibt keinen Aufzug*. A question starts with *gibt es*,
+*Es gibt* means "there is" and "there are". It needs its own rule because it works differently from English. In "there is a park", the park is the subject. In *es gibt*, the subject is *es* "it", and the thing that exists is the object of *gibt* "gives". So that thing is always in the accusative: *Es gibt einen Park*, never *ein Park*. And because the subject is always *es*, the verb is always *gibt*, for one thing or for many: *Es gibt zwei Parks*. The negative uses *kein*: *Es gibt keinen Aufzug*. A question starts with *gibt es*,
 
 :::{ol-examples}
 :presenters: roman

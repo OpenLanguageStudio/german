@@ -20,30 +20,20 @@ myst:
 *Dieser* points to one thing among others: this jacket, not that one. *Welcher* asks someone to choose between things. The two often meet in a shop, where a question with *welcher* gets an answer with *dieser*. For example,
 
 :::{ol-examples}
-:presenters: deniz
-Ich nehme {article}`diesen` Kuchen.
-: I'll take this cake.
+:mode: dialogue
+:presenters: emilia, deniz
+emilia: {article}`Welchen` Käse möchten Sie?
+: Which cheese would you like?
+deniz: {article}`Diesen` Käse, bitte.
+: This cheese, please.
 :::
 
-Both words take their endings from the {term}`definite article`: *der* gives *dieser* and *welcher*, *das* gives *dieses* and *welches*.
+Both words take their endings from the {term}`definite article`. The last letter of *der*, *die*, *das*, *den* or *dem* is the ending: *der* gives *dieser* and *welcher*, *das* gives *dieses* and *welches*.
 
 :::{admonition} Prerequisites
 :class: note
 - [Definite & indefinite articles](#a1-grammar-articles-artikel)
 :::
-
-## Endings
-
-:::{subtitle} Endungen
-:::
-
-*Dieser* and *welcher* share one set of endings. Each ending matches the last letter of *der*, *die*, *das*, *den* or *dem*. As with *der*, only the {term}`masculine` form changes in the {term}`accusative <accusative case>`.
-
-| | Masculine | Feminine | Neuter | Plural |
-|---|---|---|---|---|
-| Nominativ | dieser, welcher | diese, welche | dieses, welches | diese, welche |
-| Akkusativ | diesen, welchen | diese, welche | dieses, welches | diese, welche |
-| Dativ | diesem, welchem | dieser, welcher | diesem, welchem | diesen, welchen |
 
 ## *dieser*
 
@@ -51,6 +41,14 @@ Both words take their endings from the {term}`definite article`: *der* gives *di
 :::
 
 *Dieser* means "this", and *diese* in the {term}`plural` means "these". It singles out one thing, often while pointing or choosing, for example when [shopping and paying](#a1-how-to-shop-and-pay) or [shopping for clothes](#a1-how-to-shop-for-clothes).
+
+The table sets each form of *dieser* beside the definite article it copies. As with *der*, only the {term}`masculine` form changes in the {term}`accusative <accusative case>`: *diesen*.
+
+| | Masculine | Feminine | Neuter | Plural |
+|---|---|---|---|---|
+| Nominativ | de**r** → dies**er** | di**e** → dies**e** | da**s** → dies**es** | di**e** → dies**e** |
+| Akkusativ | de**n** → dies**en** | di**e** → dies**e** | da**s** → dies**es** | di**e** → dies**e** |
+| Dativ | de**m** → dies**em** | de**r** → dies**er** | de**m** → dies**em** | de**n** → dies**en** |
 
 :::{audio-examples}
 :track: a1/grammar/demonstrativartikel
@@ -83,6 +81,9 @@ Ich nehme dieses Brötchen.
 Ich nehme diese Äpfel.
 : I'll take these apples.
 
+Diesen Käse, bitte.
+: This cheese, please.
+
 Was kostet dieser Stuhl?
 : What does this chair cost?
 
@@ -110,16 +111,15 @@ Ich wohne in diesem Haus.
 :::{subtitle} which
 :::
 
-*Welcher* means "which". It asks for a choice between things that are known. It stands at the start of the question, together with its noun and any {term}`preposition` before it. The answer often uses *dieser* with the same ending. For example,
+*Welcher* means "which". It asks for a choice between things that are known. It stands at the start of the question, together with its noun and any {term}`preposition` before it. The answer often uses *dieser* with the same ending, as in the shop above.
 
-:::{ol-examples}
-:presenters: emilia
-{article}`Welchen` Käse möchten Sie?
-: Which cheese would you like?
+*Welcher* copies the same endings:
 
-{article}`Diesen` Käse, bitte.
-: This cheese, please.
-:::
+| | Masculine | Feminine | Neuter | Plural |
+|---|---|---|---|---|
+| Nominativ | de**r** → welch**er** | di**e** → welch**e** | da**s** → welch**es** | di**e** → welch**e** |
+| Akkusativ | de**n** → welch**en** | di**e** → welch**e** | da**s** → welch**es** | di**e** → welch**e** |
+| Dativ | de**m** → welch**em** | de**r** → welch**er** | de**m** → welch**em** | de**n** → welch**en** |
 
 :::{audio-examples}
 :track: a1/grammar/interrogativartikel
@@ -160,9 +160,6 @@ Welche Größe haben Sie?
 
 Welchen Käse möchten Sie?
 : Which cheese would you like?
-
-Diesen Käse, bitte.
-: This cheese, please.
 
 Welcher Zug fährt nach Köln?
 : Which train goes to Cologne?
