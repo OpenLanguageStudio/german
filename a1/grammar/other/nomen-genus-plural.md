@@ -5,7 +5,7 @@ tags: [gender, plural]
 myst:
   html_meta:
     description: "German nouns at A1: the three genders, the plural patterns, the gender of compound nouns and the feminine ending -in for people."
-    keywords: "german noun, gender, plural, der die das, compound nouns, Lehrerin, feminine -in"
+    keywords: "german noun, gender, plural, compound nouns, Lehrerin"
     "property=og:title": "Genus & Plural: Nouns: gender & plural"
     "property=og:description": "German nouns at A1: the three genders, the plural patterns, the gender of compound nouns and the feminine ending -in for people."
     "property=og:type": "article"
