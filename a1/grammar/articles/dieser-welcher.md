@@ -50,7 +50,7 @@ Both words take their endings from the {term}`definite article`: *der* gives *di
 :::{subtitle} this
 :::
 
-*Dieser* means "this", and *diese* in the {term}`plural` means "these". It singles out one thing, often while pointing or choosing, as when you [shop and pay](#a1-how-to-shop-and-pay) or [shop for clothes](#a1-how-to-shop-for-clothes).
+*Dieser* means "this", and *diese* in the {term}`plural` means "these". It singles out one thing, often while pointing or choosing, for example when [shopping and paying](#a1-how-to-shop-and-pay) or [shopping for clothes](#a1-how-to-shop-for-clothes).
 
 :::{audio-examples}
 :track: a1/grammar/demonstrativartikel
