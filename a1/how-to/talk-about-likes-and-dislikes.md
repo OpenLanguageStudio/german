@@ -54,7 +54,7 @@ Tee mag ich nicht so.
 : I'm not so keen on tea.
 :::
 
-For something seen or heard, such as a picture or a song, people also say *Das gefällt mir* (I like that). [Verbs with the dative](#a1-grammar-verbs-verben-mit-dativ) explains the *mir*.
+For something seen or heard, such as a picture or a song, people also say *Das gefällt mir* (I like that). *Gefallen* takes the dative, like the other [top dative verbs](#a1-vocabulary-dative-verbs-1).
 
 ## Hobbies and free time
 
