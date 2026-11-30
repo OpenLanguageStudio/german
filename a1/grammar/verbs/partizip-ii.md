@@ -283,7 +283,5 @@ Ich habe ihm alles erzählt.
 ## Related articles
 
 :::{related-articles}
-a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben
-a1-grammar-verbs-trennbare-verben
 a1-how-to-talk-about-the-past
 :::

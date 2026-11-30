@@ -273,7 +273,6 @@ Das Kind sieht den Hund.
 ## Related articles
 
 :::{related-articles}
-a1-grammar-tenses-partizip-ii
 a1-how-to-introduce-yourself
 a1-how-to-describe-a-daily-routine
 :::

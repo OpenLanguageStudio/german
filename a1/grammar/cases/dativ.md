@@ -139,6 +139,5 @@ Sie spielt mit den Kindern.
 ## Related articles
 
 :::{related-articles}
-a1-grammar-pronouns-personalpronomen
 a1-how-to-ask-for-and-give-directions
 :::

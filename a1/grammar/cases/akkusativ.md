@@ -216,7 +216,6 @@ Im Sommer gibt es hier viele Touristen.
 ## Related articles
 
 :::{related-articles}
-a1-grammar-pronouns-personalpronomen
 a1-how-to-say-where-things-are
 a1-how-to-book-a-room
 :::
