@@ -210,7 +210,7 @@ Ja, ich hatte viel Unterricht.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich habe gespielt Fußball.* → Ich habe Fußball **gespielt**. (the *ge-* form goes last; learn more in [The sentence bracket](#a1-grammar-sentence-structure-satzklammer))
+- *\*Ich habe gespielt Fußball.* → Ich habe Fußball **gespielt**. (the *ge-* form goes last; learn more in [Word order](#a1-grammar-sentence-structure-wortstellung))
 - *\*Ich habe nach Hause gefahren.* → Ich **bin** nach Hause gefahren. (learn more in [The Perfekt tense](#a1-grammar-tenses-perfekt))
 - *\*Ich habe in Berlin gewesen.* → Ich **war** in Berlin. (*sein* forms its past with *war*; *Ich bin in Berlin gewesen* is also right)
 :::

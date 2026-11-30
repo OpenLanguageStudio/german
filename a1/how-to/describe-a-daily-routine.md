@@ -16,7 +16,7 @@ myst:
 
 A daily routine in German is told in short steps. Each step starts with a time or an order word, such as *um acht* (at eight) or *dann* (then).
 
-A sentence can start with the time or with *dann*. The {term}`verb` still comes second, and the person moves behind it: *Um acht fahre ich*, *Dann dusche ich*. [The verb in second position](#a1-grammar-sentence-structure-verb-position-2) explains the rule. Starting with the time is how a routine usually sounds, so most sentences on this page do it.
+A sentence can start with the time or with *dann*. The {term}`verb` still comes second, and the person moves behind it: *Um acht fahre ich*, *Dann dusche ich*. [Word order](#a1-grammar-sentence-structure-wortstellung) explains the rule. Starting with the time is how a routine usually sounds, so most sentences on this page do it.
 
 ## When to use it
 
@@ -152,7 +152,7 @@ Mittags esse ich dann bei meiner Mutter.
 :class: caution
 
 - *\*Ich aufstehe um sechs.* → Ich **stehe** um sechs **auf**. (learn more in [Separable verbs](#a1-grammar-verbs-trennbare-verben))
-- *\*Um acht ich fahre zur Arbeit.* → Um acht **fahre ich** zur Arbeit. (learn more in [The verb in second position](#a1-grammar-sentence-structure-verb-position-2))
+- *\*Um acht ich fahre zur Arbeit.* → Um acht **fahre ich** zur Arbeit. (learn more in [Word order](#a1-grammar-sentence-structure-wortstellung))
 - *\*Um sechs fahre ich zu Hause.* → Um sechs fahre ich **nach Hause**. (going home takes *nach*)
 :::
 
@@ -160,5 +160,5 @@ Mittags esse ich dann bei meiner Mutter.
 
 :::{related-articles}
 a1-grammar-verbs-trennbare-verben
-a1-grammar-sentence-structure-verb-position-2
+a1-grammar-sentence-structure-wortstellung
 :::

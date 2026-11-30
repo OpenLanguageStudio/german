@@ -159,5 +159,5 @@ Ich bleibe heute lieber zu Hause.
 
 :::{related-articles}
 a1-how-to-talk-about-likes-and-dislikes
-a1-grammar-sentence-structure-verb-position-2
+a1-grammar-sentence-structure-wortstellung
 :::

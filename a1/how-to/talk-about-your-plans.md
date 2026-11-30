@@ -48,7 +48,7 @@ A plan is either fixed or wanted. A fixed plan, with a day or a time attached, i
 
 English often puts a plan in the present: *I'm working tomorrow*. German does the same with its one present form: *Ich arbeite morgen*. The future in German has its own form with *werden*, but a plan with a day attached rarely needs it.
 
-When the time word comes first, the verb stays in second place: *Morgen arbeite ich*. [The verb in second position](#a1-grammar-sentence-structure-verb-position-2) explains the order.
+When the time word comes first, the verb stays in second place: *Morgen arbeite ich*. [Word order](#a1-grammar-sentence-structure-wortstellung) explains the order.
 
 :::{ol-examples}
 :presenters: emilia
@@ -203,7 +203,7 @@ Hast du schon Pläne?
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Morgen ich arbeite.* → Morgen **arbeite ich**. (learn more in [The verb in second position](#a1-grammar-sentence-structure-verb-position-2))
+- *\*Morgen ich arbeite.* → Morgen **arbeite ich**. (learn more in [Word order](#a1-grammar-sentence-structure-wortstellung))
 - *\*Ich will morgen arbeiten* for "I will work tomorrow" → Ich **arbeite** morgen. (*will* means "want")
 - *\*Ich will gehen ins Kino.* → Ich will ins Kino **gehen**. (learn more in [Modal verbs](#a1-grammar-verbs-modalverben))
 :::
@@ -212,5 +212,5 @@ Hast du schon Pläne?
 
 :::{related-articles}
 a1-grammar-verbs-modalverben
-a1-grammar-sentence-structure-verb-position-2
+a1-grammar-sentence-structure-wortstellung
 :::

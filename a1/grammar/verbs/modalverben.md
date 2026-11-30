@@ -376,7 +376,7 @@ Sollen wir am Sonntag angeln gehen?
 ## Related articles
 
 :::{related-articles}
-a1-grammar-sentence-structure-satzklammer
+a1-grammar-sentence-structure-wortstellung
 a1-how-to-order-food-and-drink
 a1-how-to-say-what-you-can-do
 :::

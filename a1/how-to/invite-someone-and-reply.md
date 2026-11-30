@@ -210,7 +210,7 @@ Bis Samstag!
 :class: caution
 
 - *\*Hast du Lust für einen Kaffee?* → Hast du Lust **auf** einen Kaffee? (*Lust* takes *auf*)
-- *\*Leider ich kann nicht.* → Leider **kann ich** nicht. (the verb comes straight after *leider*; learn more in [The verb in second position](#a1-grammar-sentence-structure-verb-position-2))
+- *\*Leider ich kann nicht.* → Leider **kann ich** nicht. (the verb comes straight after *leider*; learn more in [Word order](#a1-grammar-sentence-structure-wortstellung))
 :::
 
 ## Related articles

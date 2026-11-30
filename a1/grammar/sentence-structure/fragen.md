@@ -27,7 +27,7 @@ English often needs the helper "do" in a question. German has no such helper. Th
 
 :::{admonition} Prerequisites
 :class: note
-- [The verb in second position](#a1-grammar-sentence-structure-verb-position-2)
+- [Word order](#a1-grammar-sentence-structure-wortstellung)
 - [The three cases compared](#a1-grammar-cases-kasus-ueberblick)
 :::
 

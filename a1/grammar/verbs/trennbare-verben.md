@@ -155,7 +155,7 @@ Der Zug soll um zehn Uhr ankommen.
 ## Related articles
 
 :::{related-articles}
-a1-grammar-sentence-structure-satzklammer
+a1-grammar-sentence-structure-wortstellung
 a1-how-to-describe-a-daily-routine
 a1-how-to-make-a-phone-call
 :::
