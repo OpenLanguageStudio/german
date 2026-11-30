@@ -5,7 +5,7 @@ tags: [nominative case, accusative case, dative case]
 myst:
   html_meta:
     description: "The three German cases at A1: what a case is, the nominative as the base form, all article forms in one table, and the questions wer, wen and wem."
-    keywords: "german cases, kasus, nominative, accusative, dative, der den dem, wer wen wem"
+    keywords: "kasus, nominative, accusative, dative, wer wen wem"
     "property=og:title": "Die drei Fälle: The three cases"
     "property=og:description": "The three German cases at A1: what a case is, the nominative as the base form, all article forms in one table, and the questions wer, wen and wem."
     "property=og:type": "article"
@@ -60,7 +60,7 @@ The article changes with the case. The table shows the {term}`definite article`,
 | Accusative | den, einen, keinen | die, eine, keine | das, ein, kein | die, –, keine |
 | Dative | dem, einem, keinem | der, einer, keiner | dem, einem, keinem | den, –, keinen |
 
-In the [accusative](#a1-grammar-cases-akkusativ), only the {term}`masculine` changes. In the [dative](#a1-grammar-cases-dativ), every form changes, and a plural noun also adds *-n*: *mit den Kindern*.
+In the [accusative](#a1-grammar-cases-akkusativ), only the {term}`masculine` changes. In the [dative](#a1-grammar-cases-dativ), every form changes, and a plural noun usually also adds *-n*: *mit den Kindern*.
 
 ## *wer, wen & wem*
 
@@ -148,7 +148,7 @@ Am Samstag fahre ich zum See.
 
 - A case is the form a {term}`noun` and its article take to show their role in the sentence.
 - The nominative is the base form and marks the subject: *der Mann*.
-- The accusative changes only the masculine: *den Mann*. The dative changes every form: *dem Mann*.
+- The [accusative](#a1-grammar-cases-akkusativ) changes only the masculine: *den Mann*. The [dative](#a1-grammar-cases-dativ) changes every form: *dem Mann*.
 - *Wer* asks about the nominative, *wen* about the accusative and *wem* about the dative.
 :::
 
