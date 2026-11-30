@@ -210,11 +210,11 @@ German says a date with an ordinal number, a number that puts things in order: *
 | zwanzig | zwanzigste |
 | einunddreißig | einunddreißigste |
 
-*Heute ist der dritte Mai* names the date, and *Der Wievielte ist heute?* asks for it. To say when something happens, *am* comes before the ordinal, and the ordinal ends in *-en*: *am dritten Mai*. In writing, a full stop follows the number: *der 3. Mai*, *am 3. Mai*. The same pattern gives a date of birth with [personal details](#a1-how-to-give-your-personal-details).
+*Heute ist der dritte Mai* names the date, and *Der Wievielte ist heute?* asks for it. To say when something happens, *am* comes before the ordinal, and the ordinal ends in *-en*: *am dritten Mai*. In writing, a full stop follows the number: *der 3. Mai*, *am 3. Mai*. The same pattern gives a date of birth when you [give your personal details](#a1-how-to-give-your-personal-details). For example,
 
 :::{ol-examples}
 :presenters: maria
-Mein Kurs beginnt am fünften März.
+Mein Kurs beginnt am {adj}`fünften` März.
 : My course starts on the fifth of March.
 :::
 
