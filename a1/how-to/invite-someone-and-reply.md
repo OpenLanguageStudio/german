@@ -1,6 +1,5 @@
 ---
 target-title: Jemanden einladen und antworten
-related: [/a1/writing/email-informal-2, /a1/writing/sms-informal-1, make-an-appointment]
 tags: [plans and invitations, celebrations]
 skills: [a1-time-and-plans]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-invite-someone-and-reply)=
 # Invite someone and reply
 
 An invitation in German is usually a question, *Hast du Lust?* or *Kommst du mit?* The reply is a quick *Gerne!*, or *leider* with a reason and often another day.
@@ -49,7 +49,7 @@ A yes can be one word. Saying no politely in German takes three parts: *leider* 
 
 ## Saying yes
 
-*Hast du Lust?* asks whether someone feels like doing something. It stands alone or takes *auf* and the thing: *Hast du Lust auf einen Kaffee?* *Kommst du mit?* uses *mitkommen* (to come along), one of the [separable verbs](/a1/grammar/verbs/trennbare-verben.md), so *mit* goes to the end.
+*Hast du Lust?* asks whether someone feels like doing something. It stands alone or takes *auf* and the thing: *Hast du Lust auf einen Kaffee?* *Kommst du mit?* uses *mitkommen* (to come along), one of the [separable verbs](#a1-grammar-verbs-trennbare-verben), so *mit* goes to the end.
 
 A yes is *Gern!* or *Gerne!*, and a question about the time or what to bring often follows.
 
@@ -125,7 +125,7 @@ Gute Idee! Ich frage Tobias.
 
 ## Saying no kindly
 
-A no starts with *Leider kann ich nicht*. A reason follows, often with *muss*: *Ich muss früh aufstehen*. *Kann* and *muss* are [modal verbs](/a1/grammar/verbs/koennen-muessen-wollen.md), so a second verb goes to the end.
+A no starts with *Leider kann ich nicht*. A reason follows, often with *muss*: *Ich muss früh aufstehen*. *Kann* and *muss* are [modal verbs](#a1-grammar-verbs-koennen-muessen-wollen), so a second verb goes to the end.
 
 The inviter answers *Schade!* (what a shame). Either side can then offer another day: *Vielleicht ein anderes Mal?*
 
@@ -210,5 +210,13 @@ Bis Samstag!
 :class: caution
 
 - *\*Hast du Lust für einen Kaffee?* → Hast du Lust **auf** einen Kaffee? (*Lust* takes *auf*)
-- *\*Leider ich kann nicht.* → Leider **kann ich** nicht. (the verb comes straight after *leider*; learn more in [The verb in second position](/a1/grammar/sentence-structure/verb-position-2.md))
+- *\*Leider ich kann nicht.* → Leider **kann ich** nicht. (the verb comes straight after *leider*; learn more in [The verb in second position](#a1-grammar-sentence-structure-verb-position-2))
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-writing-email-informal-2
+a1-writing-sms-informal-1
+a1-how-to-make-an-appointment
 :::

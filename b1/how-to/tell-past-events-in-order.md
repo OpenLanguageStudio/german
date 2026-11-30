@@ -4,6 +4,7 @@ myst:
     description: "B1 how-to: ordering events in the past with vorher/danach, bevor/nachdem, and prepositions."
     keywords: "german, b1, how to, order, past, vorher, danach, bevor, nachdem"
 ---
+(b1-how-to-tell-past-events-in-order)=
 # Tell past events in order
 
 Telling a past story clearly means marking what happened first and what came next, which German does with tense and with temporal connectors.
@@ -54,6 +55,8 @@ Use Plusquamperfekt to mark the earlier of two past actions when needed.
 
 ## Related articles
 
-- [](/b1/grammar/plusquamperfekt.md)
-- [](/b1/grammar/zeitangaben-praepositionen.md)
-- [](/b1/grammar/temporal-nebensaetze.md)
+:::{related-articles}
+b1-grammar-plusquamperfekt
+b1-grammar-zeitangaben-praepositionen
+b1-grammar-temporal-nebensaetze
+:::

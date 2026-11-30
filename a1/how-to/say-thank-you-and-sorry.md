@@ -1,6 +1,5 @@
 ---
 target-title: Sich bedanken und entschuldigen
-related: [make-and-answer-requests]
 tags: [politeness]
 skills: [a1-meet-people, a1-get-things-done]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-say-thank-you-and-sorry)=
 # Say thank you and sorry
 
 Thank you in German is *Danke*, and sorry in German is *Entschuldigung* or *Tut mir leid*. Each one has a short reply that comes back almost automatically.
@@ -126,7 +126,7 @@ Sehr gern!
 
 ## Apologising and replying
 
-*Entschuldigung* and *Sorry* cover small things, such as a late arrival or a step on someone's foot. *Tut mir leid* also answers bad news, much like English "I'm sorry to hear that". To stop a stranger and ask something, *Entschuldigung* comes first, as [Make and answer requests](make-and-answer-requests.md) shows.
+*Entschuldigung* and *Sorry* cover small things, such as a late arrival or a step on someone's foot. *Tut mir leid* also answers bad news, much like English "I'm sorry to hear that". To stop a stranger and ask something, *Entschuldigung* comes first, as [Make and answer requests](#a1-how-to-make-and-answer-requests) shows.
 
 :::{audio-examples}
 :track: a1/how-to/say-thank-you-and-sorry-apologise
@@ -193,4 +193,10 @@ Ja, danke!
 
 - *\*Willkommen!* as the reply to *Danke* → **Bitte!** or **Gern geschehen!** (*Willkommen* only welcomes someone to a place)
 - *Danke.* to accept a coffee → **Ja, gern.** or **Ja, bitte.** (*Danke* alone usually turns the offer down)
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-how-to-make-and-answer-requests
 :::

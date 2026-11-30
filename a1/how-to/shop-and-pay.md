@@ -1,6 +1,5 @@
 ---
 target-title: Einkaufen und bezahlen
-related: [/a1/vocabulary/in-the-supermarket-1, /a1/grammar/cases/akkusativ, ask-about-opening-times]
 tags: [shopping, numbers]
 skills: [a1-shops-and-services, a1-everyday-words]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-shop-and-pay)=
 # Shop and pay
 
 Shopping in German comes down to a short exchange: what something costs, how much is wanted, and how to pay. It sounds much the same at a market stall, a bakery or a supermarket till.
@@ -49,7 +49,7 @@ Two people share the work, and who leads changes along the way. At the counter t
 
 ## At the market stall
 
-The price question changes with the number of things: *Was kostet der Käse?* for one, *Was kosten die Äpfel?* for several. Quantities come straight before the thing, with no word for "of": *ein Kilo Äpfel*, *zweihundert Gramm Käse*. The cheese chosen takes the [accusative](/a1/grammar/cases/akkusativ.md), the form for the thing someone takes, as in *Ich nehme diesen Käse*.
+The price question changes with the number of things: *Was kostet der Käse?* for one, *Was kosten die Äpfel?* for several. Quantities come straight before the thing, with no word for "of": *ein Kilo Äpfel*, *zweihundert Gramm Käse*. The cheese chosen takes the [accusative](#a1-grammar-cases-akkusativ), the form for the thing someone takes, as in *Ich nehme diesen Käse*.
 
 :::{ol-examples}
 :presenters: maria
@@ -126,7 +126,7 @@ Nein, leider nur bar.
 
 ## At the till
 
-At the till the staff speak first. Their questions come in much the same order everywhere: anything else, the total, cash or card, a bag. *Das macht …* gives the total, and a price is read as *sechs Euro zehn*, much as English reads "six ten". [Count and give numbers](/a1/how-to/count-and-give-numbers.md) has the words for prices.
+At the till the staff speak first. Their questions come in much the same order everywhere: anything else, the total, cash or card, a bag. *Das macht …* gives the total, and a price is read as *sechs Euro zehn*, much as English reads "six ten". [Count and give numbers](#a1-how-to-count-and-give-numbers) has the words for prices.
 
 :::{culture-note}
 Many shops in Germany now take cards, but some bakeries and market stalls still take cash only, or cards only above a few euros. Bags usually cost extra, so many people bring their own.
@@ -213,6 +213,14 @@ Danke, Ihnen auch!
 
 - *\*Was kostet die Äpfel?* → Was **kosten** die Äpfel? (several things take *kosten*)
 - *\*ein Kilo von Äpfeln* → ein Kilo **Äpfel** (no word for "of" in quantities)
-- *\*Ich nehme der Käse.* → Ich nehme **den** Käse. (the thing taken is in the accusative; learn more in [The accusative case](/a1/grammar/cases/akkusativ.md))
-- *\*Kann ich haben vier Brötchen?* → Kann ich vier Brötchen **haben**? (the second verb goes to the end; learn more in [Modal verbs können, müssen, wollen](/a1/grammar/verbs/koennen-muessen-wollen.md))
+- *\*Ich nehme der Käse.* → Ich nehme **den** Käse. (the thing taken is in the accusative; learn more in [The accusative case](#a1-grammar-cases-akkusativ))
+- *\*Kann ich haben vier Brötchen?* → Kann ich vier Brötchen **haben**? (the second verb goes to the end; learn more in [Modal verbs können, müssen, wollen](#a1-grammar-verbs-koennen-muessen-wollen))
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-vocabulary-in-the-supermarket-1
+a1-grammar-cases-akkusativ
+a1-how-to-ask-about-opening-times
 :::

@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b2-grammar-infinitivkonnektoren)=
 # Infinitivkonnektoren
 
 At B2, you often need to connect actions efficiently without adding a full subordinate clause every time. *Infinitivkonnektoren* help you do that: you can state a goal, describe something that did not happen alongside another action, or present an alternative path. Once you control these patterns, your German sounds tighter and more idiomatic in both speech and writing.
@@ -192,9 +193,11 @@ Click the link below to practice everything from this page with an interactive t
 
 ## Related articles
 
-- [](/b2/grammar/wortstellung-im-satz.md)
-- [](/b2/grammar/zweiteilige-konnektoren.md)
-- [](/b2/grammar/negation.md)
-- [](/b1/grammar/infinitiv-mit-zu.md) {level}`B1`
-- [](/b1/how-to/talk-about-goals-and-purpose.md) {level}`B1`
-- [](/b2/grammar/das-wort-es.md)
+:::{related-articles}
+b2-grammar-wortstellung-im-satz
+b2-grammar-zweiteilige-konnektoren
+b2-grammar-negation
+b1-grammar-infinitiv-mit-zu
+b1-how-to-talk-about-goals-and-purpose
+b2-grammar-das-wort-es
+:::

@@ -1,6 +1,5 @@
 ---
 target-title: Über die Familie sprechen
-related: [/a1/grammar/articles/possessivartikel, /a1/grammar/cases/akkusativ, introduce-someone-else]
 tags: [family, personal details]
 skills: [a1-talk-about-life]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-talk-about-family)=
 # Talk about family
 
 Talking about family in German needs a few words for people and two verbs, *haben* and *sein*. The usual questions are who is in the family, what they are called, how old they are and where they live.
@@ -27,7 +27,7 @@ Talking about family in German needs a few words for people and two verbs, *habe
 
 ### Family words
 
-Most family words work as in English. The ones below need a note. [Family](/a1/vocabulary/family-1.md) has the full set, with grandparents, aunts and cousins.
+Most family words work as in English. The ones below need a note. [Family](#a1-vocabulary-family-1) has the full set, with grandparents, aunts and cousins.
 
 | Phrase | Notes |
 |---|---|
@@ -39,7 +39,7 @@ Most family words work as in English. The ones below need a note. [Family](/a1/v
 
 ### Saying who is in the family
 
-*Ich habe einen Bruder* (I have a brother) uses *haben*, and *ein* becomes *einen* before a *der* word such as *Bruder*. [The accusative](/a1/grammar/cases/akkusativ.md) explains why. *Kein* says there is nobody: *Ich habe keine Kinder*.
+*Ich habe einen Bruder* (I have a brother) uses *haben*, and *ein* becomes *einen* before a *der* word such as *Bruder*. [The accusative](#a1-grammar-cases-akkusativ) explains why. *Kein* says there is nobody: *Ich habe keine Kinder*.
 
 | Phrase | Notes |
 |---|---|
@@ -52,7 +52,7 @@ Most family words work as in English. The ones below need a note. [Family](/a1/v
 
 ### Talking about each person
 
-*Mein* or *meine* (my) picks out a person, and the sentence goes on as usual: *Mein Bruder heißt Lukas*, *Meine Mutter wohnt in Schöneberg*. *Mein* goes with *der* and *das* words, *meine* with *die* words and plurals, as [Possessive articles](/a1/grammar/articles/possessivartikel.md) shows.
+*Mein* or *meine* (my) picks out a person, and the sentence goes on as usual: *Mein Bruder heißt Lukas*, *Meine Mutter wohnt in Schöneberg*. *Mein* goes with *der* and *das* words, *meine* with *die* words and plurals, as [Possessive articles](#a1-grammar-articles-possessivartikel) shows.
 
 :::{ol-examples}
 :presenters: lina
@@ -144,7 +144,15 @@ Das ist schön!
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich habe ein Bruder.* → Ich habe **einen** Bruder. (learn more in [The accusative](/a1/grammar/cases/akkusativ.md))
-- *\*Ich habe nicht Kinder.* → Ich habe **keine** Kinder. (learn more in [The negative article](/a1/grammar/articles/negativartikel.md))
-- *\*Meine Bruder heißt Lukas.* → **Mein** Bruder heißt Lukas. (learn more in [Possessive articles](/a1/grammar/articles/possessivartikel.md))
+- *\*Ich habe ein Bruder.* → Ich habe **einen** Bruder. (learn more in [The accusative](#a1-grammar-cases-akkusativ))
+- *\*Ich habe nicht Kinder.* → Ich habe **keine** Kinder. (learn more in [The negative article](#a1-grammar-articles-negativartikel))
+- *\*Meine Bruder heißt Lukas.* → **Mein** Bruder heißt Lukas. (learn more in [Possessive articles](#a1-grammar-articles-possessivartikel))
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-grammar-articles-possessivartikel
+a1-grammar-cases-akkusativ
+a1-how-to-introduce-someone-else
 :::

@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-negation)=
 # Stellung von "nicht" im Satz
 
 Knowing where to put *nicht* is one of the key B1 word-order skills. In German, *nicht* does not have one fixed slot. Its position changes with meaning: sometimes you negate the whole statement, and sometimes you negate one specific detail.
@@ -179,5 +180,7 @@ Quick test: if you can say "no, on the contrary, the truth is...", use *sondern*
 
 ## Related articles
 
-- [](/b1/grammar/brauchen-zu-infinitiv.md)
-- [](/b1/grammar/zweiteilige-konnektoren.md)
+:::{related-articles}
+b1-grammar-brauchen-zu-infinitiv
+b1-grammar-zweiteilige-konnektoren
+:::

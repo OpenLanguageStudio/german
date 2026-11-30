@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-writing-email-formal-1)=
 # Emailing your boss
 
 A formal email to a boss in German runs on *Sie*: a formal greeting, one clear request stated early, a reason, and a fixed sign-off.
@@ -96,5 +97,7 @@ The formal frame, ready to reuse with any request:
 
 ## Related articles
 
-- [](/a1/how-to/make-and-answer-requests.md)
-- [](/a1/grammar/pronouns/anredeformen.md)
+:::{related-articles}
+a1-how-to-make-and-answer-requests
+a1-grammar-pronouns-anredeformen
+:::

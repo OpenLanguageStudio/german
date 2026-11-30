@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-question-words-fragepronomen)=
 # Question pronouns
 
 Question pronouns ask about people and things: *wer* for who, *wen* for whom, *wem* for to whom, and *was* for what. German chooses between them by case.
@@ -17,7 +18,7 @@ The {term}`question word` takes the case of the person in the answer, so questio
 :::{admonition} Prerequisites
 :class: note
 Before reading this article, make sure you are comfortable with:
-- [](/a1/grammar/cases/kasus-ueberblick.md)
+- [](#a1-grammar-cases-kasus-ueberblick)
 :::
 
 ## People: *wer*, *wen*, *wem*
@@ -151,5 +152,7 @@ Was suchst du?
 
 ## Related articles
 
-- [](/a1/grammar/sentence-structure/fragen.md)
-- [](/a1/grammar/cases/kasus-ueberblick.md)
+:::{related-articles}
+a1-grammar-sentence-structure-fragen
+a1-grammar-cases-kasus-ueberblick
+:::

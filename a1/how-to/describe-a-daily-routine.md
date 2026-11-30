@@ -1,6 +1,5 @@
 ---
 target-title: Den Tagesablauf beschreiben
-related: [/a1/grammar/verbs/trennbare-verben, /a1/grammar/sentence-structure/verb-position-2]
 tags: [daily routine, separable verb, time and dates]
 skills: [a1-talk-about-life]
 myst:
@@ -12,11 +11,12 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-describe-a-daily-routine)=
 # Describe a daily routine
 
 A daily routine in German is told in short steps. Each step starts with a time or an order word, such as *um acht* (at eight) or *dann* (then).
 
-A sentence can start with the time or with *dann*. The {term}`verb` still comes second, and the person moves behind it: *Um acht fahre ich*, *Dann dusche ich*. [The verb in second position](/a1/grammar/sentence-structure/verb-position-2.md) explains the rule. Starting with the time is how a routine usually sounds, so most sentences on this page do it.
+A sentence can start with the time or with *dann*. The {term}`verb` still comes second, and the person moves behind it: *Um acht fahre ich*, *Dann dusche ich*. [The verb in second position](#a1-grammar-sentence-structure-verb-position-2) explains the rule. Starting with the time is how a routine usually sounds, so most sentences on this page do it.
 
 ## When to use it
 
@@ -29,7 +29,7 @@ A sentence can start with the time or with *dann*. The {term}`verb` still comes 
 
 ### Times of the day
 
-[Tell the time and day](tell-the-time-and-day.md) has the clock times. These are the words that place a routine in the day.
+[Tell the time and day](#a1-how-to-tell-the-time-and-day) has the clock times. These are the words that place a routine in the day.
 
 | Phrase | Notes |
 |---|---|
@@ -60,7 +60,7 @@ Um acht fahre ich mit dem Fahrrad zur Arbeit.
 
 ### Verbs that split
 
-Several routine verbs come apart: *aufstehen* (get up), *einkaufen* (do the shopping), *anrufen* (phone) and *fernsehen* (watch TV). The verb comes second and its first part goes to the end: *Ich stehe um sechs Uhr auf*. [Separable verbs](/a1/grammar/verbs/trennbare-verben.md) lists more.
+Several routine verbs come apart: *aufstehen* (get up), *einkaufen* (do the shopping), *anrufen* (phone) and *fernsehen* (watch TV). The verb comes second and its first part goes to the end: *Ich stehe um sechs Uhr auf*. [Separable verbs](#a1-grammar-verbs-trennbare-verben) lists more.
 
 :::{ol-examples}
 :presenters: emilia
@@ -151,7 +151,14 @@ Mittags esse ich dann bei meiner Mutter.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich aufstehe um sechs.* → Ich **stehe** um sechs **auf**. (learn more in [Separable verbs](/a1/grammar/verbs/trennbare-verben.md))
-- *\*Um acht ich fahre zur Arbeit.* → Um acht **fahre ich** zur Arbeit. (learn more in [The verb in second position](/a1/grammar/sentence-structure/verb-position-2.md))
+- *\*Ich aufstehe um sechs.* → Ich **stehe** um sechs **auf**. (learn more in [Separable verbs](#a1-grammar-verbs-trennbare-verben))
+- *\*Um acht ich fahre zur Arbeit.* → Um acht **fahre ich** zur Arbeit. (learn more in [The verb in second position](#a1-grammar-sentence-structure-verb-position-2))
 - *\*Um sechs fahre ich zu Hause.* → Um sechs fahre ich **nach Hause**. (going home takes *nach*)
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-grammar-verbs-trennbare-verben
+a1-grammar-sentence-structure-verb-position-2
 :::

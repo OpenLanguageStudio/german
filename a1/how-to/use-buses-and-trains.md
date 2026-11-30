@@ -1,6 +1,5 @@
 ---
 target-title: Bus und Bahn fahren
-related: [/a1/grammar/prepositions/mit-dativ, understand-signs-and-announcements]
 tags: [travel, directions]
 skills: [a1-get-around]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-use-buses-and-trains)=
 # Use buses and trains
 
 Taking the train in German, or the bus or the U-Bahn (underground), needs only a few short questions. *Wann fährt der nächste Zug?* asks for the time, and *Muss ich umsteigen?* asks about a change.
@@ -38,11 +38,11 @@ Every vehicle takes *fahren* (to go, to travel), never *gehen*, which is for goi
 | {stack}`Wo muss ich aussteigen? \| Where do I have to get off?` | *einsteigen* is to get on |
 | {stack}`Hat der Zug Verspätung? \| Is the train late?` | *Verspätung* is a delay |
 
-*Umsteigen* and *aussteigen* are [separable verbs](/a1/grammar/verbs/trennbare-verben.md): the first part goes to the end of the sentence.
+*Umsteigen* and *aussteigen* are [separable verbs](#a1-grammar-verbs-trennbare-verben): the first part goes to the end of the sentence.
 
 ### Saying how one travels
 
-After *mit* (by, with), *der Bus* becomes *mit dem Bus* and *die U-Bahn* becomes *mit der U-Bahn*. [The preposition mit](/a1/grammar/prepositions/mit-dativ.md) explains the change.
+After *mit* (by, with), *der Bus* becomes *mit dem Bus* and *die U-Bahn* becomes *mit der U-Bahn*. [The preposition mit](#a1-grammar-prepositions-mit-dativ) explains the change.
 
 :::{ol-examples}
 :presenters: emilia
@@ -58,10 +58,10 @@ Am liebsten fahre ich mit dem Nachtzug.
 
 ## Asking at the stop and the station
 
-A journey across the country often starts with a bus to the main station. The questions are about times, platforms and changes. Times come as numbers, as in [Tell the time and day](tell-the-time-and-day.md).
+A journey across the country often starts with a bus to the main station. The questions are about times, platforms and changes. Times come as numbers, as in [Tell the time and day](#a1-how-to-tell-the-time-and-day).
 
 :::{culture-note}
-Long-distance trains in Germany are often a few minutes late, so *Verspätung* is a word often heard on platforms. Station announcements give the new time and sometimes a new platform. [Understand signs and announcements](understand-signs-and-announcements.md) has the typical wording.
+Long-distance trains in Germany are often a few minutes late, so *Verspätung* is a word often heard on platforms. Station announcements give the new time and sometimes a new platform. [Understand signs and announcements](#a1-how-to-understand-signs-and-announcements) has the typical wording.
 :::
 
 :::{audio-examples}
@@ -187,6 +187,13 @@ Nach Wien fahre ich mit dem Zug.
 :class: caution
 
 - *\*Ich gehe mit dem Bus.* → Ich **fahre** mit dem Bus. (*gehen* means on foot)
-- *\*Ich fahre mit Bus.* → Ich fahre mit **dem** Bus. (the vehicle keeps its article; learn more in [The preposition mit](/a1/grammar/prepositions/mit-dativ.md))
-- *\*Ich umsteige in Frankfurt.* → Ich **steige** in Frankfurt **um**. (learn more in [Separable verbs](/a1/grammar/verbs/trennbare-verben.md))
+- *\*Ich fahre mit Bus.* → Ich fahre mit **dem** Bus. (the vehicle keeps its article; learn more in [The preposition mit](#a1-grammar-prepositions-mit-dativ))
+- *\*Ich umsteige in Frankfurt.* → Ich **steige** in Frankfurt **um**. (learn more in [Separable verbs](#a1-grammar-verbs-trennbare-verben))
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-grammar-prepositions-mit-dativ
+a1-how-to-understand-signs-and-announcements
 :::

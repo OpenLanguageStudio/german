@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-zweiteilige-konnektoren)=
 # Zweiteilige Konnektoren
 
 *Zweiteilige Konnektoren* always come in pairs, you use both parts together to link two ideas, phrases, or complete sentences. They let you express addition, alternatives, negation, contrast, and different perspectives in a single, well-structured sentence. Mastering them will make your spoken and written German sound much more natural and sophisticated.
@@ -269,7 +270,9 @@ They can also appear after the subject within the clause, but the clause-initial
 
 ## Related articles
 
-- [](/b1/grammar/kausal-nebensaetze.md)
-- [](/b1/grammar/je-desto.md)
-- [](/b1/grammar/negation.md)
-- [](/b1/grammar/temporal-nebensaetze.md)
+:::{related-articles}
+b1-grammar-kausal-nebensaetze
+b1-grammar-je-desto
+b1-grammar-negation
+b1-grammar-temporal-nebensaetze
+:::

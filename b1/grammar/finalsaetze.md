@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-finalsaetze)=
 # Finalsätze
 
 *Finalsätze* let you express the **goal or intention** behind an action, not why something happened (that is what *weil* is for), but **what you want to achieve**. In English, this sounds like "in order to", "so that", or simply "to". German has two main constructions for this: **um...zu** and **damit**. Choosing between them comes down to one question: do both parts of the sentence share the same subject?
@@ -136,4 +137,6 @@ A quick mental test: translate the sentence mentally into English. After "so tha
 
 ## Related articles
 
-- [](/b1/how-to/talk-about-goals-and-purpose.md)
+:::{related-articles}
+b1-how-to-talk-about-goals-and-purpose
+:::

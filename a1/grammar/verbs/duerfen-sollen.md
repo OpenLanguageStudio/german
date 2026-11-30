@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-verbs-duerfen-sollen)=
 # Modal verbs *dürfen* and *sollen*
 
 The modal verbs *dürfen* and *sollen* complete the A1 set. *Dürfen* handles permission, and *sollen* carries someone else's wish, the sense of being supposed to do something.
@@ -17,7 +18,7 @@ A modal verb adds a meaning to a second {term}`verb`, which stands at the very e
 :::{admonition} Prerequisites
 :class: note
 Before reading this article, make sure you are comfortable with:
-- [](/a1/grammar/verbs/koennen-muessen-wollen.md)
+- [](#a1-grammar-verbs-koennen-muessen-wollen)
 :::
 
 ## The forms
@@ -166,4 +167,6 @@ Du darfst das Eis essen.
 
 ## Related articles
 
-- [](/a1/grammar/sentence-structure/satzklammer.md)
+:::{related-articles}
+a1-grammar-sentence-structure-satzklammer
+:::

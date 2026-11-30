@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-komparativ-superlativ)=
 # Komparativ und Superlativ vor Nomen
 
 A comparative after a verb is straightforward, as in *dieser Zug ist schneller*, because no ending is needed. But what about *der schnellere Zug* or *das beste Angebot*? Whenever a comparative or superlative adjective appears **directly before a noun**, it must be **declined**, it takes the same endings as any other adjective in that position. It works in two steps: first the comparative or superlative stem, then the declension ending on top.
@@ -485,7 +486,9 @@ Das ist die tiefste Stelle des Sees.
 
 ## Related articles
 
-- [](/b1/grammar/adjektive-ohne-artikel.md)
-- [](/b1/grammar/je-desto.md)
-- [](/a2/grammar/adjectives/adjektivendungen.md) {level}`A2`
-- [](/a2/how-to/compare-things.md) {level}`A2`
+:::{related-articles}
+b1-grammar-adjektive-ohne-artikel
+b1-grammar-je-desto
+a2-grammar-adjectives-adjektivendungen
+a2-how-to-compare-things
+:::

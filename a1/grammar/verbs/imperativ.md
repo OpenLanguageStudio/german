@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-verbs-imperativ)=
 # The imperative
 
 The imperative tells someone to do something: *Komm!* (come), *Warten Sie!* (wait). German has three forms, one for each way of saying *you*.

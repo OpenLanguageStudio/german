@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-plusquamperfekt)=
 # Plusquamperfekt (Past Perfect)
 
 German has three main past tenses that map to different points on the timeline.
@@ -214,5 +215,7 @@ Nachdem sie eingekauft hatte, hat sie das Abendessen gekocht.
 
 ## Related articles
 
-- [](/b1/grammar/praeteritum.md)
-- [](/b1/how-to/tell-past-events-in-order.md)
+:::{related-articles}
+b1-grammar-praeteritum
+b1-how-to-tell-past-events-in-order
+:::

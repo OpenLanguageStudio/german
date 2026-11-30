@@ -5,6 +5,7 @@ myst:
     keywords: "german, a1, how to, curriculum, introducing yourself, greetings, ordering food, asking directions, beginner german"
 html_theme.sidebar_secondary.remove:
 ---
+(a1-how-to-index)=
 # How to
 
 Each page covers one everyday task, such as greeting someone or asking the way. The pages can be read in any order.

@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-articles-bestimmter-artikel)=
 # Definite articles
 
 The definite article is the German word for *the*, and it has three main forms: *der*, *die* and *das*. Which one a {term}`noun` takes depends on its {term}`gender`.
@@ -57,7 +58,7 @@ Wo ist {article}`der` Bahnhof?
 :::
 
 :::{tip}
-New or unspecific thing: *ein/eine* ([Indefinite Articles](/a1/grammar/articles/unbestimmter-artikel.md)). Known or specific thing: *der/die/das*. First mention: *Das ist **ein** Hotel.* After that: ***Das** Hotel ist teuer.*
+New or unspecific thing: *ein/eine* ([Indefinite Articles](#a1-grammar-articles-unbestimmter-artikel)). Known or specific thing: *der/die/das*. First mention: *Das ist **ein** Hotel.* After that: ***Das** Hotel ist teuer.*
 :::
 
 ## Accusative: *der* becomes *den*
@@ -178,6 +179,8 @@ Die Tür ist offen.
 
 ## Related articles
 
-- [](/a1/grammar/cases/nominativ.md)
-- [](/a1/grammar/cases/akkusativ.md)
-- [](/a1/grammar/other/nomen-genus-plural.md)
+:::{related-articles}
+a1-grammar-cases-nominativ
+a1-grammar-cases-akkusativ
+a1-grammar-other-nomen-genus-plural
+:::

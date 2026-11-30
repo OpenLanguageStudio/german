@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-other-ordinalzahlen-datum)=
 # Ordinal numbers and dates
 
 Ordinal numbers put things in order: first, second, third. In German they also name dates, as in *der dritte Mai* and *am dritten Mai*.
@@ -152,6 +153,8 @@ Der Wievielte ist morgen?
 
 ## Related articles
 
-- [](/a1/how-to/count-and-give-numbers.md)
-- [](/a1/how-to/tell-the-time-and-day.md)
-- [](/a1/grammar/prepositions/temporale-praepositionen.md)
+:::{related-articles}
+a1-how-to-count-and-give-numbers
+a1-how-to-tell-the-time-and-day
+a1-grammar-prepositions-temporale-praepositionen
+:::

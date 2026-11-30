@@ -1,6 +1,5 @@
 ---
 target-title: Telefonieren
-related: [spell-names-and-words-aloud, /a1/grammar/verbs/trennbare-verben]
 tags: [phone calls]
 skills: [a1-get-things-done]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-make-a-phone-call)=
 # Make a phone call
 
 Making a phone call in German starts with names. The person answering gives theirs, the caller says *Hier ist …*, and the call ends with *Auf Wiederhören* or a quick *Tschüss*.
@@ -39,7 +39,7 @@ On the phone there is no face to help. A few fixed phrases carry the call: who i
 
 ### Calling an office
 
-*Zurückrufen* (to call back) is a [separable verb](/a1/grammar/verbs/trennbare-verben.md): in a statement the *zurück* goes to the end: *Ich rufe Sie zurück.*
+*Zurückrufen* (to call back) is a [separable verb](#a1-grammar-verbs-trennbare-verben): in a statement the *zurück* goes to the end: *Ich rufe Sie zurück.*
 
 :::{ol-examples}
 :presenters: max
@@ -58,7 +58,7 @@ Vielen Dank. Auf Wiederhören!
 
 ## A call to a practice
 
-A call to an office uses *Sie* all the way through. Numbers are read in small groups, and names are often spelled, as in [Spell names and words aloud](spell-names-and-words-aloud.md). Here a caller rings a doctor's practice and asks for the doctor.
+A call to an office uses *Sie* all the way through. Numbers are read in small groups, and names are often spelled, as in [Spell names and words aloud](#a1-how-to-spell-names-and-words-aloud). Here a caller rings a doctor's practice and asks for the doctor.
 
 :::{culture-note}
 *Auf Wiedersehen* means "until we see each other again". On the phone, many Germans say *Auf Wiederhören*, "until we hear each other again", in formal calls. Friends and family just say *Tschüss*.
@@ -175,6 +175,13 @@ Tschüss, Mama!
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Kann ich zu Frau Neumann sprechen?* → Kann ich **mit** Frau Neumann sprechen? (English "speak to" is *sprechen mit*; learn more in [The preposition mit](/a1/grammar/prepositions/mit-dativ.md))
-- *\*Ich telefoniere dich morgen.* → Ich **rufe** dich morgen **an**. (*anrufen* takes the person directly; learn more in [Separable verbs](/a1/grammar/verbs/trennbare-verben.md))
+- *\*Kann ich zu Frau Neumann sprechen?* → Kann ich **mit** Frau Neumann sprechen? (English "speak to" is *sprechen mit*; learn more in [The preposition mit](#a1-grammar-prepositions-mit-dativ))
+- *\*Ich telefoniere dich morgen.* → Ich **rufe** dich morgen **an**. (*anrufen* takes the person directly; learn more in [Separable verbs](#a1-grammar-verbs-trennbare-verben))
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-how-to-spell-names-and-words-aloud
+a1-grammar-verbs-trennbare-verben
 :::

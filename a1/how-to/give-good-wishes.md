@@ -1,6 +1,5 @@
 ---
 target-title: Gute Wünsche
-related: [/a1/writing/postcard-2, say-hello-and-goodbye, invite-someone-and-reply]
 tags: [celebrations, politeness, greetings]
 skills: [a1-meet-people]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-give-good-wishes)=
 # Give good wishes
 
 Good wishes in German are short set phrases, one for each occasion. *Schönes Wochenende!* ends a working week, and *Gute Besserung!* goes to someone who is ill.
@@ -62,7 +62,7 @@ A wish usually comes back. The other person thanks and returns it with *Danke, g
 
 Most everyday wishes are a noun with *schön*, *gut* or *viel* in front: *Schönes Wochenende!*, *Gute Reise!*, *Viel Spaß!* *Viel Spaß beim …* names the activity: *Viel Spaß beim Kochen!*
 
-The reply thanks and sends the wish back. *Danke, gleichfalls!* works with anyone. *Danke, dir auch!* is for *du*, and *Danke, Ihnen auch!* for *Sie*. [Choose between du and Sie](choose-between-du-and-sie.md) covers the choice.
+The reply thanks and sends the wish back. *Danke, gleichfalls!* works with anyone. *Danke, dir auch!* is for *du*, and *Danke, Ihnen auch!* for *Sie*. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers the choice.
 
 :::{ol-examples}
 :presenters: tobias
@@ -137,7 +137,7 @@ Gute Nacht, schlaf gut!
 
 ## Birthdays and holidays
 
-Happy birthday in German is *Alles Gute zum Geburtstag!* or *Herzlichen Glückwunsch!* The birthday person says *Danke!* or *Vielen Dank!* [A birthday greeting](/a1/writing/postcard-2.md) shows the same wishes in a card.
+Happy birthday in German is *Alles Gute zum Geburtstag!* or *Herzlichen Glückwunsch!* The birthday person says *Danke!* or *Vielen Dank!* [A birthday greeting](#a1-writing-postcard-2) shows the same wishes in a card.
 
 *Guten Rutsch!* (a good slide into the New Year) is said in the days before New Year. From midnight on it is *Frohes neues Jahr!*
 
@@ -238,4 +238,12 @@ Danke, das ist lieb.
 - *\*Glücklichen Geburtstag!* → **Alles Gute** zum Geburtstag! (English *happy birthday* doesn't translate word for word)
 - *\*Gutes Glück!* → **Viel** Glück! (luck comes in quantity: *viel*)
 - *Guten Rutsch!* on 2 January → **Frohes neues Jahr!** (*Guten Rutsch* is only for the days before)
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-writing-postcard-2
+a1-how-to-say-hello-and-goodbye
+a1-how-to-invite-someone-and-reply
 :::

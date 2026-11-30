@@ -2,6 +2,7 @@
 menu_hidden: true
 html_theme.sidebar_secondary.remove:
 ---
+(a1-grammar-tenses-index)=
 # Tenses
 
 How to talk about the past at A1: the Perfekt for everyday events, and the simple past of *sein* and *haben*.

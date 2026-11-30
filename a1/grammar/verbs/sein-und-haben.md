@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-verbs-sein-und-haben)=
 # *sein* and *haben*
 
 *Sein* (to be) and *haben* (to have) are the two most common {term}`verbs <verb>` in German, and both are irregular. Their forms need to come automatically.
@@ -165,4 +166,6 @@ Wir haben keine Fragen.
 
 ## Related articles
 
-- [](/a1/grammar/cases/akkusativ.md)
+:::{related-articles}
+a1-grammar-cases-akkusativ
+:::

@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-writing-sms-informal-3)=
 # Making plans
 
 A text message that makes plans with a friend answers one question in German: what are we doing, and when?
@@ -86,5 +87,7 @@ emilia: Nein, du brauchst nur Badesachen. Max und seine Freundin kommen auch. Bi
 
 ## Related articles
 
-- [](/a1/writing/sms-informal-1.md)
-- [](/a1/how-to/make-an-appointment.md)
+:::{related-articles}
+a1-writing-sms-informal-1
+a1-how-to-make-an-appointment
+:::

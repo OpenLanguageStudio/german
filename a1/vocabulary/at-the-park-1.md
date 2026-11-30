@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-vocabulary-at-the-park-1)=
 # At the park
 
 Park vocabulary in German covers a green afternoon: trees and flowers, the playground, a bench, and bikes on the paths.
@@ -107,6 +108,8 @@ Ich sitze gern in der Sonne.
 
 ## Related articles
 
-- [](/a1/vocabulary/in-the-garden-1.md)
-- [](/a1/vocabulary/sports-and-games-1.md)
-- [](/a1/how-to/talk-about-the-weather.md)
+:::{related-articles}
+a1-vocabulary-in-the-garden-1
+a1-vocabulary-sports-and-games-1
+a1-how-to-talk-about-the-weather
+:::

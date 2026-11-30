@@ -1,6 +1,5 @@
 ---
 target-title: Buchstabieren
-related: [ask-for-help-and-clarification, /a1/grammar/pronouns/man]
 tags: [personal details, phone calls]
 skills: [a1-meet-people]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-spell-names-and-words-aloud)=
 # Spell names and words aloud
 
 Names get spelled aloud at reception desks and on the phone, often twice. The German alphabet has the same 26 letters as English, plus four of its own, and several letters have different names.
@@ -31,7 +31,7 @@ To spell a name in German, the letters are said one by one. The speaker also nam
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Wie schreibt man das? \| How do you spell that?` | the everyday question; *man* means "one" or "people", as [man](/a1/grammar/pronouns/man.md) explains |
+| {stack}`Wie schreibt man das? \| How do you spell that?` | the everyday question; *man* means "one" or "people", as [man](#a1-grammar-pronouns-man) explains |
 | {stack}`Können Sie das bitte buchstabieren? \| Can you spell that, please?` | {bdg-light}`formal`; with *du*: *Kannst du das buchstabieren?* |
 | {stack}`Mit D oder mit T? \| With D or with T?` | checks one letter |
 
@@ -120,7 +120,7 @@ Z wie Zacharias
 
 ## Spelling a name
 
-A double letter is *Doppel-* and the letter, so *Schmitt* ends in *Doppel-T*. When the line is bad, a word for each letter makes the spelling clear. If it comes too fast, *Noch einmal, bitte* asks for it again, as [Ask for help and clarification](ask-for-help-and-clarification.md) shows. Here Julia, a journalist, takes down Tobias's details for an article.
+A double letter is *Doppel-* and the letter, so *Schmitt* ends in *Doppel-T*. When the line is bad, a word for each letter makes the spelling clear. If it comes too fast, *Noch einmal, bitte* asks for it again, as [Ask for help and clarification](#a1-how-to-ask-for-help-and-clarification) shows. Here Julia, a journalist, takes down Tobias's details for an article.
 
 :::{ol-examples}
 :presenters: tobias
@@ -202,4 +202,11 @@ Ja, genau.
 - English names for *E* and *I*: *E* said "ee" is heard as **I** → say "ay" for *E* and "ee" for *I*.
 - *W* said "double-u" → **"vay"**. A German listener may not recognise "double-u" at all.
 - *Müller* spelled without its umlaut → **M, Ü, Doppel-L, E, R**. Without *Ü* it becomes a different name.
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-how-to-ask-for-help-and-clarification
+a1-grammar-pronouns-man
 :::

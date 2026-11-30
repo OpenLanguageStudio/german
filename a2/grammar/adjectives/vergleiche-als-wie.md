@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-adjectives-vergleiche-als-wie)=
 # Vergleiche mit als und wie
 
 Comparing things is something you do every day, saying one thing is bigger, faster, or cheaper than another, or that two things are equal. In German, you use *als* (than) for unequal comparisons and *wie* (as) for equal ones. The key rule to remember: **comparative form + als**, **positive form + so...wie**.
@@ -242,4 +243,6 @@ Er singt so schön wie ein Profi.
 
 ## Related articles
 
-- [](/a2/how-to/compare-things.md)
+:::{related-articles}
+a2-how-to-compare-things
+:::

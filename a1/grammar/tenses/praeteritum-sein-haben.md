@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-tenses-praeteritum-sein-haben)=
 # *war* and *hatte*
 
 *War* and *hatte* are the past forms of *sein* and *haben*, and spoken German prefers them to the {term}`Perfekt`. So *Ich war müde* is more common than *Ich bin müde gewesen*.
@@ -154,4 +155,6 @@ Früher hatte ich einen Hund.
 
 ## Related articles
 
-- [](/a1/grammar/verbs/sein-und-haben.md)
+:::{related-articles}
+a1-grammar-verbs-sein-und-haben
+:::

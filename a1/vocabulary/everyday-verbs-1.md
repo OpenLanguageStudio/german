@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-vocabulary-everyday-verbs-1)=
 # Regular everyday verbs
 
 Everyday verbs such as *machen*, *gehen*, *kommen* and *wohnen* carry a large share of spoken German. All ten in this pack are regular in the {term}`present tense`.
@@ -124,9 +125,11 @@ Wir haben Deutsch gelernt.
 - Daily life: *trinken, wohnen*.
 - Doing and getting: *machen, arbeiten, lernen, kaufen*.
 - The seeker pair: *suchen* (looking) and *finden* (finding).
-- The vowel-changing verbs have their own pack: [Vowel-changing everyday verbs](/a1/vocabulary/everyday-verbs-2.md).
+- The vowel-changing verbs have their own pack: [Vowel-changing everyday verbs](#a1-vocabulary-everyday-verbs-2).
 :::
 
 ## Related articles
 
-- [](/a1/grammar/verbs/regelmassige-verben.md)
+:::{related-articles}
+a1-grammar-verbs-regelmassige-verben
+:::

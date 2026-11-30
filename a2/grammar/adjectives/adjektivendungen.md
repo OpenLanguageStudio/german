@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-adjectives-adjektivendungen)=
 # Adjektivdeklination
 
 In German, adjectives that appear **directly before a noun** change their ending to match the noun's **gender**, the **case**, and the **type of article** before them. This page covers the three cases you use most: the **Nominativ** (subject), the **Akkusativ** (direct object), and the **Dativ** (indirect object and after common prepositions).
@@ -505,7 +506,9 @@ Sie trinkt aus heißer Schokolade Tasse.
 
 ## Related articles
 
-- [](/a2/grammar/verbs/verb-werden.md)
-- [](/a2/grammar/cases/dativ.md)
-- [](/a2/grammar/cases/akkusativ.md)
-- [](/a2/grammar/pronouns/pronomen-alles-etwas-nichts.md)
+:::{related-articles}
+a2-grammar-verbs-verb-werden
+a2-grammar-cases-dativ
+a2-grammar-cases-akkusativ
+a2-grammar-pronouns-pronomen-alles-etwas-nichts
+:::

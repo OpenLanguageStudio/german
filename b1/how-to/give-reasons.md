@@ -4,6 +4,7 @@ myst:
     description: "B1 how-to: expressing reasons with weil, denn, wegen, aufgrund."
     keywords: "german, b1, how to, reasons, weil, denn, wegen, aufgrund"
 ---
+(b1-how-to-give-reasons)=
 # Give reasons
 
 Explaining why something happens is one of the most frequent things a B1 speaker does, and German offers more than one connector for it.
@@ -54,5 +55,7 @@ weil is most common in speech; denn is slightly formal; aufgrund is formal and o
 
 ## Related articles
 
-- [](/b1/grammar/wegen-trotz.md)
-- [](/b1/grammar/kausal-nebensaetze.md)
+:::{related-articles}
+b1-grammar-wegen-trotz
+b1-grammar-kausal-nebensaetze
+:::

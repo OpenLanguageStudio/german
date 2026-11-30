@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-writing-postcard-2)=
 # A birthday greeting
 
 A birthday greeting in German is built from fixed formulas plus one personal line, and the personal line makes the card.
@@ -86,5 +87,7 @@ Deine Anna
 
 ## Related articles
 
-- [](/a1/how-to/tell-the-time-and-day.md)
-- [](/a1/grammar/other/ordinalzahlen-datum.md)
+:::{related-articles}
+a1-how-to-tell-the-time-and-day
+a1-grammar-other-ordinalzahlen-datum
+:::

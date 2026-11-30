@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-relativsaetze)=
 # Relativsätze
 
 *Relativsätze* help you add extra information about a noun without starting a new sentence. You use a relative pronoun that refers back to the noun and starts a subordinate clause. At B1, this means choosing the correct form of *der*, *die*, *das* by case and keeping the verb at the end.
@@ -217,6 +218,8 @@ Reinforce what you've learned by listening to short audio tracks with natural Ge
 
 ## Related articles
 
-- [](/b1/grammar/relativsaetze-was-wo.md)
-- [](/b1/grammar/genitiv.md)
-- [](/b1/grammar/verben-mit-praepositionen.md)
+:::{related-articles}
+b1-grammar-relativsaetze-was-wo
+b1-grammar-genitiv
+b1-grammar-verben-mit-praepositionen
+:::

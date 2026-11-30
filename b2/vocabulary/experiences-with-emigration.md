@@ -4,6 +4,7 @@ myst:
     description: "B2 topic: Experiences with emigration, vocabulary, phrases, a short story, and a dialogue about moving abroad, bureaucracy, integration, and belonging."
     keywords: "german, german learning, german language, b2, emigration, auswandern, einwandern, integration, visum, anmeldung, wohnungssuche"
 ---
+(b2-vocabulary-experiences-with-emigration)=
 # Experiences with emigration
 
 Emigrating starts with paperwork long before it becomes a new life: *Anmeldung*, residence permits and the recognition of qualifications. This topic covers the vocabulary of that first year, from the offices to the moment the new country starts to feel familiar.
@@ -94,5 +95,7 @@ Heute würde ich sagen: Auswandern ist weniger ein Sprung und mehr eine Reihe kl
 
 ## Related articles
 
-- [](/b2/grammar/zweiteilige-konnektoren.md)
-- [](/b1/grammar/infinitiv-mit-zu.md)
+:::{related-articles}
+b2-grammar-zweiteilige-konnektoren
+b1-grammar-infinitiv-mit-zu
+:::

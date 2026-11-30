@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-prepositions-lokale-praepositionen-dativ)=
 # Local prepositions with dative
 
 The local prepositions *zu*, *bei*, *aus* and *von* describe going somewhere, staying there and coming back. Together with *nach* for cities and countries, they cover most everyday movement.
@@ -17,7 +18,7 @@ A preposition is a small word that shows place or time, and these all take the d
 :::{admonition} Prerequisites
 :class: note
 Before reading this article, make sure you are comfortable with:
-- [](/a1/grammar/cases/dativ.md)
+- [](#a1-grammar-cases-dativ)
 :::
 
 ## Going: *zu* and *nach*
@@ -162,5 +163,7 @@ Kommst du mit zu uns?
 
 ## Related articles
 
-- [](/a1/grammar/cases/dativ.md)
-- [](/a1/how-to/ask-for-and-give-directions.md)
+:::{related-articles}
+a1-grammar-cases-dativ
+a1-how-to-ask-for-and-give-directions
+:::

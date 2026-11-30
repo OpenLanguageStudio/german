@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-cases-nominativ)=
 # The nominative case
 
 The nominative is the case of the {term}`subject`: the person or thing doing the action, or the one the sentence is about. It is also the form that dictionaries list.
@@ -155,4 +156,6 @@ Der Bus kommt gleich.
 
 ## Related articles
 
-- [](/a1/grammar/articles/bestimmter-artikel.md)
+:::{related-articles}
+a1-grammar-articles-bestimmter-artikel
+:::

@@ -1,6 +1,5 @@
 ---
 target-title: Sagen, wie es einem geht
-related: [/a1/grammar/pronouns/personalpronomen-dativ, /a1/vocabulary/the-human-body-1, say-hello-and-goodbye]
 tags: [feelings, the body]
 skills: [a1-talk-about-life]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-say-how-you-feel)=
 # Say how you feel
 
 *Wie geht's?* is how are you in German, and an honest answer often goes beyond *gut*. Moods, tiredness, illness and pain each have a short pattern of their own.
@@ -65,7 +65,7 @@ Bist du krank?
 
 ### Answering
 
-*Mir geht es gut* (I'm fine) is the standard answer. *Mir* is the {term}`dative <dative case>` of *ich*, and [Personal pronouns: dative](/a1/grammar/pronouns/personalpronomen-dativ.md) explains it.
+*Mir geht es gut* (I'm fine) is the standard answer. *Mir* is the {term}`dative <dative case>` of *ich*, and [Personal pronouns: dative](#a1-grammar-pronouns-personalpronomen-dativ) explains it.
 
 | Phrase | Notes |
 |---|---|
@@ -76,7 +76,7 @@ Bist du krank?
 
 ### Moods, illness and pain
 
-A body part that hurts takes *tut weh* (hurts). [The human body](/a1/vocabulary/the-human-body-1.md) has the words for body parts.
+A body part that hurts takes *tut weh* (hurts). [The human body](#a1-vocabulary-the-human-body-1) has the words for body parts.
 
 | Phrase | Notes |
 |---|---|
@@ -230,5 +230,13 @@ Vielen Dank.
 
 - *\*Ich bin gut.*, meaning *I'm fine* → **Mir geht es gut.** (*Ich bin gut* means *I'm good at it*)
 - *\*Ich bin kalt.* → **Mir ist kalt.** (*Ich bin kalt* means *I'm a cold person*)
-- *\*Wie geht es du?* → Wie geht es **dir**? (*dir* goes with *mir*; learn more in [Personal pronouns: dative](/a1/grammar/pronouns/personalpronomen-dativ.md))
+- *\*Wie geht es du?* → Wie geht es **dir**? (*dir* goes with *mir*; learn more in [Personal pronouns: dative](#a1-grammar-pronouns-personalpronomen-dativ))
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-grammar-pronouns-personalpronomen-dativ
+a1-vocabulary-the-human-body-1
+a1-how-to-say-hello-and-goodbye
 :::

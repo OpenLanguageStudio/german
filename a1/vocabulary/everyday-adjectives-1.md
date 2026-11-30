@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-vocabulary-everyday-adjectives-1)=
 # Everyday adjectives
 
 Everyday adjectives in German come in tidy opposite pairs: big and small, new and old, right and wrong. Each word carries its opposite along with it.
@@ -122,11 +123,13 @@ Die Familie ist wichtig.
 - Age and speed: *neu/alt, schnell/langsam*.
 - Feel: *warm/kalt, leicht/schwer, schön, müde, glücklich*.
 - Judgement: *richtig/falsch, wichtig*.
-- After *sein* they never take an ending: [Predicate Adjectives](/a1/grammar/adjectives/praedikative-adjektive.md).
+- After *sein* they never take an ending: [Predicate Adjectives](#a1-grammar-adjectives-praedikative-adjektive).
 :::
 
 ## Related articles
 
-- [](/a1/grammar/adjectives/praedikative-adjektive.md)
-- [](/a1/grammar/adjectives/gern-lieber.md)
-- [](/a1/vocabulary/everyday-verbs-1.md)
+:::{related-articles}
+a1-grammar-adjectives-praedikative-adjektive
+a1-grammar-adjectives-gern-lieber
+a1-vocabulary-everyday-verbs-1
+:::

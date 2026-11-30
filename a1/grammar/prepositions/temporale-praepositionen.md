@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-prepositions-temporale-praepositionen)=
 # Temporal prepositions
 
 Temporal prepositions are the small words that pin events to the clock and the calendar: *um*, *am*, *im*, *von ... bis*, *seit*, *vor* and *nach*.
@@ -159,6 +160,8 @@ Am Sonntag schlafe ich lange.
 
 ## Related articles
 
-- [](/a1/how-to/tell-the-time-and-day.md)
-- [](/a1/grammar/other/ordinalzahlen-datum.md)
-- [](/a1/grammar/cases/dativ.md)
+:::{related-articles}
+a1-how-to-tell-the-time-and-day
+a1-grammar-other-ordinalzahlen-datum
+a1-grammar-cases-dativ
+:::

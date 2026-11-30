@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-prepositions-fuer-akkusativ)=
 # The preposition *für*
 
 The preposition *für* means *for* and always takes the {term}`accusative <accusative case>`. It covers presents, purposes, prices and short durations in everyday German.
@@ -149,5 +150,7 @@ Ich koche für die ganze Familie.
 
 ## Related articles
 
-- [](/a1/grammar/cases/akkusativ.md)
-- [](/a1/grammar/pronouns/personalpronomen-akkusativ.md)
+:::{related-articles}
+a1-grammar-cases-akkusativ
+a1-grammar-pronouns-personalpronomen-akkusativ
+:::

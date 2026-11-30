@@ -5,6 +5,7 @@ myst:
     description: "A complete A2 German grammar reference covering adjectives, cases, prepositions, pronouns, subordinate clauses, and verbs."
     keywords: "german, german grammar, a2, grammar, adjectives, cases, prepositions, pronouns, subordinate clauses, verbs"
 ---
+(a2-grammar-index)=
 # Grammar
 
 A systematic reference for A2-level German grammar. Each article covers one grammatical topic completely: rules, forms, examples, and common mistakes.

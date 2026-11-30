@@ -4,6 +4,7 @@ myst:
     description: "B1 how-to: ways to express consequences (deshalb, deswegen, darum, sodass, so ... dass)."
     keywords: "german, b1, how to, consequences, deshalb, deswegen, darum, sodass, so dass"
 ---
+(b1-how-to-express-consequences)=
 # Express consequences
 
 Consequences link a cause to what follows from it, and German has several connectors for the job, each with its own word order.
@@ -56,6 +57,8 @@ deshalb/deswegen/darum are common and neutral. sodass and so ... dass are a bit 
 
 ## Related articles
 
-- [](/b1/grammar/konsekutiv-nebensaetze.md)
-- [](/b1/grammar/je-desto.md)
-- [](/b1/grammar/kausal-nebensaetze.md)
+:::{related-articles}
+b1-grammar-konsekutiv-nebensaetze
+b1-grammar-je-desto
+b1-grammar-kausal-nebensaetze
+:::

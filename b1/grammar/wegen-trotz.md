@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-wegen-trotz)=
 # wegen und trotz
 
 Two of the most useful prepositions in German are {prep}`wegen` ("because of") and {prep}`trotz` ("despite"). Both take the **genitive case** in standard written German, which means the nouns and articles after them change form. Once you get the hang of the genitive endings, you can add more variety and precision to your writing and speech.
@@ -350,6 +351,8 @@ Trotz seines Erfolgs bleibt er bescheiden.
 
 ## Related articles
 
-- [](/b1/how-to/give-reasons.md)
-- [](/b1/grammar/genitiv.md)
-- [](/b1/grammar/konzessiv-nebensaetze.md)
+:::{related-articles}
+b1-how-to-give-reasons
+b1-grammar-genitiv
+b1-grammar-konzessiv-nebensaetze
+:::

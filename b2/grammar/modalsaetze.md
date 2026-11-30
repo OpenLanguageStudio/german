@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b2-grammar-modalsaetze)=
 # Modalsätze
 
 Modalsätze explain the way an action happens. At B2 they make a process description more precise: not only what happened, but how it was done. Two key patterns are **dadurch ... dass** and **indem**.
@@ -169,6 +170,8 @@ Use the link below to practice the full topic interactively.
 
 ## Related articles
 
-- [](/b2/grammar/wortstellung-im-satz.md)
-- [](/b2/grammar/zweiteilige-konnektoren.md)
-- [](/b2/grammar/vergleichssaetze.md)
+:::{related-articles}
+b2-grammar-wortstellung-im-satz
+b2-grammar-zweiteilige-konnektoren
+b2-grammar-vergleichssaetze
+:::

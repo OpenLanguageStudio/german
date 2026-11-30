@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a2-how-to-compare-things)=
 # Compare things
 
 Comparing things in German comes down to two small words and one ending. *So ... wie* says that two things are equal, an adjective with **-er** plus *als* says that one is more, and *am ...sten* picks out the top of a group. The same pattern covers prices, flats, cities, food and plans.
@@ -189,6 +190,8 @@ Was isst du am liebsten?
 
 ## Related articles
 
-- [](/a2/grammar/adjectives/komparativ-superlativ.md)
-- [](/a2/grammar/adjectives/vergleiche-als-wie.md)
-- [](/a2/grammar/adjectives/adjektivendungen.md)
+:::{related-articles}
+a2-grammar-adjectives-komparativ-superlativ
+a2-grammar-adjectives-vergleiche-als-wie
+a2-grammar-adjectives-adjektivendungen
+:::

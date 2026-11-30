@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-sub-clauses-nebensatz-wenn)=
 # Nebensatz mit wenn
 
 With *wenn*, you can talk about conditions and about things that happen regularly or in the future. The key grammar rule is the same as in other subordinate clauses: the conjugated verb goes to the end.
@@ -45,7 +46,7 @@ Er kauft das Handy, {conj}`wenn` es nicht zu teuer {verb}`ist`.
 :::
 
 :::{tip}
-At A2, *wenn* is the normal word for real, open conditions. You are not imagining something unreal yet. For more polite or hypothetical sentences like *Wenn ich mehr Zeit hätte ...*, see [A2 > Grammar > Konjunktiv II](/a2/grammar/verbs/konjunktiv-ii.md).
+At A2, *wenn* is the normal word for real, open conditions. You are not imagining something unreal yet. For more polite or hypothetical sentences like *Wenn ich mehr Zeit hätte ...*, see [A2 > Grammar > Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii).
 :::
 
 ### Practice: conditions
@@ -79,7 +80,7 @@ Ich freue mich immer, {conj}`wenn` du {verb}`kommst`.
 :::
 
 :::{note}
-If you talk about one single finished moment in the past, German uses *als*, not *wenn*: *Als ich 18 wurde ...* This contrast is explained in [A2 > Grammar > als und wenn - Unterschied](/a2/grammar/sub-clauses/nebensatz-als-wenn.md).
+If you talk about one single finished moment in the past, German uses *als*, not *wenn*: *Als ich 18 wurde ...* This contrast is explained in [A2 > Grammar > als und wenn - Unterschied](#a2-grammar-sub-clauses-nebensatz-als-wenn).
 :::
 
 ### Practice: repeated situations
@@ -252,4 +253,6 @@ Ich nehme einen Schirm mit, wenn es regnet.
 
 ## Related articles
 
-- [](/a2/grammar/verbs/konjunktiv-ii.md)
+:::{related-articles}
+a2-grammar-verbs-konjunktiv-ii
+:::

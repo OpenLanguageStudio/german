@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-articles-nullartikel)=
 # The zero article
 
 The zero article means that German leaves the article out: *Ich bin Lehrerin*, *Ich trinke Kaffee*, *Wir wohnen in Berlin*. English does the same in many places, but not in all of them.

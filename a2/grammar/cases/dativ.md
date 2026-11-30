@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-cases-dativ)=
 # Dativ
 
 The dative case marks *to whom* or *for whom* something happens. It turns up in every sentence about giving, showing, or doing something for someone, and after a set of prepositions and verbs that always demand it.
@@ -298,8 +299,10 @@ Er zeigt den Kindern den Weg.
 
 ## Related articles
 
-- [](/a2/grammar/prepositions/verben-mit-praeposition.md)
-- [](/a2/how-to/ask-wish-and-advise-politely.md)
-- [](/a2/grammar/adjectives/adjektivendungen.md)
-- [](/a2/grammar/prepositions/temporale-praepositionen.md)
-- [](/a2/grammar/prepositions/positionsverben.md)
+:::{related-articles}
+a2-grammar-prepositions-verben-mit-praeposition
+a2-how-to-ask-wish-and-advise-politely
+a2-grammar-adjectives-adjektivendungen
+a2-grammar-prepositions-temporale-praepositionen
+a2-grammar-prepositions-positionsverben
+:::

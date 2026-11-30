@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-writing-sms-informal-1)=
 # Cancelling plans
 
 A text message that cancels plans in German is short, but it still has manners: apologise, give the reason, offer a new plan.
@@ -78,5 +79,7 @@ In chat German, sentences shrink but stay whole: *Ich bin krank*, not lone words
 
 ## Related articles
 
-- [](/a1/how-to/make-an-appointment.md)
-- [](/a1/how-to/say-how-you-feel.md)
+:::{related-articles}
+a1-how-to-make-an-appointment
+a1-how-to-say-how-you-feel
+:::

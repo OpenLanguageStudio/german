@@ -4,6 +4,7 @@ myst:
     description: "A2 how-to: indirect questions in German using ob/w-words and verb-last order."
     keywords: "german, a2, indirect questions, ob, w-questions, nebensaetze"
 ---
+(a2-how-to-ask-indirect-questions)=
 # Ask indirect questions
 
 Short overview: Use ob for yes/no questions and w‑words for information questions. The finite verb goes to the end.
@@ -23,13 +24,15 @@ Weißt du, {subj}`wann` der Film {verb}`anfängt`?
 
 ## Related articles
 
-- [](/a2/grammar/sub-clauses/relativsaetze.md)
-- [](/a2/grammar/pronouns/interrogativartikel-was-fuer-welche.md)
-- [](/a2/grammar/pronouns/pronomen-alles-etwas-nichts.md)
-- [](/a2/grammar/sub-clauses/nebensatz-dass.md)
-- [](/a2/grammar/sub-clauses/nebensatz-als-wenn.md)
-- [](/a2/grammar/prepositions/temporale-praepositionen.md)
-- [](/a2/grammar/pronouns/doch-negative-fragen.md)
-- [](/a2/grammar/sub-clauses/finalsaetze.md)
-- [](/a2/grammar/sub-clauses/index.md)
-- [](/a2/grammar/prepositions/w-fragen-mit-praeposition.md)
+:::{related-articles}
+a2-grammar-sub-clauses-relativsaetze
+a2-grammar-pronouns-interrogativartikel-was-fuer-welche
+a2-grammar-pronouns-pronomen-alles-etwas-nichts
+a2-grammar-sub-clauses-nebensatz-dass
+a2-grammar-sub-clauses-nebensatz-als-wenn
+a2-grammar-prepositions-temporale-praepositionen
+a2-grammar-pronouns-doch-negative-fragen
+a2-grammar-sub-clauses-finalsaetze
+a2-grammar-sub-clauses-index
+a2-grammar-prepositions-w-fragen-mit-praeposition
+:::

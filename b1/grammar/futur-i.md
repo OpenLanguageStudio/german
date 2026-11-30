@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-futur-i)=
 # Futur I
 
 *Futur I* lets you talk about the future, plans, predictions, and promises. You build it with **werden** plus an infinitive, and it works for anything from weekend plans to weather forecasts. In spoken German, the present tense with a time word often does the same job, but *Futur I* is essential in writing, adds emphasis, and has one unique use the present tense cannot cover: expressing what you think is probably true right now.
@@ -227,6 +228,8 @@ Das werdet ihr schaffen!
 
 ## Related articles
 
-- [](/a2/grammar/verbs/verb-werden.md) {level}`A2`
-- [](/b1/grammar/konjunktiv-ii.md)
-- [](/b1/how-to/talk-about-goals-and-purpose.md)
+:::{related-articles}
+a2-grammar-verbs-verb-werden
+b1-grammar-konjunktiv-ii
+b1-how-to-talk-about-goals-and-purpose
+:::

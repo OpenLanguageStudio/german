@@ -11,12 +11,10 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-situations-at-a-party)=
 # At a party
 
 Sam has come to Julia's birthday party with her brother Lukas, who works with him. At a party where he knows almost nobody, he starts talking to Roman, an old friend of Julia's.
-
-:::{how-to-links}
-:::
 
 ## Hear it in practice
 
@@ -72,3 +70,8 @@ sam: Ja, gern!
 - *Woher kennst du Julia?* is the classic party question: everyone there knows the host somehow.
 - *Und du?* comes back three times. It returns a question in two words and keeps the conversation going.
 - *Ach so!* shows that Roman has understood. It is the usual reply to new information.
+
+## Related articles
+
+:::{related-articles}
+:::

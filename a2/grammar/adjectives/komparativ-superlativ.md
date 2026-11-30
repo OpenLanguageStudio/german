@@ -9,6 +9,7 @@ myst:
     author: "German Learning Project"
 
 ---
+(a2-grammar-adjectives-komparativ-superlativ)=
 # Komparativ und Superlativ
 
 Comparatives and superlatives let you describe differences and rank things. You use them every day: saying a train is *faster*, a city is *bigger*, or that something is simply *the best*. The good news is that German builds these forms with a handful of clear rules, and once you recognise the patterns, they become second nature.
@@ -303,5 +304,7 @@ Das ist der stressigste Job.
 
 ## Related articles
 
-- [](/a2/how-to/compare-things.md)
-- [](/b1/grammar/komparativ-superlativ.md) {level}`B1`
+:::{related-articles}
+a2-how-to-compare-things
+b1-grammar-komparativ-superlativ
+:::

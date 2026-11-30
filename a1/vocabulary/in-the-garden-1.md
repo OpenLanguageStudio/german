@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-vocabulary-in-the-garden-1)=
 # In the garden
 
 Garden vocabulary in German runs from balcony tomatoes to the *Schrebergarten*, the small rented allotment. This pack plants a small garden and tends it.
@@ -112,6 +113,8 @@ Der Apfelbaum wächst jedes Jahr.
 
 ## Related articles
 
-- [](/a1/vocabulary/at-the-park-1.md)
-- [](/a1/how-to/talk-about-the-weather.md)
-- [](/a1/how-to/describe-your-home.md)
+:::{related-articles}
+a1-vocabulary-at-the-park-1
+a1-how-to-talk-about-the-weather
+a1-how-to-describe-your-home
+:::

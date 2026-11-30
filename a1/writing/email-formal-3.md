@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-writing-email-formal-3)=
 # Emailing your landlord
 
 A formal email to a landlord, the *Vermieter*, reports that something in the flat is broken and needs fixing. It is short and follows a fixed logic.
@@ -93,6 +94,8 @@ The problem vocabulary is small and reusable: *kaputt* (broken), *funktioniert n
 
 ## Related articles
 
-- [](/a1/writing/email-formal-1.md)
-- [](/a1/how-to/describe-your-home.md)
-- [](/a1/how-to/make-and-answer-requests.md)
+:::{related-articles}
+a1-writing-email-formal-1
+a1-how-to-describe-your-home
+a1-how-to-make-and-answer-requests
+:::

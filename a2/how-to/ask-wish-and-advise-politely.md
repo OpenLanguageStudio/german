@@ -4,6 +4,7 @@ myst:
     description: "A2 how-to: polite requests, wishes, and advice with Konjunktiv II."
     keywords: "german, a2, polite, requests, wishes, advice, konjunktiv ii"
 ---
+(a2-how-to-ask-wish-and-advise-politely)=
 # Ask, wish and advise politely
 
 Politeness in German softens a request rather than lengthening it. The same small set of forms covers asking for something, expressing a wish, and offering gentle advice.
@@ -59,7 +60,9 @@ Könnten/Würden are safer for politeness. Use Sie formally; du informally.
 
 ## Related articles
 
-- [](/a2/grammar/verbs/konjunktiv-ii.md)
-- [](/a2/grammar/sub-clauses/finalsaetze.md)
-- [](/a2/grammar/verbs/modalverben-praeteritum.md)
-- [](/a2/grammar/pronouns/doch-negative-fragen.md)
+:::{related-articles}
+a2-grammar-verbs-konjunktiv-ii
+a2-grammar-sub-clauses-finalsaetze
+a2-grammar-verbs-modalverben-praeteritum
+a2-grammar-pronouns-doch-negative-fragen
+:::

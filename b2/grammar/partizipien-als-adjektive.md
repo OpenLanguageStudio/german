@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b2-grammar-partizipien-als-adjektive)=
 # Partizipien als Adjektive
 
 At B2, participles help you compress information and sound more natural in formal writing, reports, and precise descriptions. You can place *Partizip I* or *Partizip II* directly before a noun, but then the form behaves like an adjective and needs the correct adjective ending.
@@ -169,7 +170,9 @@ If a relative clause only adds compact descriptive information, a participial ph
 
 ## Related articles
 
-- [](/b1/grammar/partizip-als-adjektiv.md) {level}`B1`
-- [](/b2/grammar/zustandspassiv.md)
-- [](/b2/grammar/passiv-und-passiversatzformen.md)
-- [](/a2/grammar/adjectives/adjektivendungen.md) {level}`A2`
+:::{related-articles}
+b1-grammar-partizip-als-adjektiv
+b2-grammar-zustandspassiv
+b2-grammar-passiv-und-passiversatzformen
+a2-grammar-adjectives-adjektivendungen
+:::

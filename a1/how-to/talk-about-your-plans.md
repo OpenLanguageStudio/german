@@ -1,6 +1,5 @@
 ---
 target-title: Über Pläne sprechen
-related: [/a1/grammar/verbs/koennen-muessen-wollen, /a1/grammar/sentence-structure/verb-position-2]
 tags: [plans and invitations, time and dates, leisure]
 skills: [a1-time-and-plans]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-talk-about-your-plans)=
 # Talk about your plans
 
 Talking about plans in German needs no new tense at first. The present tense and a time word carry them: *Morgen arbeite ich*, *Am Sonntag esse ich bei meiner Mutter*.
@@ -48,7 +48,7 @@ A plan is either fixed or wanted. A fixed plan, with a day or a time attached, i
 
 English often puts a plan in the present: *I'm working tomorrow*. German does the same with its one present form: *Ich arbeite morgen*. The future in German has its own form with *werden*, but a plan with a day attached rarely needs it.
 
-When the time word comes first, the verb stays in second place: *Morgen arbeite ich*. [The verb in second position](/a1/grammar/sentence-structure/verb-position-2.md) explains the order.
+When the time word comes first, the verb stays in second place: *Morgen arbeite ich*. [The verb in second position](#a1-grammar-sentence-structure-verb-position-2) explains the order.
 
 :::{ol-examples}
 :presenters: emilia
@@ -123,9 +123,9 @@ Ich will ein Buch über Nachtzüge schreiben.
 
 ## Wanted plans with *wollen*
 
-A plan someone wants takes *wollen* (to want), one of the [modal verbs](/a1/grammar/verbs/koennen-muessen-wollen.md). *Will* stands second and the main verb goes to the end: *Ich will ein Café aufmachen*.
+A plan someone wants takes *wollen* (to want), one of the [modal verbs](#a1-grammar-verbs-koennen-muessen-wollen). *Will* stands second and the main verb goes to the end: *Ich will ein Café aufmachen*.
 
-*Ich will* is fine for one's own plans. For asking for something, the softer *Ich möchte* is the usual choice, and [*möchten*](/a1/grammar/verbs/moechten.md) covers it.
+*Ich will* is fine for one's own plans. For asking for something, the softer *Ich möchte* is the usual choice, and [*möchten*](#a1-grammar-verbs-moechten) covers it.
 
 :::{ol-examples}
 :presenters: deniz
@@ -203,7 +203,14 @@ Hast du schon Pläne?
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Morgen ich arbeite.* → Morgen **arbeite ich**. (learn more in [The verb in second position](/a1/grammar/sentence-structure/verb-position-2.md))
+- *\*Morgen ich arbeite.* → Morgen **arbeite ich**. (learn more in [The verb in second position](#a1-grammar-sentence-structure-verb-position-2))
 - *\*Ich will morgen arbeiten* for "I will work tomorrow" → Ich **arbeite** morgen. (*will* means "want")
-- *\*Ich will gehen ins Kino.* → Ich will ins Kino **gehen**. (learn more in [Modal verbs](/a1/grammar/verbs/koennen-muessen-wollen.md))
+- *\*Ich will gehen ins Kino.* → Ich will ins Kino **gehen**. (learn more in [Modal verbs](#a1-grammar-verbs-koennen-muessen-wollen))
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-grammar-verbs-koennen-muessen-wollen
+a1-grammar-sentence-structure-verb-position-2
 :::

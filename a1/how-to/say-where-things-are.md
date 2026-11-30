@@ -1,6 +1,5 @@
 ---
 target-title: Sagen, wo etwas ist
-related: [/a1/grammar/prepositions/wechselpraepositionen, /a1/grammar/verbs/es-gibt]
 tags: [home, directions]
 skills: [a1-get-around, a1-cases]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-say-where-things-are)=
 # Say where things are
 
 Saying where things are in German starts with one question, *Wo ist …?*, about keys, people or shops. The answer is a short place phrase such as *auf dem Tisch*, *im Kühlschrank* or *in der Nähe*.
@@ -29,7 +29,7 @@ Each place phrase is a small word for the position, such as *auf* (on) or *neben
 
 ### At home
 
-*Der Tisch* becomes *auf dem Tisch*, and *die Tür* becomes *an der Tür*. After these position words, *der* and *das* turn into *dem*, and *die* into *der*. [Two-way prepositions](/a1/grammar/prepositions/wechselpraepositionen.md) explains why.
+*Der Tisch* becomes *auf dem Tisch*, and *die Tür* becomes *an der Tür*. After these position words, *der* and *das* turn into *dem*, and *die* into *der*. [Two-way prepositions](#a1-grammar-prepositions-wechselpraepositionen) explains why.
 
 | Phrase | Notes |
 |---|---|
@@ -120,7 +120,7 @@ Nein, sie ist noch in der Schule.
 
 ## Around the neighbourhood
 
-A person who works in a café gets asked where things are all day, inside and out on the street. *Es gibt* (there is) says that something exists nearby. [*es gibt*](/a1/grammar/verbs/es-gibt.md) covers it in full.
+A person who works in a café gets asked where things are all day, inside and out on the street. *Es gibt* (there is) says that something exists nearby. [*es gibt*](#a1-grammar-verbs-es-gibt) covers it in full.
 
 :::{culture-note}
 In a German café, the toilet is often down a corridor or in the basement, and a sign may say only *WC*. Asking *Wo ist die Toilette?* at the counter is completely normal.
@@ -191,7 +191,14 @@ Hier ist es, auf der Karte.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Die Milch ist in Kühlschrank.* → Die Milch ist **im** Kühlschrank. (the place phrase keeps its article, here shortened to *im*; learn more in [Contracted prepositions](/a1/grammar/prepositions/kurzformen.md))
-- *\*Der Schlüssel ist auf den Tisch.* → Der Schlüssel ist auf **dem** Tisch. (a place takes *dem*, not *den*; learn more in [Two-way prepositions](/a1/grammar/prepositions/wechselpraepositionen.md))
-- *\*Lana ist nach Hause.* → Lana ist **zu** Hause. (*nach Hause* is where someone goes; learn more in [Local prepositions with dative](/a1/grammar/prepositions/lokale-praepositionen-dativ.md))
+- *\*Die Milch ist in Kühlschrank.* → Die Milch ist **im** Kühlschrank. (the place phrase keeps its article, here shortened to *im*; learn more in [Contracted prepositions](#a1-grammar-prepositions-kurzformen))
+- *\*Der Schlüssel ist auf den Tisch.* → Der Schlüssel ist auf **dem** Tisch. (a place takes *dem*, not *den*; learn more in [Two-way prepositions](#a1-grammar-prepositions-wechselpraepositionen))
+- *\*Lana ist nach Hause.* → Lana ist **zu** Hause. (*nach Hause* is where someone goes; learn more in [Local prepositions with dative](#a1-grammar-prepositions-lokale-praepositionen-dativ))
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-grammar-prepositions-wechselpraepositionen
+a1-grammar-verbs-es-gibt
 :::

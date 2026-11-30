@@ -1,6 +1,5 @@
 ---
 target-title: Bitten und antworten
-related: [/a1/grammar/verbs/koennen-muessen-wollen, choose-between-du-and-sie]
 tags: [politeness, asking for help]
 skills: [a1-get-things-done]
 myst:
@@ -12,11 +11,12 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-make-and-answer-requests)=
 # Make and answer requests
 
 Polite requests in German are mostly questions with *können* (can) and a *bitte*. The answer is a quick yes, such as *Ja, gern*, or a no that starts with *Tut mir leid*.
 
-As in English, a request sounds friendlier as a question than as an order. Who is being asked decides the question: strangers and staff get *Können Sie …?*, and friends and family get *Kannst du …?* [Choose between du and Sie](choose-between-du-and-sie.md) covers the choice.
+As in English, a request sounds friendlier as a question than as an order. Who is being asked decides the question: strangers and staff get *Können Sie …?*, and friends and family get *Kannst du …?* [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers the choice.
 
 ## When to use it
 
@@ -29,7 +29,7 @@ As in English, a request sounds friendlier as a question than as an order. Who i
 
 ### Asking
 
-*Können* is a [modal verb](/a1/grammar/verbs/koennen-muessen-wollen.md): it comes first in the question, and the verb for the action goes to the very end. *Bitte* can sit almost anywhere in the middle.
+*Können* is a [modal verb](#a1-grammar-verbs-koennen-muessen-wollen): it comes first in the question, and the verb for the action goes to the very end. *Bitte* can sit almost anywhere in the middle.
 
 :::::{tab-set}
 
@@ -133,7 +133,7 @@ Bitte schön!
 
 ## Asking family and friends
 
-With *du*, requests are shorter. A short instruction with *bitte*, such as *Gib mir bitte das Salz*, is normal at home. It is the *du* form of [the imperative](/a1/grammar/verbs/imperativ.md).
+With *du*, requests are shorter. A short instruction with *bitte*, such as *Gib mir bitte das Salz*, is normal at home. It is the *du* form of [the imperative](#a1-grammar-verbs-imperativ).
 
 :::{audio-examples}
 :track: a1/how-to/make-and-answer-requests-informally
@@ -203,6 +203,13 @@ Bitte, gern.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Kannst du helfen mir?* → Kannst du **mir helfen**? (the action verb goes to the end; learn more in [Modal verbs können, müssen, wollen](/a1/grammar/verbs/koennen-muessen-wollen.md))
-- *\*Bitte helfen mir.* → **Helfen Sie mir** bitte. (the formal instruction needs *Sie*; learn more in [The imperative](/a1/grammar/verbs/imperativ.md))
+- *\*Kannst du helfen mir?* → Kannst du **mir helfen**? (the action verb goes to the end; learn more in [Modal verbs können, müssen, wollen](#a1-grammar-verbs-koennen-muessen-wollen))
+- *\*Bitte helfen mir.* → **Helfen Sie mir** bitte. (the formal instruction needs *Sie*; learn more in [The imperative](#a1-grammar-verbs-imperativ))
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-grammar-verbs-koennen-muessen-wollen
+a1-how-to-choose-between-du-and-sie
 :::

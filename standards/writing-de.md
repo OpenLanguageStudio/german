@@ -1,3 +1,4 @@
+(standards-writing-de)=
 # Writing rules: German
 
 These rules apply to the German coursebook only. They add to the global writing rules in the

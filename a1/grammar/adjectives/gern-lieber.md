@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-adjectives-gern-lieber)=
 # *gern*, *lieber*, *am liebsten*
 
 *Gern* says that someone likes doing something. *Lieber* (prefer) and *am liebsten* (most of all) rank those likes, so the three words form one ladder.
@@ -156,5 +157,7 @@ Ich bleibe heute lieber zu Hause.
 
 ## Related articles
 
-- [](/a1/how-to/talk-about-likes-and-dislikes.md)
-- [](/a1/grammar/sentence-structure/verb-position-2.md)
+:::{related-articles}
+a1-how-to-talk-about-likes-and-dislikes
+a1-grammar-sentence-structure-verb-position-2
+:::

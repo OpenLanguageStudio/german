@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-adjectives-praedikative-adjektive)=
 # Predicate adjectives
 
 Predicate adjectives are the simplest way to describe anything in German: *sein* plus an adjective, as in *Das Haus ist groß*.
@@ -159,5 +160,7 @@ Alles ist in Ordnung.
 
 ## Related articles
 
-- [](/a1/grammar/verbs/sein-und-haben.md)
-- [](/a1/grammar/sentence-structure/negation.md)
+:::{related-articles}
+a1-grammar-verbs-sein-und-haben
+a1-grammar-sentence-structure-negation
+:::

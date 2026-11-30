@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-sentence-structure-fragen)=
 # Yes/no questions and W-questions
 
 German builds questions with {term}`word order` alone, with no helper like English *do* or *does*. There are two patterns: yes/no questions and W-questions.
@@ -141,5 +142,7 @@ Ja, das verstehe ich.
 
 ## Related articles
 
-- [](/a1/grammar/question-words/fragepronomen.md)
-- [](/a1/grammar/question-words/fragewoerter-umstaende.md)
+:::{related-articles}
+a1-grammar-question-words-fragepronomen
+a1-grammar-question-words-fragewoerter-umstaende
+:::

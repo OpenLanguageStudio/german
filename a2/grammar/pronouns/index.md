@@ -5,6 +5,7 @@ myst:
     description: "A2 German grammar: pronouns, indefinite pronouns for people and things, question words, and particles."
     keywords: "german, a2, grammar, pronouns, pronomen, man, jemand, niemand, etwas, nichts, doch"
 ---
+(a2-grammar-pronouns-index)=
 # Pronouns
 
 Pronouns replace or refer to nouns. At A2 level you learn indefinite pronouns for people and things, question word compounds, and the particle *doch*.

@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-cases-genitiv-name-s)=
 # Genitiv bei Namen
 
 You can show that something belongs to someone by placing their name directly in front of the object and adding **-s**. It works a lot like the English possessive (*Tom's book*), but with one key difference: in German you write the -s with **no apostrophe**.
@@ -289,4 +290,6 @@ Das ist Ellas Geheimnis.
 
 ## Related articles
 
-- [](/b1/grammar/genitiv.md) {level}`B1`
+:::{related-articles}
+b1-grammar-genitiv
+:::

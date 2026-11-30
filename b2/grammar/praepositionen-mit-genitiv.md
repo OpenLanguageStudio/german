@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b2-grammar-praepositionen-mit-genitiv)=
 # Präpositionen mit Genitiv
 
 At B2, genitive prepositions help you sound more precise and more formal, especially in reports, academic writing, and professional communication. You can use them to locate events in time, describe boundaries in space, explain causes, and express contrast. In everyday speech, several of these prepositions are often used with dative, but written standard German usually prefers genitive.
@@ -201,8 +202,10 @@ Use the link below to practice the full topic interactively.
 
 ## Related articles
 
-- [](/b2/grammar/konnektor-waehrend.md)
-- [](/b2/grammar/nominalisierung.md)
-- [](/b1/grammar/genitiv.md) {level}`B1`
-- [](/b1/grammar/wegen-trotz.md) {level}`B1`
-- [](/b1/grammar/zeitangaben-praepositionen.md) {level}`B1`
+:::{related-articles}
+b2-grammar-konnektor-waehrend
+b2-grammar-nominalisierung
+b1-grammar-genitiv
+b1-grammar-wegen-trotz
+b1-grammar-zeitangaben-praepositionen
+:::

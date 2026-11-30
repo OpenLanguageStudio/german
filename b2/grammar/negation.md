@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b2-grammar-negation)=
 # Negation
 
 At B2, negation is not only about saying no. It also covers how German builds negative meaning inside words, and how the exact position of **nicht** shifts focus. That precision is what discussions, reports, and nuanced everyday communication depend on.
@@ -233,9 +234,11 @@ Click the link below to practice everything from this page with an interactive t
 
 ## Related articles
 
-- [](/b2/grammar/wortstellung-im-satz.md)
-- [](/b1/grammar/brauchen-zu-infinitiv.md) {level}`B1`
-- [](/a2/grammar/pronouns/doch-negative-fragen.md) {level}`A2`
-- [](/b2/grammar/indefinitpronomen.md)
-- [](/b2/grammar/zweiteilige-konnektoren.md)
-- [](/b2/grammar/nomen-verb-verbindungen.md)
+:::{related-articles}
+b2-grammar-wortstellung-im-satz
+b1-grammar-brauchen-zu-infinitiv
+a2-grammar-pronouns-doch-negative-fragen
+b2-grammar-indefinitpronomen
+b2-grammar-zweiteilige-konnektoren
+b2-grammar-nomen-verb-verbindungen
+:::

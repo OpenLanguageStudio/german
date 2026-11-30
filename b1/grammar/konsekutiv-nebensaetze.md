@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-konsekutiv-nebensaetze)=
 # Konsekutiv Nebensätze
 
 *Konsekutiv* structures help you say what happens as a result of something. At B1 level, you mainly need two patterns: result adverbs like *deshalb* and *deswegen*, and result clauses with *sodass* or *so ... dass*.
@@ -243,7 +244,9 @@ Sie spricht kein Deutsch, deshalb verstehen wir sie nicht.
 
 ## Related articles
 
-- [](/a2/grammar/sub-clauses/konnektoren.md) {level}`A2`
-- [](/b1/grammar/kausal-nebensaetze.md)
-- [](/b1/how-to/express-consequences.md)
-- [](/b1/how-to/talk-about-goals-and-purpose.md)
+:::{related-articles}
+a2-grammar-sub-clauses-konnektoren
+b1-grammar-kausal-nebensaetze
+b1-how-to-express-consequences
+b1-how-to-talk-about-goals-and-purpose
+:::

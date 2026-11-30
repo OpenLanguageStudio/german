@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-writing-email-informal-1)=
 # An email to a friend
 
 An informal email to a friend runs on *du*: a warm greeting, real questions, a line or two of news, and a quick sign-off.
@@ -96,4 +97,6 @@ Two habits are worth keeping: fill the *Betreff* line with two or three words, a
 
 ## Related articles
 
-- [](/a1/grammar/pronouns/anredeformen.md)
+:::{related-articles}
+a1-grammar-pronouns-anredeformen
+:::

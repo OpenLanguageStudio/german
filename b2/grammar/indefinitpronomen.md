@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b2-grammar-indefinitpronomen)=
 # Indefinitpronomen
 
 At B2, the job goes well beyond simple words like *jemand* or *etwas*. The choice of form now answers to register, precision, and structure: neutral vs colloquial, person vs thing, and lexical negation vs sentence negation. Getting it right is what sounds exact in discussion, writing, and everyday argumentation.
@@ -253,7 +254,9 @@ Click the link below to practice everything from this page with an interactive t
 
 ## Related articles
 
-- [](/b2/grammar/negation.md)
-- [](/b2/grammar/relativsaetze-mit-wer.md)
-- [](/a2/grammar/pronouns/pronomen-man-jemand-niemand.md) {level}`A2`
-- [](/a2/grammar/pronouns/pronomen-alles-etwas-nichts.md) {level}`A2`
+:::{related-articles}
+b2-grammar-negation
+b2-grammar-relativsaetze-mit-wer
+a2-grammar-pronouns-pronomen-man-jemand-niemand
+a2-grammar-pronouns-pronomen-alles-etwas-nichts
+:::

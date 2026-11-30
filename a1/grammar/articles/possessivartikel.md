@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-articles-possessivartikel)=
 # Possessive articles
 
 A possessive article says who something belongs to: German *mein*, *dein*, *sein* and *ihr* match English *my*, *your*, *his* and *her*. Each person has its own word.
@@ -17,7 +18,7 @@ The word depends on the owner, and the ending depends on the {term}`noun` that f
 :::{admonition} Prerequisites
 :class: note
 Before reading this article, make sure you are comfortable with:
-- [](/a1/grammar/articles/unbestimmter-artikel.md)
+- [](#a1-grammar-articles-unbestimmter-artikel)
 :::
 
 ## One word per person
@@ -171,5 +172,7 @@ Unsere Lehrerin kommt aus Wien.
 
 ## Related articles
 
-- [](/a1/grammar/pronouns/personalpronomen-nominativ.md)
-- [](/a1/grammar/cases/akkusativ.md)
+:::{related-articles}
+a1-grammar-pronouns-personalpronomen-nominativ
+a1-grammar-cases-akkusativ
+:::

@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-adjektive-ohne-artikel)=
 # Adjektive ohne Artikel
 
 When a German noun stands alone, with no definite or indefinite article, the adjective before it has to do all the work. It must signal the gender, case, and number of the noun on its own. These endings are called **strong endings** (*starke Endungen*).
@@ -130,8 +131,10 @@ Drei **lange** Meetings in einem Tag sind anstrengend.
 
 ## Related articles
 
-- [](/a2/grammar/adjectives/adjektivendungen.md) {level}`A2`
-- [](/b1/grammar/komparativ-superlativ.md)
-- [](/b1/grammar/adjektive-als-nomen.md)
-- [](/b1/grammar/partizip-als-adjektiv.md)
-- [](/b1/how-to/give-an-opinion.md)
+:::{related-articles}
+a2-grammar-adjectives-adjektivendungen
+b1-grammar-komparativ-superlativ
+b1-grammar-adjektive-als-nomen
+b1-grammar-partizip-als-adjektiv
+b1-how-to-give-an-opinion
+:::

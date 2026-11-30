@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-sub-clauses-konnektoren)=
 # Konnektoren: denn, deshalb, trotzdem
 
 These three connectors let you join two statements and signal a logical relationship between them. **Denn** introduces a reason, **deshalb** (and its synonyms **darum** and **deswegen**) introduces a result, and **trotzdem** introduces a surprising or unexpected outcome. Each one affects word order differently, so learning how they work is an important step at A2 level.

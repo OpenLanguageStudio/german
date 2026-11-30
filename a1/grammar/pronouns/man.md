@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-pronouns-man)=
 # The pronoun *man*
 
 The pronoun *man* talks about people in general: what one does, what is allowed, how something works. It appears constantly in questions, rules and signs.
@@ -150,5 +151,7 @@ Das kann man verstehen.
 
 ## Related articles
 
-- [](/a1/grammar/verbs/koennen-muessen-wollen.md)
-- [](/a1/grammar/verbs/duerfen-sollen.md)
+:::{related-articles}
+a1-grammar-verbs-koennen-muessen-wollen
+a1-grammar-verbs-duerfen-sollen
+:::

@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-vocabulary-on-the-farm-1)=
 # On the farm
 
 Farm vocabulary in German starts with pictures from childhood: cows, pigs, chickens and a tractor. These words stick because they are images first.
@@ -111,6 +112,8 @@ Die Familie arbeitet jeden Tag.
 
 ## Related articles
 
-- [](/a1/vocabulary/pets-and-animals-1.md)
-- [](/a1/how-to/describe-a-daily-routine.md)
-- [](/a1/vocabulary/in-the-supermarket-1.md)
+:::{related-articles}
+a1-vocabulary-pets-and-animals-1
+a1-how-to-describe-a-daily-routine
+a1-vocabulary-in-the-supermarket-1
+:::

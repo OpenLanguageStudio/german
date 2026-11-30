@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-articles-interrogativartikel)=
 # Interrogative articles
 
 The interrogative article *welcher* asks *which one?* in German when there is a choice between specific options: *Welcher Bus fährt zum Bahnhof?*
@@ -17,8 +18,8 @@ Its endings copy the {term}`definite article`, exactly like those of *dieser*: *
 :::{admonition} Prerequisites
 :class: note
 Before reading this article, make sure you are comfortable with:
-- [](/a1/grammar/articles/bestimmter-artikel.md)
-- [](/a1/grammar/articles/demonstrativartikel.md)
+- [](#a1-grammar-articles-bestimmter-artikel)
+- [](#a1-grammar-articles-demonstrativartikel)
 :::
 
 ## The forms: like *der*, *die*, *das*
@@ -154,4 +155,6 @@ Welches Obst isst du gern?
 
 ## Related articles
 
-- [](/a1/grammar/question-words/fragepronomen.md)
+:::{related-articles}
+a1-grammar-question-words-fragepronomen
+:::

@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b2-grammar-nomen-verben-adjektive-praepositionen)=
 # Nomen, Verben und Adjektive mit Präpositionen
 
 By B2, many fixed combinations like *warten auf* or *interessiert an* are already familiar. What follows is connecting families of words: noun, verb, and adjective patterns that often share a preposition, though not always. Learned as systems rather than one by one, they produce fewer mistakes and a much more natural sound in speech and writing.
@@ -210,8 +211,10 @@ Click the link below to practice everything from this page with an interactive t
 
 ## Related articles
 
-- [](/b2/grammar/nomen-verb-verbindungen.md)
-- [](/b2/grammar/wortstellung-im-satz.md)
-- [](/b1/grammar/verben-mit-praepositionen.md) {level}`B1`
-- [](/a2/grammar/prepositions/verben-mit-praeposition.md) {level}`A2`
-- [](/a2/grammar/prepositions/w-fragen-mit-praeposition.md) {level}`A2`
+:::{related-articles}
+b2-grammar-nomen-verb-verbindungen
+b2-grammar-wortstellung-im-satz
+b1-grammar-verben-mit-praepositionen
+a2-grammar-prepositions-verben-mit-praeposition
+a2-grammar-prepositions-w-fragen-mit-praeposition
+:::

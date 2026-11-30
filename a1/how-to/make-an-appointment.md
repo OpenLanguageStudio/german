@@ -1,6 +1,5 @@
 ---
 target-title: Einen Termin machen
-related: [tell-the-time-and-day, /a1/grammar/prepositions/temporale-praepositionen, /a1/grammar/pronouns/personalpronomen-dativ]
 tags: [appointments, time and dates]
 skills: [a1-time-and-plans]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-make-an-appointment)=
 # Make an appointment
 
 Making an appointment in German takes a day, a time and a yes. Someone suggests a slot, the other person accepts it or offers another, and both repeat it at the end.
@@ -40,7 +40,7 @@ Who the appointment is with decides the words. A doctor's practice or an office 
 
 ### Asking about a time
 
-*Passt Ihnen …?* and *Passt dir …?* both mean "Does … suit you?". The person asked is in the {term}`dative <dative case>`, so the words are *Ihnen* and *dir*. [Personal pronouns: dative](/a1/grammar/pronouns/personalpronomen-dativ.md) has the full set.
+*Passt Ihnen …?* and *Passt dir …?* both mean "Does … suit you?". The person asked is in the {term}`dative <dative case>`, so the words are *Ihnen* and *dir*. [Personal pronouns: dative](#a1-grammar-pronouns-personalpronomen-dativ) has the full set.
 
 :::::{tab-set}
 
@@ -76,7 +76,7 @@ Passt dir drei Uhr?
 
 ## At the doctor's practice
 
-Days take *am* and clock times take *um*: *am Dienstag um zehn*. [Temporal prepositions](/a1/grammar/prepositions/temporale-praepositionen.md) covers both. Repeating the day and time at the end makes sure both sides wrote down the same slot. A formal phone call ends with *Auf Wiederhören*, "until we hear each other again".
+Days take *am* and clock times take *um*: *am Dienstag um zehn*. [Temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen) covers both. Repeating the day and time at the end makes sure both sides wrote down the same slot. A formal phone call ends with *Auf Wiederhören*, "until we hear each other again".
 
 Here Max Lehmann phones the practice where Lina Haddad works.
 
@@ -201,6 +201,14 @@ Okay. Bis Samstag!
 :::{admonition} Common mistakes
 :class: caution
 
-- Hearing *halb neun* as 9.30. → *halb neun* is **8.30**. (learn more in [Tell the time and day](tell-the-time-and-day.md))
-- *\*Passt du Montag?* → Passt **dir** Montag? (the person asked is in the dative; learn more in [Personal pronouns: dative](/a1/grammar/pronouns/personalpronomen-dativ.md))
+- Hearing *halb neun* as 9.30. → *halb neun* is **8.30**. (learn more in [Tell the time and day](#a1-how-to-tell-the-time-and-day))
+- *\*Passt du Montag?* → Passt **dir** Montag? (the person asked is in the dative; learn more in [Personal pronouns: dative](#a1-grammar-pronouns-personalpronomen-dativ))
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-how-to-tell-the-time-and-day
+a1-grammar-prepositions-temporale-praepositionen
+a1-grammar-pronouns-personalpronomen-dativ
 :::

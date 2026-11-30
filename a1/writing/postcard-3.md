@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-writing-postcard-3)=
 # A thank-you note
 
 A thank-you note in German needs three things: what the thanks are for, why it was lovely, and an opening for the next visit.
@@ -89,5 +90,7 @@ Anna
 
 ## Related articles
 
-- [](/a1/grammar/prepositions/fuer-akkusativ.md)
-- [](/a1/how-to/talk-about-the-past.md)
+:::{related-articles}
+a1-grammar-prepositions-fuer-akkusativ
+a1-how-to-talk-about-the-past
+:::

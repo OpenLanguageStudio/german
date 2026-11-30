@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-verbs-reflexive-verben)=
 # Reflexive Verben
 
 A reflexive verb describes an action that comes back to the subject. In simple terms: the person doing the action and the person receiving it are the same. German marks this with a reflexive pronoun.
@@ -277,8 +278,10 @@ Ich unterhalte mich gern mit meinen Freunden.
 
 ## Related articles
 
-- [](/a2/grammar/cases/akkusativ.md)
-- [](/a2/grammar/cases/dativ.md)
-- [](/a2/grammar/prepositions/verben-mit-praeposition.md)
-- [](/a2/how-to/ask-wish-and-advise-politely.md)
-- [](/a2/grammar/prepositions/positionsverben.md)
+:::{related-articles}
+a2-grammar-cases-akkusativ
+a2-grammar-cases-dativ
+a2-grammar-prepositions-verben-mit-praeposition
+a2-how-to-ask-wish-and-advise-politely
+a2-grammar-prepositions-positionsverben
+:::

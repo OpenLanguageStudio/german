@@ -5,6 +5,7 @@ myst:
     description: "A2 German grammar: prepositions, local, temporal, two-way, fixed verb prepositions, and position verbs."
     keywords: "german, a2, grammar, prepositions, praepositionen, wechselpraepositionen, lokale, temporale"
 ---
+(a2-grammar-prepositions-index)=
 # Prepositions
 
 Prepositions connect nouns to the rest of the sentence and control which grammatical case follows. Some always take accusative or dative; others switch depending on meaning.

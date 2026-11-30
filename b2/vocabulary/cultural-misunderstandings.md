@@ -4,6 +4,7 @@ myst:
     description: "B2 topic: Cultural misunderstandings, vocabulary, phrases, a short story, and a dialogue about interpreting behavior and avoiding faux pas."
     keywords: "german, german learning, german language, b2, kultur, missverständnis, faux pas, körpersprache, höflichkeit, small talk"
 ---
+(b2-vocabulary-cultural-misunderstandings)=
 # Cultural misunderstandings
 
 Most cultural misunderstandings come from small things: how direct a criticism is, how much eye contact feels normal, when irony is welcome. This topic collects the words for those moments and for talking about them afterwards, from a *Fauxpas* to *ins Fettnäpfchen treten*.
@@ -73,4 +74,6 @@ Heute denke ich: Interkulturelle Kompetenz besteht aus drei Teilen – beobachte
 
 ## Related articles
 
-- [](/b2/grammar/zweiteilige-konnektoren.md)
+:::{related-articles}
+b2-grammar-zweiteilige-konnektoren
+:::

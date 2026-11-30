@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-konzessiv-nebensaetze)=
 # Konzessiv Nebensätze
 
 Use {conj}`obwohl` to show a contrast to normal expectations. You describe one real fact, but the result in the main clause still happens.
@@ -154,6 +155,8 @@ Quick check:
 
 ## Related articles
 
-- [](/a2/grammar/sub-clauses/konnektoren.md) {level}`A2`
-- [](/b1/grammar/kausal-nebensaetze.md)
-- [](/b1/grammar/wegen-trotz.md)
+:::{related-articles}
+a2-grammar-sub-clauses-konnektoren
+b1-grammar-kausal-nebensaetze
+b1-grammar-wegen-trotz
+:::

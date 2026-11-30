@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-pronouns-personalpronomen-akkusativ)=
 # Personal pronouns: accusative
 
 Personal pronouns change form in the accusative, when they are the {term}`direct object`, just as English *I* becomes *me*: *Ich liebe dich*.
@@ -17,8 +18,8 @@ The direct object is the person or thing an action lands on. The accusative {ter
 :::{admonition} Prerequisites
 :class: note
 Before reading this article, make sure you are comfortable with:
-- [](/a1/grammar/pronouns/personalpronomen-nominativ.md)
-- [](/a1/grammar/cases/akkusativ.md)
+- [](#a1-grammar-pronouns-personalpronomen-nominativ)
+- [](#a1-grammar-cases-akkusativ)
 :::
 
 ## The forms
@@ -155,4 +156,6 @@ Wir sehen euch morgen.
 
 ## Related articles
 
-- [](/a1/grammar/verbs/verben-mit-akkusativ.md)
+:::{related-articles}
+a1-grammar-verbs-verben-mit-akkusativ
+:::

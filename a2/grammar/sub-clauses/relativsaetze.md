@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-sub-clauses-relativsaetze)=
 # Relativsätze – Nominativ und Akkusativ
 
 *Relativsätze* help you add extra information about a noun without starting a new sentence. You will use this all the time in everyday German: describing people, things, places, and objects more clearly.
@@ -413,6 +414,8 @@ Das Bild, das ich male, wird schön.
 
 ## Related articles
 
-- [](/a2/grammar/cases/akkusativ.md)
-- [](/a2/grammar/cases/dativ.md)
-- [](/a2/how-to/ask-indirect-questions.md)
+:::{related-articles}
+a2-grammar-cases-akkusativ
+a2-grammar-cases-dativ
+a2-how-to-ask-indirect-questions
+:::

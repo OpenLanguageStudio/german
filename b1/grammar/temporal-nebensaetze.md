@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-temporal-nebensaetze)=
 # Temporal Nebensätze
 
 Temporal Nebensätze connect two events in time. Five key conjunctions cover the main relationships: *bevor* (before), *bis* (until), *nachdem* (after), *während* (while), and *seit/seitdem* (since). Together they carry stories, processes, and sequences in natural, connected German.
@@ -223,6 +224,8 @@ Wir sehen uns seltener, {conj}`seitdem` er umgezogen {verb}`ist`.
 
 ## Related articles
 
-- [](/b1/grammar/praeteritum.md)
-- [](/b1/how-to/tell-past-events-in-order.md)
-- [](/b1/grammar/zweiteilige-konnektoren.md)
+:::{related-articles}
+b1-grammar-praeteritum
+b1-how-to-tell-past-events-in-order
+b1-grammar-zweiteilige-konnektoren
+:::

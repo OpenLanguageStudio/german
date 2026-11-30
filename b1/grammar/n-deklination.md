@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-n-deklination)=
 # N-Deklination
 
 *N-Deklination* is a common noun pattern in German. A specific group of mostly masculine nouns adds **-(e)n** in all singular cases except nominative. If you learn the main groups, your case endings become much more reliable in everyday speaking and writing.
@@ -242,5 +243,7 @@ Der Chef spricht mit dem Praktikanten.
 
 ## Related articles
 
-- [](/b1/grammar/genitiv.md)
-- [](/b1/grammar/adjektive-als-nomen.md)
+:::{related-articles}
+b1-grammar-genitiv
+b1-grammar-adjektive-als-nomen
+:::

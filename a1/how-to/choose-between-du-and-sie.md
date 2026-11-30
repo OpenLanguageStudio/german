@@ -1,6 +1,5 @@
 ---
 target-title: Duzen oder siezen
-related: [/a1/grammar/pronouns/anredeformen, /a1/grammar/verbs/regelmassige-verben, introduce-yourself]
 tags: [politeness, introductions]
 skills: [a1-meet-people]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-choose-between-du-and-sie)=
 # Choose between du and Sie
 
 *Du* is the informal you in German, for friends, family and children. *Sie* is the formal you in German, for adults met for the first time, staff and officials.
@@ -74,7 +74,7 @@ Ist das dein Fahrrad?
 
 ## How the verb changes
 
-With *du*, the verb ends in *-st*: *du kommst*. With *Sie*, it ends in *-en*, the same form as for *wir* (we): *Sie kommen*. *Sie* always has a capital S. [Regular verbs in the present](/a1/grammar/verbs/regelmassige-verben.md) has all the endings, and [du, ihr or Sie](/a1/grammar/pronouns/anredeformen.md) has the {term}`pronouns <pronoun>`, including *ihr* for several friends.
+With *du*, the verb ends in *-st*: *du kommst*. With *Sie*, it ends in *-en*, the same form as for *wir* (we): *Sie kommen*. *Sie* always has a capital S. [Regular verbs in the present](#a1-grammar-verbs-regelmassige-verben) has all the endings, and [du, ihr or Sie](#a1-grammar-pronouns-anredeformen) has the {term}`pronouns <pronoun>`, including *ihr* for several friends.
 
 :::{audio-examples}
 :track: a1/how-to/choose-between-du-and-sie
@@ -196,7 +196,15 @@ Bis Sonntag, Maria!
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Woher kommst Sie?* → Woher **kommen** Sie? (*Sie* takes the *-en* form; learn more in [Regular verbs in the present](/a1/grammar/verbs/regelmassige-verben.md))
-- *\*Wie heißen sie?* in a message to a stranger → Wie heißen **Sie**? (small *sie* means "she" or "they"; learn more in [du, ihr or Sie](/a1/grammar/pronouns/anredeformen.md))
+- *\*Woher kommst Sie?* → Woher **kommen** Sie? (*Sie* takes the *-en* form; learn more in [Regular verbs in the present](#a1-grammar-verbs-regelmassige-verben))
+- *\*Wie heißen sie?* in a message to a stranger → Wie heißen **Sie**? (small *sie* means "she" or "they"; learn more in [du, ihr or Sie](#a1-grammar-pronouns-anredeformen))
 - *Du* to a shop assistant or an official → **Sie**, until *du* is offered.
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-grammar-pronouns-anredeformen
+a1-grammar-verbs-regelmassige-verben
+a1-how-to-introduce-yourself
 :::

@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-vocabulary-the-human-body-1)=
 # The human body
 
 Body vocabulary in German earns its keep the day something hurts and a pharmacist asks where. This pack maps the body from head to foot.
@@ -110,5 +111,7 @@ Was tut dir weh?
 
 ## Related articles
 
-- [](/a1/how-to/say-how-you-feel.md)
-- [](/a1/grammar/other/nomen-genus-plural.md)
+:::{related-articles}
+a1-how-to-say-how-you-feel
+a1-grammar-other-nomen-genus-plural
+:::

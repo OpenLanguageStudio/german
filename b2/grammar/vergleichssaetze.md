@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b2-grammar-vergleichssaetze)=
 # Vergleichssätze
 
 At B2, you often need to compare ideas precisely, not just people or objects. Vergleichssätze help you show equality, difference, and proportional change in arguments, reports, and everyday conversation. The key is choosing the right connector and keeping the sentence structure consistent.
@@ -205,10 +206,12 @@ Use the link below to practice the full topic interactively.
 
 ## Related articles
 
-- [](/b2/grammar/irreale-vergleichssaetze.md)
-- [](/b2/grammar/wortstellung-im-satz.md)
-- [](/b1/grammar/je-desto.md) {level}`B1`
-- [](/a2/grammar/adjectives/vergleiche-als-wie.md) {level}`A2`
-- [](/b2/grammar/konnektor-waehrend.md)
-- [](/b2/grammar/modalsaetze.md)
-- [](/b2/grammar/zweiteilige-konnektoren.md)
+:::{related-articles}
+b2-grammar-irreale-vergleichssaetze
+b2-grammar-wortstellung-im-satz
+b1-grammar-je-desto
+a2-grammar-adjectives-vergleiche-als-wie
+b2-grammar-konnektor-waehrend
+b2-grammar-modalsaetze
+b2-grammar-zweiteilige-konnektoren
+:::

@@ -1,6 +1,5 @@
 ---
 target-title: Zählen und Zahlen sagen
-related: [shop-and-pay, tell-the-time-and-day, /a1/grammar/other/ordinalzahlen-datum]
 tags: [numbers, personal details]
 skills: [a1-everyday-words, a1-meet-people]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-count-and-give-numbers)=
 # Count and give numbers
 
 German numbers up to a hundred come from about twenty words and one pattern. Ages, phone numbers, prices, bus numbers and years all use them.
@@ -151,7 +151,7 @@ tausend
 
 ## Years and phone numbers
 
-Years in German are said in hundreds before 2000: 1993 is *neunzehnhundertdreiundneunzig* (nineteen hundred and ninety-three), where English says "nineteen ninety-three". From 2000 on, it is a thousand plus the rest: 2015 is *zweitausendfünfzehn*. Phone numbers are read digit by digit or in pairs. On the phone, *zwo* often replaces *zwei*, because *zwei* and *drei* sound alike. More on giving a number is in [Give your personal details](give-your-personal-details.md).
+Years in German are said in hundreds before 2000: 1993 is *neunzehnhundertdreiundneunzig* (nineteen hundred and ninety-three), where English says "nineteen ninety-three". From 2000 on, it is a thousand plus the rest: 2015 is *zweitausendfünfzehn*. Phone numbers are read digit by digit or in pairs. On the phone, *zwo* often replaces *zwei*, because *zwei* and *drei* sound alike. More on giving a number is in [Give your personal details](#a1-how-to-give-your-personal-details).
 
 :::{audio-examples}
 :track: a1/how-to/count-and-give-numbers-in-use
@@ -220,4 +220,12 @@ Null, drei, null, dreiundzwanzig, zwölf, fünfzig, dreiundzwanzig.
 - *\*einsundzwanzig* → **einundzwanzig** (*eins* loses its *s* inside a number)
 - *\*sechszehn*, *\*siebenzehn* → **sechzehn**, **siebzehn**
 - *\*in 2015* → **2015** or **im Jahr 2015** (a bare year takes no *in*)
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-how-to-shop-and-pay
+a1-how-to-tell-the-time-and-day
+a1-grammar-other-ordinalzahlen-datum
 :::

@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b2-grammar-relativsaetze-mit-wer)=
 # Relativsätze mit wer
 
 *Wer/wen/wem* clauses do not refer to one specific noun like *der Mann* or *die Frau*. They make a general statement about people, often with a structure like *Wer ..., der ...*. At B2, this helps you sound concise in arguments, comments, and proverb-like sentences.
@@ -191,8 +192,10 @@ Click the link below to practice everything from this page with an interactive t
 
 ## Related articles
 
-- [](/b2/grammar/wortstellung-im-satz.md)
-- [](/b1/grammar/relativsaetze.md) {level}`B1`
-- [](/b1/grammar/relativsaetze-was-wo.md) {level}`B1`
-- [](/a2/grammar/sub-clauses/relativsaetze.md) {level}`A2`
-- [](/b2/grammar/indefinitpronomen.md)
+:::{related-articles}
+b2-grammar-wortstellung-im-satz
+b1-grammar-relativsaetze
+b1-grammar-relativsaetze-was-wo
+a2-grammar-sub-clauses-relativsaetze
+b2-grammar-indefinitpronomen
+:::

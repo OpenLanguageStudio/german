@@ -37,6 +37,7 @@ skills:
 html_theme.sidebar_secondary.remove:
 ---
 
+(a1-index)=
 # A1
 
 A1 is the first CEFR level, for learners starting German from nothing. It covers the language of the first days in a German-speaking place: names, numbers, food, directions and the basic sentence.

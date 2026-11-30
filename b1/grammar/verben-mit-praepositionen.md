@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-verben-mit-praepositionen)=
 # Verben mit Präpositionen und Nebensatz
 
 Many German verbs come with a fixed preposition, such as warten auf, denken an, or sich freuen über. When that preposition is followed by a whole clause instead of a noun, German usually adds a linking form like darauf, daran, or damit. That linking form is what connects such verbs to dass-clauses, questions, and zu-infinitive clauses in natural B1 German.
@@ -193,7 +194,9 @@ Only shorten to a zu-infinitive when the same person or thing is responsible for
 
 ## Related articles
 
-- [](/b1/grammar/pronominaladverbien.md)
-- [](/a2/grammar/prepositions/verben-mit-praeposition.md) {level}`A2`
-- [](/a2/grammar/prepositions/w-fragen-mit-praeposition.md) {level}`A2`
-- [](/a2/grammar/sub-clauses/index.md) {level}`A2`
+:::{related-articles}
+b1-grammar-pronominaladverbien
+a2-grammar-prepositions-verben-mit-praeposition
+a2-grammar-prepositions-w-fragen-mit-praeposition
+a2-grammar-sub-clauses-index
+:::

@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-zeitangaben-praepositionen)=
 # Zeitangaben – Präpositionen
 
 When you want to talk about *when* something happens, *how long* it lasts, or *how much time* has passed, German uses specific prepositions. Most of these take the **dative** case; a smaller group takes the **genitive**. Learning which preposition fits which situation will help you express yourself precisely and naturally.
@@ -275,6 +276,8 @@ Während der Vorlesung macht sie Notizen.
 
 ## Related articles
 
-- [](/a2/grammar/prepositions/temporale-praepositionen.md) {level}`A2`
-- [](/b1/grammar/genitiv.md)
-- [](/b1/how-to/tell-past-events-in-order.md)
+:::{related-articles}
+a2-grammar-prepositions-temporale-praepositionen
+b1-grammar-genitiv
+b1-how-to-tell-past-events-in-order
+:::

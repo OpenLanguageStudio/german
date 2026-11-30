@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-infinitiv-mit-zu)=
 # Infinitiv mit „zu"
 
 The infinitive with *„zu“* links two actions in a single sentence without two full clauses. After certain verbs, adjectives, and noun expressions, *zu* plus the infinitive carries the second action. The construction shows up in almost every conversation and text at B1 level.
@@ -414,6 +415,8 @@ Sie hat schon lange die Idee, ein Café zu eröffnen.
 
 ## Related articles
 
-- [](/b1/grammar/brauchen-zu-infinitiv.md)
-- [](/b1/grammar/lassen-infinitiv.md)
-- [](/b1/how-to/talk-about-goals-and-purpose.md)
+:::{related-articles}
+b1-grammar-brauchen-zu-infinitiv
+b1-grammar-lassen-infinitiv
+b1-how-to-talk-about-goals-and-purpose
+:::

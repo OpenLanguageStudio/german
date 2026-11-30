@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b2-grammar-wortstellung-im-satz)=
 # Wortstellung im Satz
 
 At B2, correct grammar is not enough. Word order also has to sound natural and match the communicative goal. This page sets out how to organise the *Mittelfeld* (the part between the finite verb and the verb at the end), which is where German gains its precision and fluency.
@@ -166,22 +167,24 @@ Click the link below to practice everything from this page with an interactive t
 
 ## Related articles
 
-- [](/b2/grammar/zustandspassiv.md)
-- [](/b2/grammar/nomen-verben-adjektive-praepositionen.md)
-- [](/b1/grammar/verben-mit-praepositionen.md) {level}`B1`
-- [](/b1/grammar/relativsaetze.md) {level}`B1`
-- [](/a2/grammar/cases/verben-mit-dativ-akkusativ.md) {level}`A2`
-- [](/a2/grammar/prepositions/wechselpraepositionen.md) {level}`A2`
-- [](/b2/grammar/negation.md)
-- [](/b2/grammar/modalsaetze.md)
-- [](/b2/grammar/modalpartikeln.md)
-- [](/b2/grammar/konnektor-waehrend.md)
-- [](/b2/grammar/zweiteilige-konnektoren.md)
-- [](/b2/grammar/infinitivkonnektoren.md)
-- [](/b2/grammar/das-wort-es.md)
-- [](/b2/grammar/indirekte-rede.md)
-- [](/b2/grammar/nomen-verb-verbindungen.md)
-- [](/b2/grammar/irreale-vergleichssaetze.md)
-- [](/b2/grammar/vergleichssaetze.md)
-- [](/b2/grammar/relativsaetze-mit-wer.md)
-- [](/b2/grammar/nominalisierung.md)
+:::{related-articles}
+b2-grammar-zustandspassiv
+b2-grammar-nomen-verben-adjektive-praepositionen
+b1-grammar-verben-mit-praepositionen
+b1-grammar-relativsaetze
+a2-grammar-cases-verben-mit-dativ-akkusativ
+a2-grammar-prepositions-wechselpraepositionen
+b2-grammar-negation
+b2-grammar-modalsaetze
+b2-grammar-modalpartikeln
+b2-grammar-konnektor-waehrend
+b2-grammar-zweiteilige-konnektoren
+b2-grammar-infinitivkonnektoren
+b2-grammar-das-wort-es
+b2-grammar-indirekte-rede
+b2-grammar-nomen-verb-verbindungen
+b2-grammar-irreale-vergleichssaetze
+b2-grammar-vergleichssaetze
+b2-grammar-relativsaetze-mit-wer
+b2-grammar-nominalisierung
+:::

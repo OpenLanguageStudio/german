@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-praeteritum)=
 # Präteritum
 
 The *Präteritum* is the simple past tense you encounter whenever you read German, in novels, newspapers, fairy tales, and formal reports. While spoken German generally prefers the *Perfekt* for completed actions, the *Präteritum* is the standard written narrative tense, and a small but important group of verbs (*sein*, *haben*, *werden*, modals) use it in everyday speech too.
@@ -367,5 +368,7 @@ Er sollte mehr lernen.
 
 ## Related articles
 
-- [](/b1/grammar/plusquamperfekt.md)
-- [](/b1/grammar/temporal-nebensaetze.md)
+:::{related-articles}
+b1-grammar-plusquamperfekt
+b1-grammar-temporal-nebensaetze
+:::

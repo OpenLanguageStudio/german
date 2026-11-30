@@ -1,6 +1,5 @@
 ---
 target-title: Jemanden vorstellen
-related: [talk-about-family, /a1/grammar/verbs/regelmassige-verben, /a1/grammar/articles/possessivartikel]
 tags: [introductions, family, work]
 skills: [a1-meet-people]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-introduce-someone-else)=
 # Introduce someone else
 
 Two words introduce someone in German: *Das ist …*, followed by a name. A sentence or two with *er* (he) or *sie* (she) then says where the person comes from and what they do.
@@ -48,7 +48,7 @@ The sentences of a self-introduction carry over with one change. After *er* and 
 
 ## Introducing someone at work
 
-At work, an introduction names the person with *Herr* or *Frau* and often gives their role: *mein Chef* (my boss), *meine Kollegin* (my colleague). *Mein* turns into *meine* for a woman, as [Possessive articles](/a1/grammar/articles/possessivartikel.md) explains. Here Tobias introduces his boss and his family at a work party.
+At work, an introduction names the person with *Herr* or *Frau* and often gives their role: *mein Chef* (my boss), *meine Kollegin* (my colleague). *Mein* turns into *meine* for a woman, as [Possessive articles](#a1-grammar-articles-possessivartikel) explains. Here Tobias introduces his boss and his family at a work party.
 
 :::{ol-examples}
 :presenters: tobias
@@ -120,7 +120,7 @@ Wir sind oft zusammen am See.
 
 ## Talking about family and friends
 
-Among friends, first names are enough. *Wer ist das?* asks about someone in a photo or across the room. [Talk about family](talk-about-family.md) has the words for parents, brothers and sisters.
+Among friends, first names are enough. *Wer ist das?* asks about someone in a photo or across the room. [Talk about family](#a1-how-to-talk-about-family) has the words for parents, brothers and sisters.
 
 :::{note}
 *Mein Freund* on its own often means "my boyfriend", and *meine Freundin* "my girlfriend". *Ein Freund* or *eine Freundin* means just "a friend".
@@ -189,7 +189,15 @@ Er studiert Informatik.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Er ist ein Ingenieur.* → Er ist **Ingenieur**. (a job takes no article; learn more in [The zero article](/a1/grammar/articles/nullartikel.md))
+- *\*Er ist ein Ingenieur.* → Er ist **Ingenieur**. (a job takes no article; learn more in [The zero article](#a1-grammar-articles-nullartikel))
 - *\*Das ist meine Eltern.* → Das **sind** meine Eltern. (two people take *sind*)
-- *\*Er sprecht Englisch.* → Er **spricht** Englisch. (the vowel changes; learn more in [Irregular verbs in the present](/a1/grammar/verbs/unregelmaessige-verben.md))
+- *\*Er sprecht Englisch.* → Er **spricht** Englisch. (the vowel changes; learn more in [Irregular verbs in the present](#a1-grammar-verbs-unregelmaessige-verben))
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-how-to-talk-about-family
+a1-grammar-verbs-regelmassige-verben
+a1-grammar-articles-possessivartikel
 :::

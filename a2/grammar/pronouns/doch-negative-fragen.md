@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-pronouns-doch-negative-fragen)=
 # Doch bei Verneinungsfragen
 
 German has a special response word that English does not have: **doch**. It answers a negative question or a negative statement with the positive opposite. Learning it early heads off a lot of daily misunderstandings.
@@ -356,5 +357,7 @@ Doch, es steht draußen.
 
 ## Related articles
 
-- [](/a2/how-to/ask-indirect-questions.md)
-- [](/a2/how-to/ask-wish-and-advise-politely.md)
+:::{related-articles}
+a2-how-to-ask-indirect-questions
+a2-how-to-ask-wish-and-advise-politely
+:::

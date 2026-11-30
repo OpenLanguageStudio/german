@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-vocabulary-at-the-beach-1)=
 # At the beach
 
 Beach vocabulary in German covers a day at the sea: sun, sand, water, ice cream, and the {term}`verbs <verb>` *schwimmen* and *liegen*.
@@ -110,6 +111,8 @@ Das Wasser ist heute warm.
 
 ## Related articles
 
-- [](/a1/writing/postcard-1.md)
-- [](/a1/how-to/talk-about-the-weather.md)
-- [](/a1/vocabulary/sports-and-games-1.md)
+:::{related-articles}
+a1-writing-postcard-1
+a1-how-to-talk-about-the-weather
+a1-vocabulary-sports-and-games-1
+:::

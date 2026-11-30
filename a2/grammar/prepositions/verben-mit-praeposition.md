@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-prepositions-verben-mit-praeposition)=
 # Verben mit festen Präpositionen
 
 Many German verbs need a specific preposition, and this choice is usually fixed. You cannot rely on English here, because the German preposition is often different. The safest strategy is to learn each verb as one chunk: verb + preposition + case.
@@ -294,6 +295,8 @@ Er interessiert sich für Geschichte.
 
 ## Related articles
 
-- [](/a2/grammar/cases/akkusativ.md)
-- [](/a2/grammar/cases/dativ.md)
-- [](/a2/grammar/verbs/reflexive-verben.md)
+:::{related-articles}
+a2-grammar-cases-akkusativ
+a2-grammar-cases-dativ
+a2-grammar-verbs-reflexive-verben
+:::

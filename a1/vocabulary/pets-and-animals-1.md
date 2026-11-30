@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-vocabulary-pets-and-animals-1)=
 # Pets and animals
 
 Pets and animals are early small-talk material in German: who has a dog, whose cat rules the flat, what the bird did this morning.
@@ -107,6 +108,8 @@ Meine Tante hat einen Hund.
 
 ## Related articles
 
-- [](/a1/grammar/other/nomen-genus-plural.md)
-- [](/a1/vocabulary/on-the-farm-1.md)
-- [](/a1/how-to/talk-about-family.md)
+:::{related-articles}
+a1-grammar-other-nomen-genus-plural
+a1-vocabulary-on-the-farm-1
+a1-how-to-talk-about-family
+:::

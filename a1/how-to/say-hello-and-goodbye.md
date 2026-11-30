@@ -1,6 +1,5 @@
 ---
 target-title: Begrüßen und verabschieden
-related: [say-how-you-feel, /a1/grammar/pronouns/anredeformen]
 tags: [greetings, politeness]
 skills: [a1-meet-people]
 myst:
@@ -12,11 +11,12 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-say-hello-and-goodbye)=
 # Say hello and goodbye
 
 German greetings open almost every exchange, at a bakery counter as much as among friends. Hello and goodbye in German follow two things: the time of day, and whether the people say *Sie* or *du*.
 
-*Guten Tag* and *Auf Wiedersehen* suit offices, doctors and first meetings, where people say *Sie*. *Hallo* and *Tschüss* suit friends and family. In shops and cafés they are heard with *Sie* too. [Choose between du and Sie](choose-between-du-and-sie.md) covers that choice in full.
+*Guten Tag* and *Auf Wiedersehen* suit offices, doctors and first meetings, where people say *Sie*. *Hallo* and *Tschüss* suit friends and family. In shops and cafés they are heard with *Sie* too. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers that choice in full.
 
 ## When to use it
 
@@ -222,6 +222,13 @@ Ciao!
 :class: caution
 
 - *\*Gute Nacht!* when leaving a shop at 7 pm → **Schönen Abend noch!** (*Gute Nacht* belongs to bedtime)
-- *\*Wie geht es Sie?* → Wie geht es **Ihnen**? (the question takes the dative form; learn more in [Personal pronouns: dative](/a1/grammar/pronouns/personalpronomen-dativ.md))
-- *\*Ich bin gut.* as the answer to *Wie geht's?* → **Gut, danke.** or **Mir geht's gut.** (*Ich bin gut* means "I'm good at it"; learn more in [Say how you feel](say-how-you-feel.md))
+- *\*Wie geht es Sie?* → Wie geht es **Ihnen**? (the question takes the dative form; learn more in [Personal pronouns: dative](#a1-grammar-pronouns-personalpronomen-dativ))
+- *\*Ich bin gut.* as the answer to *Wie geht's?* → **Gut, danke.** or **Mir geht's gut.** (*Ich bin gut* means "I'm good at it"; learn more in [Say how you feel](#a1-how-to-say-how-you-feel))
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-how-to-say-how-you-feel
+a1-grammar-pronouns-anredeformen
 :::

@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-writing-postcard-1)=
 # A postcard from holiday
 
 A holiday postcard in German has a fixed order: greetings from the place, the weather, two activities, one highlight and a promise.
@@ -85,6 +86,8 @@ Postcards allow something emails do not: plenty of exclamation marks.
 
 ## Related articles
 
-- [](/a1/how-to/talk-about-the-weather.md)
-- [](/a1/how-to/talk-about-the-past.md)
-- [](/a1/writing/email-informal-1.md)
+:::{related-articles}
+a1-how-to-talk-about-the-weather
+a1-how-to-talk-about-the-past
+a1-writing-email-informal-1
+:::

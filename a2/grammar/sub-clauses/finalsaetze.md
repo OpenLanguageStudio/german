@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-sub-clauses-finalsaetze)=
 # Finalsätze: damit und um ... zu
 
 Finalsätze help you say **why** you do something. In everyday English, this is often "so that" or "in order to". In German, you usually choose between two forms: **damit** and **um ... zu**.
@@ -366,6 +367,8 @@ Click the link below to practice everything from this page with an interactive t
 
 ## Related articles
 
-- [](/a2/how-to/ask-indirect-questions.md)
-- [](/a2/how-to/ask-wish-and-advise-politely.md)
-- [](/a2/grammar/verbs/verb-werden.md)
+:::{related-articles}
+a2-how-to-ask-indirect-questions
+a2-how-to-ask-wish-and-advise-politely
+a2-grammar-verbs-verb-werden
+:::

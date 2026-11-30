@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-verbs-verben-mit-dativ)=
 # Verbs with the dative
 
 Dative verbs skip the {term}`accusative <accusative case>` and take the dative instead. A1 needs four of them, mostly in fixed phrases with *mir* (to me) and *dir* (to you).
@@ -149,5 +150,7 @@ Er hilft mir gern.
 
 ## Related articles
 
-- [](/a1/grammar/cases/dativ.md)
-- [](/a1/grammar/pronouns/personalpronomen-dativ.md)
+:::{related-articles}
+a1-grammar-cases-dativ
+a1-grammar-pronouns-personalpronomen-dativ
+:::

@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-vocabulary-everyday-verbs-2)=
 # Vowel-changing everyday verbs
 
 Everyday verbs such as *sehen*, *fahren* and *nehmen* change their vowel in the *du* and *er/sie/es* forms. This pack collects ten of them.
@@ -124,9 +125,11 @@ Er ist nach Berlin gefahren.
 - e → i: *essen, sprechen, helfen, nehmen, geben*.
 - e → ie: *sehen, lesen*.
 - The change lives only in *du* and *er/sie/es*; everything else stays regular.
-- The regular ten live in [Regular everyday verbs](/a1/vocabulary/everyday-verbs-1.md).
+- The regular ten live in [Regular everyday verbs](#a1-vocabulary-everyday-verbs-1).
 :::
 
 ## Related articles
 
-- [](/a1/grammar/verbs/unregelmaessige-verben.md)
+:::{related-articles}
+a1-grammar-verbs-unregelmaessige-verben
+:::
