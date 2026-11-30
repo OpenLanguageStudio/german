@@ -227,5 +227,4 @@ Null, drei, null, dreiundzwanzig, zwölf, fünfzig, dreiundzwanzig.
 :::{related-articles}
 a1-how-to-shop-and-pay
 a1-how-to-tell-the-time-and-day
-a1-grammar-other-ordinalzahlen-datum
 :::

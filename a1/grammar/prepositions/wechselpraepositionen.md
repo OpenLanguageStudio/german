@@ -1,140 +1,158 @@
 ---
+target-title: Wechselpräpositionen
+skills: [a1-cases]
+tags: [two-way preposition, dative case, accusative case]
 myst:
   html_meta:
-    description: "A1 grammar: two-way prepositions as location chunks. in der Stadt, auf dem Tisch, an der Ecke: learn the places, save the case rule for A2."
-    keywords: "german, german learning, a1, grammar, two-way prepositions, wechselpräpositionen, in, auf, an, location chunks"
-    "property=og:title": "Wechselpräpositionen – Two-Way Prepositions"
-    "property=og:description": "A1 grammar: two-way prepositions as location chunks. in der Stadt, auf dem Tisch, an der Ecke: learn the places, save the case rule for A2."
+    description: "German two-way prepositions at A1: in, an, auf and unter take the dative for wo? and the accusative for wohin?, with im, am, ins and ans."
+    keywords: "german two-way prepositions, wechselpräpositionen, in, an, auf, unter, wo, wohin, im, ins, am, ans"
+    "property=og:title": "Wechselpräpositionen: Two-way prepositions"
+    "property=og:description": "German two-way prepositions at A1: in, an, auf and unter take the dative for wo? and the accusative for wohin?, with im, am, ins and ans."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+
 (a1-grammar-prepositions-wechselpraepositionen)=
 # Two-way prepositions
 
-Two-way prepositions such as *in*, *auf* and *an* answer *wo?* in almost every everyday location phrase: *in der Stadt*, *auf dem Tisch*, *an der Ecke*.
+Two-way prepositions such as *in*, *an* and *auf* take either the [dative](#a1-grammar-cases-dativ) or the [accusative](#a1-grammar-cases-akkusativ). The question decides: *wo?* "where?" takes the dative, and *wohin?* "where to?" takes the accusative.
 
-At A1 these work as chunks, short groups of words learned as one piece. *In* goes with enclosed spaces, *auf* with surfaces and open areas, and *an* with edges and points of contact. They are called two-way because the case changes with direction, and that full system comes at A2. For saying where something is, the chunks are always right.
-
-## The chunks by preposition
-
-*In* for enclosed spaces, *auf* for surfaces and open areas, *an* for edges and points of contact:
-
-| Preposition | Chunk |
-|---|---|
-| in | {stack}`in der Stadt, im Kino, im Büro \| in town, at the cinema, at the office` |
-| auf | {stack}`auf dem Tisch, auf dem Markt \| on the table, at the market` |
-| an | {stack}`an der Ecke, an der Wand, am Bahnhof \| on the corner, on the wall, at the station` |
-
-*Im* is *in dem*, and *am* is *an dem*.
+A {term}`two-way preposition` takes the {term}`dative <dative case>` when it says where something is. It takes the {term}`accusative <accusative case>` when it says where something goes. For example,
 
 :::{ol-examples}
 :presenters: emilia
-Wir sind {prep}`in` der Stadt.
-: We are in town.
-
-Das Auto steht {prep}`auf` dem Parkplatz.
-: The car is in the car park.
-
-Sie wartet {prep}`an` der Haltestelle.
-: She is waiting at the stop.
+Ich bin {prep}`im` Büro.
+: I am at the office.
 :::
 
-## Using them in sentences
+Here *im* is short for *in dem*, the dative, because the sentence says where someone is. *Ich gehe ins Büro* says where someone goes, so it takes the accusative *ins*, short for *in das*. At A1 the most common two-way prepositions are *in* "in", *an* "at" and *auf* "on". *Unter* "under" follows the same rule.
 
-Location chunks fit any sentence pattern: with *sein*, with activity {term}`verbs <verb>`, or up front with inversion.
-
-:::{ol-examples}
-:presenters: emilia
-Wir essen {prep}`im` Restaurant.
-: We are eating at the restaurant.
-
-{prep}`Am` Bahnhof gibt es ein Café.
-: At the station there is a café.
-
-{prep}`Im` Zug ist es voll.
-: The train is crowded.
+:::{admonition} Prerequisites
+:class: note
+- [The dative](#a1-grammar-cases-dativ)
+- [The accusative](#a1-grammar-cases-akkusativ)
+- [*wo* and *wohin*](#a1-grammar-sentence-structure-fragen)
 :::
 
-## A look ahead
+## Where something is
 
-These same {term}`prepositions <preposition>` can also express direction (*ins Kino gehen*), and then the case changes. That switch is A2 material. For saying where something is, the chunks on this page are always right.
-
-:::{admonition} Common mistakes
-:class: caution
-
-- *\*auf dem Kino* → **im** Kino. (enclosed space takes in)
-- *\*in dem Tisch* → **auf** dem Tisch. (surfaces take auf)
-- Worrying about the case rule now: at A1 the chunk IS the rule.
+:::{subtitle} Wo?
 :::
 
-## Hear it in practice
+*Wo?* asks where something is, and the answer takes the dative: *in der Stadt*, *auf dem Tisch*, *an der Ecke*, *unter dem Bett*. *In* is for a space with walls around it: *im Büro*, *im Park*. *Auf* is for a surface or an open place: *auf dem Tisch*, *auf dem Markt*. *An* is for an edge or a point that something touches: *an der Wand*, *am Bahnhof*. *In dem* becomes *im*, and *an dem* becomes *am*. These are the words to [say where things are](#a1-how-to-say-where-things-are).
 
 :::{audio-examples}
 :track: a1/grammar/wechselpraepositionen
 :presenters: emilia
-:title: Wechselpräpositionen
-:title-en: Two-way prepositions
-:tags: two-way preposition, accusative case, dative case
+:title: Wo? Wechselpräpositionen mit Dativ
+:title-en: Where? Two-way prepositions with the dative
+:tags: two-way preposition, dative case
 
-Der Schlüssel ist auf dem Tisch.
-: The key is on the table.
+Ich bin im Büro.
+: I am at the office.
 
-Wir sind in der Stadt.
-: We are in town.
+Du bist in der Küche.
+: You are in the kitchen.
 
-Das Restaurant ist an der Ecke.
-: The restaurant is on the corner.
-
-Wir sind im Kino.
-: We are at the cinema.
-
-Er ist im Büro.
-: He is in the office.
-
-Die Kinder spielen im Park.
-: The children are playing in the park.
-
-Das Bild hängt an der Wand.
-: The picture hangs on the wall.
-
-Die Milch ist im Kühlschrank.
-: The milk is in the fridge.
-
-Wir essen im Restaurant.
-: We are eating at the restaurant.
+Er ist am Bahnhof.
+: He is at the station.
 
 Sie wartet an der Haltestelle.
 : She is waiting at the stop.
 
-Ich bin auf dem Markt.
-: I am at the market.
+Es liegt auf dem Tisch.
+: It is on the table.
 
-Er arbeitet im Krankenhaus.
-: He works in the hospital.
+Wir sind in der Stadt.
+: We are in town.
 
-Am Bahnhof gibt es ein Café.
-: At the station there is a café.
+Ihr sitzt auf dem Sofa.
+: You are sitting on the sofa.
 
-Wir sitzen auf dem Sofa.
-: We are sitting on the sofa.
+Sie spielen im Park.
+: They are playing in the park.
 
-Das Auto steht auf dem Parkplatz.
-: The car is in the car park.
+Arbeiten Sie im Krankenhaus?
+: Do you work at the hospital?
 
-Ich wohne in der Bahnhofstraße zwölf.
-: I live at Bahnhofstraße 12.
+Die Milch ist im Kühlschrank.
+: The milk is in the fridge.
 
-Die Katze schläft auf dem Bett.
-: The cat is sleeping on the bed.
+Das Bild hängt an der Wand.
+: The picture hangs on the wall.
 
-Im Zug ist es voll.
-: The train is crowded.
+Die Katze schläft unter dem Bett.
+: The cat is sleeping under the bed.
 
-Am Meer ist es schön.
-: It is lovely by the sea.
+Das Restaurant ist an der Ecke.
+: The restaurant is on the corner.
 
 Wir treffen uns im Café.
 : We are meeting at the café.
+
+Ich bin gern auf dem Flohmarkt.
+: I like being at the flea market.
+
+Am Bahnhof gibt es ein Café.
+: There is a café at the station.
+:::
+
+## Where something goes
+
+:::{subtitle} Wohin?
+:::
+
+*Wohin?* asks where something goes, and the answer takes the accusative: *in die Stadt*, *in den Park*, *auf den Markt*, *an die Ecke*. A verb of movement such as *gehen* or *fahren* comes with it. *In das* becomes *ins*, and *an das* becomes *ans*: *ins Kino*, *ans Meer*.
+
+:::{important}
+*Im Kino* is where someone is, and *ins Kino* is where someone goes: *Ich bin im Kino*, *Ich gehe ins Kino*.
+:::
+
+:::{audio-examples}
+:track: a1/grammar/kurzformen
+:presenters: lukas
+:title: Wohin? Wechselpräpositionen mit Akkusativ
+:title-en: Where to? Two-way prepositions with the accusative
+:tags: two-way preposition, accusative case
+
+Ich fahre in die Stadt.
+: I am going into town.
+
+Du gehst ins Kino.
+: You are going to the cinema.
+
+Er fährt ans Meer.
+: He is going to the seaside.
+
+Sie geht in die Küche.
+: She is going into the kitchen.
+
+Es kommt in den Kühlschrank.
+: It goes in the fridge.
+
+Wir gehen auf den Markt.
+: We are going to the market.
+
+Ihr geht in den Park.
+: You are going to the park.
+
+Sie fahren in die Schweiz.
+: They are going to Switzerland.
+
+Gehen Sie heute ins Büro?
+: Are you going to the office today?
+
+Heute Abend gehe ich in einen Club.
+: Tonight I am going to a club.
+
+Gehen wir ins Café?
+: Shall we go to the café?
+
+Im Sommer fahren wir ans Meer.
+: In summer we go to the seaside.
+
+Ich gehe ins Bett.
+: I am going to bed.
 :::
 
 ## Summary
@@ -142,14 +160,22 @@ Wir treffen uns im Café.
 :::{admonition} Key points
 :class: note
 
-- *in* = inside, *auf* = on/at open places, *an* = at edges and points.
-- Learn locations as chunks: *in der Stadt, auf dem Tisch, an der Ecke*.
-- *im* = in dem, *am* = an dem.
-- The direction/case switch waits at A2; location chunks are always safe.
+- *in*, *an*, *auf* and *unter* take the [dative](#a1-grammar-cases-dativ) for *wo?* and the [accusative](#a1-grammar-cases-akkusativ) for *wohin?*.
+- *in* is for a space with walls, *auf* for a surface or an open place, *an* for an edge or a point.
+- *im* and *am* are *in dem* and *an dem*: where something is.
+- *ins* and *ans* are *in das* and *an das*: where something goes.
+:::
+
+:::{admonition} Common mistakes
+:class: caution
+
+- *\*Ich gehe im Kino.* → Ich gehe **ins** Kino. (going somewhere takes the accusative)
+- *\*Ich bin ins Büro.* → Ich bin **im** Büro. (being somewhere takes the dative)
 :::
 
 ## Related articles
 
 :::{related-articles}
 a1-how-to-say-where-things-are
+a1-grammar-sentence-structure-fragen
 :::

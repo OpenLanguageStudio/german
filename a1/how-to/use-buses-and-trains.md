@@ -42,7 +42,7 @@ Every vehicle takes *fahren* (to go, to travel), never *gehen*, which is for goi
 
 ### Saying how one travels
 
-After *mit* (by, with), *der Bus* becomes *mit dem Bus* and *die U-Bahn* becomes *mit der U-Bahn*. [The preposition mit](#a1-grammar-prepositions-mit-dativ) explains the change.
+After *mit* (by, with), *der Bus* becomes *mit dem Bus* and *die U-Bahn* becomes *mit der U-Bahn*. [Prepositions & their cases](#a1-grammar-prepositions-praepositionen-mit-kasus) explains the change.
 
 :::{ol-examples}
 :presenters: emilia
@@ -187,13 +187,13 @@ Nach Wien fahre ich mit dem Zug.
 :class: caution
 
 - *\*Ich gehe mit dem Bus.* → Ich **fahre** mit dem Bus. (*gehen* means on foot)
-- *\*Ich fahre mit Bus.* → Ich fahre mit **dem** Bus. (the vehicle keeps its article; learn more in [The preposition mit](#a1-grammar-prepositions-mit-dativ))
+- *\*Ich fahre mit Bus.* → Ich fahre mit **dem** Bus. (the vehicle keeps its article; learn more in [Prepositions & their cases](#a1-grammar-prepositions-praepositionen-mit-kasus))
 - *\*Ich umsteige in Frankfurt.* → Ich **steige** in Frankfurt **um**. (learn more in [Separable verbs](#a1-grammar-verbs-trennbare-verben))
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-prepositions-mit-dativ
+a1-grammar-prepositions-praepositionen-mit-kasus
 a1-how-to-understand-signs-and-announcements
 :::

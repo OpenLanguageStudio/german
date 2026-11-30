@@ -175,7 +175,7 @@ Tschüss, Mama!
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Kann ich zu Frau Neumann sprechen?* → Kann ich **mit** Frau Neumann sprechen? (English "speak to" is *sprechen mit*; learn more in [The preposition mit](#a1-grammar-prepositions-mit-dativ))
+- *\*Kann ich zu Frau Neumann sprechen?* → Kann ich **mit** Frau Neumann sprechen? (English "speak to" is *sprechen mit*; learn more in [Prepositions & their cases](#a1-grammar-prepositions-praepositionen-mit-kasus))
 - *\*Ich telefoniere dich morgen.* → Ich **rufe** dich morgen **an**. (*anrufen* takes the person directly; learn more in [Separable verbs](#a1-grammar-verbs-trennbare-verben))
 :::
 

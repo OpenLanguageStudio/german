@@ -5,15 +5,12 @@ html_theme.sidebar_secondary.remove:
 (a1-grammar-prepositions-index)=
 # Prepositions
 
-Prepositions connect things to places, times, and people: *in*, *mit*, *für*, *nach*. Each preposition demands a specific case, so they are best learned in small groups.
+Prepositions connect a noun to a time, a place or a person: *um*, *mit*, *für*, *in*. Each preposition takes a certain case, so each one is learned with its case.
 
 ```{toctree}
 :maxdepth: 1
 
-wechselpraepositionen
-lokale-praepositionen-dativ
-mit-dativ
-fuer-akkusativ
-kurzformen
 temporale-praepositionen
+praepositionen-mit-kasus
+wechselpraepositionen
 ```
