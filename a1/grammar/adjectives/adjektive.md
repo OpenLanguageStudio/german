@@ -5,7 +5,7 @@ tags: [adjective]
 myst:
   html_meta:
     description: "German adjectives at A1: no ending after sein, the words sehr, zu and nicht, and gern, lieber and am liebsten for what someone likes."
-    keywords: "german adjectives, adjective after sein, sehr, zu, nicht, gern, lieber, am liebsten"
+    keywords: "german adjectives, sehr, zu, nicht, gern, lieber, am liebsten"
     "property=og:title": "Adjektive: Adjectives"
     "property=og:description": "German adjectives at A1: no ending after sein, the words sehr, zu and nicht, and gern, lieber and am liebsten for what someone likes."
     "property=og:type": "article"
@@ -25,7 +25,7 @@ Die Schuhe sind {adj}`teuer`.
 : The shoes are expensive.
 :::
 
-The words *gern*, *lieber* and *am liebsten* also belong here. They say what someone likes doing, prefers, and likes most of all.
+This page also covers *gern*, *lieber* and *am liebsten*. They say what someone likes doing, prefers, and likes most of all.
 
 ## Adjectives after *sein*
 
@@ -181,7 +181,7 @@ Ich schwimme gern, aber am liebsten spiele ich Fußball.
 :class: caution
 
 - *\*Das Haus ist großes.* → Das Haus ist **groß**. (no ending after *sein*)
-- *\*Ich trinke gerner Tee.* → Ich trinke **lieber** Tee. (*gern* has no *-er* form)
+- *\*Ich trinke mehr gern Tee.* → Ich trinke **lieber** Tee. ("prefer" is *lieber*, not *mehr gern*)
 - *\*Am liebsten ich höre Musik.* → Am liebsten **höre** ich Musik. (the verb stays second)
 :::
 
