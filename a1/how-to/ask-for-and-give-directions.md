@@ -29,7 +29,7 @@ Asking is the easy half. The answer arrives at full speed, often with a pointing
 
 ### Asking the way
 
-*Wo ist …?* names the place. *Wie komme ich …?* asks for the route. With a place, *zu* (to) joins the article: *zum Bahnhof*, *zur Post*. [Contracted prepositions](#a1-grammar-prepositions-kurzformen) has the full set.
+*Wo ist …?* names the place. *Wie komme ich …?* asks for the route. With a place, *zu* (to) joins the article: *zum Bahnhof*, *zur Post*. [Prepositions & their cases](#a1-grammar-prepositions-praepositionen-mit-kasus) has the full set.
 
 | Phrase | Notes |
 |---|---|
@@ -58,7 +58,7 @@ Nein, nur fünf Minuten zu Fuß.
 : No, only five minutes on foot.
 :::
 
-*Erste*, *zweite* and *dritte* count the streets. They are [ordinal numbers](#a1-grammar-other-ordinalzahlen-datum).
+*Erste*, *zweite* and *dritte* count the streets. They are ordinal numbers, the numbers that also [say a date](#a1-how-to-tell-the-time-and-day).
 
 ## Hear it in practice
 
@@ -137,7 +137,7 @@ Gern geschehen!
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Wie komme ich zu der Bahnhof?* → Wie komme ich **zum** Bahnhof? (*zu dem* shortens to *zum*; learn more in [Contracted prepositions](#a1-grammar-prepositions-kurzformen))
+- *\*Wie komme ich zu der Bahnhof?* → Wie komme ich **zum** Bahnhof? (*zu dem* shortens to *zum*; learn more in [Prepositions & their cases](#a1-grammar-prepositions-praepositionen-mit-kasus))
 - *\*Entschuldigen Sie mich, wo ist die Post?* → **Entschuldigung**, wo ist die Post? (*Entschuldigen Sie mich* asks to be excused, for example when leaving a table; a question to a stranger opens with *Entschuldigung* or *Entschuldigen Sie*)
 :::
 
@@ -145,5 +145,5 @@ Gern geschehen!
 
 :::{related-articles}
 a1-grammar-verbs-imperativ
-a1-grammar-prepositions-kurzformen
+a1-grammar-prepositions-praepositionen-mit-kasus
 :::

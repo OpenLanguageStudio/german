@@ -53,7 +53,7 @@ Wann sind Sie geboren?
 | {stack}`Mein Vorname ist … \| My first name is …` | forms say *Vorname* and *Nachname* (surname) |
 | {stack}`Ich wohne in der Weserstraße 12. \| I live at Weserstraße 12.` | *in der* before the street; the number comes after it |
 | {stack}`die Postleitzahl \| the postcode` | five digits, before the town: *12045 Berlin* |
-| {stack}`Ich bin am 4. März 1996 geboren. \| I was born on 4 March 1996.` | *am* and an ordinal number, as in [Ordinal numbers and dates](#a1-grammar-other-ordinalzahlen-datum) |
+| {stack}`Ich bin am 4. März 1996 geboren. \| I was born on 4 March 1996.` | *am* and an ordinal number, as in [Tell the time and day](#a1-how-to-tell-the-time-and-day) |
 | {stack}`Ich bin ledig. / Ich bin verheiratet. \| I'm single. / I'm married.` | the answers to *Familienstand* (marital status) |
 | {stack}`Punkt / at \| dot / at` | in an email address; *at* is said as in English |
 
@@ -148,7 +148,7 @@ Danke!
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich wohne in Weserstraße.* → Ich wohne **in der** Weserstraße. (a street takes *in der*; learn more in [Local prepositions with dative](#a1-grammar-prepositions-lokale-praepositionen-dativ))
+- *\*Ich wohne in Weserstraße.* → Ich wohne **in der** Weserstraße. (a street takes *in der*; learn more in [Prepositions & their cases](#a1-grammar-prepositions-praepositionen-mit-kasus))
 - *\*Ich bin geboren in 1996.* → Ich bin **1996** geboren. (a bare year takes no *in*, and *geboren* goes to the end)
 - *\*Wie ist Ihr Adresse?* → Wie ist **Ihre** Adresse? (*die Adresse* takes *Ihre*; learn more in [Possessive articles](#a1-grammar-articles-possessivartikel))
 :::
@@ -156,6 +156,6 @@ Danke!
 ## Related articles
 
 :::{related-articles}
-a1-grammar-other-ordinalzahlen-datum
+a1-how-to-tell-the-time-and-day
 a1-grammar-articles-possessivartikel
 :::
