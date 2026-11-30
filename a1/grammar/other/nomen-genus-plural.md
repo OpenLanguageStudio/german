@@ -1,90 +1,117 @@
 ---
+target-title: Genus & Plural
+skills: [a1-nouns-and-articles]
+tags: [gender, plural]
 myst:
   html_meta:
-    description: "A1 grammar: noun gender and plurals. The three genders, why every noun is capitalised, and the five plural patterns worth knowing."
-    keywords: "german, german learning, a1, grammar, noun gender, plural, genus, der die das, plural patterns, capitalisation"
-    "property=og:title": "Genus und Plural – Noun Gender and Plurals"
-    "property=og:description": "A1 grammar: noun gender and plurals. The three genders, why every noun is capitalised, and the five plural patterns worth knowing."
+    description: "German nouns at A1: the three genders, the plural patterns, the gender of compound nouns and the feminine ending -in for people."
+    keywords: "german noun, gender, plural, compound nouns, Lehrerin"
+    "property=og:title": "Genus & Plural: Nouns: gender & plural"
+    "property=og:description": "German nouns at A1: the three genders, the plural patterns, the gender of compound nouns and the feminine ending -in for people."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+
 (a1-grammar-other-nomen-genus-plural)=
-# Noun gender and plurals
+# Nouns: gender & plural
 
-Every German noun carries two pieces of information that English nouns lack: a gender and a plural form of its own. Neither follows one neat rule.
+Every German {term}`noun` has a {term}`gender` and its own {term}`plural`. Both are learned with the word.
 
-Gender is the grammatical group a noun belongs to: {term}`masculine`, {term}`feminine` or {term}`neuter`. It belongs to the word and often has nothing to do with meaning. The plural article is always *die*, but the noun itself changes in one of five common ways. So the habit that pays off is learning each noun as a package of article, noun and plural.
-
-## Every noun has a gender
-
-German sorts all nouns into three genders: masculine (*der*), feminine (*die*), and neuter (*das*). The gender belongs to the word, not to the thing: *der Tisch* (table) is masculine, *die Tür* (door) is feminine, *das Fenster* (window) is neuter.
-
-A few endings are reliable clues:
-
-| Ending | Gender | Example |
-|---|---|---|
-| -ung | always *die* | die Wohnung |
-| -chen | always *das* | das Mädchen |
-| -in (person) | *die* | die Lehrerin |
-
-For everything else, the article has to be learned with the noun. *Der Tisch*, never just *Tisch*.
-
-## Nouns are always capitalised
-
-German capitalises every noun, everywhere in the sentence, not only names. This is useful when reading: any capitalised word in the middle of a sentence is a noun.
+A German noun always starts with a capital letter, wherever it stands in the sentence. Its gender shows in the article: *der* for {term}`masculine`, *die* for {term}`feminine` and *das* for {term}`neuter`. The plural article is always *die*, but the noun itself changes in one of several ways. For example,
 
 :::{ol-examples}
-:presenters: emilia
-Der {noun}`Mann` kauft {noun}`Brot` und {noun}`Käse`.
-: The man buys bread and cheese.
-
-Meine {noun}`Schwester` hat eine {noun}`Katze`.
-: My sister has a cat.
+:presenters: tobias
+Die {noun}`Kinder` spielen.
+: The children are playing.
 :::
 
-## The plural patterns
+So a noun is learned as a set of three: the article, the noun and the plural, *das Kind, die Kinder*.
 
-The plural article is always **die**. The noun itself changes in one of a handful of ways. The pattern cannot be predicted reliably at A1, but five common ones cover most nouns.
+## Gender
+
+:::{subtitle} Genus
+:::
+
+The gender belongs to the word, not to the thing. *Der Tisch* "the table" is masculine, *die Tür* "the door" is feminine and *das Fenster* "the window" is neuter. Even a word for a person can surprise: *das Mädchen* "the girl" is neuter. A few endings show the gender reliably. A noun ending in *-ung* is always feminine, *die Wohnung*. A noun ending in *-chen* is always neuter, *das Mädchen*.
+
+:::{important}
+The meaning of a noun does not show its gender. Learn every noun with its article: *der Tisch*, never just *Tisch*.
+:::
+
+:::{audio-examples}
+:track: a1/grammar/nomen-genus-plural-gender
+:presenters: lukas
+:title: Das Genus
+:title-en: Gender
+:tags: gender
+
+Der Tisch ist neu.
+: The table is new.
+
+Die Tür ist offen.
+: The door is open.
+
+Das Fenster ist zu.
+: The window is closed.
+
+Der Stuhl ist bequem.
+: The chair is comfortable.
+
+Die Lampe ist kaputt.
+: The lamp is broken.
+
+Das Bett ist groß.
+: The bed is big.
+
+Der Kühlschrank ist leer.
+: The fridge is empty.
+
+Die Küche ist klein.
+: The kitchen is small.
+
+Das Bad ist sauber.
+: The bathroom is clean.
+
+Die Wohnung ist schön.
+: The flat is nice.
+
+Die Zeitung ist von heute.
+: The newspaper is from today.
+
+Das Mädchen heißt Lana.
+: The girl is called Lana.
+
+Das Brötchen ist frisch.
+: The bread roll is fresh.
+
+Der Computer ist alt.
+: The computer is old.
+:::
+
+## Plural
+
+:::{subtitle} Plural
+:::
+
+In the plural the article is always *die*, whatever the gender. The noun changes in one of five common ways, and the pattern cannot be guessed at A1.
 
 | Pattern | Singular | Plural |
 |---|---|---|
-| -n / -en | die Frau | die Frauen |
-| -e (often with umlaut) | der Tisch, der Stuhl | die Tische, die Stühle |
-| -er (often with umlaut) | das Kind, das Buch | die Kinder, die Bücher |
-| -s | das Auto | die Autos |
-| no ending (often with umlaut) | das Zimmer, der Apfel | die Zimmer, die Äpfel |
-
-:::{ol-examples}
-:presenters: emilia
-Der Apfel ist rot. Die **Äpfel** sind rot.
-: The apple is red. The apples are red.
-
-Das Kind spielt. Die **Kinder** spielen.
-: The child is playing. The children are playing.
-
-Die Wohnung ist groß. Die **Wohnungen** sind groß.
-: The flat is big. The flats are big.
-:::
+| *-n* or *-en* | die Frau | die Frauen |
+| *-e*, often with an {term}`umlaut` | der Tisch, der Stuhl | die Tische, die Stühle |
+| *-er*, often with an umlaut | das Kind, das Buch | die Kinder, die Bücher |
+| *-s* | das Auto | die Autos |
+| no ending, sometimes with an umlaut | das Zimmer, der Apfel | die Zimmer, die Äpfel |
 
 :::{tip}
-Learn nouns as a trio: *der Tisch, die Tische*. Dictionaries and vocabulary lists always show the plural; take it along from the start and you never have to guess later.
+Dictionaries and word lists always give the plural. Learn it from the start: *der Tisch, die Tische*.
 :::
-
-:::{admonition} Common mistakes
-:class: caution
-
-- *\*Ich kaufe brot.* → Ich kaufe **Brot**. (nouns are always capitalised)
-- *\*Die Kind spielt.* → **Das** Kind spielt. (gender belongs to the word; Kind is neuter)
-- *\*Das Kinder spielen.* → **Die** Kinder spielen. (the plural article is always die)
-:::
-
-## Hear it in practice
 
 :::{audio-examples}
 :track: a1/grammar/nomen-genus-plural
-:presenters: emilia
-:title: Genus und Plural
-:title-en: Noun gender and plurals
+:presenters: tobias
+:title: Der Plural
+:title-en: The plural
 :tags: gender, plural
 
 Der Tisch ist neu.
@@ -146,28 +173,156 @@ Das Hotel ist teuer.
 
 Die Hotels sind teuer.
 : The hotels are expensive.
+:::
 
-Der Mann hat zwei Brüder.
-: The man has two brothers.
+## Compound nouns
 
-Die Männer arbeiten heute.
-: The men are working today.
+:::{subtitle} Komposita
+:::
+
+German often joins two nouns into one word, a {term}`compound noun`. The last noun is the main word and gives the compound its gender and its plural. The first noun only says what kind. For example,
+
+:::{ol-examples}
+:presenters: roman
+Die {noun}`Haustür` ist offen.
+: The front door is open.
+:::
+
+Here *das Haus* "the house" and *die Tür* "the door" make *die Haustür* "the front door". *Tür* comes last, so the compound is feminine.
+
+:::{audio-examples}
+:track: a1/grammar/nomen-genus-plural-compounds
+:presenters: roman
+:title: Zusammengesetzte Nomen
+:title-en: Compound nouns
+:tags: gender
+
+Die Haustür ist offen.
+: The front door is open.
+
+Der Hausschlüssel ist weg.
+: The house key is gone.
+
+Das Schlafzimmer ist klein.
+: The bedroom is small.
+
+Die Kaffeetasse ist leer.
+: The coffee cup is empty.
+
+Der Bahnhof ist dort.
+: The station is over there.
+
+Die Bushaltestelle ist hier.
+: The bus stop is here.
+
+Das Fußballspiel beginnt um drei.
+: The football match starts at three.
+
+Der Apfelkuchen ist frisch.
+: The apple cake is fresh.
+
+Die Telefonnummer ist neu.
+: The phone number is new.
+
+Das Kinderzimmer ist hell.
+: The children's room is bright.
+
+Der Geburtstag ist am Sonntag.
+: The birthday is on Sunday.
+
+Die Hausaufgaben sind schwer.
+: The homework is difficult.
+
+Die Schlafzimmer sind oben.
+: The bedrooms are upstairs.
+:::
+
+## Women & men
+
+:::{subtitle} Frauen & Männer
+:::
+
+Many nouns for people have a masculine form for a man and a feminine form for a woman. The feminine form adds *-in* and takes *die*: *der Lehrer, die Lehrerin*. Some also add an {term}`umlaut`, *der Arzt, die Ärztin*. The plural of the feminine form ends in *-innen*, *die Lehrerinnen*. This is how German names most jobs and nationalities, so it is needed to [talk about work and origin](#a1-how-to-talk-about-work-and-origin).
+
+:::{audio-examples}
+:track: a1/grammar/nomen-genus-plural-feminine
+:presenters: maria
+:title: Die Endung -in
+:title-en: The ending -in
+:tags: gender, work
+
+Ich bin Lehrerin.
+: I'm a teacher.
+
+Ich komme aus Polen. Ich bin Polin.
+: I come from Poland. I'm Polish.
+
+Meine Tochter ist Journalistin.
+: My daughter is a journalist.
+
+Mein Sohn ist Student.
+: My son is a student.
+
+Der Arzt ist heute nicht da.
+: The doctor is not here today.
+
+Die Ärztin kommt um neun.
+: The doctor comes at nine.
+
+Der Verkäufer ist nett.
+: The shop assistant is nice.
+
+Die Verkäuferin ist auch nett.
+: The shop assistant is also nice.
+
+Tobias ist Ingenieur.
+: Tobias is an engineer.
+
+Elif ist Studentin.
+: Elif is a student.
+
+Ein Freund von mir ist Koch.
+: A friend of mine is a cook.
+
+Eine Freundin von mir ist Köchin.
+: A friend of mine is a cook.
+
+Die Lehrer sind im Klassenzimmer.
+: The teachers are in the classroom.
+
+Die Lehrerinnen sind im Klassenzimmer.
+: The women teachers are in the classroom.
 :::
 
 ## Summary
 
+:::{important}
+Learn every noun with its article and its plural: *der Tisch, die Tische*.
+:::
+
 :::{admonition} Key points
 :class: note
 
-- Three genders: *der*, *die*, *das*. Gender is part of the word; learn it with the noun.
-- Endings -ung and -chen are reliable: always *die Wohnung*, always *das Mädchen*.
-- Every noun is capitalised, everywhere in the sentence.
-- The plural article is always *die*; the noun changes by pattern (-n/-en, -e, -er, -s, {term}`umlaut`).
-- Learn each noun as a trio: article, noun, plural.
+- Three genders: *der* masculine, *die* feminine, *das* neuter. The gender belongs to the word.
+- Nouns ending in *-ung* are feminine, nouns ending in *-chen* are neuter.
+- The plural article is always *die*. The noun changes with *-n/-en*, *-e*, *-er*, *-s* or no ending, often with an {term}`umlaut`.
+- A compound noun takes the gender of its last noun: *das Haus* and *die Tür* make *die Haustür*.
+- A woman's job or nationality adds *-in*: *der Lehrer, die Lehrerin*.
+- Every noun starts with a capital letter.
+:::
+
+:::{admonition} Common mistakes
+:class: caution
+
+- *\*Die Kind spielt.* → **Das** Kind spielt. (*Kind* is neuter)
+- *\*Das Kinder spielen.* → **Die** Kinder spielen. (the plural article is always *die*)
+- *\*Das Haustür ist offen.* → **Die** Haustür ist offen. (*Tür* is last, so the compound is feminine)
 :::
 
 ## Related articles
 
 :::{related-articles}
 a1-grammar-articles-artikel
+a1-how-to-talk-about-work-and-origin
+a1-how-to-describe-your-home
 :::

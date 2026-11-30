@@ -42,6 +42,7 @@ Telling the time in German starts with one question, *Wie spät ist es?*, and an
 |---|---|
 | {stack}`am Montag \| on Monday` | *am* comes before a day, and in *am Wochenende* |
 | {stack}`im Juli \| in July` | *im* comes before a month or a season |
+| {stack}`am dritten Mai \| on the third of May` | a date takes *am* and an ordinal number |
 | {stack}`heute, morgen \| today, tomorrow` | they need no small word in front |
 
 ## Asking and telling the time
@@ -62,10 +63,6 @@ Nein, es ist zehn vor sechs.
 
 Um zwanzig Uhr.
 : At eight in the evening.
-:::
-
-:::{culture-note}
-In parts of eastern and southern Germany, and in Austria, *viertel neun* means quarter past eight and *dreiviertel neun* means quarter to nine. Like *halb*, both count towards the coming hour. *Viertel nach acht* is understood everywhere, so it is the safe choice, but a visitor from Leipzig or Munich may well say *viertel neun*.
 :::
 
 :::{audio-examples}
@@ -126,7 +123,7 @@ Um sieben, vor der Arbeit.
 
 The days of the week in German all end in *-tag*, except *Mittwoch* (Wednesday). The months in German are close to their English names: *Januar*, *März*, *Juli*, *Dezember*.
 
-Each kind of time takes its own small word, one of the [temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen). *Um* goes with a clock time, *am* with a day and *im* with a month or a season. A date such as *am dritten Mai* needs the ordinal numbers, which [Ordinal numbers and dates](#a1-grammar-other-ordinalzahlen-datum) covers.
+Each kind of time takes its own small word, one of the [temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen). *Um* goes with a clock time, *am* with a day and *im* with a month or a season. A date such as *am dritten Mai* needs an ordinal number, as the next section shows.
 
 :::{ol-examples}
 :presenters: lina
@@ -199,6 +196,81 @@ Bis Montag!
 : See you on Monday!
 :::
 
+## Dates
+
+German says a date with an ordinal number, a number that puts things in order: *erste* "first", *zweite* "second". Up to 19, an ordinal adds *-te* to the number. From 20, it adds *-ste*. Three ordinals are irregular: *erste*, *dritte* and *siebte*.
+
+| Number | Ordinal |
+|---|---|
+| eins | erste |
+| zwei | zweite |
+| drei | dritte |
+| vier | vierte |
+| sieben | siebte |
+| zwanzig | zwanzigste |
+| einunddreißig | einunddreißigste |
+
+*Heute ist der dritte Mai* names the date, and *Der Wievielte ist heute?* asks for it. To say when something happens, *am* comes before the ordinal, and the ordinal ends in *-en*: *am dritten Mai*. In writing, a full stop follows the number: *der 3. Mai*, *am 3. Mai*. The same pattern gives a date of birth when you [give your personal details](#a1-how-to-give-your-personal-details). For example,
+
+:::{ol-examples}
+:presenters: maria
+Mein Kurs beginnt am {adj}`fünften` März.
+: My course starts on the fifth of March.
+:::
+
+:::{audio-examples}
+:track: a1/grammar/ordinalzahlen-datum
+:presenters: maria
+:title: Das Datum
+:title-en: The date
+:tags: time and dates, numbers
+
+Heute ist der erste März.
+: Today is the first of March.
+
+Morgen ist der zweite März.
+: Tomorrow is the second of March.
+
+Übermorgen ist der dritte März.
+: The day after tomorrow is the third of March.
+
+Heute ist der siebte Juni.
+: Today is the seventh of June.
+
+Heute ist der zwanzigste Oktober.
+: Today is the twentieth of October.
+
+Heute ist Montag, der zweite Juni.
+: Today is Monday, the second of June.
+
+Der Wievielte ist heute?
+: What's the date today?
+
+Der Wievielte ist morgen?
+: What's the date tomorrow?
+
+Am ersten Januar ist Neujahr.
+: New Year's Day is on the first of January.
+
+Am dritten Oktober ist ein Feiertag.
+: The third of October is a public holiday.
+
+Mein Kurs beginnt am fünften März.
+: My course starts on the fifth of March.
+
+Mein Termin ist am achten April.
+: My appointment is on the eighth of April.
+
+Wir fahren am zwanzigsten August in den Urlaub.
+: We go on holiday on the twentieth of August.
+
+Am vierundzwanzigsten Dezember ist Heiligabend.
+: Christmas Eve is on the twenty-fourth of December.
+
+Heute ist der einunddreißigste Dezember.
+: Today is the thirty-first of December.
+:::
+
 ## Summary
 
 :::{admonition} Key points
@@ -208,6 +280,7 @@ Bis Montag!
 - *Halb vier* is 3:30: *halb* counts towards the coming hour.
 - Timetables use the 24-hour clock. Conversation mostly doesn't.
 - *Um* goes with a clock time, *am* with a day, *im* with a month or a season.
+- A date uses an ordinal number: *Heute ist der dritte Mai*, *am dritten Mai*.
 :::
 
 :::{admonition} Common mistakes
@@ -215,6 +288,7 @@ Bis Montag!
 
 - *\*Was ist die Zeit?* → **Wie spät** ist es? (German asks "how late is it")
 - *\*Es ist halb vier* for 4:30 → Es ist **halb fünf**. (*halb* names the coming hour)
+- *\*am dritte Mai* → am dritte**n** Mai. (after *am* the ordinal ends in *-en*)
 - *\*in Juli* → **im** Juli. (months take *im*; learn more in [Temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen))
 :::
 
@@ -222,6 +296,6 @@ Bis Montag!
 
 :::{related-articles}
 a1-grammar-prepositions-temporale-praepositionen
-a1-grammar-other-ordinalzahlen-datum
 a1-how-to-make-an-appointment
+a1-how-to-count-and-give-numbers
 :::

@@ -145,7 +145,7 @@ Das ist schön!
 :class: caution
 
 - *\*Ich habe ein Bruder.* → Ich habe **einen** Bruder. (learn more in [The accusative](#a1-grammar-cases-akkusativ))
-- *\*Ich habe nicht Kinder.* → Ich habe **keine** Kinder. (learn more in [The negative article](#a1-grammar-articles-negativartikel))
+- *\*Ich habe nicht Kinder.* → Ich habe **keine** Kinder. (learn more in [Negation](#a1-grammar-sentence-structure-negation))
 - *\*Meine Bruder heißt Lukas.* → **Mein** Bruder heißt Lukas. (learn more in [Possessive articles](#a1-grammar-articles-possessivartikel))
 :::
 

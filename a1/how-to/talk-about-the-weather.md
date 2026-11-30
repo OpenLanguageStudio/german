@@ -121,7 +121,7 @@ Morgen regnet es.
 
 ## Forecasts and seasons
 
-A forecast needs no new grammar. The present tense and a time word such as *morgen* carry it, as they carry any plan: [Talk about your plans](#a1-how-to-talk-about-your-plans) shows more. The verb stays in second place, so *morgen* comes first and *regnet es* follows. [The verb in second position](#a1-grammar-sentence-structure-verb-position-2) explains the order.
+A forecast needs no new grammar. The present tense and a time word such as *morgen* carry it, as they carry any plan: [Talk about your plans](#a1-how-to-talk-about-your-plans) shows more. The verb stays in second place, so *morgen* comes first and *regnet es* follows. [Word order](#a1-grammar-sentence-structure-wortstellung) explains the order.
 
 The seasons in German are *der Frühling*, *der Sommer*, *der Herbst* and *der Winter*, and all four take *im*.
 
@@ -217,6 +217,6 @@ Im Winter schneit es manchmal.
 
 :::{related-articles}
 a1-grammar-pronouns-personalpronomen
-a1-grammar-sentence-structure-verb-position-2
+a1-grammar-sentence-structure-wortstellung
 a1-how-to-tell-the-time-and-day
 :::

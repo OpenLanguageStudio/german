@@ -243,6 +243,6 @@ Wo warst du gestern?
 
 :::{related-articles}
 a1-grammar-verbs-sein-und-haben
-a1-grammar-sentence-structure-satzklammer
+a1-grammar-sentence-structure-wortstellung
 a1-how-to-talk-about-the-past
 :::

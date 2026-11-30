@@ -120,7 +120,7 @@ Nein, sie ist noch in der Schule.
 
 ## Around the neighbourhood
 
-A person who works in a café gets asked where things are all day, inside and out on the street. *Es gibt* (there is) says that something exists nearby. [*es gibt*](#a1-grammar-verbs-es-gibt) covers it in full.
+A person who works in a café gets asked where things are all day, inside and out on the street. *Es gibt* (there is) says that something exists nearby. [The accusative case](#a1-grammar-cases-akkusativ) covers it in full.
 
 :::{culture-note}
 In a German café, the toilet is often down a corridor or in the basement, and a sign may say only *WC*. Asking *Wo ist die Toilette?* at the counter is completely normal.
@@ -191,14 +191,14 @@ Hier ist es, auf der Karte.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Die Milch ist in Kühlschrank.* → Die Milch ist **im** Kühlschrank. (the place phrase keeps its article, here shortened to *im*; learn more in [Contracted prepositions](#a1-grammar-prepositions-kurzformen))
+- *\*Die Milch ist in Kühlschrank.* → Die Milch ist **im** Kühlschrank. (the place phrase keeps its article, here shortened to *im*; learn more in [Two-way prepositions](#a1-grammar-prepositions-wechselpraepositionen))
 - *\*Der Schlüssel ist auf den Tisch.* → Der Schlüssel ist auf **dem** Tisch. (a place takes *dem*, not *den*; learn more in [Two-way prepositions](#a1-grammar-prepositions-wechselpraepositionen))
-- *\*Lana ist nach Hause.* → Lana ist **zu** Hause. (*nach Hause* is where someone goes; learn more in [Local prepositions with dative](#a1-grammar-prepositions-lokale-praepositionen-dativ))
+- *\*Lana ist nach Hause.* → Lana ist **zu** Hause. (*nach Hause* is where someone goes; learn more in [Prepositions & their cases](#a1-grammar-prepositions-praepositionen-mit-kasus))
 :::
 
 ## Related articles
 
 :::{related-articles}
 a1-grammar-prepositions-wechselpraepositionen
-a1-grammar-verbs-es-gibt
+a1-grammar-cases-akkusativ
 :::

@@ -1,153 +1,123 @@
 ---
+target-title: Possessivartikel
+skills: [a1-nouns-and-articles]
+tags: [possessive article]
 myst:
   html_meta:
-    description: "A1 grammar: mein, dein, sein, ihr. German possessive articles for all persons in the nominative and accusative, with examples and common mistakes."
-    keywords: "german, german learning, a1, grammar, possessive article, mein dein sein ihr, possessivartikel, unser euer"
-    "property=og:title": "Possessivartikel – Possessive Articles"
-    "property=og:description": "A1 grammar: mein, dein, sein, ihr. German possessive articles for all persons in the nominative and accusative, with examples and common mistakes."
+    description: "German possessive articles at A1: mein, dein, sein, ihr, unser, euer and Ihr, their endings in the nominative and accusative, and names with -s."
+    keywords: "german possessive articles, mein dein sein ihr, unser euer, possessivartikel, Annas Bruder"
+    "property=og:title": "Possessivartikel: Possessive articles"
+    "property=og:description": "German possessive articles at A1: mein, dein, sein, ihr, unser, euer and Ihr, their endings in the nominative and accusative, and names with -s."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+
 (a1-grammar-articles-possessivartikel)=
 # Possessive articles
 
-A possessive article says who something belongs to: German *mein*, *dein*, *sein* and *ihr* match English *my*, *your*, *his* and *her*. Each person has its own word.
+A possessive article says who something belongs to. German possessive articles are *mein* "my", *dein* "your", *sein* "his", *ihr* "her" and a few more, one for each person.
 
-The word depends on the owner, and the ending depends on the {term}`noun` that follows. So *his dog* is *sein Hund* and *her dog* is *ihr Hund*, whatever the {term}`gender` of the dog. The endings are those of *ein* and *kein*: none for {term}`masculine` and {term}`neuter` nouns, and *-e* for {term}`feminine` and {term}`plural` nouns. A masculine {term}`direct object` takes *-en*: *Ich besuche meinen Vater*.
+The word depends on the owner. The ending depends on the {term}`noun` that follows, as with *ein*. For example,
+
+:::{ol-examples}
+:presenters: lina
+{article}`Meine` Tochter heißt Lana.
+: My daughter is called Lana.
+:::
+
+Here *meine* has the ending *-e* because *Tochter* is {term}`feminine`.
 
 :::{admonition} Prerequisites
 :class: note
-Before reading this article, make sure you are comfortable with:
-- [](#a1-grammar-articles-artikel)
+- [Definite & indefinite articles](#a1-grammar-articles-artikel)
 :::
 
-## One word per person
+## One word for each person
 
-| Person | Possessive | Example |
-|---|---|---|
-| ich | **mein** | mein Bruder |
-| du | **dein** | dein Auto |
-| er / es | **sein** | sein Hund |
-| sie (she) | **ihr** | ihr Kind |
-| wir | **unser** | unser Haus |
-| ihr (you pl.) | **euer** | euer Garten |
-| sie / Sie (they / you formal) | **ihr / Ihr** | ihre Kinder / Ihre Frage |
-
-:::{ol-examples}
-:presenters: emilia
-{article}`Mein` Bruder wohnt in Berlin.
-: My brother lives in Berlin.
-
-{article}`Sein` Hund ist klein.
-: His dog is small. (er, so sein)
-
-{article}`Ihr` Mann heißt Peter.
-: Her husband is called Peter. (sie, so ihr)
+:::{subtitle} Ein Wort für jede Person
 :::
 
-:::{note}
-*sein* belongs to *er/es*, *ihr* belongs to *sie*. English speakers often mix these up. His dog is **sein** Hund and her dog is **ihr** Hund, no matter what gender the dog is.
+Each {term}`personal pronoun` has its own possessive article.
+
+| Pronoun | Possessive article |
+|---|---|
+| ich | {stack}`mein \| my` |
+| du | {stack}`dein \| your` |
+| er, es | {stack}`sein \| his, its` |
+| sie | {stack}`ihr \| her` |
+| wir | {stack}`unser \| our` |
+| ihr | {stack}`euer \| your` |
+| sie | {stack}`ihr \| their` |
+| Sie | {stack}`Ihr \| your` |
+
+Formal *Ihr* always starts with a capital letter. With a name, German adds *-s* and no apostrophe: *Annas Bruder* "Anna's brother".
+
+:::{important}
+*Sein* goes with a man, *ihr* with a woman. The owner decides, not the noun. His dog is *sein Hund* and her dog is *ihr Hund*.
 :::
 
-## Endings like *ein* and *kein*
+## Endings
 
-The possessive article takes the ein-word endings: no ending for masculine and neuter, **-e** for feminine and plural.
+:::{subtitle} Endungen
+:::
+
+A possessive article takes the same endings as *ein*: no ending for a {term}`masculine` or {term}`neuter` noun, *-e* for a feminine noun and the {term}`plural`. A masculine noun takes *-en* in the {term}`accusative <accusative case>`.
 
 | | Masculine | Feminine | Neuter | Plural |
 |---|---|---|---|---|
-| Nominative | mein | mein**e** | mein | mein**e** |
-| Accusative | mein**en** | mein**e** | mein | mein**e** |
+| Nominativ | mein | meine | mein | meine |
+| Akkusativ | meinen | meine | mein | meine |
 
-:::{ol-examples}
-:presenters: emilia
-{article}`Meine` Schwester ist Ärztin.
-: My sister is a doctor. (feminine)
-
-Ich besuche {akk}`meinen` Vater.
-: I'm visiting my father. (accusative masculine)
-
-Er sucht {akk}`seine` Brille.
-: He is looking for his glasses. (feminine, unchanged)
-:::
-
-:::{tip}
-*euer* drops the middle *e* when it takes an ending: *euer Garten*, but *eure Wohnung* (not \**euere*).
-:::
-
-:::{admonition} Common mistakes
-:class: caution
-
-- *\*Ihr Hund* (meaning: his dog) → **sein** Hund. (er takes sein, sie takes ihr)
-- *\*Ich besuche mein Vater.* → Ich besuche **meinen** Vater. ({term}`accusative <accusative case>` masculine)
-- *\*Das ist meine Auto.* → Das ist **mein** Auto. (Auto is neuter, no ending)
-- *\*euere Wohnung* → **eure** Wohnung. (euer drops the middle e)
-:::
-
-## Hear it in practice
+*Euer* drops its middle *e* when it takes an ending: *euer Garten*, but *eure Wohnung*.
 
 :::{audio-examples}
 :track: a1/grammar/possessivartikel
-:presenters: emilia
+:presenters: lina
 :title: Possessivartikel
 :title-en: Possessive articles
 :tags: possessive article, family
 
-Mein Bruder wohnt in Berlin.
-: My brother lives in Berlin.
-
-Meine Schwester ist Ärztin.
-: My sister is a doctor.
-
-Mein Auto ist alt.
-: My car is old.
+Mein Mann heißt Tobias.
+: My husband is called Tobias.
 
 Ist das dein Fahrrad?
 : Is that your bike?
 
-Wie heißt deine Mutter?
-: What is your mother's name?
-
 Sein Hund ist klein.
 : His dog is small.
 
-Seine Wohnung ist schön.
-: His flat is nice.
+Ihr Bruder heißt Lukas.
+: Her brother is called Lukas.
 
-Ihr Mann heißt Peter.
-: Her husband is called Peter.
+Das Kind sucht seine Mutter.
+: The child is looking for its mother.
 
-Ihre Tochter ist drei Jahre alt.
-: Her daughter is three years old.
+Unsere Wohnung ist in Neukölln.
+: Our flat is in Neukölln.
 
-Unser Haus hat einen Garten.
-: Our house has a garden.
+Ist das euer Auto?
+: Is that your car?
 
-Unsere Kinder sind müde.
-: Our children are tired.
-
-Ist das euer Garten?
-: Is that your garden?
-
-Eure Wohnung ist groß.
-: Your flat is big.
+Ihre Kinder sind müde.
+: Their children are tired.
 
 Wie ist Ihr Name?
 : What is your name?
 
-Ich besuche meinen Vater.
-: I'm visiting my father.
+Meine Tochter heißt Lana.
+: My daughter is called Lana.
 
-Er sucht seine Brille.
-: He is looking for his glasses.
+Wie heißt deine Mutter?
+: What is your mother's name?
 
-Sie liebt ihren Job.
-: She loves her job.
+Seine Wohnung ist schön.
+: His flat is nice.
 
-Wir besuchen unsere Oma.
-: We are visiting our grandma.
+Ihre Tochter ist drei Jahre alt.
+: Her daughter is three years old.
 
-Meine Eltern wohnen in Köln.
-: My parents live in Cologne.
+Eure Wohnung ist groß.
+: Your flat is big.
 
 Ist das Ihre Tasche?
 : Is that your bag?
@@ -155,24 +125,45 @@ Ist das Ihre Tasche?
 Ich suche meinen Schlüssel.
 : I'm looking for my key.
 
-Unsere Lehrerin kommt aus Wien.
-: Our teacher comes from Vienna.
+Er sucht seine Brille.
+: He is looking for his glasses.
+
+Sie liebt ihren Job.
+: She loves her job.
+
+Wir besuchen unsere Freunde.
+: We are visiting our friends.
+
+Julias Bruder heißt Lukas.
+: Julia's brother is called Lukas.
 :::
 
 ## Summary
 
+:::{important}
+*Sein* is "his", *ihr* is "her". The owner decides which word, the noun decides the ending.
+:::
+
 :::{admonition} Key points
 :class: note
 
-- One possessive per person: **mein, dein, sein, ihr, unser, euer, ihr/Ihr**.
-- **sein** means his or its, **ihr** means her or their. The owner decides, not the noun.
-- The endings mirror *ein/kein*: feminine and plural add **-e**, accusative masculine adds **-en**.
-- Formal *Ihr* is always capitalised.
+- One possessive article for each person: *mein, dein, sein, ihr, unser, euer, ihr, Ihr*.
+- The endings are those of *ein*: *-e* for feminine and plural, *-en* for a masculine noun in the accusative.
+- Formal *Ihr* starts with a capital letter.
+- A name adds *-s*: *Annas Bruder*.
+:::
+
+:::{admonition} Common mistakes
+:class: caution
+
+- *\*Ihr Hund* for "his dog" → **sein** Hund. (*er* takes *sein*)
+- *\*Ich suche mein Schlüssel.* → Ich suche **meinen** Schlüssel. (masculine accusative)
 :::
 
 ## Related articles
 
 :::{related-articles}
+a1-grammar-other-nomen-genus-plural
 a1-grammar-pronouns-personalpronomen
-a1-grammar-cases-akkusativ
+a1-how-to-talk-about-family
 :::

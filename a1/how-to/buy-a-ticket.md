@@ -145,7 +145,7 @@ Bitte schön. Gute Reise!
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Eine Fahrkarte zu Hamburg.* → Eine Fahrkarte **nach** Hamburg. (towns and countries take *nach*; learn more in [Local prepositions with dative](#a1-grammar-prepositions-lokale-praepositionen-dativ))
+- *\*Eine Fahrkarte zu Hamburg.* → Eine Fahrkarte **nach** Hamburg. (towns and countries take *nach*; learn more in [Prepositions & their cases](#a1-grammar-prepositions-praepositionen-mit-kasus))
 - *\*Zwei Fahrkarte, bitte.* → Zwei **Fahrkarten**, bitte. (more than one needs the plural; learn more in [Noun gender and plurals](#a1-grammar-other-nomen-genus-plural))
 :::
 
@@ -153,6 +153,6 @@ Bitte schön. Gute Reise!
 
 :::{related-articles}
 a1-how-to-shop-and-pay
-a1-grammar-prepositions-lokale-praepositionen-dativ
+a1-grammar-prepositions-praepositionen-mit-kasus
 a1-how-to-understand-signs-and-announcements
 :::
