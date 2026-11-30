@@ -4,10 +4,10 @@ skills: [a1-cases]
 tags: [dative case]
 myst:
   html_meta:
-    description: "The German dative at A1: the article forms dem, der and den, the seven prepositions that always take the dative, and the verbs that take it."
-    keywords: "german dative, dativ, dem, der, den, einem, einer, aus bei mit nach seit von zu"
+    description: "The German dative at A1: the article forms dem, der and den, and the seven prepositions that always take the dative."
+    keywords: "dativ, dem, der, den, einem, einer"
     "property=og:title": "Dativ: The dative case"
-    "property=og:description": "The German dative at A1: the article forms dem, der and den, the seven prepositions that always take the dative, and the verbs that take it."
+    "property=og:description": "The German dative at A1: the article forms dem, der and den, and the seven prepositions that always take the dative."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
@@ -41,8 +41,8 @@ In the dative, *der* and *das* become *dem*, *die* becomes *der*, and the {term}
 
 :::{ol-examples}
 :presenters: lukas
-Du wohnst bei {dativ}`deinen Eltern`.
-: You live with your parents.
+Sie spielt mit {dativ}`den Kindern`.
+: She is playing with the children.
 :::
 
 unless it already ends in *-n* or *-s*.
@@ -126,7 +126,7 @@ Sie spielt mit den Kindern.
 
 - In the {term}`dative <dative case>`, every article changes: *dem* ({term}`masculine` and {term}`neuter`), *der* ({term}`feminine`), *den* (plural).
 - *Aus, bei, mit, nach, seit, von* and *zu* always take the dative.
-- A plural noun in the dative adds *-n*: *mit den Kindern*.
+- A plural noun in the dative adds *-n*, unless it already ends in *-n* or *-s*: *mit den Kindern*.
 :::
 
 :::{admonition} Common mistakes
