@@ -10,6 +10,5 @@ Adjectives describe things: big, new, cheap. At A1 they mostly follow *sein*, wh
 ```{toctree}
 :maxdepth: 1
 
-praedikative-adjektive
-gern-lieber
+adjektive
 ```

@@ -123,13 +123,12 @@ Die Familie ist wichtig.
 - Age and speed: *neu/alt, schnell/langsam*.
 - Feel: *warm/kalt, leicht/schwer, schön, müde, glücklich*.
 - Judgement: *richtig/falsch, wichtig*.
-- After *sein* they never take an ending: [Predicate Adjectives](#a1-grammar-adjectives-praedikative-adjektive).
+- After *sein* they never take an ending: [Adjectives](#a1-grammar-adjectives-adjektive).
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-adjectives-praedikative-adjektive
-a1-grammar-adjectives-gern-lieber
+a1-grammar-adjectives-adjektive
 a1-vocabulary-everyday-verbs-1
 :::

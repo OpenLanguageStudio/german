@@ -58,7 +58,7 @@ Ich habe keinen Garten.
 
 ### What each room is like
 
-*Sein* with an adjective describes a room: *hell* (bright), *dunkel* (dark), *klein*, *groß*, *ruhig* (quiet), *teuer*. [Predicate adjectives](#a1-grammar-adjectives-praedikative-adjektive) explains why the adjective keeps its plain form here.
+*Sein* with an adjective describes a room: *hell* (bright), *dunkel* (dark), *klein*, *groß*, *ruhig* (quiet), *teuer*. [Adjectives](#a1-grammar-adjectives-adjektive) explains why the adjective keeps its plain form here.
 
 :::{ol-examples}
 :presenters: roman
@@ -159,5 +159,5 @@ Die Wohnung gefällt mir sehr.
 
 :::{related-articles}
 a1-grammar-verbs-es-gibt
-a1-grammar-adjectives-praedikative-adjektive
+a1-grammar-adjectives-adjektive
 :::
