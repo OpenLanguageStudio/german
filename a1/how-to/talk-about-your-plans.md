@@ -123,9 +123,9 @@ Ich will ein Buch über Nachtzüge schreiben.
 
 ## Wanted plans with *wollen*
 
-A plan someone wants takes *wollen* (to want), one of the [modal verbs](#a1-grammar-verbs-koennen-muessen-wollen). *Will* stands second and the main verb goes to the end: *Ich will ein Café aufmachen*.
+A plan someone wants takes *wollen* (to want), one of the [modal verbs](#a1-grammar-verbs-modalverben). *Will* stands second and the main verb goes to the end: *Ich will ein Café aufmachen*.
 
-*Ich will* is fine for one's own plans. For asking for something, the softer *Ich möchte* is the usual choice, and [*möchten*](#a1-grammar-verbs-moechten) covers it.
+*Ich will* is fine for one's own plans. For asking for something, the softer *Ich möchte* is the usual choice, and [*möchten*](#a1-grammar-verbs-modalverben) covers it.
 
 :::{ol-examples}
 :presenters: deniz
@@ -205,12 +205,12 @@ Hast du schon Pläne?
 
 - *\*Morgen ich arbeite.* → Morgen **arbeite ich**. (learn more in [The verb in second position](#a1-grammar-sentence-structure-verb-position-2))
 - *\*Ich will morgen arbeiten* for "I will work tomorrow" → Ich **arbeite** morgen. (*will* means "want")
-- *\*Ich will gehen ins Kino.* → Ich will ins Kino **gehen**. (learn more in [Modal verbs](#a1-grammar-verbs-koennen-muessen-wollen))
+- *\*Ich will gehen ins Kino.* → Ich will ins Kino **gehen**. (learn more in [Modal verbs](#a1-grammar-verbs-modalverben))
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-verbs-koennen-muessen-wollen
+a1-grammar-verbs-modalverben
 a1-grammar-sentence-structure-verb-position-2
 :::

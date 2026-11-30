@@ -18,7 +18,7 @@ The demonstrative article *dieser* means *this*, and it points at one particular
 :::{admonition} Prerequisites
 :class: note
 Before reading this article, make sure you are comfortable with:
-- [](#a1-grammar-articles-bestimmter-artikel)
+- [](#a1-grammar-articles-artikel)
 :::
 
 ## The forms: like *der*, *die*, *das*

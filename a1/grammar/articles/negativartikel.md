@@ -18,7 +18,7 @@ The negative article *kein* {term}`negates <negation>` a {term}`noun` in German,
 :::{admonition} Prerequisites
 :class: note
 Before reading this article, make sure you are comfortable with:
-- [](#a1-grammar-articles-unbestimmter-artikel)
+- [](#a1-grammar-articles-artikel)
 :::
 
 ## The forms: *kein*, *keine*

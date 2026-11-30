@@ -157,5 +157,5 @@ Der Bus kommt gleich.
 ## Related articles
 
 :::{related-articles}
-a1-grammar-articles-bestimmter-artikel
+a1-grammar-articles-artikel
 :::

@@ -38,7 +38,7 @@ A name comes with *Ich bin* or *Ich heiße*, and both are everyday German. Three
 
 ### Asking back
 
-Each question starts with a question word, *wie* (how), *woher* (where from) or *wo* (where), and the verb comes next. [Question words for circumstances](#a1-grammar-question-words-fragewoerter-umstaende) has the full set, and [Yes/no questions and W-questions](#a1-grammar-sentence-structure-fragen) the word order. With *Sie* the verb ends in *-en*. With *du* it ends in *-st*, as in *Wie heißt du?* and *Woher kommst du?*
+Each question starts with a question word, *wie* (how), *woher* (where from) or *wo* (where), and the verb comes next. [Questions](#a1-grammar-sentence-structure-fragen) has the full set and the word order. With *Sie* the verb ends in *-en*. With *du* it ends in *-st*, as in *Wie heißt du?* and *Woher kommst du?*
 
 :::::{tab-set}
 
@@ -196,7 +196,7 @@ Ja, Türkisch und Deutsch.
 :class: caution
 
 - *\*Ich bin von England.* → Ich komme **aus** England. (origin takes *aus*; learn more in [Local prepositions with dative](#a1-grammar-prepositions-lokale-praepositionen-dativ))
-- *\*Wo kommst du?* → **Woher** kommst du? (origin asks "where from"; learn more in [Question words for circumstances](#a1-grammar-question-words-fragewoerter-umstaende))
+- *\*Wo kommst du?* → **Woher** kommst du? (origin asks "where from"; learn more in [Questions](#a1-grammar-sentence-structure-fragen))
 - *\*Ich komme aus Türkei.* → Ich komme aus **der** Türkei. (a few countries take an article; learn more in [Countries and languages](#a1-vocabulary-countries-and-languages-1))
 :::
 
@@ -204,6 +204,5 @@ Ja, Türkisch und Deutsch.
 
 :::{related-articles}
 a1-grammar-sentence-structure-fragen
-a1-grammar-question-words-fragewoerter-umstaende
 a1-how-to-choose-between-du-and-sie
 :::

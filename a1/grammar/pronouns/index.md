@@ -10,9 +10,5 @@ Pronouns stand in for nouns you already mentioned: *ich*, *du*, *er*, *es*. This
 ```{toctree}
 :maxdepth: 1
 
-anredeformen
-personalpronomen-nominativ
-personalpronomen-akkusativ
-personalpronomen-dativ
-man
+personalpronomen
 ```

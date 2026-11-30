@@ -219,7 +219,7 @@ Gern! Bis morgen!
 
 - *\*Was meint dieses Wort?* → Was **bedeutet** dieses Wort? (words *bedeuten*; people *meinen*)
 - *\*Ich verstehe nicht das.* → Ich verstehe **das nicht**. (*nicht* comes after *das*; learn more in [Negation with nicht and kein](#a1-grammar-sentence-structure-negation))
-- *\*Können Sie wiederholen das?* → Können Sie **das wiederholen**? (the action verb goes to the end; learn more in [Modal verbs können, müssen, wollen](#a1-grammar-verbs-koennen-muessen-wollen))
+- *\*Können Sie wiederholen das?* → Können Sie **das wiederholen**? (the action verb goes to the end; learn more in [Modal verbs](#a1-grammar-verbs-modalverben))
 :::
 
 ## Related articles

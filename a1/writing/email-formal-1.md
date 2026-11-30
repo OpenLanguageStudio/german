@@ -99,5 +99,5 @@ The formal frame, ready to reuse with any request:
 
 :::{related-articles}
 a1-how-to-make-and-answer-requests
-a1-grammar-pronouns-anredeformen
+a1-grammar-pronouns-personalpronomen
 :::

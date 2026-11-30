@@ -131,5 +131,5 @@ Wir haben Deutsch gelernt.
 ## Related articles
 
 :::{related-articles}
-a1-grammar-verbs-regelmassige-verben
+a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben
 :::

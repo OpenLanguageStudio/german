@@ -10,12 +10,9 @@ Verbs change their ending for each person: *ich lerne*, *du lernst*, *er lernt*.
 ```{toctree}
 :maxdepth: 1
 
-regelmassige-verben
-unregelmaessige-verben
 sein-und-haben
-moechten
-koennen-muessen-wollen
-duerfen-sollen
+regelmaessige-und-unregelmaessige-verben
+modalverben
 trennbare-verben
 verben-mit-akkusativ
 verben-mit-dativ

@@ -199,7 +199,7 @@ Gern. Schönen Abend noch!
 :class: caution
 
 - *\*für zwei Nachten* → für zwei **Nächte** (the plural of *Nacht* takes an umlaut; learn more in [Noun gender and plurals](#a1-grammar-other-nomen-genus-plural))
-- *\*Ich will ein Zimmer.* → **Haben Sie noch** ein Zimmer frei? (*will* sounds like a demand; learn more in [*möchten*](#a1-grammar-verbs-moechten))
+- *\*Ich will ein Zimmer.* → **Haben Sie noch** ein Zimmer frei? (*will* sounds like a demand; learn more in [*möchten*](#a1-grammar-verbs-modalverben))
 :::
 
 ## Related articles

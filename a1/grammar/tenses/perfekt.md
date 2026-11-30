@@ -1,157 +1,225 @@
 ---
+target-title: Perfekt
+skills: [a1-verbs]
+tags: [Perfekt, past participle, Präteritum]
 myst:
   html_meta:
-    description: "A1 grammar: the Perfekt. Talking about the past with haben or sein plus the Partizip II, and when sein takes over."
-    keywords: "german, german learning, a1, grammar, perfekt, past tense, haben, sein, partizip ii, conversational past"
-    "property=og:title": "Perfekt – The Conversational Past"
-    "property=og:description": "A1 grammar: the Perfekt. Talking about the past with haben or sein plus the Partizip II, and when sein takes over."
+    description: "The German Perfekt at A1: the spoken past with haben or sein and the past participle, and war and hatte, the spoken past of sein and haben."
+    keywords: "german perfekt, past tense, spoken past, haben, sein, war, hatte, past participle"
+    "property=og:title": "Perfekt: The Perfekt tense"
+    "property=og:description": "The German Perfekt at A1: the spoken past with haben or sein and the past participle, and war and hatte, the spoken past of sein and haben."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+
 (a1-grammar-tenses-perfekt)=
 # The Perfekt tense
 
-The Perfekt is the usual spoken {term}`past tense` in German, used for what someone did yesterday, ate for lunch or watched last night.
+The {term}`Perfekt` is the usual past tense of spoken German. It is built from *haben* or *sein* and the {term}`past participle`.
 
-It has two parts, which form a {term}`sentence bracket`. *Haben* or sometimes *sein* stands in second position. The {term}`past participle`, the *ge-* form of the {term}`verb`, goes to the very end: *Ich habe eine Pizza gegessen*. Most verbs use *haben*. Verbs of movement from one place to another, and of a change of state, use *sein*.
+A form of *haben* or *sein* stands second, and the past participle, the *ge-* form of the verb, goes to the very end. For example,
+
+:::{ol-examples}
+:presenters: tobias
+Sie {verb}`hat` eine Pizza {verb}`gegessen`.
+: She ate a pizza.
+:::
+
+The two parts frame the rest of the sentence, a pattern called the {term}`Satzklammer <sentence bracket>`. One German past form covers English "ate", "has eaten" and "did eat".
 
 :::{admonition} Prerequisites
 :class: note
-Before reading this article, make sure you are comfortable with:
-- [](#a1-grammar-tenses-partizip-ii)
-- [](#a1-grammar-sentence-structure-satzklammer)
+- [sein & haben](#a1-grammar-verbs-sein-und-haben)
+- [The past participle](#a1-grammar-tenses-partizip-ii)
 :::
 
-## The pattern with *haben*
+## The Perfekt with *haben*
 
-Most verbs build the Perfekt with *haben*: {term}`conjugate <conjugation>` it as usual, park the participle last.
-
-:::{ol-examples}
-:presenters: emilia
-Ich {verb}`habe` eine Pizza **gegessen**.
-: I ate a pizza.
-
-Sie {verb}`hat` ein Buch **gelesen**.
-: She read a book.
-
-Wir {verb}`haben` am Samstag **eingekauft**.
-: We did the shopping on Saturday.
+:::{subtitle} Perfekt mit haben
 :::
 
-## When *sein* takes over
-
-Verbs of movement from A to B (*gehen, fahren, kommen*) and change of state (*aufstehen*) use *sein* instead: *Ich **bin** gegangen.* At A1 this is a short list; learn it with the verb.
-
-:::{ol-examples}
-:presenters: emilia
-Ich {verb}`bin` nach Hause **gegangen**.
-: I went home.
-
-Er {verb}`ist` nach Berlin **gefahren**.
-: He went to Berlin.
-
-Wir {verb}`sind` spät **aufgestanden**.
-: We got up late.
-:::
-
-## Questions and negation
-
-The bracket behaves exactly as with the {term}`modals <modal verb>`: the helper moves for questions, *nicht* and *noch nicht* stand before the participle.
-
-:::{ol-examples}
-:presenters: emilia
-{verb}`Hast` du schon **gegessen**?
-: Have you eaten yet?
-
-Nein, ich habe noch nicht **gegessen**.
-: No, I haven't eaten yet.
-
-Wohin {verb}`bist` du **gefahren**?
-: Where did you go?
-:::
-
-:::{admonition} Common mistakes
-:class: caution
-
-- *\*Ich habe nach Hause gegangen.* → Ich **bin** nach Hause gegangen. (movement takes sein)
-- *\*Ich habe gegessen eine Pizza.* → Ich habe eine Pizza **gegessen**. (participle last)
-- *\*Ich esse gestern Pizza.* → Ich **habe** gestern Pizza **gegessen**. (past needs the Perfekt)
-:::
-
-## Hear it in practice
+Most verbs build the Perfekt with *haben*: *Ich habe gegessen*, *Wir haben gearbeitet*. *Was hast du gemacht?* is the first question to [talk about the past](#a1-how-to-talk-about-the-past).
 
 :::{audio-examples}
 :track: a1/grammar/perfekt
-:presenters: emilia
-:title: Das Perfekt
-:title-en: The Perfekt tense
-:tags: Perfekt, past participle, the past
+:presenters: tobias
+:title: Das Perfekt mit haben
+:title-en: The Perfekt with haben
+:tags: Perfekt, the past
 
-Ich habe eine Pizza gegessen.
-: I ate a pizza.
+Ich habe ein Fahrrad repariert.
+: I repaired a bike.
 
-Was hast du gestern gemacht?
-: What did you do yesterday?
-
-Ich habe Fußball gespielt.
-: I played football.
-
-Wir haben einen Film gesehen.
-: We watched a film.
-
-Ich habe Brot gekauft.
-: I bought bread.
-
-Ich habe lange geschlafen.
-: I slept late.
+Du hast lange gearbeitet.
+: You worked for a long time.
 
 Er hat Kaffee getrunken.
 : He drank coffee.
 
-Sie hat ein Buch gelesen.
-: She read a book.
+Sie hat eine Pizza gegessen.
+: She ate a pizza.
 
-Ich habe eine E-Mail geschrieben.
-: I wrote an email.
+Es hat gestern geregnet.
+: It rained yesterday.
 
-Wir haben Deutsch gelernt.
-: We learned German.
+Wir haben am Sonntag gekocht.
+: We cooked on Sunday.
 
-Ich bin nach Hause gegangen.
-: I went home.
+Ihr habt den Film gesehen.
+: You saw the film.
 
-Er ist nach Berlin gefahren.
-: He went to Berlin.
+Sie haben Deutsch gelernt.
+: They learned German.
 
-Wir sind spät aufgestanden.
-: We got up late.
-
-Sie ist um acht gekommen.
-: She came at eight.
-
-Bist du mit dem Bus gefahren?
-: Did you go by bus?
-
-Ich bin zu Fuß gegangen.
-: I went on foot.
-
-Hast du schon gegessen?
+Haben Sie schon gegessen?
 : Have you eaten yet?
 
-Nein, ich habe noch nicht gegessen.
-: No, I haven't eaten yet.
-
-Wir haben am Samstag eingekauft.
-: We did the shopping on Saturday.
+Was hast du gestern gemacht?
+: What did you do yesterday?
 
 Ich habe dich gestern angerufen.
 : I called you yesterday.
 
-Der Film hat um acht angefangen.
-: The film started at eight.
+Der Film hat um acht Uhr angefangen.
+: The film started at eight o'clock.
+
+Ich habe das nicht verstanden.
+: I didn't understand that.
+:::
+
+## The Perfekt with *sein*
+
+:::{subtitle} Perfekt mit sein
+:::
+
+Verbs that describe going from one place to another take *sein*: *gehen*, *fahren*, *kommen*, *ankommen*. So does *aufstehen*, a change from one state to another, and *bleiben* "stay". At A1 the list is short, so each verb is learned with its *sein*.
+
+:::{audio-examples}
+:track: a1/grammar/perfekt-sein
+:presenters: deniz
+:title: Das Perfekt mit sein
+:title-en: The Perfekt with sein
+:tags: Perfekt, the past
+
+Ich bin nach Hause gegangen.
+: I went home.
+
+Du bist mit dem Bus gefahren.
+: You went by bus.
+
+Er ist nach Berlin gekommen.
+: He came to Berlin.
+
+Sie ist spät aufgestanden.
+: She got up late.
+
+Es ist schnell gegangen.
+: It went quickly.
+
+Wir sind ins Kino gegangen.
+: We went to the cinema.
+
+Ihr seid zu Hause geblieben.
+: You stayed at home.
+
+Sie sind nach Italien gefahren.
+: They went to Italy.
+
+Sind Sie mit dem Zug gekommen?
+: Did you come by train?
 
 Wohin bist du gefahren?
 : Where did you go?
+
+Ich bin zu Fuß gegangen.
+: I walked.
+
+Wann bist du angekommen?
+: When did you arrive?
+
+Der Bus ist schon gefahren.
+: The bus has already left.
+:::
+
+## *war & hatte*
+
+:::{subtitle} was & had
+:::
+
+*Sein* and *haben* have their own one-word past, the {term}`Präteritum`: *war* "was" and *hatte* "had". Spoken German prefers it to the Perfekt for these two verbs. *Ich war müde* is the normal way to say "I was tired", and *Ich hatte keine Zeit* to say "I didn't have time". The *ich* and *er*, *sie*, *es* forms are the same.
+
+| | sein | haben |
+|---|---|---|
+| ich | war | hatte |
+| du | warst | hattest |
+| er, sie, es | war | hatte |
+| wir | waren | hatten |
+| ihr | wart | hattet |
+| sie, Sie | waren | hatten |
+
+:::{audio-examples}
+:track: a1/grammar/praeteritum-sein-haben
+:presenters: maria
+:title: war und hatte
+:title-en: war and hatte
+:tags: Präteritum, the past
+
+Ich war gestern im Kino.
+: I was at the cinema yesterday.
+
+Du warst sehr müde.
+: You were very tired.
+
+Er war in Berlin.
+: He was in Berlin.
+
+Sie war krank.
+: She was ill.
+
+Es war ein schöner Tag.
+: It was a nice day.
+
+Wir waren im Garten.
+: We were in the garden.
+
+Ihr wart sehr nett.
+: You were very nice.
+
+Sie waren im Urlaub.
+: They were on holiday.
+
+Waren Sie schon in Wien?
+: Have you been to Vienna?
+
+Ich hatte keine Zeit.
+: I didn't have time.
+
+Du hattest Glück.
+: You were lucky.
+
+Er hatte Fieber.
+: He had a fever.
+
+Sie hatte Geburtstag.
+: It was her birthday.
+
+Es hatte vier Zimmer.
+: It had four rooms.
+
+Wir hatten viel Spaß.
+: We had a lot of fun.
+
+Ihr hattet Hunger.
+: You were hungry.
+
+Sie hatten ein großes Haus.
+: They had a big house.
+
+Hatten Sie eine gute Reise?
+: Did you have a good journey?
+
+Wo warst du gestern?
+: Where were you yesterday?
 :::
 
 ## Summary
@@ -159,14 +227,22 @@ Wohin bist du gefahren?
 :::{admonition} Key points
 :class: note
 
-- Perfekt = *haben/sein* in position 2 + Partizip II at the end.
-- Most verbs take *haben*; movement and change of state take *sein*.
-- The A1 sein-list is short: *gegangen, gefahren, gekommen, aufgestanden*.
-- One tense covers the whole spoken past; no other past form needed for actions.
+- Perfekt: *haben* or *sein* second, the past participle at the end.
+- Most verbs take *haben*. Going from place to place, *aufstehen* and *bleiben* take *sein*.
+- *Sein* and *haben* prefer their own past: *war* and *hatte*.
+:::
+
+:::{admonition} Common mistakes
+:class: caution
+
+- *\*Ich habe nach Hause gegangen.* → Ich **bin** nach Hause gegangen. (going somewhere takes *sein*)
+- *\*Ich habe gegessen eine Pizza.* → Ich habe eine Pizza **gegessen**. (the participle goes to the end)
 :::
 
 ## Related articles
 
 :::{related-articles}
+a1-grammar-verbs-sein-und-haben
 a1-grammar-sentence-structure-satzklammer
+a1-how-to-talk-about-the-past
 :::

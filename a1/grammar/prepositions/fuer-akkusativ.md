@@ -152,5 +152,5 @@ Ich koche für die ganze Familie.
 
 :::{related-articles}
 a1-grammar-cases-akkusativ
-a1-grammar-pronouns-personalpronomen-akkusativ
+a1-grammar-pronouns-personalpronomen
 :::

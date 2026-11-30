@@ -27,7 +27,7 @@ Skills and abilities rest on one verb, *können*, which is *can* in German. A fe
 
 ### *Können* and the skill
 
-*Können* comes second, and the skill goes to the end in its base form: *Ich kann gut schwimmen*. The forms are *ich kann*, *du kannst*, *er* or *sie kann*, *wir können* and *Sie können*. [Modal verbs](#a1-grammar-verbs-koennen-muessen-wollen) shows the pattern in full.
+*Können* comes second, and the skill goes to the end in its base form: *Ich kann gut schwimmen*. The forms are *ich kann*, *du kannst*, *er* or *sie kann*, *wir können* and *Sie können*. [Modal verbs](#a1-grammar-verbs-modalverben) shows the pattern in full.
 
 :::{ol-examples}
 :presenters: tobias
@@ -191,14 +191,14 @@ Am Samstag kann ich leider nicht.
 :class: caution
 
 - *\*Ich kann schwimmen gut.* → Ich kann **gut schwimmen**. (the skill goes last)
-- *\*Er kannt kochen.* → Er **kann** kochen. (no ending after *er*; learn more in [Modal verbs](#a1-grammar-verbs-koennen-muessen-wollen))
-- *\*Ich kann zu kochen.* → Ich kann kochen. (no *zu* after *können*; learn more in [Modal verbs](#a1-grammar-verbs-koennen-muessen-wollen))
+- *\*Er kannt kochen.* → Er **kann** kochen. (no ending after *er*; learn more in [Modal verbs](#a1-grammar-verbs-modalverben))
+- *\*Ich kann zu kochen.* → Ich kann kochen. (no *zu* after *können*; learn more in [Modal verbs](#a1-grammar-verbs-modalverben))
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-verbs-koennen-muessen-wollen
+a1-grammar-verbs-modalverben
 a1-grammar-sentence-structure-negation
 a1-how-to-talk-about-likes-and-dislikes
 :::

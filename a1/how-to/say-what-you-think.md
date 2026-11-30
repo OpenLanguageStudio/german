@@ -29,7 +29,7 @@ Giving an opinion in German runs mostly on one verb, *finden*. It gives the opin
 
 *Ich finde das gut* means "I think that's good", literally "I find that good". Any adjective can follow: *super*, *toll*, *schön*, *interessant*, *langweilig*, *nicht so gut*. *Doof* (silly, rubbish) is common between friends. Speech often starts with *das*: *Das finde ich schön*.
 
-For a thing already named, a [pronoun in the accusative](#a1-grammar-pronouns-personalpronomen-akkusativ) takes its place. It is *ihn* for a *der* word, *sie* for a *die* word and *es* for a *das* word.
+For a thing already named, a [pronoun in the accusative](#a1-grammar-pronouns-personalpronomen) takes its place. It is *ihn* for a *der* word, *sie* for a *die* word and *es* for a *das* word.
 
 | Phrase | Notes |
 |---|---|
@@ -148,11 +148,11 @@ Ich glaube, ja.
 :class: caution
 
 - *\*Wie magst du das Foto?* → **Wie findest du** das Foto? (English *How do you like it?* is *finden* in German)
-- *\*Ich finde er super.* → Ich finde **ihn** super. (learn more in [Personal pronouns: accusative](#a1-grammar-pronouns-personalpronomen-akkusativ))
+- *\*Ich finde er super.* → Ich finde **ihn** super. (learn more in [Personal pronouns](#a1-grammar-pronouns-personalpronomen))
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-pronouns-personalpronomen-akkusativ
+a1-grammar-pronouns-personalpronomen
 :::

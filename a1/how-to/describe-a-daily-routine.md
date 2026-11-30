@@ -60,7 +60,7 @@ Um acht fahre ich mit dem Fahrrad zur Arbeit.
 
 ### Verbs that split
 
-Several routine verbs come apart: *aufstehen* (get up), *einkaufen* (do the shopping), *anrufen* (phone) and *fernsehen* (watch TV). The verb comes second and its first part goes to the end: *Ich stehe um sechs Uhr auf*. [Separable verbs](#a1-grammar-verbs-trennbare-verben) lists more.
+Several routine verbs come apart: *aufstehen* (get up), *einkaufen* (do the shopping), *anrufen* (phone) and *fernsehen* (watch TV). The verb comes second and its first part goes to the end: *Ich stehe um sechs Uhr auf*. [Separable verbs](#a1-grammar-verbs-trennbare-verben) explains the pattern.
 
 :::{ol-examples}
 :presenters: emilia

@@ -1,132 +1,269 @@
 ---
+target-title: Fragen
+skills: [a1-sentences]
+tags: [question word, word order]
 myst:
   html_meta:
-    description: "A1 grammar: questions. Yes/no questions with the verb first, W-questions with the question word first, and the word order behind both."
-    keywords: "german, german learning, a1, grammar, questions, yes no questions, w-questions, word order, fragen"
-    "property=og:title": "Ja-Nein-Fragen und W-Fragen – Questions"
-    "property=og:description": "A1 grammar: questions. Yes/no questions with the verb first, W-questions with the question word first, and the word order behind both."
+    description: "German questions at A1: yes/no questions with the verb first, and W-questions with wer, wen, wem, was, wo, wohin, woher, wann, wie and warum."
+    keywords: "german questions, yes/no questions, w-questions, question word, word order"
+    "property=og:title": "Fragen: Questions"
+    "property=og:description": "German questions at A1: yes/no questions with the verb first, and W-questions with wer, wen, wem, was, wo, wohin, woher, wann, wie and warum."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+
 (a1-grammar-sentence-structure-fragen)=
-# Yes/no questions and W-questions
+# Questions
 
-German builds questions with {term}`word order` alone, with no helper like English *do* or *does*. There are two patterns: yes/no questions and W-questions.
+German questions are built with word order alone. Yes/no questions start with the verb, and W-questions start with a question word such as *wo* or *wann*.
 
-A yes/no question puts the {term}`conjugated <conjugation>` {term}`verb` first and the {term}`subject` straight behind it: *Kommst du aus Spanien?* Conjugated means that the verb has the ending that matches its subject. A W-question opens with a {term}`question word` such as *wann* or *warum*, and the verb takes its usual second place: *Wann kommst du?* A closing verb part stays at the end in both patterns.
-
-## Yes/no questions: verb first
-
-Move the conjugated verb to the front, subject right behind it, done. The answer starts with *ja* or *nein*.
+English often needs the helper "do" in a question. German has no such helper. The {term}`conjugated <conjugation>` verb moves to the front, and the {term}`subject` comes straight after it. For example,
 
 :::{ol-examples}
-:presenters: emilia
-{verb}`Kommst` du aus Spanien?
-: Do you come from Spain?
-
+:presenters: roman
 {verb}`Sprechen` Sie Englisch?
 : Do you speak English?
-
-{verb}`Arbeitest` du am Wochenende?
-: Do you work at the weekend?
 :::
 
-## W-questions: question word, then verb
-
-Open with the question word, and the verb takes its usual second position. The W-words: *wer* (who), *was* (what), *wo* (where), *woher* (from where), *wohin* (where to), *wann* (when), *wie* (how), *warum* (why).
-
-:::{ol-examples}
-:presenters: emilia
-Wann {verb}`kommst` du nach Hause?
-: When are you coming home?
-
-Warum {verb}`lernst` du Deutsch?
-: Why are you learning German?
-
-Wohin {verb}`fährst` du im Urlaub?
-: Where are you going on holiday?
+:::{admonition} Prerequisites
+:class: note
+- [The verb in second position](#a1-grammar-sentence-structure-verb-position-2)
+- [The three cases compared](#a1-grammar-cases-kasus-ueberblick)
 :::
 
-:::{tip}
-Both patterns keep the {term}`sentence bracket` intact: *Wann fängt der Film **an**? Kannst du morgen **kommen**?* The closing part stays at the end, whatever happens up front.
+## Yes/no questions
+
+:::{subtitle} Ja-Nein-Fragen
 :::
 
-:::{admonition} Common mistakes
-:class: caution
-
-- *\*Du kommst aus Spanien?* as the default question → **Kommst du** aus Spanien? (rising intonation alone is casual speech, not the standard pattern)
-- *\*Wo du wohnst?* → Wo **wohnst du**? (verb second after the W-word)
-- *\*Machst du was heute?* → **Was machst du** heute? (the W-word opens the question)
-:::
-
-## Hear it in practice
+A yes/no question, in German a *Ja-Nein-Frage*, puts the verb first and the subject second. The answer starts with *ja* "yes" or *nein* "no". A second verb or a verb part stays at the end. Yes/no questions are the way to [ask for help](#a1-how-to-ask-for-help-and-clarification) and to [make polite requests](#a1-how-to-make-and-answer-requests).
 
 :::{audio-examples}
 :track: a1/grammar/fragen
-:presenters: emilia
-:title: Ja-Nein-Fragen und W-Fragen
-:title-en: Yes/no questions and W-questions
-:tags: question word, word order
+:presenters: roman
+:title: Ja-Nein-Fragen
+:title-en: Yes/no questions
+:tags: word order
 
-Kommst du aus Spanien?
-: Do you come from Spain?
+Bin ich zu spät?
+: Am I late?
 
-Ja, ich komme aus Madrid.
-: Yes, I come from Madrid.
+Hast du heute Zeit?
+: Do you have time today?
 
-Wohnst du in Berlin?
-: Do you live in Berlin?
+Kommt er heute Abend?
+: Is he coming this evening?
 
-Nein, ich wohne in Hamburg.
-: No, I live in Hamburg.
+Arbeitet sie am Wochenende?
+: Does she work at the weekend?
 
-Hast du Geschwister?
-: Do you have siblings?
+Ist es weit?
+: Is it far?
+
+Gehen wir zusammen?
+: Shall we go together?
+
+Habt ihr Hunger?
+: Are you hungry?
+
+Wohnen sie in Freiburg?
+: Do they live in Freiburg?
 
 Sprechen Sie Englisch?
 : Do you speak English?
 
-Bist du müde?
-: Are you tired?
+Kannst du morgen kommen?
+: Can you come tomorrow?
 
-Arbeitest du am Wochenende?
-: Do you work at the weekend?
+Fängt der Kurs heute an?
+: Does the course start today?
 
-Wo wohnst du?
-: Where do you live?
+Verstehst du das?
+: Do you understand that?
+:::
 
-Woher kommen Sie?
-: Where are you from?
+## Question words
 
-Wann kommst du nach Hause?
-: When are you coming home?
+:::{subtitle} Fragewörter
+:::
 
-Wie heißt du?
-: What is your name?
+A question with a question word, in German a *W-Frage*, starts with the question word, and the verb comes second. Most German question words start with *w*, which gives the name. A second verb or a verb part stays at the end, as in every German sentence.
 
-Was machst du heute?
-: What are you doing today?
+### *wer, wen & wem*
 
-Warum lernst du Deutsch?
-: Why are you learning German?
+:::{subtitle} who
+:::
 
-Wie viel kostet das?
-: How much does that cost?
+*Wer* means "who" and asks about the {term}`subject`, the person who does something. *Wen* means "who" or "whom" and asks about the {term}`direct object`. *Wem* means "to whom" and asks about the person in the {term}`dative <dative case>`.
+
+:::{tip}
+Working out which person is the {term}`object`, or who receives something, is hard to do logically and consistently. The verb usually decides: *besuchen* takes *wen*, *helfen* takes *wem*. Learn the verbs with their case, starting with the [top accusative verbs](#a1-vocabulary-accusative-verbs-1) and the [top dative verbs](#a1-vocabulary-dative-verbs-1).
+:::
+
+:::{note}
+English uses "who" for all three, but German does not. The question word takes the case of the person in the answer. "Whose is it?" is *Wem gehört das?*
+:::
+
+:::{audio-examples}
+:track: a1/grammar/fragepronomen
+:presenters: lukas
+:title: Fragen nach Personen
+:title-en: Questions about people
+:tags: question word, accusative case, dative case
 
 Wer ist das?
 : Who is that?
 
-Wann fängt der Film an?
-: When does the film start?
+Wer kommt heute?
+: Who is coming today?
 
-Wohin fährst du im Urlaub?
-: Where are you going on holiday?
+Wer möchte Kaffee?
+: Who would like coffee?
 
-Verstehst du das?
-: Do you understand that?
+Wer hat Zeit?
+: Who has time?
 
-Ja, das verstehe ich.
-: Yes, I understand.
+Wen besuchst du am Sonntag?
+: Who are you visiting on Sunday?
+
+Wen rufst du an?
+: Who are you calling?
+
+Wen kennst du hier?
+: Who do you know here?
+
+Wen fragen wir?
+: Who shall we ask?
+
+Wem gehört das Fahrrad?
+: Whose is the bicycle?
+
+Wem hilfst du?
+: Who are you helping?
+
+Wem schreibst du?
+: Who are you writing to?
+
+Wem gibst du das Buch?
+: Who are you giving the book to?
+:::
+
+### *wo, wohin & woher*
+
+:::{subtitle} where
+:::
+
+English has one word "where", and German has three. *Wo* means "where" and asks about a place. *Wohin* means "where to" and asks about a destination, and *woher* means "where from" and asks about an origin. *Wo ist …?* is the way to [ask for directions](#a1-how-to-ask-for-and-give-directions), and *Woher kommst du?* is a first question when you [introduce yourself](#a1-how-to-introduce-yourself).
+
+:::{audio-examples}
+:track: a1/grammar/fragewoerter-umstaende
+:presenters: emilia
+:title: Fragen mit wo, wohin und woher
+:title-en: Questions about places
+:tags: question word
+
+Wo bin ich hier?
+: Where am I?
+
+Wo wohnst du?
+: Where do you live?
+
+Wo arbeitet er?
+: Where does he work?
+
+Wo ist sie?
+: Where is she?
+
+Wohin fahren wir?
+: Where are we going?
+
+Wohin geht ihr?
+: Where are you going?
+
+Wohin fährt dieser Bus?
+: Where does this bus go?
+
+Wohin möchten Sie reisen?
+: Where would you like to travel to?
+
+Woher kommst du?
+: Where are you from?
+
+Woher kommen sie?
+: Where do they come from?
+
+Woher kommen Sie?
+: Where are you from?
+
+Woher kommt deine Familie?
+: Where does your family come from?
+:::
+
+### *was, wann, wie & warum*
+
+:::{subtitle} what, when, how & why
+:::
+
+These four never change their form. *Was* means "what" and asks about a thing or an action. *Wann* means "when" and asks about a point in time. It is the word to [ask about opening times](#a1-how-to-ask-about-opening-times). *Wie* means "how", and with another word it asks about an amount: *wie viel* "how much", *wie viele* "how many" and *wie alt* "how old". *Warum* means "why" and asks about a reason. The answer often starts with *weil* "because".
+
+:::{important}
+*Was?* on its own, to ask someone to say something again, sounds rude. *Wie bitte?* or just *Bitte?* is the polite way to [ask for clarification](#a1-how-to-ask-for-help-and-clarification).
+:::
+
+:::{audio-examples}
+:track: a1/grammar/fragewoerter
+:presenters: tobias
+:title: Fragen mit was, wann, wie und warum
+:title-en: Questions about things, times, ways and reasons
+:tags: question word
+
+Was ist das?
+: What is that?
+
+Was machst du heute?
+: What are you doing today?
+
+Was möchten Sie trinken?
+: What would you like to drink?
+
+Was heißt das auf Deutsch?
+: What is that in German?
+
+Wann hast du Zeit?
+: When do you have time?
+
+Wann kommt er nach Hause?
+: When is he coming home?
+
+Wann öffnet die Bäckerei?
+: When does the bakery open?
+
+Wann fährt der Zug?
+: When does the train leave?
+
+Wie heißen Sie?
+: What's your name?
+
+Wie geht es dir?
+: How are you?
+
+Wie viel kostet das?
+: How much does that cost?
+
+Wie alt bist du?
+: How old are you?
+
+Warum lachst du?
+: Why are you laughing?
+
+Warum warten wir?
+: Why are we waiting?
+
+Warum lernt ihr Deutsch?
+: Why are you learning German?
+
+Warum ist der Laden zu?
+: Why is the shop closed?
 :::
 
 ## Summary
@@ -134,15 +271,25 @@ Ja, das verstehe ich.
 :::{admonition} Key points
 :class: note
 
-- Yes/no question: verb first, subject second. No "do" needed.
-- W-question: question word first, verb second.
-- The W-words: *wer, was, wo, woher, wohin, wann, wie, warum*.
-- Brackets and prefixes keep their end position in questions.
+- Yes/no question: the verb first, the subject second, no "do".
+- W-question: the question word first, the verb second.
+- A second verb or a verb part stays at the end.
+- *wer* asks about the subject, *wen* the object, *wem* the dative.
+- *wo* "where", *wohin* "where to", *woher* "where from".
+:::
+
+:::{admonition} Common mistakes
+:class: caution
+
+- *\*Wo gehst du?* → **Wohin** gehst du? (a destination needs *wohin*)
+- *\*Wo kommst du?* → **Woher** kommst du? (an origin needs *woher*)
+- *\*Wer siehst du?* → **Wen** siehst du? (the object needs *wen*)
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-question-words-fragepronomen
-a1-grammar-question-words-fragewoerter-umstaende
+a1-grammar-cases-kasus-ueberblick
+a1-how-to-ask-for-and-give-directions
+a1-how-to-introduce-yourself
 :::

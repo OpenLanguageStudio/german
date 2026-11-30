@@ -125,7 +125,7 @@ Gute Idee! Ich frage Tobias.
 
 ## Saying no kindly
 
-A no starts with *Leider kann ich nicht*. A reason follows, often with *muss*: *Ich muss früh aufstehen*. *Kann* and *muss* are [modal verbs](#a1-grammar-verbs-koennen-muessen-wollen), so a second verb goes to the end.
+A no starts with *Leider kann ich nicht*. A reason follows, often with *muss*: *Ich muss früh aufstehen*. *Kann* and *muss* are [modal verbs](#a1-grammar-verbs-modalverben), so a second verb goes to the end.
 
 The inviter answers *Schade!* (what a shame). Either side can then offer another day: *Vielleicht ein anderes Mal?*
 

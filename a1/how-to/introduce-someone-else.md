@@ -189,15 +189,15 @@ Er studiert Informatik.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Er ist ein Ingenieur.* → Er ist **Ingenieur**. (a job takes no article; learn more in [The zero article](#a1-grammar-articles-nullartikel))
+- *\*Er ist ein Ingenieur.* → Er ist **Ingenieur**. (a job takes no article)
 - *\*Das ist meine Eltern.* → Das **sind** meine Eltern. (two people take *sind*)
-- *\*Er sprecht Englisch.* → Er **spricht** Englisch. (the vowel changes; learn more in [Irregular verbs in the present](#a1-grammar-verbs-unregelmaessige-verben))
+- *\*Er sprecht Englisch.* → Er **spricht** Englisch. (the vowel changes; learn more in [Regular & irregular verbs](#a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben))
 :::
 
 ## Related articles
 
 :::{related-articles}
 a1-how-to-talk-about-family
-a1-grammar-verbs-regelmassige-verben
+a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben
 a1-grammar-articles-possessivartikel
 :::

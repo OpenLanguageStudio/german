@@ -83,7 +83,7 @@ Möchtest du noch etwas?
 
 ## In a restaurant
 
-The dish ordered takes the [accusative](#a1-grammar-cases-akkusativ), the form for the thing someone takes: *Ich nehme den Fisch*, *einen Salat*. [*Möchten*](#a1-grammar-verbs-moechten) is the polite verb behind *Was möchten Sie?*
+The dish ordered takes the [accusative](#a1-grammar-cases-akkusativ), the form for the thing someone takes: *Ich nehme den Fisch*, *einen Salat*. [*Möchten*](#a1-grammar-verbs-modalverben) is the polite verb behind *Was möchten Sie?*
 :::{culture-note}
 In Germany the bill usually comes only when someone asks for it, so a long evening is rarely rushed. A tip of about five to ten percent is common. People say the total they want to pay as they hand over the money, such as *Fünfundvierzig, bitte*, or say *Stimmt so*.
 :::
@@ -231,7 +231,7 @@ Super, ich sitze in der Ecke.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich will eine Pizza.* → Ich **nehme** eine Pizza. / Ich **hätte gern** eine Pizza. (*will* sounds like a demand; learn more in [*möchten*](#a1-grammar-verbs-moechten))
+- *\*Ich will eine Pizza.* → Ich **nehme** eine Pizza. / Ich **hätte gern** eine Pizza. (*will* sounds like a demand; learn more in [*möchten*](#a1-grammar-verbs-modalverben))
 - *\*Ich nehme der Fisch.* → Ich nehme **den** Fisch. (the dish is in the accusative; learn more in [The accusative case](#a1-grammar-cases-akkusativ))
 - *\*Ich bin voll.* → Ich bin **satt**. (*voll* is heard for "stuffed", but it can also mean drunk, so *satt* is the safe word)
 - *\*Das Menü, bitte.* → **Die Speisekarte**, bitte. (*das Menü* usually means a set meal)
@@ -240,7 +240,7 @@ Super, ich sitze in der Ecke.
 ## Related articles
 
 :::{related-articles}
-a1-grammar-verbs-moechten
+a1-grammar-verbs-modalverben
 a1-grammar-cases-akkusativ
 a1-how-to-choose-between-du-and-sie
 :::

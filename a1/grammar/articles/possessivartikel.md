@@ -18,7 +18,7 @@ The word depends on the owner, and the ending depends on the {term}`noun` that f
 :::{admonition} Prerequisites
 :class: note
 Before reading this article, make sure you are comfortable with:
-- [](#a1-grammar-articles-unbestimmter-artikel)
+- [](#a1-grammar-articles-artikel)
 :::
 
 ## One word per person
@@ -173,6 +173,6 @@ Unsere Lehrerin kommt aus Wien.
 ## Related articles
 
 :::{related-articles}
-a1-grammar-pronouns-personalpronomen-nominativ
+a1-grammar-pronouns-personalpronomen
 a1-grammar-cases-akkusativ
 :::

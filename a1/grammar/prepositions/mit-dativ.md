@@ -156,5 +156,5 @@ Wir fahren zusammen mit den Nachbarn.
 
 :::{related-articles}
 a1-grammar-cases-dativ
-a1-grammar-question-words-fragepronomen
+a1-grammar-sentence-structure-fragen
 :::
