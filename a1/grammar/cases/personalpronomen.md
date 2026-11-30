@@ -262,7 +262,6 @@ Wie spricht man das aus?
 ## Related articles
 
 :::{related-articles}
-a1-grammar-cases-kasus-ueberblick
 a1-how-to-choose-between-du-and-sie
 a1-how-to-say-how-you-feel
 :::

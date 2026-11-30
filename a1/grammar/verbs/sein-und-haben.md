@@ -171,7 +171,6 @@ Wir haben keine Zeit.
 ## Related articles
 
 :::{related-articles}
-a1-grammar-tenses-perfekt
 a1-how-to-introduce-yourself
 a1-how-to-say-how-you-feel
 :::

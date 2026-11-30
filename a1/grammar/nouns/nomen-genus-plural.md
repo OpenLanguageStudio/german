@@ -322,7 +322,6 @@ Learn every noun with its article and its plural: *der Tisch, die Tische*.
 ## Related articles
 
 :::{related-articles}
-a1-grammar-articles-artikel
 a1-how-to-talk-about-work-and-origin
 a1-how-to-describe-your-home
 :::

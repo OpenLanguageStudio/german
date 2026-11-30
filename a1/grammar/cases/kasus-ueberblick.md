@@ -162,6 +162,5 @@ Am Samstag fahre ich zum See.
 
 :::{related-articles}
 a1-grammar-articles-artikel
-a1-grammar-pronouns-personalpronomen
 a1-grammar-sentence-structure-fragen
 :::

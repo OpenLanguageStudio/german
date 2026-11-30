@@ -242,7 +242,6 @@ Wo warst du gestern?
 ## Related articles
 
 :::{related-articles}
-a1-grammar-verbs-sein-und-haben
 a1-grammar-sentence-structure-wortstellung
 a1-how-to-talk-about-the-past
 :::

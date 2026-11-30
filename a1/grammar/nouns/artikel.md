@@ -175,7 +175,6 @@ Learn every noun with its article: *der Tisch*, *die Lampe*, *das Haus*.
 ## Related articles
 
 :::{related-articles}
-a1-grammar-other-nomen-genus-plural
 a1-grammar-cases-kasus-ueberblick
 a1-grammar-sentence-structure-negation
 :::

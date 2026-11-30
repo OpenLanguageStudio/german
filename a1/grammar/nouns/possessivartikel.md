@@ -163,7 +163,6 @@ Julias Bruder heißt Lukas.
 ## Related articles
 
 :::{related-articles}
-a1-grammar-other-nomen-genus-plural
 a1-grammar-pronouns-personalpronomen
 a1-how-to-talk-about-family
 :::
