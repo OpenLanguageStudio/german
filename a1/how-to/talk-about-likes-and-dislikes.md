@@ -29,7 +29,7 @@ English uses *like* for both, so the step to learn is the choice: gern or mögen
 
 ### Activities with *gern*
 
-*Gern* comes straight after the verb: *Ich koche gern*, literally "I cook gladly". *Sehr gern* makes it stronger. *Nicht gern* is the negative, and *nicht so gern* is the softer one people use most. [Gern, lieber, am liebsten](#a1-grammar-adjectives-gern-lieber) goes on to *lieber* (rather).
+*Gern* comes straight after the verb: *Ich koche gern*, literally "I cook gladly". *Sehr gern* makes it stronger. *Nicht gern* is the negative, and *nicht so gern* is the softer one people use most. [Adjectives](#a1-grammar-adjectives-adjektive) goes on to *lieber* (rather).
 
 | Phrase | Notes |
 |---|---|
@@ -177,13 +177,13 @@ Ja, das gefällt mir!
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich gern koche.* → Ich koche **gern**. (the verb comes second, *gern* after it; learn more in [Gern, lieber, am liebsten](#a1-grammar-adjectives-gern-lieber))
+- *\*Ich gern koche.* → Ich koche **gern**. (the verb comes second, *gern* after it; learn more in [Adjectives](#a1-grammar-adjectives-adjektive))
 - *\*Ich mag nicht Fisch.* → Ich mag **keinen** Fisch. (learn more in [Negation](#a1-grammar-sentence-structure-negation))
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-adjectives-gern-lieber
+a1-grammar-adjectives-adjektive
 a1-grammar-sentence-structure-negation
 :::
