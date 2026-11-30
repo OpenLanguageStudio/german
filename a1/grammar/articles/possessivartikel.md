@@ -158,7 +158,6 @@ Julias Bruder heißt Lukas.
 
 - *\*Ihr Hund* for "his dog" → **sein** Hund. (*er* takes *sein*)
 - *\*Ich suche mein Schlüssel.* → Ich suche **meinen** Schlüssel. (masculine accusative)
-- *\*euere Wohnung* → **eure** Wohnung. (*euer* drops the middle *e*)
 :::
 
 ## Related articles
