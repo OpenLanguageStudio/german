@@ -5,7 +5,7 @@ tags: [conjunction, main clause]
 myst:
   html_meta:
     description: "A1 grammar: the conjunctions und, oder, aber and denn. Joining sentences without changing word order, and giving reasons with denn."
-    keywords: "german conjunctions, und, oder, aber, denn, word order, position zero"
+    keywords: "und, oder, aber, denn, word order, position zero"
     "property=og:title": "Konjunktionen: Conjunctions"
     "property=og:description": "A1 grammar: the conjunctions und, oder, aber and denn. Joining sentences without changing word order, and giving reasons with denn."
     "property=og:type": "article"
@@ -138,7 +138,7 @@ Ich gehe ins Bett, denn es ist spät.
 :class: caution
 
 - *\*Ich bleibe zu Hause, denn bin ich krank.* → denn **ich bin** krank. (no inversion after *denn*)
-- *\*Er ist nett aber, sehr müde.* → Er ist nett, **aber** sehr müde. (the comma comes before *aber*)
+- *\*Ich bleibe zu Hause denn ich bin krank.* → Ich bleibe zu Hause**,** denn ich bin krank. (a comma comes before *denn*)
 :::
 
 ## Related articles
