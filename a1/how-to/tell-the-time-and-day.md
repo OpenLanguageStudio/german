@@ -65,10 +65,6 @@ Um zwanzig Uhr.
 : At eight in the evening.
 :::
 
-:::{culture-note}
-In parts of eastern and southern Germany, and in Austria, *viertel neun* means quarter past eight and *dreiviertel neun* means quarter to nine. Like *halb*, both count towards the coming hour. *Viertel nach acht* is understood everywhere, so it is the safe choice, but a visitor from Leipzig or Munich may well say *viertel neun*.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/tell-the-time-and-day
 :mode: pairs
