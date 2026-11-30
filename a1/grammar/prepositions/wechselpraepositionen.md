@@ -5,7 +5,7 @@ tags: [two-way preposition, dative case, accusative case]
 myst:
   html_meta:
     description: "German two-way prepositions at A1: in, an, auf and unter take the dative for wo? and the accusative for wohin?, with im, am, ins and ans."
-    keywords: "german two-way prepositions, wechselpräpositionen, in, an, auf, unter, wo, wohin, im, ins, am, ans"
+    keywords: "wechselpräpositionen, in, an, auf, unter, wo, wohin, im, ins, am, ans"
     "property=og:title": "Wechselpräpositionen: Two-way prepositions"
     "property=og:description": "German two-way prepositions at A1: in, an, auf and unter take the dative for wo? and the accusative for wohin?, with im, am, ins and ans."
     "property=og:type": "article"
@@ -36,7 +36,7 @@ Here *im* is short for *in dem*, the dative, because the sentence says where som
 
 ## Where something is
 
-:::{subtitle} Wo?
+:::{subtitle} Wo etwas ist
 :::
 
 *Wo?* asks where something is, and the answer takes the dative: *in der Stadt*, *auf dem Tisch*, *an der Ecke*, *unter dem Bett*. *In* is for a space with walls around it: *im Büro*, *im Park*. *Auf* is for a surface or an open place: *auf dem Tisch*, *auf dem Markt*. *An* is for an edge or a point that something touches: *an der Wand*, *am Bahnhof*. *In dem* becomes *im*, and *an dem* becomes *am*. These are the words to [say where things are](#a1-how-to-say-where-things-are).
@@ -99,7 +99,7 @@ Am Bahnhof gibt es ein Café.
 
 ## Where something goes
 
-:::{subtitle} Wohin?
+:::{subtitle} Wohin etwas geht
 :::
 
 *Wohin?* asks where something goes, and the answer takes the accusative: *in die Stadt*, *in den Park*, *auf den Markt*, *an die Ecke*. A verb of movement such as *gehen* or *fahren* comes with it. *In das* becomes *ins*, and *an das* becomes *ans*: *ins Kino*, *ans Meer*.
