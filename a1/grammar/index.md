@@ -6,6 +6,7 @@ myst:
     keywords: "german, german grammar, a1, beginner german, articles, cases, pronouns, verbs, word order"
 html_theme.sidebar_secondary.remove:
 ---
+(a1-grammar-index)=
 # Grammar
 
 Each grammar article covers one topic: its rules, forms, examples and common mistakes. The topics run from the noun system through the verb system to sentence structure, and any page can be read first.

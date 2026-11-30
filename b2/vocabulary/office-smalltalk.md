@@ -4,6 +4,7 @@ myst:
     description: "B2 topic: Office small talk – vocabulary, phrases, model story and dialogue for casual professional interaction (colleague, boss, coffee machine)."
     keywords: "german, german learning, german language, b2, office small talk, beruf, arbeit, networking, kollegen"
 ---
+(b2-vocabulary-office-smalltalk)=
 # Office small talk
 
 Small talk at work fills the gaps between tasks: the queue at the coffee machine, the minutes before a meeting, the walk to lunch. This topic covers the words and phrases for those conversations, which stay friendly and light without becoming personal.
@@ -110,4 +111,6 @@ Tom: Mach ich.
 
 ## Related articles
 
-- [](/b1/grammar/konjunktiv-ii.md) {level}`B1`
+:::{related-articles}
+b1-grammar-konjunktiv-ii
+:::

@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b2-grammar-konnektor-waehrend)=
 # Konnektor während
 
 With {conj}`während`, you can connect two clauses in two different ways. Sometimes it means two actions happen at the same time; sometimes it introduces a contrast between two facts. At B2, the key is to read the full sentence context and choose the meaning that fits the communicative goal.
@@ -159,9 +160,11 @@ Use the link below to practice the full topic interactively.
 
 ## Related articles
 
-- [](/b2/grammar/zweiteilige-konnektoren.md)
-- [](/b2/grammar/wortstellung-im-satz.md)
-- [](/b2/grammar/praepositionen-mit-genitiv.md)
-- [](/b2/grammar/vergleichssaetze.md)
-- [](/b1/grammar/temporal-nebensaetze.md) {level}`B1`
-- [](/b1/grammar/konzessiv-nebensaetze.md) {level}`B1`
+:::{related-articles}
+b2-grammar-zweiteilige-konnektoren
+b2-grammar-wortstellung-im-satz
+b2-grammar-praepositionen-mit-genitiv
+b2-grammar-vergleichssaetze
+b1-grammar-temporal-nebensaetze
+b1-grammar-konzessiv-nebensaetze
+:::

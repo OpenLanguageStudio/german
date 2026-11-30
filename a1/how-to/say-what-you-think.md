@@ -1,6 +1,5 @@
 ---
 target-title: Seine Meinung sagen
-related: [/a1/grammar/pronouns/personalpronomen-akkusativ]
 tags: [opinions, likes and dislikes]
 skills: [a1-talk-about-life]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-say-what-you-think)=
 # Say what you think
 
 Giving an opinion in German runs mostly on one verb, *finden*. It gives the opinion, *Ich finde das gut*, asks for one, *Wie findest du …?*, and agrees, *Das finde ich auch*.
@@ -29,7 +29,7 @@ Giving an opinion in German runs mostly on one verb, *finden*. It gives the opin
 
 *Ich finde das gut* means "I think that's good", literally "I find that good". Any adjective can follow: *super*, *toll*, *schön*, *interessant*, *langweilig*, *nicht so gut*. *Doof* (silly, rubbish) is common between friends. Speech often starts with *das*: *Das finde ich schön*.
 
-For a thing already named, a [pronoun in the accusative](/a1/grammar/pronouns/personalpronomen-akkusativ.md) takes its place. It is *ihn* for a *der* word, *sie* for a *die* word and *es* for a *das* word.
+For a thing already named, a [pronoun in the accusative](#a1-grammar-pronouns-personalpronomen-akkusativ) takes its place. It is *ihn* for a *der* word, *sie* for a *die* word and *es* for a *das* word.
 
 | Phrase | Notes |
 |---|---|
@@ -148,5 +148,11 @@ Ich glaube, ja.
 :class: caution
 
 - *\*Wie magst du das Foto?* → **Wie findest du** das Foto? (English *How do you like it?* is *finden* in German)
-- *\*Ich finde er super.* → Ich finde **ihn** super. (learn more in [Personal pronouns: accusative](/a1/grammar/pronouns/personalpronomen-akkusativ.md))
+- *\*Ich finde er super.* → Ich finde **ihn** super. (learn more in [Personal pronouns: accusative](#a1-grammar-pronouns-personalpronomen-akkusativ))
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-grammar-pronouns-personalpronomen-akkusativ
 :::

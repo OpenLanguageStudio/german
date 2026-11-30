@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-sentence-structure-satzklammer)=
 # The sentence bracket
 
 The sentence bracket, or *Satzklammer*, is the German pattern where two {term}`verb` parts split up and frame everything else. One part stands in second position, and the rest goes to the very end.
@@ -17,7 +18,7 @@ The pattern lies behind {term}`modal verbs <modal verb>` and {term}`separable ve
 :::{admonition} Prerequisites
 :class: note
 Before reading this article, make sure you are comfortable with:
-- [](/a1/grammar/sentence-structure/verb-position-2.md)
+- [](#a1-grammar-sentence-structure-verb-position-2)
 :::
 
 ## Two verbs, one frame
@@ -160,5 +161,7 @@ Wir können später einkaufen gehen.
 
 ## Related articles
 
-- [](/a1/grammar/verbs/trennbare-verben.md)
-- [](/a1/grammar/verbs/koennen-muessen-wollen.md)
+:::{related-articles}
+a1-grammar-verbs-trennbare-verben
+a1-grammar-verbs-koennen-muessen-wollen
+:::

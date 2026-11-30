@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-genitiv)=
 # Genitiv
 
 The genitive case expresses that one thing belongs to, or is closely connected with, something else. In English you would say "the teacher's car" or "the end of the film" – German uses the genitive for both ideas. It turns up regularly in written German, news reports, and more formal speech.
@@ -290,7 +291,9 @@ Die Freundin meines Sohnes hat Medizin studiert.
 
 ## Related articles
 
-- [](/a2/grammar/cases/genitiv-name-s.md) {level}`A2`
-- [](/b1/grammar/wegen-trotz.md)
-- [](/b1/grammar/zeitangaben-praepositionen.md)
-- [](/b1/grammar/relativsaetze.md)
+:::{related-articles}
+a2-grammar-cases-genitiv-name-s
+b1-grammar-wegen-trotz
+b1-grammar-zeitangaben-praepositionen
+b1-grammar-relativsaetze
+:::

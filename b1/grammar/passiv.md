@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-passiv)=
 # Passiv (Passive Voice)
 
 The passive voice puts the focus on **what happens** rather than on **who does it**. It is constant in German: news articles, instructions, formal emails, workplace language. B1 asks for the passive in three tenses and with modal verbs, both formed and recognised.
@@ -183,5 +184,7 @@ The *Partizip II* never changes, only the modal verb changes to match the tense 
 
 ## Related articles
 
-- [](/a2/grammar/verbs/verb-werden.md) {level}`A2`
-- [](/b1/grammar/partizip-als-adjektiv.md)
+:::{related-articles}
+a2-grammar-verbs-verb-werden
+b1-grammar-partizip-als-adjektiv
+:::

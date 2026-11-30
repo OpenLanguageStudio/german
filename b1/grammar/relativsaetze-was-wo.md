@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-relativsaetze-was-wo)=
 # Relativsätze mit „was" und „wo"
 
 A relative clause normally links to a noun with **der/die/das**. But German turns to **was** and **wo** in certain situations: when there is no single noun to refer back to, or when the clause attaches to a place. Telling those two apart is a real step toward natural-sounding German.
@@ -178,6 +179,8 @@ In formal written German, the preposition + relative pronoun is generally prefer
 
 ## Related articles
 
-- [](/b1/grammar/relativsaetze.md)
-- [](/b1/grammar/pronominaladverbien.md)
-- [](/a2/grammar/sub-clauses/relativsaetze.md) {level}`A2`
+:::{related-articles}
+b1-grammar-relativsaetze
+b1-grammar-pronominaladverbien
+a2-grammar-sub-clauses-relativsaetze
+:::

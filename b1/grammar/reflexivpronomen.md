@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-reflexivpronomen)=
 # Reflexivpronomen
 
 Reflexive pronouns describe actions where the subject and the object are the same person. The key B1 choice is which case to use: accusative forms like *mich/dich*, or dative forms like *mir/dir*.
@@ -355,5 +356,7 @@ Was leistet sie sich?
 
 ## Related articles
 
-- [](/b1/grammar/artikelwoerter-als-pronomen.md)
-- [](/b1/grammar/pronominaladverbien.md)
+:::{related-articles}
+b1-grammar-artikelwoerter-als-pronomen
+b1-grammar-pronominaladverbien
+:::

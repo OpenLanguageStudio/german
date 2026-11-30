@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-writing-email-informal-2)=
 # Inviting a friend over
 
 An invitation is the friendliest informal email and among the most structured: what is happening, when it starts, and a warm push to say yes.
@@ -94,6 +95,8 @@ Anna
 
 ## Related articles
 
-- [](/a1/writing/email-informal-1.md)
-- [](/a1/how-to/make-an-appointment.md)
-- [](/a1/grammar/verbs/imperativ.md)
+:::{related-articles}
+a1-writing-email-informal-1
+a1-how-to-make-an-appointment
+a1-grammar-verbs-imperativ
+:::

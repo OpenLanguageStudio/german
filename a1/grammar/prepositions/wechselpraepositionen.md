@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-prepositions-wechselpraepositionen)=
 # Two-way prepositions
 
 Two-way prepositions such as *in*, *auf* and *an* answer *wo?* in almost every everyday location phrase: *in der Stadt*, *auf dem Tisch*, *an der Ecke*.
@@ -149,4 +150,6 @@ Wir treffen uns im Café.
 
 ## Related articles
 
-- [](/a1/how-to/say-where-things-are.md)
+:::{related-articles}
+a1-how-to-say-where-things-are
+:::

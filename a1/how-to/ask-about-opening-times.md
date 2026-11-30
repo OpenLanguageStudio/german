@@ -1,6 +1,5 @@
 ---
 target-title: Nach den Öffnungszeiten fragen
-related: [tell-the-time-and-day, understand-signs-and-announcements, /a1/grammar/verbs/trennbare-verben]
 tags: [time and dates, shopping]
 skills: [a1-shops-and-services, a1-time-and-plans]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-ask-about-opening-times)=
 # Ask about opening times
 
 Asking about opening times in German takes one short question, in a shop, at a pharmacy or to a friend. The answer is almost always a clock time, or the news that a shop is closed on Sunday.
@@ -47,7 +47,7 @@ There are two ways to ask. *Wann haben Sie geöffnet?* asks about the hours. *Wa
 
 ## Asking a shop or a pharmacy
 
-*Aufmachen* and *zumachen* are [separable verbs](/a1/grammar/verbs/trennbare-verben.md): the *auf* or *zu* goes to the end, as in *Wann machen Sie morgens auf?* [Tell the time and day](tell-the-time-and-day.md) has the clock times.
+*Aufmachen* and *zumachen* are [separable verbs](#a1-grammar-verbs-trennbare-verben): the *auf* or *zu* goes to the end, as in *Wann machen Sie morgens auf?* [Tell the time and day](#a1-how-to-tell-the-time-and-day) has the clock times.
 
 :::{ol-examples}
 :presenters: lina
@@ -185,7 +185,15 @@ Nudeln, wie immer!
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Wann aufmacht der Laden?* → Wann **macht** der Laden **auf**? (the *auf* goes to the end; learn more in [Separable verbs](/a1/grammar/verbs/trennbare-verben.md))
-- *\*von neun zu achtzehn Uhr* → von neun **bis** achtzehn Uhr (opening times run *von … bis …*; learn more in [Temporal prepositions](/a1/grammar/prepositions/temporale-praepositionen.md))
-- Hearing *um halb neun* as 9.30. → *halb neun* is **8.30**. (learn more in [Tell the time and day](tell-the-time-and-day.md))
+- *\*Wann aufmacht der Laden?* → Wann **macht** der Laden **auf**? (the *auf* goes to the end; learn more in [Separable verbs](#a1-grammar-verbs-trennbare-verben))
+- *\*von neun zu achtzehn Uhr* → von neun **bis** achtzehn Uhr (opening times run *von … bis …*; learn more in [Temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen))
+- Hearing *um halb neun* as 9.30. → *halb neun* is **8.30**. (learn more in [Tell the time and day](#a1-how-to-tell-the-time-and-day))
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-how-to-tell-the-time-and-day
+a1-how-to-understand-signs-and-announcements
+a1-grammar-verbs-trennbare-verben
 :::

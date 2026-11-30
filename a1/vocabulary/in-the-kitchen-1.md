@@ -7,6 +7,7 @@ myst:
     "property=og:description": "A1 vocabulary: in the kitchen 1. The German kitchen from der Tisch to der Herd, the table setting, and the verb kochen."
     "property=og:type": "article"
 ---
+(a1-vocabulary-in-the-kitchen-1)=
 # In the kitchen
 
 Kitchen vocabulary in German comes up every day: setting the table, finding the milk, asking for a spoon. This pack furnishes the room and sets the table.
@@ -106,6 +107,8 @@ Wer kocht am Sonntag?
 
 ## Related articles
 
-- [](/a1/how-to/describe-your-home.md)
-- [](/a1/vocabulary/in-the-supermarket-1.md)
-- [](/a1/how-to/say-where-things-are.md)
+:::{related-articles}
+a1-how-to-describe-your-home
+a1-vocabulary-in-the-supermarket-1
+a1-how-to-say-where-things-are
+:::

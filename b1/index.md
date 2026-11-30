@@ -3,6 +3,7 @@ menu_style: group
 html_theme.sidebar_secondary.remove:
 ---
 
+(b1-index)=
 # B1
 
 B1 is the first independent level. It starts from a secure A2 and builds the grammar for connected speech and writing: opinions, reasons, plans and past events in order.

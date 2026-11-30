@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-lassen-infinitiv)=
 # lassen + Infinitiv
 
 *lassen* combined with a bare infinitive is one of the most flexible structures in German. With a single verb, you can say that you are having something done by someone else, that you are letting someone do something, or that something is (im)possible. All three uses share one important rule: the infinitive that follows **never** takes *zu*.
@@ -277,6 +278,8 @@ Lasst ihr das alte Sofa abholen?
 
 ## Related articles
 
-- [](/a2/grammar/verbs/konjunktiv-ii.md) {level}`A2`
-- [](/b1/how-to/talk-about-goals-and-purpose.md)
-- [](/b1/grammar/infinitiv-mit-zu.md)
+:::{related-articles}
+a2-grammar-verbs-konjunktiv-ii
+b1-how-to-talk-about-goals-and-purpose
+b1-grammar-infinitiv-mit-zu
+:::

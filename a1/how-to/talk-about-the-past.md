@@ -1,6 +1,5 @@
 ---
 target-title: Über Vergangenes sprechen
-related: [/a1/grammar/tenses/praeteritum-sein-haben, /a1/grammar/tenses/perfekt]
 tags: [the past, Perfekt, leisure]
 skills: [a1-time-and-plans]
 myst:
@@ -12,11 +11,12 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-talk-about-the-past)=
 # Talk about the past
 
 *Wie war dein Wochenende?* comes up every Monday, long before the past tense in German is fully learned. Two short words, *war* and *hatte*, and a handful of ready-made phrases cover the answer.
 
-How something was takes one word: *Es war schön*, *Ich hatte frei*. What someone did takes two. A form of *haben* comes second, and a {term}`past participle`, the *ge-* form, comes at the end: *Ich habe Fußball gespielt*. That two-part form is the [Perfekt](/a1/grammar/tenses/perfekt.md).
+How something was takes one word: *Es war schön*, *Ich hatte frei*. What someone did takes two. A form of *haben* comes second, and a {term}`past participle`, the *ge-* form, comes at the end: *Ich habe Fußball gespielt*. That two-part form is the [Perfekt](#a1-grammar-tenses-perfekt).
 
 ## When to use it
 
@@ -47,7 +47,7 @@ How something was takes one word: *Es war schön*, *Ich hatte frei*. What someon
 
 ## How it was: *war* and *hatte*
 
-*War* (was) and *hatte* (had) are the past of *sein* and *haben*. German uses them where English uses *was* and *had*: *Es war schön*, *Ich hatte viel Arbeit*. [*war* and *hatte*](/a1/grammar/tenses/praeteritum-sein-haben.md) has all their forms.
+*War* (was) and *hatte* (had) are the past of *sein* and *haben*. German uses them where English uses *was* and *had*: *Es war schön*, *Ich hatte viel Arbeit*. [*war* and *hatte*](#a1-grammar-tenses-praeteritum-sein-haben) has all their forms.
 
 :::{ol-examples}
 :presenters: max
@@ -119,9 +119,9 @@ Warst du schon mal in Portugal?
 
 ## What happened: the Perfekt
 
-The question for actions is *Was hast du gemacht?* An action takes two parts. *Habe* or *hast* stands second, and the *ge-* form goes to the end: *Ich habe einen Kuchen gebacken*. [The past participle](/a1/grammar/tenses/partizip-ii.md) shows how these forms are built.
+The question for actions is *Was hast du gemacht?* An action takes two parts. *Habe* or *hast* stands second, and the *ge-* form goes to the end: *Ich habe einen Kuchen gebacken*. [The past participle](#a1-grammar-tenses-partizip-ii) shows how these forms are built.
 
-Verbs of going somewhere, such as *gehen* and *fahren*, take *bin* or *bist* instead of *habe*: *Ich bin in den Garten gegangen*. [The Perfekt tense](/a1/grammar/tenses/perfekt.md) explains which verbs do.
+Verbs of going somewhere, such as *gehen* and *fahren*, take *bin* or *bist* instead of *habe*: *Ich bin in den Garten gegangen*. [The Perfekt tense](#a1-grammar-tenses-perfekt) explains which verbs do.
 
 In conversation, the Perfekt is the usual past for actions. The one-word past, as in *ich spielte*, is mostly written, apart from *war*, *hatte* and a few others.
 
@@ -210,7 +210,14 @@ Ja, ich hatte viel Unterricht.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich habe gespielt Fußball.* → Ich habe Fußball **gespielt**. (the *ge-* form goes last; learn more in [The sentence bracket](/a1/grammar/sentence-structure/satzklammer.md))
-- *\*Ich habe nach Hause gefahren.* → Ich **bin** nach Hause gefahren. (learn more in [The Perfekt tense](/a1/grammar/tenses/perfekt.md))
+- *\*Ich habe gespielt Fußball.* → Ich habe Fußball **gespielt**. (the *ge-* form goes last; learn more in [The sentence bracket](#a1-grammar-sentence-structure-satzklammer))
+- *\*Ich habe nach Hause gefahren.* → Ich **bin** nach Hause gefahren. (learn more in [The Perfekt tense](#a1-grammar-tenses-perfekt))
 - *\*Ich habe in Berlin gewesen.* → Ich **war** in Berlin. (*sein* forms its past with *war*; *Ich bin in Berlin gewesen* is also right)
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-grammar-tenses-praeteritum-sein-haben
+a1-grammar-tenses-perfekt
 :::

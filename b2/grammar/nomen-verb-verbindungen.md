@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b2-grammar-nomen-verb-verbindungen)=
 # Nomen-Verb-Verbindungen
 
 At B2, you hear and read many combinations like *eine Entscheidung treffen* or *unter Druck stehen*. These are called Nomen-Verb-Verbindungen (also known as *Funktionsverbgefüge* in grammar references). If you learn them as chunks, your German sounds more natural in discussions, reports, and professional communication.
@@ -209,7 +210,9 @@ Use the link below to practice the full topic interactively.
 
 ## Related articles
 
-- [](/b2/grammar/nomen-verben-adjektive-praepositionen.md)
-- [](/b2/grammar/wortstellung-im-satz.md)
-- [](/b2/grammar/negation.md)
-- [](/b1/grammar/verben-mit-praepositionen.md) {level}`B1`
+:::{related-articles}
+b2-grammar-nomen-verben-adjektive-praepositionen
+b2-grammar-wortstellung-im-satz
+b2-grammar-negation
+b1-grammar-verben-mit-praepositionen
+:::

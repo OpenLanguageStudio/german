@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-brauchen-zu-infinitiv)=
 # brauchen + zu + Infinitiv
 
 The verb **brauchen** normally means *to need* and takes a noun object. At B1 it takes on a special construction: **brauchen + zu + Infinitiv**, which works like a modal verb, but only when the sentence contains **nicht**, **kein**, or **nur**. It is the natural way to say that something is unnecessary, or that a small action is all that is required.
@@ -211,6 +212,8 @@ Du brauchst nur einen Stift mitzubringen.
 
 ## Related articles
 
-- [](/b1/how-to/talk-about-goals-and-purpose.md)
-- [](/b1/grammar/infinitiv-mit-zu.md)
-- [](/b1/grammar/negation.md)
+:::{related-articles}
+b1-how-to-talk-about-goals-and-purpose
+b1-grammar-infinitiv-mit-zu
+b1-grammar-negation
+:::

@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-prepositions-kurzformen)=
 # Contracted prepositions
 
 {term}`Contractions <contraction>` join a German preposition and an article into one word: *in dem* becomes *im*, and *zu der* becomes *zur*.

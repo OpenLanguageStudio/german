@@ -1,6 +1,5 @@
 ---
 target-title: Kleidung kaufen
-related: [/a1/vocabulary/clothes-and-colours-1, /a1/grammar/verbs/verben-mit-dativ]
 tags: [clothes, shopping]
 skills: [a1-shops-and-services]
 myst:
@@ -12,11 +11,12 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-shop-for-clothes)=
 # Shop for clothes
 
 Shopping for clothes in German means asking for a size or a colour, trying something on, and saying whether it works. A friend's opinion usually comes into it too.
 
-Two {term}`verbs <verb>` do the judging. *Passen* says whether the size is right: *Die Jacke passt.* *Stehen* says whether something looks good on someone: *Das Kleid steht dir.* English splits "fit" and "suit" the same way. Both verbs name the person in the dative, *mir* or *dir*, as [Verbs with the dative](/a1/grammar/verbs/verben-mit-dativ.md) explains.
+Two {term}`verbs <verb>` do the judging. *Passen* says whether the size is right: *Die Jacke passt.* *Stehen* says whether something looks good on someone: *Das Kleid steht dir.* English splits "fit" and "suit" the same way. Both verbs name the person in the dative, *mir* or *dir*, as [Verbs with the dative](#a1-grammar-verbs-verben-mit-dativ) explains.
 
 ## When to use it
 
@@ -48,7 +48,7 @@ Two {term}`verbs <verb>` do the judging. *Passen* says whether the size is right
 
 ## Asking for a size
 
-An assistant asks *Welche Größe brauchen Sie?*, and *Ich habe Größe L* answers it. When the size is wrong, *zu groß* and *zu klein* say why. *Anprobieren* (to try on) is a [separable verb](/a1/grammar/verbs/trennbare-verben.md), but after *kann ich* it stays in one piece at the end. Clothes that don't work can often go back with *umtauschen* (to exchange).
+An assistant asks *Welche Größe brauchen Sie?*, and *Ich habe Größe L* answers it. When the size is wrong, *zu groß* and *zu klein* say why. *Anprobieren* (to try on) is a [separable verb](#a1-grammar-verbs-trennbare-verben), but after *kann ich* it stays in one piece at the end. Clothes that don't work can often go back with *umtauschen* (to exchange).
 
 :::{culture-note}
 German shops often use numbers such as 36 or 38 for women's clothes, and letters such as M or L for many other things. Many shops let customers exchange clothes within a few weeks if they bring the receipt, but each shop sets its own rules.
@@ -199,6 +199,13 @@ Super, aber nicht so lange!
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Das steht dich gut.* → Das steht **dir** gut. (*stehen* and *passen* take the dative; learn more in [Verbs with the dative](/a1/grammar/verbs/verben-mit-dativ.md))
-- *\*Ich probiere an die Jacke.* → Ich probiere die Jacke **an**. (the *an* goes to the end; learn more in [Separable verbs](/a1/grammar/verbs/trennbare-verben.md))
+- *\*Das steht dich gut.* → Das steht **dir** gut. (*stehen* and *passen* take the dative; learn more in [Verbs with the dative](#a1-grammar-verbs-verben-mit-dativ))
+- *\*Ich probiere an die Jacke.* → Ich probiere die Jacke **an**. (the *an* goes to the end; learn more in [Separable verbs](#a1-grammar-verbs-trennbare-verben))
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-vocabulary-clothes-and-colours-1
+a1-grammar-verbs-verben-mit-dativ
 :::

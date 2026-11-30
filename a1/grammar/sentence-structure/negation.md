@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-sentence-structure-negation)=
 # Negation with *nicht* and *kein*
 
 Negation in German uses two words: *kein* negates {term}`nouns <noun>`, and *nicht* negates everything else. One question decides which word a sentence needs.
@@ -160,4 +161,6 @@ Kein Problem!
 
 ## Related articles
 
-- [](/a1/grammar/articles/negativartikel.md)
+:::{related-articles}
+a1-grammar-articles-negativartikel
+:::

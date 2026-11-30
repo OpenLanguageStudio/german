@@ -1,3 +1,4 @@
+(b2-how-to-index)=
 # How to
 
 The B2 how-tos are about arguing and evaluating: giving reasons, agreeing and disagreeing, weighing advantages against disadvantages and connecting arguments into a discussion. The first article is below. The tasks listed after it are planned and not written yet.

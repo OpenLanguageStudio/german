@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-pronouns-personalpronomen-nominativ)=
 # Personal pronouns: nominative
 
 Personal pronouns in the nominative are the {term}`subject` words of German: *ich*, *du*, *er*, *sie*, *es*, *wir*, *ihr*, *sie* and formal *Sie*.
@@ -146,4 +147,6 @@ Es ist kalt heute.
 
 ## Related articles
 
-- [](/a1/grammar/cases/nominativ.md)
+:::{related-articles}
+a1-grammar-cases-nominativ
+:::

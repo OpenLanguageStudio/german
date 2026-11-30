@@ -1,6 +1,5 @@
 ---
 target-title: Über das Wetter sprechen
-related: [/a1/grammar/pronouns/personalpronomen-nominativ, /a1/grammar/sentence-structure/verb-position-2, tell-the-time-and-day]
 tags: [weather, nature]
 skills: [a1-talk-about-life]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-talk-about-the-weather)=
 # Talk about the weather
 
 Talking about the weather in German turns on one small word, *es*: *Es regnet*, *Es ist kalt*. A question, a few descriptions and the temperature cover most small talk at a bus stop or by a lake.
@@ -44,7 +44,7 @@ Talking about the weather in German turns on one small word, *es*: *Es regnet*, 
 
 ## The weather runs on *es*
 
-Weather verbs such as *regnen* (to rain) and *schneien* (to snow) need *es* in front, just as English needs *it*. The same goes for *Es ist kalt*. [Personal pronouns: nominative](/a1/grammar/pronouns/personalpronomen-nominativ.md) covers *es* and the other pronouns.
+Weather verbs such as *regnen* (to rain) and *schneien* (to snow) need *es* in front, just as English needs *it*. The same goes for *Es ist kalt*. [Personal pronouns: nominative](#a1-grammar-pronouns-personalpronomen-nominativ) covers *es* and the other pronouns.
 
 German has no *-ing* form, so *It's raining* is *Es regnet*, one word for the weather. Degrees take *sind*, where English says *it is*: *Es sind zwanzig Grad*.
 
@@ -121,7 +121,7 @@ Morgen regnet es.
 
 ## Forecasts and seasons
 
-A forecast needs no new grammar. The present tense and a time word such as *morgen* carry it, as they carry any plan: [Talk about your plans](talk-about-your-plans.md) shows more. The verb stays in second place, so *morgen* comes first and *regnet es* follows. [The verb in second position](/a1/grammar/sentence-structure/verb-position-2.md) explains the order.
+A forecast needs no new grammar. The present tense and a time word such as *morgen* carry it, as they carry any plan: [Talk about your plans](#a1-how-to-talk-about-your-plans) shows more. The verb stays in second place, so *morgen* comes first and *regnet es* follows. [The verb in second position](#a1-grammar-sentence-structure-verb-position-2) explains the order.
 
 The seasons in German are *der Frühling*, *der Sommer*, *der Herbst* and *der Winter*, and all four take *im*.
 
@@ -210,5 +210,13 @@ Im Winter schneit es manchmal.
 
 - *\*Es ist regnen.* → Es **regnet**. (German has no *-ing* form)
 - *\*Es ist zwanzig Grad.* → Es **sind** zwanzig Grad. (degrees count as more than one)
-- *\*Ich bin kalt.* for feeling cold → **Mir ist** kalt. (learn more in [Say how you feel](say-how-you-feel.md))
+- *\*Ich bin kalt.* for feeling cold → **Mir ist** kalt. (learn more in [Say how you feel](#a1-how-to-say-how-you-feel))
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-grammar-pronouns-personalpronomen-nominativ
+a1-grammar-sentence-structure-verb-position-2
+a1-how-to-tell-the-time-and-day
 :::

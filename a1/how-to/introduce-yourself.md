@@ -1,6 +1,5 @@
 ---
 target-title: Sich vorstellen
-related: [/a1/grammar/sentence-structure/fragen, /a1/grammar/question-words/fragewoerter-umstaende, choose-between-du-and-sie]
 tags: [introductions, personal details]
 skills: [a1-meet-people]
 myst:
@@ -12,11 +11,12 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-introduce-yourself)=
 # Introduce yourself
 
 Introducing yourself in German takes a handful of short sentences: a name, where someone comes from, where they live, and sometimes age and languages. The same few questions then go back the other way.
 
-Who is listening decides the questions. Adults met for the first time, staff in offices and shops, and new colleagues get the formal *Sie*. Friends, family, children and other people in a course get the informal *du*. The sentences about oneself stay the same either way. [Choose between du and Sie](choose-between-du-and-sie.md) covers the choice in full.
+Who is listening decides the questions. Adults met for the first time, staff in offices and shops, and new colleagues get the formal *Sie*. Friends, family, children and other people in a course get the informal *du*. The sentences about oneself stay the same either way. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers the choice in full.
 
 ## Key phrases
 
@@ -38,7 +38,7 @@ A name comes with *Ich bin* or *Ich heiße*, and both are everyday German. Three
 
 ### Asking back
 
-Each question starts with a question word, *wie* (how), *woher* (where from) or *wo* (where), and the verb comes next. [Question words for circumstances](/a1/grammar/question-words/fragewoerter-umstaende.md) has the full set, and [Yes/no questions and W-questions](/a1/grammar/sentence-structure/fragen.md) the word order. With *Sie* the verb ends in *-en*. With *du* it ends in *-st*, as in *Wie heißt du?* and *Woher kommst du?*
+Each question starts with a question word, *wie* (how), *woher* (where from) or *wo* (where), and the verb comes next. [Question words for circumstances](#a1-grammar-question-words-fragewoerter-umstaende) has the full set, and [Yes/no questions and W-questions](#a1-grammar-sentence-structure-fragen) the word order. With *Sie* the verb ends in *-en*. With *du* it ends in *-st*, as in *Wie heißt du?* and *Woher kommst du?*
 
 :::::{tab-set}
 
@@ -195,7 +195,15 @@ Ja, Türkisch und Deutsch.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich bin von England.* → Ich komme **aus** England. (origin takes *aus*; learn more in [Local prepositions with dative](/a1/grammar/prepositions/lokale-praepositionen-dativ.md))
-- *\*Wo kommst du?* → **Woher** kommst du? (origin asks "where from"; learn more in [Question words for circumstances](/a1/grammar/question-words/fragewoerter-umstaende.md))
-- *\*Ich komme aus Türkei.* → Ich komme aus **der** Türkei. (a few countries take an article; learn more in [Countries and languages](/a1/vocabulary/countries-and-languages-1.md))
+- *\*Ich bin von England.* → Ich komme **aus** England. (origin takes *aus*; learn more in [Local prepositions with dative](#a1-grammar-prepositions-lokale-praepositionen-dativ))
+- *\*Wo kommst du?* → **Woher** kommst du? (origin asks "where from"; learn more in [Question words for circumstances](#a1-grammar-question-words-fragewoerter-umstaende))
+- *\*Ich komme aus Türkei.* → Ich komme aus **der** Türkei. (a few countries take an article; learn more in [Countries and languages](#a1-vocabulary-countries-and-languages-1))
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-grammar-sentence-structure-fragen
+a1-grammar-question-words-fragewoerter-umstaende
+a1-how-to-choose-between-du-and-sie
 :::

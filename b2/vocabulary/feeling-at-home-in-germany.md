@@ -4,6 +4,7 @@ myst:
     description: "B2 topic: Feeling at home in Germany, vocabulary, phrases, a short story, and a dialogue about routines, community, and identity after moving."
     keywords: "german, german learning, german language, b2, deutschland, zugehörigkeit, alltag, gewohnheit, nachbarschaft, einleben"
 ---
+(b2-vocabulary-feeling-at-home-in-germany)=
 # Feeling at home in Germany
 
 Feeling at home in a new country grows out of everyday routines: a regular bakery, a club, a neighbour who says hello. This topic covers the words for settling in, from the *Behördengang* in the first weeks to *Ehrenamt* and *Feierabend* later on.
@@ -76,5 +77,7 @@ Nach einem Jahr fragte mich jemand, ob Deutschland sich wie Zuhause anfühlt. Ic
 
 ## Related articles
 
-- [](/b2/vocabulary/experiences-with-emigration.md)
-- [](/b2/vocabulary/multilingualism.md)
+:::{related-articles}
+b2-vocabulary-experiences-with-emigration
+b2-vocabulary-multilingualism
+:::

@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-vocabulary-sports-and-games-1)=
 # Sports and games
 
 Sports vocabulary in German carries weekend plans, office small talk, and every conversation that starts with last night's *Spiel*. Football is the favourite topic.
@@ -110,6 +111,8 @@ Ich trainiere am Abend.
 
 ## Related articles
 
-- [](/a1/how-to/say-what-you-can-do.md)
-- [](/a1/vocabulary/at-the-park-1.md)
-- [](/a1/vocabulary/everyday-verbs-2.md)
+:::{related-articles}
+a1-how-to-say-what-you-can-do
+a1-vocabulary-at-the-park-1
+a1-vocabulary-everyday-verbs-2
+:::

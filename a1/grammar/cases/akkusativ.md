@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-cases-akkusativ)=
 # The accusative case
 
 The accusative case marks the {term}`direct object`, the person or thing that receives the action of the {term}`verb`: *Ich sehe den Bus*.
@@ -17,7 +18,7 @@ A case is the form a {term}`noun` and its article take to show their job in the 
 :::{admonition} Prerequisites
 :class: note
 Before reading this article, make sure you are comfortable with:
-- [](/a1/grammar/cases/nominativ.md)
+- [](#a1-grammar-cases-nominativ)
 :::
 
 ## The direct object
@@ -73,7 +74,7 @@ Kennst du {akk}`den Film`?
 :::
 
 :::{tip}
-*Es gibt* (there is) always takes the accusative: *Es gibt **einen** Park.* More on this in [es gibt](/a1/grammar/verbs/es-gibt.md).
+*Es gibt* (there is) always takes the accusative: *Es gibt **einen** Park.* More on this in [es gibt](#a1-grammar-verbs-es-gibt).
 :::
 
 :::{admonition} Common mistakes
@@ -173,4 +174,6 @@ Was kaufst du?
 
 ## Related articles
 
-- [](/a1/grammar/verbs/es-gibt.md)
+:::{related-articles}
+a1-grammar-verbs-es-gibt
+:::

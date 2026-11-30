@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-other-nomen-genus-plural)=
 # Noun gender and plurals
 
 Every German noun carries two pieces of information that English nouns lack: a gender and a plural form of its own. Neither follows one neat rule.
@@ -167,6 +168,8 @@ Die Männer arbeiten heute.
 
 ## Related articles
 
-- [](/a1/grammar/articles/bestimmter-artikel.md)
-- [](/a1/grammar/articles/unbestimmter-artikel.md)
-- [](/a1/grammar/articles/nullartikel.md)
+:::{related-articles}
+a1-grammar-articles-bestimmter-artikel
+a1-grammar-articles-unbestimmter-artikel
+a1-grammar-articles-nullartikel
+:::

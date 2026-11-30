@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-writing-email-formal-2)=
 # Emailing the doctor's clinic
 
 A formal email to a doctor's clinic in German asks for a *Termin*, an appointment, in a few clear sentences. The writer does not know who will read it.
@@ -93,5 +94,7 @@ Anna Kowalska
 
 ## Related articles
 
-- [](/a1/how-to/say-how-you-feel.md)
-- [](/a1/how-to/make-an-appointment.md)
+:::{related-articles}
+a1-how-to-say-how-you-feel
+a1-how-to-make-an-appointment
+:::

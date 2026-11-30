@@ -4,6 +4,7 @@ myst:
     description: "B1 how-to: unreal conditionals with Konjunktiv II in present and past."
     keywords: "german, b1, how to, unreal conditionals, wenn, würde, hätte, wäre"
 ---
+(b1-how-to-talk-about-imagined-situations)=
 # Talk about imagined situations
 
 Hypothetical and contrary-to-fact situations run on Konjunktiv II, the form German reserves for things that are imagined rather than real.
@@ -50,6 +51,8 @@ Use würde + Infinitiv for many verbs; use K2 forms of sein/haben/modal verbs of
 
 ## Related articles
 
-- [](/b1/grammar/irreale-bedingungssaetze.md)
-- [](/b1/grammar/konjunktiv-ii.md)
-- [](/b1/grammar/plusquamperfekt.md)
+:::{related-articles}
+b1-grammar-irreale-bedingungssaetze
+b1-grammar-konjunktiv-ii
+b1-grammar-plusquamperfekt
+:::

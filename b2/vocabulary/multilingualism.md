@@ -4,6 +4,7 @@ myst:
     description: "B2 topic: Multilingualism, vocabulary, phrases, a short story, and a dialogue about growing up and living with multiple languages."
     keywords: "german, german learning, german language, b2, multilingualism, vielsprachigkeit, mehrsprachigkeit, identität, code-switching"
 ---
+(b2-vocabulary-multilingualism)=
 # Multilingualism
 
 Growing up or living with several languages shapes accent, identity and the way people switch between them. This topic covers the vocabulary for talking about first and second languages, pronunciation, interpreting and *Code-Switching*.
@@ -75,5 +76,7 @@ Heute würde ich sagen: Mehrsprachigkeit ist kein Wettbewerb, sondern eine Lands
 
 ## Related articles
 
-- [](/a2/grammar/sub-clauses/index.md) {level}`A2`
-- [](/a2/grammar/sub-clauses/relativsaetze.md) {level}`A2`
+:::{related-articles}
+a2-grammar-sub-clauses-index
+a2-grammar-sub-clauses-relativsaetze
+:::

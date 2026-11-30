@@ -4,6 +4,7 @@ myst:
     description: "B2 topic: Speaking about home (Über Heimat sprechen) with vocabulary, phrases, a short story, and a dialogue about identity, belonging, migration, and feeling at home."
     keywords: "german, german learning, german language, b2, heimat, zugehörigkeit, migration, auswandern, integration, mehrsprachigkeit"
 ---
+(b2-vocabulary-speaking-about-home)=
 # Speaking about home
 
 *Heimat* is one of the harder German words to translate: it can mean a place, a language, a family or a feeling. This topic covers the vocabulary for talking about where someone comes from, *Heimweh* and *Fernweh*, and how the idea of home changes after a move.
@@ -94,7 +95,9 @@ Heute sage ich: Heimat ist dort, wo ich gefragt werde, wie es mir wirklich geht,
 
 ## Related articles
 
-- [](/a2/grammar/sub-clauses/index.md) {level}`A2`
-- [](/a2/grammar/sub-clauses/relativsaetze.md) {level}`A2`
-- [](/a2/grammar/prepositions/index.md) {level}`A2`
-- [](/a2/how-to/compare-things.md) {level}`A2`
+:::{related-articles}
+a2-grammar-sub-clauses-index
+a2-grammar-sub-clauses-relativsaetze
+a2-grammar-prepositions-index
+a2-how-to-compare-things
+:::

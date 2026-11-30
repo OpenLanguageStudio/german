@@ -1,6 +1,5 @@
 ---
 target-title: Nachfragen
-related: [spell-names-and-words-aloud, /a1/grammar/sentence-structure/negation]
 tags: [asking for help, politeness]
 skills: [a1-get-things-done]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-ask-for-help-and-clarification)=
 # Ask for help and clarification
 
 Asking for clarification in German keeps a conversation going when it runs too fast or a word is new. *Wie bitte?*, *Ich verstehe das nicht* and *Was bedeutet …?* cover most moments.
@@ -80,7 +80,7 @@ Meinst du das hier?
 
 ## Checking with someone new
 
-Here someone asks a teacher about a German course for a parent, and checks the time, a word and a name. Letters come back one by one, as in [Spell names and words aloud](spell-names-and-words-aloud.md).
+Here someone asks a teacher about a German course for a parent, and checks the time, a word and a name. Letters come back one by one, as in [Spell names and words aloud](#a1-how-to-spell-names-and-words-aloud).
 
 :::{culture-note}
 Many Germans, especially in big cities, switch to English as soon as they hear an accent. They mean it kindly. A learner who wants the practice can say *Lieber auf Deutsch, bitte* (German, please).
@@ -218,6 +218,13 @@ Gern! Bis morgen!
 :class: caution
 
 - *\*Was meint dieses Wort?* → Was **bedeutet** dieses Wort? (words *bedeuten*; people *meinen*)
-- *\*Ich verstehe nicht das.* → Ich verstehe **das nicht**. (*nicht* comes after *das*; learn more in [Negation with nicht and kein](/a1/grammar/sentence-structure/negation.md))
-- *\*Können Sie wiederholen das?* → Können Sie **das wiederholen**? (the action verb goes to the end; learn more in [Modal verbs können, müssen, wollen](/a1/grammar/verbs/koennen-muessen-wollen.md))
+- *\*Ich verstehe nicht das.* → Ich verstehe **das nicht**. (*nicht* comes after *das*; learn more in [Negation with nicht and kein](#a1-grammar-sentence-structure-negation))
+- *\*Können Sie wiederholen das?* → Können Sie **das wiederholen**? (the action verb goes to the end; learn more in [Modal verbs können, müssen, wollen](#a1-grammar-verbs-koennen-muessen-wollen))
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-how-to-spell-names-and-words-aloud
+a1-grammar-sentence-structure-negation
 :::

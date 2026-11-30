@@ -4,6 +4,7 @@ myst:
     description: "B2 topic: Small talk – vocabulary, phrases, a short story and dialogue for opening, maintaining and smoothly shifting casual or professional light conversation."
     keywords: "german, german learning, german language, b2, small talk, smalltalk, konversation, networking, vokabular"
 ---
+(b2-vocabulary-smalltalk)=
 # Small talk
 
 Small talk keeps a conversation going with someone not yet known well, at a networking event, a party or a conference. This topic covers safe openers, ways to keep a *Gesprächsthema* going and polite ways to move on.
@@ -121,7 +122,9 @@ Jonas: Bis gleich – und danke für den angenehmen Einstieg.
 
 ## Related articles
 
-- [](/b1/grammar/konjunktiv-ii.md) {level}`B1`
-- [](/a2/how-to/ask-indirect-questions.md) {level}`A2`
-- [](/a2/how-to/ask-wish-and-advise-politely.md) {level}`A2`
-- [](/b2/grammar/modalpartikeln.md)
+:::{related-articles}
+b1-grammar-konjunktiv-ii
+a2-how-to-ask-indirect-questions
+a2-how-to-ask-wish-and-advise-politely
+b2-grammar-modalpartikeln
+:::

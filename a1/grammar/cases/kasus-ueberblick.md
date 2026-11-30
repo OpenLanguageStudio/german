@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-cases-kasus-ueberblick)=
 # The three cases compared
 
 German has three cases at A1: {term}`nominative <nominative case>`, {term}`accusative <accusative case>` and {term}`dative <dative case>`. This page puts them side by side, because the real skill is hearing a sentence and telling which case is in use.
@@ -17,9 +18,9 @@ A case is the form a {term}`noun` and its article take to show their job in the 
 :::{admonition} Prerequisites
 :class: note
 Before reading this article, make sure you are comfortable with:
-- [](/a1/grammar/cases/nominativ.md)
-- [](/a1/grammar/cases/akkusativ.md)
-- [](/a1/grammar/cases/dativ.md)
+- [](#a1-grammar-cases-nominativ)
+- [](#a1-grammar-cases-akkusativ)
+- [](#a1-grammar-cases-dativ)
 :::
 
 ## All the forms in one table

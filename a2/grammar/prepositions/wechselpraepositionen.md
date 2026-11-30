@@ -8,13 +8,14 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-prepositions-wechselpraepositionen)=
 # Wechselpräpositionen
 
 :::{note}
 :class: dropdown
 Before reading this article, make sure you are comfortable with:
 
-- [](/a2/grammar/cases/dativ.md)
+- [](#a2-grammar-cases-dativ)
 :::
 
 Nine German prepositions can each take **either** the accusative or the dative case. The choice is not random, it depends on whether the sentence describes *where something is going* (direction) or *where something already is* (position). One simple question settles it every time: *Wohin?* (Where to?) or *Wo?* (Where?).
@@ -334,4 +335,6 @@ Sie läuft im Park.
 
 ## Related articles
 
-- [](/a2/grammar/cases/dativ.md)
+:::{related-articles}
+a2-grammar-cases-dativ
+:::

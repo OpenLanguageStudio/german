@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b2-grammar-das-wort-es)=
 # Das Wort es
 
 At B2, *es* is expected in several different patterns, not just as a simple pronoun. This page separates the core uses: impersonal *es* with weather and time, lexical phrases with fixed *es*, and *es* as a structural placeholder before longer clauses. Once you control these patterns, your sentences sound much more natural and flexible.
@@ -235,6 +236,8 @@ Use the following link to practice this section.
 
 ## Related articles
 
-- [](/b2/grammar/wortstellung-im-satz.md)
-- [](/b2/grammar/infinitivkonnektoren.md)
-- [](/b1/grammar/infinitiv-mit-zu.md) {level}`B1`
+:::{related-articles}
+b2-grammar-wortstellung-im-satz
+b2-grammar-infinitivkonnektoren
+b1-grammar-infinitiv-mit-zu
+:::

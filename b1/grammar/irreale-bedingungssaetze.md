@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-irreale-bedingungssaetze)=
 # Irreale Bedingungssätze
 
 You use *irreale Bedingungssätze* when you imagine a condition that is not true now, and then describe the result. In B1, the focus is clear sentence structure with *Konjunktiv II*.
@@ -185,5 +186,7 @@ Ich würde dir schreiben, wenn ich deine Adresse wüsste.
 
 ## Related articles
 
-- [](/b1/grammar/konjunktiv-ii.md)
-- [](/b1/how-to/talk-about-imagined-situations.md)
+:::{related-articles}
+b1-grammar-konjunktiv-ii
+b1-how-to-talk-about-imagined-situations
+:::

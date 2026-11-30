@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-writing-email-formal-4)=
 # Asking about an apartment
 
 Flat-hunting in Germany happens by email, and a formal message to the landlord decides who gets a viewing. It names the ad, asks two or three clear questions, and requests a viewing.
@@ -97,5 +98,7 @@ The flat-hunting vocabulary: *die Anzeige* (ad), *die Miete* (rent), *frei* (ava
 
 ## Related articles
 
-- [](/a1/how-to/describe-your-home.md)
-- [](/a1/how-to/shop-and-pay.md)
+:::{related-articles}
+a1-how-to-describe-your-home
+a1-how-to-shop-and-pay
+:::

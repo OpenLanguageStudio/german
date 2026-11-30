@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-prepositions-temporale-praepositionen)=
 # Temporale Präpositionen
 
 Temporal prepositions tell you *when* something happens, *how long* it lasts, or *how long ago* it was. In German, every temporal preposition requires either the **accusative** or the **dative** case, and the case is fixed per preposition. There are three accusative ones and five dative ones. Once you know these eight, you can talk about schedules, routines, appointments, and past events comfortably.
@@ -440,6 +441,8 @@ Seit gestern habe ich Kopfschmerzen.
 
 ## Related articles
 
-- [](/a2/grammar/cases/akkusativ.md)
-- [](/a2/grammar/cases/dativ.md)
-- [](/a2/how-to/ask-indirect-questions.md)
+:::{related-articles}
+a2-grammar-cases-akkusativ
+a2-grammar-cases-dativ
+a2-how-to-ask-indirect-questions
+:::

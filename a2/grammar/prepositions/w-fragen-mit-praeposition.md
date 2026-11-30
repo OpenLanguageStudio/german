@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-prepositions-w-fragen-mit-praeposition)=
 # W-Fragen mit Präposition
 
 When a verb needs a fixed preposition, your question must keep that preposition too. German asks differently about people and about things: for people, you use *Präposition + wen/wem*; for things, you usually use a *wo(r)-* form such as *worauf* or *womit*.
@@ -276,5 +277,7 @@ Von wem träumst du? – Von einem Star.
 
 ## Related articles
 
-- [](/a2/grammar/cases/akkusativ.md)
-- [](/a2/grammar/cases/dativ.md)
+:::{related-articles}
+a2-grammar-cases-akkusativ
+a2-grammar-cases-dativ
+:::

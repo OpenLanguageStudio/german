@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-verbs-verben-mit-akkusativ)=
 # Verbs with the accusative
 
 Accusative verbs are incomplete without a thing they act on: nobody just needs, they need something. *Haben*, *brauchen* and *kaufen* all work this way.
@@ -17,7 +18,7 @@ The thing they act on is the {term}`direct object`, and German puts it in the ac
 :::{admonition} Prerequisites
 :class: note
 Before reading this article, make sure you are comfortable with:
-- [](/a1/grammar/cases/akkusativ.md)
+- [](#a1-grammar-cases-akkusativ)
 :::
 
 ## The core accusative verbs
@@ -157,4 +158,6 @@ Wen kennst du hier?
 
 ## Related articles
 
-- [](/a1/grammar/cases/akkusativ.md)
+:::{related-articles}
+a1-grammar-cases-akkusativ
+:::

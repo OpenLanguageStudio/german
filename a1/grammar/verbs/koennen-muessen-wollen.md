@@ -7,6 +7,7 @@ myst:
     "property=og:description": "A1 grammar: the modal verbs können, müssen, and wollen. Ability, necessity, and intention, with the second verb at the end of the sentence."
     "property=og:type": "article"
 ---
+(a1-grammar-verbs-koennen-muessen-wollen)=
 # Modal verbs *können*, *müssen*, *wollen*
 
 Modal verbs add an attitude to an action. *Können* says that someone is able to do it, *müssen* that they have to, and *wollen* that they want to.
@@ -159,4 +160,6 @@ Ich kann heute leider nicht.
 
 ## Related articles
 
-- [](/a1/grammar/sentence-structure/satzklammer.md)
+:::{related-articles}
+a1-grammar-sentence-structure-satzklammer
+:::

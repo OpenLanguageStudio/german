@@ -5,6 +5,7 @@ myst:
     keywords: "German, grammar terms, terminology, glossary, what is a noun, what is the dative"
 ---
 
+(terminology-page)=
 # Terminology
 
 Grammar has its own words, and German textbooks and teachers use them all the time. Each entry here gives one term in plain language, its German name in brackets, and one example. Articles in the course link to this page the first time they use a term.

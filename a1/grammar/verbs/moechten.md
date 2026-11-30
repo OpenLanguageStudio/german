@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-verbs-moechten)=
 # *möchten*
 
 *Möchten* means *would like* and is the politest everyday way to say what someone wants: a coffee, a ticket, to pay, to go home.
@@ -156,5 +157,7 @@ Er möchte eine Pause machen.
 
 ## Related articles
 
-- [](/a1/grammar/sentence-structure/satzklammer.md)
-- [](/a1/grammar/cases/akkusativ.md)
+:::{related-articles}
+a1-grammar-sentence-structure-satzklammer
+a1-grammar-cases-akkusativ
+:::

@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-adjektive-als-nomen)=
 # Adjektive als Nomen
 
 In German, any adjective can be turned into a noun just by capitalizing it. These **nominalized adjectives** (*substantivierte Adjektive*) name people by a characteristic – *der Bekannte* (the male acquaintance), *die Angestellte* (the female employee), or express abstract qualities like *das Neue* (the new thing) or *das Beste* (the best). The key insight is that these new nouns still **decline exactly like adjectives**: their endings follow the same rules as ordinary adjective declension.
@@ -182,5 +183,7 @@ After **etwas** and **nichts**, the nominalized adjective is **always neuter**, 
 
 ## Related articles
 
-- [](/a2/grammar/adjectives/adjektivendungen.md) {level}`A2`
-- [](/b1/grammar/n-deklination.md)
+:::{related-articles}
+a2-grammar-adjectives-adjektivendungen
+b1-grammar-n-deklination
+:::

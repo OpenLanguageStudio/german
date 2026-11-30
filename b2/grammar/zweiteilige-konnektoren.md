@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b2-grammar-zweiteilige-konnektoren)=
 # Zweiteilige Konnektoren
 
 At B2, you often need to connect ideas precisely: add emphasis, weigh alternatives, concede a point, or structure two sides of an argument. Zweiteilige Konnektoren help you do that in a compact and natural way. The key is not only meaning, but also clean sentence structure and the right register.
@@ -202,11 +203,13 @@ Use the link below to practice the full topic interactively.
 
 ## Related articles
 
-- [](/b2/grammar/vergleichssaetze.md)
-- [](/b2/grammar/wortstellung-im-satz.md)
-- [](/b2/grammar/negation.md)
-- [](/b1/grammar/zweiteilige-konnektoren.md) {level}`B1`
-- [](/b1/grammar/je-desto.md) {level}`B1`
-- [](/b2/grammar/konnektor-waehrend.md)
-- [](/b2/grammar/modalsaetze.md)
-- [](/b2/grammar/infinitivkonnektoren.md)
+:::{related-articles}
+b2-grammar-vergleichssaetze
+b2-grammar-wortstellung-im-satz
+b2-grammar-negation
+b1-grammar-zweiteilige-konnektoren
+b1-grammar-je-desto
+b2-grammar-konnektor-waehrend
+b2-grammar-modalsaetze
+b2-grammar-infinitivkonnektoren
+:::

@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-pronominaladverbien)=
 # Pronominaladverbien
 
 When you want to refer back to something already mentioned, a plan, an event, an idea – German uses a special shorthand called a **Pronominaladverb**. Instead of repeating the full noun phrase, you combine *da* or *dar* with a preposition: *damit*, *darauf*, *darüber*. This works for things and concepts, but not for people, for people, you use the preposition with a personal pronoun instead. On this page, you focus on people vs. things. Using these forms before *dass*-clauses is covered separately in the linked page on verbs with prepositions.
@@ -260,6 +261,8 @@ Hast du dich mit dem Problem beschäftigt? - Ja, ich habe mich damit beschäftig
 
 ## Related articles
 
-- [](/b1/grammar/verben-mit-praepositionen.md)
-- [](/b1/grammar/reflexivpronomen.md)
-- [](/b1/grammar/relativsaetze-was-wo.md)
+:::{related-articles}
+b1-grammar-verben-mit-praepositionen
+b1-grammar-reflexivpronomen
+b1-grammar-relativsaetze-was-wo
+:::

@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-vocabulary-clothes-and-colours-1)=
 # Clothes and colours
 
 Clothes and colours travel together in German: a jacket is rarely named without saying which one, and colour is how speakers do it.
@@ -107,6 +108,8 @@ Mein Kleid ist alt, aber schön.
 
 ## Related articles
 
-- [](/a1/grammar/verbs/trennbare-verben.md)
-- [](/a1/vocabulary/in-the-supermarket-1.md)
-- [](/a1/how-to/shop-and-pay.md)
+:::{related-articles}
+a1-grammar-verbs-trennbare-verben
+a1-vocabulary-in-the-supermarket-1
+a1-how-to-shop-and-pay
+:::

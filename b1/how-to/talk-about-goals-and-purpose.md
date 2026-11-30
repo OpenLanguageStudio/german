@@ -4,6 +4,7 @@ myst:
     description: "B1 how-to: expressing goals, intention and purpose with um ... zu and damit."
     keywords: "german, b1, how to, purpose, um zu, damit"
 ---
+(b1-how-to-talk-about-goals-and-purpose)=
 # Talk about goals and purpose
 
 Purpose answers the question *wozu*: what an action is for. German splits the job between two structures, depending on who benefits.
@@ -49,6 +50,8 @@ um ... zu is concise; damit sounds a bit more formal and flexible.
 
 ## Related articles
 
-- [](/b1/grammar/konsekutiv-nebensaetze.md)
-- [](/b1/grammar/brauchen-zu-infinitiv.md)
-- [](/b1/grammar/infinitiv-mit-zu.md)
+:::{related-articles}
+b1-grammar-konsekutiv-nebensaetze
+b1-grammar-brauchen-zu-infinitiv
+b1-grammar-infinitiv-mit-zu
+:::

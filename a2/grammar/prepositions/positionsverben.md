@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-prepositions-positionsverben)=
 # Positionsverben
 
 With *Positionsverben*, you decide if something is being moved to a place or if it is already in a place. This is the key to using two-way prepositions correctly at A2.
@@ -313,6 +314,8 @@ Sie legt die Decke aufs Sofa.
 
 ## Related articles
 
-- [](/a2/grammar/cases/akkusativ.md)
-- [](/a2/grammar/cases/dativ.md)
-- [](/a2/grammar/verbs/reflexive-verben.md)
+:::{related-articles}
+a2-grammar-cases-akkusativ
+a2-grammar-cases-dativ
+a2-grammar-verbs-reflexive-verben
+:::

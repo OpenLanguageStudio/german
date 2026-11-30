@@ -5,6 +5,7 @@ myst:
     description: "B1 German grammar index: links to all B1 grammar topics."
     keywords: "german, german learning, german language, b1, grammar, index"
 ---
+(b1-grammar-index)=
 # Grammar
 
 ```{toctree}

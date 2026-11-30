@@ -4,6 +4,7 @@ myst:
     description: "A2 German how-tos: asking indirect questions, comparing things, and asking politely."
     keywords: "german, a2, how to, indirect questions, comparisons, polite requests"
 ---
+(a2-how-to-index)=
 # How to
 
 Each page covers one task that needs more than the basic sentence, such as comparing two things or asking politely. Any page can be read first.
@@ -20,4 +21,6 @@ ask-wish-and-advise-politely
 
 ## Related articles
 
-- [](/a2/index.md)
+:::{related-articles}
+a2-index
+:::

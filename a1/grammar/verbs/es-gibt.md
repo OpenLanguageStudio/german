@@ -7,6 +7,7 @@ myst:
     "property=og:description": "A1 grammar: es gibt. Saying what exists with es gibt plus the accusative, in statements, negatives, and questions."
     "property=og:type": "article"
 ---
+(a1-grammar-verbs-es-gibt)=
 # *es gibt*
 
 *Es gibt* means *there is* and *there are*, both at once, because it never changes for number. It describes what a town, a flat or a menu has to offer.
@@ -149,5 +150,7 @@ Zum Mittagessen gibt es Nudeln.
 
 ## Related articles
 
-- [](/a1/grammar/cases/akkusativ.md)
-- [](/a1/grammar/articles/negativartikel.md)
+:::{related-articles}
+a1-grammar-cases-akkusativ
+a1-grammar-articles-negativartikel
+:::

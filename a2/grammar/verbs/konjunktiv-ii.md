@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-verbs-konjunktiv-ii)=
 # Konjunktiv II – sollte und könnte
 
 At A2 level, you can already use *Konjunktiv II* in a very practical way: with *sollte* for advice and *könnte* for polite requests. These forms help you sound friendly and natural in daily conversations at work, at home, and in shops.
@@ -400,4 +401,6 @@ Könnte ich bitte bezahlen?
 
 ## Related articles
 
-- [](/a2/how-to/ask-wish-and-advise-politely.md)
+:::{related-articles}
+a2-how-to-ask-wish-and-advise-politely
+:::

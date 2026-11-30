@@ -1,3 +1,4 @@
+(contributing-page)=
 # Contributing
 
 ## Who can contribute?

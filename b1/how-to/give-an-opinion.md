@@ -4,6 +4,7 @@ myst:
     description: "B1 how-to: expressing opinions politely and clearly."
     keywords: "german, b1, how to, opinions, meiner meinung nach, ich finde, ich glaube"
 ---
+(b1-how-to-give-an-opinion)=
 # Give an opinion
 
 Stating a view and reacting to someone else's is the core move of any discussion, and German marks it with a small set of opening formulas.

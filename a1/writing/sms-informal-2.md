@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-writing-sms-informal-2)=
 # Asking a favour
 
 A text message asking for a favour has to be clear enough to act on and short enough to read at a bus stop.
@@ -79,5 +80,7 @@ lina: Ja, super! Vielen Dank, du bist der Beste. Ich bin um sechs zu Hause.
 
 ## Related articles
 
-- [](/a1/how-to/make-and-answer-requests.md)
-- [](/a1/grammar/verbs/duerfen-sollen.md)
+:::{related-articles}
+a1-how-to-make-and-answer-requests
+a1-grammar-verbs-duerfen-sollen
+:::

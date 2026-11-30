@@ -8,14 +8,15 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-cases-verben-mit-dativ-akkusativ)=
 # Verben mit Dativ und Akkusativ
 
 :::{note}
 :class: dropdown
 Before reading this article, make sure you are comfortable with:
 
-- [](/a2/grammar/cases/dativ.md)
-- [](/a2/grammar/cases/akkusativ.md)
+- [](#a2-grammar-cases-dativ)
+- [](#a2-grammar-cases-akkusativ)
 :::
 
 These verbs help you say that someone gets, receives, or hears something. You use one object for the person (*dative*, *Wem?*) and one object for the thing (*accusative*, *Was?*).

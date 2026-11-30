@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-verbs-modalverben-praeteritum)=
 # Modalverben im Präteritum
 
 When you want to talk about what you could do, had to do, or were not allowed to do in the past, you use the Präteritum forms of the modal verbs. These five forms – **konnte**, **musste**, **wollte**, **durfte**, and **sollte**, come up constantly in everyday German, and they are more straightforward to learn than they might look.
@@ -358,5 +359,7 @@ Solltest du nicht arbeiten heute?
 
 ## Related articles
 
-- [](/a2/grammar/sub-clauses/nebensatz-als-wenn.md)
-- [](/a2/how-to/ask-wish-and-advise-politely.md)
+:::{related-articles}
+a2-grammar-sub-clauses-nebensatz-als-wenn
+a2-how-to-ask-wish-and-advise-politely
+:::

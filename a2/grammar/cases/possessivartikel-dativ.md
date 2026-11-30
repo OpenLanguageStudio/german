@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-cases-possessivartikel-dativ)=
 # Possessivartikel im Dativ
 
 Possessive articles take the dative when ownership is expressed inside a dative phrase, for example after *mit* or *bei*. This page sets out the full dative forms for all common possessives, with practical A2 situations for each.
@@ -280,4 +281,6 @@ Er spielt oft mit seinen Kindern.
 
 ## Related articles
 
-- [](/a2/how-to/ask-wish-and-advise-politely.md)
+:::{related-articles}
+a2-how-to-ask-wish-and-advise-politely
+:::

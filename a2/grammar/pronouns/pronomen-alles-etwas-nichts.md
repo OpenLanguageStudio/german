@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-pronouns-pronomen-alles-etwas-nichts)=
 # Pronomen: alles, etwas, nichts
 
 *Alles*, *etwas*, and *nichts* turn up constantly in daily German, wherever things are talked about in general terms. This page sets out when each word fits, how common patterns like *etwas Neues* are built, and where they get confused with the pronouns for people.
@@ -338,6 +339,8 @@ Nichts ist unmöglich.
 
 ## Related articles
 
-- [](/a2/grammar/adjectives/adjektivendungen.md)
-- [](/a2/grammar/cases/akkusativ.md)
-- [](/a2/how-to/ask-indirect-questions.md)
+:::{related-articles}
+a2-grammar-adjectives-adjektivendungen
+a2-grammar-cases-akkusativ
+a2-how-to-ask-indirect-questions
+:::

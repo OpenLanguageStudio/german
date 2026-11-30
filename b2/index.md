@@ -3,6 +3,7 @@ menu_style: group
 html_theme.sidebar_secondary.remove:
 ---
 
+(b2-index)=
 # B2
 
 B2 turns correct German into precise German. It starts from a secure B1 and adds the structures of formal speech and writing, from nominal style to indirect speech.

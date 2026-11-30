@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-prepositions-praepositionen-ohne-mit)=
 # Präpositionen ohne und mit
 
 You use *ohne* and *mit* all the time in everyday German. They are especially useful because the rule is very stable: *ohne* always takes accusative, and *mit* always takes dative. If you learn this pair together, case choice becomes much easier.
@@ -294,5 +295,7 @@ Er spielt mit seinen Freunden.
 
 ## Related articles
 
-- [](/a2/grammar/cases/akkusativ.md)
-- [](/a2/grammar/cases/dativ.md)
+:::{related-articles}
+a2-grammar-cases-akkusativ
+a2-grammar-cases-dativ
+:::

@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b2-grammar-indirekte-rede)=
 # Indirekte Rede
 
 With *indirekte Rede*, you can report what other people say without presenting it as your own claim. At B2, this is especially important in formal contexts like scientific writing, newspaper articles, and news broadcasts. The usual signal is *Konjunktiv I*, but in everyday conversation you will also hear many *Indikativ* forms.
@@ -185,8 +186,10 @@ Use the following link to practice this section:
 
 ## Related articles
 
-- [](/b2/grammar/wortstellung-im-satz.md)
-- [](/b2/grammar/negation.md)
-- [](/b1/grammar/konjunktiv-ii.md) {level}`B1`
-- [](/b1/grammar/passiv.md) {level}`B1`
-- [](/b2/grammar/irreale-vergleichssaetze.md)
+:::{related-articles}
+b2-grammar-wortstellung-im-satz
+b2-grammar-negation
+b1-grammar-konjunktiv-ii
+b1-grammar-passiv
+b2-grammar-irreale-vergleichssaetze
+:::

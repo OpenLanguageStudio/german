@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-sub-clauses-nebensatz-weil)=
 # Nebensatz mit weil
 
 *Weil* gives the reason for something, and it is everywhere in everyday German, spoken and written. The most important rule is simple: in a *weil*-clause, the conjugated verb goes to the end.
@@ -116,7 +117,7 @@ When the *weil*-clause comes first, do not start the next clause with the subjec
 
 *Weil* is normal in both spoken and written German. In casual speech, you may sometimes hear *weil* with main-clause word order (verb in position 2), for example: "Ich gehe jetzt, weil ich bin müde." Treat this as an awareness point only. In writing, tests, and careful speech, use standard verb-final *weil* clauses.
 
-Compared with *weil*, *denn* is a coordinating conjunction. That means the clause after *denn* keeps normal main-clause word order (verb in position 2). This is explained in more detail in [Konnektoren: denn, deshalb, trotzdem](/a2/grammar/sub-clauses/konnektoren.md).
+Compared with *weil*, *denn* is a coordinating conjunction. That means the clause after *denn* keeps normal main-clause word order (verb in position 2). This is explained in more detail in [Konnektoren: denn, deshalb, trotzdem](#a2-grammar-sub-clauses-konnektoren).
 
 | | weil | denn |
 |---|---|---|

@@ -1,6 +1,5 @@
 ---
 target-title: Über Beruf und Herkunft sprechen
-related: [introduce-yourself, /a1/grammar/articles/nullartikel, /a1/grammar/prepositions/temporale-praepositionen]
 tags: [work, personal details]
 skills: [a1-talk-about-life, a1-meet-people]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-talk-about-work-and-origin)=
 # Talk about work and origin
 
 Talking about work in German comes straight after the names in most first conversations. The questions are what someone does, where they work, where they come from and how long they have lived here.
@@ -20,7 +20,7 @@ Talking about work in German comes straight after the names in most first conver
 
 ### Work
 
-A job comes straight after *Ich bin*, with no word for *a*: *Ich bin Fotograf* (I'm a photographer). [The zero article](/a1/grammar/articles/nullartikel.md) explains when German leaves the article out. *Ich arbeite als Fotograf* says the same thing. Most jobs also have a female form in *-in*, so a woman says *Ich bin Lehrerin*. [Jobs and workplaces](/a1/vocabulary/jobs-and-workplaces-1.md) lists the common ones.
+A job comes straight after *Ich bin*, with no word for *a*: *Ich bin Fotograf* (I'm a photographer). [The zero article](#a1-grammar-articles-nullartikel) explains when German leaves the article out. *Ich arbeite als Fotograf* says the same thing. Most jobs also have a female form in *-in*, so a woman says *Ich bin Lehrerin*. [Jobs and workplaces](#a1-vocabulary-jobs-and-workplaces-1) lists the common ones.
 
 | Phrase | Notes |
 |---|---|
@@ -35,7 +35,7 @@ A company follows *Ich arbeite bei*, as in *Ich arbeite bei Studio Brandt*. A pl
 
 ### Asking about work and origin
 
-With *Sie* the questions are *Was sind Sie von Beruf?* or *Was machen Sie beruflich?* (What do you do for a living?). With *du*, people ask *Was machst du beruflich?* and *Woher kommst du?* [Choose between du and Sie](choose-between-du-and-sie.md) covers which one fits.
+With *Sie* the questions are *Was sind Sie von Beruf?* or *Was machen Sie beruflich?* (What do you do for a living?). With *du*, people ask *Was machst du beruflich?* and *Woher kommst du?* [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers which one fits.
 
 :::::{tab-set}
 
@@ -71,7 +71,7 @@ Woher kommst du?
 
 ### Origin
 
-Origin takes *aus* before a country or a city. A few countries take an article after it, as in *aus der Ukraine*, and [Countries and languages](/a1/vocabulary/countries-and-languages-1.md) lists them.
+Origin takes *aus* before a country or a city. A few countries take an article after it, as in *aus der Ukraine*, and [Countries and languages](#a1-vocabulary-countries-and-languages-1) lists them.
 
 | Phrase | Notes |
 |---|---|
@@ -208,7 +208,15 @@ Ein echter Berliner!
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich bin ein Fotograf.* → Ich bin **Fotograf**. (no article before a job; learn more in [The zero article](/a1/grammar/articles/nullartikel.md))
+- *\*Ich bin ein Fotograf.* → Ich bin **Fotograf**. (no article before a job; learn more in [The zero article](#a1-grammar-articles-nullartikel))
 - *\*Ich bin Lehrer.*, said by a woman → Ich bin Lehrer**in**. (most jobs have a female form)
-- *\*Ich wohne in Berlin für acht Jahre.* → Ich wohne **seit** acht Jahren in Berlin. (learn more in [Temporal prepositions](/a1/grammar/prepositions/temporale-praepositionen.md))
+- *\*Ich wohne in Berlin für acht Jahre.* → Ich wohne **seit** acht Jahren in Berlin. (learn more in [Temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen))
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-how-to-introduce-yourself
+a1-grammar-articles-nullartikel
+a1-grammar-prepositions-temporale-praepositionen
 :::

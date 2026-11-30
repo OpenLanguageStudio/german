@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-articles-unbestimmter-artikel)=
 # Indefinite articles
 
 The indefinite article is the German word for *a* or *an*: *ein* with {term}`masculine` and {term}`neuter` {term}`nouns <noun>`, *eine* with {term}`feminine` ones. It marks something mentioned for the first time, or something where it does not matter which one.
@@ -172,5 +173,7 @@ Ich mache einen Deutschkurs.
 
 ## Related articles
 
-- [](/a1/grammar/cases/akkusativ.md)
-- [](/a1/grammar/verbs/es-gibt.md)
+:::{related-articles}
+a1-grammar-cases-akkusativ
+a1-grammar-verbs-es-gibt
+:::

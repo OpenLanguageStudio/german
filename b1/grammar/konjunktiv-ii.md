@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-konjunktiv-ii)=
 # Konjunktiv II
 
 *Konjunktiv II* lets you step back from straightforward factual statements. You use it whenever you want to be polite, describe something you wish were true, or talk about an idea that isn't quite real, like how you'd love to have more free time, or asking a colleague if they *could* (not just *can*) help you out. At B1 level, you will mainly use two building blocks: the **würde + Infinitiv** construction for most verbs, and a short list of important special forms.
@@ -282,7 +283,9 @@ Eine kurze Rückmeldung würde helfen.
 
 ## Related articles
 
-- [](/a2/grammar/verbs/konjunktiv-ii.md) {level}`A2`
-- [](/a2/how-to/ask-wish-and-advise-politely.md) {level}`A2`
-- [](/b1/how-to/talk-about-imagined-situations.md)
-- [](/b1/grammar/irreale-bedingungssaetze.md)
+:::{related-articles}
+a2-grammar-verbs-konjunktiv-ii
+a2-how-to-ask-wish-and-advise-politely
+b1-how-to-talk-about-imagined-situations
+b1-grammar-irreale-bedingungssaetze
+:::

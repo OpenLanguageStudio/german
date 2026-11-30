@@ -1,6 +1,5 @@
 ---
 target-title: Über Vorlieben sprechen
-related: [/a1/grammar/adjectives/gern-lieber, /a1/grammar/articles/negativartikel]
 tags: [likes and dislikes, leisure, food and drink]
 skills: [a1-talk-about-life]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-talk-about-likes-and-dislikes)=
 # Talk about likes and dislikes
 
 Likes and dislikes in German come in two shapes. An activity takes *gern*, as in *Ich spiele gern Fußball*, and a thing takes *mögen*, as in *Ich mag Kaffee*.
@@ -29,7 +29,7 @@ English uses *like* for both, so the step to learn is the choice: gern or mögen
 
 ### Activities with *gern*
 
-*Gern* comes straight after the verb: *Ich koche gern*, literally "I cook gladly". *Sehr gern* makes it stronger. *Nicht gern* is the negative, and *nicht so gern* is the softer one people use most. [Gern, lieber, am liebsten](/a1/grammar/adjectives/gern-lieber.md) goes on to *lieber* (rather).
+*Gern* comes straight after the verb: *Ich koche gern*, literally "I cook gladly". *Sehr gern* makes it stronger. *Nicht gern* is the negative, and *nicht so gern* is the softer one people use most. [Gern, lieber, am liebsten](#a1-grammar-adjectives-gern-lieber) goes on to *lieber* (rather).
 
 | Phrase | Notes |
 |---|---|
@@ -40,7 +40,7 @@ English uses *like* for both, so the step to learn is the choice: gern or mögen
 
 ### Things with *mögen*
 
-*Mögen* takes a thing: *ich mag*, *du magst*, *er* or *sie mag*, *Sie mögen*. With no article, the negative uses *kein*, as in *Ich mag keinen Fisch*. With *der*, *die* or *das*, *nicht* goes at the end: *Ich mag den Winter nicht*. [Negation](/a1/grammar/sentence-structure/negation.md) covers both.
+*Mögen* takes a thing: *ich mag*, *du magst*, *er* or *sie mag*, *Sie mögen*. With no article, the negative uses *kein*, as in *Ich mag keinen Fisch*. With *der*, *die* or *das*, *nicht* goes at the end: *Ich mag den Winter nicht*. [Negation](#a1-grammar-sentence-structure-negation) covers both.
 
 :::{ol-examples}
 :presenters: deniz
@@ -54,7 +54,7 @@ Tee mag ich nicht so.
 : I'm not so keen on tea.
 :::
 
-For something seen or heard, such as a picture or a song, people also say *Das gefällt mir* (I like that). [Verbs with the dative](/a1/grammar/verbs/verben-mit-dativ.md) explains the *mir*.
+For something seen or heard, such as a picture or a song, people also say *Das gefällt mir* (I like that). [Verbs with the dative](#a1-grammar-verbs-verben-mit-dativ) explains the *mir*.
 
 ## Hobbies and free time
 
@@ -177,6 +177,13 @@ Ja, das gefällt mir!
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich gern koche.* → Ich koche **gern**. (the verb comes second, *gern* after it; learn more in [Gern, lieber, am liebsten](/a1/grammar/adjectives/gern-lieber.md))
-- *\*Ich mag nicht Fisch.* → Ich mag **keinen** Fisch. (learn more in [The negative article](/a1/grammar/articles/negativartikel.md))
+- *\*Ich gern koche.* → Ich koche **gern**. (the verb comes second, *gern* after it; learn more in [Gern, lieber, am liebsten](#a1-grammar-adjectives-gern-lieber))
+- *\*Ich mag nicht Fisch.* → Ich mag **keinen** Fisch. (learn more in [The negative article](#a1-grammar-articles-negativartikel))
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-grammar-adjectives-gern-lieber
+a1-grammar-articles-negativartikel
 :::

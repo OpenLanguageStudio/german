@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-vocabulary-in-the-supermarket-1)=
 # In the supermarket
 
 Supermarket vocabulary in German stocks the basket: bread and milk, fruit and vegetables, and the words for the checkout. It names what is on the shelves.
@@ -111,6 +112,8 @@ Kaufst du heute ein?
 
 ## Related articles
 
-- [](/a1/how-to/shop-and-pay.md)
-- [](/a1/vocabulary/in-the-kitchen-1.md)
-- [](/a1/grammar/verbs/trennbare-verben.md)
+:::{related-articles}
+a1-how-to-shop-and-pay
+a1-vocabulary-in-the-kitchen-1
+a1-grammar-verbs-trennbare-verben
+:::

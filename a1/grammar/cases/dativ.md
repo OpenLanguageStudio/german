@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-cases-dativ)=
 # The dative case
 
 The dative case turns up in one main place at A1: after a few {term}`prepositions <preposition>` that always demand it, such as *mit* and *aus*.
@@ -52,7 +53,7 @@ Ich lerne seit {dativ}`einem Jahr` Deutsch.
 :::
 
 :::{tip}
-*Zu dem* usually shortens to **zum** and *zu der* to **zur**: *zum Arzt*, *zur Schule*. These {term}`contractions <contraction>` get their own page later: [Contracted Prepositions](/a1/grammar/prepositions/kurzformen.md).
+*Zu dem* usually shortens to **zum** and *zu der* to **zur**: *zum Arzt*, *zur Schule*. These {term}`contractions <contraction>` get their own page later: [Contracted Prepositions](#a1-grammar-prepositions-kurzformen).
 :::
 
 ## Everyday chunks
@@ -173,4 +174,6 @@ Sie spricht mit der Lehrerin.
 
 ## Related articles
 
-- [](/a1/grammar/prepositions/lokale-praepositionen-dativ.md)
+:::{related-articles}
+a1-grammar-prepositions-lokale-praepositionen-dativ
+:::

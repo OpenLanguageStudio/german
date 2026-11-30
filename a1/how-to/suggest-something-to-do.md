@@ -1,6 +1,5 @@
 ---
 target-title: Etwas vorschlagen
-related: [/a1/writing/sms-informal-3, /a1/grammar/adjectives/gern-lieber, talk-about-your-plans]
 tags: [plans and invitations, leisure]
 skills: [a1-time-and-plans]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-suggest-something-to-do)=
 # Suggest something to do
 
 Making suggestions in German usually means using *wir* or *uns*: *Wollen wir ins Kino gehen?*, *Gehen wir schwimmen?* or *Lass uns schwimmen gehen!* The other person agrees with *Gute Idee!*, offers something else with *lieber*, or says no.
@@ -47,7 +47,7 @@ Making suggestions in German usually means using *wir* or *uns*: *Wollen wir ins
 
 ## Suggesting with *wir*
 
-There are three everyday ways to say let's in German. *Wollen wir …?* uses *wollen* (to want), one of the [modal verbs](/a1/grammar/verbs/koennen-muessen-wollen.md), so the main verb goes to the end: *Wollen wir zeichnen?* It works like English *shall we*.
+There are three everyday ways to say let's in German. *Wollen wir …?* uses *wollen* (to want), one of the [modal verbs](#a1-grammar-verbs-koennen-muessen-wollen), so the main verb goes to the end: *Wollen wir zeichnen?* It works like English *shall we*.
 
 *Gehen wir …?* puts the verb first, then *wir*, with any verb: *Spielen wir ein Videospiel?* *Lass uns …* is the closest to English *let's*: *Lass uns ins Kino gehen!*
 
@@ -124,7 +124,7 @@ Ja, um zehn passt.
 
 ## Agreeing or offering something else
 
-*Gute Idee!* and *Warum nicht?* agree. *Lieber* (rather) offers another plan. In a short reply it often stands first with no verb at all: *Lieber ins Kino.* In a full sentence it usually comes after the verb: *Ich gehe lieber ins Kino.* [*gern*, *lieber*, *am liebsten*](/a1/grammar/adjectives/gern-lieber.md) covers the word.
+*Gute Idee!* and *Warum nicht?* agree. *Lieber* (rather) offers another plan. In a short reply it often stands first with no verb at all: *Lieber ins Kino.* In a full sentence it usually comes after the verb: *Ich gehe lieber ins Kino.* [*gern*, *lieber*, *am liebsten*](#a1-grammar-adjectives-gern-lieber) covers the word.
 
 *Ich habe keine Lust* is an honest no between friends. With anyone else, *Lieber nicht* is softer.
 
@@ -214,5 +214,13 @@ Wie wäre es mit Blumen für den Garten?
 :class: caution
 
 - *\*Lass uns gehen ins Kino.* → Lass uns ins Kino **gehen**. (the second verb goes to the end)
-- *\*Lieber ich gehe ins Kino.* → Ich gehe **lieber** ins Kino. (the verb stays second; learn more in [*gern*, *lieber*, *am liebsten*](/a1/grammar/adjectives/gern-lieber.md))
+- *\*Lieber ich gehe ins Kino.* → Ich gehe **lieber** ins Kino. (the verb stays second; learn more in [*gern*, *lieber*, *am liebsten*](#a1-grammar-adjectives-gern-lieber))
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-writing-sms-informal-3
+a1-grammar-adjectives-gern-lieber
+a1-how-to-talk-about-your-plans
 :::

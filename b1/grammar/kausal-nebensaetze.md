@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-kausal-nebensaetze)=
 # Kausal Nebensätze
 
 If you want to explain why something happens, you need causal clauses. At B1 level, the most important connectors are **da** and **weil**. Both are subordinate connectors, but they are used with slightly different communication goals. You should also know how they differ from **denn**, which does not create a subordinate clause.
@@ -136,8 +137,10 @@ Do not start a sentence with **denn** in this structure. Use **weil** or **da** 
 
 ## Related articles
 
-- [](/a2/grammar/sub-clauses/nebensatz-weil.md) {level}`A2`
-- [](/a2/grammar/sub-clauses/konnektoren.md) {level}`A2`
-- [](/b1/grammar/konsekutiv-nebensaetze.md)
-- [](/b1/grammar/konzessiv-nebensaetze.md)
-- [](/b1/how-to/give-reasons.md)
+:::{related-articles}
+a2-grammar-sub-clauses-nebensatz-weil
+a2-grammar-sub-clauses-konnektoren
+b1-grammar-konsekutiv-nebensaetze
+b1-grammar-konzessiv-nebensaetze
+b1-how-to-give-reasons
+:::

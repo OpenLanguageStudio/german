@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-artikelwoerter-als-pronomen)=
 # Artikelwörter als Pronomen
 
 Words like *mein*, *kein*, *dieser*, and *ein* normally sit in front of a noun. But German allows the noun to be dropped so the word stands alone, acting as a pronoun for the whole noun phrase. That avoids repetition and sounds far more natural in conversation: *"Ist das dein Stift?" – "Nein, das ist **meiner**."*
@@ -221,5 +222,7 @@ Hast du {pronoun}`irgendwelche` Fragen?
 
 ## Related articles
 
-- [](/b1/grammar/reflexivpronomen.md)
-- [](/b1/grammar/pronominaladverbien.md)
+:::{related-articles}
+b1-grammar-reflexivpronomen
+b1-grammar-pronominaladverbien
+:::

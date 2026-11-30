@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-prepositions-mit-dativ)=
 # The preposition *mit*
 
 The preposition *mit* means *with* and always takes the {term}`dative <dative case>`. It appears in three of the most common A1 sentence types: who someone is with, how they travel, and what they use.
@@ -153,5 +154,7 @@ Wir fahren zusammen mit den Nachbarn.
 
 ## Related articles
 
-- [](/a1/grammar/cases/dativ.md)
-- [](/a1/grammar/question-words/fragepronomen.md)
+:::{related-articles}
+a1-grammar-cases-dativ
+a1-grammar-question-words-fragepronomen
+:::

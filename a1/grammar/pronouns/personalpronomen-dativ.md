@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-pronouns-personalpronomen-dativ)=
 # Personal pronouns: dative
 
 At A1, personal pronouns in the dative appear mostly in fixed chunks: *Wie geht es dir?*, *Kannst du mir helfen?* and *Das gefällt mir*.
@@ -17,8 +18,8 @@ The dative is the case for the person who receives something or benefits from it
 :::{admonition} Prerequisites
 :class: note
 Before reading this article, make sure you are comfortable with:
-- [](/a1/grammar/pronouns/personalpronomen-akkusativ.md)
-- [](/a1/grammar/verbs/verben-mit-dativ.md)
+- [](#a1-grammar-pronouns-personalpronomen-akkusativ)
+- [](#a1-grammar-verbs-verben-mit-dativ)
 :::
 
 ## The forms (for reference)
@@ -158,5 +159,7 @@ Ich danke Ihnen.
 
 ## Related articles
 
-- [](/a1/grammar/verbs/verben-mit-dativ.md)
-- [](/a1/grammar/cases/dativ.md)
+:::{related-articles}
+a1-grammar-verbs-verben-mit-dativ
+a1-grammar-cases-dativ
+:::

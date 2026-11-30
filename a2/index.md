@@ -3,6 +3,7 @@ menu_style: group
 html_theme.sidebar_secondary.remove:
 ---
 
+(a2-index)=
 # A2
 
 A2 starts where A1 ends, with the basic sentence and everyday words in place. It widens the language to the past, comparisons and the reasons behind what people do.

@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b2-grammar-irreale-vergleichssaetze)=
 # Irreale Vergleichssätze mit als, als ob, als wenn
 
 Irreale Vergleichssätze compare reality with something imagined. In German, that comparison is usually marked by {conj}`als`, {conj}`als ob`, or {conj}`als wenn` plus **Konjunktiv II**. At B2 the pattern is what makes descriptions of impressions, feelings, and behaviour precise.
@@ -170,7 +171,9 @@ Use the link below to practice the full topic interactively.
 
 ## Related articles
 
-- [](/b2/grammar/wortstellung-im-satz.md)
-- [](/b2/grammar/indirekte-rede.md)
-- [](/b1/grammar/konjunktiv-ii.md) {level}`B1`
-- [](/b2/grammar/vergleichssaetze.md)
+:::{related-articles}
+b2-grammar-wortstellung-im-satz
+b2-grammar-indirekte-rede
+b1-grammar-konjunktiv-ii
+b2-grammar-vergleichssaetze
+:::

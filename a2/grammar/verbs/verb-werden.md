@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-verbs-verb-werden)=
 # Das Verb werden
 
 The verb *werden* is how everyday German describes change: someone becoming something new, conditions shifting, one state turning into another.
@@ -336,4 +337,6 @@ Wird deine Schwester auch Lehrerin?
 
 ## Related articles
 
-- [](/a2/grammar/adjectives/adjektivendungen.md)
+:::{related-articles}
+a2-grammar-adjectives-adjektivendungen
+:::

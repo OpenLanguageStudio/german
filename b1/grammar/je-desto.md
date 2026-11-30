@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-je-desto)=
 # Sätze mit je ..., desto/umso ...
 
 This structure ties one change to another. It is the German pattern behind ideas like "the more ..., the better ..." or "the less ..., the easier ...", and it turns up in everyday speech, in advice, and in arguments.
@@ -105,6 +106,8 @@ Do not use the positive form here. You need a comparative in both parts.
 
 ## Related articles
 
-- [](/b1/grammar/komparativ-superlativ.md)
-- [](/b1/grammar/zweiteilige-konnektoren.md)
-- [](/b1/how-to/express-consequences.md)
+:::{related-articles}
+b1-grammar-komparativ-superlativ
+b1-grammar-zweiteilige-konnektoren
+b1-how-to-express-consequences
+:::

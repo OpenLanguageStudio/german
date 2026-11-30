@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-tenses-perfekt)=
 # The Perfekt tense
 
 The Perfekt is the usual spoken {term}`past tense` in German, used for what someone did yesterday, ate for lunch or watched last night.
@@ -17,8 +18,8 @@ It has two parts, which form a {term}`sentence bracket`. *Haben* or sometimes *s
 :::{admonition} Prerequisites
 :class: note
 Before reading this article, make sure you are comfortable with:
-- [](/a1/grammar/tenses/partizip-ii.md)
-- [](/a1/grammar/sentence-structure/satzklammer.md)
+- [](#a1-grammar-tenses-partizip-ii)
+- [](#a1-grammar-sentence-structure-satzklammer)
 :::
 
 ## The pattern with *haben*
@@ -166,4 +167,6 @@ Wohin bist du gefahren?
 
 ## Related articles
 
-- [](/a1/grammar/sentence-structure/satzklammer.md)
+:::{related-articles}
+a1-grammar-sentence-structure-satzklammer
+:::

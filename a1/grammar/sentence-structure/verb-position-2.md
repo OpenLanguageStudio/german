@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-sentence-structure-verb-position-2)=
 # The verb in second position
 
 German {term}`word order` has one firm rule for statements: the {term}`conjugated <conjugation>` verb stands in second position. Whatever fills the first slot, the verb comes right after it.

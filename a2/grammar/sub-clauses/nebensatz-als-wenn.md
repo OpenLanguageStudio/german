@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-sub-clauses-nebensatz-als-wenn)=
 # als und wenn - Unterschied
 
 German uses both {conj}`als` and {conj}`wenn` for "when," but they are not interchangeable. The split is quick to learn: {conj}`als` for a single moment or period in the past, {conj}`wenn` for repeated situations, present and future time, and conditions.
@@ -242,5 +243,7 @@ Wenn sie ein Auto kaufen, vergleichen sie die Preise.
 
 ## Related articles
 
-- [](/a2/how-to/ask-indirect-questions.md)
-- [](/a2/grammar/verbs/modalverben-praeteritum.md)
+:::{related-articles}
+a2-how-to-ask-indirect-questions
+a2-grammar-verbs-modalverben-praeteritum
+:::

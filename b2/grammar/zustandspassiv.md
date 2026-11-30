@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b2-grammar-zustandspassiv)=
 # Zustandspassiv
 
 At B2, forming passive sentences correctly is only part of the job. The other part is choosing the right meaning: German uses *werden* for a process in progress and *sein* for a resulting state. That distinction is what makes reports, workplace communication, and formal writing sound precise.
@@ -185,8 +186,10 @@ Click the link below to practice everything from this page with an interactive t
 
 ## Related articles
 
-- [](/b2/grammar/wortstellung-im-satz.md)
-- [](/b1/grammar/passiv.md) {level}`B1`
-- [](/b1/grammar/partizip-als-adjektiv.md) {level}`B1`
-- [](/a2/grammar/verbs/verb-werden.md) {level}`A2`
-- [](/b2/grammar/partizipien-als-adjektive.md)
+:::{related-articles}
+b2-grammar-wortstellung-im-satz
+b1-grammar-passiv
+b1-grammar-partizip-als-adjektiv
+a2-grammar-verbs-verb-werden
+b2-grammar-partizipien-als-adjektive
+:::

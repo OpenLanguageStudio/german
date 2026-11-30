@@ -1,6 +1,5 @@
 ---
 target-title: Die Wohnung beschreiben
-related: [/a1/grammar/verbs/es-gibt, /a1/grammar/adjectives/praedikative-adjektive]
 tags: [home]
 skills: [a1-talk-about-life]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-describe-your-home)=
 # Describe your home
 
 Describing a flat in German takes three verbs. *Haben* counts the rooms, *es gibt* (there is) names what is there, and *sein* says what each room is like.
@@ -27,7 +27,7 @@ Describing a flat in German takes three verbs. *Haben* counts the rooms, *es gib
 
 ### Rooms and floors
 
-Most words for rooms are plain: *die Küche* (kitchen), *das Wohnzimmer* (living room), *das Schlafzimmer* (bedroom), *der Flur* (hall). The ones below need a note. [Rooms and furniture](/a1/vocabulary/rooms-and-furniture-1.md) has the full set.
+Most words for rooms are plain: *die Küche* (kitchen), *das Wohnzimmer* (living room), *das Schlafzimmer* (bedroom), *der Flur* (hall). The ones below need a note. [Rooms and furniture](#a1-vocabulary-rooms-and-furniture-1) has the full set.
 
 | Phrase | Notes |
 |---|---|
@@ -42,7 +42,7 @@ A flat with a living room and one bedroom is a *Zweizimmerwohnung*, a two-room f
 
 ### What the flat has
 
-*Meine Wohnung hat zwei Zimmer* counts the rooms with *haben*. *Es gibt* names what is there and works like *haben*: *ein* becomes *einen* for a *der* word, as in *Es gibt einen Balkon*. [Es gibt](/a1/grammar/verbs/es-gibt.md) shows why. A form of *kein* says what is missing.
+*Meine Wohnung hat zwei Zimmer* counts the rooms with *haben*. *Es gibt* names what is there and works like *haben*: *ein* becomes *einen* for a *der* word, as in *Es gibt einen Balkon*. [Es gibt](#a1-grammar-verbs-es-gibt) shows why. A form of *kein* says what is missing.
 
 :::{ol-examples}
 :presenters: roman
@@ -58,7 +58,7 @@ Ich habe keinen Garten.
 
 ### What each room is like
 
-*Sein* with an adjective describes a room: *hell* (bright), *dunkel* (dark), *klein*, *groß*, *ruhig* (quiet), *teuer*. [Predicate adjectives](/a1/grammar/adjectives/praedikative-adjektive.md) explains why the adjective keeps its plain form here.
+*Sein* with an adjective describes a room: *hell* (bright), *dunkel* (dark), *klein*, *groß*, *ruhig* (quiet), *teuer*. [Predicate adjectives](#a1-grammar-adjectives-praedikative-adjektive) explains why the adjective keeps its plain form here.
 
 :::{ol-examples}
 :presenters: roman
@@ -78,7 +78,7 @@ Many students and young workers in German cities live in a *WG*, sharing the kit
 
 ## Describing a whole flat
 
-A full description moves from the size to the rooms, then to what stands where. Furniture takes *steht* (stands), as in *Im Wohnzimmer steht ein Sofa*, and [Say where things are](say-where-things-are.md) covers the place words.
+A full description moves from the size to the rooms, then to what stands where. Furniture takes *steht* (stands), as in *Im Wohnzimmer steht ein Sofa*, and [Say where things are](#a1-how-to-say-where-things-are) covers the place words.
 
 :::{audio-examples}
 :track: a1/how-to/describe-your-home
@@ -150,7 +150,14 @@ Die Wohnung gefällt mir sehr.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Es gibt ein Balkon.* → Es gibt **einen** Balkon. (learn more in [Es gibt](/a1/grammar/verbs/es-gibt.md))
-- *\*Ich habe nicht einen Garten.* → Ich habe **keinen** Garten. (learn more in [The negative article](/a1/grammar/articles/negativartikel.md))
+- *\*Es gibt ein Balkon.* → Es gibt **einen** Balkon. (learn more in [Es gibt](#a1-grammar-verbs-es-gibt))
+- *\*Ich habe nicht einen Garten.* → Ich habe **keinen** Garten. (learn more in [The negative article](#a1-grammar-articles-negativartikel))
 - *\*Die Wohnung ist auf dem vierten Stock.* → Die Wohnung ist **im** vierten Stock.
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-grammar-verbs-es-gibt
+a1-grammar-adjectives-praedikative-adjektive
 :::

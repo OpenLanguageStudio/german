@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b2-grammar-passiv-und-passiversatzformen)=
 # Passiv und Passiversatzformen
 
 At B2, forming the passive correctly is only half the job. The other half is choosing the most natural structure for the context and register. This page shows how to build the main passive tenses and when to switch to common *Passiversatzformen* like *sein + zu + Infinitiv*, *sich lassen + Infinitiv*, and adjectives ending in *-bar* or *-lich*.
@@ -287,9 +288,11 @@ Not every verb forms a natural *-bar* adjective. Choose lexicalized, established
 
 ## Related articles
 
-- [](/b1/grammar/passiv.md) {level}`B1`
-- [](/b1/grammar/lassen-infinitiv.md) {level}`B1`
-- [](/b1/grammar/partizip-als-adjektiv.md) {level}`B1`
-- [](/b2/grammar/wortstellung-im-satz.md)
-- [](/b2/grammar/partizipien-als-adjektive.md)
-- [](/b2/grammar/nominalisierung.md)
+:::{related-articles}
+b1-grammar-passiv
+b1-grammar-lassen-infinitiv
+b1-grammar-partizip-als-adjektiv
+b2-grammar-wortstellung-im-satz
+b2-grammar-partizipien-als-adjektive
+b2-grammar-nominalisierung
+:::

@@ -1,6 +1,5 @@
 ---
 target-title: Schilder und Durchsagen verstehen
-related: [ask-about-opening-times, ask-for-and-give-directions, /a1/grammar/verbs/trennbare-verben]
 tags: [signs and announcements, travel]
 skills: [a1-get-around]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-understand-signs-and-announcements)=
 # Understand signs and announcements
 
 German signs and announcements say very little: a word or two on a door, one fixed sentence on a station platform. Understanding them means catching a few key words.
@@ -49,7 +49,7 @@ These phrases are for reading and listening, not for saying. Nobody expects a le
 
 ## On doors and in shops
 
-Signs leave out the articles and often the verb. An instruction is *Bitte* with the verb at the end, in its {term}`infinitive` (the form in the dictionary), as in *Bitte hier warten*. Opening hours run *von … bis …*, and [Ask about opening times](ask-about-opening-times.md) covers them in full.
+Signs leave out the articles and often the verb. An instruction is *Bitte* with the verb at the end, in its {term}`infinitive` (the form in the dictionary), as in *Bitte hier warten*. Opening hours run *von … bis …*, and [Ask about opening times](#a1-how-to-ask-about-opening-times) covers them in full.
 
 :::{ol-examples}
 :presenters: roman
@@ -128,7 +128,7 @@ Heute im Angebot: Äpfel, ein Kilo für zwei Euro.
 
 ## At the station
 
-Station announcements repeat one pattern with new numbers. The words to catch are the place, *Gleis* with its number, and *Verspätung* with its minutes. *Der Zug fällt aus* means the train is cancelled: *ausfallen* is a [separable verb](/a1/grammar/verbs/trennbare-verben.md), and its *aus* comes at the end.
+Station announcements repeat one pattern with new numbers. The words to catch are the place, *Gleis* with its number, and *Verspätung* with its minutes. *Der Zug fällt aus* means the train is cancelled: *ausfallen* is a [separable verb](#a1-grammar-verbs-trennbare-verben), and its *aus* comes at the end.
 
 :::{ol-examples}
 :presenters: emilia
@@ -210,5 +210,13 @@ Endstation. Bitte alle aussteigen.
 :::{admonition} Common mistakes
 :class: caution
 
-- Reading *Der Zug fällt aus* word by word as "the train falls out". → The train is **cancelled**. (learn more in [Separable verbs](/a1/grammar/verbs/trennbare-verben.md))
+- Reading *Der Zug fällt aus* word by word as "the train falls out". → The train is **cancelled**. (learn more in [Separable verbs](#a1-grammar-verbs-trennbare-verben))
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-how-to-ask-about-opening-times
+a1-how-to-ask-for-and-give-directions
+a1-grammar-verbs-trennbare-verben
 :::

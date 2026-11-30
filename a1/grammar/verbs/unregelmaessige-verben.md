@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-verbs-unregelmaessige-verben)=
 # Irregular verbs in the present
 
 Irregular verbs in the German {term}`present tense` change their {term}`stem <verb stem>` vowel in two forms: *du* and *er*, *sie* or *es*. So *fahren* gives *du fährst* and *er fährt*.
@@ -17,7 +18,7 @@ The stem is the part of a {term}`verb` that carries its meaning. The vowel insid
 :::{admonition} Prerequisites
 :class: note
 Before reading this article, make sure you are comfortable with:
-- [](/a1/grammar/verbs/regelmassige-verben.md)
+- [](#a1-grammar-verbs-regelmassige-verben)
 :::
 
 ## The three vowel changes

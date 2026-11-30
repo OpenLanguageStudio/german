@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-sentence-structure-konjunktionen)=
 # Conjunctions *und*, *oder*, *aber*, *denn*
 
 The conjunctions *und*, *oder*, *aber* and *denn* join short German sentences into longer thoughts. They mean *and*, *or*, *but* and *because*.

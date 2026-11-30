@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-pronouns-anredeformen)=
 # *du*, *ihr* or *Sie*
 
 German has three forms of address where English has one *you*: *du*, *ihr* and *Sie*. Picking the right one is a social decision as much as a grammatical one.
@@ -159,5 +160,7 @@ Ihr könnt mitkommen.
 
 ## Related articles
 
-- [](/a1/grammar/verbs/regelmassige-verben.md)
-- [](/a1/grammar/verbs/imperativ.md)
+:::{related-articles}
+a1-grammar-verbs-regelmassige-verben
+a1-grammar-verbs-imperativ
+:::

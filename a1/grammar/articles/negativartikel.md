@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-articles-negativartikel)=
 # Negative articles
 
 The negative article *kein* {term}`negates <negation>` a {term}`noun` in German, where English says *not a*, *no* or *not any*. German never says *nicht ein*.
@@ -17,7 +18,7 @@ The negative article *kein* {term}`negates <negation>` a {term}`noun` in German,
 :::{admonition} Prerequisites
 :class: note
 Before reading this article, make sure you are comfortable with:
-- [](/a1/grammar/articles/unbestimmter-artikel.md)
+- [](#a1-grammar-articles-unbestimmter-artikel)
 :::
 
 ## The forms: *kein*, *keine*
@@ -82,7 +83,7 @@ Ich arbeite heute **nicht**.
 :::
 
 :::{note}
-Full decision rules and word-order details are in [Negation: nicht und kein](/a1/grammar/sentence-structure/negation.md).
+Full decision rules and word-order details are in [Negation: nicht und kein](#a1-grammar-sentence-structure-negation).
 :::
 
 :::{admonition} Common mistakes
@@ -182,4 +183,6 @@ Wir haben keinen Zucker mehr.
 
 ## Related articles
 
-- [](/a1/grammar/sentence-structure/negation.md)
+:::{related-articles}
+a1-grammar-sentence-structure-negation
+:::

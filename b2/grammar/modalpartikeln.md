@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b2-grammar-modalpartikeln)=
 # Modalpartikeln
 
 Modalpartikeln are a key part of natural spoken German. They usually do not change the basic factual meaning of a sentence, but they do change how your message sounds: softer, stronger, surprised, impatient, friendly, or inviting. Their effect depends heavily on context and stress.
@@ -215,8 +216,10 @@ Click the link below to practice everything from this page with an interactive t
 
 ## Related articles
 
-- [](/b2/grammar/wortstellung-im-satz.md)
-- [](/b2/grammar/negation.md)
-- [](/b2/grammar/zweiteilige-konnektoren.md)
-- [](/b2/vocabulary/smalltalk.md)
-- [](/b1/grammar/konjunktiv-ii.md) {level}`B1`
+:::{related-articles}
+b2-grammar-wortstellung-im-satz
+b2-grammar-negation
+b2-grammar-zweiteilige-konnektoren
+b2-vocabulary-smalltalk
+b1-grammar-konjunktiv-ii
+:::

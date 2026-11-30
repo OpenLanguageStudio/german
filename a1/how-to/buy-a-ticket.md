@@ -1,6 +1,5 @@
 ---
 target-title: Eine Fahrkarte kaufen
-related: [shop-and-pay, /a1/grammar/prepositions/lokale-praepositionen-dativ, understand-signs-and-announcements]
 tags: [travel, shopping]
 skills: [a1-get-around]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-buy-a-ticket)=
 # Buy a ticket
 
 Buying a train ticket in German starts with the destination: *Eine Fahrkarte nach Hamburg, bitte.* The questions that follow are about one way or return, the day, the price and how to pay.
@@ -40,7 +40,7 @@ At a counter the conversation keeps the same order almost every time. The person
 | {stack}`Kann ich mit Karte zahlen? \| Can I pay by card?` | *bar* is cash |
 | {stack}`Ich möchte einen Platz reservieren. \| I'd like to reserve a seat.` | for long-distance trains; *Platz* is a seat |
 
-*Ich möchte …* is the polite way to say what one wants. [*möchten*](/a1/grammar/verbs/moechten.md) covers it.
+*Ich möchte …* is the polite way to say what one wants. [*möchten*](#a1-grammar-verbs-moechten) covers it.
 
 The person selling asks the same few questions back:
 
@@ -145,6 +145,14 @@ Bitte schön. Gute Reise!
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Eine Fahrkarte zu Hamburg.* → Eine Fahrkarte **nach** Hamburg. (towns and countries take *nach*; learn more in [Local prepositions with dative](/a1/grammar/prepositions/lokale-praepositionen-dativ.md))
-- *\*Zwei Fahrkarte, bitte.* → Zwei **Fahrkarten**, bitte. (more than one needs the plural; learn more in [Noun gender and plurals](/a1/grammar/other/nomen-genus-plural.md))
+- *\*Eine Fahrkarte zu Hamburg.* → Eine Fahrkarte **nach** Hamburg. (towns and countries take *nach*; learn more in [Local prepositions with dative](#a1-grammar-prepositions-lokale-praepositionen-dativ))
+- *\*Zwei Fahrkarte, bitte.* → Zwei **Fahrkarten**, bitte. (more than one needs the plural; learn more in [Noun gender and plurals](#a1-grammar-other-nomen-genus-plural))
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-how-to-shop-and-pay
+a1-grammar-prepositions-lokale-praepositionen-dativ
+a1-how-to-understand-signs-and-announcements
 :::

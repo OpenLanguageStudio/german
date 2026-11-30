@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-prepositions-lokale-praepositionen)=
 # Lokale Präpositionen
 
 You use local prepositions to explain where something is and how to get somewhere. On this page, you learn the local prepositions that have a fixed case: some always use dative, others always use accusative.
@@ -416,5 +417,7 @@ Sie läuft den Strand entlang und macht Fotos.
 
 ## Related articles
 
-- [](/a2/grammar/cases/dativ.md)
-- [](/a2/grammar/cases/akkusativ.md)
+:::{related-articles}
+a2-grammar-cases-dativ
+a2-grammar-cases-akkusativ
+:::

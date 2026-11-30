@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(b1-grammar-partizip-als-adjektiv)=
 # Partizip als Adjektiv
 
 German has two participle forms, the past participle (Partizip II) and the present participle (Partizip I), and both can work like regular adjectives to describe a noun. Instead of using a relative clause such as "the book that was ordered", you can say "the ordered book" (*das bestellte Buch*). This makes your German more concise and natural-sounding.
@@ -160,6 +161,8 @@ For everyday spoken German, the Partizip I is mainly used before nouns. Notice i
 
 ## Related articles
 
-- [](/b1/grammar/passiv.md)
-- [](/b1/grammar/adjektive-ohne-artikel.md)
-- [](/a2/grammar/adjectives/adjektivendungen.md) {level}`A2`
+:::{related-articles}
+b1-grammar-passiv
+b1-grammar-adjektive-ohne-artikel
+a2-grammar-adjectives-adjektivendungen
+:::

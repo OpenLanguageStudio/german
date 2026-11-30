@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-sub-clauses-nebensatz-dass)=
 # Nebensatz mit dass
 
 A *dass* clause reports what someone says, thinks, knows, or feels, and folds two ideas into a single sentence. At A2 it is one of the most useful patterns for everyday conversation and short texts.
@@ -381,4 +382,6 @@ Click the link below to practice everything from this page with an interactive t
 
 ## Related articles
 
-- [](/a2/how-to/ask-indirect-questions.md)
+:::{related-articles}
+a2-how-to-ask-indirect-questions
+:::

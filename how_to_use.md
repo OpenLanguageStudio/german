@@ -4,6 +4,7 @@ myst:
     description: "How the articles of Open Language - German are laid out, and how to read and hear them."
     keywords: "german, how to use, coursebook, audio, german grammar"
 ---
+(how-to-use-page)=
 # How to use
 
 The coursebook is organised by level and then by category. Every page can be read on its own, in any order. A how-to page covers one everyday task, and the grammar pages explain the structures those tasks use. Writing and vocabulary pages stand alone. When a page builds on another, its Prerequisites box names it.

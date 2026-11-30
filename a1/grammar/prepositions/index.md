@@ -2,6 +2,7 @@
 menu_hidden: true
 html_theme.sidebar_secondary.remove:
 ---
+(a1-grammar-prepositions-index)=
 # Prepositions
 
 Prepositions connect things to places, times, and people: *in*, *mit*, *für*, *nach*. Each preposition demands a specific case, so they are best learned in small groups.

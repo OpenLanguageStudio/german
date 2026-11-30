@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-cases-akkusativ)=
 # Akkusativ
 
 The accusative case is used to mark the **direct object**, the person or thing that directly receives the action of the verb. It also appears after five specific prepositions. The good news: **only masculine articles change form** in the accusative, so there is far less to memorise than you might expect.
@@ -369,9 +370,11 @@ Ich finde meinen Schlüssel nicht.
 
 ## Related articles
 
-- [](/a2/grammar/prepositions/verben-mit-praeposition.md)
-- [](/a2/grammar/prepositions/wechselpraepositionen.md)
-- [](/a2/how-to/ask-wish-and-advise-politely.md)
-- [](/a2/grammar/prepositions/temporale-praepositionen.md)
-- [](/a2/grammar/pronouns/pronomen-alles-etwas-nichts.md)
-- [](/a2/grammar/prepositions/positionsverben.md)
+:::{related-articles}
+a2-grammar-prepositions-verben-mit-praeposition
+a2-grammar-prepositions-wechselpraepositionen
+a2-how-to-ask-wish-and-advise-politely
+a2-grammar-prepositions-temporale-praepositionen
+a2-grammar-pronouns-pronomen-alles-etwas-nichts
+a2-grammar-prepositions-positionsverben
+:::

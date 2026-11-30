@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-tenses-partizip-ii)=
 # The past participle
 
 The past participle, or *Partizip II*, is the *ge-* form of a German {term}`verb`: *gemacht*, *gesehen*, *gegessen*. It is the building block of the spoken {term}`past tense`.
@@ -154,5 +155,7 @@ Das habe ich nicht gesehen.
 
 ## Related articles
 
-- [](/a1/grammar/verbs/trennbare-verben.md)
-- [](/a1/grammar/verbs/unregelmaessige-verben.md)
+:::{related-articles}
+a1-grammar-verbs-trennbare-verben
+a1-grammar-verbs-unregelmaessige-verben
+:::

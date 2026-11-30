@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-verbs-trennbare-verben)=
 # Separable verbs
 
 Separable verbs are built from a {term}`verb` plus a small {term}`prefix`: *auf + stehen*, *an + rufen*, *ein + kaufen*. In the {term}`present tense` the prefix breaks off and moves to the very end.
@@ -159,4 +160,6 @@ Rufst du mich an?
 
 ## Related articles
 
-- [](/a1/grammar/sentence-structure/satzklammer.md)
+:::{related-articles}
+a1-grammar-sentence-structure-satzklammer
+:::

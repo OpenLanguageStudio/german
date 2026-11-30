@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-articles-demonstrativartikel)=
 # Demonstrative articles
 
 The demonstrative article *dieser* means *this*, and it points at one particular thing as opposed to any other: this apple, this street, this café.
@@ -17,7 +18,7 @@ The demonstrative article *dieser* means *this*, and it points at one particular
 :::{admonition} Prerequisites
 :class: note
 Before reading this article, make sure you are comfortable with:
-- [](/a1/grammar/articles/bestimmter-artikel.md)
+- [](#a1-grammar-articles-bestimmter-artikel)
 :::
 
 ## The forms: like *der*, *die*, *das*

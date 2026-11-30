@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-verbs-regelmassige-verben)=
 # Regular verbs in the present
 
 Regular verbs follow one clean pattern in the German {term}`present tense`: take the {term}`stem <verb stem>`, then add the ending for the person.

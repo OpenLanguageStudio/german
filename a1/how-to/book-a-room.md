@@ -1,6 +1,5 @@
 ---
 target-title: Ein Zimmer buchen
-related: [/a1/grammar/verbs/es-gibt, tell-the-time-and-day, make-an-appointment]
 tags: [travel, numbers]
 skills: [a1-shops-and-services]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-book-a-room)=
 # Book a room
 
 Booking a hotel room in German starts with one question: *Haben Sie noch ein Zimmer frei?* At the reception desk, *Ich habe ein Zimmer reserviert* picks the booking up again.
@@ -47,7 +47,7 @@ The hotel needs a few facts before anything else: the nights, the number of peop
 
 ## Booking on the phone
 
-Questions about what a hotel has often start with [*Gibt es …?*](/a1/grammar/verbs/es-gibt.md), as in *Gibt es WLAN?* (Is there Wi-Fi?). The dates come as days of the week or as a number of nights.
+Questions about what a hotel has often start with [*Gibt es …?*](#a1-grammar-verbs-es-gibt), as in *Gibt es WLAN?* (Is there Wi-Fi?). The dates come as days of the week or as a number of nights.
 
 :::{ol-examples}
 :presenters: roman
@@ -198,6 +198,14 @@ Gern. Schönen Abend noch!
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*für zwei Nachten* → für zwei **Nächte** (the plural of *Nacht* takes an umlaut; learn more in [Noun gender and plurals](/a1/grammar/other/nomen-genus-plural.md))
-- *\*Ich will ein Zimmer.* → **Haben Sie noch** ein Zimmer frei? (*will* sounds like a demand; learn more in [*möchten*](/a1/grammar/verbs/moechten.md))
+- *\*für zwei Nachten* → für zwei **Nächte** (the plural of *Nacht* takes an umlaut; learn more in [Noun gender and plurals](#a1-grammar-other-nomen-genus-plural))
+- *\*Ich will ein Zimmer.* → **Haben Sie noch** ein Zimmer frei? (*will* sounds like a demand; learn more in [*möchten*](#a1-grammar-verbs-moechten))
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-grammar-verbs-es-gibt
+a1-how-to-tell-the-time-and-day
+a1-how-to-make-an-appointment
 :::

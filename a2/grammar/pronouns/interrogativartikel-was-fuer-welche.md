@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-pronouns-interrogativartikel-was-fuer-welche)=
 # Interrogativartikel: was für ein und welch-
 
 Two German question words often confuse learners at this level: *was für ein* and *welch-*. They look similar and can both be translated as "what", but they ask very different things. The difference is what makes a question precise rather than vague.
@@ -265,4 +266,6 @@ Welches Restaurant ist besser?
 
 ## Related articles
 
-- [](/a2/how-to/ask-indirect-questions.md)
+:::{related-articles}
+a2-how-to-ask-indirect-questions
+:::

@@ -1,6 +1,5 @@
 ---
 target-title: Uhrzeit und Tag sagen
-related: [/a1/grammar/prepositions/temporale-praepositionen, /a1/grammar/other/ordinalzahlen-datum, make-an-appointment]
 tags: [time and dates, numbers]
 skills: [a1-time-and-plans]
 myst:
@@ -12,6 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-how-to-tell-the-time-and-day)=
 # Tell the time and day
 
 Telling the time in German starts with one question, *Wie spät ist es?*, and an answer that begins with *Es ist*. The days and months then put a plan on the calendar.
@@ -126,7 +126,7 @@ Um sieben, vor der Arbeit.
 
 The days of the week in German all end in *-tag*, except *Mittwoch* (Wednesday). The months in German are close to their English names: *Januar*, *März*, *Juli*, *Dezember*.
 
-Each kind of time takes its own small word, one of the [temporal prepositions](/a1/grammar/prepositions/temporale-praepositionen.md). *Um* goes with a clock time, *am* with a day and *im* with a month or a season. A date such as *am dritten Mai* needs the ordinal numbers, which [Ordinal numbers and dates](/a1/grammar/other/ordinalzahlen-datum.md) covers.
+Each kind of time takes its own small word, one of the [temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen). *Um* goes with a clock time, *am* with a day and *im* with a month or a season. A date such as *am dritten Mai* needs the ordinal numbers, which [Ordinal numbers and dates](#a1-grammar-other-ordinalzahlen-datum) covers.
 
 :::{ol-examples}
 :presenters: lina
@@ -215,5 +215,13 @@ Bis Montag!
 
 - *\*Was ist die Zeit?* → **Wie spät** ist es? (German asks "how late is it")
 - *\*Es ist halb vier* for 4:30 → Es ist **halb fünf**. (*halb* names the coming hour)
-- *\*in Juli* → **im** Juli. (months take *im*; learn more in [Temporal prepositions](/a1/grammar/prepositions/temporale-praepositionen.md))
+- *\*in Juli* → **im** Juli. (months take *im*; learn more in [Temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen))
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-grammar-prepositions-temporale-praepositionen
+a1-grammar-other-ordinalzahlen-datum
+a1-how-to-make-an-appointment
 :::

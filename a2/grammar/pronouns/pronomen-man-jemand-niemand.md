@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "German Learning Project"
 ---
+(a2-grammar-pronouns-pronomen-man-jemand-niemand)=
 # Pronomen – man, jemand, niemand
 
 You use *man*, *jemand*, and *niemand* when you talk about people in a general or non-specific way. These words are very common in everyday German, and once you can separate their jobs clearly, your sentences become much more natural.
@@ -272,6 +273,8 @@ Niemand möchte das machen.
 
 ## Related articles
 
-- [](/a2/grammar/cases/akkusativ.md)
-- [](/a2/grammar/cases/dativ.md)
-- [](/a2/how-to/ask-indirect-questions.md)
+:::{related-articles}
+a2-grammar-cases-akkusativ
+a2-grammar-cases-dativ
+a2-how-to-ask-indirect-questions
+:::

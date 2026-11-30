@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
+(a1-grammar-question-words-fragewoerter-umstaende)=
 # Question words for circumstances
 
 Question words for place, time, reason and manner ask the where, when, how and why of things. Place questions in German come in three forms: *wo*, *wohin* and *woher*.
@@ -159,4 +160,6 @@ Warum kommt er nicht?
 
 ## Related articles
 
-- [](/a1/grammar/sentence-structure/fragen.md)
+:::{related-articles}
+a1-grammar-sentence-structure-fragen
+:::
