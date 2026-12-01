@@ -23,9 +23,15 @@ Every German {term}`noun` has a {term}`gender`: {term}`masculine`, {term}`femini
 :presenters: emilia
 {article}`Der` Tisch ist neu.
 : The table is new.
+
+{article}`Die` Lampe ist alt.
+: The lamp is old.
+
+{article}`Das` Haus ist groß.
+: The house is big.
 :::
 
-Here *der* shows that *Tisch* "table" is masculine. Yet there is nothing male about a table. The meaning of a noun does not show its gender, so the gender cannot be guessed. A noun is always learned together with its article, *der Tisch*, and never on its own.
+All three articles mean "the". *Der* shows that *Tisch* "table" is masculine, *die* that *Lampe* "lamp" is feminine and *das* that *Haus* "house" is neuter. Yet there is nothing male about a table. The meaning of a noun does not show its gender, so the gender cannot be guessed. A noun is always learned together with its article, *der Tisch*, and never on its own.
 
 :::{admonition} Prerequisites
 :class: note
@@ -37,7 +43,7 @@ Here *der* shows that *Tisch* "table" is masculine. Yet there is nothing male ab
 :::{subtitle} the
 :::
 
-The definite article means "the". It is *der* for a masculine noun, *die* for a feminine noun and *das* for a neuter noun. In the plural it is always *die*, whatever the gender. The definite article points to a specific thing, one that was mentioned before or that everyone can see. It also changes with the [grammatical case](#a1-grammar-cases-kasus-ueberblick).
+The definite article means "the". It points to a specific thing, one that was mentioned before or that everyone can see. Its form depends on two things: the gender of the noun and the noun's [grammatical case](#a1-grammar-cases-kasus-ueberblick). In the plural the three genders share one form.
 
 | | Masculine | Feminine | Neuter | Plural |
 |---|---|---|---|---|
@@ -100,7 +106,21 @@ Die Tür ist offen.
 :::{subtitle} a or an
 :::
 
-The indefinite article means "a" or "an". It is *ein* for a masculine or neuter noun and *eine* for a feminine noun. It has no plural, so a plural noun stands alone: *Das sind Häuser*. German uses *ein* for something new and *der* once it is known, just like English. *Ein* changes with the case in the same places as *der*.
+The indefinite article means "a" or "an". German uses *ein* for something new and *der* once it is known, just like English. Like *der*, *ein* takes its form from the gender and the case of the noun. For example,
+
+:::{ol-examples}
+:presenters: deniz
+Das ist {article}`ein` Tisch.
+: That is a table.
+
+Das ist ein{article}`e` Lampe.
+: That is a lamp.
+
+Das ist {article}`ein` Haus.
+: That is a house.
+:::
+
+*Lampe* is feminine, so *ein* takes the ending *-e*. A masculine or neuter noun leaves *ein* without an ending. In the other cases *ein* changes in the same places as the *der* table above. It has no plural, so a plural noun stands alone: *Das sind Häuser*.
 
 | | Masculine | Feminine | Neuter | Plural |
 |---|---|---|---|---|

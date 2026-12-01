@@ -17,15 +17,18 @@ myst:
 
 A possessive article says who something belongs to. German possessive articles are *mein* "my", *dein* "your", *sein* "his", *ihr* "her" and a few more, one for each person.
 
-The word depends on the owner. The ending depends on the {term}`noun` that follows, as with *ein*. For example,
+The word depends on the owner. The ending depends on the {term}`noun` that follows, as with [*ein*](#a1-grammar-articles-artikel). For example,
 
 :::{ol-examples}
 :presenters: lina
+{article}`Mein` Mann heißt Tobias.
+: My husband is called Tobias.
+
 {article}`Meine` Tochter heißt Lana.
 : My daughter is called Lana.
 :::
 
-Here *meine* has the ending *-e* because *Tochter* is {term}`feminine`.
+The owner is the same, so the word is *mein* both times. *Tochter* is {term}`feminine`, so *meine* takes the ending *-e*.
 
 :::{admonition} Prerequisites
 :class: note
@@ -56,12 +59,26 @@ Formal *Ihr* always starts with a capital letter. With a name, German adds *-s* 
 *Sein* goes with a man, *ihr* with a woman. The owner decides, not the noun. His dog is *sein Hund* and her dog is *ihr Hund*.
 :::
 
-## Endings
+## Choosing the right ending
 
-:::{subtitle} Endungen
+:::{subtitle} Die richtige Endung wählen
 :::
 
-A possessive article takes the same endings as *ein*: no ending for a {term}`masculine` or {term}`neuter` noun, *-e* for a feminine noun and the {term}`plural`. A masculine noun takes *-en* in the {term}`accusative <accusative case>`.
+The ending depends on the {term}`gender` of the noun that follows and on its [case](#a1-grammar-cases-kasus-ueberblick). A possessive article takes the same endings as the [indefinite article *ein*](#a1-grammar-articles-artikel). For example,
+
+:::{ol-examples}
+:presenters: lina
+mein Hund
+: my dog
+
+mein{article}`e` Katze
+: my cat
+
+mein Haus
+: my house
+:::
+
+*Katze* is feminine, so *mein* takes *-e*, as in *eine Katze*. *Hund* is {term}`masculine` and *Haus* is {term}`neuter`, so *mein* has no ending, as in *ein Hund* and *ein Haus*.
 
 | | Masculine | Feminine | Neuter | Plural |
 |---|---|---|---|---|
@@ -148,7 +165,7 @@ Julias Bruder heißt Lukas.
 :class: note
 
 - One possessive article for each person: *mein, dein, sein, ihr, unser, euer, ihr, Ihr*.
-- The endings are those of *ein*: *-e* for feminine and plural, *-en* for a masculine noun in the accusative.
+- The endings are those of *ein*: *-e* for feminine and {term}`plural`, *-en* for a masculine noun in the {term}`accusative <accusative case>`.
 - Formal *Ihr* starts with a capital letter.
 - A name adds *-s*: *Annas Bruder*.
 :::
@@ -156,8 +173,8 @@ Julias Bruder heißt Lukas.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ihr Hund* for "his dog" → **sein** Hund. (*er* takes *sein*)
-- *\*Ich suche mein Schlüssel.* → Ich suche **meinen** Schlüssel. (masculine accusative)
+- Mixing up *sein* and *ihr*. The owner's gender decides, not the noun's: *Lukas und **seine** Schwester*, *Julia und **ihr** Bruder*.
+- Ending not matched to the noun's case. A masculine noun in the {term}`accusative <accusative case>` takes *-en*: *Ich besuche **meinen** Bruder.*
 :::
 
 ## Related articles
