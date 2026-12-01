@@ -146,7 +146,21 @@ Der Bus ist schon gefahren.
 :::{subtitle} was & had
 :::
 
-*Sein* and *haben* have their own one-word past, the {term}`Präteritum`: *war* "was" and *hatte* "had". Spoken German prefers it to the Perfekt for these two verbs. *Ich war müde* is the normal way to say "I was tired", and *Ich hatte keine Zeit* to say "I didn't have time". The *ich* and *er*, *sie*, *es* forms are the same.
+*Sein* and *haben* have their own one-word past, the {term}`Präteritum`: *war* "was" and *hatte* "had". Spoken German prefers it to the Perfekt for these two verbs. *Ich war müde* is the normal way to say "I was tired", and *Ich hatte keine Zeit* to say "I didn't have time".
+
+As with the [modal verbs](#a1-grammar-verbs-modalverben), *ich* and *er*, *sie*, *es* share one form with no ending. The other forms add the endings of [regular verbs](#a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben) to *war* and *hatte*,
+
+:::{ol-examples}
+:presenters: maria
+Er {verb}`war` in Berlin.
+: He was in Berlin.
+
+Du war{verb}`st` sehr müde.
+: You were very tired.
+
+Wir war{verb}`en` im Garten.
+: We were in the garden.
+:::
 
 | | sein | haben |
 |---|---|---|
@@ -235,8 +249,8 @@ Wo warst du gestern?
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich habe nach Hause gegangen.* → Ich **bin** nach Hause gegangen. (going somewhere takes *sein*)
-- *\*Ich habe gegessen eine Pizza.* → Ich habe eine Pizza **gegessen**. (the participle goes to the end)
+- Using *haben* with a verb of going. Verbs that describe going from one place to another take *sein*: *Wir **sind** nach Italien gefahren.*
+- Participle not at the end. The past participle goes to the very end of the sentence: *Er hat gestern ein Buch **gelesen**.*
 :::
 
 ## Related articles

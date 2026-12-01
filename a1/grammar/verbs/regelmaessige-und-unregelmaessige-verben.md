@@ -21,15 +21,30 @@ The stem is the {term}`infinitive` without its *-en*: *lernen* gives *lern-*. Ev
 
 :::{ol-examples}
 :presenters: lina
-Du {verb}`lernst` schnell.
+Ich wohn{verb}`e` in Berlin.
+: I live in Berlin.
+
+Du lern{verb}`st` schnell.
 : You learn quickly.
+
+Sie koch{verb}`t` gern.
+: She likes cooking.
 :::
 
-A regular verb keeps its stem in every form. An irregular verb changes the vowel in its stem in the *du* and *er*, *sie*, *es* forms, but the endings stay the same.
+A regular verb keeps its stem in every form. An irregular verb changes the vowel in its stem in the *du* and *er*, *sie*, *es* forms and keeps the regular endings,
+
+:::{ol-examples}
+:presenters: roman
+Ich f{verb}`a`hre mit dem Fahrrad.
+: I go by bike.
+
+Du f{verb}`ä`hrst zu schnell.
+: You drive too fast.
+:::
 
 ## How to conjugate
 
-The endings are *-e*, *-st*, *-t*, *-en*, *-t* and *-en*. The *wir* and *sie* forms are the same as the infinitive.
+The ending depends on the person, and all four verbs below take the same endings. Only the stem vowel of *fahren*, *sprechen* and *sehen* changes, in the *du* and *er*, *sie*, *es* rows. The *wir* and *sie*, *Sie* forms are the same as the infinitive.
 
 | | lernen | fahren | sprechen | sehen |
 |---|---|---|---|---|

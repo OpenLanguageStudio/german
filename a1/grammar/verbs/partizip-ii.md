@@ -145,7 +145,16 @@ Sie hat mir ein Buch gegeben.
 :::{subtitle} Trennbare Verben
 :::
 
-A [separable verb](#a1-grammar-verbs-trennbare-verben) puts the *ge-* between the {term}`prefix` and the stem: *einkaufen* gives *eingekauft*, *anrufen* gives *angerufen*.
+A [separable verb](#a1-grammar-verbs-trennbare-verben) puts the *ge-* between the {term}`prefix` and the stem. The rest of the participle follows the verb's own pattern, *-t* for a regular verb and *-en* for an irregular one,
+
+:::{ol-examples}
+:presenters: max
+Ich habe am Samstag ein{verb}`ge`kauft.
+: I did the shopping on Saturday.
+
+Du hast mich an{verb}`ge`rufen.
+: You called me.
+:::
 
 :::{audio-examples}
 :track: a1/grammar/partizip-ii-separable
@@ -274,10 +283,9 @@ Ich habe ihm alles erzählt.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*gegesst* → **gegessen**. (*essen* is irregular, so the participle ends in *-en*)
-- *\*geeinkauft* → ein**ge**kauft. (the *ge-* goes after the prefix)
-- *\*getelefoniert* → **telefoniert**. (verbs ending in *-ieren* have no *ge-*)
-- *\*geverstanden* → **verstanden**. (verbs starting with *ver-* have no *ge-*)
+- Regular *-t* on an irregular verb. An irregular verb has its own participle, usually with *-en*: *Wir haben Wasser **getrunken**.*
+- Putting *ge-* in front of a separable verb. The *ge-* goes between the prefix and the stem: *Wir sind spät an**ge**kommen.*
+- Adding *ge-* to a verb that takes none. Verbs ending in *-ieren* and verbs starting with *be-*, *ver-* or *er-* have no *ge-*: *Er hat das Auto **repariert**.*
 :::
 
 ## Related articles

@@ -89,7 +89,13 @@ Ich rufe dich morgen an.
 :::{subtitle} Nach einem Modalverb
 :::
 
-After a [modal verb](#a1-grammar-verbs-modalverben), the separable verb stays in one piece. It goes to the end as an {term}`infinitive`: *Ich muss noch einkaufen*.
+After a [modal verb](#a1-grammar-verbs-modalverben), the separable verb stays in one piece. The modal verb stands second, and the separable verb goes to the end as an {term}`infinitive`,
+
+:::{ol-examples}
+:presenters: max
+Ich {verb}`muss` morgen früh {verb}`aufstehen`.
+: I have to get up early tomorrow.
+:::
 
 :::{audio-examples}
 :track: a1/grammar/trennbare-verben-modal
@@ -148,8 +154,8 @@ Der Zug soll um zehn Uhr ankommen.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich aufstehe um sechs.* → Ich **stehe** um sechs **auf**. (the prefix goes to the end)
-- *\*Ich muss stehe auf.* → Ich muss **aufstehen**. (after a modal verb, the verb stays whole)
+- Prefix left on the verb. In a statement or a question, the verb part stands second and the prefix goes to the end: *Er **kauft** am Montag **ein**.*
+- Verb split after a modal verb. After a modal verb, the separable verb stays whole at the end: *Du kannst mich morgen **anrufen**.*
 :::
 
 ## Related articles
