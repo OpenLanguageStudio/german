@@ -23,9 +23,12 @@ The preposition decides the case of the noun after it, and the article changes w
 :presenters: emilia
 Ich fahre {prep}`mit` {dativ}`dem Fahrrad` zur Arbeit.
 : I cycle to work.
+
+Das Buch ist {prep}`für` {akk}`den Kurs`.
+: The book is for the course.
 :::
 
-Here *mit* turns *das Fahrrad* into *dem Fahrrad*. A preposition on this page never changes its case, so each one is learned together with its case. The [two-way prepositions](#a1-grammar-prepositions-wechselpraepositionen) such as *in* and *an* take either case and have their own page.
+*Mit* takes the dative, so *das Fahrrad* becomes *dem Fahrrad*. *Für* takes the accusative, so *der Kurs* becomes *den Kurs*. A preposition on this page never changes its case, so each one is learned together with its case. The [two-way prepositions](#a1-grammar-prepositions-wechselpraepositionen) such as *in* and *an* take either case and have their own page.
 
 :::{admonition} Prerequisites
 :class: note
@@ -38,7 +41,21 @@ Here *mit* turns *das Fahrrad* into *dem Fahrrad*. A preposition on this page ne
 :::{subtitle} Präpositionen mit Dativ
 :::
 
-Seven prepositions always take the {term}`dative <dative case>`: *aus, bei, mit, nach, seit, von* and *zu*. After them, *der* and *das* become *dem*, *die* becomes *der*, and the {term}`plural` *die* becomes *den*. A plural noun also adds *-n*: *mit den Kindern*. The [dative prepositions](#a1-vocabulary-dative-prepositions-1) are also drilled in a vocabulary pack.
+Seven prepositions always take the {term}`dative <dative case>`: *aus, bei, mit, nach, seit, von* and *zu*. The article after them takes its dative form, the same forms as on the [dative](#a1-grammar-cases-dativ) page. Its ending depends on the {term}`gender` of the noun that follows, or on the {term}`plural`,
+
+:::{ol-examples}
+:presenters: emilia
+Du fährst mit de{article}`m` Bus.
+: You go by bus.
+
+Sie spricht mit de{article}`r` Lehrerin.
+: She is talking to the teacher.
+
+Wir essen mit de{article}`n` Kinder{noun}`n`.
+: We are eating with the children.
+:::
+
+and a plural noun also adds *-n*, as *Kindern* does. The [dative prepositions](#a1-vocabulary-dative-prepositions-1) are also drilled in a vocabulary pack.
 
 | | Masculine | Feminine | Neuter | Plural |
 |---|---|---|---|---|
@@ -296,7 +313,7 @@ Heute gehe ich zu Fuß.
 :::{subtitle} Präpositionen mit Akkusativ
 :::
 
-*Für* and *ohne* always take the {term}`accusative <accusative case>`. Only the {term}`masculine` changes: *der* becomes *den* and *ein* becomes *einen*.
+*Für* and *ohne* always take the {term}`accusative <accusative case>`. The article after them takes its accusative form, the same forms as on the [accusative](#a1-grammar-cases-akkusativ) page. Only the {term}`masculine` differs from the {term}`nominative <nominative case>`, with the ending *-en*: *für einen Freund*.
 
 | | Masculine | Feminine | Neuter | Plural |
 |---|---|---|---|---|
@@ -377,10 +394,10 @@ Learn every preposition with its case: *mit dem Bus*, *für den Kurs*.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich gehe nach dem Arzt.* → Ich gehe **zum** Arzt. (a person or a building takes *zu*)
-- *\*Ich komme von Italien.* → Ich komme **aus** Italien. (a country of origin takes *aus*)
-- *\*mit den Bus* → mit **dem** Bus. (*mit* takes the dative)
-- *\*für meinem Sohn* → für mein**en** Sohn. (*für* takes the accusative)
+- **Mixing up *zu* and *nach*.** *Zu* goes to a person or a building, *nach* to a city or a country: *Ich gehe **zum** Arzt*, *Ich fahre **nach** Wien*.
+- **Mixing up *aus* and *von*.** The country or town someone comes from takes *aus*: *Sie kommt **aus** Spanien*.
+- **Accusative after a dative preposition.** *Aus, bei, mit, nach, seit, von* and *zu* always take the dative: *mit **dem** Zug*.
+- **Dative after *für* or *ohne*.** Both always take the accusative: *ohne **den** Hund*.
 :::
 
 ## Related articles
