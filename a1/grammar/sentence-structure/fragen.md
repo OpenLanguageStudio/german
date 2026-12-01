@@ -25,6 +25,14 @@ English often needs the helper "do" in a question. German has no such helper. Th
 : Do you speak English?
 :::
 
+A question word, when there is one, takes the first place, and the verb follows it in second place,
+
+:::{ol-examples}
+:presenters: emilia
+Wo {verb}`wohnst` du?
+: Where do you live?
+:::
+
 :::{admonition} Prerequisites
 :class: note
 - [Word order](#a1-grammar-sentence-structure-wortstellung)
@@ -87,7 +95,7 @@ Verstehst du das?
 :::{subtitle} Fragewörter
 :::
 
-A question with a question word, in German a *W-Frage*, starts with the question word, and the verb comes second. Most German question words start with *w*, which gives the name. A second verb or a verb part stays at the end, as in every German sentence.
+A question with a question word, in German a *W-Frage*, starts with the question word, and the verb comes second. Most German question words start with *w*, which gives the name. A second verb or a verb part stays at the end, as in a statement with a {term}`Satzklammer <sentence bracket>`.
 
 ### *wer, wen & wem*
 
@@ -281,9 +289,8 @@ Warum ist der Laden zu?
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Wo gehst du?* → **Wohin** gehst du? (a destination needs *wohin*)
-- *\*Wo kommst du?* → **Woher** kommst du? (an origin needs *woher*)
-- *\*Wer siehst du?* → **Wen** siehst du? (the object needs *wen*)
+- **Using *wo* for every "where".** *Wo* asks only about a place. A destination takes *wohin*, and an origin takes *woher*. *\*Wo fährst du?* → **Wohin** fährst du? *\*Wo kommt ihr?* → **Woher** kommt ihr?
+- **Using *wer* for the object.** *Wer* asks only about the {term}`subject`, and the {term}`direct object` takes *wen*. *\*Wer siehst du?* → **Wen** siehst du?
 :::
 
 ## Related articles
