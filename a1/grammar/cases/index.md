@@ -9,15 +9,7 @@ html_theme.sidebar_secondary.remove:
 (a1-grammar-cases-index)=
 # Cases
 
-A case, *Kasus* in German, is the form a noun and its article take to show what the noun does in the sentence. German has four cases, and A1 uses three of them. Each one has its own page.
-
-```{toctree}
-:maxdepth: 1
-
-nominativ
-akkusativ
-dativ
-```
+A case, *Kasus* in German, is the form a noun and its article take to show what the noun does in the sentence. German has four cases, and A1 uses three of them.
 
 ## What a case does
 
@@ -40,12 +32,33 @@ Ich helfe {dativ}`dem` Mann.
 
 and the article, not the position, tells the listener the man's role. The man who comes is the {term}`subject`, in the [nominative](#a1-grammar-cases-nominativ). The man someone sees is the {term}`direct object`, in the [accusative](#a1-grammar-cases-akkusativ). The man someone helps is in the [dative](#a1-grammar-cases-dativ).
 
+The following articles cover each case in more detail.
+
+```{toctree}
+:maxdepth: 1
+
+nominativ
+akkusativ
+dativ
+```
+
 ## Why cases matter
 
 :::{subtitle} Warum Fälle wichtig sind
 :::
 
-Almost every German sentence has a noun with an article, and every one of those articles is in a case. Because the article carries the role, German can move a noun to the front without changing the meaning: *Den Apfel kauft der Mann* still says that the man buys the apple. Three things decide the case of a noun: its job in the sentence, the verb, and a {term}`preposition` in front of it. *Besuchen* "visit" takes the accusative, *helfen* "help" takes the dative, and *mit* "with" always takes the dative. So each verb and each preposition is best learned together with its case.
+Almost every German sentence has a noun with an article, and every one of those articles is in a case. Because the article carries the role, German can move a noun to the front without changing the meaning. For example,
+
+:::{ol-examples}
+:presenters: tobias
+{subj}`Der` Mann kauft {akk}`den` Apfel.
+: The man is buying the apple.
+
+{akk}`Den` Apfel kauft {subj}`der` Mann.
+: The man is buying the apple.
+:::
+
+both say that the man buys the apple: *der* marks the buyer and *den* marks the thing bought, wherever they stand. Three things decide the case of a noun: its job in the sentence, the verb, and a {term}`preposition` in front of it. *Besuchen* "visit" takes the accusative, *helfen* "help" takes the dative, and *mit* "with" always takes the dative. So each verb and each preposition is best learned together with its case.
 
 ## How the article changes with the case
 
