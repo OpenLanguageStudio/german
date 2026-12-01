@@ -21,11 +21,17 @@ In the accusative, only the {term}`masculine` article changes. The {term}`femini
 
 :::{ol-examples}
 :presenters: lina
-Ich brauche {akk}`einen` Kaffee.
+Ich brauche ein{akk}`en` Kaffee.
 : I need a coffee.
+
+Ich nehme eine Suppe.
+: I'll have a soup.
+
+Ich nehme das Brot.
+: I'll have the bread.
 :::
 
-Here *Kaffee* is masculine, *der Kaffee*, so *ein* becomes *einen*.
+All three nouns are direct objects. *Kaffee* is masculine, *der Kaffee*, so *ein* becomes *einen*. *Suppe* is feminine and *Brot* is neuter, so their articles stay the same.
 
 :::{admonition} Prerequisites
 :class: note
@@ -37,7 +43,20 @@ Here *Kaffee* is masculine, *der Kaffee*, so *ein* becomes *einen*.
 :::{subtitle} Nur das Maskulinum ändert sich
 :::
 
-*Der* becomes *den*, *ein* becomes *einen* and *kein* becomes *keinen*. The {term}`possessive articles <possessive article>` add the same *-en*: *mein* becomes *meinen*, *dein* becomes *deinen*. *Die*, *das* and the plural *die* do not change. The direct object answers the question *wen?* "whom" or *was?* "what", and it does not have to come after the verb,
+A masculine article in the accusative ends in *-en*. *Der* becomes *den*, and *ein*, *kein* and the [possessive articles](#a1-grammar-articles-possessivartikel) add *-en*,
+
+:::{ol-examples}
+:presenters: lina
+Er sucht d{akk}`en` Schlüssel.
+: He is looking for the key.
+
+Ich liebe mein{akk}`en` Mann.
+: I love my husband.
+:::
+
+while *die*, *das* and the plural *die* do not change.
+
+The direct object answers the question *wen?* "whom" or *was?* "what", and it does not have to come after the verb,
 
 :::{ol-examples}
 :presenters: lina
@@ -209,8 +228,8 @@ Im Sommer gibt es hier viele Touristen.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich habe ein Bruder.* → Ich habe **einen** Bruder. (*Bruder* is masculine, so *ein* becomes *einen*)
-- *\*Es gibt ein Park.* → Es gibt **einen** Park. (*es gibt* takes the accusative)
+- **Masculine object without *-en*.** A masculine direct object takes *den*, *einen*, *keinen* or *meinen*, not the nominative form. *Ich habe **einen** Bruder.*
+- **Nominative after *es gibt*.** The thing after *es gibt* is its object, so it is always in the accusative. *Es gibt **einen** Park.*
 :::
 
 ## Related articles
