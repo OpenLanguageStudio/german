@@ -19,3 +19,15 @@ north-america-1
 oceania-1
 south-america-1
 ```
+
+## Plurals of the words for people
+
+The tables give the singular only. The plural follows the ending:
+
+| Singular ends in | Plural | Example |
+|---|---|---|
+| *-er* | no change | {stack}`der Spanier \| the Spanish man` → {stack}`die Spanier \| the Spaniards` |
+| *-e* | adds *-n* | {stack}`der Franzose \| the Frenchman` → {stack}`die Franzosen \| the French` |
+| *-in* (women) | adds *-nen* | {stack}`die Spanierin \| the Spanish woman` → {stack}`die Spanierinnen \| the Spanish women` |
+
+A group of men, or of men and women together, takes the men's plural: *die Spanier*. Only women together: *die Spanierinnen*. Three end differently: *der Israeli* becomes *die Israelis*, *der Ungar* becomes *die Ungarn* and *der Jemenit* becomes *die Jemeniten*. *Der Deutsche* works like an adjective: *ein Deutscher*, *die Deutschen*.
