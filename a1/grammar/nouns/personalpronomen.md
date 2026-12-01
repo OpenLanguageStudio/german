@@ -32,7 +32,7 @@ The two people swap roles, and their pronouns change with them. The one who visi
 
 :::{admonition} Prerequisites
 :class: note
-- [The three cases](#a1-grammar-cases-kasus-ueberblick)
+- [Cases](#a1-grammar-cases-index)
 :::
 
 ## Personal pronouns in the nominative

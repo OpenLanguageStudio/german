@@ -9,7 +9,7 @@ html_theme.sidebar_secondary.remove:
 (a1-grammar-index)=
 # Grammar
 
-Each grammar article covers one topic: its rules, forms, examples and common mistakes. The topics follow the order learners need them: verbs, sentence building, nouns and articles, cases and pronouns, and prepositions. Any page can be read first.
+Each grammar article covers one topic: its rules, forms, examples and common mistakes. The topics follow the order learners need them: verbs, sentence building, nouns, articles and pronouns, cases, and prepositions. Any page can be read first.
 
 ```{toctree}
 :maxdepth: 1
@@ -39,18 +39,18 @@ prepositions/index
 Word order, questions, negation and conjunctions.
 :::
 
-:::{grid-item-card} Nouns, articles and adjectives
+:::{grid-item-card} Nouns, articles and pronouns
 :link: nouns/index
 :link-type: doc
 
-Gender and plurals, *der*, *ein*, *mein*, *dieser*, *welcher* and adjectives.
+Gender and plurals, *der*, *ein*, *ich*, *mein*, *dieser*, *welcher* and adjectives.
 :::
 
-:::{grid-item-card} Cases and pronouns
+:::{grid-item-card} Cases
 :link: cases/index
 :link-type: doc
 
-The job a noun does, and the pronouns that stand in for it.
+What a case is, and the nominative, accusative and dative.
 :::
 
 :::{grid-item-card} Prepositions

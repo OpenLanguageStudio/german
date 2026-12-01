@@ -35,7 +35,7 @@ All three nouns are {term}`direct objects <direct object>`. *Kaffee* is masculin
 
 :::{admonition} Prerequisites
 :class: note
-- [The three cases](#a1-grammar-cases-kasus-ueberblick)
+- [Cases](#a1-grammar-cases-index)
 :::
 
 ## Only the masculine changes

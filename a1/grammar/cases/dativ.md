@@ -35,7 +35,7 @@ Sie spielt mit {dativ}`den` Kinder{dativ}`n`.
 
 :::{admonition} Prerequisites
 :class: note
-- [The three cases](#a1-grammar-cases-kasus-ueberblick)
+- [Cases](#a1-grammar-cases-index)
 :::
 
 ## How the article changes in the dative

@@ -64,7 +64,7 @@ Formal *Ihr* always starts with a capital letter. With a name, German adds *-s* 
 :::{subtitle} Die richtige Endung wählen
 :::
 
-The ending depends on the {term}`gender` of the noun that follows and on its [case](#a1-grammar-cases-kasus-ueberblick). A possessive article takes the same endings as the [indefinite article *ein*](#a1-grammar-articles-artikel). For example,
+The ending depends on the {term}`gender` of the noun that follows and on its [case](#a1-grammar-cases-index). A possessive article takes the same endings as the [indefinite article *ein*](#a1-grammar-articles-artikel). For example,
 
 :::{ol-examples}
 :presenters: lina
@@ -180,6 +180,5 @@ Julias Bruder heißt Lukas.
 ## Related articles
 
 :::{related-articles}
-a1-grammar-pronouns-personalpronomen
 a1-how-to-talk-about-family
 :::

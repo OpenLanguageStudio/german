@@ -43,7 +43,7 @@ All three articles mean "the". *Der* shows that *Tisch* "table" is masculine, *d
 :::{subtitle} the
 :::
 
-The {term}`definite article` means "the". It points to a specific thing, one that was mentioned before or that everyone can see. Its form depends on two things: the gender of the noun and the noun's [grammatical case](#a1-grammar-cases-kasus-ueberblick). In the plural the three genders share one form.
+The {term}`definite article` means "the". It points to a specific thing, one that was mentioned before or that everyone can see. Its form depends on two things: the gender of the noun and the noun's [grammatical case](#a1-grammar-cases-index). In the plural the three genders share one form.
 
 | | Masculine | Feminine | Neuter | Plural |
 |---|---|---|---|---|
@@ -189,12 +189,12 @@ Learn every noun with its article: *der Tisch*, *die Lampe*, *das Haus*.
 
 - The definite article "the": *der* masculine, *die* feminine, *das* neuter, *die* plural.
 - The indefinite article "a": *ein* masculine and neuter, *eine* feminine, no plural.
-- The article changes with the [grammatical case](#a1-grammar-cases-kasus-ueberblick): *der Tisch*, *den Tisch*, *dem Tisch*.
+- The article changes with the [grammatical case](#a1-grammar-cases-index): *der Tisch*, *den Tisch*, *dem Tisch*.
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-cases-kasus-ueberblick
+a1-grammar-cases-index
 a1-grammar-sentence-structure-negation
 :::

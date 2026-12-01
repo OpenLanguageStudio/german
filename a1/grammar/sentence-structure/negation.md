@@ -47,7 +47,7 @@ Das ist {adv}`nicht` mein Schlüssel.
 :::{subtitle} no or not a
 :::
 
-*Kein* means "no", "not a" or "not any". It is the {term}`negative article`. Its ending depends on the {term}`gender` of the noun that follows and on the [grammatical case](#a1-grammar-cases-kasus-ueberblick). It takes the same endings as [*ein*](#a1-grammar-articles-artikel), and it also has a {term}`plural`, which *ein* does not have. For example,
+*Kein* means "no", "not a" or "not any". It is the {term}`negative article`. Its ending depends on the {term}`gender` of the noun that follows and on the [grammatical case](#a1-grammar-cases-index). It takes the same endings as [*ein*](#a1-grammar-articles-artikel), and it also has a {term}`plural`, which *ein* does not have. For example,
 
 :::{ol-examples}
 :presenters: deniz

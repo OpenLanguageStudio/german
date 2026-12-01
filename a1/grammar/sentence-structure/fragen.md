@@ -36,7 +36,7 @@ Wo {verb}`wohnst` du?
 :::{admonition} Prerequisites
 :class: note
 - [Word order](#a1-grammar-sentence-structure-wortstellung)
-- [The three cases compared](#a1-grammar-cases-kasus-ueberblick)
+- [Cases](#a1-grammar-cases-index)
 :::
 
 ## Yes/no questions
@@ -296,7 +296,7 @@ Warum ist der Laden zu?
 ## Related articles
 
 :::{related-articles}
-a1-grammar-cases-kasus-ueberblick
+a1-grammar-cases-index
 a1-how-to-ask-for-and-give-directions
 a1-how-to-introduce-yourself
 :::
