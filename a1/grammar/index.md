@@ -2,14 +2,14 @@
 menu_hidden: true
 myst:
   html_meta:
-    description: "A complete A1 German grammar reference covering verbs, sentence building, nouns and articles, cases, and prepositions."
+    description: "A complete A1 German grammar reference covering verbs, sentence building, nouns, articles and pronouns, cases, prepositions and other patterns."
     keywords: "german, german grammar, a1, beginner german, verbs, word order, articles, cases, prepositions"
 html_theme.sidebar_secondary.remove:
 ---
 (a1-grammar-index)=
 # Grammar
 
-Each grammar article covers one topic: its rules, forms, examples and common mistakes. The topics follow the order learners need them: verbs, sentence building, nouns, articles and pronouns, cases, and prepositions. Any page can be read first.
+Each grammar article covers one topic: its rules, forms, examples and common mistakes. The topics follow the order learners need them: verbs, sentence building, nouns, articles and pronouns, cases, prepositions, and a few other patterns. Any page can be read first.
 
 ```{toctree}
 :maxdepth: 1
@@ -20,6 +20,7 @@ sentence-structure/index
 nouns/index
 cases/index
 prepositions/index
+other/index
 ```
 
 ::::{grid} 1 1 2 2
@@ -58,5 +59,12 @@ What a case is, and the nominative, accusative and dative.
 :link-type: doc
 
 Time, fixed cases and two-way prepositions.
+:::
+
+:::{grid-item-card} Other
+:link: other/index
+:link-type: doc
+
+Fixed phrases such as *es gibt*.
 :::
 ::::

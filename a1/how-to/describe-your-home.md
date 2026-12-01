@@ -42,7 +42,7 @@ A flat with a living room and one bedroom is a *Zweizimmerwohnung*, a two-room f
 
 ### What the flat has
 
-*Meine Wohnung hat zwei Zimmer* counts the rooms with *haben*. *Es gibt* names what is there and works like *haben*: *ein* becomes *einen* for a *der* word, as in *Es gibt einen Balkon*. [The accusative case](#a1-grammar-cases-akkusativ) shows why. A form of *kein* says what is missing.
+*Meine Wohnung hat zwei Zimmer* counts the rooms with *haben*. *Es gibt* names what is there and works like *haben*: *ein* becomes *einen* for a *der* word, as in *Es gibt einen Balkon*. [*Es gibt*](#a1-grammar-other-es-gibt) shows why. A form of *kein* says what is missing.
 
 :::{ol-examples}
 :presenters: roman

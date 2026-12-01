@@ -40,7 +40,19 @@ Sie spielt mit {dativ}`den` Kinder{dativ}`n`.
 
 ## How the article changes in the dative
 
-The dative ending depends on the gender of the noun and on whether it is plural. It is *-m* for the {term}`masculine` and the {term}`neuter`, *-r* for the {term}`feminine` and *-n* for the plural. So the {term}`definite article` becomes *dem*, *der* and *den*. *Ein*, *kein* and the [possessive articles](#a1-grammar-articles-possessivartikel) take the same endings as the definite article,
+The dative ending depends on the gender of the noun and on whether it is plural. It is *-m* for the {term}`masculine` and the {term}`neuter`, *-r* for the {term}`feminine` and *-n* for the plural. Next to the {term}`nominative <nominative case>`, every column changes:
+
+| Definite article | Masculine | Feminine | Neuter | Plural |
+|---|---|---|---|---|
+| Nominative | der | die | das | die |
+| Dative | **dem** | **der** | **dem** | **den** |
+
+| Indefinite article | Masculine | Feminine | Neuter | Plural |
+|---|---|---|---|---|
+| Nominative | ein | eine | ein | – |
+| Dative | **einem** | **einer** | **einem** | – |
+
+*Ein*, *kein* and the [possessive articles](#a1-grammar-articles-possessivartikel) take the same endings as the definite article,
 
 :::{ol-examples}
 :presenters: lukas

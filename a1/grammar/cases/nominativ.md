@@ -15,7 +15,7 @@ myst:
 (a1-grammar-cases-nominativ)=
 # The nominative case
 
-The nominative, *Nominativ* in German, is the base form of a noun and its article. A dictionary lists every noun in the nominative.
+The nominative is the base form of a noun and its article. A dictionary lists every noun in the nominative.
 
 The {term}`nominative <nominative case>` is the form already learned with each noun: *der*, *die* or *das*, and *ein* or *eine*. For example,
 
@@ -61,9 +61,12 @@ Das ist {subj}`der` Bahnhof.
 
 Herr Weber ist {subj}`mein` Nachbar.
 : Mr Weber is my neighbour.
+
+{subj}`Mein` Freund heißt Roman.
+: My friend is called Roman.
 :::
 
-so *der Bahnhof* and *mein Nachbar* keep the base form. A masculine noun after *sein* never takes the *-en* of the [accusative](#a1-grammar-cases-akkusativ).
+so *der Bahnhof* and *mein Nachbar* keep the base form, and the name after *heißen* names the subject, *mein Freund*. A masculine noun after *sein* never takes the *-en* of the [accusative](#a1-grammar-cases-akkusativ).
 
 :::{audio-examples}
 :track: a1/grammar/nominativ

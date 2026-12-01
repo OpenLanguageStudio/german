@@ -105,7 +105,7 @@ A question with a question word, in German a *W-Frage*, starts with the question
 *Wer* means "who" and asks about the {term}`subject`, the person who does something. *Wen* means "who" or "whom" and asks about the {term}`direct object`. *Wem* means "to whom" and asks about the person in the {term}`dative <dative case>`.
 
 :::{tip}
-Working out which person is the {term}`object`, or who receives something, is hard to do logically and consistently. The verb usually decides: *besuchen* takes *wen*, *helfen* takes *wem*. Learn the verbs with their case, starting with the [top accusative verbs](#a1-vocabulary-accusative-verbs-1) and the [top dative verbs](#a1-vocabulary-dative-verbs-1).
+Working out which person is the {term}`object` is grammar analysis, and a conversation leaves no time for it. Native speakers know that *besuchen* takes *wen* and *helfen* takes *wem* from hearing it. Learners get there by learning each verb with its case, starting with the [top accusative verbs](#a1-vocabulary-accusative-verbs-1) and the [top dative verbs](#a1-vocabulary-dative-verbs-1).
 :::
 
 :::{note}
