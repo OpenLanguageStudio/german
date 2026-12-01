@@ -21,6 +21,9 @@ A {term}`conjunction` is a word that joins words or sentences. These four stand 
 
 :::{ol-examples}
 :presenters: maria
+Ich trinke Kaffee {conj}`und` er {verb}`trinkt` Tee.
+: I drink coffee and he drinks tea.
+
 Ich bleibe zu Hause, {conj}`denn` ich {verb}`bin` krank.
 : I am staying home because I am ill.
 :::
@@ -137,8 +140,8 @@ Ich gehe ins Bett, denn es ist spät.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich bleibe zu Hause, denn bin ich krank.* → denn **ich bin** krank. (no inversion after *denn*)
-- *\*Ich bleibe zu Hause denn ich bin krank.* → Ich bleibe zu Hause**,** denn ich bin krank. (a comma comes before *denn*)
+- **Changing the word order after *denn*.** *Denn* takes no place in the sentence, so the verb after it still comes second. *\*…, denn ist es spät.* → …, denn **es ist** spät.
+- **Leaving out the comma before *aber* or *denn*.** A comma always comes before both. *\*Ich möchte kommen aber ich habe keine Zeit.* → Ich möchte kommen**,** aber ich habe keine Zeit.
 :::
 
 ## Related articles
