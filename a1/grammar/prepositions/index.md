@@ -28,6 +28,9 @@ Das Buch liegt {prep}`auf` dem Tisch.
 :::
 
 and English uses the same kind of word: "by", "for", "on". German adds one thing English does not have. Each preposition decides the [case](#a1-grammar-cases-index) of the noun after it, so the article changes: *der Bus* becomes *mit dem Bus*. That is why every preposition is learned together with its case.
+:::{important}
+German and English prepositions often look alike, but the likeness is no guide. *Für* works like "for" in *für meine Mutter*, yet "for two years" is *seit zwei Jahren*. A few rules help, but which preposition fits each situation is best learned anew, phrase by phrase, with the [accusative](#a1-vocabulary-accusative-prepositions-1), [dative](#a1-vocabulary-dative-prepositions-1) and [two-way](#a1-vocabulary-two-way-prepositions-1) preposition packs.
+:::
 
 ## Which case each preposition takes
 
