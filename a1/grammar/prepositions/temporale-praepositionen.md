@@ -21,8 +21,14 @@ Each one goes with a certain kind of time word. A clock time takes *um*, a day t
 
 :::{ol-examples}
 :presenters: lina
+Ich stehe {prep}`um` sechs Uhr auf.
+: I get up at six o'clock.
+
 Er arbeitet {prep}`am` Montag.
 : He works on Monday.
+
+Es regnet {prep}`im` April.
+: It rains in April.
 :::
 
 *Seit*, *vor* and *nach* take the {term}`dative <dative case>`, so the article after them changes: *nach dem Essen*, *vor der Arbeit*.
@@ -225,9 +231,9 @@ Nach dem Urlaub habe ich viel Arbeit.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*in Montag*, *\*an Januar* → **am** Montag, **im** Januar. (a day takes *am*, a month takes *im*)
-- *\*Ich habe seit einem Jahr Deutsch gelernt.* → Ich **lerne** seit einem Jahr Deutsch. (*seit* takes the present tense)
-- *\*nach die Arbeit* → nach **der** Arbeit. (*nach* takes the dative)
+- **Preposition not matched to the kind of time.** A clock time takes *um*, a day *am*, a month or a season *im*: *Wir kommen **am** Freitag*, *Sie hat **im** Juni Urlaub*.
+- **Past tense with *seit*.** A time that still goes on takes the present tense: *Ich **lerne** seit einem Jahr Deutsch*.
+- **{term}`Accusative <accusative case>` after *seit*, *vor* or *nach*.** All three take the dative: *Ich trinke Tee **nach der** Arbeit*.
 :::
 
 ## Related articles
