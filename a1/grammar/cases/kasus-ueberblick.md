@@ -23,9 +23,12 @@ English shows the role of a noun mostly by its position. German shows it mostly 
 :presenters: tobias
 {subj}`Der` Mann kauft {akk}`einen` Apfel.
 : The man is buying an apple.
+
+Du hilfst {dativ}`dem` Kind.
+: You're helping the child.
 :::
 
-Here *der* shows that the man does the buying, and *einen* shows that the apple is what he buys. The nominative marks the {term}`subject`. The accusative marks the {term}`direct object`. The dative marks the person who receives something, and it follows some {term}`prepositions <preposition>`.
+Here *der* shows that the man does the buying, and *einen* shows that the apple is what he buys. *Dem* shows that the child receives the help. The nominative marks the {term}`subject`. The accusative marks the {term}`direct object`. The dative marks the person who receives something, and it follows some {term}`prepositions <preposition>`.
 
 :::{admonition} Prerequisites
 :class: note
@@ -47,12 +50,12 @@ The nominative is the base form of a noun and its article: *der Mann*, *die Frau
 
 and the sentence means the same as *Der Mann kauft den Apfel*. After *sein* "be" and *heißen* "be called", both sides of the verb are in the nominative: *Das ist der Bahnhof*.
 
-## The article in each case
+## How the article changes with the case
 
-:::{subtitle} Der Artikel in jedem Fall
+:::{subtitle} Wie sich der Artikel mit dem Fall ändert
 :::
 
-The article changes with the case. The table shows the {term}`definite article`, *ein* and *kein* in each case. The {term}`possessive articles <possessive article>` *mein*, *dein* and the others take the same endings as *kein*.
+The article changes with the case and with the {term}`gender` of the noun. The table shows the {term}`definite article`, *ein* and *kein* in each case. The [possessive articles](#a1-grammar-articles-possessivartikel) *mein*, *dein* and the others take the same endings as *kein* in this table.
 
 | | Masculine | Feminine | Neuter | Plural |
 |---|---|---|---|---|
@@ -155,7 +158,7 @@ Am Samstag fahre ich zum See.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Das ist den Bahnhof.* → Das ist **der** Bahnhof. (*sein* takes the nominative on both sides)
+- **Accusative after *sein*.** *Sein* and *heißen* take the nominative on both sides, never the accusative. *Das ist **der** Bahnhof.*
 :::
 
 ## Related articles
