@@ -32,9 +32,6 @@ So a noun is learned as a set of three: the article, the noun and the plural, *d
 
 ## Learning the gender
 
-:::{subtitle} Das Genus lernen
-:::
-
 The gender belongs to the word, not to the thing. *Der Tisch* "the table" is masculine, *die Tür* "the door" is feminine and *das Fenster* "the window" is neuter. Even a word for a person can surprise: *das Mädchen* "the girl" is neuter. A few endings show the gender reliably. A noun ending in *-ung* is always feminine, *die Wohnung*. A noun ending in *-chen* is always neuter, *das Mädchen*.
 
 :::{important}
@@ -92,9 +89,6 @@ Der Computer ist alt.
 :::
 
 ## Forming the plural
-
-:::{subtitle} Den Plural bilden
-:::
 
 In the plural the article is always *die*, whatever the gender. The noun changes in one of five common ways, and the pattern cannot be guessed at A1.
 
@@ -180,9 +174,6 @@ Die Hotels sind teuer.
 
 ## Finding the gender of a compound noun
 
-:::{subtitle} Das Genus von Komposita finden
-:::
-
 German often joins two nouns into one word, a {term}`compound noun`. The last noun is the main word and gives the compound its gender and its plural. The first noun only says what kind. For example,
 
 :::{ol-examples}
@@ -241,9 +232,6 @@ Die Schlafzimmer sind oben.
 :::
 
 ## Forming the feminine with *-in*
-
-:::{subtitle} Die feminine Form mit *-in* bilden
-:::
 
 Many nouns for people have a masculine form for a man and a feminine form for a woman. The feminine form adds *-in* and takes *die*: *der Lehrer, die Lehrerin*. Some also add an {term}`umlaut`, *der Arzt, die Ärztin*. The plural of the feminine form ends in *-innen*, *die Lehrerinnen*. This is how German names most jobs and nationalities, so it is needed to [talk about work and origin](#a1-how-to-talk-about-work-and-origin).
 

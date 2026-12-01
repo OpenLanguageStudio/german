@@ -35,17 +35,11 @@ Ich bleibe zu Hause, {conj}`denn` ich {verb}`bin` krank.
 
 ## Joining sentences
 
-:::{subtitle} Sätze verbinden
-:::
-
 *Und* means "and", *oder* means "or", *aber* means "but" and *denn* means "because". All four join two full sentences. A comma always comes before *aber* and *denn*.
 
 *Denn* gives a reason. It is the easiest word for "because" at A1, since the word order after it does not change.
 
 ## Joining words
-
-:::{subtitle} Wörter verbinden
-:::
 
 *Und* and *oder* also join single words, and then they need no comma. *Aber* can join two adjectives, with a comma before it. For example,
 

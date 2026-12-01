@@ -40,9 +40,6 @@ All three nouns are {term}`direct objects <direct object>`. *Kaffee* is masculin
 
 ## Only the masculine changes
 
-:::{subtitle} Nur das Maskulinum ändert sich
-:::
-
 A masculine article in the accusative ends in *-en*. *Der* becomes *den*, and *ein*, *kein* and the [possessive articles](#a1-grammar-articles-possessivartikel) add *-en*,
 
 :::{ol-examples}

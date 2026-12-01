@@ -37,9 +37,6 @@ The owner is the same, so the word is *mein* both times. *Tochter* is {term}`fem
 
 ## One word for each person
 
-:::{subtitle} Ein Wort für jede Person
-:::
-
 Each {term}`personal pronoun` has its own possessive article.
 
 | Pronoun | Possessive article |
@@ -60,9 +57,6 @@ Formal *Ihr* always starts with a capital letter. With a name, German adds *-s* 
 :::
 
 ## Choosing the right ending
-
-:::{subtitle} Die richtige Endung wählen
-:::
 
 The ending depends on the {term}`gender` of the noun that follows and on its [case](#a1-grammar-cases-index). A possessive article takes the same endings as the [indefinite article *ein*](#a1-grammar-articles-artikel). For example,
 

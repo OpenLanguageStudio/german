@@ -29,9 +29,6 @@ The two parts frame the rest of the sentence, a pattern called the {term}`Satzkl
 
 ## The prefix at the end
 
-:::{subtitle} Das Präfix am Ende
-:::
-
 In a statement and in a question, the verb part and the prefix split. Everything else in the sentence stands between them. The most common separable verbs are drilled in the [separable verbs](#a1-vocabulary-separable-verbs-1) pack. Separable verbs are common when people [describe a daily routine](#a1-how-to-describe-a-daily-routine) or [make a phone call](#a1-how-to-make-a-phone-call).
 
 :::{audio-examples}
@@ -85,9 +82,6 @@ Ich rufe dich morgen an.
 :::
 
 ## After a modal verb
-
-:::{subtitle} Nach einem Modalverb
-:::
 
 After a [modal verb](#a1-grammar-verbs-modalverben), the separable verb stays in one piece. The modal verb stands second, and the separable verb goes to the end as an {term}`infinitive`,
 

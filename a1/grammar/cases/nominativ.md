@@ -40,9 +40,6 @@ The train, the woman and the child each do the action of their sentence, so each
 
 ## The case of the subject
 
-:::{subtitle} Der Fall des Subjekts
-:::
-
 The nominative marks the {term}`subject`: the person or thing that does the action, or that the sentence is about. The verb ending agrees with the subject, so a {term}`plural` subject takes a plural verb: *Das Kind schläft*, *Die Kinder schlafen*. The subject does not have to come first. After a time word, the verb comes second and the subject follows it,
 
 :::{ol-examples}
@@ -54,9 +51,6 @@ Heute kommt {subj}`der` Lehrer.
 and *der* still shows that the teacher is the one who comes. [Word order](#a1-grammar-sentence-structure-wortstellung) explains why the verb stays in second place.
 
 ## After *sein* and *heißen*
-
-:::{subtitle} nach *sein* und *heißen*
-:::
 
 *Sein* "be" and *heißen* "be called" do not take an {term}`object`. They link the subject to another noun that names the same person or thing, and that noun is in the nominative too,
 
