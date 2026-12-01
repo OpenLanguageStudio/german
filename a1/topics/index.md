@@ -13,7 +13,8 @@ Word packs on one field of everyday life, the nouns and verbs that come up toget
 
 animals-1
 body-and-health-1
-clothes-and-colours-1
+clothes-1
+colours-1
 countries-and-languages/index
 days-and-months-1
 family-1
@@ -49,11 +50,18 @@ Pets, farm animals and the animals of the zoo.
 Parts of the body, feeling ill and going to the doctor.
 :::
 
-:::{grid-item-card} Clothes and colours
-:link: clothes-and-colours-1
+:::{grid-item-card} Clothes
+:link: clothes-1
 :link-type: doc
 
-What people wear, and the colours to describe it.
+What people wear, and putting it on and taking it off.
+:::
+
+:::{grid-item-card} Colours
+:link: colours-1
+:link-type: doc
+
+The colours, each heard with something that really has it.
 :::
 
 :::{grid-item-card} Countries and languages

@@ -18,16 +18,16 @@ myst:
 
 | Adjective | Example |
 |---|---|
-| {stack}`groß \| big, tall` | Die Wohnung ist sehr {adj}`groß`. |
-| {stack}`klein \| small` | Das Zimmer ist leider {adj}`klein`. |
-| {stack}`neu \| new` | Mein Handy ist {adj}`neu`. |
-| {stack}`alt \| old` | Das Haus ist sehr {adj}`alt`. |
-| {stack}`gut \| good` | Der Kaffee hier ist {adj}`gut`. |
-| {stack}`schlecht \| bad` | Das Wetter ist heute {adj}`schlecht`. |
-| {stack}`viel \| much, a lot` | Das ist zu {adj}`viel`. |
-| {stack}`wenig \| little, not much` | Ich habe heute {adj}`wenig` Zeit. |
-| {stack}`lang \| long` | Der Film ist sehr {adj}`lang`. |
-| {stack}`kurz \| short` | Die Pause ist zu {adj}`kurz`. |
+| {stack}`groß \| big, tall` | Der Elefant ist sehr {adj}`groß`. |
+| {stack}`klein \| small` | Die Maus ist sehr {adj}`klein`. |
+| {stack}`neu \| new` | Das Handy ist noch in der Packung. Es ist ganz {adj}`neu`. |
+| {stack}`alt \| old` | Die Pyramiden sind sehr {adj}`alt`. |
+| {stack}`gut \| good` | Die Sonne scheint. Das Wetter ist {adj}`gut`. |
+| {stack}`schlecht \| bad` | Es regnet den ganzen Tag. Das Wetter ist {adj}`schlecht`. |
+| {stack}`viel \| much, a lot` | Eine Million Euro ist {adj}`viel` Geld. |
+| {stack}`wenig \| little, not much` | Ein Euro ist {adj}`wenig` Geld. |
+| {stack}`lang \| long` | Die Schlange ist sehr {adj}`lang`. |
+| {stack}`kurz \| short` | Der Februar ist {adj}`kurz`. |
 
 ## Hear it in practice
 
@@ -38,125 +38,125 @@ myst:
 :title-en: Adjectives: Top 10
 :tags: adjective
 
-Unser Garten ist sehr groß.
-: Our garden is very big.
+Der Elefant ist groß.
+: The elephant is big.
 
 Berlin ist eine große Stadt.
 : Berlin is a big city.
 
-Das Zimmer ist groß und hell.
-: The room is big and bright.
+Die Giraffe ist sehr groß.
+: The giraffe is very tall.
 
-Mein Bruder ist sehr groß.
-: My brother is very tall.
+Das Meer ist sehr groß.
+: The sea is very big.
 
-Die Wohnung ist zu klein.
-: The flat is too small.
+Die Maus ist klein.
+: The mouse is small.
 
-Wir haben ein kleines Auto.
-: We have a small car.
+Der Elefant ist groß, die Maus ist klein.
+: The elephant is big, the mouse is small.
 
-Die Kinder sind noch klein.
-: The children are still small.
+Das Baby ist noch sehr klein.
+: The baby is still very small.
 
-Ich trinke einen kleinen Kaffee.
-: I'll have a small coffee.
+Die Ameisen sind sehr klein.
+: The ants are very small.
 
-Mein Handy ist ganz neu.
-: My phone is brand new.
+Das Handy ist noch in der Packung. Es ist ganz neu.
+: The phone is still in its box. It's brand new.
 
-Wir haben einen neuen Kollegen.
-: We have a new colleague.
+Heute ist sein erster Tag. Er ist neu hier.
+: Today is his first day. He's new here.
 
-Ist das Fahrrad neu?
-: Is the bike new?
+Heute ist der erste Januar. Das Jahr ist noch ganz neu.
+: Today is the first of January. The year is still brand new.
 
-Ich brauche neue Schuhe.
-: I need new shoes.
+Meine Schuhe sind kaputt. Ich brauche neue Schuhe.
+: My shoes are broken. I need new shoes.
 
-Das Haus ist sehr alt.
-: The house is very old.
+Die Pyramiden sind sehr alt.
+: The pyramids are very old.
 
 Wie alt bist du?
 : How old are you?
 
-Ich trage meine alten Schuhe.
-: I'm wearing my old shoes.
+Die Frau ist neunzig Jahre alt.
+: The woman is ninety years old.
 
-Meine Großmutter ist neunzig Jahre alt.
-: My grandmother is ninety years old.
+Das Kolosseum in Rom ist sehr alt.
+: The Colosseum in Rome is very old.
 
-Der Kuchen ist gut.
-: The cake is good.
+Die Sonne scheint. Das Wetter ist gut.
+: The sun is shining. The weather is good.
 
-Das ist eine gute Idee.
-: That's a good idea.
+Zehn von zehn Punkten! Das ist sehr gut.
+: Ten out of ten points! That's very good.
 
 Mir geht es gut.
 : I'm fine.
 
-Du sprichst sehr gut Deutsch.
-: You speak German very well.
+Obst ist gut für Kinder.
+: Fruit is good for children.
 
-Das Wetter ist heute schlecht.
-: The weather is bad today.
+Es regnet den ganzen Tag. Das Wetter ist schlecht.
+: It's raining all day. The weather is bad.
 
-Ich habe schlecht geschlafen.
-: I slept badly.
+Null von zehn Punkten. Das ist schlecht.
+: Zero out of ten points. That's bad.
 
-Das ist kein schlechter Film.
-: That's not a bad film.
+Die Milch ist zu alt. Sie ist schlecht.
+: The milk is too old. It's gone off.
 
-Mir ist schlecht.
-: I feel sick.
+Ich habe zu viel Schokolade gegessen. Mir ist schlecht.
+: I've eaten too much chocolate. I feel sick.
 
-Ich habe heute viel Arbeit.
-: I have a lot of work today.
+Eine Million Euro ist viel Geld.
+: A million euros is a lot of money.
+
+Ein Kilo Schokolade? Das ist zu viel.
+: A kilo of chocolate? That's too much.
 
 Vielen Dank!
 : Thank you very much!
 
-Mein Bruder isst viel.
-: My brother eats a lot.
+Der Elefant isst viel.
+: The elephant eats a lot.
 
-Das kostet zu viel.
-: That costs too much.
-
-Wir haben nur wenig Zeit.
-: We only have a little time.
+Ein Euro ist wenig Geld.
+: One euro is not much money.
 
 Im Januar gibt es wenig Sonne.
 : There is little sun in January.
 
-Ich trinke wenig Kaffee.
-: I don't drink much coffee.
+In der Wüste gibt es wenig Wasser.
+: There is little water in the desert.
 
-Das Kind isst sehr wenig.
-: The child eats very little.
+Die Maus isst sehr wenig.
+: The mouse eats very little.
 
-Der Film ist sehr lang.
-: The film is very long.
+Die Schlange ist sehr lang.
+: The snake is very long.
 
-Ich habe lange Haare.
-: I have long hair.
-
-Wir machen einen langen Spaziergang.
-: We're going for a long walk.
+Ein Marathon ist sehr lang.
+: A marathon is very long.
 
 Der Winter in Berlin ist lang.
 : The winter in Berlin is long.
 
-Die Pause ist zu kurz.
-: The break is too short.
+Im Sommer sind die Tage lang.
+: In summer the days are long.
 
-Ich trage heute eine kurze Hose.
-: I'm wearing shorts today.
+Der Februar ist kurz.
+: February is short.
 
-Mein Weg zur Arbeit ist kurz.
-: My way to work is short.
+Eine Minute ist kurz.
+: A minute is short.
 
-Ich habe kurze Haare.
-: I have short hair.
+Im Winter sind die Tage kurz.
+: In winter the days are short.
+
+Im Sommer sind die Nächte kurz.
+: In summer the nights are short.
 :::
 
 ## Related articles

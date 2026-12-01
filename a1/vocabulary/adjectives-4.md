@@ -18,16 +18,16 @@ myst:
 
 | Adjective | Example |
 |---|---|
-| {stack}`teuer \| expensive` | Die Wohnung ist sehr {adj}`teuer`. |
-| {stack}`billig \| cheap` | Das T-Shirt ist {adj}`billig`. |
-| {stack}`günstig \| good value, affordable` | Das Hotel ist {adj}`günstig`. |
-| {stack}`klar \| clear` | Die Antwort ist {adj}`klar`. |
-| {stack}`krank \| ill, sick` | Das Kind ist {adj}`krank`. |
-| {stack}`lieb \| kind, dear` | Das ist sehr {adj}`lieb` von dir. |
-| {stack}`zufrieden \| satisfied, content` | Ich bin sehr {adj}`zufrieden`. |
-| {stack}`wunderbar \| wonderful` | Das Essen ist {adj}`wunderbar`. |
-| {stack}`wichtig \| important` | Das ist sehr {adj}`wichtig`. |
-| {stack}`weit \| far, wide` | Der Bahnhof ist nicht {adj}`weit`. |
+| {stack}`teuer \| expensive` | Gold ist sehr {adj}`teuer`. |
+| {stack}`billig \| cheap` | Das Brötchen kostet dreißig Cent. Es ist {adj}`billig`. |
+| {stack}`günstig \| good value, affordable` | Das Hotel kostet nur vierzig Euro. Es ist {adj}`günstig`. |
+| {stack}`klar \| clear` | Es gibt keine Wolken. Der Himmel ist {adj}`klar`. |
+| {stack}`krank \| ill, sick` | Das Kind hat Fieber. Es ist {adj}`krank`. |
+| {stack}`lieb \| kind, dear` | Der Hund beißt nicht. Er ist ganz {adj}`lieb`. |
+| {stack}`zufrieden \| satisfied, content` | Der Gast lächelt. Er ist sehr {adj}`zufrieden`. |
+| {stack}`wunderbar \| wonderful` | Die Sonne scheint, der Himmel ist blau. Das Wetter ist {adj}`wunderbar`. |
+| {stack}`wichtig \| important` | Ohne Wasser leben wir nicht. Wasser ist sehr {adj}`wichtig`. |
+| {stack}`weit \| far, wide` | Der Mond ist sehr {adj}`weit` weg. |
 
 ## Hear it in practice
 
@@ -38,41 +38,44 @@ myst:
 :title-en: Adjectives: 31 to 40
 :tags: adjective
 
-Die Wohnung ist sehr teuer.
-: The flat is very expensive.
+Gold ist sehr teuer.
+: Gold is very expensive.
 
-Das ist mir zu teuer.
-: That's too expensive for me.
+Ein Diamant ist sehr teuer.
+: A diamond is very expensive.
 
-Er fährt ein teures Auto.
-: He drives an expensive car.
+Ein Kaffee für zwanzig Euro? Das ist zu teuer.
+: A coffee for twenty euros? That's too expensive.
 
-Der Kaffee hier ist nicht teuer.
-: The coffee here isn't expensive.
+Ein Flug nach Australien ist teuer.
+: A flight to Australia is expensive.
 
-Das T-Shirt ist billig.
-: The T-shirt is cheap.
+Das Brötchen kostet dreißig Cent. Es ist billig.
+: The bread roll costs thirty cents. It's cheap.
 
-Das Essen in der Kantine ist billig.
-: The food in the canteen is cheap.
+Ein Kugelschreiber für einen Euro ist billig.
+: A pen for one euro is cheap.
 
-Ich kaufe ein billiges Handy.
-: I'm buying a cheap phone.
+Gold ist teuer, Wasser ist billig.
+: Gold is expensive, water is cheap.
 
 Billige Schuhe sind oft schlecht.
 : Cheap shoes are often bad.
 
-Das Hotel ist sehr günstig.
-: The hotel is very good value.
+Das Hotel kostet nur vierzig Euro. Es ist günstig.
+: The hotel costs only forty euros. It's good value.
 
-Die Fahrkarte ist heute günstig.
-: The ticket is cheap today.
+Die Fahrkarte kostet heute nur die Hälfte. Sie ist günstig.
+: The ticket costs only half today. It's good value.
 
 Wir suchen eine günstige Wohnung.
 : We're looking for an affordable flat.
 
-Das ist ein günstiger Preis.
-: That's a good price.
+Zwei Kaffee für drei Euro? Das ist günstig.
+: Two coffees for three euros? That's good value.
+
+Es gibt keine Wolken. Der Himmel ist klar.
+: There are no clouds. The sky is clear.
 
 Alles klar!
 : All right!
@@ -80,29 +83,26 @@ Alles klar!
 Ist das klar?
 : Is that clear?
 
-Das ist eine klare Antwort.
-: That's a clear answer.
-
 Klar, kein Problem.
 : Sure, no problem.
 
-Ich bin heute krank.
-: I'm ill today.
+Das Kind hat Fieber. Es ist krank.
+: The child has a temperature. It's ill.
+
+Ich habe Fieber und Husten. Ich bin krank.
+: I have a temperature and a cough. I'm ill.
 
 Bist du krank?
 : Are you ill?
 
-Mein Kollege ist seit Montag krank.
-: My colleague has been ill since Monday.
+Die Nachbarin ist im Krankenhaus. Sie ist krank.
+: The neighbour is in hospital. She's ill.
 
-Die Nachbarin ist krank.
-: The neighbour is ill.
+Der Hund beißt nicht. Er ist ganz lieb.
+: The dog doesn't bite. He's really friendly.
 
-Das ist lieb von dir.
-: That's kind of you.
-
-Der Hund ist ganz lieb.
-: The dog is really friendly.
+Du bringst mir Blumen? Das ist lieb von dir.
+: You're bringing me flowers? That's kind of you.
 
 Liebe Anna, wie geht es dir?
 : Dear Anna, how are you?
@@ -110,20 +110,20 @@ Liebe Anna, wie geht es dir?
 Viele liebe Grüße!
 : Lots of love!
 
-Ich bin sehr zufrieden.
-: I'm very satisfied.
+Der Gast lächelt. Er ist sehr zufrieden.
+: The guest is smiling. He's very satisfied.
+
+Das Essen ist gut und nicht teuer. Ich bin zufrieden.
+: The food is good and not expensive. I'm satisfied.
 
 Sind Sie zufrieden?
 : Are you satisfied?
 
-Mein Chef ist mit mir zufrieden.
-: My boss is happy with me.
-
 Wir haben viele zufriedene Gäste.
 : We have lots of happy customers.
 
-Das Essen ist wunderbar.
-: The food is wonderful.
+Die Sonne scheint, der Himmel ist blau. Das Wetter ist wunderbar.
+: The sun is shining, the sky is blue. The weather is wonderful.
 
 Wunderbar, danke!
 : Wonderful, thanks!
@@ -134,8 +134,8 @@ Das ist eine wunderbare Idee.
 Das war ein wunderbarer Abend.
 : That was a wonderful evening.
 
-Das ist sehr wichtig.
-: That's very important.
+Ohne Wasser leben wir nicht. Wasser ist sehr wichtig.
+: We can't live without water. Water is very important.
 
 Ist das wichtig?
 : Is that important?
@@ -146,17 +146,17 @@ Ich habe morgen einen wichtigen Termin.
 Die Familie ist mir wichtig.
 : Family matters to me.
 
+Der Mond ist sehr weit weg.
+: The moon is very far away.
+
+Australien ist sehr weit weg.
+: Australia is very far away.
+
 Ist es weit bis zum Bahnhof?
 : Is it far to the station?
 
-Wie weit ist das?
-: How far is that?
-
-Zu Fuß ist das zu weit.
-: It's too far to walk.
-
-Das ist ein weiter Weg.
-: That's a long way.
+Von Berlin nach München? Zu Fuß ist das zu weit.
+: From Berlin to Munich? It's too far to walk.
 :::
 
 ## Related articles

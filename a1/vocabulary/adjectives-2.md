@@ -18,16 +18,16 @@ myst:
 
 | Adjective | Example |
 |---|---|
-| {stack}`hoch \| high, tall` | Der Berg ist sehr {adj}`hoch`. |
-| {stack}`möglich \| possible` | Ist das {adj}`möglich`? |
-| {stack}`schwer \| heavy, difficult` | Der Koffer ist {adj}`schwer`. |
-| {stack}`leicht \| light, easy` | Die Übung ist {adj}`leicht`. |
-| {stack}`frei \| free` | Ist der Platz noch {adj}`frei`? |
-| {stack}`bekannt \| well-known` | Der Film ist sehr {adj}`bekannt`. |
-| {stack}`schön \| beautiful, nice` | Das Wetter ist heute {adj}`schön`. |
-| {stack}`jung \| young` | Meine Lehrerin ist noch {adj}`jung`. |
-| {stack}`richtig \| right, correct` | Die Antwort ist {adj}`richtig`. |
-| {stack}`falsch \| wrong` | Die Nummer ist {adj}`falsch`. |
+| {stack}`hoch \| high, tall` | Der Mount Everest ist sehr {adj}`hoch`. |
+| {stack}`möglich \| possible` | Ein Mensch kann nicht fliegen. Das ist nicht {adj}`möglich`. |
+| {stack}`schwer \| heavy, difficult` | Der Elefant ist sehr {adj}`schwer`. |
+| {stack}`leicht \| light, easy` | Die Feder ist ganz {adj}`leicht`. |
+| {stack}`frei \| free` | Hier sitzt niemand. Der Platz ist {adj}`frei`. |
+| {stack}`bekannt \| well-known` | Das Brandenburger Tor ist sehr {adj}`bekannt`. |
+| {stack}`schön \| beautiful, nice` | Der Regenbogen ist sehr {adj}`schön`. |
+| {stack}`jung \| young` | Das Baby ist noch sehr {adj}`jung`. |
+| {stack}`richtig \| right, correct` | Zwei und zwei ist vier. Das ist {adj}`richtig`. |
+| {stack}`falsch \| wrong` | Zwei und zwei ist fünf. Das ist {adj}`falsch`. |
 
 ## Hear it in practice
 
@@ -38,122 +38,122 @@ myst:
 :title-en: Adjectives: 11 to 20
 :tags: adjective
 
-Der Berg ist sehr hoch.
-: The mountain is very high.
+Der Mount Everest ist sehr hoch.
+: Mount Everest is very high.
 
-Die Preise sind zu hoch.
-: The prices are too high.
+Der Eiffelturm ist sehr hoch.
+: The Eiffel Tower is very tall.
 
-Das ist ein hoher Turm.
-: That's a tall tower.
+Die Alpen sind sehr hoch.
+: The Alps are very high.
 
-Ich habe hohes Fieber.
-: I have a high temperature.
+Ich habe vierzig Grad Fieber. Das ist sehr hoch.
+: I have a temperature of forty degrees. That's very high.
 
-Ist das möglich?
-: Is that possible?
+Ein Mensch kann nicht fliegen. Das ist nicht möglich.
+: A person can't fly. That's not possible.
 
-Das ist leider nicht möglich.
-: Unfortunately that's not possible.
+Am Sonntag sind die Geschäfte zu. Einkaufen ist nicht möglich.
+: On Sunday the shops are closed. Shopping isn't possible.
 
-Morgen ist auch möglich.
-: Tomorrow is possible too.
+Heute habe ich keine Zeit. Aber morgen ist es möglich.
+: I don't have time today. But tomorrow it's possible.
 
 Kommen Sie bitte so schnell wie möglich.
 : Please come as quickly as possible.
 
-Der Koffer ist sehr schwer.
-: The suitcase is very heavy.
+Der Elefant ist sehr schwer.
+: The elephant is very heavy.
 
-Deutsch ist nicht so schwer.
-: German isn't that difficult.
+Die Steine sind sehr schwer.
+: The stones are very heavy.
 
-Ich trage eine schwere Tasche.
-: I'm carrying a heavy bag.
+Der Koffer wiegt dreißig Kilo. Er ist sehr schwer.
+: The suitcase weighs thirty kilos. It's very heavy.
 
-Das ist eine schwere Frage.
-: That's a difficult question.
+Siebzehn mal dreiundzwanzig? Das ist schwer.
+: Seventeen times twenty-three? That's difficult.
 
-Die Tasche ist ganz leicht.
-: The bag is really light.
+Die Feder ist ganz leicht.
+: The feather is really light.
 
-Die Übung ist leicht.
-: The exercise is easy.
+Ein Blatt Papier ist sehr leicht.
+: A sheet of paper is very light.
 
-Ich trage heute eine leichte Jacke.
-: I'm wearing a light jacket today.
+Der Elefant ist schwer, die Feder ist leicht.
+: The elephant is heavy, the feather is light.
 
-Das ist eine leichte Frage.
-: That's an easy question.
+Zwei plus zwei? Das ist leicht.
+: Two plus two? That's easy.
 
-Ist der Platz noch frei?
-: Is this seat free?
+Hier sitzt niemand. Der Platz ist frei.
+: Nobody is sitting here. The seat is free.
 
-Am Samstag habe ich frei.
-: I'm off on Saturday.
+Am Samstag arbeite ich nicht. Ich habe frei.
+: I don't work on Saturday. I'm off.
 
-Der Eintritt ist frei.
-: Entry is free.
+Der Eintritt kostet nichts. Er ist frei.
+: Entry costs nothing. It's free.
 
 Haben Sie noch ein freies Zimmer?
 : Do you still have a free room?
 
-Der Film ist sehr bekannt.
-: The film is very well known.
+Das Brandenburger Tor ist sehr bekannt.
+: The Brandenburg Gate is very well known.
 
-Das Restaurant ist hier sehr bekannt.
-: The restaurant is very well known here.
+Albert Einstein ist sehr bekannt.
+: Albert Einstein is very well known.
 
-Er ist ein bekannter Schauspieler.
-: He's a well-known actor.
+Die Mona Lisa ist sehr bekannt.
+: The Mona Lisa is very well known.
 
-Das ist ein bekanntes Lied.
-: That's a well-known song.
+Alle kennen das Lied „Happy Birthday“. Es ist sehr bekannt.
+: Everyone knows the song "Happy Birthday". It's very well known.
 
-Das Wetter ist heute schön.
-: The weather is nice today.
+Der Regenbogen ist sehr schön.
+: The rainbow is very beautiful.
 
 Die Blumen sind sehr schön.
 : The flowers are very beautiful.
 
-Wir haben eine schöne Wohnung.
-: We have a nice flat.
+Die Sonne scheint. Das Wetter ist heute schön.
+: The sun is shining. The weather is nice today.
 
 Schönes Wochenende!
 : Have a nice weekend!
 
-Meine Lehrerin ist noch jung.
-: My teacher is still young.
+Das Baby ist noch sehr jung.
+: The baby is still very young.
 
-Du bist noch so jung!
-: You're still so young!
+Der Hund ist erst acht Wochen alt. Er ist noch jung.
+: The dog is only eight weeks old. He's still young.
 
-Sie ist eine junge Frau.
-: She's a young woman.
+Das Kind ist drei Jahre alt. Es ist noch jung.
+: The child is three years old. It's still young.
 
-Wir haben einen jungen Hund.
-: We have a young dog.
+Das Baby ist jung, die Pyramiden sind alt.
+: The baby is young, the pyramids are old.
 
-Die Antwort ist richtig.
-: The answer is correct.
+Zwei und zwei ist vier. Das ist richtig.
+: Two and two is four. That's right.
 
-Das ist richtig.
-: That's right.
+Berlin ist die Hauptstadt von Deutschland. Das ist richtig.
+: Berlin is the capital of Germany. That's right.
 
-Meine Uhr geht nicht richtig.
-: My watch isn't right.
+Die Woche hat sieben Tage? Ja, richtig!
+: The week has seven days? Yes, right!
 
 Ist das der richtige Weg?
 : Is this the right way?
 
-Die Nummer ist falsch.
-: The number is wrong.
+Zwei und zwei ist fünf. Das ist falsch.
+: Two and two is five. That's wrong.
 
-Das ist leider falsch.
-: Unfortunately that's wrong.
+München ist die Hauptstadt von Deutschland? Nein, das ist falsch.
+: Munich is the capital of Germany? No, that's wrong.
 
-Du schreibst das Wort falsch.
-: You're spelling the word wrong.
+Die Woche hat acht Tage? Das ist falsch.
+: The week has eight days? That's wrong.
 
 Wir nehmen den falschen Bus.
 : We're taking the wrong bus.

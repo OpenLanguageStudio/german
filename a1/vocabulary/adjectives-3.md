@@ -18,16 +18,16 @@ myst:
 
 | Adjective | Example |
 |---|---|
-| {stack}`gleich \| same, equal` | Die zwei Taschen sind {adj}`gleich`. |
-| {stack}`schnell \| fast, quick` | Der Zug ist sehr {adj}`schnell`. |
-| {stack}`langsam \| slow` | Mein Computer ist {adj}`langsam`. |
-| {stack}`spät \| late` | Es ist schon {adj}`spät`. |
-| {stack}`einfach \| simple, easy` | Die Aufgabe ist {adj}`einfach`. |
-| {stack}`fertig \| ready, finished` | Das Essen ist {adj}`fertig`. |
-| {stack}`glücklich \| happy` | Die Kinder sind sehr {adj}`glücklich`. |
-| {stack}`lustig \| funny, fun` | Der Film ist sehr {adj}`lustig`. |
-| {stack}`breit \| wide, broad` | Die Straße ist sehr {adj}`breit`. |
-| {stack}`normal \| normal` | Das ist ganz {adj}`normal`. |
+| {stack}`gleich \| same, equal` | Zwei mal drei und drei mal zwei sind {adj}`gleich`. |
+| {stack}`schnell \| fast, quick` | Der Gepard ist sehr {adj}`schnell`. |
+| {stack}`langsam \| slow` | Die Schnecke ist sehr {adj}`langsam`. |
+| {stack}`spät \| late` | Es ist Mitternacht. Es ist schon {adj}`spät`. |
+| {stack}`einfach \| simple, easy` | Eins plus eins ist zwei. Das ist ganz {adj}`einfach`. |
+| {stack}`fertig \| ready, finished` | Der Kuchen kommt aus dem Ofen. Er ist {adj}`fertig`. |
+| {stack}`glücklich \| happy` | Das Kind hat Geburtstag. Es ist sehr {adj}`glücklich`. |
+| {stack}`lustig \| funny, fun` | Der Clown ist sehr {adj}`lustig`. |
+| {stack}`breit \| wide, broad` | Die Autobahn ist sehr {adj}`breit`. |
+| {stack}`normal \| normal` | Im Winter ist es kalt. Das ist ganz {adj}`normal`. |
 
 ## Hear it in practice
 
@@ -38,68 +38,68 @@ myst:
 :title-en: Adjectives: 21 to 30
 :tags: adjective
 
-Die zwei Jacken sind gleich.
-: The two jackets are the same.
+Zwei mal drei und drei mal zwei sind gleich.
+: Two times three and three times two are the same.
 
-Die Wörter klingen fast gleich.
-: The words sound almost the same.
+Die zwei Ein-Euro-Münzen sind gleich.
+: The two one-euro coins are the same.
 
-Wir haben das gleiche Handy.
-: We have the same phone.
+Ein Kilo Federn und ein Kilo Steine sind gleich schwer.
+: A kilo of feathers and a kilo of stones are equally heavy.
 
 Das ist mir gleich.
 : I don't mind.
 
-Der Zug ist sehr schnell.
-: The train is very fast.
+Der Gepard ist sehr schnell.
+: The cheetah is very fast.
 
-Du sprichst zu schnell.
-: You're speaking too fast.
+Das Flugzeug ist schnell.
+: The plane is fast.
 
-Das ist ein schnelles Auto.
-: That's a fast car.
+Der ICE ist sehr schnell.
+: The ICE is very fast.
 
-Ich trinke schnell einen Kaffee.
-: I'll have a quick coffee.
+Das Pferd ist schnell.
+: The horse is fast.
 
-Mein Computer ist sehr langsam.
-: My computer is very slow.
+Die Schnecke ist sehr langsam.
+: The snail is very slow.
+
+Die Schildkröte ist langsam.
+: The tortoise is slow.
+
+Der Gepard ist schnell, die Schnecke ist langsam.
+: The cheetah is fast, the snail is slow.
 
 Bitte sprechen Sie langsam.
 : Please speak slowly.
 
-Das ist ein langsamer Zug.
-: That's a slow train.
-
-Wir gehen langsam nach Hause.
-: We're walking home slowly.
-
-Es ist schon spät.
-: It's already late.
+Es ist Mitternacht. Es ist schon spät.
+: It's midnight. It's already late.
 
 Wie spät ist es?
 : What time is it?
 
-Der Bus kommt zu spät.
-: The bus is late.
+Der Film beginnt um acht. Es ist halb neun. Wir kommen zu spät.
+: The film starts at eight. It's half past eight. We're late.
 
-Wir essen heute ein spätes Frühstück.
-: We're having a late breakfast today.
+Es ist zwölf Uhr. Wir essen heute ein spätes Frühstück.
+: It's twelve o'clock. We're having a late breakfast today.
 
-Die Aufgabe ist ganz einfach.
-: The task is really easy.
+Eins plus eins ist zwei. Das ist ganz einfach.
+: One plus one is two. That's really easy.
 
-Das ist nicht so einfach.
-: That's not so easy.
+Siebzehn mal dreiundzwanzig? Das ist nicht so einfach.
+: Seventeen times twenty-three? That's not so easy.
 
-Ich koche heute ein einfaches Essen.
-: I'm cooking a simple meal today.
+Das Kinderbuch ist ganz einfach.
+: The children's book is really easy.
 
-Das Formular ist ganz einfach.
-: The form is really simple.
+Ich koche heute ein einfaches Essen: Brot mit Käse.
+: I'm cooking a simple meal today: bread with cheese.
 
-Das Essen ist fertig.
-: The food is ready.
+Der Kuchen kommt aus dem Ofen. Er ist fertig.
+: The cake comes out of the oven. It's ready.
 
 Bist du fertig?
 : Are you ready?
@@ -107,47 +107,47 @@ Bist du fertig?
 Ich bin gleich fertig.
 : I'm almost done.
 
-Die Arbeit ist noch nicht fertig.
-: The work isn't finished yet.
+Das Haus hat noch kein Dach. Es ist noch nicht fertig.
+: The house has no roof yet. It isn't finished yet.
 
-Ich bin sehr glücklich.
-: I'm very happy.
+Das Kind hat Geburtstag. Es ist sehr glücklich.
+: It's the child's birthday. It's very happy.
 
-Die Kinder sind glücklich.
-: The children are happy.
+Wir haben ein Baby! Wir sind sehr glücklich.
+: We've had a baby! We're very happy.
 
 Bist du hier glücklich?
 : Are you happy here?
 
-Heute ist ein glücklicher Tag.
-: Today is a happy day.
+Die Mannschaft gewinnt. Die Spieler sind glücklich.
+: The team wins. The players are happy.
 
-Der Film ist sehr lustig.
-: The film is very funny.
+Der Clown ist sehr lustig.
+: The clown is very funny.
 
-Mein Kollege ist immer lustig.
-: My colleague is always funny.
+Der Witz ist lustig. Alle lachen.
+: The joke is funny. Everyone laughs.
 
-Das ist eine lustige Geschichte.
-: That's a funny story.
+Die Kinder lachen. Das Spiel ist lustig.
+: The children are laughing. The game is fun.
 
 Wir haben einen lustigen Abend.
 : We're having a fun evening.
 
-Die Straße ist sehr breit.
-: The street is very wide.
+Die Autobahn ist sehr breit.
+: The motorway is very wide.
 
 Der Fluss ist hier sehr breit.
 : The river is very wide here.
 
-Der Schrank ist zu breit.
-: The wardrobe is too wide.
+Ein Doppelbett ist breit.
+: A double bed is wide.
 
-Wir haben ein breites Sofa.
-: We have a wide sofa.
+Der Elefant ist groß und breit.
+: The elephant is big and broad.
 
-Das ist ganz normal.
-: That's completely normal.
+Im Winter ist es kalt. Das ist ganz normal.
+: It's cold in winter. That's completely normal.
 
 Ist das normal?
 : Is that normal?
@@ -155,8 +155,8 @@ Ist das normal?
 Heute ist ein normaler Tag.
 : Today is a normal day.
 
-Das ist ein normales Wochenende für mich.
-: That's a normal weekend for me.
+Im April regnet es oft. Das ist normal.
+: It often rains in April. That's normal.
 :::
 
 ## Related articles
