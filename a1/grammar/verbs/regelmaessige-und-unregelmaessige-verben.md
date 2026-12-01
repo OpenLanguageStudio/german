@@ -45,7 +45,7 @@ The endings are *-e*, *-st*, *-t*, *-en*, *-t* and *-en*. The *wir* and *sie* fo
 :::{subtitle} Regelmäßige Verben
 :::
 
-Most German verbs are regular: *wohnen*, *machen*, *kaufen*, *spielen*. Two groups change the ending a little so that it is easy to hear. A stem that ends in *-t*, *-d* or a consonant plus *-n* adds an *e* before *-st* and *-t*: *du arbeitest*, *er arbeitet*, *es regnet*. A stem that ends in an *s* sound adds only *-t* for *du*: *du heißt*.
+Most German verbs are regular: *wohnen*, *machen*, *kaufen*, *spielen*. The most common ones are drilled in the [regular verbs](#a1-vocabulary-regular-verbs-1) pack. Two groups change the ending a little so that it is easy to hear. A stem that ends in *-t*, *-d* or a consonant plus *-n* adds an *e* before *-st* and *-t*: *du arbeitest*, *er arbeitet*, *es regnet*. A stem that ends in an *s* sound adds only *-t* for *du*: *du heißt*.
 
 :::{audio-examples}
 :track: a1/grammar/regelmassige-verben
@@ -102,7 +102,7 @@ Hörst du die Musik?
 :::{subtitle} Unregelmäßige Verben
 :::
 
-Many irregular verbs change the vowel in their stem in the present tense. The change happens only in the *du* and *er*, *sie*, *es* forms. A1 has three such changes. Other irregular verbs, such as *kommen* and *gehen*, are regular in the present and change only in the [past participle](#a1-grammar-tenses-partizip-ii).
+Many irregular verbs change the vowel in their stem in the present tense. The change happens only in the *du* and *er*, *sie*, *es* forms. A1 has three such changes, and the most common irregular verbs are drilled in the [irregular verbs](#a1-vocabulary-irregular-verbs-1) pack. Other irregular verbs, such as *kommen* and *gehen*, are regular in the present and change only in the [past participle](#a1-grammar-tenses-partizip-ii).
 
 ### *a → ä*
 

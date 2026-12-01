@@ -46,9 +46,9 @@ The table sets each form of *dieser* beside the definite article it copies. As w
 
 | | Masculine | Feminine | Neuter | Plural |
 |---|---|---|---|---|
-| Nominativ | de**r** → dies**er** | di**e** → dies**e** | da**s** → dies**es** | di**e** → dies**e** |
-| Akkusativ | de**n** → dies**en** | di**e** → dies**e** | da**s** → dies**es** | di**e** → dies**e** |
-| Dativ | de**m** → dies**em** | de**r** → dies**er** | de**m** → dies**em** | de**n** → dies**en** |
+| Nominative | de**r** → dies**er** | di**e** → dies**e** | da**s** → dies**es** | di**e** → dies**e** |
+| Accusative | de**n** → dies**en** | di**e** → dies**e** | da**s** → dies**es** | di**e** → dies**e** |
+| Dative | de**m** → dies**em** | de**r** → dies**er** | de**m** → dies**em** | de**n** → dies**en** |
 
 :::{audio-examples}
 :track: a1/grammar/demonstrativartikel
@@ -117,9 +117,9 @@ Ich wohne in diesem Haus.
 
 | | Masculine | Feminine | Neuter | Plural |
 |---|---|---|---|---|
-| Nominativ | de**r** → welch**er** | di**e** → welch**e** | da**s** → welch**es** | di**e** → welch**e** |
-| Akkusativ | de**n** → welch**en** | di**e** → welch**e** | da**s** → welch**es** | di**e** → welch**e** |
-| Dativ | de**m** → welch**em** | de**r** → welch**er** | de**m** → welch**em** | de**n** → welch**en** |
+| Nominative | de**r** → welch**er** | di**e** → welch**e** | da**s** → welch**es** | di**e** → welch**e** |
+| Accusative | de**n** → welch**en** | di**e** → welch**e** | da**s** → welch**es** | di**e** → welch**e** |
+| Dative | de**m** → welch**em** | de**r** → welch**er** | de**m** → welch**em** | de**n** → welch**en** |
 
 :::{audio-examples}
 :track: a1/grammar/interrogativartikel

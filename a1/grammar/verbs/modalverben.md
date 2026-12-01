@@ -166,7 +166,7 @@ Hier kann man gut Fußball spielen.
 :tags: modal verb
 
 Ich muss um sechs Uhr aufstehen.
-: I have to get up at six o’clock.
+: I have to get up at six o'clock.
 
 Du musst viel Wasser trinken.
 : You have to drink a lot of water.
@@ -288,7 +288,7 @@ Sie darf die Fotos sehen.
 : She's allowed to see the photos.
 
 Es darf nicht nass werden.
-: It mustn’t get wet.
+: It mustn't get wet.
 
 Wir dürfen hier parken.
 : We're allowed to park here.

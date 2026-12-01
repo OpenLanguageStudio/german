@@ -25,7 +25,7 @@ Ich bin {prep}`im` Büro.
 : I am at the office.
 :::
 
-Here *im* is short for *in dem*, the dative, because the sentence says where someone is. *Ich gehe ins Büro* says where someone goes, so it takes the accusative *ins*, short for *in das*. At A1 the most common two-way prepositions are *in* "in", *an* "at" and *auf* "on". *Unter* "under" follows the same rule.
+Here *im* is short for *in dem*, the dative, because the sentence says where someone is. *Ich gehe ins Büro* says where someone goes, so it takes the accusative *ins*, short for *in das*. At A1 the most common two-way prepositions are *in* "in", *an* "at" and *auf* "on". *Unter* "under" follows the same rule. The [two-way prepositions](#a1-vocabulary-two-way-prepositions-1) are also drilled in a vocabulary pack.
 
 :::{admonition} Prerequisites
 :class: note

@@ -52,7 +52,7 @@ unless it already ends in *-n* or *-s*.
 :::{subtitle} Präpositionen mit Dativ
 :::
 
-Seven prepositions always take the dative. They are *aus* "from, out of", *bei* "at, with", *mit* "with, by", *nach* "after, to", *seit* "since, for", *von* "from, of" and *zu* "to". *Zu dem* is usually shortened to *zum*, and *zu der* to *zur*. [Prepositions and their cases](#a1-grammar-prepositions-praepositionen-mit-kasus) has more on each preposition.
+Seven prepositions always take the dative. They are *aus* "from, out of", *bei* "at, with", *mit* "with, by", *nach* "after, to", *seit* "since, for", *von* "from, of" and *zu* "to". The [dative prepositions](#a1-vocabulary-dative-prepositions-1) are also drilled in a vocabulary pack. *Zu dem* is usually shortened to *zum*, and *zu der* to *zur*. [Prepositions and their cases](#a1-grammar-prepositions-praepositionen-mit-kasus) has more on each preposition.
 
 :::{audio-examples}
 :track: a1/grammar/dativ

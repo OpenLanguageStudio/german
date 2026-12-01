@@ -65,8 +65,8 @@ A possessive article takes the same endings as *ein*: no ending for a {term}`mas
 
 | | Masculine | Feminine | Neuter | Plural |
 |---|---|---|---|---|
-| Nominativ | mein | meine | mein | meine |
-| Akkusativ | meinen | meine | mein | meine |
+| Nominative | mein | meine | mein | meine |
+| Accusative | meinen | meine | mein | meine |
 
 *Euer* drops its middle *e* when it takes an ending: *euer Garten*, but *eure Wohnung*.
 

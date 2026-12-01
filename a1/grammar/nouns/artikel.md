@@ -29,7 +29,7 @@ Here *der* shows that *Tisch* "table" is masculine. Yet there is nothing male ab
 
 :::{admonition} Prerequisites
 :class: note
-- [Nouns: gender and plural](#a1-grammar-other-nomen-genus-plural)
+- [Nouns: gender & plural](#a1-grammar-other-nomen-genus-plural)
 :::
 
 ## *der, die & das*
@@ -41,9 +41,9 @@ The definite article means "the". It is *der* for a masculine noun, *die* for a 
 
 | | Masculine | Feminine | Neuter | Plural |
 |---|---|---|---|---|
-| Nominativ | der | die | das | die |
-| Akkusativ | den | die | das | die |
-| Dativ | dem | der | dem | den |
+| Nominative | der | die | das | die |
+| Accusative | den | die | das | die |
+| Dative | dem | der | dem | den |
 
 :::{audio-examples}
 :track: a1/grammar/bestimmter-artikel
@@ -104,9 +104,9 @@ The indefinite article means "a" or "an". It is *ein* for a masculine or neuter 
 
 | | Masculine | Feminine | Neuter | Plural |
 |---|---|---|---|---|
-| Nominativ | ein | eine | ein | – |
-| Akkusativ | einen | eine | ein | – |
-| Dativ | einem | einer | einem | – |
+| Nominative | ein | eine | ein | – |
+| Accusative | einen | eine | ein | – |
+| Dative | einem | einer | einem | – |
 
 :::{audio-examples}
 :track: a1/grammar/unbestimmter-artikel

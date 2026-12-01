@@ -32,7 +32,7 @@ The two parts frame the rest of the sentence, a pattern called the {term}`Satzkl
 :::{subtitle} Das Präfix am Ende
 :::
 
-In a statement and in a question, the verb part and the prefix split. Everything else in the sentence stands between them. Separable verbs are common when people [describe a daily routine](#a1-how-to-describe-a-daily-routine) or [make a phone call](#a1-how-to-make-a-phone-call).
+In a statement and in a question, the verb part and the prefix split. Everything else in the sentence stands between them. The most common separable verbs are drilled in the [separable verbs](#a1-vocabulary-separable-verbs-1) pack. Separable verbs are common when people [describe a daily routine](#a1-how-to-describe-a-daily-routine) or [make a phone call](#a1-how-to-make-a-phone-call).
 
 :::{audio-examples}
 :track: a1/grammar/trennbare-verben

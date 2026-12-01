@@ -45,8 +45,8 @@ The meaning of a noun does not show its gender. Learn every noun with its articl
 :title-en: Gender
 :tags: gender
 
-Der Tisch ist neu.
-: The table is new.
+Der Schrank ist neu.
+: The wardrobe is new.
 
 Die Tür ist offen.
 : The door is open.
