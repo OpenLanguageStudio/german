@@ -206,6 +206,6 @@ Super, aber nicht so lange!
 ## Related articles
 
 :::{related-articles}
-a1-vocabulary-clothes-and-colours-1
+a1-topics-clothes-and-colours-1
 a1-grammar-cases-dativ
 :::

@@ -61,6 +61,7 @@ situations/index
 grammar/index
 writing/index
 vocabulary/index
+topics/index
 ```
 
 ## Categories
@@ -100,7 +101,14 @@ Model texts for everyday messages, with the phrases that frame them.
 :link: vocabulary/index
 :link-type: doc
 
-Word packs on one theme, each word heard in a sentence.
+Word packs in series, such as the most common regular verbs.
+:::
+
+:::{grid-item-card} Topics
+:link: topics/index
+:link-type: doc
+
+The nouns and verbs of one field, such as family or food.
 :::
 ::::
 

@@ -27,7 +27,7 @@ Talking about family in German needs a few words for people and two verbs, *habe
 
 ### Family words
 
-Most family words work as in English. The ones below need a note. [Family](#a1-vocabulary-family-1) has the full set, with grandparents, aunts and cousins.
+Most family words work as in English. The ones below need a note. [Family](#a1-topics-family-1) has the full set, with grandparents, aunts and cousins.
 
 | Phrase | Notes |
 |---|---|

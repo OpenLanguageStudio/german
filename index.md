@@ -90,7 +90,14 @@ Model texts for everyday messages, with the phrases that frame them.
 :link: a1/vocabulary/index
 :link-type: doc
 
-Word packs on one theme.
+Word packs in series, such as the most common regular verbs.
+:::
+
+:::{grid-item-card} Topics
+:link: a1/topics/index
+:link-type: doc
+
+The nouns and verbs of one field, such as family or food.
 :::
 ::::
 

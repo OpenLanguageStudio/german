@@ -76,7 +76,7 @@ Bist du krank?
 
 ### Moods, illness and pain
 
-A body part that hurts takes *tut weh* (hurts). [The human body](#a1-vocabulary-the-human-body-1) has the words for body parts.
+A body part that hurts takes *tut weh* (hurts). [Body and health](#a1-topics-body-and-health-1) has the words for body parts.
 
 | Phrase | Notes |
 |---|---|
@@ -237,6 +237,6 @@ Vielen Dank.
 
 :::{related-articles}
 a1-grammar-pronouns-personalpronomen
-a1-vocabulary-the-human-body-1
+a1-topics-body-and-health-1
 a1-how-to-say-hello-and-goodbye
 :::

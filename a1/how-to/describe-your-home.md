@@ -27,7 +27,7 @@ Describing a flat in German takes three verbs. *Haben* counts the rooms, *es gib
 
 ### Rooms and floors
 
-Most words for rooms are plain: *die Küche* (kitchen), *das Wohnzimmer* (living room), *das Schlafzimmer* (bedroom), *der Flur* (hall). The ones below need a note. [Rooms and furniture](#a1-vocabulary-rooms-and-furniture-1) has the full set.
+Most words for rooms are plain: *die Küche* (kitchen), *das Wohnzimmer* (living room), *das Schlafzimmer* (bedroom), *der Flur* (hall). The ones below need a note. [Home](#a1-topics-home-1) has the full set.
 
 | Phrase | Notes |
 |---|---|
