@@ -71,7 +71,7 @@ Woher kommst du?
 
 ### Origin
 
-Origin takes *aus* before a country or a city. A few countries take an article after it, as in *aus der Ukraine*, and [Countries and languages](#a1-topics-countries-and-languages-1) lists them.
+Origin takes *aus* before a country or a city. A few countries take an article after it, as in *aus der Ukraine*, and [Countries and languages](#a1-topics-countries-and-languages-index) lists them.
 
 | Phrase | Notes |
 |---|---|

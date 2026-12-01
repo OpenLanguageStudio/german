@@ -197,7 +197,7 @@ Ja, Türkisch und Deutsch.
 
 - *\*Ich bin von England.* → Ich komme **aus** England. (origin takes *aus*; learn more in [Dative prepositions](#a1-grammar-prepositions-dativ-praepositionen))
 - *\*Wo kommst du?* → **Woher** kommst du? (origin asks "where from"; learn more in [Questions](#a1-grammar-sentence-structure-fragen))
-- *\*Ich komme aus Türkei.* → Ich komme aus **der** Türkei. (a few countries take an article; learn more in [Countries and languages](#a1-topics-countries-and-languages-1))
+- *\*Ich komme aus Türkei.* → Ich komme aus **der** Türkei. (a few countries take an article; learn more in [Countries and languages](#a1-topics-countries-and-languages-index))
 :::
 
 ## Related articles
