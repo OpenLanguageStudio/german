@@ -3,17 +3,13 @@ menu_hidden: true
 html_theme.sidebar_secondary.remove:
 ---
 (a1-grammar-nouns-index)=
-# Nouns, articles and pronouns
+# Nouns and pronouns
 
-Every German noun has a gender and a plural, and its article changes with both. This section covers nouns, their articles, the pronouns that stand in for them, possessives, *dieser* and *welcher*, and adjectives.
+Every German noun has a gender and a plural, and a pronoun that stands in for it follows the same gender. This section covers nouns and the personal pronouns.
 
 ```{toctree}
 :maxdepth: 1
 
 nomen-genus-plural
-artikel
 personalpronomen
-possessivartikel
-dieser-welcher
-adjektive
 ```
