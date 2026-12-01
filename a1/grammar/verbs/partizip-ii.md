@@ -15,7 +15,7 @@ myst:
 (a1-grammar-tenses-partizip-ii)=
 # The past participle
 
-The German {term}`past participle`, the *Partizip II*, is the *ge-* form of a verb: *gemacht*, *gesehen*, *gegessen*. It is needed for the spoken past tense.
+The German past participle, the *Partizip II*, is the *ge-* form of a verb: *gemacht*, *gesehen*, *gegessen*. It is needed for the spoken past tense.
 
 The {term}`Perfekt` puts a form of *haben* or *sein* in second place and the participle at the very end. For example,
 

@@ -15,7 +15,7 @@ myst:
 (a1-grammar-adjectives-adjektive)=
 # Adjectives
 
-An {term}`adjective` describes a person or a thing: *groß* "big", *neu* "new", *billig* "cheap". German adjectives are easy at A1, because after *sein* they never change.
+An adjective describes a person or a thing: *groß* "big", *neu* "new", *billig* "cheap". German adjectives are easy at A1, because after *sein* they never change.
 
 An adjective often comes after the verb *sein* "be". In that place it has no ending, whatever the {term}`gender` of the noun, in the {term}`singular` and the {term}`plural` alike. For example,
 

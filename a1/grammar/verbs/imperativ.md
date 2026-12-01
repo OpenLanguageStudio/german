@@ -15,7 +15,7 @@ myst:
 (a1-grammar-verbs-imperativ)=
 # The imperative
 
-The German {term}`imperative` asks or tells someone to do something. It has three forms, one for each German word for "you": *du*, *ihr* and *Sie*.
+The German imperative asks or tells someone to do something. It has three forms, one for each German word for "you": *du*, *ihr* and *Sie*.
 
 The verb stands first. With *du* and *ihr*, the word for "you" is left out. For example,
 

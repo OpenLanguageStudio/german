@@ -15,7 +15,7 @@ myst:
 (a1-grammar-pronouns-personalpronomen)=
 # Personal pronouns
 
-A {term}`personal pronoun` stands for a person or a thing: *ich*, *du*, *er*, *sie*, *es*.
+A personal pronoun stands for a person or a thing: *ich*, *du*, *er*, *sie*, *es*.
 
 German {term}`pronouns <pronoun>` change depending on their role in the sentence and their case. For example,
 

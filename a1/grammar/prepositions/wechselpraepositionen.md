@@ -15,7 +15,7 @@ myst:
 (a1-grammar-prepositions-wechselpraepositionen)=
 # Two-way prepositions
 
-Two-way prepositions such as *in*, *an* and *auf* take either the [dative](#a1-grammar-cases-dativ) or the [accusative](#a1-grammar-cases-akkusativ). The question decides: *wo?* "where?" takes the dative, and *wohin?* "where to?" takes the accusative.
+Two-way prepositions such as *in*, *an* and *auf* take one of two cases. The question decides which: *wo?* "where?" or *wohin?* "where to?".
 
 A {term}`two-way preposition` takes the {term}`dative <dative case>` when it says where something is. It takes the {term}`accusative <accusative case>` when it says where something goes. For example,
 

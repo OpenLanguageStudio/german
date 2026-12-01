@@ -15,7 +15,7 @@ myst:
 (a1-grammar-prepositions-temporale-praepositionen)=
 # Temporal prepositions
 
-Temporal {term}`prepositions <preposition>` place an event in time. At A1 there are seven: *um*, *am*, *im*, *von … bis*, *seit*, *vor* and *nach*.
+Temporal prepositions place an event in time. At A1 there are seven: *um*, *am*, *im*, *von … bis*, *seit*, *vor* and *nach*.
 
 Each one goes with a certain kind of time word. A clock time takes *um*, a day takes *am* and a month takes *im*. For example,
 

@@ -15,7 +15,7 @@ myst:
 (a1-grammar-cases-kasus-ueberblick)=
 # The three cases
 
-A case is the form a {term}`noun` and its article take to show their role in the sentence. A1 uses three: the {term}`nominative <nominative case>`, the {term}`accusative <accusative case>` and the {term}`dative <dative case>`.
+A case, *Kasus* in German, is the form a noun and its article take to show their role in the sentence. A1 uses three of the four German cases.
 
 English shows the role of a noun mostly by its position. German shows it mostly in the article, which changes with the case. For example,
 
@@ -28,7 +28,7 @@ Du hilfst {dativ}`dem` Kind.
 : You're helping the child.
 :::
 
-Here *der* shows that the man does the buying, and *einen* shows that the apple is what he buys. *Dem* shows that the child receives the help. The nominative marks the {term}`subject`. The accusative marks the {term}`direct object`. The dative marks the person who receives something, and it follows some {term}`prepositions <preposition>`.
+Here *der* shows that the man does the buying, and *einen* shows that the apple is what he buys. *Dem* shows that the child receives the help. The {term}`nominative <nominative case>` marks the {term}`subject`. The {term}`accusative <accusative case>` marks the {term}`direct object`. The {term}`dative <dative case>` marks the person who receives something, and it follows some {term}`prepositions <preposition>`.
 
 :::{admonition} Prerequisites
 :class: note

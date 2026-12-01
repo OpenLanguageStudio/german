@@ -15,9 +15,9 @@ myst:
 (a1-grammar-verbs-trennbare-verben)=
 # Separable verbs
 
-German separable verbs are verbs with a short {term}`prefix` in front, such as *aufstehen* "get up" or *anrufen* "call". In a sentence, the prefix often moves to the end.
+Some German verbs begin with a short part such as *auf-* or *an-*: *aufstehen* "get up", *anrufen* "call". In a sentence, that part often moves to the end.
 
-The verb part is {term}`conjugated <conjugation>` as usual and stands second, and the prefix goes to the very end. For example,
+The verb part is {term}`conjugated <conjugation>` as usual and stands second, and the {term}`prefix` goes to the very end. For example,
 
 :::{ol-examples}
 :presenters: tobias

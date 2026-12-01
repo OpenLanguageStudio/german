@@ -15,7 +15,7 @@ myst:
 (a1-grammar-cases-akkusativ)=
 # The accusative case
 
-The accusative marks the {term}`direct object`, the person or thing that the action is done to. Most everyday verbs take one.
+The accusative, *Akkusativ* in German, marks the person or thing that an action is done to. Most everyday verbs need one.
 
 In the accusative, only the {term}`masculine` article changes. The {term}`feminine`, {term}`neuter` and {term}`plural` forms stay the same as in the {term}`nominative <nominative case>`. For example,
 
@@ -31,7 +31,7 @@ Ich nehme das Brot.
 : I'll have the bread.
 :::
 
-All three nouns are direct objects. *Kaffee* is masculine, *der Kaffee*, so *ein* becomes *einen*. *Suppe* is feminine and *Brot* is neuter, so their articles stay the same.
+All three nouns are {term}`direct objects <direct object>`. *Kaffee* is masculine, *der Kaffee*, so *ein* becomes *einen*. *Suppe* is feminine and *Brot* is neuter, so their articles stay the same.
 
 :::{admonition} Prerequisites
 :class: note

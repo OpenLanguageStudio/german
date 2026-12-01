@@ -15,7 +15,7 @@ myst:
 (a1-grammar-cases-dativ)=
 # The dative case
 
-The dative marks the person who receives something. At A1 it appears mostly after a few {term}`prepositions <preposition>` such as *mit* and *aus*.
+The dative marks the person who receives something. At A1 it appears mostly after a few small words such as *mit* and *aus*.
 
 In the dative, every article changes. For example,
 
@@ -64,7 +64,7 @@ and a plural noun adds *-n* too, unless it already ends in *-n* or *-s*.
 :::{subtitle} Präpositionen mit Dativ
 :::
 
-Seven prepositions always take the dative. They are *aus* "from, out of", *bei* "at, with", *mit* "with, by", *nach* "after, to", *seit* "since, for", *von* "from, of" and *zu* "to". The [dative prepositions](#a1-vocabulary-dative-prepositions-1) are also drilled in a vocabulary pack. *Zu dem* is usually shortened to *zum*, and *zu der* to *zur*. [Prepositions and their cases](#a1-grammar-prepositions-praepositionen-mit-kasus) has more on each preposition.
+Seven {term}`prepositions <preposition>` always take the dative. They are *aus* "from, out of", *bei* "at, with", *mit* "with, by", *nach* "after, to", *seit* "since, for", *von* "from, of" and *zu* "to". The [dative prepositions](#a1-vocabulary-dative-prepositions-1) are also drilled in a vocabulary pack. *Zu dem* is usually shortened to *zum*, and *zu der* to *zur*. [Prepositions and their cases](#a1-grammar-prepositions-praepositionen-mit-kasus) has more on each preposition.
 
 :::{audio-examples}
 :track: a1/grammar/dativ

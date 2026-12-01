@@ -15,7 +15,7 @@ myst:
 (a1-grammar-prepositions-praepositionen-mit-kasus)=
 # Prepositions & their cases
 
-Many German {term}`prepositions <preposition>` always take the same case. *Aus, bei, mit, nach, seit, von* and *zu* take the [dative](#a1-grammar-cases-dativ), and *für* and *ohne* take the [accusative](#a1-grammar-cases-akkusativ).
+Many German prepositions always take the same case, so each one is learned together with its case.
 
 The preposition decides the case of the noun after it, and the article changes with the case. For example,
 
@@ -28,7 +28,7 @@ Das Buch ist {prep}`für` {akk}`den Kurs`.
 : The book is for the course.
 :::
 
-*Mit* takes the dative, so *das Fahrrad* becomes *dem Fahrrad*. *Für* takes the accusative, so *der Kurs* becomes *den Kurs*. A preposition on this page never changes its case, so each one is learned together with its case. The [two-way prepositions](#a1-grammar-prepositions-wechselpraepositionen) such as *in* and *an* take either case and have their own page.
+*Mit* takes the {term}`dative <dative case>`, so *das Fahrrad* becomes *dem Fahrrad*. *Für* takes the {term}`accusative <accusative case>`, so *der Kurs* becomes *den Kurs*. A preposition on this page never changes its case, so each one is learned together with its case. The [two-way prepositions](#a1-grammar-prepositions-wechselpraepositionen) such as *in* and *an* take either case and have their own page.
 
 :::{admonition} Prerequisites
 :class: note

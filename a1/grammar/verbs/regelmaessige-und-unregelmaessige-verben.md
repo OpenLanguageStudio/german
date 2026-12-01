@@ -15,9 +15,9 @@ myst:
 (a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben)=
 # Regular & irregular verbs
 
-German {term}`regular verbs <regular verb>` add an ending to the same {term}`stem <verb stem>` in every form of the present tense. German {term}`irregular verbs <irregular verb>` also change a vowel in some forms.
+Most German verbs only change their ending in the present tense. Some also change a vowel in a few forms.
 
-The stem is the {term}`infinitive` without its *-en*: *lernen* gives *lern-*. Every verb adds an ending to the stem, a different one for each person. This change is called {term}`conjugation`. For example,
+The {term}`stem <verb stem>` is the {term}`infinitive` without its *-en*: *lernen* gives *lern-*. Every verb adds an ending to the stem, a different one for each person. This change is called {term}`conjugation`. For example,
 
 :::{ol-examples}
 :presenters: lina
@@ -31,7 +31,7 @@ Sie koch{verb}`t` gern.
 : She likes cooking.
 :::
 
-A regular verb keeps its stem in every form. An irregular verb changes the vowel in its stem in the *du* and *er*, *sie*, *es* forms and keeps the regular endings,
+A {term}`regular verb` keeps its stem in every form. An irregular verb changes the vowel in its stem in the *du* and *er*, *sie*, *es* forms and keeps the regular endings,
 
 :::{ol-examples}
 :presenters: roman

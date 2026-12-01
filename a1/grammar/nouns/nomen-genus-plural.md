@@ -15,7 +15,7 @@ myst:
 (a1-grammar-other-nomen-genus-plural)=
 # Nouns: gender & plural
 
-Every German {term}`noun` has a {term}`gender` and its own {term}`plural`. Both are learned with the word.
+Every German noun has a gender and its own plural. Both are learned with the word.
 
 A German noun always starts with a capital letter, wherever it stands in the sentence. Its gender shows in the article: *der* for {term}`masculine`, *die* for {term}`feminine` and *das* for {term}`neuter`. The plural article is always *die*, but the noun itself changes in one of several ways. For example,
 

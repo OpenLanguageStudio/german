@@ -15,9 +15,9 @@ myst:
 (a1-grammar-tenses-perfekt)=
 # The Perfekt tense
 
-The {term}`Perfekt` is the usual past tense of spoken German. It is built from *haben* or *sein* and the {term}`past participle`.
+The Perfekt is the usual past tense of spoken German. It is built from *haben* or *sein* and the *ge-* form of the verb.
 
-A form of *haben* or *sein* stands second, and the past participle, the *ge-* form of the verb, goes to the very end. For example,
+A form of *haben* or *sein* stands second, and the {term}`past participle`, the *ge-* form of the verb, goes to the very end. For example,
 
 :::{ol-examples}
 :presenters: tobias

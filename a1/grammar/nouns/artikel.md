@@ -15,7 +15,7 @@ myst:
 (a1-grammar-articles-artikel)=
 # Definite & indefinite articles
 
-An article is the small word in front of a noun. German has a {term}`definite article` for "the" and an {term}`indefinite article` for "a".
+German articles are the small words in front of a noun: *der*, *die* or *das* for "the", and *ein* or *eine* for "a".
 
 Every German {term}`noun` has a {term}`gender`: {term}`masculine`, {term}`feminine` or {term}`neuter`. The article shows the gender. For example,
 
@@ -43,7 +43,7 @@ All three articles mean "the". *Der* shows that *Tisch* "table" is masculine, *d
 :::{subtitle} the
 :::
 
-The definite article means "the". It points to a specific thing, one that was mentioned before or that everyone can see. Its form depends on two things: the gender of the noun and the noun's [grammatical case](#a1-grammar-cases-kasus-ueberblick). In the plural the three genders share one form.
+The {term}`definite article` means "the". It points to a specific thing, one that was mentioned before or that everyone can see. Its form depends on two things: the gender of the noun and the noun's [grammatical case](#a1-grammar-cases-kasus-ueberblick). In the plural the three genders share one form.
 
 | | Masculine | Feminine | Neuter | Plural |
 |---|---|---|---|---|
