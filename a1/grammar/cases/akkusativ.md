@@ -93,7 +93,7 @@ Ich komme ohne mein{akk}`en` Mann.
 : I'm coming without my husband.
 :::
 
-just as it does after a verb. The [accusative prepositions](#a1-vocabulary-accusative-prepositions-1) are also drilled in a vocabulary pack, and [Prepositions and their cases](#a1-grammar-prepositions-praepositionen-mit-kasus) has more on each one.
+just as it does after a verb. The [accusative prepositions](#a1-vocabulary-accusative-prepositions-1) are also drilled in a vocabulary pack, and [Accusative prepositions](#a1-grammar-prepositions-akkusativ-praepositionen) has more on each one.
 
 :::{audio-examples}
 :track: a1/grammar/akkusativ

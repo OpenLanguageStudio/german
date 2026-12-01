@@ -193,7 +193,7 @@ Hier ist es, auf der Karte.
 
 - *\*Die Milch ist in Kühlschrank.* → Die Milch ist **im** Kühlschrank. (the place phrase keeps its article, here shortened to *im*; learn more in [Two-way prepositions](#a1-grammar-prepositions-wechselpraepositionen))
 - *\*Der Schlüssel ist auf den Tisch.* → Der Schlüssel ist auf **dem** Tisch. (a place takes *dem*, not *den*; learn more in [Two-way prepositions](#a1-grammar-prepositions-wechselpraepositionen))
-- *\*Lana ist nach Hause.* → Lana ist **zu** Hause. (*nach Hause* is where someone goes; learn more in [Prepositions & their cases](#a1-grammar-prepositions-praepositionen-mit-kasus))
+- *\*Lana ist nach Hause.* → Lana ist **zu** Hause. (*nach Hause* is where someone goes; learn more in [Dative prepositions](#a1-grammar-prepositions-dativ-praepositionen))
 :::
 
 ## Related articles

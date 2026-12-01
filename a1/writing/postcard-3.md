@@ -91,6 +91,6 @@ Anna
 ## Related articles
 
 :::{related-articles}
-a1-grammar-prepositions-praepositionen-mit-kasus
+a1-grammar-prepositions-dativ-praepositionen
 a1-how-to-talk-about-the-past
 :::

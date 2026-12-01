@@ -164,7 +164,7 @@ Der Kurs geht von März bis Juni.
 :::{subtitle} before & after
 :::
 
-*Vor* means "before" and *nach* means "after". They put two events in order: *vor der Arbeit*, *nach dem Essen*. With a length of time, *vor* means "ago": *vor einer Woche* "a week ago". Both take the dative. *Nach* also means "to" before a city or a country, one of the [prepositions with a fixed case](#a1-grammar-prepositions-praepositionen-mit-kasus).
+*Vor* means "before" and *nach* means "after". They put two events in order: *vor der Arbeit*, *nach dem Essen*. With a length of time, *vor* means "ago": *vor einer Woche* "a week ago". Both take the dative. *Nach* also means "to" before a city or a country, one of the [dative prepositions](#a1-grammar-prepositions-dativ-praepositionen).
 
 :::{audio-examples}
 :track: a1/grammar/temporale-praepositionen-vor-nach
