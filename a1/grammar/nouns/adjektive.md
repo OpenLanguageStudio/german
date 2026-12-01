@@ -32,7 +32,7 @@ This page also covers *gern*, *lieber* and *am liebsten*. They say what someone 
 :::{subtitle} Adjektive nach *sein*
 :::
 
-After *sein*, an adjective has the same form for every noun. *Der Tisch ist neu*, *die Lampe ist neu*, *das Haus ist neu* and *die Häuser sind neu* all use *neu*. Three small words in front of it change its meaning. *Sehr* means "very", *zu* means "too" and *nicht* means "not". *Zu* is a complaint: *zu teuer* means "more expensive than it should be".
+After *sein*, an adjective has the same form for every noun. *Der Tisch ist neu*, *die Lampe ist neu*, *das Haus ist neu* and *die Häuser sind neu* all use *neu*. Three small words in front of it change its meaning. *Sehr* means "very", *zu* means "too" and *nicht* means "not". *Zu* is a complaint: *zu teuer* means "more expensive than it should be". The most common adjectives are drilled in the [adjectives](#a1-vocabulary-adjectives-1) pack.
 
 :::{note}
 In front of a noun an adjective takes an ending: *ein neues Haus*. Those endings come at A2, in [adjective endings](#a2-grammar-adjectives-adjektivendungen).

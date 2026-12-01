@@ -34,7 +34,10 @@ Here *er* does the visiting and *mich* is the person visited. A1 uses three case
 
 ## Personal pronouns in the nominative
 
-In the nominative, the pronoun is the {term}`subject`: *ich*, *du*, *er*, *sie*, *es*, *wir*, *ihr*, *sie*. *Er*, *sie* and *es* also stand for things, and they follow the noun's {term}`gender`. *Der Tisch* becomes *er*, *die Lampe* becomes *sie*, and *das Haus* becomes *es*. [Nouns: gender and plural](#a1-grammar-other-nomen-genus-plural) shows how to tell the gender.
+:::{subtitle} Personalpronomen im Nominativ
+:::
+
+In the nominative, the pronoun is the {term}`subject`: *ich*, *du*, *er*, *sie*, *es*, *wir*, *ihr*, *sie*. *Er*, *sie* and *es* also stand for things, and they follow the noun's {term}`gender`. *Der Tisch* becomes *er*, *die Lampe* becomes *sie*, and *das Haus* becomes *es*. [Nouns: gender & plural](#a1-grammar-other-nomen-genus-plural) shows how to tell the gender.
 
 :::{audio-examples}
 :track: a1/grammar/personalpronomen-nominativ
@@ -81,6 +84,9 @@ Das Haus ist groß. Es hat einen Garten.
 :::
 
 ## Personal pronouns in the accusative
+
+:::{subtitle} Personalpronomen im Akkusativ
+:::
 
 In the {term}`accusative <accusative case>`, *mich*, *dich*, *ihn*, *uns* and *euch* are new forms; *sie*, *es* and *Sie* stay the same.
 
@@ -129,6 +135,9 @@ Die Jacke ist schön. Ich nehme sie.
 :::
 
 ## Personal pronouns in the dative
+
+:::{subtitle} Personalpronomen im Dativ
+:::
 
 In the {term}`dative <dative case>`, every form is new except *uns* and *euch*: *mir*, *dir*, *ihm*, *ihr*, *ihnen*, *Ihnen*. At A1 they come mostly in fixed phrases. *Wie geht es dir?* is the way to [say how someone feels](#a1-how-to-say-how-you-feel), and *Kannst du mir helfen?* is the way to [ask for help](#a1-how-to-ask-for-help-and-clarification). *Das gefällt mir* helps to [talk about likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes).
 

@@ -9,7 +9,7 @@ html_theme.sidebar_secondary.remove:
 (a1-grammar-index)=
 # Grammar
 
-Each grammar article covers one topic: its rules, forms, examples and common mistakes. The topics run from the noun system through the verb system to sentence structure, and any page can be read first.
+Each grammar article covers one topic: its rules, forms, examples and common mistakes. The topics follow the order learners need them: verbs, sentence building, nouns and articles, cases and pronouns, and prepositions. Any page can be read first.
 
 ```{toctree}
 :maxdepth: 1
@@ -29,7 +29,7 @@ prepositions/index
 :link: verbs/index
 :link-type: doc
 
-Sein and haben, verb endings, modal verbs, separable verbs and the Perfekt.
+*Sein* and *haben*, verb endings, modal verbs, separable verbs and the Perfekt.
 :::
 
 :::{grid-item-card} Sentence building
@@ -43,7 +43,7 @@ Word order, questions, negation and conjunctions.
 :link: nouns/index
 :link-type: doc
 
-Gender and plurals, der, ein, kein, mein, dieser, welcher and adjectives.
+Gender and plurals, *der*, *ein*, *mein*, *dieser*, *welcher* and adjectives.
 :::
 
 :::{grid-item-card} Cases and pronouns

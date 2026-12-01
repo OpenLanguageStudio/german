@@ -27,7 +27,7 @@ Ich {verb}`möchte` einen Kaffee {verb}`trinken`.
 
 :::{admonition} Prerequisites
 :class: note
-- [Regular and irregular verbs](#a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben)
+- [Regular & irregular verbs](#a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben)
 :::
 
 ## The verb in second place

@@ -38,7 +38,7 @@ Here *mit* turns *das Fahrrad* into *dem Fahrrad*. A preposition on this page ne
 :::{subtitle} Präpositionen mit Dativ
 :::
 
-Seven prepositions always take the {term}`dative <dative case>`: *aus, bei, mit, nach, seit, von* and *zu*. After them, *der* and *das* become *dem*, *die* becomes *der*, and the {term}`plural` *die* becomes *den*. A plural noun also adds *-n*: *mit den Kindern*.
+Seven prepositions always take the {term}`dative <dative case>`: *aus, bei, mit, nach, seit, von* and *zu*. After them, *der* and *das* become *dem*, *die* becomes *der*, and the {term}`plural` *die* becomes *den*. A plural noun also adds *-n*: *mit den Kindern*. The [dative prepositions](#a1-vocabulary-dative-prepositions-1) are also drilled in a vocabulary pack.
 
 | | Masculine | Feminine | Neuter | Plural |
 |---|---|---|---|---|
@@ -303,7 +303,7 @@ Heute gehe ich zu Fuß.
 | Definite | den | die | das | die |
 | Indefinite | einen | eine | ein | – |
 
-*Für* means "for". It names a person, a purpose, a price or a length of time: *für meinen Sohn*, *für die Arbeit*, *für zwei Euro*, *für eine Woche*. *Für wen?* asks "for whom?", and thanks are given with *Danke für …*. *Ohne* means "without": *ohne Milch*, *ohne dich*.
+*Für* means "for". It names a person, a purpose, a price or a length of time: *für meinen Sohn*, *für die Arbeit*, *für zwei Euro*, *für eine Woche*. *Für wen?* asks "for whom?", and thanks are given with *Danke für …*. *Ohne* means "without": *ohne Milch*, *ohne dich*. The [accusative prepositions](#a1-vocabulary-accusative-prepositions-1) are also drilled in a vocabulary pack.
 
 :::{audio-examples}
 :track: a1/grammar/fuer-akkusativ

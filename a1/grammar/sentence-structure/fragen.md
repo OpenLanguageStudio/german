@@ -153,7 +153,7 @@ Wem gibst du das Buch?
 :::{subtitle} where
 :::
 
-English has one word "where", and German has three. *Wo* means "where" and asks about a place. *Wohin* means "where to" and asks about a destination, and *woher* means "where from" and asks about an origin. *Wo ist …?* is the way to [ask for directions](#a1-how-to-ask-for-and-give-directions), and *Woher kommst du?* is a first question when you [introduce yourself](#a1-how-to-introduce-yourself).
+English has one word "where", and German has three. *Wo* means "where" and asks about a place. *Wohin* means "where to" and asks about a destination, and *woher* means "where from" and asks about an origin. *Wo ist …?* is the way to [ask for directions](#a1-how-to-ask-for-and-give-directions), and *Woher kommst du?* is a first question when people [introduce themselves](#a1-how-to-introduce-yourself).
 
 :::{audio-examples}
 :track: a1/grammar/fragewoerter-umstaende
