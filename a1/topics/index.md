@@ -5,174 +5,70 @@ html_theme.sidebar_secondary.remove:
 (a1-topics-index)=
 # Topics
 
-Word packs on one field of everyday life, the nouns and verbs that come up together. Each pack stands alone.
+Word packs on one field of everyday life, the nouns and verbs that come up together, grouped by area of life. Each pack stands alone.
 
 ```{toctree}
 :maxdepth: 1
 :hidden:
 
-animals-1
-body-and-health-1
-clothes-1
-colours-1
-countries-and-languages/index
-days-and-months-1
-family-1
-food-and-drink-1
-free-time-1
-home-1
-in-town-1
-kitchen-1
-personal-details-1
-post-bank-and-phone-1
-school-and-courses-1
-signs-and-announcements-1
-travel-and-transport-1
-weather-and-seasons-1
-weights-and-measures-1
-work-1
+basics/index
+home-and-food/index
+nature-and-outdoors/index
+people/index
+shopping-and-money/index
+town-and-travel/index
+work-and-learning/index
 ```
 
 ::::{grid} 1 1 2 2
 :gutter: 3
 
-:::{grid-item-card} Animals
-:link: animals-1
+:::{grid-item-card} Basics
+:link: basics/index
 :link-type: doc
 
-Pets, farm animals and the animals of the zoo.
+Colours, days, months and the other words that every topic builds on.
 :::
 
-:::{grid-item-card} Body and health
-:link: body-and-health-1
+:::{grid-item-card} Home and food
+:link: home-and-food/index
 :link-type: doc
 
-Parts of the body, feeling ill and going to the doctor.
+The home, the kitchen and what people eat and drink.
 :::
 
-:::{grid-item-card} Clothes
-:link: clothes-1
+:::{grid-item-card} Nature and outdoors
+:link: nature-and-outdoors/index
 :link-type: doc
 
-What people wear, and putting it on and taking it off.
+Animals, the weather and time spent outside.
 :::
 
-:::{grid-item-card} Colours
-:link: colours-1
+:::{grid-item-card} People
+:link: people/index
 :link-type: doc
 
-The colours, each heard with something that really has it.
+Who people are, where they come from, their families and their health.
 :::
 
-:::{grid-item-card} Countries and languages
-:link: countries-and-languages/index
+:::{grid-item-card} Shopping and money
+:link: shopping-and-money/index
 :link-type: doc
 
-Every country of the world, its languages and its people, region by region.
+Clothes, amounts and prices, the post office and the bank.
 :::
 
-:::{grid-item-card} Days and months
-:link: days-and-months-1
+:::{grid-item-card} Town and travel
+:link: town-and-travel/index
 :link-type: doc
 
-The days of the week, the months and the units of time.
+Getting around town and further, and the signs on the way.
 :::
 
-:::{grid-item-card} Family
-:link: family-1
+:::{grid-item-card} Work and learning
+:link: work-and-learning/index
 :link-type: doc
 
-Parents, children, grandparents and the rest of the family.
-:::
-
-:::{grid-item-card} Food and drink
-:link: food-and-drink-1
-:link-type: doc
-
-Everyday food, drinks and meals.
-:::
-
-:::{grid-item-card} Free time
-:link: free-time-1
-:link-type: doc
-
-Sports, games, the park and the beach.
-:::
-
-:::{grid-item-card} Home
-:link: home-1
-:link-type: doc
-
-Rooms, furniture and renting a flat.
-:::
-
-:::{grid-item-card} In town
-:link: in-town-1
-:link-type: doc
-
-Places in town and the way between them.
-:::
-
-:::{grid-item-card} Kitchen
-:link: kitchen-1
-:link-type: doc
-
-Cooking, kitchen things and what they do.
-:::
-
-:::{grid-item-card} Personal details
-:link: personal-details-1
-:link-type: doc
-
-Name, address, birthday and the words on a form.
-:::
-
-:::{grid-item-card} Post, bank and phone
-:link: post-bank-and-phone-1
-:link-type: doc
-
-Letters, parcels, bank accounts and phone calls.
-:::
-
-:::{grid-item-card} School and courses
-:link: school-and-courses-1
-:link-type: doc
-
-The classroom, the course and the people in it.
-:::
-
-:::{grid-item-card} Signs and announcements
-:link: signs-and-announcements-1
-:link-type: doc
-
-Words on signs and in station announcements.
-:::
-
-:::{grid-item-card} Travel and transport
-:link: travel-and-transport-1
-:link-type: doc
-
-Trains, buses, planes and tickets.
-:::
-
-:::{grid-item-card} Weather and seasons
-:link: weather-and-seasons-1
-:link-type: doc
-
-The four seasons and the words for the weather.
-:::
-
-:::{grid-item-card} Weights and measures
-:link: weights-and-measures-1
-:link-type: doc
-
-Kilos, litres, packets and bottles when shopping.
-:::
-
-:::{grid-item-card} Work
-:link: work-1
-:link-type: doc
-
-Jobs, the workplace and the working day.
+The workplace, the classroom and courses.
 :::
 ::::
