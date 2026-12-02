@@ -124,7 +124,7 @@ Ja, um zehn passt.
 
 ## Agreeing or offering something else
 
-*Gute Idee!* and *Warum nicht?* agree. *Lieber* (rather) offers another plan. In a short reply it often stands first with no verb at all: *Lieber ins Kino.* In a full sentence it usually comes after the verb: *Ich gehe lieber ins Kino.* [Adjectives](#a1-grammar-adjectives-adjektive) covers the word.
+*Gute Idee!* and *Warum nicht?* agree. *Lieber* (rather) offers another plan. In a short reply it often stands first with no verb at all: *Lieber ins Kino.* In a full sentence it usually comes after the verb: *Ich gehe lieber ins Kino.* [Talk about likes and dislikes](#a1-how-to-likes-preferences) covers the word.
 
 *Ich habe keine Lust* is an honest no between friends. With anyone else, *Lieber nicht* is softer.
 
@@ -214,13 +214,13 @@ Wie wäre es mit Blumen für den Garten?
 :class: caution
 
 - *\*Lass uns gehen ins Kino.* → Lass uns ins Kino **gehen**. (the second verb goes to the end)
-- *\*Lieber ich gehe ins Kino.* → Ich gehe **lieber** ins Kino. (the verb stays second; learn more in [Adjectives](#a1-grammar-adjectives-adjektive))
+- *\*Lieber ich gehe ins Kino.* → Ich gehe **lieber** ins Kino. (the verb stays second; learn more in [Word order](#a1-grammar-sentence-structure-wortstellung))
 :::
 
 ## Related articles
 
 :::{related-articles}
 a1-writing-sms-informal-3
-a1-grammar-adjectives-adjektive
+a1-how-to-talk-about-likes-and-dislikes
 a1-how-to-talk-about-your-plans
 :::

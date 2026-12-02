@@ -47,7 +47,7 @@ Gender, plurals and the personal pronouns *ich*, *du*, *er*, *sie*.
 :link: adjektive
 :link-type: doc
 
-Adjectives after *sein*, and *gern*, *lieber* and *am liebsten*.
+Adjectives after *sein*, and the words *sehr*, *zu* and *nicht*.
 :::
 
 :::{grid-item-card} Verbs
