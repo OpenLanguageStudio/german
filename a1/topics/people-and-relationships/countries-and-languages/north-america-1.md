@@ -20,29 +20,29 @@ myst:
 
 | {stack}`Land \| country` | {stack}`Sprache \| language` | {stack}`Mann / Frau \| man / woman` |
 |---|---|---|
-| {stack}`Antigua und Barbuda \| Antigua and Barbuda` | {stack}`Englisch \| English` | der Antiguaner / die Antiguanerin |
-| {stack}`die Bahamas \| the Bahamas` | {stack}`Englisch \| English` | der Bahamaer / die Bahamaerin |
-| {stack}`Barbados \| Barbados` | {stack}`Englisch \| English` | der Barbadier / die Barbadierin |
-| {stack}`Belize \| Belize` | {stack}`Englisch, Spanisch \| English, Spanish` | der Belizer / die Belizerin |
-| {stack}`Costa Rica \| Costa Rica` | {stack}`Spanisch \| Spanish` | der Costa-Ricaner / die Costa-Ricanerin |
-| {stack}`Dominica \| Dominica` | {stack}`Englisch \| English` | der Dominicaner / die Dominicanerin |
-| {stack}`die Dominikanische Republik \| the Dominican Republic` | {stack}`Spanisch \| Spanish` | der Dominikaner / die Dominikanerin |
-| {stack}`El Salvador \| El Salvador` | {stack}`Spanisch \| Spanish` | der Salvadorianer / die Salvadorianerin |
-| {stack}`Grenada \| Grenada` | {stack}`Englisch \| English` | der Grenader / die Grenaderin |
-| {stack}`Guatemala \| Guatemala` | {stack}`Spanisch \| Spanish` | der Guatemalteke / die Guatemaltekin |
-| {stack}`Haiti \| Haiti` | {stack}`Kreolisch, Französisch \| Creole, French` | der Haitianer / die Haitianerin |
-| {stack}`Honduras \| Honduras` | {stack}`Spanisch \| Spanish` | der Honduraner / die Honduranerin |
-| {stack}`Jamaika \| Jamaica` | {stack}`Englisch \| English` | der Jamaikaner / die Jamaikanerin |
-| {stack}`Kanada \| Canada` | {stack}`Englisch, Französisch \| English, French` | der Kanadier / die Kanadierin |
-| {stack}`Kuba \| Cuba` | {stack}`Spanisch \| Spanish` | der Kubaner / die Kubanerin |
-| {stack}`Mexiko \| Mexico` | {stack}`Spanisch \| Spanish` | der Mexikaner / die Mexikanerin |
-| {stack}`Nicaragua \| Nicaragua` | {stack}`Spanisch \| Spanish` | der Nicaraguaner / die Nicaraguanerin |
-| {stack}`Panama \| Panama` | {stack}`Spanisch \| Spanish` | der Panamaer / die Panamaerin |
-| {stack}`St. Kitts und Nevis \| Saint Kitts and Nevis` | {stack}`Englisch \| English` | der Mann aus St. Kitts und Nevis / die Frau aus St. Kitts und Nevis |
-| {stack}`St. Lucia \| Saint Lucia` | {stack}`Englisch \| English` | der Lucianer / die Lucianerin |
-| {stack}`St. Vincent und die Grenadinen \| Saint Vincent and the Grenadines` | {stack}`Englisch \| English` | der Vincenter / die Vincenterin |
-| {stack}`Trinidad und Tobago \| Trinidad and Tobago` | {stack}`Englisch \| English` | der Mann aus Trinidad und Tobago / die Frau aus Trinidad und Tobago |
-| {stack}`die USA \| the USA` | {stack}`Englisch \| English` | der Amerikaner / die Amerikanerin |
+| {stack}`Antigua und Barbuda \| Antigua and Barbuda` | {stack}`Englisch \| English` | **der Antiguaner** / **die Antiguanerin** |
+| {stack}`die Bahamas \| the Bahamas` | {stack}`Englisch \| English` | **der Bahamaer** / **die Bahamaerin** |
+| {stack}`Barbados \| Barbados` | {stack}`Englisch \| English` | **der Barbadier** / **die Barbadierin** |
+| {stack}`Belize \| Belize` | {stack}`Englisch, Spanisch \| English, Spanish` | **der Belizer** / **die Belizerin** |
+| {stack}`Costa Rica \| Costa Rica` | {stack}`Spanisch \| Spanish` | **der Costa-Ricaner** / **die Costa-Ricanerin** |
+| {stack}`Dominica \| Dominica` | {stack}`Englisch \| English` | **der Dominicaner** / **die Dominicanerin** |
+| {stack}`die Dominikanische Republik \| the Dominican Republic` | {stack}`Spanisch \| Spanish` | **der Dominikaner** / **die Dominikanerin** |
+| {stack}`El Salvador \| El Salvador` | {stack}`Spanisch \| Spanish` | **der Salvadorianer** / **die Salvadorianerin** |
+| {stack}`Grenada \| Grenada` | {stack}`Englisch \| English` | **der Grenader** / **die Grenaderin** |
+| {stack}`Guatemala \| Guatemala` | {stack}`Spanisch \| Spanish` | **der Guatemalteke** / **die Guatemaltekin** |
+| {stack}`Haiti \| Haiti` | {stack}`Kreolisch, Französisch \| Creole, French` | **der Haitianer** / **die Haitianerin** |
+| {stack}`Honduras \| Honduras` | {stack}`Spanisch \| Spanish` | **der Honduraner** / **die Honduranerin** |
+| {stack}`Jamaika \| Jamaica` | {stack}`Englisch \| English` | **der Jamaikaner** / **die Jamaikanerin** |
+| {stack}`Kanada \| Canada` | {stack}`Englisch, Französisch \| English, French` | **der Kanadier** / **die Kanadierin** |
+| {stack}`Kuba \| Cuba` | {stack}`Spanisch \| Spanish` | **der Kubaner** / **die Kubanerin** |
+| {stack}`Mexiko \| Mexico` | {stack}`Spanisch \| Spanish` | **der Mexikaner** / **die Mexikanerin** |
+| {stack}`Nicaragua \| Nicaragua` | {stack}`Spanisch \| Spanish` | **der Nicaraguaner** / **die Nicaraguanerin** |
+| {stack}`Panama \| Panama` | {stack}`Spanisch \| Spanish` | **der Panamaer** / **die Panamaerin** |
+| {stack}`St. Kitts und Nevis \| Saint Kitts and Nevis` | {stack}`Englisch \| English` | **der Mann aus St. Kitts und Nevis** / **die Frau aus St. Kitts und Nevis** |
+| {stack}`St. Lucia \| Saint Lucia` | {stack}`Englisch \| English` | **der Lucianer** / **die Lucianerin** |
+| {stack}`St. Vincent und die Grenadinen \| Saint Vincent and the Grenadines` | {stack}`Englisch \| English` | **der Vincenter** / **die Vincenterin** |
+| {stack}`Trinidad und Tobago \| Trinidad and Tobago` | {stack}`Englisch \| English` | **der Mann aus Trinidad und Tobago** / **die Frau aus Trinidad und Tobago** |
+| {stack}`die USA \| the USA` | {stack}`Englisch \| English` | **der Amerikaner** / **die Amerikanerin** |
 
 ### Verbs
 

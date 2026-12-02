@@ -20,54 +20,54 @@ myst:
 
 | {stack}`Land \| country` | {stack}`Sprache \| language` | {stack}`Mann / Frau \| man / woman` |
 |---|---|---|
-| {stack}`Afghanistan \| Afghanistan` | {stack}`Paschtu, Dari \| Pashto, Dari` | der Afghane / die Afghanin |
-| {stack}`Armenien \| Armenia` | {stack}`Armenisch \| Armenian` | der Armenier / die Armenierin |
-| {stack}`Aserbaidschan \| Azerbaijan` | {stack}`Aserbaidschanisch \| Azerbaijani` | der Aserbaidschaner / die Aserbaidschanerin |
-| {stack}`Bahrain \| Bahrain` | {stack}`Arabisch \| Arabic` | der Bahrainer / die Bahrainerin |
-| {stack}`Bangladesch \| Bangladesh` | {stack}`Bengalisch \| Bengali` | der Bangladescher / die Bangladescherin |
-| {stack}`Bhutan \| Bhutan` | {stack}`Dzongkha \| Dzongkha` | der Bhutaner / die Bhutanerin |
-| {stack}`Brunei \| Brunei` | {stack}`Malaiisch \| Malay` | der Bruneier / die Bruneierin |
-| {stack}`China \| China` | {stack}`Chinesisch \| Chinese` | der Chinese / die Chinesin |
-| {stack}`Georgien \| Georgia` | {stack}`Georgisch \| Georgian` | der Georgier / die Georgierin |
-| {stack}`Indien \| India` | {stack}`Hindi, Englisch \| Hindi, English` | der Inder / die Inderin |
-| {stack}`Indonesien \| Indonesia` | {stack}`Indonesisch \| Indonesian` | der Indonesier / die Indonesierin |
-| {stack}`der Irak \| Iraq` | {stack}`Arabisch, Kurdisch \| Arabic, Kurdish` | der Iraker / die Irakerin |
-| {stack}`der Iran \| Iran` | {stack}`Persisch \| Persian` | der Iraner / die Iranerin |
-| {stack}`Israel \| Israel` | {stack}`Hebräisch, Arabisch \| Hebrew, Arabic` | der Israeli / die Israeli |
-| {stack}`Japan \| Japan` | {stack}`Japanisch \| Japanese` | der Japaner / die Japanerin |
-| {stack}`der Jemen \| Yemen` | {stack}`Arabisch \| Arabic` | der Jemenit / die Jemenitin |
-| {stack}`Jordanien \| Jordan` | {stack}`Arabisch \| Arabic` | der Jordanier / die Jordanierin |
-| {stack}`Kambodscha \| Cambodia` | {stack}`Khmer \| Khmer` | der Kambodschaner / die Kambodschanerin |
-| {stack}`Kasachstan \| Kazakhstan` | {stack}`Kasachisch, Russisch \| Kazakh, Russian` | der Kasache / die Kasachin |
-| {stack}`Katar \| Qatar` | {stack}`Arabisch \| Arabic` | der Katarer / die Katarerin |
-| {stack}`Kirgisistan \| Kyrgyzstan` | {stack}`Kirgisisch, Russisch \| Kyrgyz, Russian` | der Kirgise / die Kirgisin |
-| {stack}`Kuwait \| Kuwait` | {stack}`Arabisch \| Arabic` | der Kuwaiter / die Kuwaiterin |
-| {stack}`Laos \| Laos` | {stack}`Laotisch \| Lao` | der Laote / die Laotin |
-| {stack}`der Libanon \| Lebanon` | {stack}`Arabisch, Französisch \| Arabic, French` | der Libanese / die Libanesin |
-| {stack}`Malaysia \| Malaysia` | {stack}`Malaiisch \| Malay` | der Malaysier / die Malaysierin |
-| {stack}`die Malediven \| the Maldives` | {stack}`Dhivehi \| Dhivehi` | der Malediver / die Malediverin |
-| {stack}`die Mongolei \| Mongolia` | {stack}`Mongolisch \| Mongolian` | der Mongole / die Mongolin |
-| {stack}`Myanmar \| Myanmar` | {stack}`Birmanisch \| Burmese` | der Myanmare / die Myanmarin |
-| {stack}`Nepal \| Nepal` | {stack}`Nepali \| Nepali` | der Nepalese / die Nepalesin |
-| {stack}`Nordkorea \| North Korea` | {stack}`Koreanisch \| Korean` | der Nordkoreaner / die Nordkoreanerin |
-| {stack}`Oman \| Oman` | {stack}`Arabisch \| Arabic` | der Omaner / die Omanerin |
-| {stack}`Pakistan \| Pakistan` | {stack}`Urdu, Pandschabi \| Urdu, Punjabi` | der Pakistaner / die Pakistanerin |
-| {stack}`Palästina \| Palestine` | {stack}`Arabisch \| Arabic` | der Palästinenser / die Palästinenserin |
-| {stack}`die Philippinen \| the Philippines` | {stack}`Filipino, Englisch \| Filipino, English` | der Philippiner / die Philippinerin |
-| {stack}`Saudi-Arabien \| Saudi Arabia` | {stack}`Arabisch \| Arabic` | der Saudi-Araber / die Saudi-Araberin |
-| {stack}`Singapur \| Singapore` | {stack}`Englisch, Chinesisch \| English, Chinese` | der Singapurer / die Singapurerin |
-| {stack}`Sri Lanka \| Sri Lanka` | {stack}`Singhalesisch, Tamil \| Sinhala, Tamil` | der Sri-Lanker / die Sri-Lankerin |
-| {stack}`Südkorea \| South Korea` | {stack}`Koreanisch \| Korean` | der Südkoreaner / die Südkoreanerin |
-| {stack}`Syrien \| Syria` | {stack}`Arabisch \| Arabic` | der Syrer / die Syrerin |
-| {stack}`Tadschikistan \| Tajikistan` | {stack}`Tadschikisch \| Tajik` | der Tadschike / die Tadschikin |
-| {stack}`Taiwan \| Taiwan` | {stack}`Chinesisch \| Chinese` | der Taiwaner / die Taiwanerin |
-| {stack}`Thailand \| Thailand` | {stack}`Thailändisch \| Thai` | der Thailänder / die Thailänderin |
-| {stack}`Timor-Leste \| Timor-Leste` | {stack}`Tetum \| Tetum` | der Timorese / die Timoresin |
-| {stack}`Turkmenistan \| Turkmenistan` | {stack}`Turkmenisch \| Turkmen` | der Turkmene / die Turkmenin |
-| {stack}`Usbekistan \| Uzbekistan` | {stack}`Usbekisch \| Uzbek` | der Usbeke / die Usbekin |
-| {stack}`die Vereinigten Arabischen Emirate \| the United Arab Emirates` | {stack}`Arabisch, Englisch \| Arabic, English` | der Emirater / die Emiraterin |
-| {stack}`Vietnam \| Vietnam` | {stack}`Vietnamesisch \| Vietnamese` | der Vietnamese / die Vietnamesin |
-| {stack}`Zypern \| Cyprus` | {stack}`Griechisch, Türkisch \| Greek, Turkish` | der Zyprer / die Zyprerin |
+| {stack}`Afghanistan \| Afghanistan` | {stack}`Paschtu, Dari \| Pashto, Dari` | **der Afghane** / **die Afghanin** |
+| {stack}`Armenien \| Armenia` | {stack}`Armenisch \| Armenian` | **der Armenier** / **die Armenierin** |
+| {stack}`Aserbaidschan \| Azerbaijan` | {stack}`Aserbaidschanisch \| Azerbaijani` | **der Aserbaidschaner** / **die Aserbaidschanerin** |
+| {stack}`Bahrain \| Bahrain` | {stack}`Arabisch \| Arabic` | **der Bahrainer** / **die Bahrainerin** |
+| {stack}`Bangladesch \| Bangladesh` | {stack}`Bengalisch \| Bengali` | **der Bangladescher** / **die Bangladescherin** |
+| {stack}`Bhutan \| Bhutan` | {stack}`Dzongkha \| Dzongkha` | **der Bhutaner** / **die Bhutanerin** |
+| {stack}`Brunei \| Brunei` | {stack}`Malaiisch \| Malay` | **der Bruneier** / **die Bruneierin** |
+| {stack}`China \| China` | {stack}`Chinesisch \| Chinese` | **der Chinese** / **die Chinesin** |
+| {stack}`Georgien \| Georgia` | {stack}`Georgisch \| Georgian` | **der Georgier** / **die Georgierin** |
+| {stack}`Indien \| India` | {stack}`Hindi, Englisch \| Hindi, English` | **der Inder** / **die Inderin** |
+| {stack}`Indonesien \| Indonesia` | {stack}`Indonesisch \| Indonesian` | **der Indonesier** / **die Indonesierin** |
+| {stack}`der Irak \| Iraq` | {stack}`Arabisch, Kurdisch \| Arabic, Kurdish` | **der Iraker** / **die Irakerin** |
+| {stack}`der Iran \| Iran` | {stack}`Persisch \| Persian` | **der Iraner** / **die Iranerin** |
+| {stack}`Israel \| Israel` | {stack}`Hebräisch, Arabisch \| Hebrew, Arabic` | **der Israeli** / **die Israeli** |
+| {stack}`Japan \| Japan` | {stack}`Japanisch \| Japanese` | **der Japaner** / **die Japanerin** |
+| {stack}`der Jemen \| Yemen` | {stack}`Arabisch \| Arabic` | **der Jemenit** / **die Jemenitin** |
+| {stack}`Jordanien \| Jordan` | {stack}`Arabisch \| Arabic` | **der Jordanier** / **die Jordanierin** |
+| {stack}`Kambodscha \| Cambodia` | {stack}`Khmer \| Khmer` | **der Kambodschaner** / **die Kambodschanerin** |
+| {stack}`Kasachstan \| Kazakhstan` | {stack}`Kasachisch, Russisch \| Kazakh, Russian` | **der Kasache** / **die Kasachin** |
+| {stack}`Katar \| Qatar` | {stack}`Arabisch \| Arabic` | **der Katarer** / **die Katarerin** |
+| {stack}`Kirgisistan \| Kyrgyzstan` | {stack}`Kirgisisch, Russisch \| Kyrgyz, Russian` | **der Kirgise** / **die Kirgisin** |
+| {stack}`Kuwait \| Kuwait` | {stack}`Arabisch \| Arabic` | **der Kuwaiter** / **die Kuwaiterin** |
+| {stack}`Laos \| Laos` | {stack}`Laotisch \| Lao` | **der Laote** / **die Laotin** |
+| {stack}`der Libanon \| Lebanon` | {stack}`Arabisch, Französisch \| Arabic, French` | **der Libanese** / **die Libanesin** |
+| {stack}`Malaysia \| Malaysia` | {stack}`Malaiisch \| Malay` | **der Malaysier** / **die Malaysierin** |
+| {stack}`die Malediven \| the Maldives` | {stack}`Dhivehi \| Dhivehi` | **der Malediver** / **die Malediverin** |
+| {stack}`die Mongolei \| Mongolia` | {stack}`Mongolisch \| Mongolian` | **der Mongole** / **die Mongolin** |
+| {stack}`Myanmar \| Myanmar` | {stack}`Birmanisch \| Burmese` | **der Myanmare** / **die Myanmarin** |
+| {stack}`Nepal \| Nepal` | {stack}`Nepali \| Nepali` | **der Nepalese** / **die Nepalesin** |
+| {stack}`Nordkorea \| North Korea` | {stack}`Koreanisch \| Korean` | **der Nordkoreaner** / **die Nordkoreanerin** |
+| {stack}`Oman \| Oman` | {stack}`Arabisch \| Arabic` | **der Omaner** / **die Omanerin** |
+| {stack}`Pakistan \| Pakistan` | {stack}`Urdu, Pandschabi \| Urdu, Punjabi` | **der Pakistaner** / **die Pakistanerin** |
+| {stack}`Palästina \| Palestine` | {stack}`Arabisch \| Arabic` | **der Palästinenser** / **die Palästinenserin** |
+| {stack}`die Philippinen \| the Philippines` | {stack}`Filipino, Englisch \| Filipino, English` | **der Philippiner** / **die Philippinerin** |
+| {stack}`Saudi-Arabien \| Saudi Arabia` | {stack}`Arabisch \| Arabic` | **der Saudi-Araber** / **die Saudi-Araberin** |
+| {stack}`Singapur \| Singapore` | {stack}`Englisch, Chinesisch \| English, Chinese` | **der Singapurer** / **die Singapurerin** |
+| {stack}`Sri Lanka \| Sri Lanka` | {stack}`Singhalesisch, Tamil \| Sinhala, Tamil` | **der Sri-Lanker** / **die Sri-Lankerin** |
+| {stack}`Südkorea \| South Korea` | {stack}`Koreanisch \| Korean` | **der Südkoreaner** / **die Südkoreanerin** |
+| {stack}`Syrien \| Syria` | {stack}`Arabisch \| Arabic` | **der Syrer** / **die Syrerin** |
+| {stack}`Tadschikistan \| Tajikistan` | {stack}`Tadschikisch \| Tajik` | **der Tadschike** / **die Tadschikin** |
+| {stack}`Taiwan \| Taiwan` | {stack}`Chinesisch \| Chinese` | **der Taiwaner** / **die Taiwanerin** |
+| {stack}`Thailand \| Thailand` | {stack}`Thailändisch \| Thai` | **der Thailänder** / **die Thailänderin** |
+| {stack}`Timor-Leste \| Timor-Leste` | {stack}`Tetum \| Tetum` | **der Timorese** / **die Timoresin** |
+| {stack}`Turkmenistan \| Turkmenistan` | {stack}`Turkmenisch \| Turkmen` | **der Turkmene** / **die Turkmenin** |
+| {stack}`Usbekistan \| Uzbekistan` | {stack}`Usbekisch \| Uzbek` | **der Usbeke** / **die Usbekin** |
+| {stack}`die Vereinigten Arabischen Emirate \| the United Arab Emirates` | {stack}`Arabisch, Englisch \| Arabic, English` | **der Emirater** / **die Emiraterin** |
+| {stack}`Vietnam \| Vietnam` | {stack}`Vietnamesisch \| Vietnamese` | **der Vietnamese** / **die Vietnamesin** |
+| {stack}`Zypern \| Cyprus` | {stack}`Griechisch, Türkisch \| Greek, Turkish` | **der Zyprer** / **die Zyprerin** |
 
 ### Verbs
 
