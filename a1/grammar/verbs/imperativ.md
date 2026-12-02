@@ -15,9 +15,9 @@ myst:
 (a1-grammar-verbs-imperativ)=
 # The imperative
 
-The German {term}`imperative` asks or tells someone to do something. It has three forms, one for each German word for "you": *du*, *ihr* and *Sie*.
+The German imperative asks or tells someone to do something. It has three forms, one for each German word for "you": *du*, *ihr* and *Sie*.
 
-The verb stands first, and *du* and *ihr* are left out. With *bitte* "please", the imperative is a polite request, not an order. For example,
+The verb stands first. With *du* and *ihr*, the word for "you" is left out. For example,
 
 :::{ol-examples}
 :presenters: maria
@@ -25,14 +25,36 @@ The verb stands first, and *du* and *ihr* are left out. With *bitte* "please", t
 : Come here, please!
 :::
 
-Instructions, signs and everyday requests all use the imperative.
+*Sie* stays, right after the verb,
+
+:::{ol-examples}
+:presenters: roman
+{verb}`Kommen` {pronoun}`Sie` bitte mit!
+: Please come along!
+:::
+
+With *bitte* "please", the imperative is a polite request, not an order. Instructions, signs and everyday requests all use the imperative.
 
 ## The *du* form
 
 :::{subtitle} Die du-Form
 :::
 
-The *du* form is the present tense form for *du* without *-st* and without *du*: *du kommst* becomes *Komm!* A verb that changes *e* to *i* or *ie* keeps the change: *Nimm!*, *Iss!*, *Lies!* A verb that changes *a* to *ä* loses it: *du fährst*, but *Fahr!* *Sein* has its own form, *Sei!* A [separable verb](#a1-grammar-verbs-trennbare-verben) sends its prefix to the end: *Mach die Tür zu!* A short request with *bitte* is the way to [ask for something](#a1-how-to-make-and-answer-requests) at home or among friends.
+The *du* form is the present tense form for *du* without *-st* and without *du*: *du kommst* becomes *Komm!* A verb that changes *e* to *i* or *ie* in the [present tense](#a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben) keeps the change. A verb that changes *a* to *ä* loses it,
+
+:::{ol-examples}
+:presenters: maria
+N{verb}`i`mm den Bus!
+: Take the bus!
+
+L{verb}`ie`s den Text!
+: Read the text!
+
+F{verb}`a`hr langsam!
+: Drive slowly!
+:::
+
+*Sein* has its own form, *Sei!* A [separable verb](#a1-grammar-verbs-trennbare-verben) sends its prefix to the end: *Mach die Tür zu!* A short request with *bitte* is the way to [ask for something](#a1-how-to-make-and-answer-requests) at home or among friends.
 
 :::{audio-examples}
 :track: a1/grammar/imperativ
@@ -201,8 +223,8 @@ Gehen Sie nach links!
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Nehm den Bus!* → **Nimm** den Bus! (the change from *e* to *i* stays)
-- *\*Fähr langsam!* → **Fahr** langsam! (the change from *a* to *ä* goes)
+- Vowel change from *e* to *i* dropped. The *du* form keeps the *i* of *du hilfst*: ***Hilf** mir bitte!*
+- Vowel change from *a* to *ä* kept. The *du* form has the *a* of *schlafen*, not the *ä* of *du schläfst*: ***Schlaf** gut!*
 :::
 
 ## Related articles

@@ -15,7 +15,7 @@ myst:
 (a1-grammar-pronouns-personalpronomen)=
 # Personal pronouns
 
-A {term}`personal pronoun` stands for a person or a thing: *ich*, *du*, *er*, *sie*, *es*.
+A personal pronoun stands for a person or a thing: *ich*, *du*, *er*, *sie*, *es*.
 
 German {term}`pronouns <pronoun>` change depending on their role in the sentence and their case. For example,
 
@@ -23,13 +23,16 @@ German {term}`pronouns <pronoun>` change depending on their role in the sentence
 :presenters: maria
 {pronoun}`Er` besucht {pronoun}`mich`.
 : He visits me.
+
+{pronoun}`Ich` besuche {pronoun}`ihn`.
+: I visit him.
 :::
 
-Here *er* does the visiting and *mich* is the person visited. A1 uses three cases: the {term}`nominative <nominative case>`, the {term}`accusative <accusative case>` and the {term}`dative <dative case>`.
+The two people swap roles, and their pronouns change with them. The one who visits is *er* or *ich*, and the one visited is *ihn* or *mich*. A1 uses three cases: the {term}`nominative <nominative case>`, the {term}`accusative <accusative case>` and the {term}`dative <dative case>`.
 
 :::{admonition} Prerequisites
 :class: note
-- [The three cases](#a1-grammar-cases-kasus-ueberblick)
+- [Cases](#a1-grammar-cases-index)
 :::
 
 ## Personal pronouns in the nominative
@@ -88,7 +91,7 @@ Das Haus ist groß. Es hat einen Garten.
 :::{subtitle} Personalpronomen im Akkusativ
 :::
 
-In the {term}`accusative <accusative case>`, *mich*, *dich*, *ihn*, *uns* and *euch* are new forms; *sie*, *es* and *Sie* stay the same.
+In the {term}`accusative <accusative case>`, *ich*, *du*, *wir* and *ihr* take new forms: *mich*, *dich*, *uns* and *euch*. *Er* becomes *ihn*, with the same *-n* as the masculine article *den* in the [accusative](#a1-grammar-cases-akkusativ). *Sie*, *es* and *Sie* stay the same, as the feminine and neuter articles do.
 
 :::{audio-examples}
 :track: a1/grammar/personalpronomen-akkusativ
@@ -139,7 +142,7 @@ Die Jacke ist schön. Ich nehme sie.
 :::{subtitle} Personalpronomen im Dativ
 :::
 
-In the {term}`dative <dative case>`, every form is new except *uns* and *euch*: *mir*, *dir*, *ihm*, *ihr*, *ihnen*, *Ihnen*. At A1 they come mostly in fixed phrases. *Wie geht es dir?* is the way to [say how someone feels](#a1-how-to-say-how-you-feel), and *Kannst du mir helfen?* is the way to [ask for help](#a1-how-to-ask-for-help-and-clarification). *Das gefällt mir* helps to [talk about likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes).
+In the {term}`dative <dative case>`, *ich* and *du* become *mir* and *dir*. The third person takes the endings of the [dative article](#a1-grammar-cases-dativ). *Ihm* "him, it" ends like *dem* and *ihr* "her" like *der*. *Ihnen* "them" and the polite *Ihnen* end like the plural *den*. *Uns* and *euch* are the same as in the accusative. At A1 they come mostly in fixed phrases. *Wie geht es dir?* is the way to [say how someone feels](#a1-how-to-say-how-you-feel), and *Kannst du mir helfen?* is the way to [ask for help](#a1-how-to-ask-for-help-and-clarification). *Das gefällt mir* helps to [talk about likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes).
 
 :::{audio-examples}
 :track: a1/grammar/personalpronomen-dativ
@@ -264,8 +267,8 @@ Wie spricht man das aus?
 
 - Personal pronouns change with the case: *ich*, *mich*, *mir*.
 - *er*, *sie* and *es* follow the gender of the noun they replace.
-- *sie* is "she" or "they"; *Sie* with a capital letter is the polite "you".
-- *Sie* and *sie* "they" take the same verb form; *man* takes the *er* form.
+- *sie* is "she" or "they". *Sie* with a capital letter is the polite "you".
+- *Sie* and *sie* "they" take the same verb form. *man* takes the *er* form.
 :::
 
 ## Related articles

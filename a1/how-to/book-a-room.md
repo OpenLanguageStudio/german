@@ -47,7 +47,7 @@ The hotel needs a few facts before anything else: the nights, the number of peop
 
 ## Booking on the phone
 
-Questions about what a hotel has often start with [*Gibt es …?*](#a1-grammar-cases-akkusativ), as in *Gibt es WLAN?* (Is there Wi-Fi?). The dates come as days of the week or as a number of nights.
+Questions about what a hotel has often start with [*Gibt es …?*](#a1-grammar-other-es-gibt), as in *Gibt es WLAN?* (Is there Wi-Fi?). The dates come as days of the week or as a number of nights.
 
 :::{ol-examples}
 :presenters: roman
@@ -205,7 +205,7 @@ Gern. Schönen Abend noch!
 ## Related articles
 
 :::{related-articles}
-a1-grammar-cases-akkusativ
+a1-grammar-other-es-gibt
 a1-how-to-tell-the-time-and-day
 a1-how-to-make-an-appointment
 :::

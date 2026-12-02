@@ -15,9 +15,9 @@ myst:
 (a1-grammar-verbs-trennbare-verben)=
 # Separable verbs
 
-German separable verbs are verbs with a short {term}`prefix` in front, such as *aufstehen* "get up" or *anrufen* "call". In a sentence, the prefix often moves to the end.
+Some German verbs begin with a short part such as *auf-* or *an-*: *aufstehen* "get up", *anrufen* "call". In a sentence, that part often moves to the end.
 
-The verb part is {term}`conjugated <conjugation>` as usual and stands second, and the prefix goes to the very end. For example,
+The verb part is {term}`conjugated <conjugation>` as usual and stands second, and the {term}`prefix` goes to the very end. For example,
 
 :::{ol-examples}
 :presenters: tobias
@@ -28,9 +28,6 @@ Ich {verb}`stehe` um sechs Uhr {verb}`auf`.
 The two parts frame the rest of the sentence, a pattern called the {term}`Satzklammer <sentence bracket>`. The stress is on the prefix, *AUFstehen*, *ANrufen*, so a stressed prefix shows that a verb separates.
 
 ## The prefix at the end
-
-:::{subtitle} Das Präfix am Ende
-:::
 
 In a statement and in a question, the verb part and the prefix split. Everything else in the sentence stands between them. The most common separable verbs are drilled in the [separable verbs](#a1-vocabulary-separable-verbs-1) pack. Separable verbs are common when people [describe a daily routine](#a1-how-to-describe-a-daily-routine) or [make a phone call](#a1-how-to-make-a-phone-call).
 
@@ -86,10 +83,13 @@ Ich rufe dich morgen an.
 
 ## After a modal verb
 
-:::{subtitle} Nach einem Modalverb
-:::
+After a [modal verb](#a1-grammar-verbs-modalverben), the separable verb stays in one piece. The modal verb stands second, and the separable verb goes to the end as an {term}`infinitive`,
 
-After a [modal verb](#a1-grammar-verbs-modalverben), the separable verb stays in one piece. It goes to the end as an {term}`infinitive`: *Ich muss noch einkaufen*.
+:::{ol-examples}
+:presenters: max
+Ich {verb}`muss` morgen früh {verb}`aufstehen`.
+: I have to get up early tomorrow.
+:::
 
 :::{audio-examples}
 :track: a1/grammar/trennbare-verben-modal
@@ -148,8 +148,8 @@ Der Zug soll um zehn Uhr ankommen.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich aufstehe um sechs.* → Ich **stehe** um sechs **auf**. (the prefix goes to the end)
-- *\*Ich muss stehe auf.* → Ich muss **aufstehen**. (after a modal verb, the verb stays whole)
+- Prefix left on the verb. In a statement or a question, the verb part stands second and the prefix goes to the end: *Er **kauft** am Montag **ein**.*
+- Verb split after a modal verb. After a modal verb, the separable verb stays whole at the end: *Du kannst mich morgen **anrufen**.*
 :::
 
 ## Related articles

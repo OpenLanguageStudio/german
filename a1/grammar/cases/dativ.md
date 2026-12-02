@@ -15,7 +15,7 @@ myst:
 (a1-grammar-cases-dativ)=
 # The dative case
 
-The dative marks the person who receives something. At A1 it appears mostly after a few {term}`prepositions <preposition>` such as *mit* and *aus*.
+The dative marks the person who receives something. At A1 it appears mostly after a few small words such as *mit* and *aus*.
 
 In the dative, every article changes. For example,
 
@@ -23,36 +23,57 @@ In the dative, every article changes. For example,
 :presenters: lukas
 Ich fahre mit {dativ}`dem` Bus zur Uni.
 : I take the bus to university.
-:::
 
-Here *der Bus* becomes *dem Bus* after *mit*. A few verbs also take the dative, such as *helfen* "help" and *gehören* "belong to": *Das Fahrrad gehört dem Lehrer*. They are learned as vocabulary, starting with the [top dative verbs](#a1-vocabulary-dative-verbs-1). With a pronoun, as in *Wie geht es dir?*, the dative forms are on [Personal pronouns](#a1-grammar-pronouns-personalpronomen).
+Sie spricht mit {dativ}`der` Lehrerin.
+: She is talking to the teacher.
 
-:::{admonition} Prerequisites
-:class: note
-- [The three cases](#a1-grammar-cases-kasus-ueberblick)
-:::
-
-## The article in the dative
-
-:::{subtitle} Der Artikel im Dativ
-:::
-
-In the dative, *der* and *das* become *dem*, *die* becomes *der*, and the {term}`plural` *die* becomes *den*. *Ein* becomes *einem* or *einer*, and *kein* and the {term}`possessive articles <possessive article>` take the same endings: *keinem*, *meiner*. A plural noun also adds *-n*,
-
-:::{ol-examples}
-:presenters: lukas
-Sie spielt mit {dativ}`den Kindern`.
+Sie spielt mit {dativ}`den` Kinder{dativ}`n`.
 : She is playing with the children.
 :::
 
-unless it already ends in *-n* or *-s*.
+*Mit* always takes the dative. So the article changes for every {term}`gender` and for the {term}`plural`, and a plural noun adds *-n*. A few verbs also take the dative, such as *helfen* "help" and *gehören* "belong to": *Das Fahrrad gehört dem Lehrer*. They are learned as vocabulary, starting with the [top dative verbs](#a1-vocabulary-dative-verbs-1). With a pronoun, as in *Wie geht es dir?*, the dative forms are on [Personal pronouns](#a1-grammar-pronouns-personalpronomen).
+
+:::{admonition} Prerequisites
+:class: note
+- [Cases](#a1-grammar-cases-index)
+:::
+
+## How the article changes in the dative
+
+The dative ending depends on the gender of the noun and on whether it is plural. It is *-m* for the {term}`masculine` and the {term}`neuter`, *-r* for the {term}`feminine` and *-n* for the plural. Next to the {term}`nominative <nominative case>`, every column changes:
+
+| Definite article | Masculine | Feminine | Neuter | Plural |
+|---|---|---|---|---|
+| Nominative | der | die | das | die |
+| Dative | **dem** | **der** | **dem** | **den** |
+
+| Indefinite article | Masculine | Feminine | Neuter | Plural |
+|---|---|---|---|---|
+| Nominative | ein | eine | ein | – |
+| Dative | **einem** | **einer** | **einem** | – |
+
+*Ein*, *kein* and the [possessive articles](#a1-grammar-articles-possessivartikel) take the same endings as the definite article,
+
+:::{ol-examples}
+:presenters: lukas
+Sie lernen seit ein{dativ}`em` Jahr Deutsch.
+: They have been learning German for a year.
+
+Das Geschenk ist von mein{dativ}`er` Mutter.
+: The present is from my mother.
+
+Ich spiele mit mein{dativ}`en` Freunde{dativ}`n` Fußball.
+: I play football with my friends.
+:::
+
+and a plural noun adds *-n* too, unless it already ends in *-n* or *-s*.
 
 ## Prepositions with the dative
 
 :::{subtitle} Präpositionen mit Dativ
 :::
 
-Seven prepositions always take the dative. They are *aus* "from, out of", *bei* "at, with", *mit* "with, by", *nach* "after, to", *seit* "since, for", *von* "from, of" and *zu* "to". The [dative prepositions](#a1-vocabulary-dative-prepositions-1) are also drilled in a vocabulary pack. *Zu dem* is usually shortened to *zum*, and *zu der* to *zur*. [Prepositions and their cases](#a1-grammar-prepositions-praepositionen-mit-kasus) has more on each preposition.
+Seven {term}`prepositions <preposition>` always take the dative. They are *aus* "from, out of", *bei* "at, with", *mit* "with, by", *nach* "after, to", *seit* "since, for", *von* "from, of" and *zu* "to". The [dative prepositions](#a1-vocabulary-dative-prepositions-1) are also drilled in a vocabulary pack. *Zu dem* is usually shortened to *zum*, and *zu der* to *zur*. [Dative prepositions](#a1-grammar-prepositions-dativ-praepositionen) has more on each preposition.
 
 :::{audio-examples}
 :track: a1/grammar/dativ
@@ -132,8 +153,8 @@ Sie spielt mit den Kindern.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich fahre mit den Bus.* → Ich fahre mit **dem** Bus. (*mit* takes the dative)
-- *\*mit die Kinder* → mit **den Kindern**. (dative plural: *den* and *-n* on the noun)
+- **Wrong case after a dative preposition.** *Aus, bei, mit, nach, seit, von* and *zu* always take the dative, never the {term}`accusative <accusative case>`. *Ich fahre mit **dem** Bus.*
+- **Dative plural without *-n*.** In the dative plural the article is *den* and the noun adds *-n*. *Ich spiele mit **den** Kinder**n**.*
 :::
 
 ## Related articles

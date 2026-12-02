@@ -15,7 +15,7 @@ myst:
 (a1-grammar-prepositions-wechselpraepositionen)=
 # Two-way prepositions
 
-Two-way prepositions such as *in*, *an* and *auf* take either the [dative](#a1-grammar-cases-dativ) or the [accusative](#a1-grammar-cases-akkusativ). The question decides: *wo?* "where?" takes the dative, and *wohin?* "where to?" takes the accusative.
+Two-way prepositions such as *in*, *an* and *auf* take one of two cases. The question decides which: *wo?* "where?" or *wohin?* "where to?".
 
 A {term}`two-way preposition` takes the {term}`dative <dative case>` when it says where something is. It takes the {term}`accusative <accusative case>` when it says where something goes. For example,
 
@@ -25,7 +25,15 @@ Ich bin {prep}`im` Büro.
 : I am at the office.
 :::
 
-Here *im* is short for *in dem*, the dative, because the sentence says where someone is. *Ich gehe ins Büro* says where someone goes, so it takes the accusative *ins*, short for *in das*. At A1 the most common two-way prepositions are *in* "in", *an* "at" and *auf* "on". *Unter* "under" follows the same rule. The [two-way prepositions](#a1-vocabulary-two-way-prepositions-1) are also drilled in a vocabulary pack.
+This sentence says where someone is, so it takes the dative. *Im* is short for *in dem*. A sentence that says where someone goes takes the accusative,
+
+:::{ol-examples}
+:presenters: lukas
+Gehen Sie heute {prep}`ins` Büro?
+: Are you going to the office today?
+:::
+
+and *ins* is short for *in das*. At A1 the most common two-way prepositions are *in* "in", *an* "at" and *auf* "on". *Unter* "under" follows the same rule. The [two-way prepositions](#a1-vocabulary-two-way-prepositions-1) are also drilled in a vocabulary pack.
 
 :::{admonition} Prerequisites
 :class: note
@@ -35,9 +43,6 @@ Here *im* is short for *in dem*, the dative, because the sentence says where som
 :::
 
 ## Where something is
-
-:::{subtitle} Wo etwas ist
-:::
 
 *Wo?* asks where something is, and the answer takes the dative: *in der Stadt*, *auf dem Tisch*, *an der Ecke*, *unter dem Bett*. *In* is for a space with walls around it: *im Büro*, *im Park*. *Auf* is for a surface or an open place: *auf dem Tisch*, *auf dem Markt*. *An* is for an edge or a point that something touches: *an der Wand*, *am Bahnhof*. *In dem* becomes *im*, and *an dem* becomes *am*. These are the words to [say where things are](#a1-how-to-say-where-things-are).
 
@@ -98,9 +103,6 @@ Am Bahnhof gibt es ein Café.
 :::
 
 ## Where something goes
-
-:::{subtitle} Wohin etwas geht
-:::
 
 *Wohin?* asks where something goes, and the answer takes the accusative: *in die Stadt*, *in den Park*, *auf den Markt*, *an die Ecke*. A verb of movement such as *gehen* or *fahren* comes with it. *In das* becomes *ins*, and *an das* becomes *ans*: *ins Kino*, *ans Meer*.
 
@@ -169,8 +171,8 @@ Ich gehe ins Bett.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich gehe im Kino.* → Ich gehe **ins** Kino. (going somewhere takes the accusative)
-- *\*Ich bin ins Büro.* → Ich bin **im** Büro. (being somewhere takes the dative)
+- **Dative for where something goes.** *Wohin?* takes the accusative: *Wir gehen **in den** Park*.
+- **Accusative for where something is.** *Wo?* takes the dative: *Die Milch ist **im** Kühlschrank*.
 :::
 
 ## Related articles

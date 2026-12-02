@@ -29,7 +29,7 @@ English uses *like* for both, so the step to learn is the choice: gern or mögen
 
 ### Activities with *gern*
 
-*Gern* comes straight after the verb: *Ich koche gern*, literally "I cook gladly". *Sehr gern* makes it stronger. *Nicht gern* is the negative, and *nicht so gern* is the softer one people use most. [Adjectives](#a1-grammar-adjectives-adjektive) goes on to *lieber* (rather).
+*Gern* comes straight after the verb: *Ich koche gern*, literally "I cook gladly". *Sehr gern* makes it stronger. *Nicht gern* is the negative, and *nicht so gern* is the softer one people use most. [Preferences and favourites](#a1-how-to-likes-preferences) adds *lieber* and *am liebsten*.
 
 | Phrase | Notes |
 |---|---|
@@ -163,6 +163,67 @@ Ja, das gefällt mir!
 : Yes, I like it!
 :::
 
+(a1-how-to-likes-preferences)=
+## Preferences and favourites
+
+*Lieber* (rather) says what someone prefers, and *am liebsten* (most of all) names a favourite. Like *gern*, both stand straight after the verb: *Ich trinke lieber Tee*. *Am liebsten* often opens the sentence, and the verb then comes next: *Am liebsten koche ich Pasta*. *Lieber* with *oder* asks for a choice: *Trinkst du lieber Kaffee oder Tee?* "Prefer" is its own word here, never *mehr gern*.
+
+:::{audio-examples}
+:track: a1/grammar/gern-lieber
+:presenters: lukas
+:title: gern, lieber, am liebsten
+:title-en: gern, lieber, am liebsten
+:tags: likes and dislikes, comparative, superlative
+
+Ich spiele gern Fußball.
+: I like playing football.
+
+Du kochst gern.
+: You like cooking.
+
+Er liest gern.
+: He likes reading.
+
+Sie trinkt lieber Tee.
+: She prefers tea.
+
+Es spielt am liebsten im Garten.
+: It likes playing in the garden most of all.
+
+Wir fahren gern Fahrrad.
+: We like cycling.
+
+Ihr tanzt lieber.
+: You prefer dancing.
+
+Sie essen am liebsten Pizza.
+: They like eating pizza most of all.
+
+Trinken Sie lieber Kaffee oder Tee?
+: Do you prefer coffee or tea?
+
+Ich trinke gern Kaffee.
+: I like drinking coffee.
+
+Ich fahre lieber mit dem Zug.
+: I prefer going by train.
+
+Am liebsten koche ich Pasta.
+: Most of all I like cooking pasta.
+
+Am liebsten höre ich Musik.
+: Most of all I like listening to music.
+
+Was isst du am liebsten?
+: What do you like eating most?
+
+Ich bleibe heute lieber zu Hause.
+: I'd rather stay at home today.
+
+Ich schwimme gern, aber am liebsten spiele ich Fußball.
+: I like swimming, but most of all I like playing football.
+:::
+
 ## Summary
 
 :::{admonition} Key points
@@ -171,19 +232,21 @@ Ja, das gefällt mir!
 - An activity takes *gern* after the verb: *Ich spiele gern Fußball.*
 - A thing takes *mögen*: *Ich mag Kaffee.*
 - *Nicht gern* and the softer *nicht so gern* say no to an activity. *Kein* or *nicht* says no to a thing.
+- *Lieber* says what someone prefers and *am liebsten* names a favourite: *Am liebsten koche ich Pasta.*
 - *Was machst du gern?* and *Magst du …?* are the questions.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich gern koche.* → Ich koche **gern**. (the verb comes second, *gern* after it; learn more in [Adjectives](#a1-grammar-adjectives-adjektive))
+- *\*Ich gern koche.* → Ich koche **gern**. (the verb comes second, *gern* after it; learn more in [Word order](#a1-grammar-sentence-structure-wortstellung))
+- *\*Ich esse mehr gern Fisch.* → Ich esse **lieber** Fisch.
 - *\*Ich mag nicht Fisch.* → Ich mag **keinen** Fisch. (learn more in [Negation](#a1-grammar-sentence-structure-negation))
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-adjectives-adjektive
+a1-grammar-sentence-structure-wortstellung
 a1-grammar-sentence-structure-negation
 :::

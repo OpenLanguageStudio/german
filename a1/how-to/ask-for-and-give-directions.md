@@ -29,7 +29,7 @@ Asking is the easy half. The answer arrives at full speed, often with a pointing
 
 ### Asking the way
 
-*Wo ist …?* names the place. *Wie komme ich …?* asks for the route. With a place, *zu* (to) joins the article: *zum Bahnhof*, *zur Post*. [Prepositions & their cases](#a1-grammar-prepositions-praepositionen-mit-kasus) has the full set.
+*Wo ist …?* names the place. *Wie komme ich …?* asks for the route. With a place, *zu* (to) joins the article: *zum Bahnhof*, *zur Post*. [Dative prepositions](#a1-grammar-prepositions-dativ-praepositionen) has the full set.
 
 | Phrase | Notes |
 |---|---|
@@ -137,7 +137,7 @@ Gern geschehen!
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Wie komme ich zu der Bahnhof?* → Wie komme ich **zum** Bahnhof? (*zu dem* shortens to *zum*; learn more in [Prepositions & their cases](#a1-grammar-prepositions-praepositionen-mit-kasus))
+- *\*Wie komme ich zu der Bahnhof?* → Wie komme ich **zum** Bahnhof? (*zu dem* shortens to *zum*; learn more in [Dative prepositions](#a1-grammar-prepositions-dativ-praepositionen))
 - *\*Entschuldigen Sie mich, wo ist die Post?* → **Entschuldigung**, wo ist die Post? (*Entschuldigen Sie mich* asks to be excused, for example when leaving a table; a question to a stranger opens with *Entschuldigung* or *Entschuldigen Sie*)
 :::
 
@@ -145,5 +145,5 @@ Gern geschehen!
 
 :::{related-articles}
 a1-grammar-verbs-imperativ
-a1-grammar-prepositions-praepositionen-mit-kasus
+a1-grammar-prepositions-dativ-praepositionen
 :::

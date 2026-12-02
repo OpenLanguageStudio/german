@@ -15,14 +15,20 @@ myst:
 (a1-grammar-prepositions-temporale-praepositionen)=
 # Temporal prepositions
 
-Temporal {term}`prepositions <preposition>` place an event in time. At A1 there are seven: *um*, *am*, *im*, *von … bis*, *seit*, *vor* and *nach*.
+Temporal prepositions place an event in time. At A1 there are seven: *um*, *am*, *im*, *von … bis*, *seit*, *vor* and *nach*.
 
 Each one goes with a certain kind of time word. A clock time takes *um*, a day takes *am* and a month takes *im*. For example,
 
 :::{ol-examples}
 :presenters: lina
+Ich stehe {prep}`um` sechs Uhr auf.
+: I get up at six o'clock.
+
 Er arbeitet {prep}`am` Montag.
 : He works on Monday.
+
+Es regnet {prep}`im` April.
+: It rains in April.
 :::
 
 *Seit*, *vor* and *nach* take the {term}`dative <dative case>`, so the article after them changes: *nach dem Essen*, *vor der Arbeit*.
@@ -158,7 +164,7 @@ Der Kurs geht von März bis Juni.
 :::{subtitle} before & after
 :::
 
-*Vor* means "before" and *nach* means "after". They put two events in order: *vor der Arbeit*, *nach dem Essen*. With a length of time, *vor* means "ago": *vor einer Woche* "a week ago". Both take the dative. *Nach* also means "to" before a city or a country, one of the [prepositions with a fixed case](#a1-grammar-prepositions-praepositionen-mit-kasus).
+*Vor* means "before" and *nach* means "after". They put two events in order: *vor der Arbeit*, *nach dem Essen*. With a length of time, *vor* means "ago": *vor einer Woche* "a week ago". Both take the dative. *Nach* also means "to" before a city or a country, one of the [dative prepositions](#a1-grammar-prepositions-dativ-praepositionen).
 
 :::{audio-examples}
 :track: a1/grammar/temporale-praepositionen-vor-nach
@@ -225,9 +231,9 @@ Nach dem Urlaub habe ich viel Arbeit.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*in Montag*, *\*an Januar* → **am** Montag, **im** Januar. (a day takes *am*, a month takes *im*)
-- *\*Ich habe seit einem Jahr Deutsch gelernt.* → Ich **lerne** seit einem Jahr Deutsch. (*seit* takes the present tense)
-- *\*nach die Arbeit* → nach **der** Arbeit. (*nach* takes the dative)
+- **Preposition not matched to the kind of time.** A clock time takes *um*, a day *am*, a month or a season *im*: *Wir kommen **am** Freitag*, *Sie hat **im** Juni Urlaub*.
+- **Past tense with *seit*.** A time that still goes on takes the present tense: *Ich **lerne** seit einem Jahr Deutsch*.
+- **{term}`Accusative <accusative case>` after *seit*, *vor* or *nach*.** All three take the dative: *Ich trinke Tee **nach der** Arbeit*.
 :::
 
 ## Related articles

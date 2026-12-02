@@ -15,21 +15,36 @@ myst:
 (a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben)=
 # Regular & irregular verbs
 
-German {term}`regular verbs <regular verb>` add an ending to the same {term}`stem <verb stem>` in every form of the present tense. German {term}`irregular verbs <irregular verb>` also change a vowel in some forms.
+Most German verbs only change their ending in the present tense. Some also change a vowel in a few forms.
 
-The stem is the {term}`infinitive` without its *-en*: *lernen* gives *lern-*. Every verb adds an ending to the stem, a different one for each person. This change is called {term}`conjugation`. For example,
+The {term}`stem <verb stem>` is the {term}`infinitive` without its *-en*: *lernen* gives *lern-*. Every verb adds an ending to the stem, a different one for each person. This change is called {term}`conjugation`. For example,
 
 :::{ol-examples}
 :presenters: lina
-Du {verb}`lernst` schnell.
+Ich wohn{verb}`e` in Berlin.
+: I live in Berlin.
+
+Du lern{verb}`st` schnell.
 : You learn quickly.
+
+Sie koch{verb}`t` gern.
+: She likes cooking.
 :::
 
-A regular verb keeps its stem in every form. An irregular verb changes the vowel in its stem in the *du* and *er*, *sie*, *es* forms, but the endings stay the same.
+A {term}`regular verb` keeps its stem in every form. An irregular verb changes the vowel in its stem in the *du* and *er*, *sie*, *es* forms and keeps the regular endings,
+
+:::{ol-examples}
+:presenters: roman
+Ich f{verb}`a`hre mit dem Fahrrad.
+: I go by bike.
+
+Du f{verb}`ä`hrst zu schnell.
+: You drive too fast.
+:::
 
 ## How to conjugate
 
-The endings are *-e*, *-st*, *-t*, *-en*, *-t* and *-en*. The *wir* and *sie* forms are the same as the infinitive.
+The ending depends on the person, and all four verbs below take the same endings. Only the stem vowel of *fahren*, *sprechen* and *sehen* changes, in the *du* and *er*, *sie*, *es* rows. The *wir* and *sie*, *Sie* forms are the same as the infinitive.
 
 | | lernen | fahren | sprechen | sehen |
 |---|---|---|---|---|

@@ -15,22 +15,22 @@ myst:
 (a1-grammar-other-nomen-genus-plural)=
 # Nouns: gender & plural
 
-Every German {term}`noun` has a {term}`gender` and its own {term}`plural`. Both are learned with the word.
+Every German noun has a gender and its own plural. Both are learned with the word.
 
 A German noun always starts with a capital letter, wherever it stands in the sentence. Its gender shows in the article: *der* for {term}`masculine`, *die* for {term}`feminine` and *das* for {term}`neuter`. The plural article is always *die*, but the noun itself changes in one of several ways. For example,
 
 :::{ol-examples}
 :presenters: tobias
-Die {noun}`Kinder` spielen.
+{article}`Das` {noun}`Kind` spielt.
+: The child is playing.
+
+{article}`Die` {noun}`Kinder` spielen.
 : The children are playing.
 :::
 
 So a noun is learned as a set of three: the article, the noun and the plural, *das Kind, die Kinder*.
 
-## Gender
-
-:::{subtitle} Genus
-:::
+## Learning the gender
 
 The gender belongs to the word, not to the thing. *Der Tisch* "the table" is masculine, *die Tür* "the door" is feminine and *das Fenster* "the window" is neuter. Even a word for a person can surprise: *das Mädchen* "the girl" is neuter. A few endings show the gender reliably. A noun ending in *-ung* is always feminine, *die Wohnung*. A noun ending in *-chen* is always neuter, *das Mädchen*.
 
@@ -88,10 +88,7 @@ Der Computer ist alt.
 : The computer is old.
 :::
 
-## Plural
-
-:::{subtitle} Plural
-:::
+## Forming the plural
 
 In the plural the article is always *die*, whatever the gender. The noun changes in one of five common ways, and the pattern cannot be guessed at A1.
 
@@ -175,10 +172,7 @@ Die Hotels sind teuer.
 : The hotels are expensive.
 :::
 
-## Compound nouns
-
-:::{subtitle} Komposita
-:::
+## Finding the gender of a compound noun
 
 German often joins two nouns into one word, a {term}`compound noun`. The last noun is the main word and gives the compound its gender and its plural. The first noun only says what kind. For example,
 
@@ -237,10 +231,7 @@ Die Schlafzimmer sind oben.
 : The bedrooms are upstairs.
 :::
 
-## Women & men
-
-:::{subtitle} Frauen & Männer
-:::
+## Forming the feminine with *-in*
 
 Many nouns for people have a masculine form for a man and a feminine form for a woman. The feminine form adds *-in* and takes *die*: *der Lehrer, die Lehrerin*. Some also add an {term}`umlaut`, *der Arzt, die Ärztin*. The plural of the feminine form ends in *-innen*, *die Lehrerinnen*. This is how German names most jobs and nationalities, so it is needed to [talk about work and origin](#a1-how-to-talk-about-work-and-origin).
 
@@ -314,9 +305,9 @@ Learn every noun with its article and its plural: *der Tisch, die Tische*.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Die Kind spielt.* → **Das** Kind spielt. (*Kind* is neuter)
-- *\*Das Kinder spielen.* → **Die** Kinder spielen. (the plural article is always *die*)
-- *\*Das Haustür ist offen.* → **Die** Haustür ist offen. (*Tür* is last, so the compound is feminine)
+- Article not matched to the noun's gender. The gender belongs to the word and is learned with it: ***das** Fenster*, ***die** Tür*.
+- A {term}`singular` article with a plural noun. The plural article is always *die*: ***die** Bücher*.
+- Gender taken from the first noun of a compound. The last noun decides: *der Kaffee* and *die Tasse* make ***die** Kaffeetasse*.
 :::
 
 ## Related articles

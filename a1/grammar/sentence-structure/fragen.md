@@ -25,10 +25,18 @@ English often needs the helper "do" in a question. German has no such helper. Th
 : Do you speak English?
 :::
 
+A question word, when there is one, takes the first place, and the verb follows it in second place,
+
+:::{ol-examples}
+:presenters: emilia
+Wo {verb}`wohnst` du?
+: Where do you live?
+:::
+
 :::{admonition} Prerequisites
 :class: note
 - [Word order](#a1-grammar-sentence-structure-wortstellung)
-- [The three cases compared](#a1-grammar-cases-kasus-ueberblick)
+- [Cases](#a1-grammar-cases-index)
 :::
 
 ## Yes/no questions
@@ -87,7 +95,7 @@ Verstehst du das?
 :::{subtitle} Fragewörter
 :::
 
-A question with a question word, in German a *W-Frage*, starts with the question word, and the verb comes second. Most German question words start with *w*, which gives the name. A second verb or a verb part stays at the end, as in every German sentence.
+A question with a question word, in German a *W-Frage*, starts with the question word, and the verb comes second. Most German question words start with *w*, which gives the name. A second verb or a verb part stays at the end, as in a statement with a {term}`Satzklammer <sentence bracket>`.
 
 ### *wer, wen & wem*
 
@@ -97,7 +105,7 @@ A question with a question word, in German a *W-Frage*, starts with the question
 *Wer* means "who" and asks about the {term}`subject`, the person who does something. *Wen* means "who" or "whom" and asks about the {term}`direct object`. *Wem* means "to whom" and asks about the person in the {term}`dative <dative case>`.
 
 :::{tip}
-Working out which person is the {term}`object`, or who receives something, is hard to do logically and consistently. The verb usually decides: *besuchen* takes *wen*, *helfen* takes *wem*. Learn the verbs with their case, starting with the [top accusative verbs](#a1-vocabulary-accusative-verbs-1) and the [top dative verbs](#a1-vocabulary-dative-verbs-1).
+Working out which person is the {term}`object` is grammar analysis, and a conversation leaves no time for it. Native speakers know that *besuchen* takes *wen* and *helfen* takes *wem* from hearing it. Learners get there by learning each verb with its case, starting with the [top accusative verbs](#a1-vocabulary-accusative-verbs-1) and the [top dative verbs](#a1-vocabulary-dative-verbs-1).
 :::
 
 :::{note}
@@ -281,15 +289,14 @@ Warum ist der Laden zu?
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Wo gehst du?* → **Wohin** gehst du? (a destination needs *wohin*)
-- *\*Wo kommst du?* → **Woher** kommst du? (an origin needs *woher*)
-- *\*Wer siehst du?* → **Wen** siehst du? (the object needs *wen*)
+- **Using *wo* for every "where".** *Wo* asks only about a place. A destination takes *wohin*, and an origin takes *woher*. *\*Wo fährst du?* → **Wohin** fährst du? *\*Wo kommt ihr?* → **Woher** kommt ihr?
+- **Using *wer* for the object.** *Wer* asks only about the {term}`subject`, and the {term}`direct object` takes *wen*. *\*Wer siehst du?* → **Wen** siehst du?
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-cases-kasus-ueberblick
+a1-grammar-cases-index
 a1-how-to-ask-for-and-give-directions
 a1-how-to-introduce-yourself
 :::

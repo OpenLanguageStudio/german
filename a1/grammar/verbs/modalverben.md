@@ -20,16 +20,27 @@ German modal verbs add a meaning to another verb: a wish, an ability, a need, a 
 A {term}`modal verb` stands in second place in the sentence, and the other verb goes to the very end as an {term}`infinitive`,
 
 :::{ol-examples}
-:presenters: maria
-Max {verb}`möchte` am Samstag Fußball {verb}`spielen`.
-: Max would like to play football on Saturday.
+:presenters: lukas
+Wir {verb}`können` morgen zusammen {verb}`lernen`.
+: We can study together tomorrow.
 :::
 
 The two verbs frame the rest of the sentence, a pattern called the {term}`Satzklammer <sentence bracket>`.
 
 ## How to conjugate
 
-Each modal verb has one form for *ich* and *er*, *sie*, *es*, with no ending. In the {term}`singular`, four of the six also change their vowel; *möchten* and *sollen* keep theirs.
+Each modal verb has one form for *ich* and *er*, *sie*, *es*, with no ending,
+
+:::{ol-examples}
+:presenters: lukas
+Ich {verb}`kann` gut kochen.
+: I can cook well.
+
+Er {verb}`kann` Gitarre spielen.
+: He can play the guitar.
+:::
+
+The other forms take the endings of [regular verbs](#a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben). In the {term}`singular`, four of the six also change their vowel. *Möchten* and *sollen* keep theirs.
 
 | | möchten | können | müssen |
 |---|---|---|---|

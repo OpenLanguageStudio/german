@@ -17,12 +17,23 @@ myst:
 
 German has two words for "not". *Kein* negates a noun, and *nicht* negates everything else.
 
-One question decides which word a sentence needs. A {term}`noun` that would take *ein* or no article takes *kein*. Everything else takes *nicht*: a {term}`verb`, an {term}`adjective`, a place, and a noun with *der*, *die*, *das* or *mein*. For example,
+One question decides which word a sentence needs. A {term}`noun` that would take *ein* or no article takes *kein*. For example,
 
 :::{ol-examples}
 :presenters: deniz
-Er hat {article}`kein` Auto.
-: He has no car.
+Ich esse {article}`kein` Fleisch.
+: I don't eat meat.
+:::
+
+Everything else takes *nicht*: a {term}`verb`, an {term}`adjective`, a place, and a noun with *der*, *die*, *das* or *mein*,
+
+:::{ol-examples}
+:presenters: roman
+Es ist {adv}`nicht` weit.
+: It is not far.
+
+Das ist {adv}`nicht` mein Schlüssel.
+: That is not my key.
 :::
 
 :::{admonition} Prerequisites
@@ -36,13 +47,21 @@ Er hat {article}`kein` Auto.
 :::{subtitle} no or not a
 :::
 
-*Kein* means "no", "not a" or "not any". It is the {term}`negative article`. It takes the same endings as *ein*: *kein* for a {term}`masculine` or {term}`neuter` noun and *keine* for a {term}`feminine` noun. Unlike *ein*, it has a {term}`plural`, *keine*. Like *ein*, it changes with the [grammatical case](#a1-grammar-cases-kasus-ueberblick). In the {term}`accusative <accusative case>`, only the masculine form changes. For example,
+*Kein* means "no", "not a" or "not any". It is the {term}`negative article`. Its ending depends on the {term}`gender` of the noun that follows and on the [grammatical case](#a1-grammar-cases-index). It takes the same endings as [*ein*](#a1-grammar-articles-artikel), and it also has a {term}`plural`, which *ein* does not have. For example,
 
 :::{ol-examples}
 :presenters: deniz
-Ich habe {article}`keinen` Hunger.
+Er hat kein Auto.
+: He has no car.
+
+Du hast kein{article}`e` Zeit.
+: You have no time.
+
+Ich habe kein{article}`en` Hunger.
 : I'm not hungry.
 :::
+
+*Auto* is {term}`neuter` (*das Auto*), so *kein* has no ending. *Zeit* is {term}`feminine` (*die Zeit*), so *kein* takes *-e*. *Haben* takes the {term}`accusative <accusative case>`, and *Hunger* is {term}`masculine` (*der Hunger*), so *kein* takes the accusative masculine *-en*.
 
 | | Masculine | Feminine | Neuter | Plural |
 |---|---|---|---|---|
@@ -211,7 +230,7 @@ A noun that would take *ein* or no article is negated with *kein*. Everything el
 :::{admonition} Key points
 :class: note
 
-- *kein* "no, not a" negates a {term}`noun`. It takes the endings of *ein* and has a plural, *keine*.
+- *kein* "no, not a" negates a {term}`noun`. It takes the endings of [*ein*](#a1-grammar-articles-artikel) and has a plural, *keine*.
 - In the {term}`accusative <accusative case>`, only the masculine changes: *keinen*.
 - *nicht* "not" negates a verb, an adjective, a place and a noun with *der* or *mein*.
 - *nicht* goes towards the end for the whole statement, and right before the part it negates.
@@ -221,10 +240,9 @@ A noun that would take *ein* or no article is negated with *kein*. Everything el
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Das ist nicht ein Bahnhof.* → Das ist **kein** Bahnhof. (use *kein*, not *nicht ein*)
-- *\*Ich habe nicht Zeit.* → Ich habe **keine** Zeit. (a noun without an article takes *kein*)
-- *\*Ich habe kein Hunger.* → Ich habe **keinen** Hunger. (*Hunger* is masculine, accusative)
-- *\*Ich nicht verstehe das.* → Ich verstehe das **nicht**. (in a main clause, *nicht* does not stand before the conjugated verb)
+- **Using *nicht* where a noun needs *kein*.** A noun with *ein* or no article is negated with *kein*. *\*nicht ein Bahnhof* → **kein** Bahnhof, *\*nicht Geld* → **kein** Geld.
+- **Ending not matched to the case.** In the accusative, *kein* before a masculine noun becomes *keinen*. *\*Er trinkt kein Kaffee.* → Er trinkt **keinen** Kaffee.
+- **Putting *nicht* before the conjugated verb.** In a {term}`main clause`, *nicht* comes after the conjugated verb. *\*Er nicht arbeitet.* → Er arbeitet **nicht**.
 :::
 
 ## Related articles

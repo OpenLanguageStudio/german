@@ -148,7 +148,7 @@ Danke!
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich wohne in Weserstraße.* → Ich wohne **in der** Weserstraße. (a street takes *in der*; learn more in [Prepositions & their cases](#a1-grammar-prepositions-praepositionen-mit-kasus))
+- *\*Ich wohne in Weserstraße.* → Ich wohne **in der** Weserstraße. (a street takes *in der*; learn more in [Two-way prepositions](#a1-grammar-prepositions-wechselpraepositionen))
 - *\*Ich bin geboren in 1996.* → Ich bin **1996** geboren. (a bare year takes no *in*, and *geboren* goes to the end)
 - *\*Wie ist Ihr Adresse?* → Wie ist **Ihre** Adresse? (*die Adresse* takes *Ihre*; learn more in [Possessive articles](#a1-grammar-articles-possessivartikel))
 :::

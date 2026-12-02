@@ -1,53 +1,60 @@
 ---
-target-title: Präpositionen & ihre Fälle
+target-title: Präpositionen mit Dativ
 skills: [a1-cases]
-tags: [preposition, dative case, accusative case]
+tags: [preposition, dative case]
 myst:
   html_meta:
-    description: "German prepositions with a fixed case at A1: aus, bei, mit, nach, seit, von and zu take the dative, für and ohne the accusative. With zum, zur, beim, vom."
-    keywords: "german prepositions, für, ohne, zum, zur, beim, vom"
-    "property=og:title": "Präpositionen & ihre Fälle: Prepositions & their cases"
-    "property=og:description": "German prepositions with a fixed case at A1: aus, bei, mit, nach, seit, von and zu take the dative, für and ohne the accusative. With zum, zur, beim, vom."
+    description: "German dative prepositions at A1: aus, bei, mit, nach, seit, von and zu always take the dative. With the short forms zum, zur, beim and vom."
+    keywords: "dative prepositions, aus, bei, mit, nach, von, zu, zum, zur, beim, vom"
+    "property=og:title": "Präpositionen mit Dativ: Dative prepositions"
+    "property=og:description": "German dative prepositions at A1: aus, bei, mit, nach, seit, von and zu always take the dative. With the short forms zum, zur, beim and vom."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 
-(a1-grammar-prepositions-praepositionen-mit-kasus)=
-# Prepositions & their cases
+(a1-grammar-prepositions-dativ-praepositionen)=
+# Dative prepositions
 
-Many German {term}`prepositions <preposition>` always take the same case. *Aus, bei, mit, nach, seit, von* and *zu* take the [dative](#a1-grammar-cases-dativ), and *für* and *ohne* take the [accusative](#a1-grammar-cases-akkusativ).
+Seven dative prepositions are among the most frequent words in German: *aus*, *bei*, *mit*, *nach*, *seit*, *von* and *zu*. The noun after them always takes the same form.
 
-The preposition decides the case of the noun after it, and the article changes with the case. For example,
+After each of these words, the article takes its {term}`dative <dative case>` form, whatever the noun does in the sentence. For example,
 
 :::{ol-examples}
 :presenters: emilia
-Ich fahre {prep}`mit` {dativ}`dem Fahrrad` zur Arbeit.
-: I cycle to work.
+Du fährst mit de{article}`m` Bus.
+: You go by bus.
+
+Sie spricht mit de{article}`r` Lehrerin.
+: She is talking to the teacher.
+
+Wir essen mit de{article}`n` Kinder{noun}`n`.
+: We are eating with the children.
 :::
 
-Here *mit* turns *das Fahrrad* into *dem Fahrrad*. A preposition on this page never changes its case, so each one is learned together with its case. The [two-way prepositions](#a1-grammar-prepositions-wechselpraepositionen) such as *in* and *an* take either case and have their own page.
+*Der Bus* becomes *dem Bus* and *die Lehrerin* becomes *der Lehrerin*, because *mit* always takes the dative. A {term}`plural` noun also adds *-n*, as *Kindern* does.
 
 :::{admonition} Prerequisites
 :class: note
-- [The dative](#a1-grammar-cases-dativ)
-- [The accusative](#a1-grammar-cases-akkusativ)
+- [The dative case](#a1-grammar-cases-dativ)
 :::
 
-## Prepositions with the dative
+## Choosing the article
 
-:::{subtitle} Präpositionen mit Dativ
-:::
+The article after a dative preposition depends on the {term}`gender` of the noun that follows, or on the {term}`plural`. Next to the {term}`nominative <nominative case>`, every column changes:
 
-Seven prepositions always take the {term}`dative <dative case>`: *aus, bei, mit, nach, seit, von* and *zu*. After them, *der* and *das* become *dem*, *die* becomes *der*, and the {term}`plural` *die* becomes *den*. A plural noun also adds *-n*: *mit den Kindern*. The [dative prepositions](#a1-vocabulary-dative-prepositions-1) are also drilled in a vocabulary pack.
-
-| | Masculine | Feminine | Neuter | Plural |
+| Definite article | Masculine | Feminine | Neuter | Plural |
 |---|---|---|---|---|
-| Definite | dem | der | dem | den |
-| Indefinite | einem | einer | einem | – |
+| Nominative | der | die | das | die |
+| Dative | **dem** | **der** | **dem** | **den** |
 
-Three of them join with the article into one word, a {term}`contraction`. *Zu dem* becomes *zum* and *zu der* becomes *zur*. *Bei dem* becomes *beim*, and *von dem* becomes *vom*. Everyday German uses the short form: *zum Arzt*, *zur Schule*, *beim Arzt*, *vom Markt*. *Seit* is a time word and is taught with the [temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen), together with *nach* in the sense of "after".
+| Indefinite article | Masculine | Feminine | Neuter | Plural |
+|---|---|---|---|---|
+| Nominative | ein | eine | ein | – |
+| Dative | **einem** | **einer** | **einem** | – |
 
-### *zu & nach*
+Three of the prepositions join with the article into one word, a {term}`contraction`. *Zu dem* becomes *zum* and *zu der* becomes *zur*. *Bei dem* becomes *beim*, and *von dem* becomes *vom*. Everyday German uses the short form: *zum Arzt*, *zur Schule*, *beim Arzt*, *vom Markt*. *Seit* is a time word and is taught with the [temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen), together with *nach* in the sense of "after". The [dative prepositions](#a1-vocabulary-dative-prepositions-1) are also drilled in a vocabulary pack.
+
+## *zu & nach*
 
 :::{subtitle} to
 :::
@@ -114,7 +121,7 @@ Ich bin zu Hause.
 : I am at home.
 :::
 
-### *aus & von*
+## *aus & von*
 
 :::{subtitle} from
 :::
@@ -174,7 +181,7 @@ Von hier sind es fünf Minuten.
 : From here it is five minutes.
 :::
 
-### *bei*
+## *bei*
 
 :::{subtitle} at
 :::
@@ -228,7 +235,7 @@ Bist du heute bei Deniz?
 : Are you at Deniz's today?
 :::
 
-### *mit*
+## *mit*
 
 :::{subtitle} with
 :::
@@ -291,84 +298,12 @@ Heute gehe ich zu Fuß.
 : Today I am walking.
 :::
 
-## Prepositions with the accusative
-
-:::{subtitle} Präpositionen mit Akkusativ
-:::
-
-*Für* and *ohne* always take the {term}`accusative <accusative case>`. Only the {term}`masculine` changes: *der* becomes *den* and *ein* becomes *einen*.
-
-| | Masculine | Feminine | Neuter | Plural |
-|---|---|---|---|---|
-| Definite | den | die | das | die |
-| Indefinite | einen | eine | ein | – |
-
-*Für* means "for". It names a person, a purpose, a price or a length of time: *für meinen Sohn*, *für die Arbeit*, *für zwei Euro*, *für eine Woche*. *Für wen?* asks "for whom?", and thanks are given with *Danke für …*. *Ohne* means "without": *ohne Milch*, *ohne dich*. The [accusative prepositions](#a1-vocabulary-accusative-prepositions-1) are also drilled in a vocabulary pack.
-
-:::{audio-examples}
-:track: a1/grammar/fuer-akkusativ
-:presenters: tobias
-:title: für und ohne
-:title-en: für and ohne
-:tags: preposition, accusative case
-
-Ich repariere das Fahrrad für Lana.
-: I am repairing the bike for Lana.
-
-Du kaufst Blumen für deine Mutter.
-: You are buying flowers for your mother.
-
-Er trinkt Kaffee ohne Milch.
-: He drinks coffee without milk.
-
-Sie kocht für die ganze Familie.
-: She is cooking for the whole family.
-
-Es ist gut für die Gesundheit.
-: It is good for your health.
-
-Wir fahren für eine Woche nach Italien.
-: We are going to Italy for a week.
-
-Ihr fahrt ohne uns.
-: You are going without us.
-
-Sie arbeiten für eine Firma in Berlin.
-: They work for a company in Berlin.
-
-Haben Sie ein Zimmer für zwei Nächte?
-: Do you have a room for two nights?
-
-Für wen ist das Paket?
-: Who is the parcel for?
-
-Der Kuchen ist für den Nachbarn.
-: The cake is for the neighbour.
-
-Danke für deine Hilfe.
-: Thanks for your help.
-
-Ein Kilo Äpfel für zwei Euro.
-: A kilo of apples for two euros.
-
-Einen Kaffee ohne Zucker, bitte.
-: A coffee without sugar, please.
-
-Ich trinke Tee ohne Zucker.
-: I drink tea without sugar.
-:::
-
 ## Summary
-
-:::{important}
-Learn every preposition with its case: *mit dem Bus*, *für den Kurs*.
-:::
 
 :::{admonition} Key points
 :class: note
 
-- *aus, bei, mit, nach, seit, von* and *zu* always take the [dative](#a1-grammar-cases-dativ): *dem*, *der*, *dem*, plural *den*.
-- *für* and *ohne* always take the [accusative](#a1-grammar-cases-akkusativ): only the masculine changes to *den*.
+- *aus, bei, mit, nach, seit, von* and *zu* always take the dative: *dem*, *der*, *dem*, plural *den*.
 - *zum*, *zur*, *beim* and *vom* are the short forms of *zu dem*, *zu der*, *bei dem* and *von dem*.
 - *zu* goes to a person or a building, *nach* to a city or a country.
 - *aus* names where someone is from, *von* a person, a place or an activity something comes from.
@@ -377,16 +312,15 @@ Learn every preposition with its case: *mit dem Bus*, *für den Kurs*.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich gehe nach dem Arzt.* → Ich gehe **zum** Arzt. (a person or a building takes *zu*)
-- *\*Ich komme von Italien.* → Ich komme **aus** Italien. (a country of origin takes *aus*)
-- *\*mit den Bus* → mit **dem** Bus. (*mit* takes the dative)
-- *\*für meinem Sohn* → für mein**en** Sohn. (*für* takes the accusative)
+- **Mixing up *zu* and *nach*.** *Zu* goes to a person or a building, *nach* to a city or a country: *Ich gehe **zum** Arzt*, *Ich fahre **nach** Wien*.
+- **Mixing up *aus* and *von*.** The country or town someone comes from takes *aus*: *Sie kommt **aus** Spanien*.
+- **{term}`Accusative <accusative case>` after a dative preposition.** These seven always take the dative, also after a verb of movement: *mit **dem** Zug*.
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-cases-dativ
-a1-grammar-cases-akkusativ
 a1-how-to-ask-for-and-give-directions
+a1-how-to-use-buses-and-trains
+a1-how-to-introduce-yourself
 :::
