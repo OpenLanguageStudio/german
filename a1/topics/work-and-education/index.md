@@ -2,10 +2,10 @@
 menu_hidden: true
 html_theme.sidebar_secondary.remove:
 ---
-(a1-topics-work-and-learning-index)=
-# Work and learning
+(a1-topics-work-and-education-index)=
+# Work and education
 
-The workplace, the classroom and courses.
+Jobs, workplaces, schools, courses and learning.
 
 ```{toctree}
 :maxdepth: 1

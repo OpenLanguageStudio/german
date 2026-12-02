@@ -2,10 +2,10 @@
 menu_hidden: true
 html_theme.sidebar_secondary.remove:
 ---
-(a1-topics-town-and-travel-index)=
-# Town and travel
+(a1-topics-travel-and-transport-index)=
+# Travel and transport
 
-Getting around town and further, and the signs on the way.
+Holidays, getting around, public transport and finding the way.
 
 ```{toctree}
 :maxdepth: 1

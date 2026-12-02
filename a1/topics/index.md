@@ -11,64 +11,72 @@ Word packs on one field of everyday life, the nouns and verbs that come up toget
 :maxdepth: 1
 :hidden:
 
-basics/index
-home-and-food/index
-nature-and-outdoors/index
-people/index
-shopping-and-money/index
-town-and-travel/index
-work-and-learning/index
+daily-life-and-lifestyle/index
+people-and-relationships/index
+work-and-education/index
+travel-and-transport/index
+health-and-wellbeing/index
+money-and-consumer-life/index
+nature-and-environment/index
+culture-and-entertainment/index
 ```
 
 ::::{grid} 1 1 2 2
 :gutter: 3
 
-:::{grid-item-card} Basics
-:link: basics/index
+:::{grid-item-card} Daily life and lifestyle
+:link: daily-life-and-lifestyle/index
 :link-type: doc
 
-Colours, days, months and the other words that every topic builds on.
+Routines, the home, housework, free time and the days of the week.
 :::
 
-:::{grid-item-card} Home and food
-:link: home-and-food/index
+:::{grid-item-card} People and relationships
+:link: people-and-relationships/index
 :link-type: doc
 
-The home, the kitchen and what people eat and drink.
+Family, friends, introductions and where people come from.
 :::
 
-:::{grid-item-card} Nature and outdoors
-:link: nature-and-outdoors/index
+:::{grid-item-card} Work and education
+:link: work-and-education/index
 :link-type: doc
 
-Animals, the weather and time spent outside.
+Jobs, workplaces, schools, courses and learning.
 :::
 
-:::{grid-item-card} People
-:link: people/index
+:::{grid-item-card} Travel and transport
+:link: travel-and-transport/index
 :link-type: doc
 
-Who people are, where they come from, their families and their health.
+Holidays, getting around, public transport and finding the way.
 :::
 
-:::{grid-item-card} Shopping and money
-:link: shopping-and-money/index
+:::{grid-item-card} Health and wellbeing
+:link: health-and-wellbeing/index
 :link-type: doc
 
-Clothes, amounts and prices, the post office and the bank.
+The body, illness, the doctor and staying well.
 :::
 
-:::{grid-item-card} Town and travel
-:link: town-and-travel/index
+:::{grid-item-card} Money and consumer life
+:link: money-and-consumer-life/index
 :link-type: doc
 
-Getting around town and further, and the signs on the way.
+Shopping, food and clothes, banks, services and prices.
 :::
 
-:::{grid-item-card} Work and learning
-:link: work-and-learning/index
+:::{grid-item-card} Nature and environment
+:link: nature-and-environment/index
 :link-type: doc
 
-The workplace, the classroom and courses.
+Animals, plants, the weather and the seasons.
+:::
+
+:::{grid-item-card} Culture and entertainment
+:link: culture-and-entertainment/index
+:link-type: doc
+
+Music, film, books, the arts and sport.
 :::
 ::::

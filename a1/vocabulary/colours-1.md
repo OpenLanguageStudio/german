@@ -11,28 +11,10 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
-(a1-topics-colours-1)=
+(a1-vocabulary-colours-1)=
 # Colours
 
 ## The words
-
-### Nouns
-
-| Singular | Plural |
-|---|---|
-| {stack}`die Farbe \| the colour` | {stack}`die Farben \| the colours` |
-| {stack}`der Himmel \| the sky` |  |
-| {stack}`die Wolke \| the cloud` | {stack}`die Wolken \| the clouds` |
-| {stack}`die Sonne \| the sun` |  |
-| {stack}`das Gras \| the grass` |  |
-| {stack}`der Schnee \| the snow` |  |
-| {stack}`die Tomate \| the tomato` | {stack}`die Tomaten \| the tomatoes` |
-| {stack}`die Banane \| the banana` | {stack}`die Bananen \| the bananas` |
-| {stack}`die Schokolade \| the chocolate` |  |
-| {stack}`der Elefant \| the elephant` | {stack}`die Elefanten \| the elephants` |
-| {stack}`der Regenbogen \| the rainbow` | {stack}`die Regenbogen \| the rainbows` |
-
-### Adjectives
 
 | Adjective | Example |
 |---|---|
@@ -54,7 +36,7 @@ myst:
 ## Hear it in practice
 
 :::{audio-examples}
-:track: a1/topics/colours-1
+:track: a1/vocabulary/colours-1
 :presenters: deniz
 :title: Farben
 :title-en: Colours
