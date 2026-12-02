@@ -18,53 +18,53 @@ myst:
 
 ### Nouns
 
-| Land | Sprache | Mann | Frau |
-|---|---|---|---|
-| {stack}`Albanien \| Albania` | {stack}`Albanisch \| Albanian` | {stack}`der Albaner \| the Albanian man` | {stack}`die Albanerin \| the Albanian woman` |
-| {stack}`Andorra \| Andorra` | {stack}`Katalanisch, Spanisch \| Catalan, Spanish` | {stack}`der Andorraner \| the Andorran man` | {stack}`die Andorranerin \| the Andorran woman` |
-| {stack}`Belarus \| Belarus` | {stack}`Russisch, Belarussisch \| Russian, Belarusian` | {stack}`der Belarusse \| the Belarusian man` | {stack}`die Belarussin \| the Belarusian woman` |
-| {stack}`Belgien \| Belgium` | {stack}`Niederländisch, Französisch \| Dutch, French` | {stack}`der Belgier \| the Belgian man` | {stack}`die Belgierin \| the Belgian woman` |
-| {stack}`Bosnien und Herzegowina \| Bosnia and Herzegovina` | {stack}`Bosnisch, Serbisch \| Bosnian, Serbian` | {stack}`der Bosnier \| the Bosnian man` | {stack}`die Bosnierin \| the Bosnian woman` |
-| {stack}`Bulgarien \| Bulgaria` | {stack}`Bulgarisch \| Bulgarian` | {stack}`der Bulgare \| the Bulgarian man` | {stack}`die Bulgarin \| the Bulgarian woman` |
-| {stack}`Dänemark \| Denmark` | {stack}`Dänisch \| Danish` | {stack}`der Däne \| the Danish man` | {stack}`die Dänin \| the Danish woman` |
-| {stack}`Deutschland \| Germany` | {stack}`Deutsch \| German` | {stack}`der Deutsche \| the German man` | {stack}`die Deutsche \| the German woman` |
-| {stack}`Estland \| Estonia` | {stack}`Estnisch, Russisch \| Estonian, Russian` | {stack}`der Este \| the Estonian man` | {stack}`die Estin \| the Estonian woman` |
-| {stack}`Finnland \| Finland` | {stack}`Finnisch \| Finnish` | {stack}`der Finne \| the Finnish man` | {stack}`die Finnin \| the Finnish woman` |
-| {stack}`Frankreich \| France` | {stack}`Französisch \| French` | {stack}`der Franzose \| the French man` | {stack}`die Französin \| the French woman` |
-| {stack}`Griechenland \| Greece` | {stack}`Griechisch \| Greek` | {stack}`der Grieche \| the Greek man` | {stack}`die Griechin \| the Greek woman` |
-| {stack}`Großbritannien \| Great Britain` | {stack}`Englisch \| English` | {stack}`der Brite \| the British man` | {stack}`die Britin \| the British woman` |
-| {stack}`Irland \| Ireland` | {stack}`Englisch \| English` | {stack}`der Ire \| the Irish man` | {stack}`die Irin \| the Irish woman` |
-| {stack}`Island \| Iceland` | {stack}`Isländisch \| Icelandic` | {stack}`der Isländer \| the Icelandic man` | {stack}`die Isländerin \| the Icelandic woman` |
-| {stack}`Italien \| Italy` | {stack}`Italienisch \| Italian` | {stack}`der Italiener \| the Italian man` | {stack}`die Italienerin \| the Italian woman` |
-| {stack}`das Kosovo \| Kosovo` | {stack}`Albanisch, Serbisch \| Albanian, Serbian` | {stack}`der Kosovare \| the Kosovar man` | {stack}`die Kosovarin \| the Kosovar woman` |
-| {stack}`Kroatien \| Croatia` | {stack}`Kroatisch \| Croatian` | {stack}`der Kroate \| the Croatian man` | {stack}`die Kroatin \| the Croatian woman` |
-| {stack}`Lettland \| Latvia` | {stack}`Lettisch, Russisch \| Latvian, Russian` | {stack}`der Lette \| the Latvian man` | {stack}`die Lettin \| the Latvian woman` |
-| {stack}`Liechtenstein \| Liechtenstein` | {stack}`Deutsch \| German` | {stack}`der Liechtensteiner \| the Liechtenstein man` | {stack}`die Liechtensteinerin \| the Liechtenstein woman` |
-| {stack}`Litauen \| Lithuania` | {stack}`Litauisch \| Lithuanian` | {stack}`der Litauer \| the Lithuanian man` | {stack}`die Litauerin \| the Lithuanian woman` |
-| {stack}`Luxemburg \| Luxembourg` | {stack}`Luxemburgisch, Französisch \| Luxembourgish, French` | {stack}`der Luxemburger \| the Luxembourg man` | {stack}`die Luxemburgerin \| the Luxembourg woman` |
-| {stack}`Malta \| Malta` | {stack}`Maltesisch, Englisch \| Maltese, English` | {stack}`der Malteser \| the Maltese man` | {stack}`die Malteserin \| the Maltese woman` |
-| {stack}`die Republik Moldau \| Moldova` | {stack}`Rumänisch, Russisch \| Romanian, Russian` | {stack}`der Moldauer \| the Moldovan man` | {stack}`die Moldauerin \| the Moldovan woman` |
-| {stack}`Monaco \| Monaco` | {stack}`Französisch \| French` | {stack}`der Monegasse \| the Monegasque man` | {stack}`die Monegassin \| the Monegasque woman` |
-| {stack}`Montenegro \| Montenegro` | {stack}`Montenegrinisch, Serbisch \| Montenegrin, Serbian` | {stack}`der Montenegriner \| the Montenegrin man` | {stack}`die Montenegrinerin \| the Montenegrin woman` |
-| {stack}`die Niederlande \| the Netherlands` | {stack}`Niederländisch \| Dutch` | {stack}`der Niederländer \| the Dutch man` | {stack}`die Niederländerin \| the Dutch woman` |
-| {stack}`Nordmazedonien \| North Macedonia` | {stack}`Mazedonisch, Albanisch \| Macedonian, Albanian` | {stack}`der Nordmazedonier \| the North Macedonian man` | {stack}`die Nordmazedonierin \| the North Macedonian woman` |
-| {stack}`Norwegen \| Norway` | {stack}`Norwegisch \| Norwegian` | {stack}`der Norweger \| the Norwegian man` | {stack}`die Norwegerin \| the Norwegian woman` |
-| {stack}`Österreich \| Austria` | {stack}`Deutsch \| German` | {stack}`der Österreicher \| the Austrian man` | {stack}`die Österreicherin \| the Austrian woman` |
-| {stack}`Polen \| Poland` | {stack}`Polnisch \| Polish` | {stack}`der Pole \| the Polish man` | {stack}`die Polin \| the Polish woman` |
-| {stack}`Portugal \| Portugal` | {stack}`Portugiesisch \| Portuguese` | {stack}`der Portugiese \| the Portuguese man` | {stack}`die Portugiesin \| the Portuguese woman` |
-| {stack}`Rumänien \| Romania` | {stack}`Rumänisch \| Romanian` | {stack}`der Rumäne \| the Romanian man` | {stack}`die Rumänin \| the Romanian woman` |
-| {stack}`Russland \| Russia` | {stack}`Russisch \| Russian` | {stack}`der Russe \| the Russian man` | {stack}`die Russin \| the Russian woman` |
-| {stack}`San Marino \| San Marino` | {stack}`Italienisch \| Italian` | {stack}`der San-Marinese \| the Sammarinese man` | {stack}`die San-Marinesin \| the Sammarinese woman` |
-| {stack}`Schweden \| Sweden` | {stack}`Schwedisch \| Swedish` | {stack}`der Schwede \| the Swedish man` | {stack}`die Schwedin \| the Swedish woman` |
-| {stack}`die Schweiz \| Switzerland` | {stack}`Deutsch, Französisch \| German, French` | {stack}`der Schweizer \| the Swiss man` | {stack}`die Schweizerin \| the Swiss woman` |
-| {stack}`Serbien \| Serbia` | {stack}`Serbisch \| Serbian` | {stack}`der Serbe \| the Serbian man` | {stack}`die Serbin \| the Serbian woman` |
-| {stack}`die Slowakei \| Slovakia` | {stack}`Slowakisch \| Slovak` | {stack}`der Slowake \| the Slovak man` | {stack}`die Slowakin \| the Slovak woman` |
-| {stack}`Slowenien \| Slovenia` | {stack}`Slowenisch \| Slovenian` | {stack}`der Slowene \| the Slovenian man` | {stack}`die Slowenin \| the Slovenian woman` |
-| {stack}`Spanien \| Spain` | {stack}`Spanisch \| Spanish` | {stack}`der Spanier \| the Spanish man` | {stack}`die Spanierin \| the Spanish woman` |
-| {stack}`Tschechien \| Czechia` | {stack}`Tschechisch \| Czech` | {stack}`der Tscheche \| the Czech man` | {stack}`die Tschechin \| the Czech woman` |
-| {stack}`die Türkei \| Turkey` | {stack}`Türkisch \| Turkish` | {stack}`der Türke \| the Turkish man` | {stack}`die Türkin \| the Turkish woman` |
-| {stack}`die Ukraine \| Ukraine` | {stack}`Ukrainisch, Russisch \| Ukrainian, Russian` | {stack}`der Ukrainer \| the Ukrainian man` | {stack}`die Ukrainerin \| the Ukrainian woman` |
-| {stack}`Ungarn \| Hungary` | {stack}`Ungarisch \| Hungarian` | {stack}`der Ungar \| the Hungarian man` | {stack}`die Ungarin \| the Hungarian woman` |
+| {stack}`Land \| country` | {stack}`Sprache \| language` | {stack}`Mann / Frau \| man / woman` |
+|---|---|---|
+| {stack}`Albanien \| Albania` | {stack}`Albanisch \| Albanian` | der Albaner / die Albanerin |
+| {stack}`Andorra \| Andorra` | {stack}`Katalanisch, Spanisch \| Catalan, Spanish` | der Andorraner / die Andorranerin |
+| {stack}`Belarus \| Belarus` | {stack}`Russisch, Belarussisch \| Russian, Belarusian` | der Belarusse / die Belarussin |
+| {stack}`Belgien \| Belgium` | {stack}`Niederländisch, Französisch \| Dutch, French` | der Belgier / die Belgierin |
+| {stack}`Bosnien und Herzegowina \| Bosnia and Herzegovina` | {stack}`Bosnisch, Serbisch \| Bosnian, Serbian` | der Bosnier / die Bosnierin |
+| {stack}`Bulgarien \| Bulgaria` | {stack}`Bulgarisch \| Bulgarian` | der Bulgare / die Bulgarin |
+| {stack}`Dänemark \| Denmark` | {stack}`Dänisch \| Danish` | der Däne / die Dänin |
+| {stack}`Deutschland \| Germany` | {stack}`Deutsch \| German` | der Deutsche / die Deutsche |
+| {stack}`Estland \| Estonia` | {stack}`Estnisch, Russisch \| Estonian, Russian` | der Este / die Estin |
+| {stack}`Finnland \| Finland` | {stack}`Finnisch \| Finnish` | der Finne / die Finnin |
+| {stack}`Frankreich \| France` | {stack}`Französisch \| French` | der Franzose / die Französin |
+| {stack}`Griechenland \| Greece` | {stack}`Griechisch \| Greek` | der Grieche / die Griechin |
+| {stack}`Großbritannien \| Great Britain` | {stack}`Englisch \| English` | der Brite / die Britin |
+| {stack}`Irland \| Ireland` | {stack}`Englisch \| English` | der Ire / die Irin |
+| {stack}`Island \| Iceland` | {stack}`Isländisch \| Icelandic` | der Isländer / die Isländerin |
+| {stack}`Italien \| Italy` | {stack}`Italienisch \| Italian` | der Italiener / die Italienerin |
+| {stack}`das Kosovo \| Kosovo` | {stack}`Albanisch, Serbisch \| Albanian, Serbian` | der Kosovare / die Kosovarin |
+| {stack}`Kroatien \| Croatia` | {stack}`Kroatisch \| Croatian` | der Kroate / die Kroatin |
+| {stack}`Lettland \| Latvia` | {stack}`Lettisch, Russisch \| Latvian, Russian` | der Lette / die Lettin |
+| {stack}`Liechtenstein \| Liechtenstein` | {stack}`Deutsch \| German` | der Liechtensteiner / die Liechtensteinerin |
+| {stack}`Litauen \| Lithuania` | {stack}`Litauisch \| Lithuanian` | der Litauer / die Litauerin |
+| {stack}`Luxemburg \| Luxembourg` | {stack}`Luxemburgisch, Französisch \| Luxembourgish, French` | der Luxemburger / die Luxemburgerin |
+| {stack}`Malta \| Malta` | {stack}`Maltesisch, Englisch \| Maltese, English` | der Malteser / die Malteserin |
+| {stack}`die Republik Moldau \| Moldova` | {stack}`Rumänisch, Russisch \| Romanian, Russian` | der Moldauer / die Moldauerin |
+| {stack}`Monaco \| Monaco` | {stack}`Französisch \| French` | der Monegasse / die Monegassin |
+| {stack}`Montenegro \| Montenegro` | {stack}`Montenegrinisch, Serbisch \| Montenegrin, Serbian` | der Montenegriner / die Montenegrinerin |
+| {stack}`die Niederlande \| the Netherlands` | {stack}`Niederländisch \| Dutch` | der Niederländer / die Niederländerin |
+| {stack}`Nordmazedonien \| North Macedonia` | {stack}`Mazedonisch, Albanisch \| Macedonian, Albanian` | der Nordmazedonier / die Nordmazedonierin |
+| {stack}`Norwegen \| Norway` | {stack}`Norwegisch \| Norwegian` | der Norweger / die Norwegerin |
+| {stack}`Österreich \| Austria` | {stack}`Deutsch \| German` | der Österreicher / die Österreicherin |
+| {stack}`Polen \| Poland` | {stack}`Polnisch \| Polish` | der Pole / die Polin |
+| {stack}`Portugal \| Portugal` | {stack}`Portugiesisch \| Portuguese` | der Portugiese / die Portugiesin |
+| {stack}`Rumänien \| Romania` | {stack}`Rumänisch \| Romanian` | der Rumäne / die Rumänin |
+| {stack}`Russland \| Russia` | {stack}`Russisch \| Russian` | der Russe / die Russin |
+| {stack}`San Marino \| San Marino` | {stack}`Italienisch \| Italian` | der San-Marinese / die San-Marinesin |
+| {stack}`Schweden \| Sweden` | {stack}`Schwedisch \| Swedish` | der Schwede / die Schwedin |
+| {stack}`die Schweiz \| Switzerland` | {stack}`Deutsch, Französisch \| German, French` | der Schweizer / die Schweizerin |
+| {stack}`Serbien \| Serbia` | {stack}`Serbisch \| Serbian` | der Serbe / die Serbin |
+| {stack}`die Slowakei \| Slovakia` | {stack}`Slowakisch \| Slovak` | der Slowake / die Slowakin |
+| {stack}`Slowenien \| Slovenia` | {stack}`Slowenisch \| Slovenian` | der Slowene / die Slowenin |
+| {stack}`Spanien \| Spain` | {stack}`Spanisch \| Spanish` | der Spanier / die Spanierin |
+| {stack}`Tschechien \| Czechia` | {stack}`Tschechisch \| Czech` | der Tscheche / die Tschechin |
+| {stack}`die Türkei \| Turkey` | {stack}`Türkisch \| Turkish` | der Türke / die Türkin |
+| {stack}`die Ukraine \| Ukraine` | {stack}`Ukrainisch, Russisch \| Ukrainian, Russian` | der Ukrainer / die Ukrainerin |
+| {stack}`Ungarn \| Hungary` | {stack}`Ungarisch \| Hungarian` | der Ungar / die Ungarin |
 | {stack}`die Vatikanstadt \| Vatican City` | {stack}`Italienisch \| Italian` |  |  |
 
 ### Verbs

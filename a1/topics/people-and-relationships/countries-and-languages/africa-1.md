@@ -18,62 +18,62 @@ myst:
 
 ### Nouns
 
-| Land | Sprache | Mann | Frau |
-|---|---|---|---|
-| {stack}`Ägypten \| Egypt` | {stack}`Arabisch \| Arabic` | {stack}`der Ägypter \| the Egyptian man` | {stack}`die Ägypterin \| the Egyptian woman` |
-| {stack}`Algerien \| Algeria` | {stack}`Arabisch, Französisch \| Arabic, French` | {stack}`der Algerier \| the Algerian man` | {stack}`die Algerierin \| the Algerian woman` |
-| {stack}`Angola \| Angola` | {stack}`Portugiesisch \| Portuguese` | {stack}`der Angolaner \| the Angolan man` | {stack}`die Angolanerin \| the Angolan woman` |
-| {stack}`Äquatorialguinea \| Equatorial Guinea` | {stack}`Spanisch \| Spanish` | {stack}`der Äquatorialguineer \| the Equatorial Guinean man` | {stack}`die Äquatorialguineerin \| the Equatorial Guinean woman` |
-| {stack}`Äthiopien \| Ethiopia` | {stack}`Amharisch, Oromo \| Amharic, Oromo` | {stack}`der Äthiopier \| the Ethiopian man` | {stack}`die Äthiopierin \| the Ethiopian woman` |
-| {stack}`Benin \| Benin` | {stack}`Französisch, Fon \| French, Fon` | {stack}`der Beniner \| the Beninese man` | {stack}`die Beninerin \| the Beninese woman` |
-| {stack}`Botsuana \| Botswana` | {stack}`Setswana, Englisch \| Setswana, English` | {stack}`der Botsuaner \| the man from Botswana` | {stack}`die Botsuanerin \| the woman from Botswana` |
-| {stack}`Burkina Faso \| Burkina Faso` | {stack}`Mooré, Französisch \| Mooré, French` | {stack}`der Burkiner \| the man from Burkina Faso` | {stack}`die Burkinerin \| the woman from Burkina Faso` |
-| {stack}`Burundi \| Burundi` | {stack}`Kirundi, Französisch \| Kirundi, French` | {stack}`der Burundier \| the Burundian man` | {stack}`die Burundierin \| the Burundian woman` |
-| {stack}`Cabo Verde \| Cape Verde` | {stack}`Kreolisch, Portugiesisch \| Creole, Portuguese` | {stack}`der Caboverdier \| the Cape Verdean man` | {stack}`die Caboverdierin \| the Cape Verdean woman` |
-| {stack}`die Demokratische Republik Kongo \| the Democratic Republic of the Congo` | {stack}`Französisch, Lingala \| French, Lingala` | {stack}`der Kongolese \| the man from the DR Congo` | {stack}`die Kongolesin \| the woman from the DR Congo` |
-| {stack}`Dschibuti \| Djibouti` | {stack}`Somali, Französisch \| Somali, French` | {stack}`der Dschibutier \| the Djiboutian man` | {stack}`die Dschibutierin \| the Djiboutian woman` |
-| {stack}`die Elfenbeinküste \| Ivory Coast` | {stack}`Französisch \| French` | {stack}`der Ivorer \| the Ivorian man` | {stack}`die Ivorerin \| the Ivorian woman` |
-| {stack}`Eritrea \| Eritrea` | {stack}`Tigrinya \| Tigrinya` | {stack}`der Eritreer \| the Eritrean man` | {stack}`die Eritreerin \| the Eritrean woman` |
-| {stack}`Eswatini \| Eswatini` | {stack}`Siswati, Englisch \| Swazi, English` | {stack}`der Eswatiner \| the man from Eswatini` | {stack}`die Eswatinerin \| the woman from Eswatini` |
-| {stack}`Gabun \| Gabon` | {stack}`Französisch \| French` | {stack}`der Gabuner \| the Gabonese man` | {stack}`die Gabunerin \| the Gabonese woman` |
-| {stack}`Gambia \| the Gambia` | {stack}`Englisch, Mandinka \| English, Mandinka` | {stack}`der Gambier \| the Gambian man` | {stack}`die Gambierin \| the Gambian woman` |
-| {stack}`Ghana \| Ghana` | {stack}`Englisch, Twi \| English, Twi` | {stack}`der Ghanaer \| the Ghanaian man` | {stack}`die Ghanaerin \| the Ghanaian woman` |
-| {stack}`Guinea \| Guinea` | {stack}`Französisch \| French` | {stack}`der Guineer \| the Guinean man` | {stack}`die Guineerin \| the Guinean woman` |
-| {stack}`Guinea-Bissau \| Guinea-Bissau` | {stack}`Kreolisch, Portugiesisch \| Creole, Portuguese` | {stack}`der Guinea-Bissauer \| the man from Guinea-Bissau` | {stack}`die Guinea-Bissauerin \| the woman from Guinea-Bissau` |
-| {stack}`Kamerun \| Cameroon` | {stack}`Französisch, Englisch \| French, English` | {stack}`der Kameruner \| the Cameroonian man` | {stack}`die Kamerunerin \| the Cameroonian woman` |
-| {stack}`Kenia \| Kenya` | {stack}`Suaheli, Englisch \| Swahili, English` | {stack}`der Kenianer \| the Kenyan man` | {stack}`die Kenianerin \| the Kenyan woman` |
-| {stack}`die Komoren \| the Comoros` | {stack}`Komorisch, Französisch \| Comorian, French` | {stack}`der Komorer \| the Comorian man` | {stack}`die Komorerin \| the Comorian woman` |
-| {stack}`der Kongo \| the Republic of the Congo` | {stack}`Französisch, Lingala \| French, Lingala` | {stack}`der Kongolese \| the Congolese man` | {stack}`die Kongolesin \| the Congolese woman` |
-| {stack}`Lesotho \| Lesotho` | {stack}`Sesotho, Englisch \| Sesotho, English` | {stack}`der Lesother \| the man from Lesotho` | {stack}`die Lesotherin \| the woman from Lesotho` |
-| {stack}`Liberia \| Liberia` | {stack}`Englisch \| English` | {stack}`der Liberianer \| the Liberian man` | {stack}`die Liberianerin \| the Liberian woman` |
-| {stack}`Libyen \| Libya` | {stack}`Arabisch \| Arabic` | {stack}`der Libyer \| the Libyan man` | {stack}`die Libyerin \| the Libyan woman` |
-| {stack}`Madagaskar \| Madagascar` | {stack}`Madagassisch, Französisch \| Malagasy, French` | {stack}`der Madagasse \| the Malagasy man` | {stack}`die Madagassin \| the Malagasy woman` |
-| {stack}`Malawi \| Malawi` | {stack}`Chichewa, Englisch \| Chichewa, English` | {stack}`der Malawier \| the Malawian man` | {stack}`die Malawierin \| the Malawian woman` |
-| {stack}`Mali \| Mali` | {stack}`Bambara, Französisch \| Bambara, French` | {stack}`der Malier \| the Malian man` | {stack}`die Malierin \| the Malian woman` |
-| {stack}`Marokko \| Morocco` | {stack}`Arabisch, Französisch \| Arabic, French` | {stack}`der Marokkaner \| the Moroccan man` | {stack}`die Marokkanerin \| the Moroccan woman` |
-| {stack}`Mauretanien \| Mauritania` | {stack}`Arabisch \| Arabic` | {stack}`der Mauretanier \| the Mauritanian man` | {stack}`die Mauretanierin \| the Mauritanian woman` |
-| {stack}`Mauritius \| Mauritius` | {stack}`Kreolisch, Französisch \| Creole, French` | {stack}`der Mauritier \| the Mauritian man` | {stack}`die Mauritierin \| the Mauritian woman` |
-| {stack}`Mosambik \| Mozambique` | {stack}`Portugiesisch \| Portuguese` | {stack}`der Mosambikaner \| the Mozambican man` | {stack}`die Mosambikanerin \| the Mozambican woman` |
-| {stack}`Namibia \| Namibia` | {stack}`Afrikaans, Englisch \| Afrikaans, English` | {stack}`der Namibier \| the Namibian man` | {stack}`die Namibierin \| the Namibian woman` |
-| {stack}`Niger \| Niger` | {stack}`Hausa, Französisch \| Hausa, French` | {stack}`der Nigrer \| the man from Niger` | {stack}`die Nigrerin \| the woman from Niger` |
-| {stack}`Nigeria \| Nigeria` | {stack}`Englisch, Hausa \| English, Hausa` | {stack}`der Nigerianer \| the Nigerian man` | {stack}`die Nigerianerin \| the Nigerian woman` |
-| {stack}`Ruanda \| Rwanda` | {stack}`Kinyarwanda, Englisch \| Kinyarwanda, English` | {stack}`der Ruander \| the Rwandan man` | {stack}`die Ruanderin \| the Rwandan woman` |
-| {stack}`Sambia \| Zambia` | {stack}`Bemba, Englisch \| Bemba, English` | {stack}`der Sambier \| the Zambian man` | {stack}`die Sambierin \| the Zambian woman` |
-| {stack}`São Tomé und Príncipe \| São Tomé and Príncipe` | {stack}`Portugiesisch \| Portuguese` | {stack}`der São-Toméer \| the man from São Tomé and Príncipe` | {stack}`die São-Toméerin \| the woman from São Tomé and Príncipe` |
-| {stack}`der Senegal \| Senegal` | {stack}`Wolof, Französisch \| Wolof, French` | {stack}`der Senegalese \| the Senegalese man` | {stack}`die Senegalesin \| the Senegalese woman` |
-| {stack}`die Seychellen \| the Seychelles` | {stack}`Kreolisch, Englisch \| Creole, English` | {stack}`der Seycheller \| the Seychellois man` | {stack}`die Seychellerin \| the Seychellois woman` |
-| {stack}`Sierra Leone \| Sierra Leone` | {stack}`Krio, Englisch \| Krio, English` | {stack}`der Sierra-Leoner \| the Sierra Leonean man` | {stack}`die Sierra-Leonerin \| the Sierra Leonean woman` |
-| {stack}`Simbabwe \| Zimbabwe` | {stack}`Shona, Englisch \| Shona, English` | {stack}`der Simbabwer \| the Zimbabwean man` | {stack}`die Simbabwerin \| the Zimbabwean woman` |
-| {stack}`Somalia \| Somalia` | {stack}`Somali, Arabisch \| Somali, Arabic` | {stack}`der Somalier \| the Somali man` | {stack}`die Somalierin \| the Somali woman` |
-| {stack}`Südafrika \| South Africa` | {stack}`Zulu, Englisch \| Zulu, English` | {stack}`der Südafrikaner \| the South African man` | {stack}`die Südafrikanerin \| the South African woman` |
-| {stack}`der Sudan \| Sudan` | {stack}`Arabisch \| Arabic` | {stack}`der Sudanese \| the Sudanese man` | {stack}`die Sudanesin \| the Sudanese woman` |
-| {stack}`der Südsudan \| South Sudan` | {stack}`Arabisch, Englisch \| Arabic, English` | {stack}`der Südsudanese \| the South Sudanese man` | {stack}`die Südsudanesin \| the South Sudanese woman` |
-| {stack}`Tansania \| Tanzania` | {stack}`Suaheli, Englisch \| Swahili, English` | {stack}`der Tansanier \| the Tanzanian man` | {stack}`die Tansanierin \| the Tanzanian woman` |
-| {stack}`Togo \| Togo` | {stack}`Französisch, Ewe \| French, Ewe` | {stack}`der Togoer \| the Togolese man` | {stack}`die Togoerin \| the Togolese woman` |
-| {stack}`der Tschad \| Chad` | {stack}`Arabisch, Französisch \| Arabic, French` | {stack}`der Tschader \| the Chadian man` | {stack}`die Tschaderin \| the Chadian woman` |
-| {stack}`Tunesien \| Tunisia` | {stack}`Arabisch, Französisch \| Arabic, French` | {stack}`der Tunesier \| the Tunisian man` | {stack}`die Tunesierin \| the Tunisian woman` |
-| {stack}`Uganda \| Uganda` | {stack}`Luganda, Englisch \| Luganda, English` | {stack}`der Ugander \| the Ugandan man` | {stack}`die Uganderin \| the Ugandan woman` |
-| {stack}`die Zentralafrikanische Republik \| the Central African Republic` | {stack}`Sango, Französisch \| Sango, French` | {stack}`der Zentralafrikaner \| the Central African man` | {stack}`die Zentralafrikanerin \| the Central African woman` |
+| {stack}`Land \| country` | {stack}`Sprache \| language` | {stack}`Mann / Frau \| man / woman` |
+|---|---|---|
+| {stack}`Ägypten \| Egypt` | {stack}`Arabisch \| Arabic` | der Ägypter / die Ägypterin |
+| {stack}`Algerien \| Algeria` | {stack}`Arabisch, Französisch \| Arabic, French` | der Algerier / die Algerierin |
+| {stack}`Angola \| Angola` | {stack}`Portugiesisch \| Portuguese` | der Angolaner / die Angolanerin |
+| {stack}`Äquatorialguinea \| Equatorial Guinea` | {stack}`Spanisch \| Spanish` | der Äquatorialguineer / die Äquatorialguineerin |
+| {stack}`Äthiopien \| Ethiopia` | {stack}`Amharisch, Oromo \| Amharic, Oromo` | der Äthiopier / die Äthiopierin |
+| {stack}`Benin \| Benin` | {stack}`Französisch, Fon \| French, Fon` | der Beniner / die Beninerin |
+| {stack}`Botsuana \| Botswana` | {stack}`Setswana, Englisch \| Setswana, English` | der Botsuaner / die Botsuanerin |
+| {stack}`Burkina Faso \| Burkina Faso` | {stack}`Mooré, Französisch \| Mooré, French` | der Burkiner / die Burkinerin |
+| {stack}`Burundi \| Burundi` | {stack}`Kirundi, Französisch \| Kirundi, French` | der Burundier / die Burundierin |
+| {stack}`Cabo Verde \| Cape Verde` | {stack}`Kreolisch, Portugiesisch \| Creole, Portuguese` | der Caboverdier / die Caboverdierin |
+| {stack}`die Demokratische Republik Kongo \| the Democratic Republic of the Congo` | {stack}`Französisch, Lingala \| French, Lingala` | der Kongolese / die Kongolesin |
+| {stack}`Dschibuti \| Djibouti` | {stack}`Somali, Französisch \| Somali, French` | der Dschibutier / die Dschibutierin |
+| {stack}`die Elfenbeinküste \| Ivory Coast` | {stack}`Französisch \| French` | der Ivorer / die Ivorerin |
+| {stack}`Eritrea \| Eritrea` | {stack}`Tigrinya \| Tigrinya` | der Eritreer / die Eritreerin |
+| {stack}`Eswatini \| Eswatini` | {stack}`Siswati, Englisch \| Swazi, English` | der Eswatiner / die Eswatinerin |
+| {stack}`Gabun \| Gabon` | {stack}`Französisch \| French` | der Gabuner / die Gabunerin |
+| {stack}`Gambia \| the Gambia` | {stack}`Englisch, Mandinka \| English, Mandinka` | der Gambier / die Gambierin |
+| {stack}`Ghana \| Ghana` | {stack}`Englisch, Twi \| English, Twi` | der Ghanaer / die Ghanaerin |
+| {stack}`Guinea \| Guinea` | {stack}`Französisch \| French` | der Guineer / die Guineerin |
+| {stack}`Guinea-Bissau \| Guinea-Bissau` | {stack}`Kreolisch, Portugiesisch \| Creole, Portuguese` | der Guinea-Bissauer / die Guinea-Bissauerin |
+| {stack}`Kamerun \| Cameroon` | {stack}`Französisch, Englisch \| French, English` | der Kameruner / die Kamerunerin |
+| {stack}`Kenia \| Kenya` | {stack}`Suaheli, Englisch \| Swahili, English` | der Kenianer / die Kenianerin |
+| {stack}`die Komoren \| the Comoros` | {stack}`Komorisch, Französisch \| Comorian, French` | der Komorer / die Komorerin |
+| {stack}`der Kongo \| the Republic of the Congo` | {stack}`Französisch, Lingala \| French, Lingala` | der Kongolese / die Kongolesin |
+| {stack}`Lesotho \| Lesotho` | {stack}`Sesotho, Englisch \| Sesotho, English` | der Lesother / die Lesotherin |
+| {stack}`Liberia \| Liberia` | {stack}`Englisch \| English` | der Liberianer / die Liberianerin |
+| {stack}`Libyen \| Libya` | {stack}`Arabisch \| Arabic` | der Libyer / die Libyerin |
+| {stack}`Madagaskar \| Madagascar` | {stack}`Madagassisch, Französisch \| Malagasy, French` | der Madagasse / die Madagassin |
+| {stack}`Malawi \| Malawi` | {stack}`Chichewa, Englisch \| Chichewa, English` | der Malawier / die Malawierin |
+| {stack}`Mali \| Mali` | {stack}`Bambara, Französisch \| Bambara, French` | der Malier / die Malierin |
+| {stack}`Marokko \| Morocco` | {stack}`Arabisch, Französisch \| Arabic, French` | der Marokkaner / die Marokkanerin |
+| {stack}`Mauretanien \| Mauritania` | {stack}`Arabisch \| Arabic` | der Mauretanier / die Mauretanierin |
+| {stack}`Mauritius \| Mauritius` | {stack}`Kreolisch, Französisch \| Creole, French` | der Mauritier / die Mauritierin |
+| {stack}`Mosambik \| Mozambique` | {stack}`Portugiesisch \| Portuguese` | der Mosambikaner / die Mosambikanerin |
+| {stack}`Namibia \| Namibia` | {stack}`Afrikaans, Englisch \| Afrikaans, English` | der Namibier / die Namibierin |
+| {stack}`Niger \| Niger` | {stack}`Hausa, Französisch \| Hausa, French` | der Nigrer / die Nigrerin |
+| {stack}`Nigeria \| Nigeria` | {stack}`Englisch, Hausa \| English, Hausa` | der Nigerianer / die Nigerianerin |
+| {stack}`Ruanda \| Rwanda` | {stack}`Kinyarwanda, Englisch \| Kinyarwanda, English` | der Ruander / die Ruanderin |
+| {stack}`Sambia \| Zambia` | {stack}`Bemba, Englisch \| Bemba, English` | der Sambier / die Sambierin |
+| {stack}`São Tomé und Príncipe \| São Tomé and Príncipe` | {stack}`Portugiesisch \| Portuguese` | der São-Toméer / die São-Toméerin |
+| {stack}`der Senegal \| Senegal` | {stack}`Wolof, Französisch \| Wolof, French` | der Senegalese / die Senegalesin |
+| {stack}`die Seychellen \| the Seychelles` | {stack}`Kreolisch, Englisch \| Creole, English` | der Seycheller / die Seychellerin |
+| {stack}`Sierra Leone \| Sierra Leone` | {stack}`Krio, Englisch \| Krio, English` | der Sierra-Leoner / die Sierra-Leonerin |
+| {stack}`Simbabwe \| Zimbabwe` | {stack}`Shona, Englisch \| Shona, English` | der Simbabwer / die Simbabwerin |
+| {stack}`Somalia \| Somalia` | {stack}`Somali, Arabisch \| Somali, Arabic` | der Somalier / die Somalierin |
+| {stack}`Südafrika \| South Africa` | {stack}`Zulu, Englisch \| Zulu, English` | der Südafrikaner / die Südafrikanerin |
+| {stack}`der Sudan \| Sudan` | {stack}`Arabisch \| Arabic` | der Sudanese / die Sudanesin |
+| {stack}`der Südsudan \| South Sudan` | {stack}`Arabisch, Englisch \| Arabic, English` | der Südsudanese / die Südsudanesin |
+| {stack}`Tansania \| Tanzania` | {stack}`Suaheli, Englisch \| Swahili, English` | der Tansanier / die Tansanierin |
+| {stack}`Togo \| Togo` | {stack}`Französisch, Ewe \| French, Ewe` | der Togoer / die Togoerin |
+| {stack}`der Tschad \| Chad` | {stack}`Arabisch, Französisch \| Arabic, French` | der Tschader / die Tschaderin |
+| {stack}`Tunesien \| Tunisia` | {stack}`Arabisch, Französisch \| Arabic, French` | der Tunesier / die Tunesierin |
+| {stack}`Uganda \| Uganda` | {stack}`Luganda, Englisch \| Luganda, English` | der Ugander / die Uganderin |
+| {stack}`die Zentralafrikanische Republik \| the Central African Republic` | {stack}`Sango, Französisch \| Sango, French` | der Zentralafrikaner / die Zentralafrikanerin |
 
 ### Verbs
 

@@ -18,20 +18,20 @@ myst:
 
 ### Nouns
 
-| Land | Sprache | Mann | Frau |
-|---|---|---|---|
-| {stack}`Argentinien \| Argentina` | {stack}`Spanisch \| Spanish` | {stack}`der Argentinier \| the Argentinian man` | {stack}`die Argentinierin \| the Argentinian woman` |
-| {stack}`Bolivien \| Bolivia` | {stack}`Spanisch, Quechua \| Spanish, Quechua` | {stack}`der Bolivianer \| the Bolivian man` | {stack}`die Bolivianerin \| the Bolivian woman` |
-| {stack}`Brasilien \| Brazil` | {stack}`Portugiesisch \| Portuguese` | {stack}`der Brasilianer \| the Brazilian man` | {stack}`die Brasilianerin \| the Brazilian woman` |
-| {stack}`Chile \| Chile` | {stack}`Spanisch \| Spanish` | {stack}`der Chilene \| the Chilean man` | {stack}`die Chilenin \| the Chilean woman` |
-| {stack}`Ecuador \| Ecuador` | {stack}`Spanisch \| Spanish` | {stack}`der Ecuadorianer \| the Ecuadorian man` | {stack}`die Ecuadorianerin \| the Ecuadorian woman` |
-| {stack}`Guyana \| Guyana` | {stack}`Englisch \| English` | {stack}`der Guyaner \| the Guyanese man` | {stack}`die Guyanerin \| the Guyanese woman` |
-| {stack}`Kolumbien \| Colombia` | {stack}`Spanisch \| Spanish` | {stack}`der Kolumbianer \| the Colombian man` | {stack}`die Kolumbianerin \| the Colombian woman` |
-| {stack}`Paraguay \| Paraguay` | {stack}`Spanisch, Guaraní \| Spanish, Guaraní` | {stack}`der Paraguayer \| the Paraguayan man` | {stack}`die Paraguayerin \| the Paraguayan woman` |
-| {stack}`Peru \| Peru` | {stack}`Spanisch, Quechua \| Spanish, Quechua` | {stack}`der Peruaner \| the Peruvian man` | {stack}`die Peruanerin \| the Peruvian woman` |
-| {stack}`Suriname \| Suriname` | {stack}`Niederländisch \| Dutch` | {stack}`der Surinamer \| the Surinamese man` | {stack}`die Surinamerin \| the Surinamese woman` |
-| {stack}`Uruguay \| Uruguay` | {stack}`Spanisch \| Spanish` | {stack}`der Uruguayer \| the Uruguayan man` | {stack}`die Uruguayerin \| the Uruguayan woman` |
-| {stack}`Venezuela \| Venezuela` | {stack}`Spanisch \| Spanish` | {stack}`der Venezolaner \| the Venezuelan man` | {stack}`die Venezolanerin \| the Venezuelan woman` |
+| {stack}`Land \| country` | {stack}`Sprache \| language` | {stack}`Mann / Frau \| man / woman` |
+|---|---|---|
+| {stack}`Argentinien \| Argentina` | {stack}`Spanisch \| Spanish` | der Argentinier / die Argentinierin |
+| {stack}`Bolivien \| Bolivia` | {stack}`Spanisch, Quechua \| Spanish, Quechua` | der Bolivianer / die Bolivianerin |
+| {stack}`Brasilien \| Brazil` | {stack}`Portugiesisch \| Portuguese` | der Brasilianer / die Brasilianerin |
+| {stack}`Chile \| Chile` | {stack}`Spanisch \| Spanish` | der Chilene / die Chilenin |
+| {stack}`Ecuador \| Ecuador` | {stack}`Spanisch \| Spanish` | der Ecuadorianer / die Ecuadorianerin |
+| {stack}`Guyana \| Guyana` | {stack}`Englisch \| English` | der Guyaner / die Guyanerin |
+| {stack}`Kolumbien \| Colombia` | {stack}`Spanisch \| Spanish` | der Kolumbianer / die Kolumbianerin |
+| {stack}`Paraguay \| Paraguay` | {stack}`Spanisch, Guaraní \| Spanish, Guaraní` | der Paraguayer / die Paraguayerin |
+| {stack}`Peru \| Peru` | {stack}`Spanisch, Quechua \| Spanish, Quechua` | der Peruaner / die Peruanerin |
+| {stack}`Suriname \| Suriname` | {stack}`Niederländisch \| Dutch` | der Surinamer / die Surinamerin |
+| {stack}`Uruguay \| Uruguay` | {stack}`Spanisch \| Spanish` | der Uruguayer / die Uruguayerin |
+| {stack}`Venezuela \| Venezuela` | {stack}`Spanisch \| Spanish` | der Venezolaner / die Venezolanerin |
 
 ### Verbs
 
