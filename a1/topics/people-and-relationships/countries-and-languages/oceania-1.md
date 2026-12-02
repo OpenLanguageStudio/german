@@ -20,20 +20,20 @@ myst:
 
 | {stack}`Land \| country` | {stack}`Sprache \| language` | {stack}`Mann / Frau \| man / woman` |
 |---|---|---|
-| {stack}`Australien \| Australia` | {stack}`Englisch \| English` | {stack}`der Australier / die Australierin \|` |
-| {stack}`Fidschi \| Fiji` | {stack}`Fidschianisch, Englisch \| Fijian, English` | {stack}`der Fidschianer / die Fidschianerin \|` |
-| {stack}`Kiribati \| Kiribati` | {stack}`Kiribatisch, Englisch \| Gilbertese, English` | {stack}`der Kiribatier / die Kiribatierin \|` |
-| {stack}`die Marshallinseln \| the Marshall Islands` | {stack}`Marshallesisch, Englisch \| Marshallese, English` | {stack}`der Marshaller / die Marshallerin \|` |
-| {stack}`Mikronesien \| Micronesia` | {stack}`Englisch \| English` | {stack}`der Mikronesier / die Mikronesierin \|` |
-| {stack}`Nauru \| Nauru` | {stack}`Nauruisch, Englisch \| Nauruan, English` | {stack}`der Mann aus Nauru / die Frau aus Nauru \|` |
-| {stack}`Neuseeland \| New Zealand` | {stack}`Englisch, Maori \| English, Māori` | {stack}`der Neuseeländer / die Neuseeländerin \|` |
-| {stack}`Palau \| Palau` | {stack}`Palauisch, Englisch \| Palauan, English` | {stack}`der Palauer / die Palauerin \|` |
-| {stack}`Papua-Neuguinea \| Papua New Guinea` | {stack}`Tok Pisin, Englisch \| Tok Pisin, English` | {stack}`der Papua-Neuguineer / die Papua-Neuguineerin \|` |
-| {stack}`die Salomonen \| the Solomon Islands` | {stack}`Pijin, Englisch \| Pijin, English` | {stack}`der Salomoner / die Salomonerin \|` |
-| {stack}`Samoa \| Samoa` | {stack}`Samoanisch, Englisch \| Samoan, English` | {stack}`der Samoaner / die Samoanerin \|` |
-| {stack}`Tonga \| Tonga` | {stack}`Tongaisch, Englisch \| Tongan, English` | {stack}`der Tongaer / die Tongaerin \|` |
-| {stack}`Tuvalu \| Tuvalu` | {stack}`Tuvaluisch, Englisch \| Tuvaluan, English` | {stack}`der Tuvaluer / die Tuvaluerin \|` |
-| {stack}`Vanuatu \| Vanuatu` | {stack}`Bislama, Englisch \| Bislama, English` | {stack}`der Vanuatuer / die Vanuatuerin \|` |
+| {stack}`Australien \| Australia` | {stack}`Englisch \| English` | {stack}`der Australier / die Australierin \| ` |
+| {stack}`Fidschi \| Fiji` | {stack}`Fidschianisch, Englisch \| Fijian, English` | {stack}`der Fidschianer / die Fidschianerin \| ` |
+| {stack}`Kiribati \| Kiribati` | {stack}`Kiribatisch, Englisch \| Gilbertese, English` | {stack}`der Kiribatier / die Kiribatierin \| ` |
+| {stack}`die Marshallinseln \| the Marshall Islands` | {stack}`Marshallesisch, Englisch \| Marshallese, English` | {stack}`der Marshaller / die Marshallerin \| ` |
+| {stack}`Mikronesien \| Micronesia` | {stack}`Englisch \| English` | {stack}`der Mikronesier / die Mikronesierin \| ` |
+| {stack}`Nauru \| Nauru` | {stack}`Nauruisch, Englisch \| Nauruan, English` | {stack}`der Mann aus Nauru / die Frau aus Nauru \| ` |
+| {stack}`Neuseeland \| New Zealand` | {stack}`Englisch, Maori \| English, Māori` | {stack}`der Neuseeländer / die Neuseeländerin \| ` |
+| {stack}`Palau \| Palau` | {stack}`Palauisch, Englisch \| Palauan, English` | {stack}`der Palauer / die Palauerin \| ` |
+| {stack}`Papua-Neuguinea \| Papua New Guinea` | {stack}`Tok Pisin, Englisch \| Tok Pisin, English` | {stack}`der Papua-Neuguineer / die Papua-Neuguineerin \| ` |
+| {stack}`die Salomonen \| the Solomon Islands` | {stack}`Pijin, Englisch \| Pijin, English` | {stack}`der Salomoner / die Salomonerin \| ` |
+| {stack}`Samoa \| Samoa` | {stack}`Samoanisch, Englisch \| Samoan, English` | {stack}`der Samoaner / die Samoanerin \| ` |
+| {stack}`Tonga \| Tonga` | {stack}`Tongaisch, Englisch \| Tongan, English` | {stack}`der Tongaer / die Tongaerin \| ` |
+| {stack}`Tuvalu \| Tuvalu` | {stack}`Tuvaluisch, Englisch \| Tuvaluan, English` | {stack}`der Tuvaluer / die Tuvaluerin \| ` |
+| {stack}`Vanuatu \| Vanuatu` | {stack}`Bislama, Englisch \| Bislama, English` | {stack}`der Vanuatuer / die Vanuatuerin \| ` |
 
 ### Verbs
 
