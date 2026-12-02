@@ -226,6 +226,6 @@ Ich lebe gern in dieser Stadt.
 :::{related-articles}
 a1-how-to-ask-for-and-give-directions
 a1-how-to-say-where-things-are
-a1-grammar-prepositions-praepositionen-mit-kasus
+a1-grammar-prepositions-wechselpraepositionen
 a1-grammar-other-nomen-genus-plural
 :::

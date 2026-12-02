@@ -173,5 +173,5 @@ Der Supermarkt schließt um zwanzig Uhr.
 
 :::{related-articles}
 a1-grammar-cases-akkusativ
-a1-grammar-prepositions-praepositionen-mit-kasus
+a1-grammar-prepositions-akkusativ-praepositionen
 :::

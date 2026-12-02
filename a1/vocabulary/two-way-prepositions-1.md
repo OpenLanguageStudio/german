@@ -204,6 +204,5 @@ Die Bäckerei ist neben der Post.
 
 :::{related-articles}
 a1-grammar-prepositions-wechselpraepositionen
-a1-grammar-prepositions-praepositionen-mit-kasus
 a1-vocabulary-accusative-prepositions-1
 :::

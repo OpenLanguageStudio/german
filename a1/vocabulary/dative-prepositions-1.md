@@ -187,5 +187,5 @@ Kommst du zu meinem Geburtstag?
 
 :::{related-articles}
 a1-grammar-cases-dativ
-a1-grammar-prepositions-praepositionen-mit-kasus
+a1-grammar-prepositions-dativ-praepositionen
 :::

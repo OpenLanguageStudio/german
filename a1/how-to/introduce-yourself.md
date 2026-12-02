@@ -18,6 +18,12 @@ Introducing yourself in German takes a handful of short sentences: a name, where
 
 Who is listening decides the questions. Adults met for the first time, staff in offices and shops, and new colleagues get the formal *Sie*. Friends, family, children and other people in a course get the informal *du*. The sentences about oneself stay the same either way. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers the choice in full.
 
+## When to use it
+
+- Meeting someone for the first time (course, work, neighbours, a party)
+- Checking in somewhere and giving personal details
+- Answering the most common first questions people ask a learner
+
 ## Key phrases
 
 ### Name, origin and home
