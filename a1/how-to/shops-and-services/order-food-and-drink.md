@@ -21,13 +21,11 @@ The staff ask most of the questions, so ordering is mostly answering them. The q
 :::{admonition} When to use it
 :class: note
 - [Dinner in a restaurant](#a1-topics-dinner-in-a-restaurant)
-- [A coffee at a café counter](#a1-topics-at-a-cafe-counter)
+- [Coffee at a café](#a1-topics-coffee-at-a-cafe)
 - [Lunch at a bakery](#a1-topics-at-a-bakery)
 :::
 
-## Key phrases
-
-### Ordering
+## Giving the order
 
 | Phrase | Notes |
 |---|---|
@@ -38,44 +36,6 @@ The staff ask most of the questions, so ordering is mostly answering them. The q
 | {stack}`Für mich …, bitte. \| … for me, please.` | ordering at a table of several |
 | {stack}`Ich nehme … \| I'll have …` | more direct; common once the choice is made |
 | {stack}`Zum Mitnehmen. / Für hier. \| To take away. / To have here.` | in cafés and bakeries |
-
-### Staff questions
-
-The questions are the same in both registers. Only the verb ending and the word for "you" change. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers which one to use.
-
-:::::{tab-set}
-
-::::{tab-item} Formal (Sie)
-:::{ol-examples}
-:presenters: roman
-Was {verb}`möchten` {pronoun}`Sie` trinken?
-: What would you like to drink?
-
-{verb}`Möchten` {pronoun}`Sie` schon bestellen?
-: Would you like to order now?
-
-{verb}`Möchten` {pronoun}`Sie` noch etwas?
-: Would you like anything else?
-:::
-::::
-
-::::{tab-item} Informal (du)
-:::{ol-examples}
-:presenters: deniz
-Was {verb}`möchtest` {pronoun}`du` trinken?
-: What would you like to drink?
-
-{verb}`Möchtest` {pronoun}`du` schon bestellen?
-: Would you like to order now?
-
-{verb}`Möchtest` {pronoun}`du` noch etwas?
-: Would you like anything else?
-:::
-::::
-
-:::::
-
-## Giving the order
 
 *Haben*, *möchten* and *nehmen* all take the [accusative](#a1-grammar-cases-akkusativ), and so does the short order with *bitte*. A {term}`masculine` dish or drink changes its article. *Der Kaffee* becomes *einen Kaffee*, and *der Fisch* becomes *den Fisch*,
 
@@ -164,6 +124,14 @@ Das ist alles, danke.
 
 Before ordering, one short question about a dish is often enough. Most start with *Ist …?*, *Gibt es …?* or *Haben Sie …?*
 
+| Phrase | Notes |
+|---|---|
+| {stack}`Gibt es …? \| Is there …?` | *es gibt* asks what the kitchen has |
+| {stack}`Haben Sie …? \| Do you have …?` | for something not on the menu |
+| {stack}`Ist … vegetarisch? \| Is … vegetarian?` | the dish with its article: *Ist der Salat …?* |
+| {stack}`Ist da … drin? \| Is there … in it?` | *drin* means "in it"; works for any ingredient |
+| {stack}`Was können Sie empfehlen? \| What can you recommend?` | lets the staff choose |
+
 :::{audio-examples}
 :track: a1/how-to/order-food-and-drink-questions
 :mode: examples
@@ -175,8 +143,8 @@ Before ordering, one short question about a dish is often enough. Most start wit
 Was gibt es heute?
 : What is there today?
 
-Was können Sie empfehlen?
-: What can you recommend?
+Ist da Milch drin?
+: Is there milk in it?
 
 Ist der Salat vegetarisch?
 : Is the salad vegetarian?
@@ -209,7 +177,41 @@ Nein, danke, ich bin satt.
 : No, thank you, I'm full.
 :::
 
-## Understanding the staff
+## Understanding staff
+
+The questions are the same in both registers. Only the verb ending and the word for "you" change. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers which one to use.
+
+:::::{tab-set}
+
+::::{tab-item} Formal (Sie)
+:::{ol-examples}
+:presenters: roman
+Was {verb}`möchten` {pronoun}`Sie` trinken?
+: What would you like to drink?
+
+{verb}`Möchten` {pronoun}`Sie` schon bestellen?
+: Would you like to order now?
+
+{verb}`Möchten` {pronoun}`Sie` noch etwas?
+: Would you like anything else?
+:::
+::::
+
+::::{tab-item} Informal (du)
+:::{ol-examples}
+:presenters: deniz
+Was {verb}`möchtest` {pronoun}`du` trinken?
+: What would you like to drink?
+
+{verb}`Möchtest` {pronoun}`du` schon bestellen?
+: Would you like to order now?
+
+{verb}`Möchtest` {pronoun}`du` noch etwas?
+: Would you like anything else?
+:::
+::::
+
+:::::
 
 The staff's lines follow the visit, from the table to the dessert. *Was darf es sein?* is a set phrase for "What would you like?", heard at counters and tables alike.
 
@@ -237,8 +239,8 @@ Hier ist die Speisekarte.
 Was möchten Sie trinken?
 : What would you like to drink?
 
-Stilles oder sprudelndes Wasser?
-: Still or sparkling water?
+Still oder mit Kohlensäure?
+: Still or sparkling?
 
 Möchten Sie schon bestellen?
 : Would you like to order now?
