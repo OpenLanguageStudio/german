@@ -34,8 +34,6 @@ Anna turns a year older on Saturday and wants Jonas there.
 
 The *Betreff* already asks the question, and the occasion and plan come together. The start time stands alone, where nobody can miss it. *Bring gern ... mit* makes the invitation generous without ceremony.
 
-### Hear it in practice
-
 :::{audio-examples}
 :track: a1/writing/email-informal-2
 :presenters: emilia

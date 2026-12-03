@@ -34,8 +34,6 @@ The heating in Anna's flat stopped working yesterday, and winter is not waiting.
 
 The address comes first, because a landlord with many flats needs to know which one. *Seit gestern* dates the problem. *Können Sie bitte jemanden schicken?* asks for concrete action, and the availability line saves a round of scheduling emails.
 
-### Hear it in practice
-
 :::{audio-examples}
 :track: a1/writing/email-formal-3
 :presenters: emilia

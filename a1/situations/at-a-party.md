@@ -16,8 +16,6 @@ myst:
 
 Sam has come to Julia's birthday party with her brother Lukas, who works with him. At a party where he knows almost nobody, he starts talking to Roman, an old friend of Julia's.
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/situations/at-a-party
 :title: Auf einer Party

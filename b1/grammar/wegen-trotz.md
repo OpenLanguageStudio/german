@@ -158,10 +158,6 @@ In colloquial speech, especially in southern Germany, Austria, and Switzerland, 
 For **feminine and plural nouns**, the dative and genitive article forms happen to look the same (*der* in both cases), so the distinction only shows up clearly with masculine and neuter nouns. In formal writing and exams, always use the **genitive**.
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: b1/grammar/praposition-wegen
 :presenters: emilia

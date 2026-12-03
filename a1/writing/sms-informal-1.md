@@ -27,8 +27,6 @@ Julia is ill and has to cancel tonight's cinema plan with Lina.
 
 *Es tut mir leid, aber ...* opens the cancellation before the excuse. The reason is one short sentence, and the counter-offer shows that the friendship matters more than the evening. Lina's reply shows the other side: sympathy, acceptance and a warm imperative.
 
-### Hear it in practice
-
 :::{audio-examples}
 :track: a1/writing/sms-informal-1
 :presenters: emilia, lina

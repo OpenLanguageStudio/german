@@ -115,10 +115,6 @@ When it comes second, the word order is normal:
 *Er ging spazieren, nachdem er gegessen hatte.*
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: b1/grammar/plusquamperfekt
 :presenters: emilia

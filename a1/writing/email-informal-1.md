@@ -34,8 +34,6 @@ Lena has just moved to Leipzig, and Anna wants to hear everything.
 
 The greeting *Liebe Lena* fits a woman, and a male friend gets *Lieber Jonas*. The questions invite an answer, one short paragraph gives news, and the close is warm. After the greeting comma, the first line continues in lowercase (*wie geht es dir?*).
 
-### Hear it in practice
-
 :::{audio-examples}
 :track: a1/writing/email-informal-1
 :presenters: emilia

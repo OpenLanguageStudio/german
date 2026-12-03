@@ -184,10 +184,6 @@ Er sucht die Leute, **die** ihm helfen.
 Dative and genitive relative clauses (for example with *dem/der/dessen/deren*) are B1 topics. This page focuses only on nominative and accusative forms at A2.
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/relativsatze-im-nominativ
 :presenters: emilia

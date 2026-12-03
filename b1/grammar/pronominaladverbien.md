@@ -118,10 +118,6 @@ Er hat mir erklärt, wie das System funktioniert. Ich bin immer noch verwirrt **
 A Pronominaladverb can also introduce a **dass-clause** or an **infinitive clause with zu**, for example: *Ich hoffe darauf, dass er anruft.* This use is covered separately in the article on verbs with prepositions.
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: b1/grammar/pronomen-und-prapositionen-uber-personen-sprechen
 :presenters: emilia

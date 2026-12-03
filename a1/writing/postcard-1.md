@@ -30,8 +30,6 @@ Anna is at the seaside in Italy and writes to her grandmother.
 
 *Viele Grüße aus ...* always comes first. The present tense carries the holiday, with one *waren* for the day trip. *Ich bringe dir etwas mit!* is the small promise before the close.
 
-### Hear it in practice
-
 :::{audio-examples}
 :track: a1/writing/postcard-1
 :presenters: emilia

@@ -74,8 +74,6 @@ emilia: {article}`Dieser` Bus hier.
 | Accusative | de**n** → welch**en** | di**e** → welch**e** | da**s** → welch**es** | di**e** → welch**e** |
 | Dative | de**m** → welch**em** | de**r** → welch**er** | de**m** → welch**em** | de**n** → welch**en** |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/grammar/dieser-welcher
 :mode: dialogue

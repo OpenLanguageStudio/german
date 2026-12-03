@@ -32,8 +32,6 @@ Anna spent a weekend at her aunt's and sends a card after getting home.
 
 The thanks come first and say what they are for (*für das schöne Wochenende*). Each thank-you gets one concrete detail, as in *ich lese es jeden Abend*. The invitation back (*Komm uns bald besuchen!*) turns gratitude into the next plan.
 
-### Hear it in practice
-
 :::{audio-examples}
 :track: a1/writing/postcard-3
 :presenters: emilia

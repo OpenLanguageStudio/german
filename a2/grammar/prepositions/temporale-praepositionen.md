@@ -310,10 +310,6 @@ Three very common chunks to memorise:
 If you learn these as fixed phrases, speaking about time becomes much faster.
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/temporale-prapositionen
 :presenters: emilia

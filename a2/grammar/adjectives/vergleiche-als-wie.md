@@ -127,10 +127,6 @@ Das Hotel ist **nicht so weit weg wie** das andere.
 After *nicht so...wie*, the adjective is always in its **positive form**, never the comparative. It is tempting to say *nicht so größer wie*, but that is wrong. The *-er* ending belongs with *als* only.
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/vergleiche-mit-als-und-wie
 :presenters: emilia

@@ -181,10 +181,6 @@ Sie trinkt den Kaffee mit **warm**er Milch.
 : She drinks her coffee with warm milk. (fem, no article – **-er**)
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/adjektivendungen-nominativ
 :presenters: emilia

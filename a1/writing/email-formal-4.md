@@ -36,8 +36,6 @@ Anna has found an ad for a flat in the Parkstraße and wants a viewing.
 
 The *Betreff* names the ad, so the reader knows which flat it concerns. The questions are numbered and easy to answer, and the viewing request comes with concrete days.
 
-### Hear it in practice
-
 :::{audio-examples}
 :track: a1/writing/email-formal-4
 :presenters: emilia

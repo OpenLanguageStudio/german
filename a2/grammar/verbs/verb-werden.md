@@ -207,10 +207,6 @@ Do not confuse:
 - **worden** (passive forms, B1 topic)
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/das-verb-werden
 :presenters: emilia

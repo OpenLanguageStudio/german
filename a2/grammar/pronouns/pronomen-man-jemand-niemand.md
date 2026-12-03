@@ -144,10 +144,6 @@ Do not use *man* as an object.
 - Ich sehe **niemanden** ✅
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/pronomen-man-jemand-und-niemand
 :presenters: emilia

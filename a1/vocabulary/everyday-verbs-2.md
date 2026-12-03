@@ -32,10 +32,6 @@ These are {term}`irregular verbs <irregular verb>`: the {term}`stem <verb stem>`
 
 Three change families, all represented: a → ä (*fahren, schlafen, laufen*), e → i (*essen, sprechen, helfen, nehmen, geben*), and e → ie (*sehen, lesen*). *Nehmen* changes consonants too: *du nimmst, er nimmt*.
 
-## Hear it in practice
-
-Every pair puts the changed form in *du* or *er/sie/es* next to an unchanged person. A short review at the end repeats four of the verbs in the {term}`Perfekt` and the {term}`imperative`.
-
 :::{audio-examples}
 :track: a1/vocabulary/everyday-verbs-2
 :presenters: emilia

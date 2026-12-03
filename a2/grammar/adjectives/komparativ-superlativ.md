@@ -180,10 +180,6 @@ Diese Woche haben wir **am meisten** Hausaufgaben.
 - Ich spiele **am liebsten** Volleyball. *(I most of all enjoy playing volleyball.)*
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/adjektive-komparativ-und-superlativ
 :presenters: emilia

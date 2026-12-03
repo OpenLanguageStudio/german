@@ -60,8 +60,6 @@ Nein, nur fünf Minuten zu Fuß.
 
 *Erste*, *zweite* and *dritte* count the streets. They are ordinal numbers, the numbers that also [say a date](#a1-how-to-tell-the-time-and-day).
 
-## Hear it in practice
-
 A short question gets a short answer. When an answer goes past too fast, *Wie bitte?* and a repeat of the key word bring it back: *Links oder rechts?*
 
 :::{audio-examples}

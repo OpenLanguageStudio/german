@@ -245,10 +245,6 @@ If the word introduces a new clause, use **dass**. If it points to a thing or is
 
 Use the following link to practice this section.
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/nebensatz-mit-dass
 :presenters: emilia

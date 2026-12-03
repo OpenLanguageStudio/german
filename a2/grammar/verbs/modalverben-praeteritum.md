@@ -256,10 +256,6 @@ Ich {verb}`müsste` eigentlich früher aufstehen. *(Konjunktiv II, moral obligat
 - *Sie mußten warten.* → **Sie mussten warten.** (in modern German, use -ss- after a short vowel, not -ß-)
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/modalverben-im-prateritum
 :presenters: emilia

@@ -152,10 +152,6 @@ You can ask for each object separately. Ask *Wem?* for the dative person and *Wa
 In answers, keep the same logic: dative answers *Wem?*, accusative answers *Was?*. This helps you check your own sentence.
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/verben-mit-dativ-und-akkusativ
 :presenters: emilia

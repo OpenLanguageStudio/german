@@ -142,10 +142,6 @@ Umgangssprachlich: Ich komme nicht, weil ich bin krank.
 For A2 learners: actively produce the standard pattern with verb-final *weil*. Understand colloquial *weil + V2*, but avoid using it in writing and exams.
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/nebensatz-mit-weil
 :presenters: emilia

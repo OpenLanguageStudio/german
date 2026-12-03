@@ -31,8 +31,6 @@ Anna's grandfather has a birthday, and a card is on its way.
 
 Two formulas open the card: *Alles Gute zum Geburtstag* and *Ich wünsche dir ...*. The personal middle asks about the day and promises a visit. The sign-off *Deine Anna* (a man writes *Dein*) suits family and close friends.
 
-### Hear it in practice
-
 :::{audio-examples}
 :track: a1/writing/postcard-2
 :presenters: emilia

@@ -207,10 +207,6 @@ Gehen Sie {prep}`um` {akk}`das` Hotel herum, dann sehen Sie den Eingang.
 : Go around the hotel, then you will see the entrance.
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/lokale-prapositionen-mit-dativ
 :presenters: emilia

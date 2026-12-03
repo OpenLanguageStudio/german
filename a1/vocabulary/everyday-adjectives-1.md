@@ -42,10 +42,6 @@ An adjective is a word that describes a {term}`noun`, and pairs are the quickest
 
 *Schön*, *müde*, *glücklich* and *wichtig* stand alone in this pack.
 
-## Hear it in practice
-
-Each pair comes as two neighbouring sentences, so the contrast does the teaching: the house is big, the flat is small. Listen for the rhythm of the pairs.
-
 :::{audio-examples}
 :track: a1/vocabulary/everyday-adjectives-1
 :presenters: emilia

@@ -242,10 +242,6 @@ Ich liebe {akk}`das` Wetter hier im Sommer.
 : I love the weather here in summer.
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/akkusativ-grundlagen
 :presenters: emilia

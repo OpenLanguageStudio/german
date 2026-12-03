@@ -34,10 +34,6 @@ The {term}`verbs <verb>` follow the gardening year: *pflanzen* to plant, *gieße
 
 *Wachsen* is a vowel-changer: *der Baum wächst*. The rest of the verbs behave themselves.
 
-## Hear it in practice
-
-A gardening year in miniature: planting in spring, watering in summer, cutting in autumn, and the apples as the reward.
-
 :::{audio-examples}
 :track: a1/vocabulary/in-the-garden-1
 :presenters: emilia

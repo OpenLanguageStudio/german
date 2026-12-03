@@ -160,10 +160,6 @@ The full genitive patterns come at B1 level.
 If you want to express possession now and full genitive feels difficult, keep using the A2-safe options from this page: **Toms Buch** and **das Buch von Tom**.
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/genitiv-mit-namen
 :presenters: emilia

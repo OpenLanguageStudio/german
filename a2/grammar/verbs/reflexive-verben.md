@@ -151,10 +151,6 @@ Wir treffen {pronoun}`uns` morgen im Park.
 When a sentence has a modal verb (like *müssen*, *können*, *wollen*), the conjugated verb is the modal. The reflexive pronoun still follows the modal, not the infinitive at the end: *Du musst **dich** beeilen.* not *Du musst beeilen dich.*
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/reflexive-verben
 :presenters: emilia

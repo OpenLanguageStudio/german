@@ -104,8 +104,6 @@ In spoken German, *während* is frequently used with dative instead of genitive:
 Both forms are widely understood, but written German at B1 level and above uses the genitive form.
 :::
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: b1/grammar/temporale-prapositionen-mit-dativ
 :presenters: emilia

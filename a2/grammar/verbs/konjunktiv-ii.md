@@ -171,10 +171,6 @@ Practice
 
 Use the following link to practice this section.
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/konjunktiv-ii-sollte-fur-ratschlage
 :presenters: emilia

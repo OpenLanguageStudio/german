@@ -241,8 +241,6 @@ Er {verb}`wollte` die Stelle, aber er {verb}`durfte` sich nicht bewerben.
 : He wanted the job, but he wasn't allowed to apply.
 :::
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: b1/grammar/prateritum
 :presenters: emilia

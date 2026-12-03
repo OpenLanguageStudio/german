@@ -170,10 +170,6 @@ Do not mix this with two-way prepositions (*Wechselpräpositionen*). For *ohne* 
 
 Use the following link to practice this section.
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/prapositionen-ohne-und-mit
 :presenters: emilia

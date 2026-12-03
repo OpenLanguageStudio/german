@@ -96,8 +96,6 @@ After a comparative, always use *als*, never *wie*: *größer **als***, not *gr�
 
 Comparisons with *nicht so ... wie* sound more polite than a direct negative comparative. *Die Wohnung ist nicht so hell wie die andere* is gentler than *Die Wohnung ist dunkler*. In shops and when giving opinions, *gefällt mir besser* and *finde ich besser* are the everyday choices.
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/how-to/compare-things
 :presenters: emilia

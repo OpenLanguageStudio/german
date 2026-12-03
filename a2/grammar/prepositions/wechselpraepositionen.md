@@ -206,10 +206,6 @@ Sie sitzt {prep}`am` Schreibtisch und arbeitet.
 Other contractions also exist – *aufs*, *vors*, *hinters*, *übers*, *unters*, but these are mostly spoken shortcuts and less predictable. Focus on *im*, *ins*, *am*, and *ans* first. They are the ones you will see and hear most often.
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/wechselprapositionen-wohin-und-wo
 :presenters: emilia

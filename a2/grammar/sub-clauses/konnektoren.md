@@ -161,10 +161,6 @@ Er schläft nicht gut, {conj}`weil` er viel Stress {verb}`hat`.
 In everyday spoken German, **weil** is more natural and more frequent. **Denn** is fine too, but appears more often in writing. At A2 level, the most important thing is to keep the word order correct, and never put **denn** at the start of a sentence.
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/konnektor-denn
 :presenters: emilia

@@ -145,10 +145,6 @@ Er war **so** müde, **dass** er im Zug eingeschlafen ist.
 When you speak, choose the connector based on what you want to emphasize: the reason (**weil**) or the result (**deshalb/sodass**).
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: b1/grammar/folgen-ausdrucken-mit-deswegen-darum-deshalb
 :presenters: emilia

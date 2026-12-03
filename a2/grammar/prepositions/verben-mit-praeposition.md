@@ -165,10 +165,6 @@ Many fixed-preposition verbs are reflexive: *sich freuen auf*, *sich freuen übe
 Questions about the prepositional object often use **wo(r)-** forms for things, for example: *Worauf wartest du?*, *Woran denkst du?*, *Worüber sprecht ihr?* This is covered in the W-Fragen lesson.
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/verben-mit-praposition
 :presenters: emilia

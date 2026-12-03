@@ -35,10 +35,6 @@ Germans plan their beach holidays with care, and these words follow them from th
 
 Note the German quirk: *die Sonnenbrille* is {term}`singular`, one item, unlike English "sunglasses".
 
-## Hear it in practice
-
-One beach day from arrival to ice cream, with the holiday postcard vocabulary along for the ride.
-
 :::{audio-examples}
 :track: a1/vocabulary/at-the-beach-1
 :presenters: emilia

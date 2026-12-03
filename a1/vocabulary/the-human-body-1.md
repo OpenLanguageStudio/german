@@ -35,10 +35,6 @@ The pack pairs the body parts with *wehtun*, the {term}`verb` that turns any of 
 
 The paired parts (*Augen, Ohren, Hände, Arme, Beine, Füße*) live mostly in the plural, so the track serves several of them that way.
 
-## Hear it in practice
-
-One sentence per word, with *wehtun* returning across different body parts, exactly as it will at the doctor's.
-
 :::{audio-examples}
 :track: a1/vocabulary/the-human-body-1
 :presenters: emilia

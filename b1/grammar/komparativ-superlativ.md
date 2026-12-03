@@ -204,10 +204,6 @@ Entschuldigung, wo ist **die nächste** Bushaltestelle?
 : Excuse me, where is the nearest bus stop?
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: b1/grammar/komparativ-vor-nomen-nominativ
 :presenters: emilia

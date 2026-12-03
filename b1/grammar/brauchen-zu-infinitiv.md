@@ -95,10 +95,6 @@ Sentences with **nur brauchen + zu + Inf.** often carry a reassuring tone, you'r
 - "Du **brauchst** nur kurz **zu warten**." *(Just wait a moment.)*
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: b1/grammar/brauchen-zu-infinitiv
 :presenters: emilia
