@@ -53,7 +53,7 @@ Ich würde gern {article}`den` Fisch nehmen.
 Other dishes keep their article: *eine Cola*, *ein Wasser*, *die Suppe*.
 
 :::{important}
-*Ich will …* sounds like a demand when ordering, though "I want" is fine in English. Order with *Ich hätte gern …*, [*Ich möchte …*](#a1-grammar-verbs-modalverben) or *Ich würde gern … nehmen*.
+*Ich will …* sounds like a demand when ordering, though English speakers say "I want" without a second thought. Order with *Ich hätte gern …*, [*Ich möchte …*](#a1-grammar-verbs-modalverben) or *Ich würde gern … nehmen*.
 :::
 
 :::{audio-examples}
@@ -73,7 +73,7 @@ Ich hätte gern ein Wasser, bitte.
 Ich möchte einen Tee, bitte.
 : I'd like a tea, please.
 
-Ich möchte die Linsensuppe.
+Ich möchte die Suppe.
 : I'd like the lentil soup.
 
 Ich würde gern den Fisch nehmen.
@@ -85,11 +85,8 @@ Ich würde gern einen Salat nehmen.
 Einen Cappuccino, bitte.
 : A cappuccino, please.
 
-Eine Cola, bitte.
-: A cola, please.
-
-Ein Stück Käsekuchen, bitte.
-: A piece of cheesecake, please.
+Ein Stück Kuchen, bitte.
+: A piece of cake, please.
 
 Ein stilles Wasser, bitte.
 : A still water, please.
@@ -153,7 +150,7 @@ Before ordering, one short question about a dish is often enough. Most start wit
 | {stack}`Was können Sie empfehlen? \| What can you recommend?` | lets the staff choose |
 | {stack}`Ich habe eine Allergie gegen … \| I'm allergic to …` | with the noun *Allergie* |
 | {stack}`Ich bin allergisch gegen … \| I'm allergic to …` | with the adjective *allergisch*; both are common |
-| {stack}`Ist das glutenfrei? \| Is that gluten-free?` | also *laktosefrei*, "lactose-free" |
+| {stack}`Ist das glutenfrei? \| Is that gluten-free?` | *-frei* means "without" |
 | {stack}`Ohne …, bitte. \| Without …, please.` | leaves an ingredient out |
 
 :::{audio-examples}
@@ -170,6 +167,9 @@ Was gibt es heute?
 Ist da Milch drin?
 : Is there milk in it?
 
+Was können Sie empfehlen?
+: What can you recommend?
+
 Ich habe eine Allergie gegen Erdnüsse.
 : I'm allergic to peanuts.
 
@@ -184,9 +184,6 @@ Sind da Nüsse drin?
 
 Ist das glutenfrei?
 : Is that gluten-free?
-
-Ich darf kein Gluten essen.
-: I can't eat gluten.
 
 Die Pizza ohne Käse, bitte.
 : The pizza without cheese, please.
@@ -211,9 +208,6 @@ Was ist das?
 
 Ist die Suppe heiß?
 : Is the soup hot?
-
-Wie groß ist die Pizza?
-: How big is the pizza?
 
 Es schmeckt sehr gut.
 : It tastes very good.
@@ -335,7 +329,7 @@ Zum Mitnehmen oder für hier?
 :::{admonition} Common mistakes
 :class: caution
 
-- Keeping *der* for a masculine dish: the dish ordered is in the accusative. It is **Einen** Kaffee, bitte and Ich nehme **den** Fisch (learn more in [The accusative case](#a1-grammar-cases-akkusativ)).
+- Keeping *der* for a masculine dish: the dish ordered is in the [accusative](#a1-grammar-cases-akkusativ). It is **Einen** Kaffee, bitte and Ich nehme **den** Fisch.
 - Asking for *das Menü*: it usually means a set meal. The list of dishes is **die Speisekarte**.
 :::
 
