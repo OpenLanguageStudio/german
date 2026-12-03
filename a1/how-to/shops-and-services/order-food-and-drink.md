@@ -31,7 +31,7 @@ The staff ask most of the questions, so ordering is mostly answering them. The q
 |---|---|
 | {stack}`Ich hätte gern … \| I'd like …` | the most common polite way to order |
 | {stack}`Ich möchte … \| I'd like …` | just as polite |
-| {stack}`Ich würde gern … nehmen. \| I'd like to have …` | just as common; *nehmen* goes to the end |
+| {stack}`Ich würde gern … nehmen. \| I'd like to have …` | also common; *nehmen* goes to the end |
 | {stack}`Einen …, bitte. \| A …, please.` | the shortest order: the thing alone, then *bitte* |
 | {stack}`Für mich …, bitte. \| … for me, please.` | ordering at a table of several |
 | {stack}`Ich nehme … \| I'll have …` | more direct; common once the choice is made |
@@ -39,7 +39,7 @@ The staff ask most of the questions, so ordering is mostly answering them. The q
 | {stack}`Noch mal das Gleiche, bitte. \| The same again, please.` | a second round for the table |
 | {stack}`Zum Mitnehmen. / Für hier. \| To take away. / To have here.` | in cafés and bakeries |
 
-*Haben*, *möchten* and *nehmen* all take the [accusative](#a1-grammar-cases-akkusativ), and so does the short order with *bitte*. A {term}`masculine` dish or drink changes its article. *Der Kaffee* becomes *einen Kaffee*, and *der Fisch* becomes *den Fisch*,
+*Haben*, *möchten* and *nehmen* all take the [accusative](#a1-grammar-cases-akkusativ), and so does the short order with *bitte*. A {term}`masculine` dish or drink changes its article. *Der Kaffee* becomes *einen Kaffee*, and *der Fisch* becomes *den Fisch*.
 
 :::{ol-examples}
 :presenters: lina
@@ -151,8 +151,8 @@ Before ordering, one short question about a dish is often enough. Most start wit
 | {stack}`Ist … vegetarisch? \| Is … vegetarian?` | the dish with its article: *Ist der Salat …?* |
 | {stack}`Ist da … drin? \| Is there … in it?` | *drin* means "in it"; works for any ingredient |
 | {stack}`Was können Sie empfehlen? \| What can you recommend?` | lets the staff choose |
-| {stack}`Ich habe eine Allergie gegen … \| I'm allergic to …` | the most common way to say it |
-| {stack}`Ich bin allergisch gegen … \| I'm allergic to …` | just as common |
+| {stack}`Ich habe eine Allergie gegen … \| I'm allergic to …` | with the noun *Allergie* |
+| {stack}`Ich bin allergisch gegen … \| I'm allergic to …` | with the adjective *allergisch*; both are common |
 | {stack}`Ist das glutenfrei? \| Is that gluten-free?` | also *laktosefrei*, "lactose-free" |
 | {stack}`Ohne …, bitte. \| Without …, please.` | leaves an ingredient out |
 
@@ -258,10 +258,10 @@ Was {verb}`möchtest` {pronoun}`du` trinken?
 
 :::::
 
-The staff's lines follow the visit, from the table to the dessert. *Was darf es sein?* is a set phrase for "What would you like?", heard at counters and tables alike.
+The staff's lines follow a restaurant visit, from the door to the dessert. The last two are counter questions from a café. *Was darf es sein?* is a set phrase for "What would you like?", heard at counters and tables alike.
 
 :::{culture-note}
-In Germany staff come to the table to take the order. People catch their eye or say *Entschuldigung!* rather than waving or calling across the room.
+In a restaurant in Germany, staff come to the table to take the order. People catch their eye or say *Entschuldigung!* rather than waving or calling across the room.
 :::
 
 :::{audio-examples}
@@ -299,12 +299,6 @@ Möchten Sie eine Vorspeise?
 Und als Hauptgericht?
 : And as a main course?
 
-Groß oder klein?
-: Large or small?
-
-Zum Mitnehmen oder für hier?
-: To take away or to have here?
-
 Schmeckt es Ihnen?
 : Are you enjoying it?
 
@@ -319,6 +313,12 @@ Möchten Sie noch etwas?
 
 Darf es noch etwas sein?
 : Will there be anything else?
+
+Groß oder klein?
+: Large or small?
+
+Zum Mitnehmen oder für hier?
+: To take away or to have here?
 :::
 
 ## Summary
@@ -335,7 +335,7 @@ Darf es noch etwas sein?
 :::{admonition} Common mistakes
 :class: caution
 
-- Keeping *der* for a masculine dish: the dish ordered is in the [accusative](#a1-grammar-cases-akkusativ), so it is **Einen** Kaffee, bitte and Ich nehme **den** Fisch.
+- Keeping *der* for a masculine dish: the dish ordered is in the accusative. It is **Einen** Kaffee, bitte and Ich nehme **den** Fisch (learn more in [The accusative case](#a1-grammar-cases-akkusativ)).
 - Asking for *das Menü*: it usually means a set meal. The list of dishes is **die Speisekarte**.
 :::
 
