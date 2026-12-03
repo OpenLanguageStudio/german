@@ -173,10 +173,6 @@ Ich wünschte, ich {verb}`hätte` mehr Urlaub.
 **Ich wünschte, ich ...** is a great phrase for expressing regrets or longings: *Ich wünschte, ich könnte besser singen.* (I wish I could sing better.) The verb after *ich wünschte* is always Konjunktiv II, placed at the end.
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: b1/grammar/konjunktiv-ii-review
 :presenters: emilia

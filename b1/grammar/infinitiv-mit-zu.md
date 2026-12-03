@@ -156,10 +156,6 @@ Some noun expressions are close in meaning to a single verb. Compare:
 Both are correct. The noun version is common in writing and formal speech.
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: b1/grammar/infinitiv-mit-zu-nach-bestimmten-verben
 :presenters: emilia

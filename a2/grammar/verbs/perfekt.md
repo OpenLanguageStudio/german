@@ -206,10 +206,6 @@ learn each verb as a set of three: **infinitive → Partizip II → auxiliary**
 (e.g. *schreiben → geschrieben → haben*, *gehen → gegangen → sein*).
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/perfekt-mit-haben
 :presenters: emilia

@@ -121,10 +121,6 @@ Do not use *als* for future time. *Als* is only for one-time past situations.
 
 Use the following link to practice this section.
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/nebensatz-mit-wenn
 :presenters: emilia

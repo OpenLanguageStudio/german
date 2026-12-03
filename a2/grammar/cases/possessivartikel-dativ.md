@@ -159,10 +159,6 @@ Gegenüber **{dativ}`Ihrem`** Hotel ist ein kleines Museum.
 In spoken German, contractions are very common: *bei dem* → *beim*, *von dem* → *vom*, *zu dem* → *zum*, *zu der* → *zur*. The possessive form stays unchanged: *bei meiner Kollegin*, *von seinem Vater*, *zu unserem Termin*.
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/possessivartikel-im-dativ
 :presenters: emilia

@@ -32,10 +32,6 @@ This vocabulary pairs the core wardrobe with the six colours German uses first, 
 
 *Tragen* changes its vowel (*er trägt*), and *anziehen* is {term}`separable <separable verb>` (*Ich ziehe die Jacke an*).
 
-## Hear it in practice
-
-Colours ride along with the clothes in most sentences, so both sets settle in together; the everyday {term}`plurals <plural>` (*Schuhe, Kleider*) get their own turns.
-
 :::{audio-examples}
 :track: a1/vocabulary/clothes-and-colours-1
 :presenters: emilia

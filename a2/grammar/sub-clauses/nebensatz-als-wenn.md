@@ -115,10 +115,6 @@ Minimal pairs help you see the contrast in the same situation:
 This article covers only temporal {conj}`als` (= "when" in one-time past contexts). German {conj}`als` also has other uses, for example comparison: "Er ist größer als ich." That is a different topic.
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/nebensatze-mit-als-und-wenn
 :presenters: emilia

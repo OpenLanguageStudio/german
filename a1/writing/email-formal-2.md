@@ -34,8 +34,6 @@ Anna has a sore throat and writes to the practice for an appointment.
 
 The request stands in the first line, and *seit* says how long the symptoms have lasted. Concrete times replace a vague "whenever", and the phone number lets the clinic settle it in one call. *Sehr geehrte Damen und Herren* is correct whenever the reader has no name.
 
-### Hear it in practice
-
 :::{audio-examples}
 :track: a1/writing/email-formal-2
 :presenters: emilia

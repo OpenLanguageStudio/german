@@ -32,10 +32,6 @@ The park is where German cities breathe, with children on the playground and som
 | {stack}`spielen \| to play` | |
 | {stack}`sitzen \| to sit` | |
 
-## Hear it in practice
-
-One green afternoon in seventeen sentences: trees and flowers, the playground, a bench with a view.
-
 :::{audio-examples}
 :track: a1/vocabulary/at-the-park-1
 :presenters: emilia

@@ -133,10 +133,6 @@ For this A2 pattern, do not start a sentence with a {conj}`damit` clause or an {
 
 Use the following link to practice this section.
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/nebensatz-mit-damit
 :presenters: emilia

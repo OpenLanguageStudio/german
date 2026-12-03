@@ -32,10 +32,6 @@ The pack names the scene, the places and the things people use. The {term}`verbs
 | {stack}`verlieren \| to lose` | |
 | {stack}`trainieren \| to train` | |
 
-## Hear it in practice
-
-A sporting week: training, the match, the pool, and both possible endings of the game.
-
 :::{audio-examples}
 :track: a1/vocabulary/sports-and-games-1
 :presenters: emilia

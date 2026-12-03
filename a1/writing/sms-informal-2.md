@@ -27,8 +27,6 @@ Lina is stuck at work, and her daughter Lana has football practice and a broken 
 
 *Kannst du mir helfen?* flags a favour before the details, and the situation takes one sentence. *Vielleicht* keeps the request soft. The concrete facts let Tobias say yes without a follow-up question, and his *Soll ich ...?* reply shows the helper's side.
 
-### Hear it in practice
-
 :::{audio-examples}
 :track: a1/writing/sms-informal-2
 :presenters: lina, tobias

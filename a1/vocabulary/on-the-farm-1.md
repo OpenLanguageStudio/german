@@ -33,10 +33,6 @@ The pack names the animals, the workplace and what the farm produces. Most anima
 | {stack}`früh aufstehen \| to get up early` | |
 | {stack}`arbeiten \| to work` | |
 
-## Hear it in practice
-
-A day on the farm, animal by animal, from the early alarm to the fresh eggs.
-
 :::{audio-examples}
 :track: a1/vocabulary/on-the-farm-1
 :presenters: emilia

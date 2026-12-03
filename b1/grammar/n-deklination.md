@@ -130,10 +130,6 @@ Er arbeitet mit einem Biolog**en** an der Studie.
 Not every masculine profession noun is *N-Deklination*. For example, **der Autor** does not change this way in singular: mit dem Autor, des Autors.
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: b1/grammar/n-deklination
 :presenters: emilia

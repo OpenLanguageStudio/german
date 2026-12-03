@@ -31,8 +31,6 @@ Julia is organising a swimming trip and pulls Lina in.
 
 The opener checks availability before proposing anything. The plan comes with an invitation (*Kommst du mit?*). Lina asks the time with *sich treffen* (to meet). The details land as short facts (*Um elf am Eingang*), and the confirmation is clear (*{term}`Perfekt`, ich komme mit!*).
 
-### Hear it in practice
-
 :::{audio-examples}
 :track: a1/writing/sms-informal-3
 :presenters: emilia, lina

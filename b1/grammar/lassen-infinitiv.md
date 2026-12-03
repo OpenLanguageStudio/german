@@ -158,10 +158,6 @@ Use *gelassen* only when *lassen* is the main verb with no following infinitive 
 - Ich habe den Schlüssel zu Hause **gelassen**. _(I left the key at home.)_
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: b1/grammar/das-verb-lassen
 :presenters: emilia

@@ -33,10 +33,6 @@ Supermarket vocabulary in German stocks the basket: bread and milk, fruit and ve
 | {stack}`der Preis \| price` | plural *die Preise* |
 | {stack}`einkaufen \| to shop` | separable |
 
-## Hear it in practice
-
-One shopping trip, shelf by shelf, ending where every trip ends: at the *Kasse*, with or without a *Tüte*.
-
 :::{audio-examples}
 :track: a1/vocabulary/in-the-supermarket-1
 :presenters: emilia

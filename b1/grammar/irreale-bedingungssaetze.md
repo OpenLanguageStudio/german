@@ -83,10 +83,6 @@ Wir **würden** heute kochen, **wenn** wir genug Zeit **hätten**.
 At B1 level, *Konjunktiv II* is the key signal for unreal meaning. *Präsens* often sounds like a real or open condition.
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: b1/grammar/konjunktiv-ii-irreale-bedingungssatze
 :presenters: emilia

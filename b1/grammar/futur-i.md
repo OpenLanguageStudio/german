@@ -110,10 +110,6 @@ Der Film **wird** gut **sein**, alle reden davon.
 The signal words are not grammatically required, but they make your intention clear. Without them, a listener might interpret the sentence as a future statement rather than a present probability. Adding **wohl** or **wahrscheinlich** removes the ambiguity and sounds natural.
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: b1/grammar/futur-i
 :presenters: emilia

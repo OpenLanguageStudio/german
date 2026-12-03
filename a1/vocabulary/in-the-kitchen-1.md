@@ -31,10 +31,6 @@ The words fall into three groups: the furniture, the table setting, and the thin
 | {stack}`der Herd \| stove` | plural *die Herde* |
 | {stack}`kochen \| to cook` | |
 
-## Hear it in practice
-
-The sentences walk through the kitchen the way an evening does: setting the table, cooking, and finding things where they live.
-
 :::{audio-examples}
 :track: a1/vocabulary/in-the-kitchen-1
 :presenters: emilia

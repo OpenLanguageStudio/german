@@ -32,10 +32,6 @@ This vocabulary covers the household animals and the umbrella words *das Tier* (
 | {stack}`der Käfig \| cage` | plural *die Käfige* |
 | {stack}`spazieren gehen \| to go for a walk` | |
 
-## Hear it in practice
-
-Every word appears in a sentence, and the most common animals return in the plural, so *der Hund* and *die Hunde* both settle in.
-
 :::{audio-examples}
 :track: a1/vocabulary/pets-and-animals-1
 :presenters: emilia

@@ -210,10 +210,6 @@ The word **doch** also has other jobs in German (for example as a modal particle
 
 Use the following link to practice this section.
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/doch-nach-ja-nein-fragen
 :mode: pairs

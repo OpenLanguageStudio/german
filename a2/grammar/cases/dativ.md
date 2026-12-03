@@ -177,10 +177,6 @@ Er hat {dativ}`mir` für das Geschenk gedankt.
 : He thanked me for the present.
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/dativ-grundlagen
 :presenters: emilia

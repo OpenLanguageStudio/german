@@ -180,12 +180,6 @@ Die Abteilung, {prep}`in` {dativ}`der` er arbeitet, wurde gerade neu organisiert
 With two-way prepositions, ask yourself: is the relative clause describing a **location** (where something is) or **movement towards** a place? Location → Dativ. Movement → Akkusativ. Nearly all relative clauses describe a location, so dative is the expected choice: "die Stadt, in **der** ich wohne" (location), not "in **die**" (direction).
 :::
 
----
-
-## Hear it in practice
-
-Reinforce what you've learned by listening to short audio tracks with natural German examples, perfect for revision on the go.
-
 - **Relativsätze – Nominativ** – [Spotify](https://open.spotify.com/track/6HAp8wwg4eEm6dF1BtkMRr) · [YouTube Music](https://music.youtube.com/watch?v=nvq8dHeSpEA)
 - **Relativsätze – Akkusativ** – [Spotify](https://open.spotify.com/track/0zkBhqV17o0xRBnXEmkA3L) · [YouTube Music](https://music.youtube.com/watch?v=BOq-euZ65T0)
 - **Relativsätze – Dativ** – [Spotify](https://open.spotify.com/track/2H6bwVO3l0NpdXoQpGEz8h) · [YouTube Music](https://music.youtube.com/watch?v=7U6rODaPNDs)

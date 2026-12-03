@@ -34,8 +34,6 @@ Anna needs two weeks off in August and writes to Frau Weber.
 
 The request comes first, softened with *ich möchte gern*. The middle paragraph answers the boss's biggest worry: who covers the work. The closing question leaves the decision to the reader. There is no small talk.
 
-### Hear it in practice
-
 :::{audio-examples}
 :track: a1/writing/email-formal-1
 :presenters: emilia

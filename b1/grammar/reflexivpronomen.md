@@ -138,10 +138,6 @@ Die Chefin stellt den neuen Kollegen vor.
 In plural sentences like *Wir treffen uns um acht*, {pronoun}`uns` can mean a true reflexive action or a reciprocal idea (*each other*). Usually the context makes this clear.
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: b1/grammar/reflexivpronomen-akkusativ
 :presenters: emilia

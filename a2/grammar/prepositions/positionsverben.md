@@ -187,10 +187,6 @@ Das Geld {verb}`steckt` {prep}`in` {dativ}`der` Tasche.
 A common A2 mistake is mixing cases: *Ich stelle die Flasche auf dem Tisch.* This is incorrect because *stellen* answers *Wohin?* Correct: *Ich stelle die Flasche auf den Tisch.*
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/positionsverben
 :presenters: emilia

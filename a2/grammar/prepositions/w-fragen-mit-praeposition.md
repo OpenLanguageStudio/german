@@ -145,10 +145,6 @@ Do not change the preposition in the answer. If the question is *Worauf wartest 
 
 Use the following link to practice this section.
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/w-fragen-mit-praposition
 :presenters: emilia

@@ -32,10 +32,6 @@ A {term}`regular verb` keeps its {term}`stem <verb stem>`, the part before *-en*
 
 One small wrinkle worth hearing: *arbeiten* inserts an extra e in the *du* form (*du arbeitest*), the regular pattern for stems ending in -t.
 
-## Hear it in practice
-
-Each verb comes as a pair of sentences in two different persons. The ten pairs cover every person in German, and a short review at the end repeats four of the verbs.
-
 :::{audio-examples}
 :track: a1/vocabulary/everyday-verbs-1
 :presenters: emilia

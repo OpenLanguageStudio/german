@@ -178,10 +178,6 @@ Der Garten unserer Nachbarn ist sehr gepflegt.
 In everyday spoken German, *von + Dativ* is widely used instead of the genitive: *das Auto von meinem Lehrer* instead of *das Auto des Lehrers*. Both are understood, but the genitive is preferred in writing and formal speech.
 :::
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: b1/grammar/genitiv
 :presenters: emilia

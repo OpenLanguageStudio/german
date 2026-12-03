@@ -209,10 +209,6 @@ In Deutschland sagt {pronoun}`man` oft „Alles klar?“.
 | {stack}`Gibt es etwas Neues? \| Is there anything new?` | common in work/family updates |
 | {stack}`Nichts zu tun. \| Nothing to do.` | everyday status phrase |
 
----
-
-## Hear it in practice
-
 :::{audio-examples}
 :track: a2/grammar/pronomen-alles-etwas-und-nichts
 :presenters: emilia
