@@ -26,7 +26,7 @@ Talking about work in German comes straight after the names in most first conver
 
 ### Work
 
-A job comes straight after *Ich bin*, with no word for *a*: *Ich bin Fotograf* (I'm a photographer). *Ich arbeite als Fotograf* says the same thing. Most jobs also have a female form in *-in*, so a woman says *Ich bin Lehrerin*. [Jobs and workplaces](#a1-vocabulary-jobs-and-workplaces-1) lists the common ones.
+A job comes straight after *Ich bin*, with no word for *a*: *Ich bin Fotograf* (I'm a photographer). *Ich arbeite als Fotograf* says the same thing. Most jobs also have a female form in *-in*, so a woman says *Ich bin Lehrerin*. [Work](#a1-topics-work-1) lists the common ones.
 
 | Phrase | Notes |
 |---|---|
