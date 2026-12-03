@@ -16,6 +16,12 @@ myst:
 
 Talking about work in German comes straight after the names in most first conversations. The questions are what someone does, where they work, where they come from and how long they have lived here.
 
+## When to use it
+
+- The natural follow-up questions after names are exchanged
+- Job-related small talk at courses, at work, at a party or with neighbours
+- Explaining one's background as a newcomer
+
 ## Key phrases
 
 ### Work
@@ -71,7 +77,7 @@ Woher kommst du?
 
 ### Origin
 
-Origin takes *aus* before a country or a city. A few countries take an article after it, as in *aus der Ukraine*, and [Countries and languages](#a1-vocabulary-countries-and-languages-1) lists them.
+Origin takes *aus* before a country or a city. A few countries take an article after it, as in *aus der Ukraine*, and [Countries and languages](#a1-topics-countries-and-languages-index) lists them.
 
 | Phrase | Notes |
 |---|---|

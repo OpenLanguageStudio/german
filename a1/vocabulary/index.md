@@ -5,22 +5,32 @@ html_theme.sidebar_secondary.remove:
 (a1-vocabulary-index)=
 # Vocabulary
 
-Word packs of 10 to 15 words on one theme, each with a table of the words and sentences that use every one. Each pack stands alone, so any pack can be read first.
+Word packs in series, verbs first, then adjectives, then prepositions. Each pack has a table of its words and a track that uses every one.
 
 ```{toctree}
 :maxdepth: 1
 
-everyday-verbs-1
-everyday-verbs-2
-everyday-adjectives-1
-pets-and-animals-1
-clothes-and-colours-1
-the-human-body-1
-in-the-kitchen-1
-at-the-park-1
-in-the-supermarket-1
-at-the-beach-1
-on-the-farm-1
-in-the-garden-1
-sports-and-games-1
+regular-verbs-1
+regular-verbs-2
+regular-verbs-3
+regular-verbs-4
+regular-verbs-5
+regular-verbs-6
+irregular-verbs-1
+irregular-verbs-2
+separable-verbs-1
+separable-verbs-2
+separable-verbs-3
+accusative-verbs-1
+accusative-verbs-2
+dative-verbs-1
+dative-verbs-2
+adjectives-1
+adjectives-2
+adjectives-3
+adjectives-4
+colours-1
+accusative-prepositions-1
+dative-prepositions-1
+two-way-prepositions-1
 ```

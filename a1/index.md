@@ -57,10 +57,10 @@ A1 is the first CEFR level, for learners starting German from nothing. It covers
 :hidden:
 
 how-to/index
-situations/index
 grammar/index
 writing/index
 vocabulary/index
+topics/index
 ```
 
 ## Categories
@@ -73,13 +73,6 @@ vocabulary/index
 :link-type: doc
 
 Everyday tasks, one per page, such as greeting someone or asking the way.
-:::
-
-:::{grid-item-card} Situations
-:link: situations/index
-:link-type: doc
-
-Everyday scenes to listen to, such as meeting someone at a party.
 :::
 
 :::{grid-item-card} Grammar
@@ -100,7 +93,14 @@ Model texts for everyday messages, with the phrases that frame them.
 :link: vocabulary/index
 :link-type: doc
 
-Word packs on one theme, each word heard in a sentence.
+Word packs in series, such as the most common regular verbs.
+:::
+
+:::{grid-item-card} Topics
+:link: topics/index
+:link-type: doc
+
+The nouns and verbs of one field, such as family or food.
 :::
 ::::
 

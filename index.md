@@ -65,13 +65,6 @@ Every level is divided into the same categories. A level holds only the categori
 One everyday task per page, such as greeting someone or ordering food.
 :::
 
-:::{grid-item-card} Situations
-:link: a1/situations/index
-:link-type: doc
-
-Everyday scenes to listen to, with the how-to pages behind each one.
-:::
-
 :::{grid-item-card} Grammar
 :link: a1/grammar/index
 :link-type: doc
@@ -90,7 +83,14 @@ Model texts for everyday messages, with the phrases that frame them.
 :link: a1/vocabulary/index
 :link-type: doc
 
-Word packs on one theme.
+Word packs in series, such as the most common regular verbs.
+:::
+
+:::{grid-item-card} Topics
+:link: a1/topics/index
+:link-type: doc
+
+The nouns and verbs of one field, such as family or food.
 :::
 ::::
 

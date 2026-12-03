@@ -220,7 +220,7 @@ Danke, Ihnen auch!
 ## Related articles
 
 :::{related-articles}
-a1-vocabulary-in-the-supermarket-1
+a1-topics-food-and-drink-1
 a1-grammar-cases-akkusativ
 a1-how-to-ask-about-opening-times
 :::
