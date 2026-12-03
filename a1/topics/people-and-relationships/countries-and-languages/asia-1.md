@@ -101,13 +101,13 @@ Meine Eltern wohnen noch in Damaskus.
 In Berlin leben viele Syrer.
 : A lot of Syrians live in Berlin.
 
-Syrien liegt in Asien, und Asien ist sehr groß.
+Syrien liegt in Asien und Asien ist sehr groß.
 : Syria is in Asia, and Asia is very big.
 
 Im Libanon spricht man Arabisch und Französisch.
 : In Lebanon people speak Arabic and French.
 
-Rami ist Libanese, und seine Mutter ist Libanesin.
+Rami ist Libanese und seine Mutter ist Libanesin.
 : Rami is Lebanese, and his mother is Lebanese.
 
 Omar und Leila kommen aus Jordanien.
@@ -125,7 +125,7 @@ Seine Schwester ist Palästinenserin und wohnt in Berlin.
 In Israel spricht man Hebräisch und Arabisch.
 : In Israel people speak Hebrew and Arabic.
 
-Noa ist Israeli, und ihr Freund David ist auch Israeli.
+Noa ist Israeli und ihr Freund David ist auch Israeli.
 : Noa is Israeli, and her boyfriend David is Israeli too.
 
 Auf Zypern spricht man Griechisch und Türkisch.
@@ -197,13 +197,13 @@ Hassan ist Jemenit, seine Mutter ist Jemenitin.
 Anna kommt aus Armenien und spricht Armenisch.
 : Anna is from Armenia and speaks Armenian.
 
-Sie ist Armenierin, und ihr Mann ist auch Armenier.
+Sie ist Armenierin und ihr Mann ist auch Armenier.
 : She's Armenian, and her husband is Armenian too.
 
 Elnur und Leyla kommen aus Aserbaidschan.
 : Elnur and Leyla are from Azerbaijan.
 
-Er ist Aserbaidschaner, sie ist Aserbaidschanerin, und sie sprechen Aserbaidschanisch.
+Er ist Aserbaidschaner, sie ist Aserbaidschanerin und sie sprechen Aserbaidschanisch.
 : He's Azerbaijani, she's Azerbaijani, and they speak Azerbaijani.
 
 Nino lebt in Georgien. Sie ist Georgierin und spricht Georgisch.
@@ -221,7 +221,7 @@ Aigerim ist Kasachin, ihr Mann ist Kasache.
 Timur kommt aus Usbekistan und spricht Usbekisch.
 : Timur is from Uzbekistan and speaks Uzbek.
 
-Er ist Usbeke, und seine Frau ist auch Usbekin.
+Er ist Usbeke und seine Frau ist auch Usbekin.
 : He's Uzbek, and his wife is Uzbek too.
 
 Merdan kommt aus Turkmenistan und spricht Turkmenisch.
@@ -275,7 +275,7 @@ Ram ist Nepalese, Sita ist Nepalesin.
 Bhutan ist ein kleines Land in den Bergen.
 : Bhutan is a small country in the mountains.
 
-Karma ist Bhutaner, Pema ist Bhutanerin, und sie sprechen Dzongkha.
+Karma ist Bhutaner, Pema ist Bhutanerin und sie sprechen Dzongkha.
 : Karma is Bhutanese, Pema is Bhutanese, and they speak Dzongkha.
 
 In Bangladesch spricht man Bengalisch.
@@ -308,7 +308,7 @@ Wei ist Chinese, seine Frau Li ist Chinesin.
 Mei kommt aus Taiwan. Auch dort spricht man Chinesisch.
 : Mei is from Taiwan. People speak Chinese there too.
 
-Sie ist Taiwanerin, und ihr Mann ist Taiwaner.
+Sie ist Taiwanerin und ihr Mann ist Taiwaner.
 : She's Taiwanese, and her husband is Taiwanese.
 
 Bat kommt aus der Mongolei und spricht Mongolisch.
@@ -395,13 +395,13 @@ Wei Ling ist Singapurerin, ihr Kollege ist Singapurer.
 Indonesien hat sehr viele Inseln.
 : Indonesia has a lot of islands.
 
-Budi ist Indonesier, Dewi ist Indonesierin, und sie sprechen Indonesisch.
+Budi ist Indonesier, Dewi ist Indonesierin und sie sprechen Indonesisch.
 : Budi is Indonesian, Dewi is Indonesian, and they speak Indonesian.
 
 Joy kommt von den Philippinen. Sie ist Philippinerin.
 : Joy is from the Philippines. She's Filipino.
 
-Sie spricht Filipino und Englisch, und ihr Mann ist auch Philippiner.
+Sie spricht Filipino und Englisch und ihr Mann ist auch Philippiner.
 : She speaks Filipino and English, and her husband is Filipino too.
 
 José kommt aus Timor-Leste und spricht Tetum.
@@ -413,7 +413,7 @@ Er ist Timorese, seine Frau ist Timoresin.
 In Asien spricht man sehr viele Sprachen.
 : A great many languages are spoken in Asia.
 
-Woher kommst du, und welche Sprachen sprichst du?
+Woher kommst du und welche Sprachen sprichst du?
 : Where are you from, and which languages do you speak?
 :::
 

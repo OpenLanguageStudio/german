@@ -23,9 +23,9 @@ Anna needs two weeks off in August and writes to Frau Weber.
 >
 > Sehr geehrte Frau Weber,
 >
-> ich möchte gern vom vierten bis zum fünfzehnten August Urlaub nehmen. Meine Familie in Polen feiert ein großes Fest, und ich möchte gern dabei sein.
+> ich möchte gern vom vierten bis zum fünfzehnten August Urlaub nehmen. Meine Familie in Polen feiert ein großes Fest und ich möchte gern dabei sein.
 >
-> Ich habe noch zwölf Urlaubstage. Frau Schmidt kann in dieser Zeit meine Arbeit machen. Ich habe schon mit ihr gesprochen, und sie ist einverstanden.
+> Ich habe noch zwölf Urlaubstage. Frau Schmidt kann in dieser Zeit meine Arbeit machen. Ich habe schon mit ihr gesprochen und sie ist einverstanden.
 >
 > Ist das für Sie in Ordnung? Vielen Dank für Ihre Antwort.
 >
@@ -44,8 +44,8 @@ The request comes first, softened with *ich möchte gern*. The middle paragraph 
 
 Betreff: Urlaub im August.
 Sehr geehrte Frau Weber,
-ich möchte gern vom vierten bis zum fünfzehnten August Urlaub nehmen. Meine Familie in Polen feiert ein großes Fest, und ich möchte gern dabei sein.
-Ich habe noch zwölf Urlaubstage. Frau Schmidt kann in dieser Zeit meine Arbeit machen. Ich habe schon mit ihr gesprochen, und sie ist einverstanden.
+ich möchte gern vom vierten bis zum fünfzehnten August Urlaub nehmen. Meine Familie in Polen feiert ein großes Fest und ich möchte gern dabei sein.
+Ich habe noch zwölf Urlaubstage. Frau Schmidt kann in dieser Zeit meine Arbeit machen. Ich habe schon mit ihr gesprochen und sie ist einverstanden.
 Ist das für Sie in Ordnung? Vielen Dank für Ihre Antwort.
 Mit freundlichen Grüßen,
 Anna Kowalska

@@ -75,7 +75,7 @@ Am Montag fängt die Woche an.
 Am Montag fängt auch die Schule wieder an.
 : School starts again on Monday too.
 
-Ich bin Lehrerin, und die Montage sind in der Schule immer lang.
+Ich bin Lehrerin und die Montage sind in der Schule immer lang.
 : I'm a teacher, and Mondays at school are always long.
 
 Am Dienstag unterrichte ich Deutsch und Geschichte.

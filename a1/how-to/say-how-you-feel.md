@@ -141,7 +141,7 @@ Mir geht's heute super.
 Schön! Warum?
 : Nice! Why?
 
-Die Sonne scheint, und später fahre ich Skateboard.
+Die Sonne scheint und später fahre ich Skateboard.
 : The sun's out, and later I'm going skateboarding.
 Du hast es gut!
 : Lucky you!
