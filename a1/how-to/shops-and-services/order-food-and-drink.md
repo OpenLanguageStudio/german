@@ -4,26 +4,26 @@ tags: [food and drink, politeness]
 skills: [a1-shops-and-services]
 myst:
   html_meta:
-    description: "How to order food and drink in German: Ich nehme …, Ich hätte gern … and Die Rechnung, bitte, in a restaurant with Sie and a café with du."
-    keywords: "ordering food in german, ich nehme, ich hätte gern, die rechnung bitte, zusammen oder getrennt, zum mitnehmen"
+    description: "How to order food and drink in German: Ich hätte gern …, Ich möchte …, Ich würde gern … nehmen and Einen …, bitte, in a café or a restaurant."
+    keywords: "ordering food in german, ich hätte gern, ich möchte, ich würde gern nehmen, einen kaffee bitte, zum mitnehmen"
     "property=og:title": "Order food and drink"
-    "property=og:description": "How to order food and drink in German: Ich nehme …, Ich hätte gern … and Die Rechnung, bitte, in a restaurant with Sie and a café with du."
+    "property=og:description": "How to order food and drink in German: Ich hätte gern …, Ich möchte …, Ich würde gern … nehmen and Einen …, bitte, in a café or a restaurant."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-how-to-order-food-and-drink)=
 # Order food and drink
 
-Ordering food in German, in a café or a restaurant, takes only a few phrases. *Ich nehme …* or *Ich hätte gern …* give the order, and *Die Rechnung, bitte* ends the visit.
+Ordering food in German, in a café or a restaurant, takes only a few polite phrases. *Ich hätte gern …* and *Ich möchte …* work everywhere.
 
 The staff ask most of the questions, so ordering is mostly answering them. The questions usually come in the same order: something to drink, something to eat, whether it tastes good, whether anything else is wanted. Restaurants use *Sie*. In many cafés, above all with regulars and young people, staff say *du*, and the questions change only in their endings.
 
-## When to use it
-
-- Ordering dinner in a restaurant with a table booked
-- Getting a coffee and a croissant at a café counter
-- Asking whether a dish has meat in it
-- Paying the bill as a couple or a group
+:::{admonition} When to use it
+:class: note
+- [Dinner in a restaurant](#a1-topics-dinner-in-a-restaurant)
+- [A coffee at a café counter](#a1-topics-at-a-cafe-counter)
+- [Lunch at a bakery](#a1-topics-at-a-bakery)
+:::
 
 ## Key phrases
 
@@ -31,22 +31,15 @@ The staff ask most of the questions, so ordering is mostly answering them. The q
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich nehme … \| I'll have …` | the most common way to order |
-| {stack}`Ich hätte gern … \| I'd like …` | just as common, a little softer |
-| {stack}`Ich möchte … \| I'd like …` | polite too; never *Ich will …* |
+| {stack}`Ich hätte gern … \| I'd like …` | the most common polite way to order |
+| {stack}`Ich möchte … \| I'd like …` | just as polite |
+| {stack}`Ich würde gern … nehmen. \| I'd like to have …` | just as common; *nehmen* goes to the end |
+| {stack}`Einen …, bitte. \| A …, please.` | the shortest order: the thing alone, then *bitte* |
 | {stack}`Für mich …, bitte. \| … for me, please.` | ordering at a table of several |
-| {stack}`Die Speisekarte, bitte. \| The menu, please.` | *das Menü* usually means a set meal |
-| {stack}`Zum Mitnehmen. \| To take away.` | in cafés and bakeries |
+| {stack}`Ich nehme … \| I'll have …` | more direct; common once the choice is made |
+| {stack}`Zum Mitnehmen. / Für hier. \| To take away. / To have here.` | in cafés and bakeries |
 
-### Paying
-
-| Phrase | Notes |
-|---|---|
-| {stack}`Die Rechnung, bitte. \| The bill, please.` | *Zahlen, bitte!* is just as common |
-| {stack}`Zusammen oder getrennt? \| Together or separately?` | often asked at a table of two or more |
-| {stack}`Stimmt so. \| Keep the change.` | the tip, said while handing over the money |
-
-### The staff's questions
+### Staff questions
 
 The questions are the same in both registers. Only the verb ending and the word for "you" change. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers which one to use.
 
@@ -61,8 +54,8 @@ Was {verb}`möchten` {pronoun}`Sie` trinken?
 {verb}`Möchten` {pronoun}`Sie` schon bestellen?
 : Would you like to order now?
 
-Schmeckt es {pronoun}`Ihnen`?
-: Are you enjoying it?
+{verb}`Möchten` {pronoun}`Sie` noch etwas?
+: Would you like anything else?
 :::
 ::::
 
@@ -72,8 +65,8 @@ Schmeckt es {pronoun}`Ihnen`?
 Was {verb}`möchtest` {pronoun}`du` trinken?
 : What would you like to drink?
 
-{verb}`Möchtest` {pronoun}`du` etwas essen?
-: Would you like something to eat?
+{verb}`Möchtest` {pronoun}`du` schon bestellen?
+: Would you like to order now?
 
 {verb}`Möchtest` {pronoun}`du` noch etwas?
 : Would you like anything else?
@@ -82,154 +75,203 @@ Was {verb}`möchtest` {pronoun}`du` trinken?
 
 :::::
 
-## In a restaurant
+## Giving the order
 
-*Nehmen* takes the [accusative](#a1-grammar-cases-akkusativ), so a masculine dish changes its article. *Der Fisch* becomes *den Fisch*, and *ein Salat* becomes *einen Salat*,
+*Haben*, *möchten* and *nehmen* all take the [accusative](#a1-grammar-cases-akkusativ), and so does the short order with *bitte*. A {term}`masculine` dish or drink changes its article. *Der Kaffee* becomes *einen Kaffee*, and *der Fisch* becomes *den Fisch*,
 
 :::{ol-examples}
 :presenters: lina
-{article}`Den` Fisch mit Reis, bitte.
-: The fish with rice, please.
+{article}`Einen` Cappuccino, bitte.
+: A cappuccino, please.
 
-Dann nehme ich auch {article}`einen` Salat.
-: Then I'll have a salad too.
+Ich würde gern {article}`den` Fisch nehmen.
+: I'd like to have the fish.
 :::
 
-Other dishes keep their article: *die Suppe*, *das Schnitzel*.
+Other dishes keep their article: *eine Cola*, *ein Wasser*, *die Suppe*.
 
 :::{important}
-*Ich will …* sounds like a demand when ordering, though "I want" is fine in English. Order with *Ich nehme …*, *Ich hätte gern …* or the polite [*Ich möchte …*](#a1-grammar-verbs-modalverben).
-:::
-
-:::{culture-note}
-In Germany the bill usually comes only when someone asks for it, so a long evening is rarely rushed. A tip of about five to ten percent is common. People say the total they want to pay as they hand over the money, such as *Fünfundvierzig, bitte*, or say *Stimmt so*.
+*Ich will …* sounds like a demand when ordering, though "I want" is fine in English. Order with *Ich hätte gern …*, [*Ich möchte …*](#a1-grammar-verbs-modalverben) or *Ich würde gern … nehmen*.
 :::
 
 :::{audio-examples}
 :track: a1/how-to/order-food-and-drink
-:mode: pairs
-:presenters: roman, lina
+:mode: examples
+:presenters: lina
 :title: Essen und Trinken bestellen
 :title-en: Order food and drink
-:tags: food and drink, politeness, formal
+:tags: food and drink, politeness
 
-Guten Abend! Haben Sie reserviert?
-: Good evening! Do you have a booking?
-Ja, auf den Namen Haddad.
-: Yes, under the name Haddad.
+Ich hätte gern einen Kaffee.
+: I'd like a coffee.
 
-Hier ist die Speisekarte.
-: Here is the menu.
-Danke schön.
-: Thank you.
+Ich hätte gern ein Wasser, bitte.
+: I'd like a water, please.
 
-Was möchten Sie trinken?
-: What would you like to drink?
-Ein Wasser für mich und ein Bier für meinen Mann.
-: A water for me and a beer for my husband.
+Ich möchte einen Tee, bitte.
+: I'd like a tea, please.
 
-Still oder mit Kohlensäure?
-: Still or sparkling?
-Still, bitte.
-: Still, please.
+Ich möchte die Linsensuppe.
+: I'd like the lentil soup.
 
-Möchten Sie schon bestellen?
-: Would you like to order now?
-Ja. Ich nehme die Linsensuppe.
-: Yes. I'll have the lentil soup.
+Ich würde gern den Fisch nehmen.
+: I'd like to have the fish.
 
-Und als Hauptgericht?
-: And as a main course?
-Den Fisch mit Reis, bitte. Ist der Salat vegetarisch?
-: The fish with rice, please. Is the salad vegetarian?
+Ich würde gern einen Salat nehmen.
+: I'd like to have a salad.
 
-Ja, da ist kein Fleisch drin.
-: Yes, there's no meat in it.
-Dann nehme ich auch einen Salat.
-: Then I'll have a salad too.
-
-Schmeckt es Ihnen?
-: Are you enjoying it?
-Ja, sehr gut, danke.
-: Yes, very good, thank you.
-
-Möchten Sie noch einen Nachtisch?
-: Would you like a dessert?
-Nein, danke, ich bin satt. Die Rechnung, bitte.
-: No, thank you, I'm full. The bill, please.
-
-Zusammen oder getrennt?
-: Together or separately?
-Zusammen, bitte.
-: Together, please.
-
-Das macht zweiundvierzig Euro.
-: That comes to forty-two euros.
-Fünfundvierzig, bitte.
-: Make it forty-five, please.
-:::
-
-## In a café
-
-At a café counter the first question is often whether the order is to take away, *zum Mitnehmen*, or to have there, *für hier*. Many cafés also take payment by card or phone, *mit Karte* or *mit dem Handy*.
-
-:::{audio-examples}
-:track: a1/how-to/im-cafe-bestellen
-:mode: pairs
-:presenters: deniz, max
-:title: Im Café bestellen
-:title-en: Order in a café
-:tags: food and drink, informal
-
-Hallo Max!
-: Hi Max!
-Hallo Deniz!
-: Hi Deniz!
-
-Was möchtest du trinken?
-: What would you like to drink?
 Einen Cappuccino, bitte.
 : A cappuccino, please.
 
+Eine Cola, bitte.
+: A cola, please.
+
+Ein Stück Käsekuchen, bitte.
+: A piece of cheesecake, please.
+
+Ein stilles Wasser, bitte.
+: A still water, please.
+
+Zweimal Kaffee, bitte.
+: Two coffees, please.
+
+Für mich ein Bier, bitte.
+: A beer for me, please.
+
+Für mich die Pizza, bitte.
+: The pizza for me, please.
+
+Ich nehme den Fisch mit Reis.
+: I'll have the fish with rice.
+
+Ich nehme auch einen Salat.
+: I'll have a salad too.
+
+Ein Croissant zum Mitnehmen, bitte.
+: A croissant to take away, please.
+
+Einen Kaffee für hier, bitte.
+: A coffee to have here, please.
+
+Die Speisekarte, bitte.
+: The menu, please.
+
+Das ist alles, danke.
+: That's all, thanks.
+:::
+
+## Asking about the food
+
+Before ordering, one short question about a dish is often enough. Most start with *Ist …?*, *Gibt es …?* or *Haben Sie …?*
+
+:::{audio-examples}
+:track: a1/how-to/order-food-and-drink-questions
+:mode: examples
+:presenters: max
+:title: Fragen zum Essen
+:title-en: Questions about the food
+:tags: food and drink
+
+Was gibt es heute?
+: What is there today?
+
+Was können Sie empfehlen?
+: What can you recommend?
+
+Ist der Salat vegetarisch?
+: Is the salad vegetarian?
+
+Ist da Fleisch drin?
+: Is there meat in it?
+
+Haben Sie auch etwas ohne Fleisch?
+: Do you have anything without meat?
+
+Gibt es noch Kuchen?
+: Is there any cake left?
+
+Haben Sie Apfelsaft?
+: Do you have apple juice?
+
+Was ist das?
+: What is that?
+
+Ist die Suppe heiß?
+: Is the soup hot?
+
+Wie groß ist die Pizza?
+: How big is the pizza?
+
+Es schmeckt sehr gut.
+: It tastes very good.
+
+Nein, danke, ich bin satt.
+: No, thank you, I'm full.
+:::
+
+## Understanding the staff
+
+The staff's lines follow the visit, from the table to the dessert. *Was darf es sein?* is a set phrase for "What would you like?", heard at counters and tables alike.
+
+:::{culture-note}
+In Germany staff come to the table to take the order. People catch their eye or say *Entschuldigung!* rather than waving or calling across the room.
+:::
+
+:::{audio-examples}
+:track: a1/how-to/order-food-and-drink-staff
+:mode: examples
+:presenters: roman
+:title: Was möchten Sie?
+:title-en: What would you like?
+:tags: food and drink, formal
+
+Guten Abend! Haben Sie reserviert?
+: Good evening! Do you have a booking?
+
+Für wie viele Personen?
+: For how many people?
+
+Hier ist die Speisekarte.
+: Here is the menu.
+
+Was möchten Sie trinken?
+: What would you like to drink?
+
+Stilles oder sprudelndes Wasser?
+: Still or sparkling water?
+
+Möchten Sie schon bestellen?
+: Would you like to order now?
+
+Was darf es sein?
+: What would you like?
+
+Möchten Sie eine Vorspeise?
+: Would you like a starter?
+
+Und als Hauptgericht?
+: And as a main course?
+
 Groß oder klein?
 : Large or small?
-Groß, bitte.
-: Large, please.
 
-Möchtest du etwas essen?
-: Would you like something to eat?
-Ja. Was gibt es heute?
-: Yes. What is there today?
+Zum Mitnehmen oder für hier?
+: To take away or to have here?
 
-Croissants und Käsekuchen.
-: Croissants and cheesecake.
-Dann nehme ich ein Croissant.
-: Then I'll have a croissant.
+Schmeckt es Ihnen?
+: Are you enjoying it?
 
-Zum Mitnehmen?
-: To take away?
-Nein, für hier.
-: No, to have here.
+Ist alles in Ordnung?
+: Is everything all right?
 
-Möchtest du noch etwas?
+Möchten Sie noch einen Nachtisch?
+: Would you like a dessert?
+
+Möchten Sie noch etwas?
 : Would you like anything else?
-Nein, danke. Das ist alles.
-: No, thanks. That's all.
 
-Das macht fünf Euro achtzig.
-: That comes to five euros eighty.
-Kann ich mit dem Handy zahlen?
-: Can I pay with my phone?
-
-Klar, kein Problem.
-: Sure, no problem.
-Danke, Deniz!
-: Thanks, Deniz!
-
-Ich bringe dir den Kaffee.
-: I'll bring you the coffee.
-Super, ich sitze in der Ecke.
-: Great, I'm sitting in the corner.
+Darf es noch etwas sein?
+: Will there be anything else?
 :::
 
 ## Summary
@@ -237,17 +279,16 @@ Super, ich sitze in der Ecke.
 :::{admonition} Key points
 :class: note
 
-- *Ich nehme …*, *Ich hätte gern …* and *Ich möchte …* are enough for every order. *Ich will …* sounds like a demand.
-- After *nehmen* a masculine dish takes *den* or *einen*: *den Fisch*, *einen Salat*.
+- *Ich hätte gern …*, *Ich möchte …* and *Ich würde gern … nehmen* are the polite ways to order. *Einen …, bitte* is the shortest.
+- *Ich will …* sounds like a demand. *Ich nehme …* is fine once the choice is made.
+- A masculine dish takes *einen* or *den*: *einen Kaffee*, *den Fisch*.
 - The staff ask the questions, with *Sie* in restaurants and often *du* in cafés.
-- *Die Rechnung, bitte* brings the bill, and *Zusammen oder getrennt?* is the question that follows.
-- The tip goes into the amount said at the end: *Fünfundvierzig, bitte* or *Stimmt so*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Keeping *der* after *nehmen*: *nehmen* takes the [accusative](#a1-grammar-cases-akkusativ), so it is Ich nehme **den** Fisch.
+- Keeping *der* for a masculine dish: the dish ordered is in the [accusative](#a1-grammar-cases-akkusativ), so it is **Einen** Kaffee, bitte and Ich nehme **den** Fisch.
 - Saying *voll* after a meal: *voll* can also mean drunk. The safe word is *satt*, as in Ich bin **satt**.
 - Asking for *das Menü*: it usually means a set meal. The list of dishes is **die Speisekarte**.
 :::
