@@ -48,7 +48,7 @@ Das Baby läuft schon.
 Wir laufen zum Bahnhof.
 : We're walking to the station.
 
-Lauft ihr, oder nehmt ihr den Bus?
+Lauft ihr oder nehmt ihr den Bus?
 : Are you walking, or are you taking the bus?
 
 Im Frühling bin ich einen Halbmarathon gelaufen.

@@ -23,7 +23,7 @@ Anna's grandfather has a birthday, and a card is on its way.
 >
 > alles Gute zum Geburtstag! Ich wünsche dir Gesundheit und viel Glück.
 >
-> Wie feierst du heute? Feierst du mit der ganzen Familie? Hoffentlich gibt es einen großen Kuchen! Ich denke an dich und besuche dich im August. Dann feiern wir zusammen, und ich bringe dir ein Geschenk mit.
+> Wie feierst du heute? Feierst du mit der ganzen Familie? Hoffentlich gibt es einen großen Kuchen! Ich denke an dich und besuche dich im August. Dann feiern wir zusammen und ich bringe dir ein Geschenk mit.
 >
 > Bleib gesund und hab heute einen sehr schönen Tag!
 >
@@ -41,7 +41,7 @@ Two formulas open the card: *Alles Gute zum Geburtstag* and *Ich wünsche dir ..
 
 Lieber Opa,
 alles Gute zum Geburtstag! Ich wünsche dir Gesundheit und viel Glück.
-Wie feierst du heute? Feierst du mit der ganzen Familie? Hoffentlich gibt es einen großen Kuchen! Ich denke an dich und besuche dich im August. Dann feiern wir zusammen, und ich bringe dir ein Geschenk mit.
+Wie feierst du heute? Feierst du mit der ganzen Familie? Hoffentlich gibt es einen großen Kuchen! Ich denke an dich und besuche dich im August. Dann feiern wir zusammen und ich bringe dir ein Geschenk mit.
 Bleib gesund und hab heute einen sehr schönen Tag!
 Deine Anna
 : Dear Grandpa,

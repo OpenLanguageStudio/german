@@ -129,7 +129,7 @@ Eine alte Frau hat Probleme mit dem Rücken.
 Ihr Rücken tut jeden Morgen weh.
 : Her back hurts every morning.
 
-Wir sitzen zu viel, und unsere Rücken sind nicht gesund.
+Wir sitzen zu viel und unsere Rücken sind nicht gesund.
 : We sit too much, and our backs aren't healthy.
 
 Ein Mädchen hat Probleme mit einem Zahn.
