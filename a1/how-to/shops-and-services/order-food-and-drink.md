@@ -35,6 +35,8 @@ The staff ask most of the questions, so ordering is mostly answering them. The q
 | {stack}`Einen …, bitte. \| A …, please.` | the shortest order: the thing alone, then *bitte* |
 | {stack}`Für mich …, bitte. \| … for me, please.` | ordering at a table of several |
 | {stack}`Ich nehme … \| I'll have …` | more direct; common once the choice is made |
+| {stack}`Noch ein …, bitte. \| Another …, please.` | a second drink of the same kind: *Noch ein Bier, bitte* |
+| {stack}`Noch mal das Gleiche, bitte. \| The same again, please.` | a second round for the table |
 | {stack}`Zum Mitnehmen. / Für hier. \| To take away. / To have here.` | in cafés and bakeries |
 
 *Haben*, *möchten* and *nehmen* all take the [accusative](#a1-grammar-cases-akkusativ), and so does the short order with *bitte*. A {term}`masculine` dish or drink changes its article. *Der Kaffee* becomes *einen Kaffee*, and *der Fisch* becomes *den Fisch*,
@@ -115,6 +117,24 @@ Einen Kaffee für hier, bitte.
 
 Die Speisekarte, bitte.
 : The menu, please.
+
+Noch ein Bier, bitte.
+: Another beer, please.
+
+Noch einen Kaffee, bitte.
+: Another coffee, please.
+
+Ich hätte gern noch ein Wasser.
+: I'd like another water.
+
+Noch eins, bitte.
+: Another one, please.
+
+Noch mal das Gleiche, bitte.
+: The same again, please.
+
+Noch eine Runde, bitte.
+: Another round, please.
 
 Das ist alles, danke.
 : That's all, thanks.
