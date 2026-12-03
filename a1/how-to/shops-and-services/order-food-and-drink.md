@@ -122,7 +122,7 @@ Das ist alles, danke.
 
 ## Asking about the food
 
-Before ordering, one short question about a dish is often enough. Most start with *Ist …?*, *Gibt es …?* or *Haben Sie …?*
+Before ordering, one short question about a dish is often enough. Most start with *Ist …?*, *Gibt es …?* or *Haben Sie …?* An allergy is best said before ordering, so the staff can check the dish.
 
 | Phrase | Notes |
 |---|---|
@@ -131,6 +131,10 @@ Before ordering, one short question about a dish is often enough. Most start wit
 | {stack}`Ist … vegetarisch? \| Is … vegetarian?` | the dish with its article: *Ist der Salat …?* |
 | {stack}`Ist da … drin? \| Is there … in it?` | *drin* means "in it"; works for any ingredient |
 | {stack}`Was können Sie empfehlen? \| What can you recommend?` | lets the staff choose |
+| {stack}`Ich habe eine Allergie gegen … \| I'm allergic to …` | the most common way to say it |
+| {stack}`Ich bin allergisch gegen … \| I'm allergic to …` | just as common |
+| {stack}`Ist das glutenfrei? \| Is that gluten-free?` | also *laktosefrei*, "lactose-free" |
+| {stack}`Ohne …, bitte. \| Without …, please.` | leaves an ingredient out |
 
 :::{audio-examples}
 :track: a1/how-to/order-food-and-drink-questions
@@ -145,6 +149,27 @@ Was gibt es heute?
 
 Ist da Milch drin?
 : Is there milk in it?
+
+Ich habe eine Allergie gegen Erdnüsse.
+: I'm allergic to peanuts.
+
+Ich habe eine Allergie gegen Meeresfrüchte.
+: I'm allergic to shellfish.
+
+Ich bin allergisch gegen Nüsse.
+: I'm allergic to nuts.
+
+Sind da Nüsse drin?
+: Are there nuts in it?
+
+Ist das glutenfrei?
+: Is that gluten-free?
+
+Ich darf kein Gluten essen.
+: I can't eat gluten.
+
+Die Pizza ohne Käse, bitte.
+: The pizza without cheese, please.
 
 Ist der Salat vegetarisch?
 : Is the salad vegetarian?
@@ -284,14 +309,13 @@ Darf es noch etwas sein?
 - *Ich hätte gern …*, *Ich möchte …* and *Ich würde gern … nehmen* are the polite ways to order. *Einen …, bitte* is the shortest.
 - *Ich will …* sounds like a demand. *Ich nehme …* is fine once the choice is made.
 - A masculine dish takes *einen* or *den*: *einen Kaffee*, *den Fisch*.
-- The staff ask the questions, with *Sie* in restaurants and often *du* in cafés.
+- When in doubt, use *Sie*. If the waiter says *du*, you can too. *Du* is more common in cafés.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
 - Keeping *der* for a masculine dish: the dish ordered is in the [accusative](#a1-grammar-cases-akkusativ), so it is **Einen** Kaffee, bitte and Ich nehme **den** Fisch.
-- Saying *voll* after a meal: *voll* can also mean drunk. The safe word is *satt*, as in Ich bin **satt**.
 - Asking for *das Menü*: it usually means a set meal. The list of dishes is **die Speisekarte**.
 :::
 
