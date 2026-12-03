@@ -14,9 +14,9 @@ myst:
 (a1-how-to-order-food-and-drink)=
 # Order food and drink
 
-Ordering food in German, in a café or a restaurant, needs only a few phrases. *Ich nehme …* or *Ich hätte gern …* give the order, and *Die Rechnung, bitte* ends the visit.
+Ordering food in German, in a café or a restaurant, takes only a few phrases. *Ich nehme …* or *Ich hätte gern …* give the order, and *Die Rechnung, bitte* ends the visit.
 
-The staff ask the questions, so most of ordering is answering them. The questions usually come in the same order: something to drink, something to eat, whether it tastes good, whether anything else is wanted. Restaurants use *Sie*. In many cafés, above all with regulars and young people, staff say *du*, and the questions change only in their endings.
+The staff ask most of the questions, so ordering is mostly answering them. The questions usually come in the same order: something to drink, something to eat, whether it tastes good, whether anything else is wanted. Restaurants use *Sie*. In many cafés, above all with regulars and young people, staff say *du*, and the questions change only in their endings.
 
 ## When to use it
 
@@ -33,6 +33,7 @@ The staff ask the questions, so most of ordering is answering them. The question
 |---|---|
 | {stack}`Ich nehme … \| I'll have …` | the most common way to order |
 | {stack}`Ich hätte gern … \| I'd like …` | just as common, a little softer |
+| {stack}`Ich möchte … \| I'd like …` | polite too; never *Ich will …* |
 | {stack}`Für mich …, bitte. \| … for me, please.` | ordering at a table of several |
 | {stack}`Die Speisekarte, bitte. \| The menu, please.` | *das Menü* usually means a set meal |
 | {stack}`Zum Mitnehmen. \| To take away.` | in cafés and bakeries |
@@ -54,13 +55,13 @@ The questions are the same in both registers. Only the verb ending and the word 
 ::::{tab-item} Formal (Sie)
 :::{ol-examples}
 :presenters: roman
-Was möchten Sie trinken?
+Was {verb}`möchten` {pronoun}`Sie` trinken?
 : What would you like to drink?
 
-Möchten Sie schon bestellen?
+{verb}`Möchten` {pronoun}`Sie` schon bestellen?
 : Would you like to order now?
 
-Schmeckt es Ihnen?
+Schmeckt es {pronoun}`Ihnen`?
 : Are you enjoying it?
 :::
 ::::
@@ -68,13 +69,13 @@ Schmeckt es Ihnen?
 ::::{tab-item} Informal (du)
 :::{ol-examples}
 :presenters: deniz
-Was möchtest du trinken?
+Was {verb}`möchtest` {pronoun}`du` trinken?
 : What would you like to drink?
 
-Möchtest du etwas essen?
+{verb}`Möchtest` {pronoun}`du` etwas essen?
 : Would you like something to eat?
 
-Möchtest du noch etwas?
+{verb}`Möchtest` {pronoun}`du` noch etwas?
 : Would you like anything else?
 :::
 ::::
@@ -83,12 +84,26 @@ Möchtest du noch etwas?
 
 ## In a restaurant
 
-The dish ordered takes the [accusative](#a1-grammar-cases-akkusativ), the form for the thing someone takes: *Ich nehme den Fisch*, *einen Salat*. [*Möchten*](#a1-grammar-verbs-modalverben) is the polite verb behind *Was möchten Sie?*
+*Nehmen* takes the [accusative](#a1-grammar-cases-akkusativ), so a masculine dish changes its article. *Der Fisch* becomes *den Fisch*, and *ein Salat* becomes *einen Salat*,
+
+:::{ol-examples}
+:presenters: lina
+{article}`Den` Fisch mit Reis, bitte.
+: The fish with rice, please.
+
+Dann nehme ich auch {article}`einen` Salat.
+: Then I'll have a salad too.
+:::
+
+Other dishes keep their article: *die Suppe*, *das Schnitzel*.
+
+:::{important}
+*Ich will …* sounds like a demand when ordering, though "I want" is fine in English. Order with *Ich nehme …*, *Ich hätte gern …* or the polite [*Ich möchte …*](#a1-grammar-verbs-modalverben).
+:::
+
 :::{culture-note}
 In Germany the bill usually comes only when someone asks for it, so a long evening is rarely rushed. A tip of about five to ten percent is common. People say the total they want to pay as they hand over the money, such as *Fünfundvierzig, bitte*, or say *Stimmt so*.
 :::
-
-Here Lina Haddad has dinner with her husband, and Roman Petrenko serves them.
 
 :::{audio-examples}
 :track: a1/how-to/order-food-and-drink
@@ -156,7 +171,7 @@ Fünfundvierzig, bitte.
 
 ## In a café
 
-At a café counter the order is often to take away, *zum Mitnehmen*, or to drink there, *für hier*. Here Max Lehmann gets his morning coffee from Deniz Kaya, who knows him well, so the two say *du*.
+At a café counter the first question is often whether the order is to take away, *zum Mitnehmen*, or to have there, *für hier*. Many cafés also take payment by card or phone, *mit Karte* or *mit dem Handy*.
 
 :::{audio-examples}
 :track: a1/how-to/im-cafe-bestellen
@@ -222,7 +237,8 @@ Super, ich sitze in der Ecke.
 :::{admonition} Key points
 :class: note
 
-- *Ich nehme …* and *Ich hätte gern …* carry every order. The dish is in the accusative: *den Fisch*, *einen Salat*.
+- *Ich nehme …*, *Ich hätte gern …* and *Ich möchte …* are enough for every order. *Ich will …* sounds like a demand.
+- After *nehmen* a masculine dish takes *den* or *einen*: *den Fisch*, *einen Salat*.
 - The staff ask the questions, with *Sie* in restaurants and often *du* in cafés.
 - *Die Rechnung, bitte* brings the bill, and *Zusammen oder getrennt?* is the question that follows.
 - The tip goes into the amount said at the end: *Fünfundvierzig, bitte* or *Stimmt so*.
@@ -231,10 +247,9 @@ Super, ich sitze in der Ecke.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich will eine Pizza.* → Ich **nehme** eine Pizza. / Ich **hätte gern** eine Pizza. (*will* sounds like a demand; learn more in [*möchten*](#a1-grammar-verbs-modalverben))
-- *\*Ich nehme der Fisch.* → Ich nehme **den** Fisch. (the dish is in the accusative; learn more in [The accusative case](#a1-grammar-cases-akkusativ))
-- *\*Ich bin voll.* → Ich bin **satt**. (*voll* is heard for "stuffed", but it can also mean drunk, so *satt* is the safe word)
-- *\*Das Menü, bitte.* → **Die Speisekarte**, bitte. (*das Menü* usually means a set meal)
+- Keeping *der* after *nehmen*: *nehmen* takes the [accusative](#a1-grammar-cases-akkusativ), so it is Ich nehme **den** Fisch.
+- Saying *voll* after a meal: *voll* can also mean drunk. The safe word is *satt*, as in Ich bin **satt**.
+- Asking for *das Menü*: it usually means a set meal. The list of dishes is **die Speisekarte**.
 :::
 
 ## Related articles
@@ -243,4 +258,5 @@ Super, ich sitze in der Ecke.
 a1-grammar-verbs-modalverben
 a1-grammar-cases-akkusativ
 a1-how-to-choose-between-du-and-sie
+a1-topics-food-and-drink-1
 :::

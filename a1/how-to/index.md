@@ -8,46 +8,62 @@ html_theme.sidebar_secondary.remove:
 (a1-how-to-index)=
 # How to
 
-Each page covers one everyday task, such as greeting someone or asking the way. The pages can be read in any order.
+Each page covers one everyday task, such as greeting someone or asking the way. The tasks are grouped by what they help with, in the order a newcomer needs them, and any page can be read first.
 
 ```{toctree}
 :maxdepth: 1
+:hidden:
 
-choose-between-du-and-sie
-say-hello-and-goodbye
-say-thank-you-and-sorry
-introduce-yourself
-spell-names-and-words-aloud
-count-and-give-numbers
-give-your-personal-details
-introduce-someone-else
-talk-about-work-and-origin
-talk-about-family
-talk-about-likes-and-dislikes
-say-what-you-think
-say-what-you-can-do
-say-how-you-feel
-talk-about-the-weather
-make-and-answer-requests
-ask-for-help-and-clarification
-tell-the-time-and-day
-describe-a-daily-routine
-talk-about-the-past
-talk-about-your-plans
-make-an-appointment
-make-a-phone-call
-invite-someone-and-reply
-suggest-something-to-do
-give-good-wishes
-shop-and-pay
-shop-for-clothes
-order-food-and-drink
-ask-about-opening-times
-describe-your-home
-say-where-things-are
-ask-for-and-give-directions
-use-buses-and-trains
-buy-a-ticket
-book-a-room
-understand-signs-and-announcements
+meet-people/index
+talk-about-your-life/index
+shops-and-services/index
+get-around/index
+time-and-plans/index
+get-things-done/index
 ```
+
+::::{grid} 1 1 2 2
+:gutter: 3
+
+:::{grid-item-card} Meet people
+:link: meet-people/index
+:link-type: doc
+
+Greetings, thanks, introductions, spelling, numbers and personal details.
+:::
+
+:::{grid-item-card} Talk about your life
+:link: talk-about-your-life/index
+:link-type: doc
+
+Work, family, home, the day, likes, skills, opinions, feelings and the weather.
+:::
+
+:::{grid-item-card} Shops and services
+:link: shops-and-services/index
+:link-type: doc
+
+Shopping, paying, ordering in a café or restaurant, opening times and booking a room.
+:::
+
+:::{grid-item-card} Get around
+:link: get-around/index
+:link-type: doc
+
+Where things are, the way, buses and trains, tickets, signs and announcements.
+:::
+
+:::{grid-item-card} Time and plans
+:link: time-and-plans/index
+:link-type: doc
+
+The time and the date, appointments, plans, suggestions, invitations and the past.
+:::
+
+:::{grid-item-card} Get things done
+:link: get-things-done/index
+:link-type: doc
+
+Requests, help, checking what someone means, and phone calls.
+:::
+::::
