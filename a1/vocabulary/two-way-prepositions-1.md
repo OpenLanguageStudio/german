@@ -28,8 +28,6 @@ myst:
 | {stack}`hinter \| behind` | Das Fahrrad steht {prep}`hinter` dem Haus. |
 | {stack}`neben \| next to` | Ich stelle die Tasche {prep}`neben` den Stuhl. |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/vocabulary/two-way-prepositions-1
 :presenters: lina

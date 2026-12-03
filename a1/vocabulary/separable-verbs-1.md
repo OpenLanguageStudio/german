@@ -29,8 +29,6 @@ myst:
 | {stack}`fernsehen \| to watch TV` | sieht … fern | hat ferngesehen | sah … fern |
 | {stack}`einladen \| to invite` | lädt … ein | hat eingeladen | lud … ein |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/vocabulary/separable-verbs-1
 :presenters: emilia

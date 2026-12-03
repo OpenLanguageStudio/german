@@ -29,8 +29,6 @@ myst:
 | {stack}`waschen \| to wash` | wäscht | hat gewaschen | wusch |
 | {stack}`lassen \| to leave, to let` | lässt | hat gelassen | ließ |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/vocabulary/irregular-verbs-2
 :presenters: lina

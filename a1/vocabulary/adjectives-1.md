@@ -29,8 +29,6 @@ myst:
 | {stack}`lang \| long` | Die Schlange ist sehr {adj}`lang`. |
 | {stack}`kurz \| short` | Der Februar ist {adj}`kurz`. |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/vocabulary/adjectives-1
 :presenters: emilia

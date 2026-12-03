@@ -29,8 +29,6 @@ myst:
 | {stack}`lernen \| to learn` | hat gelernt | lernte |
 | {stack}`lieben \| to love` | hat geliebt | liebte |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/vocabulary/accusative-verbs-2
 :presenters: maria

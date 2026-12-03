@@ -29,8 +29,6 @@ myst:
 | {stack}`brauchen \| to need` | hat gebraucht | brauchte |
 | {stack}`fragen \| to ask` | hat gefragt | fragte |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/vocabulary/accusative-verbs-1
 :presenters: max

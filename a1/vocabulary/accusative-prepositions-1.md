@@ -24,8 +24,6 @@ myst:
 | {stack}`ohne \| without` | Ich nehme den Tee {prep}`ohne` Milch. |
 | {stack}`um \| around, at` | Wir treffen uns {prep}`um` sieben Uhr. |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/vocabulary/accusative-prepositions-1
 :presenters: lukas

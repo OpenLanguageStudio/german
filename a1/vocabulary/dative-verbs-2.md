@@ -29,8 +29,6 @@ myst:
 | {stack}`passen \| to fit, to suit` | hat gepasst | passte |
 | {stack}`wünschen \| to wish` | hat gewünscht | wünschte |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/vocabulary/dative-verbs-2
 :presenters: emilia

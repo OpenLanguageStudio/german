@@ -29,8 +29,6 @@ myst:
 | {stack}`breit \| wide, broad` | Die Autobahn ist sehr {adj}`breit`. |
 | {stack}`normal \| normal` | Im Winter ist es kalt. Das ist ganz {adj}`normal`. |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/vocabulary/adjectives-3
 :presenters: max

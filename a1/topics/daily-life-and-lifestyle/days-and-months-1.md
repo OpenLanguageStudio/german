@@ -56,8 +56,6 @@ myst:
 | {stack}`anfangen \| to start` | hat angefangen | fing an |
 | {stack}`aufhören \| to stop, to end` | hat aufgehört | hörte auf |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/topics/days-and-months-1
 :presenters: maria

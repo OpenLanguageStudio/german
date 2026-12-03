@@ -43,8 +43,6 @@ myst:
 | {stack}`fotografieren \| to photograph` | hat fotografiert | fotografierte |
 | {stack}`spazieren gehen \| to go for a walk` | ist spazieren gegangen | ging spazieren |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/topics/free-time-1
 :presenters: lukas

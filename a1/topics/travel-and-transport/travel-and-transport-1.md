@@ -47,8 +47,6 @@ myst:
 | {stack}`ankommen \| to arrive` | ist angekommen | kam … an |
 | {stack}`umsteigen \| to change (trains, buses)` | ist umgestiegen | stieg … um |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/topics/travel-and-transport-1
 :presenters: emilia

@@ -46,8 +46,6 @@ myst:
 | {stack}`decken \| to set (the table)` | hat gedeckt | deckte |
 | {stack}`spülen \| to wash up` | hat gespült | spülte |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/topics/kitchen-1
 :presenters: maria

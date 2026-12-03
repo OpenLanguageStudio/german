@@ -43,8 +43,6 @@ myst:
 | {stack}`hören \| to hear, to listen to` | hat gehört | hörte |
 | {stack}`sehen \| to see, to watch` | hat gesehen | sah |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/topics/culture-1
 :presenters: emilia

@@ -46,8 +46,6 @@ myst:
 | {stack}`umziehen \| to move (house)` | ist umgezogen | zog um |
 | {stack}`putzen \| to clean` | hat geputzt | putzte |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/topics/home-1
 :presenters: lukas

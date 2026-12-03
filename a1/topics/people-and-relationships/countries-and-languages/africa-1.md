@@ -85,8 +85,6 @@ myst:
 | {stack}`wohnen \| to live, to reside` | hat gewohnt | wohnte |
 | {stack}`reisen \| to travel` | ist gereist | reiste |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/topics/countries-and-languages-africa-1
 :presenters: maria

@@ -42,8 +42,6 @@ myst:
 | {stack}`leben \| to live` | hat gelebt | lebte |
 | {stack}`reisen \| to travel` | ist gereist | reiste |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/topics/countries-and-languages-south-america-1
 :presenters: lukas

@@ -54,8 +54,6 @@ myst:
 | {stack}`ledig \| single` | Mein Kollege ist {adj}`ledig`. |
 | {stack}`geschieden \| divorced` | Herr Becker ist {adj}`geschieden`. |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/topics/personal-details-1
 :presenters: lina

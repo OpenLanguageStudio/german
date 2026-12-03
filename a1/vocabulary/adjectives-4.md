@@ -29,8 +29,6 @@ myst:
 | {stack}`wichtig \| important` | Ohne Wasser leben wir nicht. Wasser ist sehr {adj}`wichtig`. |
 | {stack}`weit \| far, wide` | Der Mond ist sehr {adj}`weit` weg. |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/vocabulary/adjectives-4
 :presenters: deniz

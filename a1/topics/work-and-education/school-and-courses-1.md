@@ -47,8 +47,6 @@ myst:
 | {stack}`antworten \| to answer` | hat geantwortet | antwortete |
 | {stack}`verstehen \| to understand` | hat verstanden | verstand |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/topics/school-and-courses-1
 :presenters: maria

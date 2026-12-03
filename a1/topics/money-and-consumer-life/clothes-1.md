@@ -43,8 +43,6 @@ myst:
 | {stack}`ausziehen \| to take off` | hat ausgezogen | zog aus |
 | {stack}`passen \| to fit` | hat gepasst | passte |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/topics/clothes-1
 :presenters: emilia

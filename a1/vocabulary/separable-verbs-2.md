@@ -29,8 +29,6 @@ myst:
 | {stack}`abholen \| to pick up, to collect` | holt … ab | hat abgeholt | holte … ab |
 | {stack}`einkaufen \| to shop, to go shopping` | kauft … ein | hat eingekauft | kaufte … ein |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/vocabulary/separable-verbs-2
 :presenters: deniz

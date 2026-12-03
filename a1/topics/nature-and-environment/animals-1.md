@@ -46,8 +46,6 @@ myst:
 | {stack}`reiten \| to ride (a horse)` | ist geritten | ritt |
 | {stack}`fliegen \| to fly` | ist geflogen | flog |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/topics/animals-1
 :presenters: tobias

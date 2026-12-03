@@ -29,8 +29,6 @@ myst:
 | {stack}`enden \| to end` | hat geendet | endete |
 | {stack}`bitten \| to ask (for)` | hat gebeten | bat |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/vocabulary/regular-verbs-6
 :presenters: roman

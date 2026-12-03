@@ -55,8 +55,6 @@ myst:
 | {stack}`sonnig \| sunny` | Morgen wird es {adj}`sonnig`. |
 | {stack}`windig \| windy` | Im Herbst ist es oft {adj}`windig`. |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/topics/weather-and-seasons-1
 :presenters: roman

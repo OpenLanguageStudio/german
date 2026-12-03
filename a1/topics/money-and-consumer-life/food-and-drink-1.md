@@ -47,8 +47,6 @@ myst:
 | {stack}`frühstücken \| to have breakfast` | hat gefrühstückt | frühstückte |
 | {stack}`schmecken \| to taste` | hat geschmeckt | schmeckte |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/topics/food-and-drink-1
 :presenters: deniz

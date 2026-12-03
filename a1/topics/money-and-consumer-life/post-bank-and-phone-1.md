@@ -46,8 +46,6 @@ myst:
 | {stack}`anrufen \| to call, to phone` | hat angerufen | rief … an |
 | {stack}`telefonieren \| to be on the phone, to talk on the phone` | hat telefoniert | telefonierte |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/topics/post-bank-and-phone-1
 :presenters: lina

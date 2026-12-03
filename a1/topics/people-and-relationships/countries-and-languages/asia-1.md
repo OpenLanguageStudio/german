@@ -79,8 +79,6 @@ myst:
 | {stack}`wohnen \| to live (somewhere)` | hat gewohnt | wohnte |
 | {stack}`reisen \| to travel` | ist gereist | reiste |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/topics/countries-and-languages-asia-1
 :presenters: lina

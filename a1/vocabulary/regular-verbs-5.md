@@ -29,8 +29,6 @@ myst:
 | {stack}`trinken \| to drink` | hat getrunken | trank |
 | {stack}`öffnen \| to open` | hat geöffnet | öffnete |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/vocabulary/regular-verbs-5
 :presenters: deniz

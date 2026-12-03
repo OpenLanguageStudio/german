@@ -45,8 +45,6 @@ myst:
 | {stack}`reisen \| to travel` | ist gereist | reiste |
 | {stack}`wohnen \| to live (somewhere)` | hat gewohnt | wohnte |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/topics/countries-and-languages-oceania-1
 :presenters: max

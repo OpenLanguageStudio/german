@@ -46,8 +46,6 @@ myst:
 | {stack}`liegen \| to be (located)` | hat gelegen | lag |
 | {stack}`zeigen \| to show` | hat gezeigt | zeigte |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/topics/in-town-1
 :presenters: max

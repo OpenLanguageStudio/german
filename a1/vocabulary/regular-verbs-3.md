@@ -29,8 +29,6 @@ myst:
 | {stack}`legen \| to put (flat), to lay` | hat gelegt | legte |
 | {stack}`scheinen \| to shine, to seem` | hat geschienen | schien |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/vocabulary/regular-verbs-3
 :presenters: tobias

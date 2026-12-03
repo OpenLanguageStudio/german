@@ -29,8 +29,6 @@ myst:
 | {stack}`holen \| to fetch, to get` | hat geholt | holte |
 | {stack}`warten \| to wait` | hat gewartet | wartete |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/vocabulary/regular-verbs-4
 :presenters: lina

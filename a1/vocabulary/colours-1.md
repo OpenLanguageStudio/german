@@ -33,8 +33,6 @@ myst:
 | {stack}`hell \| light, bright` | Die Sonne ist {adj}`hell`. |
 | {stack}`dunkel \| dark` | Die Nacht ist {adj}`dunkel`. |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/vocabulary/colours-1
 :presenters: deniz

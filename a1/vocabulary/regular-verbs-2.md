@@ -29,8 +29,6 @@ myst:
 | {stack}`fragen \| to ask` | hat gefragt | fragte |
 | {stack}`schreiben \| to write` | hat geschrieben | schrieb |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/vocabulary/regular-verbs-2
 :presenters: lukas

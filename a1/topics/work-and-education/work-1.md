@@ -47,8 +47,6 @@ myst:
 | {stack}`telefonieren \| to phone` | hat telefoniert | telefonierte |
 | {stack}`schreiben \| to write` | hat geschrieben | schrieb |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/topics/work-1
 :presenters: max

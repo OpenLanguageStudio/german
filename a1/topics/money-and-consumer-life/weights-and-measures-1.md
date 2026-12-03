@@ -45,8 +45,6 @@ myst:
 | {stack}`brauchen \| to need` | hat gebraucht | brauchte |
 | {stack}`kaufen \| to buy` | hat gekauft | kaufte |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/topics/weights-and-measures-1
 :presenters: deniz

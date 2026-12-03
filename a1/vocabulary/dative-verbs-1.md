@@ -29,8 +29,6 @@ myst:
 | {stack}`empfehlen \| to recommend` | hat empfohlen | empfahl |
 | {stack}`antworten \| to answer` | hat geantwortet | antwortete |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/vocabulary/dative-verbs-1
 :presenters: lukas

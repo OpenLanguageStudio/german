@@ -29,8 +29,6 @@ myst:
 | {stack}`fahren \| to go, to drive` | fährt | ist gefahren | fuhr |
 | {stack}`sprechen \| to speak` | spricht | hat gesprochen | sprach |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/vocabulary/irregular-verbs-1
 :presenters: lina

@@ -29,8 +29,6 @@ myst:
 | {stack}`leben \| to live` | hat gelebt | lebte |
 | {stack}`bleiben \| to stay` | ist geblieben | blieb |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/vocabulary/regular-verbs-1
 :presenters: maria

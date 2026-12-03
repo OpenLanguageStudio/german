@@ -47,8 +47,6 @@ myst:
 | {stack}`sehen \| to see` | hat gesehen | sah |
 | {stack}`hören \| to hear` | hat gehört | hörte |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/topics/body-and-health-1
 :presenters: lina

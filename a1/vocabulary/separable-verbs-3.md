@@ -29,8 +29,6 @@ myst:
 | {stack}`mitkommen \| to come along` | kommt … mit | ist mitgekommen | kam … mit |
 | {stack}`ankreuzen \| to tick, to mark with a cross` | kreuzt … an | hat angekreuzt | kreuzte … an |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/vocabulary/separable-verbs-3
 :presenters: roman

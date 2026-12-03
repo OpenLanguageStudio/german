@@ -26,8 +26,6 @@ myst:
 | {stack}`von \| from, of` | Das Geschenk ist {prep}`von` meiner Schwester. |
 | {stack}`zu \| to` | Ich gehe heute Abend {prep}`zu` meiner Freundin. |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/vocabulary/dative-prepositions-1
 :presenters: maria

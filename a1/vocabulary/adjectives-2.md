@@ -29,8 +29,6 @@ myst:
 | {stack}`richtig \| right, correct` | Zwei und zwei ist vier. Das ist {adj}`richtig`. |
 | {stack}`falsch \| wrong` | Zwei und zwei ist fünf. Das ist {adj}`falsch`. |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/vocabulary/adjectives-2
 :presenters: tobias

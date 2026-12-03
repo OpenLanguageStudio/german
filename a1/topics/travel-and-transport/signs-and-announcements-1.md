@@ -52,8 +52,6 @@ myst:
 | {stack}`frei \| free, vacant` | Ist der Platz noch {adj}`frei`? |
 | {stack}`verboten \| not allowed` | Rauchen ist hier {adj}`verboten`. |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/topics/signs-and-announcements-1
 :presenters: deniz

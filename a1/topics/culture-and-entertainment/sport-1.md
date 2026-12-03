@@ -43,8 +43,6 @@ myst:
 | {stack}`gewinnen \| to win` | hat gewonnen | gewann |
 | {stack}`verlieren \| to lose` | hat verloren | verlor |
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/topics/sport-1
 :presenters: lina
