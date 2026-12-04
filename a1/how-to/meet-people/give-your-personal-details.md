@@ -125,7 +125,7 @@ Danke. Nehmen Sie bitte Platz.
 | {stack}`Ich bin in … geboren. \| I was born in …` | the town or the country |
 | {stack}`Ich bin ledig. / Ich bin verheiratet. \| I'm single. / I'm married.` | the answer to *Sind Sie verheiratet?* |
 
-An address is the street, then the house number. The street takes *in der*,
+An address is the street, then the house number. A street ending in *-straße* takes *in der*,
 
 :::{ol-examples}
 :presenters: max
@@ -191,8 +191,8 @@ Ich bin dreißig Jahre alt.
 Ich bin Grafikdesigner.
 : I'm a graphic designer.
 
-Nein, ich bin ledig.
-: No, I'm single.
+Ich bin ledig.
+: I'm single.
 :::
 
 ## Filling in a form
@@ -298,7 +298,7 @@ Ich fülle das Formular für meine Mutter aus.
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out *der* before a street: a street name takes [*in der*](#a1-grammar-prepositions-wechselpraepositionen). It is Ich wohne **in der** Weserstraße.
+- Leaving out *der* before a street: a street ending in *-straße* takes [*in der*](#a1-grammar-prepositions-wechselpraepositionen). It is Ich wohne **in der** Weserstraße.
 - Saying *in 1996*: a bare year takes no *in*, and *geboren* goes to the end. It is Ich bin **1996** geboren.
 - Keeping *ausfüllen* in one piece: the first part goes to the end of the sentence. It is Ich **fülle** das Formular **aus**.
 :::
