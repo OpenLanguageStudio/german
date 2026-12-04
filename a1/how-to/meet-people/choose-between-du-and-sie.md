@@ -14,130 +14,140 @@ myst:
 (a1-how-to-choose-between-du-and-sie)=
 # Choose between du and Sie
 
-*Du* is the informal you in German, for friends, family and children. *Sie* is the formal you in German, for adults met for the first time, staff and officials.
+*Du* is the informal you in German, for friends, family and children. *Sie* is the formal you, for adults met for the first time, staff and officials.
 
 Du or Sie is a choice about the relationship, and it holds until someone changes it. With a new adult, *Sie* is the safe start. Once both sides agree, they switch to *du* and rarely go back. Saying *du* is called *duzen*, and saying *Sie* is *siezen*. A learner who mixes them up is usually forgiven.
 
-## When to use it
+:::{admonition} When to use it
+:class: note
+- [First day at a new job](#a1-topics-first-day-at-a-new-job)
+- [Evening German course](#a1-topics-evening-german-course)
+- [Meeting the neighbours](#a1-topics-meeting-the-neighbours)
+:::
 
-- Meeting a new colleague on the first day at work
-- Asking a shop assistant where something is
-- Talking to the teenage child of a neighbour
-- Joining an evening course with other adult learners
-- Being offered *du* by a colleague after a few weeks
+## Questions with *Sie* and *du*
 
-## Key phrases
+:::{subtitle} Fragen mit „Sie“ und „du“
+:::
 
-### The same questions both ways
+A question changes in two places: the verb and the word for "you".
 
-Most questions change in two places: the verb and the word for "you". *Dir* and *dein* also become *Ihnen* and *Ihr*.
+| Phrase | Notes |
+|---|---|
+| {stack}`Kommen Sie …? / Kommst du …? \| Are you coming …?` | the verb ends in *-en* with *Sie*, the same form as for *wir* (we), and in *-st* with *du* |
+| {stack}`Ihnen / dir \| (to) you` | after *Wie geht es …?*, *Danke, und …?* and *helfen* |
+| {stack}`Ihr … / dein … \| your …` | *Ihr* has a capital I, like *Sie* |
 
 :::::{tab-set}
 
 ::::{tab-item} Formal (Sie)
 :::{ol-examples}
-:presenters: tobias
-Wie heißen Sie?
-: What's your name?
+:presenters: max
+Woher {verb}`kommen` {pronoun}`Sie`?
+: Where are you from? (formal)
 
-Wie geht es Ihnen?
-: How are you?
+Wie geht es {pronoun}`Ihnen`?
+: How are you? (formal)
 
-Ist das Ihr Fahrrad?
-: Is that your bike?
+Ist das {pronoun}`Ihr` Fahrrad?
+: Is that your bike? (formal)
 :::
 ::::
 
 ::::{tab-item} Informal (du)
 :::{ol-examples}
-:presenters: lukas
-Wie heißt du?
-: What's your name?
+:presenters: max
+Woher {verb}`kommst` {pronoun}`du`?
+: Where are you from? (informal)
 
-Wie geht es dir?
-: How are you?
+Wie geht es {pronoun}`dir`?
+: How are you? (informal)
 
-Ist das dein Fahrrad?
-: Is that your bike?
+Ist das {pronoun}`dein` Fahrrad?
+: Is that your bike? (informal)
 :::
 ::::
 
 :::::
 
-### Offering du
-
-| Phrase | Notes |
-|---|---|
-| {stack}`Wollen wir uns duzen? \| Shall we say du?` | the usual offer, often from the older or more senior person |
-| {stack}`Sag ruhig du. \| Feel free to say du.` | said to someone who is still saying *Sie* |
-| {stack}`Ja, gern! \| Yes, gladly!` | the usual answer; a refusal is rare |
-
-## How the verb changes
-
-With *du*, the verb ends in *-st*: *du kommst*. With *Sie*, it ends in *-en*, the same form as for *wir* (we): *Sie kommen*. *Sie* always has a capital S. [Regular & irregular verbs](#a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben) has all the endings, and [Personal pronouns](#a1-grammar-pronouns-personalpronomen) has the {term}`pronouns <pronoun>`, including *ihr* for several friends.
+*Sie* always has a capital S. Small *sie* means "she" or "they". [Regular & irregular verbs](#a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben) has all the verb endings.
 
 :::{audio-examples}
 :track: a1/how-to/choose-between-du-and-sie
-:mode: pairs
-:presenters: lukas, tobias
+:mode: examples
+:presenters: max
 :title: Duzen und Siezen
 :title-en: Choose between du and Sie
 :tags: politeness, personal pronoun
 
-Wie heißt du?
-: What's your name? (informal)
 Wie heißen Sie?
 : What's your name? (formal)
 
-Woher kommst du?
-: Where are you from? (informal)
+Wie heißt du?
+: What's your name? (informal)
+
 Woher kommen Sie?
 : Where are you from? (formal)
 
-Wo wohnst du?
-: Where do you live? (informal)
+Woher kommst du?
+: Where are you from? (informal)
+
 Wo wohnen Sie?
 : Where do you live? (formal)
 
-Sprichst du Englisch?
-: Do you speak English? (informal)
+Wo wohnst du?
+: Where do you live? (informal)
+
 Sprechen Sie Englisch?
 : Do you speak English? (formal)
 
-Wie geht es dir?
-: How are you? (informal)
-Wie geht es Ihnen?
-: How are you? (formal)
+Sprichst du Englisch?
+: Do you speak English? (informal)
 
-Danke, und dir?
-: Thanks, and you? (informal)
-Danke, und Ihnen?
-: Thanks, and you? (formal)
-
-Hast du Zeit?
-: Do you have time? (informal)
 Haben Sie Zeit?
 : Do you have time? (formal)
 
-Kannst du mir helfen?
-: Can you help me? (informal)
+Hast du Zeit?
+: Do you have time? (informal)
+
+Wie geht es Ihnen?
+: How are you? (formal)
+
+Wie geht es dir?
+: How are you? (informal)
+
+Danke, und Ihnen?
+: Thanks, and you? (formal)
+
+Danke, und dir?
+: Thanks, and you? (informal)
+
 Können Sie mir helfen?
 : Can you help me? (formal)
 
-Ist das dein Fahrrad?
-: Is that your bike? (informal)
+Kannst du mir helfen?
+: Can you help me? (informal)
+
 Ist das Ihr Fahrrad?
 : Is that your bike? (formal)
 
-Komm bitte!
-: Come here, please! (informal)
-Kommen Sie bitte!
-: Come here, please! (formal)
+Ist das dein Fahrrad?
+: Is that your bike? (informal)
 :::
 
-## Switching to du
+## Offering *du*
 
-The usual offer is *Wollen wir uns duzen?* (shall we say *du*?). Once *du* is agreed, first names replace *Herr* and *Frau*, and every verb changes with it. Here Maria, a teacher, offers *du* to Lina, a student in her evening course.
+:::{subtitle} Das „Du“ anbieten
+:::
+
+| Phrase | Notes |
+|---|---|
+| {stack}`Wollen wir uns duzen? \| Shall we say du?` | the usual offer, often from the older or more senior person |
+| {stack}`Wir können uns gern duzen. \| We can say du, if you like.` | the same offer as a statement |
+| {stack}`Sag ruhig du. \| Feel free to say du.` | to someone who still says *Sie* |
+| {stack}`Ja, gern! \| Yes, gladly!` | the usual answer; a refusal is rare |
+
+Once *du* is agreed, first names replace *Herr* and *Frau*, and every verb changes with it.
 
 :::{culture-note}
 Some workplaces, such as many Berlin start-ups, use *du* with everyone from the first day. In banks, offices and with older people, *Sie* is still the norm. Among students and young people, *du* is usual from the start.
@@ -145,41 +155,56 @@ Some workplaces, such as many Berlin start-ups, use *du* with everyone from the 
 
 :::{audio-examples}
 :track: a1/how-to/choose-between-du-and-sie-switch
-:mode: pairs
-:presenters: maria, lina
+:mode: examples
+:presenters: maria
 :title: Wollen wir uns duzen?
 :title-en: Switch from Sie to du
 :tags: politeness, informal
 
+Wollen wir uns duzen?
+: Shall we say du?
+
 Frau Haddad, wollen wir uns duzen?
 : Ms Haddad, shall we say du?
+
+Herr Schmitt, wollen wir uns duzen?
+: Mr Schmitt, shall we say du?
+
+Wir können uns gern duzen.
+: We can say du, if you like.
+
+Sag ruhig du.
+: Feel free to say du.
+
+Sag ruhig Maria.
+: Feel free to call me Maria.
+
 Ja, gern!
 : Yes, gladly!
 
-Ich bin Maria.
-: I'm Maria.
-Und ich bin Lina.
-: And I'm Lina.
+Gern! Ich bin Maria.
+: Gladly! I'm Maria.
 
 Wie geht es dir, Lina?
 : How are you, Lina?
-Gut, danke. Und dir?
-: Fine, thanks. And you?
+
+Hast du am Sonntag Zeit?
+: Are you free on Sunday?
 
 Kommst du am Sonntag?
 : Are you coming on Sunday?
-Ja, gern!
-: Yes, I'd love to!
 
 Bringst du Weinblätter mit?
 : Will you bring vine leaves?
-Ja, und du bringst Kuchen!
-: Yes, and you bring cake!
+
+Ich bringe Kuchen mit.
+: I'll bring cake.
+
+Danke, Tobias!
+: Thanks, Tobias!
 
 Bis Sonntag, Lina!
 : See you on Sunday, Lina!
-Bis Sonntag, Maria!
-: See you on Sunday, Maria!
 :::
 
 ## Summary
@@ -188,17 +213,18 @@ Bis Sonntag, Maria!
 :class: note
 
 - *Du* is for friends, family, children and young people. *Sie* is for other adults until *du* is offered.
-- With *du* the verb ends in *-st*. With *Sie* it ends in *-en*, and *Sie* has a capital S.
-- *Dir* and *dein* go with *du*. *Ihnen* and *Ihr* go with *Sie*.
+- When in doubt, use *Sie*. If the other person says *du*, you can too.
+- With *Sie* the verb ends in *-en*, with *du* in *-st*. *Sie* has a capital S.
+- *Ihnen* and *Ihr* go with *Sie*. *Dir* and *dein* go with *du*.
 - *Wollen wir uns duzen?* offers *du*, and *Ja, gern!* accepts it.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Woher kommst Sie?* → Woher **kommen** Sie? (*Sie* takes the *-en* form; learn more in [Regular & irregular verbs](#a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben))
-- *\*Wie heißen sie?* in a message to a stranger → Wie heißen **Sie**? (small *sie* means "she" or "they"; learn more in [Personal pronouns](#a1-grammar-pronouns-personalpronomen))
-- *Du* to a shop assistant or an official → **Sie**, until *du* is offered.
+- Keeping the *du* ending with *Sie*: *Sie* takes the same verb form as *wir*, as [Regular & irregular verbs](#a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben) shows. It is Woher **kommen** Sie?
+- Writing a small *sie* to a stranger: small *sie* means "she" or "they". It is Wie heißen **Sie**?
+- Saying *du* first to a shop assistant or an official: adults you don't know get **Sie** until they offer *du*.
 :::
 
 ## Related articles
@@ -206,5 +232,5 @@ Bis Sonntag, Maria!
 :::{related-articles}
 a1-grammar-pronouns-personalpronomen
 a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben
-a1-how-to-introduce-yourself
+a1-how-to-make-and-answer-requests
 :::
