@@ -16,18 +16,16 @@ myst:
 
 German signs and announcements say very little: a word or two on a door, one fixed sentence on a station platform. Understanding them means catching a few key words.
 
-These phrases are for reading and listening, not for saying. Nobody expects a learner to produce *Zurückbleiben, bitte!*, only to step back when they hear it. The useful skill is spotting the one word that matters, such as the platform number or *verboten* (not allowed). The rest can go by.
+These phrases are for reading and listening, not for saying. Nobody expects a learner to produce *Zurückbleiben, bitte!* (stand back, please), only to step back when they hear it. The useful skill is spotting the one word that matters, such as the platform number or *verboten* (not allowed). The rest can go by.
 
-## When to use it
+:::{admonition} When to use it
+:class: note
+- [Closed shop door](#a1-topics-closed-shop-door)
+- [At the station](#a1-topics-at-the-station)
+- [On the underground](#a1-topics-on-the-underground)
+:::
 
-- Finding the right door into a shop or an office
-- Reading opening hours on a closed shop door
-- Hearing a platform change at the station
-- Catching the next stop on the bus or underground
-
-## Key phrases
-
-### On doors and in shops
+## Reading signs on doors and in shops
 
 | Phrase | Notes |
 |---|---|
@@ -36,32 +34,20 @@ These phrases are for reading and listening, not for saying. Nobody expects a le
 | {stack}`Eingang / Ausgang \| entrance / exit` | *Notausgang* is the emergency exit |
 | {stack}`… verboten \| no …` | *Rauchen verboten*, no smoking |
 | {stack}`außer Betrieb \| out of order` | on lifts and machines |
+| {stack}`Nur für … \| … only` | *Nur für Personal*, staff only |
 
-### At the station
-
-| Phrase | Notes |
-|---|---|
-| {stack}`das Gleis \| the platform` | *Gleis fünf* is platform five |
-| {stack}`die Verspätung \| the delay` | *zehn Minuten Verspätung*, ten minutes late |
-| {stack}`fällt aus \| is cancelled` | *Der Zug fällt aus* |
-| {stack}`Nächster Halt \| Next stop` | on trains and buses |
-| {stack}`Zurückbleiben, bitte! \| Stand back, please!` | the doors are about to close |
-
-## On doors and in shops
-
-Signs leave out the articles and often the verb. An instruction is *Bitte* with the verb at the end, in its {term}`infinitive` (the form in the dictionary), as in *Bitte hier warten*. Opening hours run *von … bis …*, and [Ask about opening times](#a1-how-to-ask-about-opening-times) covers them in full.
+Signs leave out the articles and often the verb. An instruction is *Bitte* with the verb at the end, in its {term}`infinitive` (the form in the dictionary):
 
 :::{ol-examples}
 :presenters: roman
-Bitte drücken.
+Bitte {verb}`drücken`.
 : Please push.
 
-Bitte hier warten.
+Bitte hier {verb}`warten`.
 : Please wait here.
-
-Rauchen verboten.
-: No smoking.
 :::
+
+Opening hours run *von … bis …*, and [Ask about opening times](#a1-how-to-ask-about-opening-times) covers them in full.
 
 :::{audio-examples}
 :track: a1/how-to/understand-signs-and-announcements
@@ -119,26 +105,29 @@ Vorsicht, frisch gestrichen!
 Nur für Personal.
 : Staff only.
 
-Toiletten im ersten Stock.
-: Toilets on the first floor.
+Toiletten unten.
+: Toilets downstairs.
 
 Heute im Angebot: Äpfel, ein Kilo für zwei Euro.
 : On offer today: apples, two euros a kilo.
 :::
 
-## At the station
+## Catching announcements
 
-Station announcements repeat one pattern with new numbers. The words to catch are the place, *Gleis* with its number, and *Verspätung* with its minutes. *Der Zug fällt aus* means the train is cancelled: *ausfallen* is a [separable verb](#a1-grammar-verbs-trennbare-verben), and its *aus* comes at the end.
+| Phrase | Notes |
+|---|---|
+| {stack}`Gleis … \| platform …` | *Gleis fünf* is platform five |
+| {stack}`… Minuten Verspätung \| … minutes late` | *Verspätung* is a delay |
+| {stack}`… fällt aus. \| … is cancelled.` | *Der Zug fällt aus* |
+| {stack}`Abfahrt / Ankunft \| departure / arrival` | with a time: *Abfahrt neun Uhr zwölf* |
+| {stack}`Nächster Halt: … \| Next stop: …` | on trains and buses |
+| {stack}`Zurückbleiben, bitte! \| Stand back, please!` | the doors are about to close |
+
+Station announcements repeat one pattern with new numbers. The words to catch are the place, *Gleis* with its number, and *Verspätung* with its minutes. *Ausfallen* (to be cancelled) is a [separable verb](#a1-grammar-verbs-trennbare-verben), so its *aus* comes at the end:
 
 :::{ol-examples}
 :presenters: emilia
-Der Zug nach München fährt heute von Gleis fünf.
-: The train to Munich leaves from platform five today.
-
-Der Zug nach Hamburg hat etwa zehn Minuten Verspätung.
-: The train to Hamburg is about ten minutes late.
-
-Der Zug nach Leipzig fällt heute aus.
+Der Zug nach Leipzig {verb}`fällt` heute {verb}`aus`.
 : The train to Leipzig is cancelled today.
 :::
 
@@ -210,13 +199,13 @@ Endstation. Bitte alle aussteigen.
 :::{admonition} Common mistakes
 :class: caution
 
-- Reading *Der Zug fällt aus* word by word as "the train falls out". → The train is **cancelled**. (learn more in [Separable verbs](#a1-grammar-verbs-trennbare-verben))
+- Reading a separable verb word by word: the *aus* at the end belongs to *fällt*, and *ausfallen* means "to be cancelled". *Der Zug fällt aus* means the train is **cancelled**.
 :::
 
 ## Related articles
 
 :::{related-articles}
 a1-how-to-ask-about-opening-times
-a1-how-to-ask-for-and-give-directions
 a1-grammar-verbs-trennbare-verben
+a1-topics-signs-and-announcements-1
 :::

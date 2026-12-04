@@ -4,69 +4,53 @@ tags: [travel, shopping]
 skills: [a1-get-around]
 myst:
   html_meta:
-    description: "How to buy a ticket in German: Eine Fahrkarte nach Hamburg, bitte, einfach or hin und zurück, Was kostet das? and Kann ich mit Karte zahlen?"
+    description: "How to buy a ticket in German: Ich hätte gern eine Fahrkarte nach Hamburg, einfach or hin und zurück, Was kostet das? and Kann ich mit Karte zahlen?"
     keywords: "buying a train ticket in german, eine fahrkarte nach, hin und zurück, einfach, was kostet das, mit karte zahlen"
     "property=og:title": "Buy a ticket"
-    "property=og:description": "How to buy a ticket in German: Eine Fahrkarte nach Hamburg, bitte, einfach or hin und zurück, Was kostet das? and Kann ich mit Karte zahlen?"
+    "property=og:description": "How to buy a ticket in German: Ich hätte gern eine Fahrkarte nach Hamburg, einfach or hin und zurück, Was kostet das? and Kann ich mit Karte zahlen?"
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-how-to-buy-a-ticket)=
 # Buy a ticket
 
-Buying a train ticket in German starts with the destination: *Eine Fahrkarte nach Hamburg, bitte.* The questions that follow are about one way or return, the day, the price and how to pay.
+Buying a train ticket in German starts with the destination: *Ich hätte gern eine Fahrkarte nach Hamburg.* The questions that follow are about one way or return, the day, the price and how to pay.
 
-At a counter the conversation keeps the same order almost every time. The person selling asks *Einfach oder hin und zurück?* (one way or return?) and then when. The price comes next, and the ticket last. Knowing the order makes each question easier to catch. Machines and apps ask the same questions on a screen.
+At a counter the conversation keeps the same order almost every time. The person selling asks *Einfach oder hin und zurück?* (one way or return?) and then when. The price comes next, and the ticket last. Knowing the order makes each question easier to catch. Machines and apps usually ask similar questions on a screen.
 
-## When to use it
-
-- Buying return tickets at a station counter for a weekend away
-- Reserving seats by the window for a long train journey
-- Buying a day ticket for the buses and trains in a city
-- Asking whether a child pays less
-
-## Key phrases
-
-### At the counter
-
-*Fahrkarte* and *Ticket* are both everyday German, and *Fahrschein* is a word on many machines.
-
-| Phrase | Notes |
-|---|---|
-| {stack}`Eine Fahrkarte nach …, bitte. \| A ticket to …, please.` | *nach* before a town: *nach Hamburg* |
-| {stack}`einfach \| one way` | a single journey |
-| {stack}`hin und zurück \| return` | there and back |
-| {stack}`Was kostet das? \| How much is that?` | the price comes in euros: *hundertvierzig Euro* |
-| {stack}`Kann ich mit Karte zahlen? \| Can I pay by card?` | *bar* is cash |
-| {stack}`Ich möchte einen Platz reservieren. \| I'd like to reserve a seat.` | for long-distance trains; *Platz* is a seat |
-
-*Ich möchte …* is the polite way to say what one wants. [*möchten*](#a1-grammar-verbs-modalverben) covers it.
-
-The person selling asks the same few questions back:
-
-:::{ol-examples}
-:presenters: roman
-Einfach oder hin und zurück?
-: One way or return?
-
-Wann möchten Sie fahren?
-: When would you like to travel?
-
-Gern. Am Fenster oder am Gang?
-: Of course. By the window or on the aisle?
+:::{admonition} When to use it
+:class: note
+- [At the ticket counter](#a1-topics-at-the-ticket-counter)
+- [At a ticket machine](#a1-topics-at-a-ticket-machine)
+- [Day ticket in town](#a1-topics-day-ticket-in-town)
 :::
 
-### Tickets in town
+## Asking for a ticket
 
 | Phrase | Notes |
 |---|---|
-| {stack}`ein Einzelfahrschein \| a single ticket` | one journey in one direction |
-| {stack}`eine Tageskarte \| a day ticket` | rides for one day in a set area, which differs by city |
+| {stack}`Ich hätte gern eine Fahrkarte nach … \| I'd like a ticket to …` | the most common polite way to ask |
+| {stack}`Ich möchte eine Fahrkarte nach … \| I'd like a ticket to …` | just as polite |
+| {stack}`Eine Fahrkarte nach …, bitte. \| A ticket to …, please.` | the shortest way; *Ticket* works just as well |
+| {stack}`einfach / hin und zurück \| one way / return` | the first question back |
+| {stack}`Ich möchte einen Platz reservieren. \| I'd like to reserve a seat.` | for long-distance trains; *Platz* is a seat |
+| {stack}`Was kostet …? \| How much is …?` | the price comes in euros: *hundertvierzig Euro* |
+| {stack}`Kann ich mit Karte zahlen? \| Can I pay by card?` | *bar zahlen* is to pay cash |
+| {stack}`eine Tageskarte / einen Einzelfahrschein \| a day ticket / a single ticket` | in town: rides for one day, or one journey in one direction |
 | {stack}`das Deutschlandticket \| the Germany ticket` | a monthly subscription for local and regional transport; price and terms can change, so check the current offer |
 
-## Buying a train ticket
+*Haben*, *möchten* and the short order with *bitte* take the [accusative](#a1-grammar-cases-akkusativ). *Der Fahrschein* is masculine, so its article changes, while *die Fahrkarte* stays the same:
 
-At the counter, the customer gives the destination and the person selling asks the rest. Here a mother buys tickets for herself and her daughter.
+:::{ol-examples}
+:presenters: lina
+{article}`Einen` Einzelfahrschein, bitte.
+: A single ticket, please.
+
+Ich hätte gern {article}`eine` Fahrkarte nach Hamburg.
+: I'd like a ticket to Hamburg.
+:::
+
+*Fahrkarte* and *Ticket* are both everyday German, and *Fahrschein* is a word on many machines.
 
 :::{culture-note}
 In some cities, a paper ticket has to be stamped (*entwerten*) in a small machine on the platform or in the bus before the trip. Tickets from a machine or a phone are often valid at once. The ticket or the machine says which applies, and an unstamped ticket that needed a stamp can count as no ticket.
@@ -74,61 +58,135 @@ In some cities, a paper ticket has to be stamped (*entwerten*) in a small machin
 
 :::{audio-examples}
 :track: a1/how-to/buy-a-ticket
-:mode: pairs
-:presenters: lina, roman
+:mode: examples
+:presenters: lina
 :title: Eine Fahrkarte kaufen
 :title-en: Buy a ticket
 :tags: travel, shopping, formal
 
-Guten Tag. Zwei Fahrkarten nach Hamburg, bitte.
-: Hello. Two tickets to Hamburg, please.
-Einfach oder hin und zurück?
-: One way or return?
+Ich hätte gern eine Fahrkarte nach Hamburg.
+: I'd like a ticket to Hamburg.
+
+Ich möchte zwei Fahrkarten nach Hamburg, bitte.
+: I'd like two tickets to Hamburg, please.
+
+Zwei Fahrkarten nach Hamburg, bitte.
+: Two tickets to Hamburg, please.
 
 Hin und zurück, bitte.
 : Return, please.
-Wann möchten Sie fahren?
-: When would you like to travel?
+
+Einfach, bitte.
+: One way, please.
 
 Am Samstagmorgen.
 : On Saturday morning.
-Es gibt einen Zug um acht Uhr.
-: There's a train at eight.
 
 Meine Tochter ist sechzehn. Zahlt sie weniger?
 : My daughter is sixteen. Does she pay less?
-Einen Moment, bitte. Nein, leider nicht.
-: Just a moment, please. No, I'm afraid not.
 
-Was kostet das?
-: How much is that?
-Zusammen hundertvierzig Euro.
-: A hundred and forty euros together.
-
-Ich möchte auch zwei Plätze reservieren.
-: I'd also like to reserve two seats.
-Gern. Am Fenster oder am Gang?
-: Of course. By the window or on the aisle?
+Ich möchte zwei Plätze reservieren.
+: I'd like to reserve two seats.
 
 Am Fenster, bitte.
 : By the window, please.
-Gut. Hier sind Ihre Fahrkarten.
-: Good. Here are your tickets.
+
+Was kostet das?
+: How much is that?
+
+Was kostet eine Tageskarte?
+: How much is a day ticket?
 
 Kann ich mit Karte zahlen?
 : Can I pay by card?
-Ja, natürlich.
-: Yes, of course.
+
+Kann ich auch bar zahlen?
+: Can I pay cash too?
+
+Eine Tageskarte, bitte.
+: A day ticket, please.
+
+Einen Einzelfahrschein, bitte.
+: A single ticket, please.
 
 Gibt es auch Tageskarten?
 : Are there day tickets as well?
-Ja, die gibt es am Automaten, dort drüben.
-: Yes, you can get those from the machine over there.
 
 Vielen Dank.
 : Thank you very much.
-Bitte schön. Gute Reise!
-: You're welcome. Have a good trip!
+:::
+
+## Understanding counter staff
+
+| Phrase | Notes |
+|---|---|
+| {stack}`Wohin möchten Sie fahren? \| Where would you like to go?` | the answer is the town: *Nach Hamburg.* |
+| {stack}`Einfach oder hin und zurück? \| One way or return?` | asked almost every time |
+| {stack}`Wann möchten Sie fahren? \| When would you like to travel?` | the answer is a day or a time |
+| {stack}`Am Fenster oder am Gang? \| By the window or on the aisle?` | after a seat reservation |
+| {stack}`Erste oder zweite Klasse? \| First or second class?` | on long-distance trains |
+| {stack}`Bar oder mit Karte? \| Cash or card?` | how to pay |
+
+Counter staff say *Sie*. Their questions often leave out the verb and give two choices with *oder*. The answer can then be one word from the question: *Am Fenster, bitte.*
+
+:::{audio-examples}
+:track: a1/how-to/buy-a-ticket-staff
+:mode: examples
+:presenters: roman
+:title: Wohin möchten Sie fahren?
+:title-en: Where would you like to go?
+:tags: travel, shopping, formal
+
+Guten Tag. Wohin möchten Sie fahren?
+: Hello. Where would you like to go?
+
+Einfach oder hin und zurück?
+: One way or return?
+
+Wann möchten Sie fahren?
+: When would you like to travel?
+
+Heute oder morgen?
+: Today or tomorrow?
+
+Es gibt einen Zug um acht Uhr.
+: There's a train at eight.
+
+Sie müssen einmal umsteigen.
+: You have to change once.
+
+Möchten Sie einen Platz reservieren?
+: Would you like to reserve a seat?
+
+Am Fenster oder am Gang?
+: By the window or on the aisle?
+
+Erste oder zweite Klasse?
+: First or second class?
+
+Das kostet siebzig Euro.
+: That's seventy euros.
+
+Zusammen hundertvierzig Euro.
+: A hundred and forty euros together.
+
+Bar oder mit Karte?
+: Cash or card?
+
+Einen Moment, bitte.
+: Just a moment, please.
+
+Hier sind Ihre Fahrkarten.
+: Here are your tickets.
+
+Die Tageskarten gibt es am Automaten.
+: You can get day tickets from the machine.
+
+Der Automat ist dort drüben.
+: The machine is over there.
+
+Gute Reise!
+: Have a good trip!
 :::
 
 ## Summary
@@ -136,7 +194,7 @@ Bitte schön. Gute Reise!
 :::{admonition} Key points
 :class: note
 
-- *Eine Fahrkarte nach …, bitte* opens the purchase. *Ticket* works just as well.
+- *Ich hätte gern eine Fahrkarte nach …* and *Ich möchte eine Fahrkarte nach …* are the polite ways to ask. *Eine Fahrkarte nach …, bitte* is the shortest.
 - The first question back is *Einfach oder hin und zurück?* (one way or return?).
 - *Was kostet das?* asks the price, and *Kann ich mit Karte zahlen?* the way to pay.
 - In town, an *Einzelfahrschein* is one journey and a *Tageskarte* covers the whole day.
@@ -145,8 +203,7 @@ Bitte schön. Gute Reise!
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Eine Fahrkarte zu Hamburg.* → Eine Fahrkarte **nach** Hamburg. (towns and countries take *nach*; learn more in [Dative prepositions](#a1-grammar-prepositions-dativ-praepositionen))
-- *\*Zwei Fahrkarte, bitte.* → Zwei **Fahrkarten**, bitte. (more than one needs the plural; learn more in [Noun gender and plurals](#a1-grammar-other-nomen-genus-plural))
+- Using *zu* before a town: towns and countries take *nach*, as in the [dative prepositions](#a1-grammar-prepositions-dativ-praepositionen). It is Eine Fahrkarte **nach** Hamburg.
 :::
 
 ## Related articles
@@ -154,5 +211,5 @@ Bitte schön. Gute Reise!
 :::{related-articles}
 a1-how-to-shop-and-pay
 a1-grammar-prepositions-dativ-praepositionen
-a1-how-to-understand-signs-and-announcements
+a1-topics-travel-and-transport-1
 :::

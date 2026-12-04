@@ -18,106 +18,182 @@ Asking for directions in German takes *Entschuldigung* and one of two questions,
 
 Asking is the easy half. The answer arrives at full speed, often with a pointing hand, so the real skill is catching those few words and checking them back. Strangers in the street usually say *Sie* to each other. The one who helps gets a thank-you, and *Gern geschehen* is the usual reply.
 
-## When to use it
+:::{admonition} When to use it
+:class: note
+- [Lost in a new town](#a1-topics-lost-in-a-new-town)
+- [Finding an address](#a1-topics-finding-an-address)
+- [Helping a tourist](#a1-topics-helping-a-tourist)
+:::
 
-- Arriving at a station in a new town and looking for the centre
-- Looking for a street address on the way to a first visit
-- Asking a passer-by for the nearest bus stop
-- Helping a tourist who stops someone in the street
-
-## Key phrases
-
-### Asking the way
-
-*Wo ist …?* names the place. *Wie komme ich …?* asks for the route. With a place, *zu* (to) joins the article: *zum Bahnhof*, *zur Post*. [Dative prepositions](#a1-grammar-prepositions-dativ-praepositionen) has the full set.
+## Asking the way
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Entschuldigung, wo ist …? \| Excuse me, where is …?` | the opener for a stranger |
+| {stack}`Entschuldigung, wo ist …? \| Excuse me, where is …?` | the opener for a stranger; *Entschuldigen Sie* is a little more formal |
 | {stack}`Wie komme ich zum …? \| How do I get to …?` | *zum* before a *der* or *das* word: *zum Bahnhof* |
 | {stack}`Wie komme ich zur …? \| How do I get to …?` | *zur* before a *die* word: *zur Post* |
-| {stack}`Ich suche … \| I'm looking for …` | for a street or an address |
+| {stack}`Ich suche … \| I'm looking for …` | for a street, an address or a shop |
+| {stack}`Gibt es hier …? \| Is there … here?` | for any shop or stop nearby |
 | {stack}`Ist das weit von hier? \| Is that far from here?` | the answer usually comes in minutes on foot |
+| {stack}`Wie bitte? … oder …? \| Sorry? … or …?` | brings back the word that went past |
+| {stack}`Vielen Dank für Ihre Hilfe! \| Thank you very much for your help!` | ends the conversation |
 
-### Understanding the answer
-
-Directions are instructions, so the {term}`verb` comes first, followed by *Sie*: *Gehen Sie geradeaus.* This is the formal form of [the imperative](#a1-grammar-verbs-imperativ). Many people say *Sie gehen geradeaus* instead, and it means the same.
+*Wo ist …?* names the place. *Wie komme ich …?* asks for the route. With a place, *zu* (to) joins the article, so *zu dem* becomes *zum* and *zu der* becomes *zur*. [Dative prepositions](#a1-grammar-prepositions-dativ-praepositionen) has the full set.
 
 :::{ol-examples}
-:presenters: tobias
-Gehen Sie hier geradeaus.
-: Go straight ahead here.
+:presenters: emilia
+Wie komme ich {prep}`zum` Bahnhof?
+: How do I get to the station?
 
-Gehen Sie an der Ampel rechts.
-: Turn right at the traffic lights.
-
-Nehmen Sie die erste Straße links.
-: Take the first street on the left.
-
-Nein, nur fünf Minuten zu Fuß.
-: No, only five minutes on foot.
+Wie komme ich {prep}`zur` Post?
+: How do I get to the post office?
 :::
-
-*Erste*, *zweite* and *dritte* count the streets. They are ordinal numbers, the numbers that also [say a date](#a1-how-to-tell-the-time-and-day).
-
-A short question gets a short answer. When an answer goes past too fast, *Wie bitte?* and a repeat of the key word bring it back: *Links oder rechts?*
 
 :::{audio-examples}
 :track: a1/how-to/ask-for-and-give-directions
-:mode: pairs
-:presenters: emilia, tobias
+:mode: examples
+:presenters: emilia
 :title: Nach dem Weg fragen
 :title-en: Ask for and give directions
-:tags: directions, imperative, contraction
+:tags: directions, contraction
 
 Entschuldigung, wo ist der Bahnhof?
 : Excuse me, where is the station?
-Gehen Sie hier geradeaus.
-: Go straight ahead here.
 
-Wie komme ich zur Post?
-: How do I get to the post office?
-Gehen Sie an der Ampel rechts.
-: Turn right at the traffic lights.
+Entschuldigen Sie, wo ist hier die Post?
+: Excuse me, where is the post office here?
 
-Wie bitte? Links oder rechts?
-: Sorry? Left or right?
-Rechts, an der Ampel.
-: Right, at the lights.
+Entschuldigung, ich bin nicht von hier.
+: Excuse me, I'm not from here.
+
+Wie komme ich zum Bahnhof?
+: How do I get to the station?
 
 Wie komme ich zum Rathaus?
 : How do I get to the town hall?
-Nehmen Sie die erste Straße links.
-: Take the first street on the left.
+
+Wie komme ich zur Post?
+: How do I get to the post office?
+
+Wie komme ich zur Goethestraße?
+: How do I get to Goethestraße?
 
 Ich suche die Goethestraße.
 : I'm looking for Goethestraße.
-Das ist die zweite Straße rechts.
-: That's the second street on the right.
 
-Ist das weit von hier?
-: Is that far from here?
-Nein, nur fünf Minuten zu Fuß.
-: No, only five minutes on foot.
+Ich suche eine Apotheke.
+: I'm looking for a pharmacy.
 
-Entschuldigung, ich bin nicht von hier. Wo ist das Zentrum?
-: Excuse me, I'm not from here. Where is the centre?
-Gehen Sie über die Brücke und dann links.
-: Go over the bridge and then left.
+Gibt es hier eine Bäckerei?
+: Is there a bakery here?
 
 Wo ist die nächste Haltestelle?
 : Where is the nearest stop?
-Dort drüben, vor dem Supermarkt.
-: Over there, in front of the supermarket.
+
+Ist das weit von hier?
+: Is that far from here?
 
 Kann ich zu Fuß gehen?
 : Can I walk?
-Nein, das ist zu weit. Nehmen Sie den Bus.
-: No, that's too far. Take the bus.
+
+Wie bitte? Links oder rechts?
+: Sorry? Left or right?
+
+Noch einmal, bitte.
+: Once more, please.
+
+Also geradeaus und dann links?
+: So straight ahead and then left?
 
 Vielen Dank für Ihre Hilfe!
 : Thank you very much for your help!
+
+Danke schön!
+: Thank you!
+:::
+
+## Understanding the answer
+
+| Phrase | Notes |
+|---|---|
+| {stack}`Gehen Sie geradeaus. \| Go straight ahead.` | the verb first, then *Sie* |
+| {stack}`Gehen Sie … links / rechts. \| Turn left / right ….` | *an der Ampel* (at the lights), *an der Kreuzung* (at the crossroads) |
+| {stack}`Nehmen Sie die erste Straße … \| Take the first street …` | *erste*, *zweite* and *dritte* count the streets |
+| {stack}`… ist dort drüben. \| … is over there.` | usually with a pointing hand |
+| {stack}`… Minuten zu Fuß \| … minutes on foot` | the usual answer to *Ist das weit?* |
+| {stack}`Nehmen Sie den Bus. \| Take the bus.` | when it is too far to walk |
+| {stack}`Gern geschehen! \| You're welcome!` | the reply to a thank-you |
+
+Directions are instructions, so the {term}`verb` comes first, followed by *Sie*. This is the formal form of [the imperative](#a1-grammar-verbs-imperativ). Many people say *Sie gehen …* instead, with *Sie* first, and it means the same:
+
+:::{ol-examples}
+:presenters: tobias
+{verb}`Gehen` {pronoun}`Sie` hier geradeaus.
+: Go straight ahead here.
+
+{pronoun}`Sie` {verb}`gehen` hier geradeaus und dann rechts.
+: You go straight ahead here and then right.
+:::
+
+*Erste*, *zweite* and *dritte* are ordinal numbers, the numbers that also [say a date](#a1-how-to-tell-the-time-and-day).
+
+:::{audio-examples}
+:track: a1/how-to/ask-for-and-give-directions-answers
+:mode: examples
+:presenters: tobias
+:title: Den Weg erklären
+:title-en: Give directions
+:tags: directions, imperative, formal
+
+Gehen Sie hier geradeaus.
+: Go straight ahead here.
+
+Gehen Sie immer geradeaus.
+: Keep going straight ahead.
+
+Gehen Sie an der Ampel rechts.
+: Turn right at the traffic lights.
+
+Gehen Sie an der Kreuzung links.
+: Turn left at the crossroads.
+
+Nehmen Sie die erste Straße links.
+: Take the first street on the left.
+
+Nehmen Sie die zweite Straße rechts.
+: Take the second street on the right.
+
+Gehen Sie über die Brücke und dann links.
+: Go over the bridge and then left.
+
+Sie gehen hier geradeaus und dann rechts.
+: You go straight ahead here and then right.
+
+Der Bahnhof ist dort drüben.
+: The station is over there.
+
+Die Post ist gleich da vorne.
+: The post office is just up ahead.
+
+Die Haltestelle ist vor dem Supermarkt.
+: The stop is in front of the supermarket.
+
+Das ist nicht weit, nur fünf Minuten zu Fuß.
+: That's not far, only five minutes on foot.
+
+Das ist zu weit. Nehmen Sie den Bus.
+: That's too far. Take the bus.
+
+Nehmen Sie die U-Bahn, zwei Stationen.
+: Take the underground, two stops.
+
+Tut mir leid, ich bin auch nicht von hier.
+: Sorry, I'm not from here either.
+
 Gern geschehen!
+: You're welcome!
+
+Bitte schön!
 : You're welcome!
 :::
 
@@ -135,8 +211,8 @@ Gern geschehen!
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Wie komme ich zu der Bahnhof?* → Wie komme ich **zum** Bahnhof? (*zu dem* shortens to *zum*; learn more in [Dative prepositions](#a1-grammar-prepositions-dativ-praepositionen))
-- *\*Entschuldigen Sie mich, wo ist die Post?* → **Entschuldigung**, wo ist die Post? (*Entschuldigen Sie mich* asks to be excused, for example when leaving a table; a question to a stranger opens with *Entschuldigung* or *Entschuldigen Sie*)
+- Keeping the article of the dictionary form after *zu*: *zu* is one of the [dative prepositions](#a1-grammar-prepositions-dativ-praepositionen), so *der Bahnhof* becomes *zum Bahnhof*. It is Wie komme ich **zum** Bahnhof?
+- Translating "Excuse me" as *Entschuldigen Sie mich*: that asks to be excused, for example when leaving a table. A question to a stranger opens with **Entschuldigung** or **Entschuldigen Sie**.
 :::
 
 ## Related articles
@@ -144,4 +220,5 @@ Gern geschehen!
 :::{related-articles}
 a1-grammar-verbs-imperativ
 a1-grammar-prepositions-dativ-praepositionen
+a1-topics-in-town-1
 :::
