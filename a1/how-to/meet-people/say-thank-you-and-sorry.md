@@ -49,7 +49,11 @@ Vielen Dank {prep}`für` die Fotos!
 : Thanks a lot for the photos!
 :::
 
-and a bigger thank-you often gets a bigger reply, such as *Gern geschehen*. *Danke* on its own, said to an offer, often means "no, thanks", so an offer is accepted with *Ja, gern* or *Ja, bitte*.
+and a bigger thank-you often gets a bigger reply, such as *Gern geschehen*.
+
+:::{important}
+*Danke* on its own, said to an offer, often means "no, thanks". To accept an offer, say *Ja, gern* or *Ja, bitte*.
+:::
 
 :::{audio-examples}
 :track: a1/how-to/say-thank-you-and-sorry
