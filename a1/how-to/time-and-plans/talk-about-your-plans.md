@@ -4,189 +4,172 @@ tags: [plans and invitations, time and dates, leisure]
 skills: [a1-time-and-plans]
 myst:
   html_meta:
-    description: "How to talk about your plans in German: Was machst du am Wochenende?, Am Sonntag esse ich bei meiner Mutter, Ich will … and Ich weiß noch nicht."
-    keywords: "talking about plans in german, future in german, was machst du am wochenende, hast du schon pläne, ich will"
+    description: "How to talk about your plans in German: Was machst du am Wochenende?, Am Sonntag esse ich bei meiner Mutter, Ich würde gern … and Ich will …"
+    keywords: "talking about plans in german, future in german, was machst du am wochenende, hast du schon pläne, ich würde gern, ich will"
     "property=og:title": "Talk about your plans"
-    "property=og:description": "How to talk about your plans in German: Was machst du am Wochenende?, Am Sonntag esse ich bei meiner Mutter, Ich will … and Ich weiß noch nicht."
+    "property=og:description": "How to talk about your plans in German: Was machst du am Wochenende?, Am Sonntag esse ich bei meiner Mutter, Ich würde gern … and Ich will …"
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-how-to-talk-about-your-plans)=
 # Talk about your plans
 
-Talking about plans in German needs no new tense at first. The present tense and a time word carry them: *Morgen arbeite ich*, *Am Sonntag esse ich bei meiner Mutter*.
+Talking about plans in German needs no new tense at first. The present tense and a time word are enough: *Morgen arbeite ich*.
 
-A plan is either fixed or wanted. A fixed plan, with a day or a time attached, is the present tense, the same form used for every day. A plan someone wants but hasn't fixed yet takes *wollen*: *Ich will ein Buch schreiben*. Either way, the verb comes second.
+A plan is either fixed or wished for. A fixed plan, with a day or a time attached, is the present tense, the same form used for every day. A plan that is only a wish takes *Ich würde gern …*, *Ich möchte …* or *Ich will …*. The main verb then goes to the end.
 
-## When to use it
-
-- Telling a colleague about the weekend on Friday afternoon
-- Answering a friend's *Was machst du heute Abend?*
-- Talking about holiday plans for the summer
-- Saying that a plan isn't fixed yet
-
-## Key phrases
-
-### Asking about plans
-
-| Phrase | Notes |
-|---|---|
-| {stack}`Was machst du am Wochenende? \| What are you doing at the weekend?` | *Was machen Sie …?* with *Sie* |
-| {stack}`Hast du schon Pläne? \| Do you have any plans yet?` | *schon* here means yet |
-| {stack}`Was machst du heute Abend? \| What are you doing tonight?` | *heute Abend* is this evening |
-
-### Saying what's planned
-
-| Phrase | Notes |
-|---|---|
-| {stack}`Am Samstag arbeite ich. \| I'm working on Saturday.` | time word first, verb second |
-| {stack}`Ich will … \| I want to …` | the second verb goes to the end |
-| {stack}`Vielleicht … \| Maybe …` | for a plan that isn't fixed |
-| {stack}`Ich weiß noch nicht. \| I don't know yet.` | *noch nicht* means not yet |
+:::{admonition} When to use it
+:class: note
+- [Coffee with a colleague](#a1-topics-coffee-with-a-colleague)
+- [Dinner at a friend's home](#a1-topics-dinner-at-a-friends-home)
+- [Evening German course](#a1-topics-evening-german-course)
+:::
 
 ## Plans with a day or a time
 
-English often puts a plan in the present: *I'm working tomorrow*. German does the same with its one present form: *Ich arbeite morgen*. The future in German has its own form with *werden*, but a plan with a day attached rarely needs it.
+| Phrase | Notes |
+|---|---|
+| {stack}`Was machst du am …? \| What are you doing on …?` | *Was machen Sie …?* with *Sie* |
+| {stack}`Hast du schon Pläne? \| Do you have any plans yet?` | *schon* here means "yet" |
+| {stack}`Am … arbeite ich. \| I'm working on …` | the time word first, the verb second |
+| {stack}`Vielleicht … \| Maybe …` | for a plan that isn't fixed; the verb follows straight after |
+| {stack}`Ich weiß noch nicht. \| I don't know yet.` | *noch nicht* means "not yet" |
 
-When the time word comes first, the verb stays in second place: *Morgen arbeite ich*. [Word order](#a1-grammar-sentence-structure-wortstellung) explains the order.
+*Was machst du am Wochenende?* and *Hast du schon Pläne?* ask about plans. English often puts a plan in the present: "I'm working tomorrow". German does the same: *Ich arbeite morgen*. The future in German has its own form with *werden*, but a plan with a day attached rarely needs it.
+
+When the time word comes first, the verb stays in second place, as [word order](#a1-grammar-sentence-structure-wortstellung) explains. For example,
 
 :::{ol-examples}
 :presenters: emilia
-Heute Abend schreibe ich einen Artikel.
+Heute Abend {verb}`schreibe` ich einen Artikel.
 : Tonight I'm writing an article.
-
-Am Sonntag gehe ich auf den Flohmarkt.
-: On Sunday I'm going to the flea market.
-
-Ich weiß noch nicht. Vielleicht lese ich.
-: I don't know yet. Maybe I'll read.
 :::
 
 :::{audio-examples}
 :track: a1/how-to/talk-about-your-plans
-:mode: pairs
-:presenters: roman, emilia
+:mode: examples
+:presenters: emilia
 :title: Was machst du am Wochenende?
 :title-en: What are you doing at the weekend?
-:tags: plans and invitations, time and dates, informal
+:tags: plans and invitations, time and dates
 
 Was machst du am Wochenende?
 : What are you doing at the weekend?
-Am Sonntag gehe ich auf den Flohmarkt.
-: On Sunday I'm going to the flea market.
 
-Und dann?
-: And then?
-Dann esse ich bei meiner Mutter.
-: Then I'm having lunch at my mother's.
+Hast du schon Pläne?
+: Do you have any plans yet?
 
 Was machst du heute Abend?
 : What are you doing tonight?
+
 Heute Abend schreibe ich einen Artikel.
 : Tonight I'm writing an article.
 
-Fährst du morgen mit dem Rad ins Büro?
-: Are you cycling to the office tomorrow?
-Ja, wie immer.
-: Yes, as always.
+Morgen fahre ich mit dem Rad ins Büro.
+: Tomorrow I'm cycling to the office.
 
-Machst du morgen Yoga?
-: Are you doing yoga tomorrow?
-Ja, wie jeden Morgen.
-: Yes, like every morning.
+Morgen früh mache ich Yoga.
+: Tomorrow morning I'm doing yoga.
 
-Brauchst du nächste Woche Fotos?
-: Do you need photos next week?
-Ja, vielleicht am Dienstag.
-: Yes, maybe on Tuesday.
+Am Dienstag arbeite ich mit Roman.
+: On Tuesday I'm working with Roman.
+
+Am Sonntag gehe ich auf den Flohmarkt.
+: On Sunday I'm going to the flea market.
+
+Am Sonntag esse ich bei meiner Mutter.
+: On Sunday I'm having lunch at my mother's.
+
+Im Sommer fahre ich mit dem Nachtzug nach Wien.
+: In the summer I'm taking the night train to Vienna.
 
 Was machst du nach der Arbeit?
 : What are you doing after work?
-Ich weiß noch nicht. Vielleicht lese ich.
-: I don't know yet. Maybe I'll read.
 
-Hast du schon Pläne für den Sommer?
-: Do you have any plans for the summer yet?
-Ja, ich will wieder mit dem Nachtzug fahren.
-: Yes, I want to take the night train again.
+Ich weiß noch nicht.
+: I don't know yet.
 
-Wohin fährst du?
-: Where are you going?
-Vielleicht nach Wien.
-: Maybe to Vienna.
+Vielleicht lese ich.
+: Maybe I'll read.
 
-Was willst du später machen?
-: What do you want to do later on?
-Ich will ein Buch über Nachtzüge schreiben.
-: I want to write a book about night trains.
+Ich weiß noch nicht. Vielleicht gehe ich ins Kino.
+: I don't know yet. Maybe I'll go to the cinema.
+
+Ich habe noch keine Pläne.
+: I don't have any plans yet.
 :::
 
-## Wanted plans with *wollen*
+## Wishes and wanted plans
 
-A plan someone wants takes *wollen* (to want), one of the [modal verbs](#a1-grammar-verbs-modalverben). *Will* stands second and the main verb goes to the end: *Ich will ein Café aufmachen*.
+| Phrase | Notes |
+|---|---|
+| {stack}`Ich würde gern … \| I'd like to …` | a wish; the main verb goes to the end |
+| {stack}`Ich möchte … \| I'd like to …` | just as common |
+| {stack}`Ich will … \| I want to …` | a plan someone has decided on |
+| {stack}`Was würdest du gern machen? \| What would you like to do?` | asks about a wish |
+| {stack}`Was willst du … machen? \| What do you want to do …?` | asks about a plan |
 
-*Ich will* is fine for one's own plans. For asking for something, the softer *Ich möchte* is the usual choice, and [*möchten*](#a1-grammar-verbs-modalverben) covers it.
+*Ich würde gern …* is a fixed phrase for a wish, often one that isn't planned yet. *Ich will …* comes from *wollen* (to want), one of the [modal verbs](#a1-grammar-verbs-modalverben), and states a plan someone has decided on. In all three, the main verb goes to the end. For example,
 
 :::{ol-examples}
 :presenters: deniz
-Ich will ein eigenes Café aufmachen.
+Ich {verb}`würde` gern mehr {verb}`zeichnen`.
+: I'd like to draw more.
+
+Ich {verb}`will` ein eigenes Café {verb}`aufmachen`.
 : I want to open my own café.
+:::
 
-Am Samstag will ich mit Max zeichnen.
-: On Saturday I want to draw with Max.
-
-Meine Schwester Elif will Anwältin werden.
-: My sister Elif wants to become a lawyer.
+:::{important}
+*Ich will* means "I want to", never "I will". "I'll work tomorrow" is *Ich arbeite morgen*.
 :::
 
 :::{audio-examples}
 :track: a1/how-to/talk-about-your-plans-wollen
+:mode: examples
 :presenters: deniz
-:title: Pläne mit wollen
-:title-en: Plans with wollen
+:title: Ich würde gern, ich will
+:title-en: I'd like to, I want to
 :tags: plans and invitations, modal verb
+
+Ich würde gern mehr zeichnen.
+: I'd like to draw more.
+
+Ich würde gern mal nach Istanbul fahren.
+: I'd like to go to Istanbul some time.
+
+Ich würde gern ein kleines Café in Kreuzberg haben.
+: I'd like to have a small café in Kreuzberg.
+
+Ich möchte im Sommer viel skaten.
+: I'd like to skate a lot in the summer.
+
+Ich möchte heute Abend nichts machen.
+: I'd like to do nothing tonight.
 
 Ich will ein eigenes Café aufmachen.
 : I want to open my own café.
 
-Die Ecke in Kreuzberg kenne ich schon.
-: I already know the corner in Kreuzberg.
-
 Ich spare jetzt Geld.
 : I'm saving money now.
-
-Aber ich habe keinen Stress.
-: But I'm not stressed about it.
-
-Morgen arbeite ich im Café.
-: Tomorrow I'm working at the café.
-
-Nach der Arbeit will ich Skateboard fahren.
-: After work I want to go skateboarding.
 
 Am Samstag will ich mit Max zeichnen.
 : On Saturday I want to draw with Max.
 
-Ich möchte mehr zeichnen.
-: I'd like to draw more.
-
-Am Sonntag besuche ich meine Familie.
-: On Sunday I'm visiting my family.
+Nach der Arbeit will ich Skateboard fahren.
+: After work I want to go skateboarding.
 
 Meine Schwester Elif will Anwältin werden.
 : My sister Elif wants to become a lawyer.
 
-Heute Abend will ich nichts machen.
-: Tonight I don't want to do anything.
+Was würdest du gern machen?
+: What would you like to do?
 
-Vielleicht gehe ich auf das Tempelhofer Feld.
-: Maybe I'll go to Tempelhofer Feld.
+Was möchtest du heute Abend machen?
+: What would you like to do tonight?
 
 Was willst du am Wochenende machen?
 : What do you want to do at the weekend?
-
-Hast du schon Pläne?
-: Do you have any plans yet?
 :::
 
 ## Summary
@@ -196,16 +179,17 @@ Hast du schon Pläne?
 
 - A fixed plan is the present tense with a time word: *Morgen arbeite ich*.
 - After a time word at the start, the verb still comes second.
-- A wanted plan takes *wollen*, with the main verb at the end: *Ich will ein Buch schreiben*.
+- *Ich würde gern …* and *Ich möchte …* say a wish. *Ich will …* says a plan someone has decided on.
+- After *würde gern*, *möchte* and *will*, the main verb goes to the end: *Ich würde gern nach Wien fahren*.
 - *Vielleicht* and *Ich weiß noch nicht* answer for a plan that isn't fixed.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Morgen ich arbeite.* → Morgen **arbeite ich**. (learn more in [Word order](#a1-grammar-sentence-structure-wortstellung))
-- *\*Ich will morgen arbeiten* for "I will work tomorrow" → Ich **arbeite** morgen. (*will* means "want")
-- *\*Ich will gehen ins Kino.* → Ich will ins Kino **gehen**. (learn more in [Modal verbs](#a1-grammar-verbs-modalverben))
+- Using *will* for the English future: *will* means "want to". "I'll work tomorrow" is **Ich arbeite morgen**.
+- Keeping the subject first after a time word: the verb stays second, as [word order](#a1-grammar-sentence-structure-wortstellung) explains. It is Morgen **arbeite ich**.
+- Putting the main verb second after *will* or *würde gern*: it goes to the end. It is Ich will ins Kino **gehen** and Ich würde gern ins Kino **gehen**.
 :::
 
 ## Related articles
@@ -213,4 +197,5 @@ Hast du schon Pläne?
 :::{related-articles}
 a1-grammar-verbs-modalverben
 a1-grammar-sentence-structure-wortstellung
+a1-how-to-describe-a-daily-routine
 :::
