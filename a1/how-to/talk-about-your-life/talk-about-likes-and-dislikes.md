@@ -248,7 +248,7 @@ Ich fahre lieber mit dem Fahrrad ins Büro.
 Ich mache lieber morgens Yoga.
 : I prefer doing yoga in the morning.
 
-Ich lese gern, und am liebsten lese ich im Zug.
+Ich lese gern und am liebsten lese ich im Zug.
 : I like reading, and most of all I like reading on the train.
 
 Am Sonntag gehe ich am liebsten auf den Flohmarkt.
