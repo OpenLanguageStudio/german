@@ -16,13 +16,12 @@ myst:
 
 A daily routine in German is told in short steps. Each step starts with a time or an order word, such as *um acht* (at eight) or *dann* (then).
 
-A sentence can start with the time or with *dann*. The {term}`verb` still comes second, and the person moves behind it: *Um acht fahre ich*, *Dann dusche ich*. [Word order](#a1-grammar-sentence-structure-wortstellung) explains the rule. Starting with the time is how a routine usually sounds, so most sentences on this page do it.
+A sentence can start with the time or with *dann*. The verb still comes second, and the person moves behind it. Starting with the time is how a routine usually sounds, so most sentences on this page do it.
 
 :::{admonition} When to use it
 :class: note
 - [Morning in a shared flat](#a1-topics-morning-in-a-shared-flat)
 - [Lunch with colleagues](#a1-topics-lunch-with-colleagues)
-- [At the doctor's](#a1-topics-at-the-doctors)
 :::
 
 ## Saying when
