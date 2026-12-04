@@ -47,7 +47,13 @@ Ich koche {adv}`gern`, aber nur Pasta.
 : I like cooking, but only pasta.
 :::
 
-For someone else, the verb changes its ending and *gern* stays the same: *Meine Schwester reist gern*.
+For someone else, the verb changes its ending and *gern* stays the same,
+
+:::{ol-examples}
+:presenters: lukas
+Meine Schwester {verb}`reist` {adv}`gern` mit dem Zug.
+: My sister likes travelling by train.
+:::
 
 :::{audio-examples}
 :track: a1/how-to/talk-about-likes-and-dislikes
@@ -276,7 +282,7 @@ Am liebsten esse ich den Kuchen von meiner Mutter.
 : Most of all I like eating my mother's cake.
 
 Zug oder Flugzeug? Lieber Zug!
-: Train or plane? Train, rather!
+: Train or plane? I'd rather take the train!
 :::
 
 ## Summary
