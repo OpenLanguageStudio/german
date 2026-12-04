@@ -35,7 +35,7 @@ As in English, a request sounds friendlier as a question than as an order. Who i
 | {stack}`Haben Sie …? \| Do you have …?` | for a thing, such as a pen or a charger |
 | {stack}`Entschuldigung, … \| Excuse me, …` | opens a request to a stranger |
 
-*Können* is a [modal verb](#a1-grammar-verbs-modalverben). It comes first in the question, and the verb for the action goes to the very end. *Bitte* can sit almost anywhere in the middle. With friends the question keeps its shape, and only the verb ending and the word for "you" change:
+*Können* is a [modal verb](#a1-grammar-verbs-modalverben). It comes first in the question, and the verb for the action goes to the very end. *Bitte* can sit almost anywhere in the middle. With friends the question keeps its shape, and only the verb form and the word for "you" change:
 
 :::::{tab-set}
 
