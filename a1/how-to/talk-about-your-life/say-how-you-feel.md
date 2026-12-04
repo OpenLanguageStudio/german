@@ -16,145 +16,138 @@ myst:
 
 *Wie geht's?* is how are you in German, and an honest answer often goes beyond *gut*. Moods, tiredness, illness and pain each have a short pattern of their own.
 
-English uses *I am* for almost every feeling: *I'm tired*, *I'm hungry*, *I'm cold*. German splits them. A mood takes *sein*, as in English. Hunger, fever and pain take *haben*: *Ich habe Hunger*. Feeling cold or warm takes *mir*: *Mir ist kalt*.
+The everyday question and its answers are fixed phrases with *es geht* (it goes): *Wie geht es Ihnen?* asks, and *Mir geht es gut* answers. A mood, an illness or a pain then takes *sein*, *haben* or *tut weh*, and English *I'm* does not always tell which one.
 
-## When to use it
+:::{admonition} When to use it
+:class: note
+- [Monday morning at work](#a1-topics-monday-morning-at-work)
+- [Calling in sick](#a1-topics-calling-in-sick)
+- [At the doctor's](#a1-topics-at-the-doctors)
+:::
 
-- Answering a colleague's *Wie geht's?* on a Monday morning
-- Checking on a friend who looks tired
-- Phoning work to say someone is ill
-- Describing symptoms at a doctor's reception
+## Asking & answering
 
-## Key phrases
+| Phrase | Notes |
+|---|---|
+| {stack}`Mir geht es gut. \| I'm fine.` | *Mir geht's gut* in speech |
+| {stack}`Sehr gut, danke. \| Very well, thanks.` | *Und Ihnen?* or *Und dir?* returns the question |
+| {stack}`Ganz gut. \| Pretty good.` | a little less than *gut* |
+| {stack}`Es geht. \| So-so.` | neither good nor bad |
+| {stack}`Nicht so gut. \| Not so good.` | the usual way to say *bad* |
+| {stack}`Was ist los? \| What's wrong?` | the question after a bad answer |
 
-### Asking how someone is
-
-*Wie geht es Ihnen?* is the formal question and *Wie geht's?* the everyday one. *Was ist los?* (What's wrong?) follows a bad answer.
+*Wie geht es Ihnen?* is the formal question, and *Wie geht's?* the everyday one. The answer turns *ich* into *mir*, the {term}`dative <dative case>` of *ich*: *Mir geht es gut*. [Personal pronouns](#a1-grammar-pronouns-personalpronomen) explains the form.
 
 :::::{tab-set}
 
 ::::{tab-item} Formal (Sie)
 :::{ol-examples}
-:presenters: lina
-Wie geht es Ihnen?
+:presenters: max
+Wie geht es {pronoun}`Ihnen`?
 : How are you?
 
-Was haben Sie denn?
-: What's the matter?
-
-Haben Sie auch Fieber?
-: Do you have a temperature too?
+Mir geht's gut. Und {pronoun}`Ihnen`?
+: I'm fine. And you?
 :::
 ::::
 
 ::::{tab-item} Informal (du)
 :::{ol-examples}
-:presenters: deniz
-Wie geht's?
+:presenters: max
+Wie geht es {pronoun}`dir`?
 : How are you?
 
-Was ist los?
-: What's wrong?
-
-Bist du krank?
-: Are you ill?
+Sehr gut, danke. Und {pronoun}`dir`?
+: Very well, thanks. And you?
 :::
 ::::
 
 :::::
 
-### Answering
-
-*Mir geht es gut* (I'm fine) is the standard answer. *Mir* is the {term}`dative <dative case>` of *ich*, and [Personal pronouns](#a1-grammar-pronouns-personalpronomen) explains it.
-
-| Phrase | Notes |
-|---|---|
-| {stack}`Mir geht es gut. \| I'm fine.` | *Mir geht's gut* in speech |
-| {stack}`Ganz gut. \| Pretty good.` | a little less than *gut* |
-| {stack}`Es geht. \| So-so.` | neither good nor bad |
-| {stack}`Nicht so gut. \| Not so good.` | the usual way to say *bad* |
-
-### Moods, illness and pain
-
-A body part that hurts takes *tut weh* (hurts). [Body and health](#a1-topics-body-and-health-1) has the words for body parts.
-
-| Phrase | Notes |
-|---|---|
-| {stack}`Ich bin müde. \| I'm tired.` | *sein* with a mood: *nervös*, *glücklich*, *traurig* |
-| {stack}`Ich bin krank. \| I'm ill.` | *Ich bin erkältet* for a cold |
-| {stack}`Ich habe Kopfschmerzen. \| I have a headache.` | always plural: *-schmerzen* |
-| {stack}`Mein Kopf tut weh. \| My head hurts.` | *tun weh* for more than one: *Meine Füße tun weh.* |
-| {stack}`Ich habe Fieber. \| I have a temperature.` | *haben*, no article |
-| {stack}`Ich habe Hunger. \| I'm hungry.` | *haben*, where English says *I'm* |
-| {stack}`Mir ist kalt. \| I'm cold.` | *mir*, where English says *I'm* |
-| {stack}`Gute Besserung! \| Get well soon!` | the reply to anyone who is ill |
-
-## Between friends
-
-Friends ask *Wie geht's?* every day, and a short honest answer is normal: *Nicht so gut*, *Ich bin müde*. The other person then asks *Was ist los?*
-
 :::{audio-examples}
 :track: a1/how-to/say-how-you-feel
-:mode: pairs
-:presenters: deniz, max
+:mode: examples
+:presenters: max
 :title: Wie geht's?
 :title-en: How are you?
-:tags: feelings, informal
+:tags: feelings
 
-Morgen, Max!
-: Morning, Max!
-Morgen, Deniz!
-: Morning, Deniz!
+Wie geht es Ihnen?
+: How are you?
+
+Wie geht es dir?
+: How are you?
 
 Wie geht's?
 : How are you?
-Nicht so gut.
-: Not so good.
 
-Was ist los?
-: What's wrong?
-Ich bin total müde.
-: I'm really tired.
+Na, wie geht's?
+: Well, how are you?
 
-Hast du Kopfschmerzen?
-: Do you have a headache?
-Ja, ein bisschen.
-: Yes, a bit.
+Mir geht es gut, danke.
+: I'm fine, thank you.
 
-Bist du krank?
-: Are you ill?
-Nein, nur müde.
-: No, just tired.
+Mir geht's gut. Und Ihnen?
+: I'm fine. And you?
 
-Und sonst?
-: And apart from that?
-Ich bin ein bisschen nervös.
-: I'm a bit nervous.
-
-Warum?
-: Why?
-Heute kommt ein großer Kunde.
-: A big client is coming today.
+Sehr gut, danke. Und dir?
+: Very well, thanks. And you?
 
 Mir geht's heute super.
 : I'm doing great today.
-Schön! Warum?
-: Nice! Why?
 
-Die Sonne scheint, und später fahre ich Skateboard.
-: The sun's out, and later I'm going skateboarding.
-Du hast es gut!
-: Lucky you!
+Ganz gut.
+: Pretty good.
 
-Hier, dein Kaffee. Viel Glück heute!
-: Here's your coffee. Good luck today!
-Danke!
-: Thanks!
+Es geht.
+: So-so.
+
+Nicht so gut.
+: Not so good.
+
+Nicht so gut, leider.
+: Not so good, I'm afraid.
+
+Was ist los?
+: What's wrong?
+
+Was ist denn los?
+: What's wrong, then?
+
+Geht es Ihnen nicht gut?
+: Are you not feeling well?
+
+Bist du krank?
+: Are you ill?
 :::
 
-## At the doctor's
+## Moods, illness & pain
 
-At the doctor's, staff use *Sie* and the surname. The questions are about pain, fever and how long: *Seit wann?* (Since when?) is answered with *seit*, as in *Seit zwei Tagen*.
+| Phrase | Notes |
+|---|---|
+| {stack}`Ich bin … \| I'm …` | *sein* with a mood or with illness: *müde*, *nervös*, *krank* |
+| {stack}`Ich bin erkältet. \| I have a cold.` | *sein*, where English says *have* |
+| {stack}`Ich habe …schmerzen. \| I have a …ache.` | always plural: *Kopfschmerzen*, *Halsschmerzen* |
+| {stack}`Ich habe Fieber / Hunger / Durst. \| I have a temperature / I'm hungry / I'm thirsty.` | *haben* and no article |
+| {stack}`Mein … tut weh. \| My … hurts.` | *tun weh* for more than one: *Meine Füße tun weh* |
+| {stack}`Mir ist kalt / warm. \| I'm cold / warm.` | *mir*, where English says *I'm* |
+| {stack}`Gute Besserung! \| Get well soon!` | the reply to anyone who is ill |
+
+English says *I'm* for almost every feeling: *I'm tired*, *I'm hungry*, *I'm cold*. German splits them. A mood takes *sein*, as in English. Hunger, a temperature and pain take *haben*. Feeling cold or warm takes *mir*,
+
+:::{ol-examples}
+:presenters: roman
+Ich {verb}`bin` müde.
+: I'm tired.
+
+Ich {verb}`habe` Hunger.
+: I'm hungry.
+
+{pronoun}`Mir` ist kalt.
+: I'm cold.
+:::
+
+A body part that hurts takes *tut weh* (hurts). [Body and health](#a1-topics-body-and-health-1) has the words for body parts.
 
 :::{culture-note}
 Workers in Germany who are ill usually need a doctor's note, *die Krankschreibung*, from the fourth day off. Some employers ask for one from the first day.
@@ -162,56 +155,65 @@ Workers in Germany who are ill usually need a doctor's note, *die Krankschreibun
 
 :::{audio-examples}
 :track: a1/how-to/say-how-you-feel-formally
-:mode: pairs
-:presenters: lina, roman
-:title: Wie geht es Ihnen?
-:title-en: How are you? (formal)
-:tags: feelings, the body, formal
+:mode: examples
+:presenters: roman
+:title: Ich bin krank
+:title-en: I'm ill
+:tags: feelings, the body
 
-Guten Morgen, Herr Petrenko!
-: Good morning, Mr Petrenko!
-Guten Morgen!
-: Good morning!
+Ich bin müde.
+: I'm tired.
 
-Wie geht es Ihnen?
-: How are you?
-Nicht so gut, leider.
-: Not so good, I'm afraid.
+Ich bin sehr müde.
+: I'm very tired.
 
-Was haben Sie denn?
-: What's the matter?
+Ich bin ein bisschen nervös.
+: I'm a bit nervous.
+
+Heute bin ich glücklich.
+: Today I'm happy.
+
+Ich bin krank.
+: I'm ill.
+
+Ich bin erkältet.
+: I have a cold.
+
+Ich bin seit zwei Tagen krank.
+: I've been ill for two days.
+
+Ich habe Kopfschmerzen.
+: I have a headache.
+
 Ich habe Halsschmerzen.
 : I have a sore throat.
 
-Haben Sie auch Fieber?
-: Do you have a temperature too?
-Ja, ein bisschen.
-: Yes, a bit.
+Ich habe Fieber.
+: I have a temperature.
 
-Tut der Kopf auch weh?
-: Does your head hurt too?
-Ja, mein Kopf tut sehr weh.
-: Yes, my head hurts a lot.
+Ich habe Hunger.
+: I'm hungry.
 
-Seit wann sind Sie krank?
-: How long have you been ill?
-Seit zwei Tagen.
-: For two days.
+Ich habe Durst.
+: I'm thirsty.
 
-Sind Sie müde?
-: Are you tired?
-Ja, ich bin sehr müde.
-: Yes, I'm very tired.
+Mein Kopf tut weh.
+: My head hurts.
 
-Die Ärztin kommt gleich.
-: The doctor will be with you soon.
-Danke.
-: Thank you.
+Mein Kopf tut sehr weh.
+: My head hurts a lot.
 
-Gute Besserung, Herr Petrenko!
-: Get well soon, Mr Petrenko!
-Vielen Dank.
-: Thank you very much.
+Meine Füße tun weh.
+: My feet hurt.
+
+Mir ist kalt.
+: I'm cold.
+
+Mir ist warm.
+: I'm warm.
+
+Gute Besserung!
+: Get well soon!
 :::
 
 ## Summary
@@ -220,23 +222,23 @@ Vielen Dank.
 :class: note
 
 - *Wie geht es Ihnen?* and *Wie geht's?* ask, and *Mir geht es gut* or *Nicht so gut* answers.
-- A mood takes *sein*: *Ich bin müde.* Hunger, fever and pain take *haben*: *Ich habe Kopfschmerzen.*
+- A mood takes *sein*: *Ich bin müde.* Hunger, a temperature and pain take *haben*: *Ich habe Kopfschmerzen.*
 - A body part takes *tut weh*: *Mein Kopf tut weh.*
-- *Mir ist kalt* says *I'm cold*, and *Gute Besserung!* answers anyone who is ill.
+- *Mir ist kalt* says "I'm cold", and *Gute Besserung!* answers anyone who is ill.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich bin gut.*, meaning *I'm fine* → **Mir geht es gut.** (*Ich bin gut* means *I'm good at it*)
-- *\*Ich bin kalt.* → **Mir ist kalt.** (*Ich bin kalt* means *I'm a cold person*)
-- *\*Wie geht es du?* → Wie geht es **dir**? (*dir* goes with *mir*; learn more in [Personal pronouns](#a1-grammar-pronouns-personalpronomen))
+- Answering *Wie geht's?* with *Ich bin gut*: how someone is takes *es geht* with *mir*, and *Ich bin gut* means "I'm good at it". It is **Mir geht es gut.**
+- Saying *Ich bin kalt* for feeling cold: feeling cold or warm takes *mir*, and *Ich bin kalt* sounds like "I'm a cold person". It is **Mir ist** kalt.
+- Keeping *du* in *Wie geht es …?*: the question takes the [dative](#a1-grammar-pronouns-personalpronomen), like *mir* in the answer. It is Wie geht es **dir**?
 :::
 
 ## Related articles
 
 :::{related-articles}
 a1-grammar-pronouns-personalpronomen
+a1-grammar-verbs-sein-und-haben
 a1-topics-body-and-health-1
-a1-how-to-say-hello-and-goodbye
 :::
