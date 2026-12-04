@@ -80,11 +80,8 @@ Mein Mann heißt Tobias.
 Wir sind seit acht Jahren verheiratet.
 : We've been married for eight years.
 
-Mein Mann ist Lanas Stiefvater.
-: My husband is Lana's stepfather.
-
-Sie sagt Papa zu ihm.
-: She calls him Papa.
+Meine Tochter sagt Papa zu ihm.
+: My daughter calls him Papa.
 
 Meine Familie ist klein.
 : My family is small.

@@ -35,8 +35,6 @@ Two of these words do two jobs. *Bitte* means "please", and it is also the usual
 | {stack}`Bitte! / Bitte schön! \| You're welcome!` | the same word as "please" |
 | {stack}`Gern geschehen! \| My pleasure!` | often shortened to *Gern!* |
 | {stack}`Kein Problem! \| No problem!` | very common in speech, with *du* and *Sie* |
-| {stack}`Ja, gern! / Ja, bitte! \| Yes, please!` | accepts an offer |
-| {stack}`Nein, danke. \| No, thanks.` | turns an offer down |
 
 To say what the thanks are for, *für* and a noun follow *Danke* or *Vielen Dank*,
 
@@ -50,10 +48,6 @@ Vielen Dank {prep}`für` die Fotos!
 :::
 
 and a bigger thank-you often gets a bigger reply, such as *Gern geschehen*.
-
-:::{important}
-*Danke* on its own, said to an offer, often means "no, thanks". To accept an offer, say *Ja, gern* or *Ja, bitte*.
-:::
 
 :::{audio-examples}
 :track: a1/how-to/say-thank-you-and-sorry
@@ -99,17 +93,6 @@ Gern!
 Kein Problem!
 : No problem!
 
-Ja, gern!
-: Yes, please!
-
-Ja, bitte.
-: Yes, please.
-
-Nein, danke.
-: No, thanks.
-
-Nein, danke, ich bin satt.
-: No, thanks, I'm full.
 :::
 
 ## Apologising and replying
@@ -190,7 +173,6 @@ Schon gut.
 :class: note
 
 - *Danke*, *Danke schön* and *Vielen Dank* thank. *Bitte*, *Gern geschehen* and *Kein Problem* reply.
-- *Danke* alone, to an offer, can mean no. *Ja, gern* and *Ja, bitte* accept.
 - *Entschuldigung* is for small things and for getting attention. *Tut mir leid* is for regret, and *Das tut mir leid* for bad news.
 - *Kein Problem*, *Macht nichts* and *Alles gut* answer an apology.
 :::
@@ -199,7 +181,6 @@ Schon gut.
 :class: caution
 
 - Translating "you're welcome" as *Willkommen*: *Willkommen* only welcomes someone to a place. The reply to *Danke* is **Bitte!** or **Gern geschehen!**
-- Accepting an offer with *Danke* alone: it usually turns the offer down. To accept a coffee, it is **Ja, gern** or **Ja, bitte**.
 - Answering bad news with *Entschuldigung*: *Entschuldigung* is for your own small fault. Sympathy is **Das tut mir leid**.
 :::
 
@@ -207,4 +188,5 @@ Schon gut.
 
 :::{related-articles}
 a1-how-to-make-and-answer-requests
+a1-how-to-offer-help
 :::

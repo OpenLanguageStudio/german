@@ -149,10 +149,6 @@ Ich {verb}`habe` Hunger.
 
 A body part that hurts takes *tut weh* (hurts). [Body and health](#a1-topics-body-and-health-1) has the words for body parts.
 
-:::{culture-note}
-Workers in Germany who are ill usually need a doctor's note, *die Krankschreibung*, from the fourth day off. Some employers ask for one from the first day.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/say-how-you-feel-formally
 :mode: examples

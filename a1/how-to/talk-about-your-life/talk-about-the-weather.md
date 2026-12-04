@@ -33,7 +33,7 @@ Talking about the weather in German needs one question, a few describing words a
 | {stack}`Es regnet. / Es schneit. \| It's raining. / It's snowing.` | a weather verb with *es* |
 | {stack}`Es ist … \| It's …` | *kalt*, *warm*, *heiß*, *schön*, *sonnig*, *bewölkt*, *windig* |
 | {stack}`Die Sonne scheint. \| The sun is shining.` | the sun does the shining, so no *es* |
-| {stack}`Es sind … Grad. \| It's … degrees.` | *sind*, not *ist* |
+| {stack}`Es sind … Grad. \| It's … degrees.` | *sind*, because the number is plural |
 
 Weather verbs such as *regnen* (to rain) and *schneien* (to snow) take *es*, just as English takes *it*. German has no *-ing* form, so English *It's raining* is *Es regnet*, with no *ist*. Degrees take *sind*, because a number of degrees counts as more than one,
 
@@ -210,7 +210,6 @@ Im Winter schneit es manchmal.
 :class: caution
 
 - Building "it's raining" with *ist*: German has no *-ing* form, and the weather verb stands alone after *es*. It is Es **regnet**.
-- Using *ist* with degrees: a number of degrees counts as more than one. It is Es **sind** zwanzig Grad.
 - Keeping *es* before the verb after a time word: the verb comes [second](#a1-grammar-sentence-structure-wortstellung), so *es* follows it. It is Morgen **regnet es**.
 :::
 

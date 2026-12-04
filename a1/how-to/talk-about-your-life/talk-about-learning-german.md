@@ -55,7 +55,7 @@ Most German towns have a *Volkshochschule*, a public adult education centre with
 :presenters: roman
 :title: Deutsch lernen
 :title-en: Learning German
-:tags: personal details, present tense
+:tags: languages and learning, present tense
 
 Meine Mutter lernt Deutsch.
 : My mother is learning German.
@@ -118,7 +118,7 @@ Heute spreche ich bei der Arbeit Deutsch.
 :presenters: lina
 :title: Mein Deutsch
 :title-en: My German
-:tags: personal details
+:tags: languages and learning
 
 Ich spreche seit elf Jahren Deutsch.
 : I've spoken German for eleven years.
@@ -164,9 +164,6 @@ Mit meiner Tochter spreche ich Arabisch.
 
 Meine Tochter spricht sehr gut Deutsch.
 : My daughter speaks German very well.
-
-Sie spricht besser als ich.
-: She speaks better than me.
 :::
 
 ## Asking a learner
@@ -205,7 +202,7 @@ Wie lange {verb}`lernst` {pronoun}`du` schon Deutsch?
 :presenters: emilia
 :title: Fragen an Deutschlernende
 :title-en: Questions for German learners
-:tags: personal details
+:tags: languages and learning
 
 Sprechen Sie Deutsch?
 : Do you speak German?

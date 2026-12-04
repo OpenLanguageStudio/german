@@ -181,7 +181,7 @@ Bis dann, tschüss!
 : See you, bye!
 :::
 
-## Calls with family
+## Informal calls
 
 | Phrase | Notes |
 |---|---|

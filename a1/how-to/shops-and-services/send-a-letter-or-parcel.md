@@ -53,7 +53,7 @@ Ich möchte eine Karte {prep}`an` meine Tante schicken.
 :presenters: lukas
 :title: Einen Brief schicken
 :title-en: Send a letter
-:tags: shopping, numbers
+:tags: post, numbers
 
 Ich hätte gern eine Briefmarke für einen Brief nach Polen.
 : I'd like a stamp for a letter to Poland.
@@ -129,7 +129,7 @@ Ich {verb}`hole` das Paket für meine Schwester {verb}`ab`.
 :presenters: deniz
 :title: Ein Paket schicken
 :title-en: Send a parcel
-:tags: shopping, numbers
+:tags: post, numbers
 
 Ich möchte ein Paket nach Hamburg schicken.
 : I'd like to send a parcel to Hamburg.
@@ -193,7 +193,7 @@ At the counter the staff ask where the post is going and how it should go. *Ins 
 :presenters: maria
 :title: An der Post
 :title-en: At the post office
-:tags: shopping, numbers, formal
+:tags: post, numbers, formal
 
 Der Nächste, bitte!
 : Next, please!

@@ -157,11 +157,11 @@ Ist der Supermarkt schon zu?
 Wann macht der Supermarkt zu?
 : When does the supermarket close?
 
-Wie lange hat der Späti offen?
-: How long is the late-night shop open?
+Wie lange hat der Kiosk offen?
+: How long is the kiosk open?
 
-Hat der Späti auch am Sonntag offen?
-: Is the late-night shop open on Sunday too?
+Hat der Kiosk auch am Sonntag offen?
+: Is the kiosk open on Sunday too?
 
 Macht die Apotheke mittags zu?
 : Does the pharmacy close at lunchtime?
@@ -190,7 +190,7 @@ Ist die Bibliothek am Samstag offen?
 Official times use the 24-hour clock, *bis achtzehn Uhr*. In speech the 12-hour clock is just as common. [Tell the time and day](#a1-how-to-tell-the-time-and-day) has the clock times.
 
 :::{culture-note}
-Shops in Germany are generally not allowed to open on Sundays and public holidays, though the exceptions differ from state to state. Shops in large stations, petrol stations and many bakeries often open for some hours anyway. In Berlin the *Späti*, a small late-night shop, sells drinks and basics in the evening, and many are open on Sunday too.
+Shops in Germany are generally not allowed to open on Sundays and public holidays, though the exceptions differ from state to state. Shops in large stations, petrol stations and many bakeries often open for some hours anyway. In big cities a *Kiosk*, a small shop for drinks and basics, is often open late, and many are open on Sunday too.
 :::
 
 :::{audio-examples}
@@ -243,11 +243,11 @@ An Feiertagen ist geschlossen.
 Der Supermarkt hat bis zweiundzwanzig Uhr offen.
 : The supermarket is open until ten at night.
 
-Der Späti hat auch am Sonntag offen.
-: The late-night shop is open on Sunday too.
+Der Kiosk hat auch am Sonntag offen.
+: The kiosk is open on Sunday too.
 
-Der Späti hat bis spät in die Nacht offen.
-: The late-night shop is open until late at night.
+Der Kiosk hat bis spät in die Nacht offen.
+: The kiosk is open until late at night.
 :::
 
 ## Summary

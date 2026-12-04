@@ -106,7 +106,7 @@ Danke schön.
 : Thank you.
 :::
 
-## Asking friends
+## Asking informally
 
 | Phrase | Notes |
 |---|---|
@@ -250,7 +250,6 @@ Hier darf man nicht telefonieren.
 :class: caution
 
 - Keeping the action verb next to *darf*, as in English: with a [modal verb](#a1-grammar-verbs-modalverben) it goes to the end. It is Darf ich das Fenster **aufmachen**?
-- Translating "Am I allowed to …?" word for word: a person *darf*, and only a thing *ist erlaubt*. It is **Darf ich** hier parken?
 :::
 
 ## Related articles

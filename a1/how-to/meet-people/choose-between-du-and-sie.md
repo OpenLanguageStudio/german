@@ -43,8 +43,8 @@ A question changes in two places: the verb and the word for "you".
 ::::{tab-item} Formal (Sie)
 :::{ol-examples}
 :presenters: max
-Woher {verb}`kommen` {pronoun}`Sie`?
-: Where are you from? (formal)
+{verb}`Arbeiten` {pronoun}`Sie` hier?
+: Do you work here? (formal)
 
 Wie geht es {pronoun}`Ihnen`?
 : How are you? (formal)
@@ -57,8 +57,8 @@ Ist das {pronoun}`Ihr` Fahrrad?
 ::::{tab-item} Informal (du)
 :::{ol-examples}
 :presenters: max
-Woher {verb}`kommst` {pronoun}`du`?
-: Where are you from? (informal)
+{verb}`Arbeitest` {pronoun}`du` hier?
+: Do you work here? (informal)
 
 Wie geht es {pronoun}`dir`?
 : How are you? (informal)
@@ -80,23 +80,23 @@ Ist das {pronoun}`dein` Fahrrad?
 :title-en: Choose between du and Sie
 :tags: politeness, personal pronoun
 
-Wie heißen Sie?
-: What's your name? (formal)
+Möchten Sie einen Kaffee?
+: Would you like a coffee? (formal)
 
-Wie heißt du?
-: What's your name? (informal)
+Möchtest du einen Kaffee?
+: Would you like a coffee? (informal)
 
-Woher kommen Sie?
-: Where are you from? (formal)
+Arbeiten Sie hier?
+: Do you work here? (formal)
 
-Woher kommst du?
-: Where are you from? (informal)
+Arbeitest du hier?
+: Do you work here? (informal)
 
-Wo wohnen Sie?
-: Where do you live? (formal)
+Sind Sie neu hier?
+: Are you new here? (formal)
 
-Wo wohnst du?
-: Where do you live? (informal)
+Bist du neu hier?
+: Are you new here? (informal)
 
 Sprechen Sie Englisch?
 : Do you speak English? (formal)
@@ -194,8 +194,8 @@ Hast du am Sonntag Zeit?
 Kommst du am Sonntag?
 : Are you coming on Sunday?
 
-Bringst du Weinblätter mit?
-: Will you bring vine leaves?
+Bringst du einen Salat mit?
+: Will you bring a salad?
 
 Ich bringe Kuchen mit.
 : I'll bring cake.

@@ -208,9 +208,7 @@ Hier ist es, auf der Karte.
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out the article after a position word: the place phrase keeps it, and *in dem* shortens to *im*. It is Die Milch ist **im** Kühlschrank.
 - Using *den* for a place: a thing that stays where it is takes *dem* after a [two-way preposition](#a1-grammar-prepositions-wechselpraepositionen). It is Der Schlüssel liegt auf **dem** Tisch.
-- Mixing up *zu Hause* and *nach Hause*: English says "home" for both. *Zu Hause* is where someone is, and *nach Hause* is where someone goes. It is Lana ist **zu** Hause.
 :::
 
 ## Related articles

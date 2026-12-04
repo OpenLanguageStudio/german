@@ -51,7 +51,7 @@ Sie da, {verb}`rufen` {pronoun}`Sie` bitte einen Krankenwagen!
 :presenters: roman
 :title: Im Notfall Hilfe holen
 :title-en: Get help in an emergency
-:tags: asking for help, imperative
+:tags: emergencies, asking for help, imperative
 
 Hilfe!
 : Help!
@@ -129,7 +129,7 @@ In Germany, 112 calls an ambulance or the fire brigade, and 110 calls the police
 :presenters: maria
 :title: Den Notruf anrufen
 :title-en: Call the emergency number
-:tags: asking for help, phone calls
+:tags: emergencies, asking for help, phone calls
 
 Hallo, hier ist Maria Berger.
 : Hello, this is Maria Berger.
@@ -201,7 +201,7 @@ Ich habe {article}`meinen` Ausweis {verb}`verloren`.
 :presenters: roman
 :title: Bei der Polizei
 :title-en: At the police
-:tags: asking for help, Perfekt
+:tags: emergencies, asking for help, Perfekt
 
 Entschuldigung, wo ist hier die Polizei?
 : Excuse me, where's the police station?

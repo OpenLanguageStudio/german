@@ -117,7 +117,7 @@ Das ist sehr nett, danke.
 : That's very kind, thank you.
 :::
 
-## Asking at home
+## Informal requests
 
 | Phrase | Notes |
 |---|---|

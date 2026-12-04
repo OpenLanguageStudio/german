@@ -113,9 +113,6 @@ Können Sie das bitte noch einmal sagen?
 Um sieben oder um acht?
 : At seven or at eight?
 
-Ich spreche nur ein bisschen Deutsch.
-: I only speak a little German.
-
 Sprechen Sie Englisch?
 : Do you speak English?
 
