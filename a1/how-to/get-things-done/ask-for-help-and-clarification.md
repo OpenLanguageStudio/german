@@ -138,7 +138,13 @@ Vielen Dank, jetzt verstehe ich es.
 | {stack}`Wie heißt das auf Deutsch? \| What's that called in German?` | pointing at a thing |
 | {stack}`Wie schreibt man das? \| How do you spell that?` | letters come back one by one, as in [Spell names and words aloud](#a1-how-to-spell-names-and-words-aloud) |
 
-*Bedeuten* is for words. For people, German uses *meinen*: *Was meinen Sie?* asks what someone means.
+*Bedeuten* is for words. For people, German uses *meinen*, as in a question to a stranger about what they mean,
+
+:::{ol-examples}
+:presenters: lina
+Was {verb}`meinen` {pronoun}`Sie`?
+: What do you mean?
+:::
 
 :::{audio-examples}
 :track: a1/how-to/ask-for-help-and-clarification-words
