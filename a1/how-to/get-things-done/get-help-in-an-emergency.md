@@ -187,7 +187,13 @@ Ja, ich bleibe hier.
 | {stack}`Jemand hat … gestohlen. \| Someone has stolen …` | for a theft |
 | {stack}`Das war … \| That was …` | when and where it happened: *Das war gestern, am Bahnhof.* |
 
-*Verloren* and *gestohlen* are past forms of *verlieren* and *stehlen*, as in the [Perfekt](#a1-grammar-tenses-perfekt), so they go to the end. The lost thing is in the [accusative](#a1-grammar-cases-akkusativ), and a masculine one changes its article: *mein Ausweis* becomes *meinen Ausweis*.
+*Verloren* and *gestohlen* are past forms of *verlieren* and *stehlen*, as in the [Perfekt](#a1-grammar-tenses-perfekt), so they go to the end. The lost thing is in the [accusative](#a1-grammar-cases-akkusativ), so a masculine word changes its article,
+
+:::{ol-examples}
+:presenters: roman
+Ich habe {article}`meinen` Ausweis {verb}`verloren`.
+: I've lost my ID card.
+:::
 
 :::{audio-examples}
 :track: a1/how-to/get-help-in-an-emergency-police
