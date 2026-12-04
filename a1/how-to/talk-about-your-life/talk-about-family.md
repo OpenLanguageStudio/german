@@ -16,7 +16,7 @@ myst:
 
 Talking about family in German needs a few words for people and two verbs, *haben* and *sein*. The usual questions are who is in the family, what they are called, how old they are and where they live.
 
-*Haben* says who is in the family, as in *Ich habe einen Bruder*. *Mein* or *meine* (my) then picks out one person, and the sentence goes on with the name, the age or the town. *Meine Familie* (my family) covers everyone at once. [Family](#a1-topics-family-1) has the words for grandparents, aunts and cousins.
+*Haben* says who is in the family, as in *Ich habe einen Bruder*. *Mein* or *meine* (my) then picks out one person, and the sentence goes on with the name, the age or the town. *Meine Familie* (my family) covers everyone at once.
 
 :::{admonition} When to use it
 :class: note
@@ -182,7 +182,7 @@ Er bringt seine Wäsche mit.
 
 ## Asking about family
 
-Between friends the questions use *du*: *Hast du Kinder?*, *Bist du verheiratet?*, *Hast du Geschwister?* With *Sie* the verb changes, and "your" is *Ihr* instead of *dein*. Both take the same endings as *mein*.
+Between friends the questions use *du*. With *Sie* the verb changes, and "your" is *Ihr* instead of *dein*. Both take the same endings as *mein*.
 
 :::::{tab-set}
 
