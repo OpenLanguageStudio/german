@@ -13,4 +13,7 @@ Requests, help, checking what someone means, and phone calls.
 make-and-answer-requests
 ask-for-help-and-clarification
 make-a-phone-call
+ask-for-permission
+offer-help
+get-help-in-an-emergency
 ```
