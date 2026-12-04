@@ -5,7 +5,7 @@ skills: [a1-shops-and-services, a1-time-and-plans]
 myst:
   html_meta:
     description: "How to ask about opening times in German: Wann haben Sie geöffnet?, Wann machen Sie auf?, and answers such as von neun bis achtzehn Uhr."
-    keywords: "opening times in german, wann haben sie geöffnet, wann machen sie auf, wann machen sie zu, späti"
+    keywords: "opening times in german, wann haben sie geöffnet, wann machen sie auf, wann machen sie zu, kiosk"
     "property=og:title": "Ask about opening times"
     "property=og:description": "How to ask about opening times in German: Wann haben Sie geöffnet?, Wann machen Sie auf?, and answers such as von neun bis achtzehn Uhr."
     "property=og:type": "article"
