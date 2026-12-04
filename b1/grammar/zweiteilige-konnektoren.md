@@ -90,8 +90,8 @@ Use **entweder...oder** when you present exactly **two alternatives** – "eithe
 
 | Position | Example | Word order |
 |---|---|---|
-| Position 1 (first word) | **Entweder** fährst du mit dem Bus, oder du gehst zu Fuß. | Inversion: verb before subject |
-| After the subject | Du fährst **entweder** mit dem Bus, oder du gehst zu Fuß. | Normal order |
+| Position 1 (first word) | **Entweder** fährst du mit dem Bus oder du gehst zu Fuß. | Inversion: verb before subject |
+| After the subject | Du fährst **entweder** mit dem Bus oder du gehst zu Fuß. | Normal order |
 
 Both versions are correct. The clause after **oder** always follows normal word order.
 

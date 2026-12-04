@@ -192,7 +192,7 @@ Der Nachbar sieht immer sehr laut fern.
 Wir sehen heute nicht fern.
 : We're not watching TV today.
 
-Seht ihr noch fern, oder geht ihr schlafen?
+Seht ihr noch fern oder geht ihr schlafen?
 : Are you still watching TV, or are you going to bed?
 
 Ich habe gestern lange ferngesehen.

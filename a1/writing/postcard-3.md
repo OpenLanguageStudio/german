@@ -21,7 +21,7 @@ Anna spent a weekend at her aunt's and sends a card after getting home.
 
 > Liebe Tante Petra,
 >
-> vielen Dank für das schöne Wochenende bei dir! Das Essen war lecker, und der Ausflug an den See war super. Ich habe viel gelacht und sehr gut geschlafen.
+> vielen Dank für das schöne Wochenende bei dir! Das Essen war lecker und der Ausflug an den See war super. Ich habe viel gelacht und sehr gut geschlafen.
 >
 > Auch danke für das Geschenk. Das Buch gefällt mir sehr, ich lese es jeden Abend.
 >
@@ -41,7 +41,7 @@ The thanks come first and say what they are for (*für das schöne Wochenende*).
 :tags: postcard, informal, politeness
 
 Liebe Tante Petra,
-vielen Dank für das schöne Wochenende bei dir! Das Essen war lecker, und der Ausflug an den See war super. Ich habe viel gelacht und sehr gut geschlafen.
+vielen Dank für das schöne Wochenende bei dir! Das Essen war lecker und der Ausflug an den See war super. Ich habe viel gelacht und sehr gut geschlafen.
 Auch danke für das Geschenk. Das Buch gefällt mir sehr, ich lese es jeden Abend.
 Komm uns bald besuchen! Wir freuen uns schon sehr auf dich.
 Liebe Grüße,

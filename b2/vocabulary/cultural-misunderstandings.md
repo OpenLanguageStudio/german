@@ -51,7 +51,7 @@ Most cultural misunderstandings come from small things: how direct a criticism i
 
 Am ersten Arbeitstag begrüßte ich das Team mit einem Witz, der in meiner Heimat immer funktioniert. Hier lachte niemand. Einige blickten freundlich, andere verwirrt. Später erklärte mir eine Kollegin, dass Ironie beim Kennenlernen riskant ist. „Erst Vertrauen, dann Ironie“, sagte sie. Ich merkte, wie tief Gewohnheiten sitzen und wie schnell man ins Fettnäpfchen treten kann, wenn man den Kontext nicht kennt.
 
-In den nächsten Wochen beobachtete ich mehr. In Meetings machte ich mir Notizen: Wer unterbricht wen? Wie direkt sind Kritik und Lob? Wann darf man eine Pause mit Smalltalk füllen, und wann ist Schweigen die höflichere Form? Ich bemerkte, dass Blickkontakt hier länger gehalten wird als zu Hause, dass manche Redewendungen wörtlich genommen werden und dass „wir sollten“ manchmal „wir müssen“ bedeutet.
+In den nächsten Wochen beobachtete ich mehr. In Meetings machte ich mir Notizen: Wer unterbricht wen? Wie direkt sind Kritik und Lob? Wann darf man eine Pause mit Smalltalk füllen und wann ist Schweigen die höflichere Form? Ich bemerkte, dass Blickkontakt hier länger gehalten wird als zu Hause, dass manche Redewendungen wörtlich genommen werden und dass „wir sollten“ manchmal „wir müssen“ bedeutet.
 
 Einmal entstand ein Missverständnis, weil ich eine Frage zu direkt stellte. Ich wollte Effizienz; die andere Person hörte Ungeduld. Wir sprachen darüber. Ich erklärte meinen Hintergrund, sie ihren. Wir fanden eine Formulierung, die für beide funktioniert: klar, aber nicht harsch. Danach lief die Zusammenarbeit spürbar besser – nicht weil wir gleiche Regeln hatten, sondern weil wir die Unterschiede respektierten.
 

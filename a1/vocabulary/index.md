@@ -9,28 +9,74 @@ Word packs in series, verbs first, then adjectives, then prepositions. Each pack
 
 ```{toctree}
 :maxdepth: 1
+:hidden:
 
-regular-verbs-1
-regular-verbs-2
-regular-verbs-3
-regular-verbs-4
-regular-verbs-5
-regular-verbs-6
-irregular-verbs-1
-irregular-verbs-2
-separable-verbs-1
-separable-verbs-2
-separable-verbs-3
-accusative-verbs-1
-accusative-verbs-2
-dative-verbs-1
-dative-verbs-2
-adjectives-1
-adjectives-2
-adjectives-3
-adjectives-4
-colours-1
-accusative-prepositions-1
-dative-prepositions-1
-two-way-prepositions-1
+regular-verbs/index
+irregular-verbs/index
+separable-verbs/index
+sein-verbs/index
+accusative-verbs/index
+dative-verbs/index
+adjectives/index
+prepositions/index
 ```
+
+::::{grid} 1 1 2 2
+:gutter: 3
+
+:::{grid-item-card} Regular verbs
+:link: regular-verbs/index
+:link-type: doc
+
+The most common regular verbs, ten to a pack.
+:::
+
+:::{grid-item-card} Irregular verbs
+:link: irregular-verbs/index
+:link-type: doc
+
+The most common irregular verbs, ten to a pack.
+:::
+
+:::{grid-item-card} Separable verbs
+:link: separable-verbs/index
+:link-type: doc
+
+The most common separable verbs, ten to a pack.
+:::
+
+:::{grid-item-card} Verbs with *sein*
+:link: sein-verbs/index
+:link-type: doc
+
+The most common verbs that form the Perfekt with *sein*.
+:::
+
+:::{grid-item-card} Accusative verbs
+:link: accusative-verbs/index
+:link-type: doc
+
+Verbs that take a direct object in the accusative.
+:::
+
+:::{grid-item-card} Dative verbs
+:link: dative-verbs/index
+:link-type: doc
+
+Verbs that take an object in the dative.
+:::
+
+:::{grid-item-card} Adjectives
+:link: adjectives/index
+:link-type: doc
+
+The most common adjectives, and the colours.
+:::
+
+:::{grid-item-card} Prepositions
+:link: prepositions/index
+:link-type: doc
+
+The prepositions grouped by the case they take.
+:::
+::::

@@ -117,19 +117,19 @@ Ein Österreicher und eine Österreicherin fahren mit dem Zug nach Wien.
 Lea kommt aus der Schweiz und spricht Deutsch und Französisch.
 : Lea is from Switzerland and speaks German and French.
 
-Sie ist Schweizerin, und ihr Mann ist auch Schweizer.
+Sie ist Schweizerin und ihr Mann ist auch Schweizer.
 : She's Swiss, and her husband is Swiss too.
 
-Liechtenstein ist sehr klein, und man spricht dort Deutsch.
+Liechtenstein ist sehr klein und man spricht dort Deutsch.
 : Liechtenstein is very small, and people speak German there.
 
-Peter ist Liechtensteiner, und seine Frau ist Liechtensteinerin.
+Peter ist Liechtensteiner und seine Frau ist Liechtensteinerin.
 : Peter is from Liechtenstein, and so is his wife.
 
 Marc lebt in Luxemburg und spricht Luxemburgisch und Französisch.
 : Marc lives in Luxembourg and speaks Luxembourgish and French.
 
-Er ist Luxemburger, und seine Kollegin Claire ist Luxemburgerin.
+Er ist Luxemburger und seine Kollegin Claire ist Luxemburgerin.
 : He's from Luxembourg, and so is his colleague Claire.
 
 In Belgien spricht man Niederländisch und Französisch.
@@ -153,19 +153,19 @@ Ihr Mann ist Franzose. Zu Hause sprechen sie Französisch.
 Monaco ist ein kleines Land am Meer. Dort spricht man auch Französisch.
 : Monaco is a small country by the sea. People speak French there too.
 
-Louis ist Monegasse, und seine Schwester ist Monegassin.
+Louis ist Monegasse und seine Schwester ist Monegassin.
 : Louis is Monegasque, and so is his sister.
 
 In Andorra spricht man Katalanisch und Spanisch.
 : In Andorra people speak Catalan and Spanish.
 
-Jordi ist Andorraner, und Laia ist Andorranerin.
+Jordi ist Andorraner und Laia ist Andorranerin.
 : Jordi is Andorran, and so is Laia.
 
 Carmen kommt aus Spanien und wohnt jetzt in Berlin.
 : Carmen is from Spain and lives in Berlin now.
 
-Sie ist Spanierin, ihr Freund ist Spanier, und sie sprechen Spanisch.
+Sie ist Spanierin, ihr Freund ist Spanier und sie sprechen Spanisch.
 : She's Spanish, her boyfriend is Spanish, and they speak Spanish.
 
 In Portugal spricht man Portugiesisch.
@@ -183,7 +183,7 @@ Seine Frau Giulia ist Italienerin. In Italien spricht man Italienisch.
 San Marino ist ein kleines Land in Italien. Dort spricht man auch Italienisch.
 : San Marino is a small country inside Italy. People speak Italian there too.
 
-Matteo ist San-Marinese, und Sara ist San-Marinesin.
+Matteo ist San-Marinese und Sara ist San-Marinesin.
 : Matteo is Sammarinese, and so is Sara.
 
 Die Vatikanstadt ist das kleinste Land der Welt.
@@ -195,13 +195,13 @@ In der Vatikanstadt spricht man Italienisch.
 Auf Malta spricht man Maltesisch und Englisch.
 : In Malta people speak Maltese and English.
 
-Joseph ist Malteser, und Rita ist Malteserin.
+Joseph ist Malteser und Rita ist Malteserin.
 : Joseph is Maltese, and so is Rita.
 
 James kommt aus Großbritannien. Er ist Brite.
 : James is from Britain. He's British.
 
-Seine Frau ist Britin, und sie sprechen Englisch.
+Seine Frau ist Britin und sie sprechen Englisch.
 : His wife is British, and they speak English.
 
 Sean ist Ire und lebt in Dublin.
@@ -219,10 +219,10 @@ Ein Isländer und eine Isländerin reisen nach Spanien.
 Lars kommt aus Norwegen und spricht Norwegisch.
 : Lars is from Norway and speaks Norwegian.
 
-Er ist Norweger, und seine Freundin Ingrid ist Norwegerin.
+Er ist Norweger und seine Freundin Ingrid ist Norwegerin.
 : He's Norwegian, and so is his girlfriend Ingrid.
 
-Erik ist Schwede, und Astrid ist Schwedin.
+Erik ist Schwede und Astrid ist Schwedin.
 : Erik is Swedish, and so is Astrid.
 
 Sie leben in Schweden und sprechen Schwedisch.
@@ -231,13 +231,13 @@ Sie leben in Schweden und sprechen Schwedisch.
 Mette wohnt in Dänemark. Sie ist Dänin.
 : Mette lives in Denmark. She's Danish.
 
-Ihr Mann ist Däne, und die Kinder sprechen Dänisch und Deutsch.
+Ihr Mann ist Däne und die Kinder sprechen Dänisch und Deutsch.
 : Her husband is Danish, and the children speak Danish and German.
 
 Aino kommt aus Finnland und spricht Finnisch.
 : Aino is from Finland and speaks Finnish.
 
-Sie ist Finnin, und ihr Freund Mika ist Finne.
+Sie ist Finnin und ihr Freund Mika ist Finne.
 : She's Finnish, and so is her boyfriend Mika.
 
 In Estland spricht man Estnisch und Russisch.
@@ -249,7 +249,7 @@ Ein Este und eine Estin reisen in die Schweiz.
 In Lettland spricht man Lettisch und Russisch.
 : In Latvia people speak Latvian and Russian.
 
-Janis ist Lette, und Liga ist Lettin.
+Janis ist Lette und Liga ist Lettin.
 : Janis is Latvian, and so is Liga.
 
 Ein Litauer und eine Litauerin leben in Berlin.
@@ -264,7 +264,7 @@ Julias Mutter kommt aus Polen und spricht Polnisch.
 Ein Pole und eine Polin fahren mit dem Zug nach Berlin.
 : A Polish man and a Polish woman are taking the train to Berlin.
 
-Jana ist Tschechin, und Pavel ist Tscheche.
+Jana ist Tschechin und Pavel ist Tscheche.
 : Jana is Czech, and so is Pavel.
 
 Sie wohnen in Tschechien und sprechen Tschechisch.
@@ -282,16 +282,16 @@ In Ungarn spricht man Ungarisch.
 Ein Ungar und eine Ungarin reisen in die Türkei.
 : A Hungarian man and a Hungarian woman are travelling to Turkey.
 
-Slowenien liegt neben Österreich, und man spricht dort Slowenisch.
+Slowenien liegt neben Österreich und man spricht dort Slowenisch.
 : Slovenia is next to Austria, and people speak Slovenian there.
 
-Luka ist Slowene, und Nina ist Slowenin.
+Luka ist Slowene und Nina ist Slowenin.
 : Luka is Slovenian, and so is Nina.
 
 Ana kommt aus Kroatien. Sie ist Kroatin.
 : Ana is from Croatia. She's Croatian.
 
-Ihr Mann ist Kroate, und sie sprechen Kroatisch.
+Ihr Mann ist Kroate und sie sprechen Kroatisch.
 : Her husband is Croatian, and they speak Croatian.
 
 In Bosnien und Herzegowina spricht man Bosnisch und Serbisch.
@@ -303,7 +303,7 @@ Ein Bosnier und eine Bosnierin wohnen in Sarajevo.
 Milan kommt aus Serbien und spricht Serbisch.
 : Milan is from Serbia and speaks Serbian.
 
-Er ist Serbe, und seine Frau ist Serbin.
+Er ist Serbe und seine Frau ist Serbin.
 : He's Serbian, and so is his wife.
 
 In Montenegro spricht man Montenegrinisch und Serbisch.
@@ -327,25 +327,25 @@ Ein Albaner und eine Albanerin leben in Tirana.
 In Nordmazedonien spricht man Mazedonisch und Albanisch.
 : In North Macedonia people speak Macedonian and Albanian.
 
-Goran ist Nordmazedonier, und Elena ist Nordmazedonierin.
+Goran ist Nordmazedonier und Elena ist Nordmazedonierin.
 : Goran is North Macedonian, and so is Elena.
 
 Nikos kommt aus Griechenland. Er ist Grieche.
 : Nikos is from Greece. He's Greek.
 
-Seine Frau ist Griechin, und sie sprechen Griechisch.
+Seine Frau ist Griechin und sie sprechen Griechisch.
 : His wife is Greek, and they speak Greek.
 
 In Bulgarien spricht man Bulgarisch.
 : In Bulgaria people speak Bulgarian.
 
-Ivan ist Bulgare, und Mila ist Bulgarin.
+Ivan ist Bulgare und Mila ist Bulgarin.
 : Ivan is Bulgarian, and so is Mila.
 
 Ioana kommt aus Rumänien. Sie ist Rumänin.
 : Ioana is from Romania. She's Romanian.
 
-Ihr Mann ist Rumäne, und sie sprechen Rumänisch.
+Ihr Mann ist Rumäne und sie sprechen Rumänisch.
 : Her husband is Romanian, and they speak Romanian.
 
 In der Republik Moldau spricht man Rumänisch und Russisch.
@@ -363,7 +363,7 @@ Ein Belarusse und eine Belarussin reisen in die Niederlande.
 Dmitri kommt aus Russland. Er ist Russe.
 : Dmitri is from Russia. He's Russian.
 
-Seine Frau ist Russin, und sie sprechen Russisch.
+Seine Frau ist Russin und sie sprechen Russisch.
 : His wife is Russian, and they speak Russian.
 
 Deniz' Großeltern kommen aus der Türkei.

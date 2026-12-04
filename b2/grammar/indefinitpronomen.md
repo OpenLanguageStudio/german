@@ -203,7 +203,7 @@ Wir haben zwei Modelle getestet; {pronoun}`eins` war deutlich stabiler.
 Im Team gibt es zwei Prioritäten, aber {pronoun}`eine` ist aktuell wichtiger.
 : In the team there are two priorities, but one is currently more important.
 
-Ich wollte ein ruhiges Café, und {pronoun}`eins` habe ich gleich um die Ecke gefunden.
+Ich wollte ein ruhiges Café und {pronoun}`eins` habe ich gleich um die Ecke gefunden.
 : I wanted a quiet cafe, and I found one just around the corner.
 
 Von den Lösungen ist {pronoun}`keine` perfekt, aber {pronoun}`eine` ist gut genug für den Start.
