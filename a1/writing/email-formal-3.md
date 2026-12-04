@@ -18,6 +18,16 @@ A formal email to a landlord, the *Vermieter*, reports that something in the fla
 
 The email has three parts: where the flat is, what is broken and what should happen. Something is *kaputt* (broken), or it *funktioniert nicht* (doesn't work). Many landlords own several flats, so the address and the floor come first. The email uses *Sie* from the greeting to the sign-off. Even a landlord who is friendly in person usually gets *Sehr geehrter Herr …* or *Sehr geehrte Frau …*.
 
+## Building blocks
+
+| Phrase | Notes |
+|---|---|
+| {stack}`Sehr geehrter Herr … \| Dear Mr …` | *Sehr geehrte Frau …* for a woman; the next line starts in lower case |
+| {stack}`Seit … ist … kaputt. \| … has been broken since …` | *seit* + the present tense, where English uses "has been" |
+| {stack}`… funktioniert nicht. \| … doesn't work.` | for machines: *die Waschmaschine*, *der Herd* |
+| {stack}`Können Sie bitte …? \| Could you please …?` | the request: *jemanden schicken*, *mich anrufen* |
+| {stack}`Mit freundlichen Grüßen \| Kind regards` | the formal sign-off, with no comma after it |
+
 ## Example: The heating is broken
 
 Julia shares a flat in Wedding. One cold November morning the heating stops, and she writes to the landlord, Herr Braun.
@@ -52,19 +62,6 @@ Julia Berger
 : Kind regards,
 : Julia Berger
 :::
-
-## Building blocks
-
-| Phrase | Notes |
-|---|---|
-| {stack}`Betreff: … ist kaputt \| Subject: … is broken` | the subject line names the problem, with no full stop |
-| {stack}`Sehr geehrter Herr … \| Dear Mr …` | *Sehr geehrte Frau …* for a woman; a comma follows, and the next line starts in lower case |
-| {stack}`Ich wohne in der … Straße …, im … Stock. \| I live at … Street …, on the … floor.` | the address first, then the floor |
-| {stack}`Seit gestern ist … kaputt. \| … has been broken since yesterday.` | *seit* + the present tense, where English uses "has been" |
-| {stack}`… funktioniert nicht. \| … doesn't work.` | for machines: *die Waschmaschine*, *der Herd* |
-| {stack}`Können Sie bitte jemanden schicken? \| Could you please send someone?` | the request |
-| {stack}`Ich bin am … zu Hause. \| I'm at home on …` | when a repair is possible |
-| {stack}`Mit freundlichen Grüßen \| Kind regards` | the formal sign-off, with no comma after it |
 
 ## Summary
 
