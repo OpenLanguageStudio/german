@@ -14,7 +14,7 @@ myst:
 (a1-how-to-say-hello-and-goodbye)=
 # Say hello and goodbye
 
-German greetings open almost every exchange, at a bakery counter as much as among friends. Hello and goodbye depend on two things: the time of day, and whether the people say *Sie* or *du*.
+German greetings open almost every exchange, at a bakery counter as much as among friends. Hello and goodbye in German depend on two things: the time of day, and whether the people say *Sie* or *du*.
 
 *Guten Tag* and *Auf Wiedersehen* suit offices, doctors and first meetings, where people say *Sie*. *Hallo* and *Tschüss* suit friends and family, and in shops and cafés they are heard with *Sie* too. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers that choice in full.
 
