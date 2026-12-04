@@ -14,113 +14,124 @@ myst:
 (a1-how-to-say-where-things-are)=
 # Say where things are
 
-Saying where things are in German starts with one question, *Wo ist …?*, about keys, people or shops. The answer is a short place phrase such as *auf dem Tisch*, *im Kühlschrank* or *in der Nähe*.
+Saying where things are in German starts with one question, *Wo ist …?* The answer is a short place phrase such as *auf dem Tisch*, *im Kühlschrank* or *in der Nähe*.
 
-Each place phrase is a small word for the position, such as *auf* (on) or *neben* (next to), followed by *dem* or *der*. At A1 the phrases work best learned whole, as ready-made pieces. The answer is often the phrase alone: *Wo ist die Milch? Im Kühlschrank.*
+A place phrase is a small word for the position, such as *auf* (on) or *neben* (next to), and then the thing with its article. At A1 the phrases are best learned whole, as ready-made pieces. The answer is often the phrase alone, with no full sentence around it.
 
-## When to use it
+:::{admonition} When to use it
+:class: note
+- [Searching the flat](#a1-topics-searching-the-flat)
+- [Guests at home](#a1-topics-guests-at-home)
+- [Showing a neighbour around](#a1-topics-showing-a-neighbour-around)
+:::
 
-- Looking for keys or glasses before leaving the flat
-- Telling a guest where the bathroom is
-- Showing a new neighbour where the supermarket and the bakery are
-- Telling café customers where the milk and sugar are
-
-## Key phrases
-
-### At home
-
-*Der Tisch* becomes *auf dem Tisch*, and *die Tür* becomes *an der Tür*. After these position words, *der* and *das* turn into *dem*, and *die* into *der*. [Two-way prepositions](#a1-grammar-prepositions-wechselpraepositionen) explains why.
+## Finding things at home
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Wo ist …? / Wo sind …? \| Where is …? / Where are …?` | *sind* for more than one thing |
-| {stack}`auf dem Tisch \| on the table` | *der Tisch* becomes *dem Tisch* |
-| {stack}`im Kühlschrank \| in the fridge` | *im* is short for *in dem* |
-| {stack}`in der Küche \| in the kitchen` | *die Küche* becomes *der Küche* |
-| {stack}`unter dem Bett \| under the bed` | the same pattern with *unter*, *neben*, *hinter*, *vor* |
-| {stack}`Es liegt auf dem Sofa. \| It's on the sofa.` | flat things *liegen* (lie), coats and pictures *hängen* (hang) |
-| {stack}`zu Hause \| at home` | a fixed phrase |
+| {stack}`auf dem … \| on the …` | *der Tisch* becomes *auf dem Tisch* |
+| {stack}`im … \| in the …` | *im* is short for *in dem*: *im Kühlschrank* |
+| {stack}`in der … \| in the …` | *die Küche* becomes *in der Küche* |
+| {stack}`unter dem … / neben dem … / hinter dem … \| under / next to / behind the …` | the same pattern with every position word |
+| {stack}`… liegt / hängt … \| … is lying / hanging …` | flat things *liegen* (lie), coats and pictures *hängen* (hang); *ist* always works |
+| {stack}`zu Hause \| at home` | a fixed phrase, no article |
 
-### Around the neighbourhood
-
-The same phrases place shops and stops. *Links*, *rechts*, *dort* and *in der Nähe* need no article at all.
+After a position word, *der* and *das* become *dem*, and *die* becomes *der*. [Two-way prepositions](#a1-grammar-prepositions-wechselpraepositionen) explains why. *Der Tisch* is masculine and *die Tür* is feminine, so the key and the jacket are placed like this:
 
 :::{ol-examples}
-:presenters: deniz
-Die Bäckerei ist gleich neben dem Café.
-: The bakery is right next to the café.
+:presenters: lina
+Der Schlüssel liegt auf {article}`dem` Tisch.
+: The key is on the table.
 
-Der Supermarkt ist an der Ecke.
-: The supermarket is on the corner.
-
-Es gibt eine Apotheke in der Nähe.
-: There's a pharmacy nearby.
-
-Die Toilette ist hinten rechts.
-: The toilet is at the back on the right.
+Die Jacke hängt an {article}`der` Tür.
+: The jacket is hanging on the door.
 :::
-
-## At home
-
-Things in a flat wander. One person asks *Wo ist …?*, and the other answers with a place, often without a full sentence.
 
 :::{audio-examples}
 :track: a1/how-to/say-where-things-are
-:mode: pairs
-:presenters: tobias, lina
+:mode: examples
+:presenters: lina
 :title: Sagen, wo etwas ist
 :title-en: Say where things are
 :tags: home, two-way preposition, dative case
 
 Wo ist mein Schlüssel?
 : Where's my key?
-Auf dem Tisch, wie immer.
-: On the table, as always.
+
+Der Schlüssel liegt auf dem Tisch.
+: The key is on the table.
 
 Wo ist meine Brille?
 : Where are my glasses?
-Deine Brille ist im Bad.
-: Your glasses are in the bathroom.
+
+Die Brille ist im Bad.
+: The glasses are in the bathroom.
 
 Wo ist die Milch?
 : Where's the milk?
+
 Im Kühlschrank.
 : In the fridge.
 
 Wo sind meine Schuhe?
 : Where are my shoes?
-Unter dem Bett.
-: Under the bed.
 
-Wo ist mein Handy?
-: Where's my phone?
-Dein Handy liegt auf dem Sofa.
-: Your phone is on the sofa.
+Die Schuhe sind unter dem Bett.
+: The shoes are under the bed.
 
-Und meine Jacke?
-: And my jacket?
-Sie hängt an der Tür.
-: It's hanging on the door.
+Das Handy liegt auf dem Sofa.
+: The phone is on the sofa.
 
-Wo ist meine Tasche?
-: Where's my bag?
-Hinter der Tür.
-: Behind the door.
+Die Jacke hängt an der Tür.
+: The jacket is hanging on the door.
 
-Wo ist mein Fahrrad?
-: Where's my bike?
-Im Hof, neben dem Baum.
-: In the courtyard, next to the tree.
+Das Bild hängt über dem Sofa.
+: The picture is hanging above the sofa.
+
+Die Tasche ist hinter der Tür.
+: The bag is behind the door.
+
+Die Teller sind im Schrank, in der Küche.
+: The plates are in the cupboard, in the kitchen.
+
+Der Zucker ist neben dem Kaffee.
+: The sugar is next to the coffee.
+
+Das Fahrrad ist im Hof, neben dem Baum.
+: The bike is in the courtyard, next to the tree.
+
+Das Bad ist gleich hier links.
+: The bathroom is just here on the left.
 
 Ist Lana zu Hause?
 : Is Lana at home?
+
 Nein, sie ist noch in der Schule.
 : No, she's still at school.
 :::
 
-## Around the neighbourhood
+## Describing the neighbourhood
 
-A person who works in a café gets asked where things are all day, inside and out on the street. *Es gibt* (there is) says that something exists nearby. [*Es gibt*](#a1-grammar-other-es-gibt) covers it in full.
+| Phrase | Notes |
+|---|---|
+| {stack}`neben dem … / neben der … \| next to the …` | the same pattern as at home: *neben dem Café* |
+| {stack}`an der Ecke \| on the corner` | *die Ecke* becomes *der Ecke* |
+| {stack}`gegenüber \| opposite` | often at the end: *Die Apotheke ist gegenüber.* |
+| {stack}`Es gibt … in der Nähe. \| There's … nearby.` | says that something exists close by |
+| {stack}`links / rechts / hier / dort \| left / right / here / there` | no article at all |
+| {stack}`nicht weit \| not far` | the answer to *Ist das weit?* |
+
+The same place phrases place shops and stops. *Es gibt* (there is) says that a shop or a stop exists nearby, and [*Es gibt*](#a1-grammar-other-es-gibt) covers it in full. Here a bakery is placed with *neben*, and a pharmacy with *es gibt*:
+
+:::{ol-examples}
+:presenters: deniz
+Die Bäckerei ist gleich {prep}`neben` dem Café.
+: The bakery is right next to the café.
+
+Es {verb}`gibt` eine Apotheke in der Nähe.
+: There's a pharmacy nearby.
+:::
 
 :::{culture-note}
 In a German café, the toilet is often down a corridor or in the basement, and a sign may say only *WC*. Asking *Wo ist die Toilette?* at the counter is completely normal.
@@ -155,8 +166,14 @@ Die Haltestelle ist vor dem Café.
 Der Supermarkt ist an der Ecke.
 : The supermarket is on the corner.
 
+Die Apotheke ist gegenüber.
+: The pharmacy is opposite.
+
 Es gibt eine Apotheke in der Nähe.
 : There's a pharmacy nearby.
+
+Es gibt einen Supermarkt in der Nähe.
+: There's a supermarket nearby.
 
 Der Park ist hinter der Kirche.
 : The park is behind the church.
@@ -184,16 +201,16 @@ Hier ist es, auf der Karte.
 
 - *Wo ist …?* asks about one thing, *Wo sind …?* about more than one.
 - A place phrase answers: *auf dem Tisch*, *in der Küche*, *im Kühlschrank*, *neben dem Café*.
-- After these position words, *der* and *das* become *dem*, and *die* becomes *der*.
+- After a position word, *der* and *das* become *dem*, and *die* becomes *der*.
 - *Links*, *rechts*, *dort* and *in der Nähe* place things with no article.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Die Milch ist in Kühlschrank.* → Die Milch ist **im** Kühlschrank. (the place phrase keeps its article, here shortened to *im*; learn more in [Two-way prepositions](#a1-grammar-prepositions-wechselpraepositionen))
-- *\*Der Schlüssel ist auf den Tisch.* → Der Schlüssel ist auf **dem** Tisch. (a place takes *dem*, not *den*; learn more in [Two-way prepositions](#a1-grammar-prepositions-wechselpraepositionen))
-- *\*Lana ist nach Hause.* → Lana ist **zu** Hause. (*nach Hause* is where someone goes; learn more in [Dative prepositions](#a1-grammar-prepositions-dativ-praepositionen))
+- Leaving out the article after a position word: the place phrase keeps it, and *in dem* shortens to *im*. It is Die Milch ist **im** Kühlschrank.
+- Using *den* for a place: a thing that stays where it is takes *dem* after a [two-way preposition](#a1-grammar-prepositions-wechselpraepositionen). It is Der Schlüssel liegt auf **dem** Tisch.
+- Mixing up *zu Hause* and *nach Hause*: English says "home" for both. *Zu Hause* is where someone is, and *nach Hause* is where someone goes. It is Lana ist **zu** Hause.
 :::
 
 ## Related articles
@@ -201,4 +218,6 @@ Hier ist es, auf der Karte.
 :::{related-articles}
 a1-grammar-prepositions-wechselpraepositionen
 a1-grammar-other-es-gibt
+a1-topics-in-town-1
+a1-topics-home-1
 :::
