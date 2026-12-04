@@ -16,159 +16,238 @@ myst:
 
 Asking about opening times in German takes one short question, in a shop, at a pharmacy or to a friend. The answer is almost always a clock time, or the news that a shop is closed on Sunday.
 
-There are two ways to ask. *Wann haben Sie geöffnet?* asks about the hours. *Wann machen Sie auf?* asks about the moment the doors open, and *Wann machen Sie zu?* about the moment they close. Both work everywhere, and the answers use *von … bis …* (from … to …) or *um* (at).
+There are two ways to ask. *Wann haben Sie geöffnet?* asks about the hours. *Wann machen Sie auf?* asks about the moment the doors open, and *Wann machen Sie zu?* about the moment they close. Both work everywhere.
 
-## When to use it
+:::{admonition} When to use it
+:class: note
+- [Hours at the pharmacy](#a1-topics-at-the-pharmacy)
+- [Sunday at the late-night shop](#a1-topics-at-the-spaeti)
+:::
 
-- Asking at a pharmacy how long it is open today
-- Checking whether a shop is open on Saturday afternoon
-- Finding out whether anything is open on a Sunday
-- Asking a friend when their café opens
-
-## Key phrases
-
-### Asking
+## Asking a shop
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Wann haben Sie geöffnet? \| When are you open?` | in speech also *offen* |
 | {stack}`Wie lange haben Sie heute geöffnet? \| How long are you open today?` | asks for the closing time |
+| {stack}`Haben Sie am … geöffnet? \| Are you open on …?` | a day: *am Samstag*, *am Sonntag* |
 | {stack}`Wann machen Sie auf? \| When do you open?` | *aufmachen*, to open |
 | {stack}`Wann machen Sie zu? \| When do you close?` | *zumachen*, to close |
+| {stack}`Wann hat … geöffnet? \| When is … open?` | about another place: *die Post*, *die Apotheke* |
 
-### Answering
-
-| Phrase | Notes |
-|---|---|
-| {stack}`von neun bis achtzehn Uhr \| from nine to six` | official times use the 24-hour clock |
-| {stack}`um halb neun \| at half past eight` | *halb* counts towards the next hour |
-| {stack}`mittags \| at lunchtime` | some small shops close for lunch |
-| {stack}`Am Sonntag ist geschlossen. \| It's closed on Sunday.` | true of most shops |
-
-## Asking a shop or a pharmacy
-
-*Aufmachen* and *zumachen* are [separable verbs](#a1-grammar-verbs-trennbare-verben): the *auf* or *zu* goes to the end, as in *Wann machen Sie morgens auf?* [Tell the time and day](#a1-how-to-tell-the-time-and-day) has the clock times.
+*Aufmachen* and *zumachen* are [separable verbs](#a1-grammar-verbs-trennbare-verben), so the *auf* or *zu* goes to the end.
 
 :::{ol-examples}
 :presenters: lina
-Wie lange haben Sie heute geöffnet?
-: How long are you open today?
-
-Haben Sie am Sonntag geöffnet?
-: Are you open on Sunday?
-
-Wann machen Sie morgens auf?
+Wann machen Sie morgens {verb}`auf`?
 : When do you open in the morning?
 :::
 
-Here Lina Haddad asks at a pharmacy, and Max Lehmann answers.
-
 :::{audio-examples}
 :track: a1/how-to/ask-about-opening-times
-:mode: pairs
-:presenters: lina, max
+:mode: examples
+:presenters: lina
 :title: Nach den Öffnungszeiten fragen
 :title-en: Ask about opening times
 :tags: time and dates, shopping, formal
 
-Guten Tag!
-: Hello!
-Guten Tag!
-: Hello!
+Wann haben Sie geöffnet?
+: When are you open?
+
+Wann haben Sie heute geöffnet?
+: When are you open today?
 
 Wie lange haben Sie heute geöffnet?
 : How long are you open today?
-Heute bis achtzehn Uhr.
-: Until six today.
 
-Und am Samstag?
-: And on Saturday?
-Am Samstag von neun bis dreizehn Uhr.
-: On Saturday from nine to one.
+Wie lange haben Sie am Samstag geöffnet?
+: How long are you open on Saturday?
 
 Haben Sie am Sonntag geöffnet?
 : Are you open on Sunday?
-Nein, am Sonntag ist geschlossen.
-: No, it's closed on Sunday.
-
-Machen Sie mittags zu?
-: Do you close at lunchtime?
-Ja, von eins bis halb drei.
-: Yes, from one to half past two.
-
-Wann machen Sie morgens auf?
-: When do you open in the morning?
-Um halb neun.
-: At half past eight.
 
 Haben Sie am Feiertag geöffnet?
 : Are you open on the public holiday?
-Nein, an Feiertagen ist geschlossen.
-: No, we're closed on public holidays.
+
+Haben Sie morgen offen?
+: Are you open tomorrow?
+
+Wann machen Sie morgens auf?
+: When do you open in the morning?
+
+Wann machen Sie am Samstag auf?
+: When do you open on Saturday?
+
+Wann machen Sie zu?
+: When do you close?
+
+Wann machen Sie heute zu?
+: When do you close today?
+
+Machen Sie mittags zu?
+: Do you close at lunchtime?
+
+Wann hat die Apotheke geöffnet?
+: When is the pharmacy open?
+
+Wann hat die Post geöffnet?
+: When is the post office open?
 
 Ist die Apotheke im Bahnhof länger offen?
 : Is the pharmacy in the station open longer?
-Ja, die hat bis zweiundzwanzig Uhr geöffnet.
-: Yes, it's open until ten at night.
 
-Alles klar, vielen Dank!
-: Great, thank you very much!
-Gern. Auf Wiedersehen!
-: You're welcome. Goodbye!
+Wann macht der Supermarkt auf?
+: When does the supermarket open?
 :::
 
 ## Asking a friend
 
-Between friends the questions use *du* or name the place: *Wann macht euer Café auf?* *Offen* and *zu* are more common in speech than *geöffnet* and *geschlossen*.
+<!-- DE-W1 bent: the du questions are a different situation (a friend's café, or other places named by name), each section has its own track and presenter, and a tab set would show the same questions a second time -->
+
+| Phrase | Notes |
+|---|---|
+| {stack}`Wann macht ihr auf? \| When do you open?` | *ihr* for a friend's café or shop |
+| {stack}`Hat … am Sonntag offen? \| Is … open on Sunday?` | *offen* is the everyday word |
+| {stack}`Ist … noch offen? \| Is … still open?` | later in the day |
+| {stack}`Ist … schon zu? \| Is … already closed?` | *zu* is the everyday word for closed |
+
+Between friends the questions use *du* or *ihr*, or simply name the place. *Offen* and *zu* are more common in speech than *geöffnet* and *geschlossen*.
+
+:::{ol-examples}
+:presenters: lukas
+Hat der Supermarkt am Sonntag {adj}`offen`?
+: Is the supermarket open on Sunday?
+:::
+
+:::{audio-examples}
+:track: a1/how-to/ask-about-opening-times-informally
+:mode: examples
+:presenters: lukas
+:title: Öffnungszeiten unter Freunden
+:title-en: Ask a friend about opening times
+:tags: time and dates, shopping, informal
+
+Wann macht euer Café auf?
+: When does your café open?
+
+Wann macht ihr morgens auf?
+: When do you open in the morning?
+
+Wann macht ihr zu?
+: When do you close?
+
+Habt ihr am Sonntag offen?
+: Are you open on Sunday?
+
+Wie lange habt ihr heute offen?
+: How long are you open today?
+
+Hat der Supermarkt am Sonntag offen?
+: Is the supermarket open on Sunday?
+
+Hat der Bäcker heute offen?
+: Is the bakery open today?
+
+Ist die Post noch offen?
+: Is the post office still open?
+
+Ist der Supermarkt schon zu?
+: Is the supermarket already closed?
+
+Wann macht der Supermarkt zu?
+: When does the supermarket close?
+
+Wie lange hat der Späti offen?
+: How long is the late-night shop open?
+
+Hat der Späti auch am Sonntag offen?
+: Is the late-night shop open on Sunday too?
+
+Macht die Apotheke mittags zu?
+: Does the pharmacy close at lunchtime?
+
+Ist das Schwimmbad heute offen?
+: Is the swimming pool open today?
+
+Hat das Museum am Montag offen?
+: Is the museum open on Monday?
+
+Ist die Bibliothek am Samstag offen?
+: Is the library open on Saturday?
+:::
+
+## Understanding the answer
+
+| Phrase | Notes |
+|---|---|
+| {stack}`von … bis … \| from … to …` | the hours: *von neun bis achtzehn Uhr* |
+| {stack}`um … \| at …` | a moment: *um acht* |
+| {stack}`halb … \| half past …` | *halb neun* is 8.30: *halb* counts towards the next hour |
+| {stack}`mittags \| at lunchtime` | some small shops close for lunch |
+| {stack}`durchgehend \| all day` | open with no lunch break |
+| {stack}`Am … ist geschlossen. \| It's closed on …` | a closed day: *Am Sonntag ist geschlossen* |
+
+Official times use the 24-hour clock, *bis achtzehn Uhr*. In speech the 12-hour clock is just as common. [Tell the time and day](#a1-how-to-tell-the-time-and-day) has the clock times.
 
 :::{culture-note}
 Shops in Germany are generally not allowed to open on Sundays and public holidays, though the exceptions differ from state to state. Shops in large stations, petrol stations and many bakeries often open for some hours anyway. In Berlin the *Späti*, a small late-night shop, sells drinks and basics in the evening, and many are open on Sunday too.
 :::
 
-Here Lukas Berger asks his friend Deniz Kaya, who works in a café.
-
 :::{audio-examples}
-:track: a1/how-to/ask-about-opening-times-informally
-:mode: pairs
-:presenters: lukas, deniz
-:title: Öffnungszeiten unter Freunden
-:title-en: Ask a friend about opening times
-:tags: time and dates, shopping, informal
+:track: a1/how-to/ask-about-opening-times-answers
+:mode: examples
+:presenters: deniz
+:title: Wir haben geöffnet
+:title-en: We're open
+:tags: time and dates, shopping
 
-Wann macht euer Café morgens auf?
-: When does your café open in the morning?
-Um acht. Am Wochenende um neun.
-: At eight. At nine at the weekend.
+Wir machen um acht auf.
+: We open at eight.
 
-Und wann macht ihr zu?
-: And when do you close?
-Um sieben am Abend.
-: At seven in the evening.
+Am Wochenende machen wir um neun auf.
+: At the weekend we open at nine.
 
-Hat der Supermarkt am Sonntag offen?
-: Is the supermarket open on Sunday?
-Nein, am Sonntag ist fast alles zu.
-: No, almost everything is closed on Sunday.
+Wir haben bis sieben offen.
+: We're open until seven.
 
-Echt? Was mache ich jetzt?
-: Really? What do I do now?
-Der Späti hat offen.
-: The late-night shop is open.
+Um sieben machen wir zu.
+: We close at seven.
 
-Wo ist der nächste Späti?
-: Where is the nearest late-night shop?
-Gleich hier um die Ecke.
-: Just round the corner.
+Wir haben durchgehend geöffnet.
+: We're open all day.
 
-Wie lange hat der Späti offen?
-: How long is the late-night shop open?
-Bis spät in die Nacht.
-: Until late at night.
+Heute haben wir schon zu.
+: We're already closed today.
 
-Super. Ich brauche nur Nudeln.
-: Great. I only need pasta.
-Nudeln, wie immer!
-: Pasta, as always!
+Morgen haben wir wieder offen.
+: We're open again tomorrow.
+
+Die Apotheke hat bis achtzehn Uhr geöffnet.
+: The pharmacy is open until six.
+
+Am Samstag von neun bis dreizehn Uhr.
+: On Saturday from nine to one.
+
+Die Bank macht um halb neun auf.
+: The bank opens at half past eight.
+
+Mittags ist von eins bis halb drei geschlossen.
+: At lunchtime it's closed from one to half past two.
+
+Am Sonntag ist geschlossen.
+: It's closed on Sunday.
+
+An Feiertagen ist geschlossen.
+: It's closed on public holidays.
+
+Der Supermarkt hat bis zweiundzwanzig Uhr offen.
+: The supermarket is open until ten at night.
+
+Der Späti hat auch am Sonntag offen.
+: The late-night shop is open on Sunday too.
+
+Der Späti hat bis spät in die Nacht offen.
+: The late-night shop is open until late at night.
 :::
 
 ## Summary
@@ -185,9 +264,9 @@ Nudeln, wie immer!
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Wann aufmacht der Laden?* → Wann **macht** der Laden **auf**? (the *auf* goes to the end; learn more in [Separable verbs](#a1-grammar-verbs-trennbare-verben))
-- *\*von neun zu achtzehn Uhr* → von neun **bis** achtzehn Uhr (opening times run *von … bis …*; learn more in [Temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen))
-- Hearing *um halb neun* as 9.30. → *halb neun* is **8.30**. (learn more in [Tell the time and day](#a1-how-to-tell-the-time-and-day))
+- Keeping *auf* next to *macht*: *aufmachen* is a [separable verb](#a1-grammar-verbs-trennbare-verben), so the *auf* goes to the end. It is Wann **macht** der Supermarkt **auf**?
+- Using *zu* for "to" in a span of time: opening times run *von … bis …*, as in [temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen). It is von neun **bis** achtzehn Uhr.
+- Hearing *halb neun* as 9.30, as British "half nine" would suggest: *halb* counts towards the next hour, so *halb neun* is **8.30**.
 :::
 
 ## Related articles
