@@ -102,6 +102,8 @@ Wann macht der Supermarkt auf?
 
 ## Asking a friend
 
+<!-- DE-W1 bent: the du questions are a different situation (a friend's café, or other places named by name), each section has its own track and presenter, and a tab set would show the same questions a second time -->
+
 | Phrase | Notes |
 |---|---|
 | {stack}`Wann macht ihr auf? \| When do you open?` | *ihr* for a friend's café or shop |
