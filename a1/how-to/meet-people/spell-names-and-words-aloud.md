@@ -18,38 +18,23 @@ Names get spelled aloud at reception desks and on the phone, often twice. The Ge
 
 To spell a name in German, the letters are said one by one. The speaker also names what one letter cannot show: a double letter or an {term}`umlaut` (the two dots on *ä*, *ö* and *ü*). The question that starts it all is *Wie schreibt man das?* (how is that written?).
 
-## When to use it
+:::{admonition} When to use it
+:class: note
+- [Registering at the doctor's](#a1-topics-registering-at-the-doctors)
+- [Booking a table by phone](#a1-topics-booking-a-table-by-phone)
+- [Meeting a new colleague](#a1-topics-meeting-a-new-colleague)
+- [Booking a hotel room](#a1-topics-booking-a-hotel-room)
+:::
 
-- Spelling a surname for a doctor's receptionist on the phone
-- Booking a table and giving a name for the reservation
-- Checking how a new colleague writes her name
-- Spelling an email address for a hotel booking
+## Saying the letters
 
-## Key phrases
-
-### Asking for the spelling
-
-| Phrase | Notes |
-|---|---|
-| {stack}`Wie schreibt man das? \| How do you spell that?` | the everyday question; *man* means "one" or "people", as [Personal pronouns](#a1-grammar-pronouns-personalpronomen) explains |
-| {stack}`Können Sie das bitte buchstabieren? \| Can you spell that, please?` | {bdg-light}`formal`; with *du*: *Kannst du das buchstabieren?* |
-| {stack}`Mit D oder mit T? \| With D or with T?` | checks one letter |
-
-### Spelling it out
-
-| Phrase | Notes |
-|---|---|
-| {stack}`Ich buchstabiere: … \| I'll spell it: …` | then the letters, one by one |
-| {stack}`mit Doppel-T \| with double T` | for two of the same letter: *Doppel-S*, *Doppel-N* |
-| {stack}`mit Ü \| with Ü` | an umlaut changes the name: *Müller* is not *Muller* |
-| {stack}`T wie Theodor \| T as in Theodor` | a word for a letter that is easy to mishear |
-
-## The German alphabet
-
-Most consonants sound close to English. The vowels do not: German *E* sounds like English *A*, and German *I* like English *E*. A few more catch English speakers out.
+Most consonants sound close to English. The vowels do not, and a few consonants catch English speakers out.
 
 | Letter | Notes |
 |---|---|
+| A | "ah", as in *father* |
+| E | "ay", close to the English name of *A* |
+| I | "ee", close to the English name of *E* |
 | J | "yot", never "jay" |
 | V | "fow", the same sound as *F* |
 | W | "vay", never "double-u" |
@@ -64,6 +49,7 @@ On the phone, Germans tie letters to first names: *A wie Anton*, *B wie Berta*, 
 
 :::{audio-examples}
 :track: a1/how-to/spell-names-and-words-aloud-alphabet
+:mode: examples
 :presenters: roman
 :title: Das Alphabet
 :title-en: Say the alphabet
@@ -118,71 +104,156 @@ Z wie Zacharias
 : Z as in Zacharias
 :::
 
-## Spelling a name
+## Asking for a spelling
 
-A double letter is *Doppel-* and the letter, so *Schmitt* ends in *Doppel-T*. When the line is bad, a word for each letter makes the spelling clear. If it comes too fast, *Noch einmal, bitte* asks for it again, as [Ask for help and clarification](#a1-how-to-ask-for-help-and-clarification) shows. Here Julia, a journalist, takes down Tobias's details for an article.
+| Phrase | Notes |
+|---|---|
+| {stack}`Wie schreibt man das? \| How do you spell that?` | the everyday question; *man* means "one", so it asks "how does one write that?" |
+| {stack}`Wie schreibt man …? \| How do you spell …?` | with the word itself: *Wie schreibt man Schmitt?* |
+| {stack}`Können Sie das bitte buchstabieren? \| Can you spell that, please?` | {bdg-light}`formal`; with *du*: *Kannst du das buchstabieren?* |
+| {stack}`Mit … oder mit …? \| With … or with …?` | checks one letter: *Mit D oder mit T?* |
+| {stack}`Ist das richtig: …? \| Is that right: …?` | reads the spelling back |
 
-:::{ol-examples}
-:presenters: tobias
-S, C, H, M, I, Doppel-T.
-: S, C, H, M, I, double T.
-
-Mit Doppel-T, ohne D.
-: With double T, no D.
-:::
+When the letters come too fast, *Noch einmal, bitte* and *Etwas langsamer, bitte* ask the speaker to [repeat or slow down](#a1-how-to-ask-for-help-and-clarification).
 
 :::{audio-examples}
-:track: a1/how-to/spell-names-and-words-aloud
-:mode: pairs
-:presenters: emilia, tobias
-:title: Buchstabieren
-:title-en: Spell names and words aloud
+:track: a1/how-to/spell-names-and-words-aloud-questions
+:mode: examples
+:presenters: emilia
+:title: Wie schreibt man das?
+:title-en: How do you spell that?
 :tags: personal details, phone calls, formal
 
-Wie ist Ihr Name, bitte?
-: What's your name, please?
-Tobias Schmitt.
-: Tobias Schmitt.
+Wie schreibt man das?
+: How do you spell that?
 
 Wie schreibt man Schmitt?
 : How do you spell Schmitt?
-S, C, H, M, I, Doppel-T.
-: S, C, H, M, I, double T.
 
-Mit D oder mit T?
-: With D or with T?
-Mit Doppel-T, ohne D.
-: With double T, no D.
+Wie schreibt man Adlershof?
+: How do you spell Adlershof?
 
-Und Tobias?
-: And Tobias?
-T, O, B, I, A, S.
-: T, O, B, I, A, S.
-
-Wo arbeiten Sie?
-: Where do you work?
-In Adlershof.
-: In Adlershof.
+Wie schreibt man Ihren Vornamen?
+: How do you spell your first name?
 
 Können Sie das bitte buchstabieren?
 : Can you spell that, please?
-A, D, L, E, R, S, H, O, F.
-: A, D, L, E, R, S, H, O, F.
 
-Sie kommen aus Leipzig, oder?
-: You're from Leipzig, aren't you?
-Ja. L, E, I, P, Z, I, G.
-: Yes. L, E, I, P, Z, I, G.
+Können Sie Ihren Namen bitte buchstabieren?
+: Can you spell your name, please?
+
+Können Sie die Straße bitte buchstabieren?
+: Can you spell the street, please?
+
+Mit D oder mit T?
+: With D or with T?
+
+Mit F oder mit V?
+: With F or with V?
+
+Mit U oder mit Ü?
+: With U or with Ü?
+
+Mit einem L oder mit Doppel-L?
+: With one L or with double L?
+
+Mit Eszett oder mit Doppel-S?
+: With ß or with double S?
 
 Noch einmal, bitte.
 : Once more, please.
-L wie Ludwig, E wie Emil, I wie Ida, P wie Paula, Z wie Zacharias, I wie Ida, G wie Gustav.
-: L as in Ludwig, E as in Emil, I as in Ida, P as in Paula, Z as in Zacharias, I as in Ida, G as in Gustav.
+
+Etwas langsamer, bitte.
+: A little slower, please.
 
 Ist das richtig: S, C, H, M, I, Doppel-T?
 : Is that right: S, C, H, M, I, double T?
-Ja, genau.
-: Yes, exactly.
+
+Ich wiederhole: L, E, H, M, A, Doppel-N.
+: I'll repeat it: L, E, H, M, A, double N.
+:::
+
+## Spelling a name
+
+| Phrase | Notes |
+|---|---|
+| {stack}`Ich buchstabiere: … \| I'll spell it: …` | then the letters, one by one |
+| {stack}`Doppel-… \| double …` | two of the same letter: *Doppel-T*, *Doppel-S*, *Doppel-N* |
+| {stack}`mit Ü \| with Ü` | an umlaut changes the name: *Müller* is not *Muller* |
+| {stack}`… wie … \| … as in …` | a word for a letter that is easy to mishear: *T wie Theodor* |
+| {stack}`ohne … \| without …` | a letter that is not there: *ohne D* |
+
+A double letter is *Doppel-* and the letter, said as one item,
+
+:::{ol-examples}
+:presenters: tobias
+Meine Frau heißt Haddad: H, A, {noun}`Doppel-D`, A, D.
+: My wife's name is Haddad: H, A, double D, A, D.
+:::
+
+The same goes for the *Doppel-T* at the end of *Schmitt*. When the line is bad, a word for each letter makes the spelling clear.
+
+:::{audio-examples}
+:track: a1/how-to/spell-names-and-words-aloud
+:mode: examples
+:presenters: tobias
+:title: Buchstabieren
+:title-en: Spell names and words aloud
+:tags: personal details, phone calls
+
+Ich buchstabiere: S, C, H, M, I, Doppel-T.
+: I'll spell it: S, C, H, M, I, double T.
+
+Schmitt, mit Doppel-T, ohne D.
+: Schmitt, with double T, no D.
+
+Schmitt mit T wie Theodor.
+: Schmitt with T as in Theodor.
+
+Tobias: T, O, B, I, A, S.
+: Tobias: T, O, B, I, A, S.
+
+Ich komme aus Leipzig: L, E, I, P, Z, I, G.
+: I'm from Leipzig: L, E, I, P, Z, I, G.
+
+L wie Ludwig, E wie Emil, I wie Ida, P wie Paula.
+: L as in Ludwig, E as in Emil, I as in Ida, P as in Paula.
+
+Z wie Zacharias, I wie Ida, G wie Gustav.
+: Z as in Zacharias, I as in Ida, G as in Gustav.
+
+Ich arbeite in Adlershof: A, D, L, E, R, S, H, O, F.
+: I work in Adlershof: A, D, L, E, R, S, H, O, F.
+
+Meine Frau heißt Haddad: H, A, Doppel-D, A, D.
+: My wife's name is Haddad: H, A, double D, A, D.
+
+Meine Tochter heißt Lana: L, A, N, A.
+: My daughter's name is Lana: L, A, N, A.
+
+Wir wohnen in Neukölln: N, E, U, K, Ö, Doppel-L, N.
+: We live in Neukölln: N, E, U, K, Ö, double L, N.
+
+Mit Ö, nicht mit O.
+: With Ö, not with O.
+
+Mein Chef heißt Mehta: M, E, H, T, A.
+: My boss's name is Mehta: M, E, H, T, A.
+
+Straße: S, T, R, A, Eszett, E.
+: Straße: S, T, R, A, ß, E.
+
+Mit Eszett, nicht mit Doppel-S.
+: With ß, not with double S.
+
+Müggelsee: M, Ü, Doppel-G, E, L, S, Doppel-E.
+: Müggelsee: M, Ü, double G, E, L, S, double E.
+
+Noch einmal: S, C, H, M, I, Doppel-T.
+: Once more: S, C, H, M, I, double T.
+
+Ja, genau. Doppel-T am Ende.
+: Yes, exactly. Double T at the end.
 :::
 
 ## Summary
@@ -199,14 +270,14 @@ Ja, genau.
 :::{admonition} Common mistakes
 :class: caution
 
-- English names for *E* and *I*: *E* said "ee" is heard as **I** → say "ay" for *E* and "ee" for *I*.
-- *W* said "double-u" → **"vay"**. A German listener may not recognise "double-u" at all.
-- *Müller* spelled without its umlaut → **M, Ü, Doppel-L, E, R**. Without *Ü* it becomes a different name.
+- Saying *E* and *I* with their English names: German *E* is "ay" and *I* is "ee". An English "ee" for *E* is heard as **I**.
+- Saying "double-u" for *W*: the German name is **"vay"**, and a German listener may not recognise "double-u" at all.
+- Leaving out the umlaut: *ü* is a letter of its own, so *Müller* is **M, Ü, Doppel-L, E, R**. Without *Ü* it becomes a different name.
 :::
 
 ## Related articles
 
 :::{related-articles}
 a1-how-to-ask-for-help-and-clarification
-a1-grammar-pronouns-personalpronomen
+a1-topics-personal-details-1
 :::
