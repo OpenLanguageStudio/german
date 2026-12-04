@@ -10,10 +10,10 @@ Requests, permission, offers of help, checking what someone means, phone calls a
 ```{toctree}
 :maxdepth: 1
 
-make-and-answer-requests
-ask-for-permission
-offer-help
 ask-for-help-and-clarification
-make-a-phone-call
+ask-for-permission
 get-help-in-an-emergency
+make-a-phone-call
+make-and-answer-requests
+offer-help
 ```

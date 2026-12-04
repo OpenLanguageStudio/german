@@ -10,9 +10,9 @@ Where things are, the way, buses and trains, tickets, signs and announcements.
 ```{toctree}
 :maxdepth: 1
 
-say-where-things-are
 ask-for-and-give-directions
-use-buses-and-trains
 buy-a-ticket
+say-where-things-are
 understand-signs-and-announcements
+use-buses-and-trains
 ```

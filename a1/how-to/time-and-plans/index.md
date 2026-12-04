@@ -10,10 +10,10 @@ The time and the date, appointments, plans, suggestions, invitations and the pas
 ```{toctree}
 :maxdepth: 1
 
-tell-the-time-and-day
-make-an-appointment
-talk-about-your-plans
-suggest-something-to-do
 invite-someone-and-reply
+make-an-appointment
+suggest-something-to-do
 talk-about-the-past
+talk-about-your-plans
+tell-the-time-and-day
 ```

@@ -11,12 +11,12 @@ Greetings, thanks, introductions, spelling, numbers and personal details.
 :maxdepth: 1
 
 choose-between-du-and-sie
-say-hello-and-goodbye
-say-thank-you-and-sorry
-introduce-yourself
-spell-names-and-words-aloud
 count-and-give-numbers
+give-good-wishes
 give-your-personal-details
 introduce-someone-else
-give-good-wishes
+introduce-yourself
+say-hello-and-goodbye
+say-thank-you-and-sorry
+spell-names-and-words-aloud
 ```

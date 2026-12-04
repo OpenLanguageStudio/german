@@ -10,11 +10,11 @@ Shopping, ordering in a café or restaurant, paying the bill, opening times, the
 ```{toctree}
 :maxdepth: 1
 
-shop-and-pay
-shop-for-clothes
+ask-about-opening-times
+book-a-room
 order-food-and-drink
 pay-the-bill
-ask-about-opening-times
 send-a-letter-or-parcel
-book-a-room
+shop-and-pay
+shop-for-clothes
 ```
