@@ -41,7 +41,7 @@ Skills and abilities take one verb, *können*, the word for *can* in German. A f
 | {stack}`… kann schon … \| … can already …` | *schon*: already |
 | {stack}`Ich kann ein bisschen Arabisch. \| I speak a little Arabic.` | a language needs no *sprechen* |
 
-*Können* is the second idea in the sentence, and the skill closes it. The forms are *ich kann*, *du kannst*, *er* or *sie kann*, *wir können* and *Sie können*. *Kann* has no ending after *er* and *sie*. [Modal verbs](#a1-grammar-verbs-modalverben) shows the pattern in full,
+*Können* stands in second place, and the skill closes the sentence. The forms are *ich kann*, *du kannst*, *er* or *sie kann*, *wir können* and *Sie können*. *Kann* has no ending after *er* and *sie*. [Modal verbs](#a1-grammar-verbs-modalverben) shows the pattern in full,
 
 :::{ol-examples}
 :presenters: tobias
@@ -146,7 +146,7 @@ Können Sie Deutsch?
 : Do you speak German?
 
 Können Sie gut Englisch?
-: Do you speak good English?
+: Do you speak English well?
 
 Können Sie Auto fahren?
 : Can you drive?
