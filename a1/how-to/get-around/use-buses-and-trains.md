@@ -16,7 +16,7 @@ myst:
 
 Taking the train in German, or the bus or the U-Bahn (underground), needs only a few short questions. *Wann fährt der nächste Zug?* asks for the time, and *Muss ich umsteigen?* asks about a change.
 
-Every vehicle takes *fahren* (to go, to travel), never *gehen*, which is for going on foot. Buses stop at a *Haltestelle* (stop), and trains leave from a *Gleis* (platform). With those three words, most questions at a stop or a station can be asked and the answers understood.
+A person who goes by bus, train or U-Bahn uses *fahren* (to go, to travel), not *gehen*, which is for going on foot. Buses stop at a *Haltestelle* (stop), and trains leave from a *Gleis* (platform). With those three words, most questions at a stop or a station can be asked and the answers understood.
 
 :::{admonition} When to use it
 :class: note
@@ -38,15 +38,13 @@ Every vehicle takes *fahren* (to go, to travel), never *gehen*, which is for goi
 | {stack}`Wie lange dauert die Fahrt? \| How long does the journey take?` | the answer comes in minutes or hours |
 | {stack}`Hat der Zug Verspätung? \| Is the train late?` | *Verspätung* is a delay |
 
-*Umsteigen* and *aussteigen* are [separable verbs](#a1-grammar-verbs-trennbare-verben). After *muss*, they stay whole at the end. Alone, they split, and the first part goes to the end of the sentence:
+*Umsteigen* and *aussteigen* are [separable verbs](#a1-grammar-verbs-trennbare-verben). After *muss*, they stay whole at the end. In a statement, they split, and the first part (*um*, *aus*) goes to the end of the sentence:
 
 :::{ol-examples}
 :presenters: max
 Ich {verb}`steige` in Frankfurt {verb}`um`.
 : I change in Frankfurt.
 :::
-
-Times come as numbers, as in [Tell the time and day](#a1-how-to-tell-the-time-and-day).
 
 :::{culture-note}
 Long-distance trains in Germany are often a few minutes late, so *Verspätung* is a word often heard on platforms. Station announcements give the new time and sometimes a new platform. [Understand signs and announcements](#a1-how-to-understand-signs-and-announcements) has the typical wording.
@@ -184,7 +182,7 @@ Manchmal muss ich zweimal umsteigen.
 
 - *Wann fährt der nächste Zug nach …?* and *Von welchem Gleis?* cover most questions at a station.
 - *Welcher Bus fährt zum …?* and *Wo muss ich aussteigen?* cover the bus.
-- *Fahren* goes with every vehicle: *mit dem Bus*, *mit der U-Bahn*, *mit dem Zug*. *Gehen* is on foot.
+- *Fahren* goes with a bus, a train or an underground: *mit dem Bus*, *mit der U-Bahn*, *mit dem Zug*. *Gehen* is on foot.
 - *Umsteigen* (to change) splits: *Ich steige in Frankfurt um.*
 :::
 
@@ -201,5 +199,6 @@ Manchmal muss ich zweimal umsteigen.
 :::{related-articles}
 a1-grammar-prepositions-dativ-praepositionen
 a1-grammar-verbs-trennbare-verben
+a1-how-to-tell-the-time-and-day
 a1-topics-travel-and-transport-1
 :::
