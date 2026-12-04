@@ -15,4 +15,6 @@ shop-for-clothes
 order-food-and-drink
 ask-about-opening-times
 book-a-room
+pay-the-bill
+send-a-letter-or-parcel
 ```
