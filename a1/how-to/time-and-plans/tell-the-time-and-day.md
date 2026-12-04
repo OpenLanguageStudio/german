@@ -191,7 +191,7 @@ Dates in German use an ordinal number, a number that puts things in order, such 
 | {stack}`Heute ist der … \| Today is the …` | the ordinal ends in *-e*: *der dritte Mai* |
 | {stack}`am … \| on the …` | after *am* the ordinal ends in *-en*: *am dritten Mai* |
 
-The same pattern gives a date of birth when you [give your personal details](#a1-how-to-give-your-personal-details). For example,
+The same pattern gives a date of birth, as [Give your personal details](#a1-how-to-give-your-personal-details) shows. For example,
 
 :::{ol-examples}
 :presenters: maria
