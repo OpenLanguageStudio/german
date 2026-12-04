@@ -16,7 +16,7 @@ myst:
 
 Two words introduce someone in German: *Das ist …*, followed by a name. A sentence or two with *er* (he) or *sie* (she) then says where the person comes from and what they do.
 
-The sentences of a self-introduction carry over with one change. After *er* and *sie*, the verb ends in *-t*: *ich heiße* becomes *er heißt*, *ich komme* becomes *sie kommt*, and *ich wohne* becomes *er wohnt*. *Das ist* stays the same for a man, a woman or a child. For two or more people it becomes *Das sind*.
+The sentences of a self-introduction carry over with one change. After *er* and *sie*, [the verb ends in *-t*](#a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben). For example, *ich heiße* becomes *er heißt*, *ich komme aus* becomes *sie kommt aus*, and *ich wohne in* becomes *er wohnt in*. *Das ist* stays the same for a man, a woman or a child. For two or more people it becomes *Das sind*.
 
 :::{admonition} When to use it
 :class: note
@@ -34,7 +34,7 @@ The sentences of a self-introduction carry over with one change. After *er* and 
 | {stack}`Das sind … \| These are …` | two or more people |
 | {stack}`Wer ist das? \| Who is that?` | the question an introduction answers |
 
-At work, an introduction names the person with *Herr* or *Frau* and often gives their role. *Mein* becomes *meine* before a woman, as [Possessive articles](#a1-grammar-articles-possessivartikel) explains,
+At work, an introduction names the person with *Herr* or *Frau* and often gives their role. *Mein* becomes *meine* before a woman and before two or more people, as [Possessive articles](#a1-grammar-articles-possessivartikel) explains,
 
 :::{ol-examples}
 :presenters: tobias
@@ -45,7 +45,7 @@ Das ist {article}`meine` Frau, Lina.
 : This is my wife, Lina.
 :::
 
-and *unser* (our) changes the same way: *unsere Tochter*.
+and *unser* (our) becomes *unsere* in the same way.
 
 :::{note}
 *Mein Freund* on its own often means "my boyfriend", and *meine Freundin* "my girlfriend". *Ein Freund* or *eine Freundin* means just "a friend".
