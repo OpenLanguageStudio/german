@@ -41,8 +41,8 @@ A no is polite with *leider* and another day or time. Repeating the slot at the 
 
 :::{ol-examples}
 :presenters: max
-Um zehn kann ich {adv}`leider` nicht.
-: I can't do ten, unfortunately.
+Am Montag kann ich {adv}`leider` nicht.
+: I can't do Monday, unfortunately.
 :::
 
 :::{audio-examples}
