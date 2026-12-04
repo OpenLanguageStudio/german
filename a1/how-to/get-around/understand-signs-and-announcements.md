@@ -16,7 +16,7 @@ myst:
 
 German signs and announcements say very little: a word or two on a door, one fixed sentence on a station platform. Understanding them means catching a few key words.
 
-These phrases are for reading and listening, not for saying. Nobody expects a learner to produce *Zurückbleiben, bitte!*, only to step back when they hear it. The useful skill is spotting the one word that matters, such as the platform number or *verboten* (not allowed). The rest can go by.
+These phrases are for reading and listening, not for saying. Nobody expects a learner to produce *Zurückbleiben, bitte!* (stand back, please), only to step back when they hear it. The useful skill is spotting the one word that matters, such as the platform number or *verboten* (not allowed). The rest can go by.
 
 :::{admonition} When to use it
 :class: note
@@ -105,8 +105,8 @@ Vorsicht, frisch gestrichen!
 Nur für Personal.
 : Staff only.
 
-Toiletten im ersten Stock.
-: Toilets on the first floor.
+Toiletten unten.
+: Toilets downstairs.
 
 Heute im Angebot: Äpfel, ein Kilo für zwei Euro.
 : On offer today: apples, two euros a kilo.
