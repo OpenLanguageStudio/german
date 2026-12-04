@@ -16,7 +16,7 @@ myst:
 
 Paying the bill in German, in a café or a restaurant, takes one polite request and a few short answers.
 
-Guests ask for the bill, and the staff usually take the money at the table. Two questions follow in most places: whether the table pays together or separately, and whether by cash or card. The tip is not left on the table. It goes into the amount the guest names while paying.
+Guests ask for the bill, and the staff usually take the money at the table. Two questions follow in most places: whether the table pays together or separately, and whether by cash or card. The tip is usually not left on the table. It goes into the amount the guest names while paying.
 
 :::{admonition} When to use it
 :class: note
