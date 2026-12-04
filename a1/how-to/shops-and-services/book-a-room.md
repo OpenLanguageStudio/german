@@ -18,46 +18,28 @@ Booking a hotel room in German starts with one question: *Haben Sie noch ein Zim
 
 The hotel needs a few facts before anything else: the nights, the number of people and the kind of room. Most of the questions on the phone ask for one of them. The two kinds of room are the *Einzelzimmer* (single room) and the *Doppelzimmer* (double room), and the price is usually given per night.
 
-## When to use it
-
-- Phoning a small hotel for a room at the weekend
-- Asking whether breakfast is included
-- Checking in at the reception desk
-- Asking when to leave the room on the last day
-
-## Key phrases
-
-### On the phone
-
-| Phrase | Notes |
-|---|---|
-| {stack}`Haben Sie noch ein Zimmer frei? \| Do you have a room available?` | *noch* means still |
-| {stack}`ein Einzelzimmer / ein Doppelzimmer \| a single room / a double room` | |
-| {stack}`für zwei Nächte \| for two nights` | *die Nacht*, plural *die Nächte* |
-| {stack}`mit Frühstück \| with breakfast` | not always included in the price |
-
-### At the reception desk
-
-| Phrase | Notes |
-|---|---|
-| {stack}`Ich habe ein Zimmer reserviert. \| I've booked a room.` | the first sentence at the desk |
-| {stack}`Auf welchen Namen? \| Under what name?` | answered with *Auf den Namen …* |
-| {stack}`Wann gibt es Frühstück? \| When is breakfast?` | *es gibt* means there is |
-| {stack}`Bis wann …? \| Until when …?` | for the time to leave the room |
+:::{admonition} When to use it
+:class: note
+- [Booking a hotel by phone](#a1-topics-booking-a-hotel-room)
+- [Hotel reception](#a1-topics-at-the-hotel-reception)
+:::
 
 ## Booking on the phone
 
-Questions about what a hotel has often start with [*Gibt es …?*](#a1-grammar-other-es-gibt), as in *Gibt es WLAN?* (Is there Wi-Fi?). The dates come as days of the week or as a number of nights.
+| Phrase | Notes |
+|---|---|
+| {stack}`Haben Sie noch ein Zimmer frei? \| Do you have a room available?` | *noch* means "still" |
+| {stack}`Ich hätte gern ein Einzelzimmer. \| I'd like a single room.` | or *ein Doppelzimmer*, a double room |
+| {stack}`für … Nächte \| for … nights` | *die Nacht*, plural *die Nächte* |
+| {stack}`Was kostet … pro Nacht? \| How much is … per night?` | the usual way to give a hotel price |
+| {stack}`Ist das mit Frühstück? \| Does that include breakfast?` | breakfast is not always in the price |
+| {stack}`Gibt es …? \| Is there …?` | what the hotel has: *WLAN*, *einen Parkplatz* |
+
+Questions about what a hotel has often start with [*Gibt es …?*](#a1-grammar-other-es-gibt). The dates come as days of the week or as a number of nights.
 
 :::{ol-examples}
 :presenters: roman
-Haben Sie noch ein Zimmer frei?
-: Do you have a room available?
-
-Für Freitag und Samstag, zwei Nächte.
-: For Friday and Saturday, two nights.
-
-Gibt es WLAN?
+{verb}`Gibt` es WLAN?
 : Is there Wi-Fi?
 :::
 
@@ -65,123 +47,204 @@ Gibt es WLAN?
 Many travellers book online, but small hotels and guesthouses, a *Pension*, are still often booked by phone. Breakfast is not always in the price, so people ask *mit Frühstück?* before they book.
 :::
 
-Here Roman Petrenko books two rooms for a work trip with Julia Berger, and Tobias Schmitt answers at the hotel.
-
 :::{audio-examples}
 :track: a1/how-to/book-a-room
-:mode: pairs
-:presenters: roman, tobias
+:mode: examples
+:presenters: roman
 :title: Ein Zimmer buchen
 :title-en: Book a room
 :tags: travel, numbers, formal
 
-Guten Tag, hier ist Roman Petrenko.
-: Hello, this is Roman Petrenko.
-Guten Tag, Herr Petrenko!
-: Hello, Mr Petrenko!
+Mein Name ist Roman Petrenko.
+: My name is Roman Petrenko.
 
 Haben Sie noch ein Zimmer frei?
 : Do you have a room available?
-Für wann?
-: For when?
 
-Für Freitag und Samstag, zwei Nächte.
-: For Friday and Saturday, two nights.
-Ein Einzelzimmer oder ein Doppelzimmer?
-: A single room or a double room?
+Haben Sie am Wochenende noch ein Zimmer frei?
+: Do you have a room available at the weekend?
 
-Zwei Einzelzimmer, bitte.
-: Two single rooms, please.
-Ja, das geht.
-: Yes, that's possible.
+Ich hätte gern ein Einzelzimmer.
+: I'd like a single room.
+
+Ich hätte gern zwei Einzelzimmer.
+: I'd like two single rooms.
+
+Für Freitag und Samstag.
+: For Friday and Saturday.
+
+Für zwei Nächte.
+: For two nights.
+
+Von Freitag bis Sonntag.
+: From Friday to Sunday.
+
+Für zwei Personen.
+: For two people.
 
 Was kostet ein Zimmer pro Nacht?
 : How much is a room per night?
-Achtzig Euro, mit Frühstück.
-: Eighty euros, with breakfast.
+
+Was kostet das Einzelzimmer?
+: How much is the single room?
+
+Ist das mit Frühstück?
+: Does that include breakfast?
+
+Ist das Frühstück inklusive?
+: Is breakfast included?
 
 Gibt es WLAN?
 : Is there Wi-Fi?
-Ja, natürlich.
-: Yes, of course.
 
-Wir kommen mit dem Zug. Ist das Hotel weit vom Bahnhof?
-: We're coming by train. Is the hotel far from the station?
-Nein, nur fünf Minuten zu Fuß.
-: No, only five minutes on foot.
+Gibt es einen Parkplatz?
+: Is there a car park?
+
+Ist das Hotel weit vom Bahnhof?
+: Is the hotel far from the station?
 
 Ab wann können wir kommen?
 : From what time can we arrive?
-Ab fünfzehn Uhr.
-: From three in the afternoon.
 
 Gut, dann nehme ich die zwei Zimmer.
 : Good, then I'll take the two rooms.
-Gern. Bis Freitag, Herr Petrenko!
-: Of course. See you on Friday, Mr Petrenko!
-
-Vielen Dank. Auf Wiederhören!
-: Thank you very much. Goodbye!
-Auf Wiederhören!
-: Goodbye!
 :::
 
 ## At the reception desk
 
-At the desk the guest speaks first, with the booking and the name. Floors are counted up from the ground floor, *das Erdgeschoss*, so *im zweiten Stock* is two floors above it. Here Julia Berger checks in at the same hotel.
+| Phrase | Notes |
+|---|---|
+| {stack}`Ich habe ein Zimmer reserviert. \| I've booked a room.` | the first sentence at the desk |
+| {stack}`Auf den Namen … \| Under the name …` | the answer to *Auf welchen Namen?* |
+| {stack}`Wann gibt es Frühstück? \| When is breakfast?` | *es gibt* means "there is" |
+| {stack}`Bis wann …? \| Until when …?` | the last time for something, such as check-out |
+| {stack}`Kann ich … hier lassen? \| Can I leave … here?` | luggage before or after the stay |
+| {stack}`… geht nicht. \| … isn't working.` | a problem in the room: *Das WLAN geht nicht* |
+
+At the desk the guest speaks first, with the booking and the name. *Ich habe … reserviert* is in the [Perfekt](#a1-grammar-tenses-perfekt), so *reserviert* goes to the end.
+
+:::{ol-examples}
+:presenters: emilia
+Ich habe ein Zimmer {verb}`reserviert`.
+: I've booked a room.
+:::
 
 :::{audio-examples}
 :track: a1/how-to/book-a-room-check-in
-:mode: pairs
-:presenters: emilia, tobias
+:mode: examples
+:presenters: emilia
 :title: Im Hotel ankommen
 :title-en: Check in at the hotel
 :tags: travel, numbers, formal
 
-Guten Abend! Ich habe ein Zimmer reserviert.
-: Good evening! I've booked a room.
-Guten Abend! Auf welchen Namen?
-: Good evening! Under what name?
+Ich habe ein Zimmer reserviert.
+: I've booked a room.
+
+Wir haben zwei Zimmer reserviert.
+: We've booked two rooms.
 
 Auf den Namen Petrenko.
 : Under the name Petrenko.
-Ja, Frau Berger. Ein Einzelzimmer für zwei Nächte.
-: Yes, Ms Berger. A single room for two nights.
 
-Genau.
-: That's right.
-Ihr Zimmer ist im zweiten Stock, Nummer zweihundertzwölf.
-: Your room is on the second floor, number two hundred and twelve.
-
-Gibt es einen Aufzug?
-: Is there a lift?
-Ja, dort links.
-: Yes, over there on the left.
+Mein Name ist Julia Berger.
+: My name is Julia Berger.
 
 Wann gibt es Frühstück?
 : When is breakfast?
-Von sieben bis zehn Uhr.
-: From seven to ten.
+
+Wo gibt es Frühstück?
+: Where is breakfast?
+
+Bis wann gibt es Frühstück?
+: Until when is breakfast?
+
+Bis wann ist der Check-out?
+: Until when is check-out?
+
+Gibt es einen Aufzug?
+: Is there a lift?
 
 Wie ist das WLAN-Passwort?
 : What's the Wi-Fi password?
-Das Passwort steht auf Ihrer Karte.
-: The password is on your card.
 
-Bis wann muss ich am Sonntag gehen?
-: Until when do I have to leave on Sunday?
-Bis elf Uhr.
-: Until eleven.
+Kann ich mein Gepäck hier lassen?
+: Can I leave my luggage here?
 
 Kann ich am Sonntag mein Gepäck hier lassen?
 : Can I leave my luggage here on Sunday?
-Ja, natürlich, kein Problem.
-: Yes, of course, no problem.
+
+Das WLAN geht nicht.
+: The Wi-Fi isn't working.
+
+Die Dusche geht nicht.
+: The shower isn't working.
+
+Kann ich noch ein Handtuch haben?
+: Can I have another towel?
 
 Vielen Dank!
 : Thank you very much!
-Gern. Schönen Abend noch!
-: You're welcome. Have a nice evening!
+:::
+
+## Understanding staff
+
+On the phone and at the desk, the staff ask for the dates, the people, the kind of room and the name. Floors are counted up from the ground floor, *das Erdgeschoss*, as in British English. *Im zweiten Stock* is two floors above it, which is the third floor in American English.
+
+:::{audio-examples}
+:track: a1/how-to/book-a-room-staff
+:mode: examples
+:presenters: tobias
+:title: An der Rezeption
+:title-en: At reception
+:tags: travel, numbers, formal
+
+Für wann?
+: For when?
+
+Für wie viele Nächte?
+: For how many nights?
+
+Für wie viele Personen?
+: For how many people?
+
+Einzelzimmer oder Doppelzimmer?
+: Single room or double room?
+
+Mit Frühstück?
+: With breakfast?
+
+Das Zimmer kostet achtzig Euro pro Nacht.
+: The room costs eighty euros per night.
+
+Das Frühstück ist inklusive.
+: Breakfast is included.
+
+Ab fünfzehn Uhr.
+: From three in the afternoon.
+
+Auf welchen Namen?
+: Under what name?
+
+Füllen Sie bitte das Formular aus.
+: Please fill in the form.
+
+Ihr Zimmer ist im zweiten Stock.
+: Your room is on the second floor.
+
+Hier ist Ihr Schlüssel.
+: Here is your key.
+
+Der Aufzug ist dort links.
+: The lift is over there on the left.
+
+Frühstück gibt es von sieben bis zehn Uhr.
+: Breakfast is from seven to ten.
+
+Der Check-out ist bis elf Uhr.
+: Check-out is until eleven.
+
+Einen schönen Aufenthalt!
+: Enjoy your stay!
 :::
 
 ## Summary
@@ -198,8 +261,8 @@ Gern. Schönen Abend noch!
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*für zwei Nachten* → für zwei **Nächte** (the plural of *Nacht* takes an umlaut; learn more in [Noun gender and plurals](#a1-grammar-other-nomen-genus-plural))
-- *\*Ich will ein Zimmer.* → **Haben Sie noch** ein Zimmer frei? (*will* sounds like a demand; learn more in [*möchten*](#a1-grammar-verbs-modalverben))
+- Forgetting the umlaut in the plural of *Nacht*: the plural is *Nächte*, as in [noun plurals](#a1-grammar-other-nomen-genus-plural). It is für zwei **Nächte**.
+- Booking with *Ich will …*: *will* sounds like a demand. It is **Haben Sie noch** ein Zimmer frei? or **Ich hätte gern** ein Einzelzimmer.
 :::
 
 ## Related articles
