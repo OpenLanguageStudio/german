@@ -35,7 +35,7 @@ Talking about the weather in German needs one question, a few describing words a
 | {stack}`Die Sonne scheint. \| The sun is shining.` | the sun does the shining, so no *es* |
 | {stack}`Es sind … Grad. \| It's … degrees.` | *sind*, not *ist* |
 
-Weather verbs such as *regnen* (to rain) and *schneien* (to snow) take *es*, just as English takes *it*. German has no *-ing* form, so *It's raining* is two words, *Es regnet*. Degrees take *sind*, because a number of degrees counts as more than one,
+Weather verbs such as *regnen* (to rain) and *schneien* (to snow) take *es*, just as English takes *it*. German has no *-ing* form, so English *It's raining* is *Es regnet*, with no *ist*. Degrees take *sind*, because a number of degrees counts as more than one,
 
 :::{ol-examples}
 :presenters: emilia
