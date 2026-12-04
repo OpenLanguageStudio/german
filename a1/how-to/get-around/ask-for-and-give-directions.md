@@ -36,7 +36,7 @@ Asking is the easy half. The answer arrives at full speed, often with a pointing
 | {stack}`Gibt es hier …? \| Is there … here?` | for any shop or stop nearby |
 | {stack}`Ist das weit von hier? \| Is that far from here?` | the answer usually comes in minutes on foot |
 | {stack}`Wie bitte? … oder …? \| Sorry? … or …?` | brings back the word that went past |
-| {stack}`Vielen Dank für Ihre Hilfe! \| Thank you very much for your help!` | closes the question |
+| {stack}`Vielen Dank für Ihre Hilfe! \| Thank you very much for your help!` | ends the conversation |
 
 *Wo ist …?* names the place. *Wie komme ich …?* asks for the route. With a place, *zu* (to) joins the article, so *zu dem* becomes *zum* and *zu der* becomes *zur*. [Dative prepositions](#a1-grammar-prepositions-dativ-praepositionen) has the full set.
 
