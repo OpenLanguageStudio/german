@@ -4,141 +4,135 @@ tags: [time and dates, numbers]
 skills: [a1-time-and-plans]
 myst:
   html_meta:
-    description: "How to tell the time and day in German: Wie spät ist es?, Es ist halb vier, um sieben, am Montag and im Juli, with the days and months."
-    keywords: "telling the time in german, wie spät ist es, halb vier, days of the week in german, months in german, am montag"
+    description: "How to tell the time and day in German: Wie spät ist es?, Es ist halb vier, um sieben, am Montag, im Juli and am dritten Mai."
+    keywords: "telling the time in german, wie spät ist es, halb vier, am montag, dates in german"
     "property=og:title": "Tell the time and day"
-    "property=og:description": "How to tell the time and day in German: Wie spät ist es?, Es ist halb vier, um sieben, am Montag and im Juli, with the days and months."
+    "property=og:description": "How to tell the time and day in German: Wie spät ist es?, Es ist halb vier, um sieben, am Montag, im Juli and am dritten Mai."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-how-to-tell-the-time-and-day)=
 # Tell the time and day
 
-Telling the time in German starts with one question, *Wie spät ist es?*, and an answer that begins with *Es ist*. The days and months then put a plan on the calendar.
+Telling the time in German starts with *Wie spät ist es?* The answer begins with *Es ist*.
 
-## When to use it
+Each kind of time takes its own small word in front. *Um* goes before a clock time, *am* before a day or a date, and *im* before a month or a season. These are the [temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen), and saying a time or a day is mostly a matter of choosing the right one.
 
-- Asking someone at a bus stop what time it is
-- Checking when a film or a train starts
-- Saying which days of the week someone works
-- Agreeing on the time of a family lunch
+:::{admonition} When to use it
+:class: note
+- [Asking the time in the street](#a1-topics-asking-the-time-in-the-street)
+- [At the station](#a1-topics-at-the-station)
+- [Planning a birthday party](#a1-topics-birthday-party)
+:::
 
-## Key phrases
-
-### Clock times
+## Asking and telling the time
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Wie spät ist es? \| What time is it?` | the usual question; *Wie viel Uhr ist es?* is just as common |
-| {stack}`Es ist drei Uhr. \| It's three o'clock.` | *Uhr* only on the full hour |
-| {stack}`Es ist Viertel nach acht. \| It's quarter past eight.` | *nach* means past |
-| {stack}`Es ist zehn vor sechs. \| It's ten to six.` | *vor* means to |
-| {stack}`Es ist halb vier. \| It's half past three.` | half an hour before four |
-| {stack}`um sieben \| at seven` | *um* comes before a clock time |
+| {stack}`Es ist … Uhr. \| It's … o'clock.` | *Uhr* only on the full hour |
+| {stack}`… nach … \| … past …` | *zehn nach sechs*, *Viertel nach acht* |
+| {stack}`… vor … \| … to …` | *zehn vor sechs*, *Viertel vor neun* |
+| {stack}`halb … \| half past …` | names the coming hour |
+| {stack}`Um wie viel Uhr …? \| At what time …?` | asks when something happens |
+| {stack}`um … \| at …` | before a clock time: *um sieben* |
 
-### On the calendar
-
-| Phrase | Notes |
-|---|---|
-| {stack}`am Montag \| on Monday` | *am* comes before a day, and in *am Wochenende* |
-| {stack}`im Juli \| in July` | *im* comes before a month or a season |
-| {stack}`am dritten Mai \| on the third of May` | a date takes *am* and an ordinal number |
-| {stack}`heute, morgen \| today, tomorrow` | they need no small word in front |
-
-## Asking and telling the time
-
-*Wie spät ist es?* asks the time, and the answer starts with *Es ist*. Minutes count with *nach* (past) and *vor* (to), as they do in English: *zehn nach sechs*, *Viertel vor neun*.
-
-*Halb* counts towards the coming hour. *Halb vier* is half an hour before four, so 3:30. English counts from the hour just gone: *half past four* is 4:30, and British speakers shorten it to *half four*. That makes *halb vier* easy to get wrong.
-
-Timetables, cinemas and shops use the 24-hour clock, so a film starts *um zwanzig Uhr*. In conversation most people say *um acht*.
+*Halb* names the hour that is coming, not the hour just gone. *Halb vier* is half an hour before four, so 3:30. For example,
 
 :::{ol-examples}
 :presenters: emilia
-Nein, es ist halb vier.
-: No, it's half past three.
-
-Nein, es ist zehn vor sechs.
-: No, it's ten to six.
-
-Um zwanzig Uhr.
-: At eight in the evening.
+Es ist {adv}`halb` vier.
+: It's half past three.
 :::
+
+:::{important}
+English counts the half hour from the hour just gone, and British speakers say "half three" for 3:30. German *halb drei* is 2:30. Check the hour twice before an appointment.
+:::
+
+Timetables, cinemas and shops use the 24-hour clock, so a film starts *um zwanzig Uhr*. In conversation most people say *um acht*.
 
 :::{audio-examples}
 :track: a1/how-to/tell-the-time-and-day
-:mode: pairs
-:presenters: lukas, emilia
+:mode: examples
+:presenters: emilia
 :title: Wie spät ist es?
 :title-en: What time is it?
-:tags: time and dates, numbers, informal
+:tags: time and dates, numbers
 
 Wie spät ist es?
 : What time is it?
+
+Wie viel Uhr ist es?
+: What time is it?
+
 Es ist drei Uhr.
 : It's three o'clock.
 
-Wie viel Uhr ist es jetzt?
-: What time is it now?
+Es ist zwölf Uhr.
+: It's twelve o'clock.
+
+Es ist zehn nach sechs.
+: It's ten past six.
+
 Es ist Viertel nach acht.
 : It's quarter past eight.
 
-Ist es schon vier?
-: Is it four already?
-Nein, es ist halb vier.
-: No, it's half past three.
+Es ist zehn vor sechs.
+: It's ten to six.
 
-Ist es schon sechs?
-: Is it six already?
-Nein, es ist zehn vor sechs.
-: No, it's ten to six.
+Es ist Viertel vor neun.
+: It's quarter to nine.
 
-Und jetzt?
-: And now?
-Jetzt ist es Viertel vor neun.
-: Now it's quarter to nine.
+Es ist halb vier.
+: It's half past three.
 
-Wann beginnt der Film?
-: When does the film start?
-Um zwanzig Uhr.
-: At eight in the evening.
+Es ist schon halb acht.
+: It's already half past seven.
 
-Wann fährt dein Zug?
-: When does your train leave?
-Um zweiundzwanzig Uhr zehn.
-: At ten past ten at night.
+Um wie viel Uhr beginnt der Film?
+: What time does the film start?
 
-Um wie viel Uhr kommst du am Sonntag?
-: What time are you coming on Sunday?
-Um eins, zum Mittagessen.
-: At one, for lunch.
+Der Film beginnt um zwanzig Uhr.
+: The film starts at eight in the evening.
 
-Wann machst du Yoga?
-: When do you do yoga?
-Um sieben, vor der Arbeit.
-: At seven, before work.
+Mein Nachtzug fährt um zweiundzwanzig Uhr zehn.
+: My night train leaves at ten past ten at night.
+
+Um sieben mache ich Yoga.
+: At seven I do yoga.
+
+Um halb neun bin ich im Büro.
+: At half past eight I'm at the office.
+
+Um eins essen wir bei Mama.
+: At one we're having lunch at Mum's.
 :::
 
-## Days and months with *am* and *im*
+## Saying the day or the month
 
-The days of the week in German all end in *-tag*, except *Mittwoch* (Wednesday). The months in German are close to their English names: *Januar*, *März*, *Juli*, *Dezember*.
+*Am* goes before a day, as in *am Montag*, and before *Wochenende* (weekend). *Im* goes before a month or a season. *Heute* (today) and *morgen* (tomorrow) need no small word. The days and months themselves are in [Days and months](#a1-topics-days-and-months-1).
 
-Each kind of time takes its own small word, one of the [temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen). *Um* goes with a clock time, *am* with a day and *im* with a month or a season. A date such as *am dritten Mai* needs an ordinal number, as the next section shows.
+| Phrase | Notes |
+|---|---|
+| {stack}`am … \| on …` | before a day: *am Montag*, *am Wochenende* |
+| {stack}`im … \| in …` | before a month or a season: *im Juli*, *im Sommer* |
+| {stack}`von … bis … \| from … to …` | *von Montag bis Freitag* |
+| {stack}`Welcher Tag ist heute? \| What day is it today?` | the answer needs no *am*: *Heute ist Mittwoch* |
+
+A day and a clock time often come together, the day first. For example,
 
 :::{ol-examples}
 :presenters: lina
-Am Montag arbeite ich.
-: On Monday I work.
+{prep}`Am` Montag {prep}`um` acht bin ich in der Praxis.
+: On Monday at eight I'm at the practice.
 
-Lana hat am Samstag Fußball.
-: Lana has football on Saturday.
-
-Im April laufe ich in Berlin einen Halbmarathon.
+{prep}`Im` April laufe ich in Berlin einen Halbmarathon.
 : In April I run a half marathon in Berlin.
 :::
 
 :::{audio-examples}
 :track: a1/how-to/tell-the-time-and-day-days
+:mode: examples
 :presenters: lina
 :title: Tage und Monate
 :title-en: Days and months
@@ -150,17 +144,8 @@ Am Montag arbeite ich.
 Ich arbeite von Montag bis Freitag.
 : I work from Monday to Friday.
 
-Um acht bin ich in der Praxis.
-: At eight I'm at the practice.
-
-Montag, Dienstag, Mittwoch
-: Monday, Tuesday, Wednesday
-
-Donnerstag, Freitag, Samstag, Sonntag
-: Thursday, Friday, Saturday, Sunday
-
-Samstag und Sonntag sind das Wochenende.
-: Saturday and Sunday are the weekend.
+Am Montag um acht bin ich in der Praxis.
+: On Monday at eight I'm at the practice.
 
 Am Wochenende habe ich frei.
 : At the weekend I'm off.
@@ -196,21 +181,17 @@ Bis Montag!
 : See you on Monday!
 :::
 
-## Dates
+## Saying the date
 
-German says a date with an ordinal number, a number that puts things in order: *erste* "first", *zweite* "second". Up to 19, an ordinal adds *-te* to the number. From 20, it adds *-ste*. Three ordinals are irregular: *erste*, *dritte* and *siebte*.
+Dates in German use an ordinal number, a number that puts things in order, such as *erste* (first) or *zweite* (second). Up to 19, the ordinal adds *-te* to the number: *vierte*, *zehnte*. From 20, it adds *-ste*: *zwanzigste*. Three are irregular: *erste*, *dritte* and *siebte*.
 
-| Number | Ordinal |
+| Phrase | Notes |
 |---|---|
-| eins | erste |
-| zwei | zweite |
-| drei | dritte |
-| vier | vierte |
-| sieben | siebte |
-| zwanzig | zwanzigste |
-| einunddreißig | einunddreißigste |
+| {stack}`Der Wievielte ist heute? \| What's the date today?` | asks for the date |
+| {stack}`Heute ist der … \| Today is the …` | the ordinal ends in *-e*: *der dritte Mai* |
+| {stack}`am … \| on the …` | after *am* the ordinal ends in *-en*: *am dritten Mai* |
 
-*Heute ist der dritte Mai* names the date, and *Der Wievielte ist heute?* asks for it. To say when something happens, *am* comes before the ordinal, and the ordinal ends in *-en*: *am dritten Mai*. In writing, a full stop follows the number: *der 3. Mai*, *am 3. Mai*. The same pattern gives a date of birth when you [give your personal details](#a1-how-to-give-your-personal-details). For example,
+The same pattern gives a date of birth, as [Give your personal details](#a1-how-to-give-your-personal-details) shows. For example,
 
 :::{ol-examples}
 :presenters: maria
@@ -220,10 +201,14 @@ Mein Kurs beginnt am {adj}`fünften` März.
 
 :::{audio-examples}
 :track: a1/grammar/ordinalzahlen-datum
+:mode: examples
 :presenters: maria
 :title: Das Datum
 :title-en: The date
 :tags: time and dates, numbers
+
+Der Wievielte ist heute?
+: What's the date today?
 
 Heute ist der erste März.
 : Today is the first of March.
@@ -243,9 +228,6 @@ Heute ist der zwanzigste Oktober.
 Heute ist Montag, der zweite Juni.
 : Today is Monday, the second of June.
 
-Der Wievielte ist heute?
-: What's the date today?
-
 Der Wievielte ist morgen?
 : What's the date tomorrow?
 
@@ -261,9 +243,6 @@ Mein Kurs beginnt am fünften März.
 Mein Termin ist am achten April.
 : My appointment is on the eighth of April.
 
-Wir fahren am zwanzigsten August in den Urlaub.
-: We go on holiday on the twentieth of August.
-
 Am vierundzwanzigsten Dezember ist Heiligabend.
 : Christmas Eve is on the twenty-fourth of December.
 
@@ -276,26 +255,25 @@ Heute ist der einunddreißigste Dezember.
 :::{admonition} Key points
 :class: note
 
-- *Wie spät ist es?* asks the time, and *Es ist …* answers. *Nach* is past and *vor* is to.
-- *Halb vier* is 3:30: *halb* counts towards the coming hour.
-- Timetables use the 24-hour clock. Conversation mostly doesn't.
-- *Um* goes with a clock time, *am* with a day, *im* with a month or a season.
+- *Wie spät ist es?* asks the time, and *Es ist …* answers. *Nach* is "past" and *vor* is "to".
+- *Halb vier* is 3:30: *halb* names the coming hour.
+- *Um* goes before a clock time, *am* before a day or a date, *im* before a month or a season.
 - A date uses an ordinal number: *Heute ist der dritte Mai*, *am dritten Mai*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Was ist die Zeit?* → **Wie spät** ist es? (German asks "how late is it")
-- *\*Es ist halb vier* for 4:30 → Es ist **halb fünf**. (*halb* names the coming hour)
-- *\*am dritte Mai* → am dritte**n** Mai. (after *am* the ordinal ends in *-en*)
-- *\*in Juli* → **im** Juli. (months take *im*; learn more in [Temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen))
+- Reading *halb* as English "half past": *halb* names the coming hour. 4:30 is **halb fünf**.
+- Asking for the time word for word from English: *Was ist die Zeit?* is not German. The question is **Wie spät ist es?**
+- Using *in* before a month: months take [*im*](#a1-grammar-prepositions-temporale-praepositionen). It is **im** Juli.
+- Keeping the ordinal ending after *am*: it becomes *-en*. It is am dritte**n** Mai.
 :::
 
 ## Related articles
 
 :::{related-articles}
 a1-grammar-prepositions-temporale-praepositionen
-a1-how-to-make-an-appointment
+a1-topics-days-and-months-1
 a1-how-to-count-and-give-numbers
 :::

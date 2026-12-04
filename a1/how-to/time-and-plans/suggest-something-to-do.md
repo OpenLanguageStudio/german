@@ -4,199 +4,177 @@ tags: [plans and invitations, leisure]
 skills: [a1-time-and-plans]
 myst:
   html_meta:
-    description: "How to suggest something to do in German: Wollen wir …?, Gehen wir …?, Lass uns … and the replies Gute Idee! and Lieber …"
-    keywords: "making suggestions in german, let's in german, wollen wir, lass uns, gute idee"
+    description: "How to suggest something to do in German: Wollen wir …?, Sollen wir …?, Lass uns …, Ich würde gern … and the replies Gute Idee! and Lieber …"
+    keywords: "making suggestions in german, let's in german, wollen wir, lass uns, ich würde gern, gute idee"
     "property=og:title": "Suggest something to do"
-    "property=og:description": "How to suggest something to do in German: Wollen wir …?, Gehen wir …?, Lass uns … and the replies Gute Idee! and Lieber …"
+    "property=og:description": "How to suggest something to do in German: Wollen wir …?, Sollen wir …?, Lass uns …, Ich würde gern … and the replies Gute Idee! and Lieber …"
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-how-to-suggest-something-to-do)=
 # Suggest something to do
 
-Making suggestions in German usually means using *wir* or *uns*: *Wollen wir ins Kino gehen?*, *Gehen wir schwimmen?* or *Lass uns schwimmen gehen!* The other person agrees with *Gute Idee!*, offers something else with *lieber*, or says no.
+Making suggestions in German usually means using *wir* or *uns*: *Wollen wir ins Kino gehen?* The other person agrees with *Gute Idee!* or offers something else with *lieber*.
 
-## When to use it
+A suggestion includes the speaker, so most forms say "we" or "us". The softest way is a wish: *Ich würde gern an den Kanal gehen*, and the other person can join in or not.
 
-- Planning a Saturday with a friend who has no idea yet
-- Choosing a film or a place to eat together
-- Suggesting a coffee break to a colleague
-- Offering another idea when the first one doesn't suit
+:::{admonition} When to use it
+:class: note
+- [Coffee with a colleague](#a1-topics-coffee-with-a-colleague)
+- [After training with the team](#a1-topics-after-training-with-the-team)
+- [A weekend with friends](#a1-topics-a-weekend-with-friends)
+:::
 
-## Key phrases
-
-### Making a suggestion
+## Making a suggestion
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Wollen wir …? \| Shall we …?` | the most common form; the main verb goes to the end |
-| {stack}`Gehen wir …? \| Shall we go …?` | the verb first, then *wir* |
-| {stack}`Lass uns … \| Let's …` | *uns* means us |
+| {stack}`Sollen wir …? \| Shall we …?` | just as common; the main verb goes to the end |
+| {stack}`Gehen wir …? \| Shall we go …?` | the verb first, then *wir*; works with any verb |
+| {stack}`Lass uns … \| Let's …` | *uns* means "us" |
 | {stack}`Wie wäre es mit …? \| How about …?` | a fixed phrase, often *Wie wär's mit …?* in speech |
+| {stack}`Ich würde gern … \| I'd like to …` | a wish the other person can join |
 | {stack}`Hast du eine Idee? \| Do you have any ideas?` | asks the other person to suggest |
 
-### Answering
-
-| Phrase | Notes |
-|---|---|
-| {stack}`Gute Idee! \| Good idea!` | the quickest yes |
-| {stack}`Warum nicht? \| Why not?` | a relaxed yes |
-| {stack}`Lieber … \| I'd rather …` | offers something else |
-| {stack}`Lieber nicht. \| I'd rather not.` | a soft no |
-| {stack}`Ich habe keine Lust. \| I don't feel like it.` | direct; fine between close friends |
-
-## Suggesting with *wir*
-
-There are three everyday ways to say let's in German. *Wollen wir …?* uses *wollen* (to want), one of the [modal verbs](#a1-grammar-verbs-modalverben), so the main verb goes to the end: *Wollen wir zeichnen?* It works like English *shall we*.
-
-*Gehen wir …?* puts the verb first, then *wir*, with any verb: *Spielen wir ein Videospiel?* *Lass uns …* is the closest to English *let's*: *Lass uns ins Kino gehen!*
+*Wollen wir …?* and *Sollen wir …?* use [modal verbs](#a1-grammar-verbs-modalverben), so the main verb goes to the end. *Gehen wir …?* puts the verb first, then *wir*, and works with any verb. *Lass uns …* is the closest to let's in German, and its main verb goes to the end too. For example,
 
 :::{ol-examples}
 :presenters: max
-Wollen wir am Samstag zeichnen?
+{verb}`Wollen` {pronoun}`wir` am Samstag zeichnen?
 : Shall we draw on Saturday?
 
-Lass uns ins Kino gehen!
-: Let's go to the cinema!
+{verb}`Spielen` {pronoun}`wir` ein Brettspiel?
+: Shall we play a board game?
 
-Spielen wir ein Videospiel?
-: Shall we play a video game?
+{verb}`Lass` {pronoun}`uns` ins Kino gehen!
+: Let's go to the cinema!
 :::
 
 :::{audio-examples}
 :track: a1/how-to/suggest-something-to-do
-:mode: pairs
-:presenters: max, deniz
+:mode: examples
+:presenters: max
 :title: Wollen wir …?
 :title-en: Shall we …?
 :tags: plans and invitations, leisure, informal
 
 Wollen wir am Samstag zeichnen?
 : Shall we draw on Saturday?
-Gute Idee!
-: Good idea!
 
 Wollen wir im Park zeichnen?
 : Shall we draw in the park?
-Ja, gern. Das Wetter ist schön.
-: Yes, let's. The weather is nice.
+
+Sollen wir zusammen Kaffee trinken?
+: Shall we have a coffee together?
+
+Sollen wir ins Kino gehen?
+: Shall we go to the cinema?
 
 Gehen wir danach etwas essen?
 : Shall we get something to eat afterwards?
-Ja! Lass uns Döner essen.
-: Yes! Let's have a döner.
+
+Spielen wir ein Brettspiel?
+: Shall we play a board game?
 
 Lass uns ins Kino gehen!
 : Let's go to the cinema!
-Ins Kino? Lieber auf das Tempelhofer Feld.
-: The cinema? I'd rather go to Tempelhofer Feld.
+
+Lass uns Döner essen!
+: Let's have a döner!
 
 Wie wäre es mit einem Brettspiel?
 : How about a board game?
-Hm, ich habe keine Lust.
-: Hm, I don't feel like it.
+
+Wie wär's mit Pizza?
+: How about pizza?
+
+Ich würde gern an den Kanal gehen. Und du?
+: I'd like to go down to the canal. How about you?
+
+Ich würde gern am Wochenende wandern gehen.
+: I'd like to go hiking at the weekend.
 
 Hast du eine Idee für heute Abend?
 : Do you have any ideas for tonight?
-Gehen wir an den Kanal?
-: Shall we go down to the canal?
 
-Spielen wir ein Videospiel?
-: Shall we play a video game?
-Lieber nicht. Ich bin müde.
-: I'd rather not. I'm tired.
-
-Wollen wir zusammen Kaffee trinken?
-: Shall we have a coffee together?
-Kaffee? Ich mache den ganzen Tag Kaffee!
-: Coffee? I make coffee all day!
-
-Dann lieber einen Tee?
-: A tea instead, then?
-Warum nicht?
-: Why not?
+Hast du eine Idee?
+: Do you have any ideas?
 
 Treffen wir uns um zehn?
 : Shall we meet at ten?
-Ja, um zehn passt.
-: Yes, ten works.
 :::
 
 ## Agreeing or offering something else
 
-*Gute Idee!* and *Warum nicht?* agree. *Lieber* (rather) offers another plan. In a short reply it often stands first with no verb at all: *Lieber ins Kino.* In a full sentence it usually comes after the verb: *Ich gehe lieber ins Kino.* [Talk about likes and dislikes](#a1-how-to-likes-preferences) covers the word.
+| Phrase | Notes |
+|---|---|
+| {stack}`Gute Idee! \| Good idea!` | the quickest yes |
+| {stack}`Warum nicht? \| Why not?` | a relaxed yes |
+| {stack}`Lieber … \| … instead.` | a short reply with no verb: *Lieber ins Kino* |
+| {stack}`Ich würde lieber … \| I'd rather …` | the full sentence; the main verb goes to the end |
+| {stack}`Lieber nicht. \| I'd rather not.` | a soft no |
+| {stack}`Ich habe keine Lust. \| I don't feel like it.` | direct; fine between close friends |
 
-*Ich habe keine Lust* is an honest no between friends. With anyone else, *Lieber nicht* is softer.
+*Lieber* (rather) offers another plan. In a short reply it stands first with no verb at all. In a full sentence it comes after the verb: *Ich gehe lieber ins Kino*, or *Ich würde lieber ins Kino gehen*. [Talk about likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes) covers the word. For example,
 
 :::{ol-examples}
 :presenters: lukas
-Gute Idee! Ich bringe meine Wäsche mit.
-: Good idea! I'll bring my laundry.
-
-Lieber nicht. Mama backt doch selbst.
-: Better not. Mum bakes her own.
-
-Pasta? Immer gern!
-: Pasta? Always!
+Ich {verb}`würde` {adv}`lieber` Fußball spielen.
+: I'd rather play football.
 :::
+
+*Ich habe keine Lust* is an honest no between friends. With anyone else, *Lieber nicht* is softer.
 
 :::{audio-examples}
 :track: a1/how-to/suggest-something-to-do-reply
-:mode: pairs
-:presenters: emilia, lukas
+:mode: examples
+:presenters: lukas
 :title: Gute Idee!
 :title-en: Good idea!
-:tags: plans and invitations, family, informal
+:tags: plans and invitations, informal
 
-Wollen wir am Sonntag zusammen zu Mama fahren?
-: Shall we go to Mum's together on Sunday?
-Gute Idee! Ich bringe meine Wäsche mit.
-: Good idea! I'll bring my laundry.
+Gute Idee!
+: Good idea!
 
-Lass uns Mama einen Kuchen kaufen!
-: Let's buy Mum a cake!
-Lieber nicht. Mama backt doch selbst.
-: Better not. Mum bakes her own.
+Ja, gern!
+: Yes, let's!
 
-Wie wäre es mit Pasta heute Abend?
-: How about pasta tonight?
+Warum nicht?
+: Why not?
+
 Pasta? Immer gern!
 : Pasta? Always!
 
-Gehen wir am Samstag schwimmen?
-: Shall we go swimming on Saturday?
-Ich habe keine Lust. Lieber ins Kino.
-: I don't feel like it. I'd rather go to the cinema.
+Gute Idee! Ich bringe meine Wäsche mit.
+: Good idea! I'll bring my laundry.
 
-Wollen wir mit dem Zug nach Leipzig fahren?
-: Shall we take the train to Leipzig?
-Mit dem Zug? Warum nicht?
-: By train? Why not?
+Lieber ins Kino.
+: The cinema instead.
 
-Lass uns mit dem Nachtzug fahren!
-: Let's take the night train!
-Hm, lieber am Tag.
-: Hm, I'd rather go in the daytime.
+Lieber am Sonntag.
+: Sunday would be better.
 
-Wollen wir heute Abend Musik hören?
-: Shall we listen to some music tonight?
-Ja, aber nicht meine Musik!
-: Yes, but not my music!
+Ich gehe lieber ins Kino.
+: I'd rather go to the cinema.
 
-Spielen wir ein Spiel?
-: Shall we play a game?
-Gern! Ein Videospiel?
-: Sure! A video game?
+Ich würde lieber Fußball spielen.
+: I'd rather play football.
 
-Wollen wir morgen zusammen Yoga machen?
-: Shall we do yoga together tomorrow?
+Ich würde lieber zu Hause kochen.
+: I'd rather cook at home.
+
+Lieber nicht. Ich bin müde.
+: I'd rather not. I'm tired.
+
 Yoga? Lieber nicht.
 : Yoga? I'd rather not.
 
-Hast du eine Idee für Mamas Geburtstag?
-: Do you have any ideas for Mum's birthday?
-Wie wäre es mit Blumen für den Garten?
-: How about flowers for the garden?
+Ich habe keine Lust.
+: I don't feel like it.
+
+Heute habe ich keine Lust. Lieber morgen.
+: I don't feel like it today. Tomorrow instead.
 :::
 
 ## Summary
@@ -204,23 +182,24 @@ Wie wäre es mit Blumen für den Garten?
 :::{admonition} Key points
 :class: note
 
-- *Wollen wir …?* suggests, with the main verb at the end.
+- *Wollen wir …?* and *Sollen wir …?* suggest, with the main verb at the end.
 - *Gehen wir …?* and *Lass uns …* work with any verb.
-- *Gute Idee!* and *Warum nicht?* agree. *Lieber …* offers something else.
+- *Ich würde gern …* suggests through a wish.
+- *Gute Idee!* and *Warum nicht?* agree. *Lieber …* and *Ich würde lieber …* offer something else.
 - *Lieber nicht* is a softer no than *Ich habe keine Lust*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Lass uns gehen ins Kino.* → Lass uns ins Kino **gehen**. (the second verb goes to the end)
-- *\*Lieber ich gehe ins Kino.* → Ich gehe **lieber** ins Kino. (the verb stays second; learn more in [Word order](#a1-grammar-sentence-structure-wortstellung))
+- Putting the main verb second after *lass uns*: it goes to the end. It is Lass uns ins Kino **gehen**.
+- Starting a full sentence with *lieber* and keeping the subject next: the verb stays second, as [word order](#a1-grammar-sentence-structure-wortstellung) explains. It is Ich gehe **lieber** ins Kino.
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-writing-sms-informal-3
+a1-grammar-verbs-modalverben
 a1-how-to-talk-about-likes-and-dislikes
-a1-how-to-talk-about-your-plans
+a1-writing-sms-informal-3
 :::

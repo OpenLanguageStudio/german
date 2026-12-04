@@ -4,193 +4,193 @@ tags: [plans and invitations, celebrations]
 skills: [a1-time-and-plans]
 myst:
   html_meta:
-    description: "How to invite someone and reply in German: Hast du Lust?, Kommst du mit?, Gerne! and Leider kann ich nicht, with a kind way to say no."
+    description: "How to invite someone and reply in German: Möchtest du …?, Hast du Lust?, Kommst du mit?, Gerne! and Leider kann ich nicht, with a kind way to say no."
     keywords: "invitation in german, hast du lust, kommst du mit, leider kann ich nicht, saying no politely in german"
     "property=og:title": "Invite someone and reply"
-    "property=og:description": "How to invite someone and reply in German: Hast du Lust?, Kommst du mit?, Gerne! and Leider kann ich nicht, with a kind way to say no."
+    "property=og:description": "How to invite someone and reply in German: Möchtest du …?, Hast du Lust?, Kommst du mit?, Gerne! and Leider kann ich nicht, with a kind way to say no."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-how-to-invite-someone-and-reply)=
 # Invite someone and reply
 
-An invitation in German is usually a question, *Hast du Lust?* or *Kommst du mit?* The reply is a quick *Gerne!*, or *leider* with a reason and often another day.
+An invitation in German is usually a question: *Hast du Lust?* or *Kommst du mit?* The reply is a quick *Gern!*, or *leider* with a reason.
 
-A yes can be one word. Saying no politely in German takes three parts: *leider* (unfortunately), a reason, and ideally another date. A bare *Nein* sounds as abrupt in German as it does in English. The reason can be short: *Ich muss arbeiten.* A yes or a no needs no long speech.
+A yes can be one word. Saying no politely in German takes three parts: *leider* (unfortunately), a reason, and ideally another day. A bare *Nein* sounds as abrupt in German as it does in English, but the reason can be short: *Ich muss arbeiten.*
 
-## When to use it
-
-- Inviting a friend round for Sunday coffee and cake
-- Asking a colleague to come along to lunch
-- Inviting friends to a birthday party
-- Turning down a games evening because of an early start
-
-## Key phrases
-
-### Inviting
-
-| Phrase | Notes |
-|---|---|
-| {stack}`Hast du Lust? \| Do you feel like it?` | *Lust* is the wish to do something |
-| {stack}`Hast du Lust auf einen Kaffee? \| Do you fancy a coffee?` | *auf* comes before the thing |
-| {stack}`Kommst du mit? \| Are you coming along?` | *mit* goes to the end |
-| {stack}`Ich lade dich ein. \| I'm inviting you.` | in a café or restaurant it also means "my treat" |
-| {stack}`Möchten Sie am Freitag kommen? \| Would you like to come on Friday?` | {bdg-light}`formal` |
-
-### Replying
-
-| Phrase | Notes |
-|---|---|
-| {stack}`Gern! / Gerne! \| I'd love to!` | both are everyday German |
-| {stack}`Leider kann ich nicht. \| Unfortunately I can't.` | *leider* softens the no |
-| {stack}`Schade! \| What a shame!` | the inviter's reply to a no |
-| {stack}`Vielleicht ein anderes Mal? \| Maybe another time?` | keeps the invitation open |
-| {stack}`Gern, vielen Dank für die Einladung! \| I'd love to, thank you for the invitation!` | for a written or formal invitation |
-
-## Saying yes
-
-*Hast du Lust?* asks whether someone feels like doing something. It stands alone or takes *auf* and the thing: *Hast du Lust auf einen Kaffee?* *Kommst du mit?* uses *mitkommen* (to come along), one of the [separable verbs](#a1-grammar-verbs-trennbare-verben), so *mit* goes to the end.
-
-A yes is *Gern!* or *Gerne!*, and a question about the time or what to bring often follows.
-
-:::{ol-examples}
-:presenters: lina
-Gerne! Ich bringe Weinblätter mit.
-: I'd love to! I'll bring vine leaves.
-
-Ja, gern! Um wie viel Uhr?
-: Yes, I'd love to! What time?
-
-Oh, danke! Das ist lieb.
-: Oh, thank you! That's sweet of you.
+:::{admonition} When to use it
+:class: note
+- [Sunday coffee and cake](#a1-topics-sunday-coffee-and-cake)
+- [A birthday party](#a1-topics-birthday-party)
+- [Dinner at a friend's home](#a1-topics-dinner-at-a-friends-home)
 :::
 
+## Inviting
+
+| Phrase | Notes |
+|---|---|
+| {stack}`Möchtest du …? \| Would you like to …?` | the politest invitation; the second verb goes to the end |
+| {stack}`Hast du Lust auf …? \| Do you fancy …?` | *Lust* is the wish to do something; *Hast du Lust?* also stands alone |
+| {stack}`Kommst du mit? \| Are you coming along?` | *mit* goes to the end |
+| {stack}`Kommst du zum …? \| Will you come for …?` | *zum Kaffee*, *zum Essen* |
+| {stack}`Ich lade dich ein. \| I'm inviting you.` | in a café or restaurant it also means "my treat" |
+
+*Hast du Lust?* asks whether someone feels like doing something, and *auf* comes before the thing: *Hast du Lust auf einen Kaffee?* *Kommst du mit?* uses *mitkommen* (to come along), one of the [separable verbs](#a1-grammar-verbs-trennbare-verben), so *mit* goes to the end.
+
+Neighbours and colleagues often get *Sie*. The invitation changes only in its verb and its word for "you".
+
+:::::{tab-set}
+
+::::{tab-item} Formal (Sie)
+:::{ol-examples}
+:presenters: maria
+{verb}`Möchten` {pronoun}`Sie` am Sonntag zum Kaffee kommen?
+: Would you like to come for coffee on Sunday?
+
+{verb}`Haben` {pronoun}`Sie` Lust auf ein Stück Kuchen?
+: Do you fancy a piece of cake?
+:::
+::::
+
+::::{tab-item} Informal (du)
+:::{ol-examples}
+:presenters: maria
+{verb}`Möchtest` {pronoun}`du` am Sonntag zum Kaffee kommen?
+: Would you like to come for coffee on Sunday?
+
+{verb}`Hast` {pronoun}`du` Lust auf einen Kaffee?
+: Do you fancy a coffee?
+:::
+::::
+
+:::::
+
 :::{culture-note}
-*Ich lade dich ein* in a café or restaurant means the person who said it pays. Otherwise friends often pay for themselves, and the server asks *Zusammen oder getrennt?* (together or separately?).
+*Ich lade dich ein* in a café or restaurant means the person who said it pays. Otherwise friends often pay for themselves.
 :::
 
 :::{audio-examples}
 :track: a1/how-to/invite-someone-and-reply
-:mode: pairs
-:presenters: maria, lina
+:mode: examples
+:presenters: maria
 :title: Jemanden einladen
 :title-en: Invite someone
-:tags: plans and invitations, informal
+:tags: plans and invitations
+
+Möchtest du am Sonntag zum Kaffee kommen?
+: Would you like to come for coffee on Sunday?
+
+Möchten Sie am Sonntag zum Kaffee kommen?
+: Would you like to come for coffee on Sunday?
 
 Hast du am Sonntag Zeit?
 : Are you free on Sunday?
-Ja, am Sonntag habe ich Zeit.
-: Yes, I'm free on Sunday.
 
 Kommst du zum Kaffee?
 : Will you come for coffee?
-Gerne! Ich bringe Weinblätter mit.
-: I'd love to! I'll bring vine leaves.
 
-Ich backe einen Käsekuchen.
-: I'm baking a cheesecake.
-Lecker! Ich komme gern.
-: Yum! I'd love to come.
+Ich backe einen Apfelkuchen.
+: I'm baking an apple cake.
+
+Hast du Lust auf einen Kaffee?
+: Do you fancy a coffee?
+
+Haben Sie Lust auf ein Stück Kuchen?
+: Do you fancy a piece of cake?
 
 Kommst du am Samstag mit in den Garten?
 : Are you coming to the garden with me on Saturday?
-Ja, gern! Um wie viel Uhr?
-: Yes, I'd love to! What time?
-
-Um zehn?
-: At ten?
-Das passt gut.
-: That works well.
 
 Möchtest du mit Tobias zum Essen kommen?
 : Would you like to come for dinner with Tobias?
-Sehr gern! Was bringen wir mit?
-: We'd love to! What shall we bring?
 
 Bring Lana auch mit!
 : Bring Lana too!
-Gern, sie kommt bestimmt.
-: Sure, she'll definitely come.
+
+Kommst du mit zum Buchclub?
+: Are you coming to the book club with me?
 
 Ich lade dich ins Café ein.
 : I'm taking you out for a coffee, my treat.
-Oh, danke! Das ist lieb.
-: Oh, thank you! That's sweet of you.
 
 Kommst du zu Ostern mit nach Polen?
 : Will you come to Poland with me at Easter?
-Gute Idee! Ich frage Tobias.
-: Good idea! I'll ask Tobias.
+
+Kommt ihr am Freitag zu mir?
+: Will you all come round to mine on Friday?
 :::
 
-## Saying no kindly
+## Replying
 
-A no starts with *Leider kann ich nicht*. A reason follows, often with *muss*: *Ich muss früh aufstehen*. *Kann* and *muss* are [modal verbs](#a1-grammar-verbs-modalverben), so a second verb goes to the end.
+| Phrase | Notes |
+|---|---|
+| {stack}`Gern! / Gerne! \| I'd love to!` | both are everyday German |
+| {stack}`Vielen Dank für die Einladung! \| Thank you for the invitation!` | for a formal or written invitation |
+| {stack}`Ich würde gern kommen, aber … \| I'd love to come, but …` | a kind start to a no |
+| {stack}`Leider kann ich nicht. \| Unfortunately I can't.` | *leider* softens the no |
+| {stack}`Schade! \| What a shame!` | the inviter's reply to a no |
+| {stack}`Vielleicht ein anderes Mal? \| Maybe another time?` | keeps the invitation open |
 
-The inviter answers *Schade!* (what a shame). Either side can then offer another day: *Vielleicht ein anderes Mal?*
+A yes is *Gern!* or *Gerne!*, and a question about the time or what to bring often follows. A no starts with *Leider kann ich nicht*, and a reason follows, often with *muss*. *Kann* and *muss* are [modal verbs](#a1-grammar-verbs-modalverben), so a second verb goes to the end. For example,
 
 :::{ol-examples}
 :presenters: roman
-Leider kann ich nicht.
-: Unfortunately I can't.
-
-Ich muss am Samstag früh aufstehen.
+Ich {verb}`muss` am Samstag früh {verb}`aufstehen`.
 : I have to get up early on Saturday.
-
-Ja, gern. Nächste Woche?
-: Yes, I'd like that. Next week?
 :::
+
+The inviter answers *Schade!*, and either side can then offer another day.
 
 :::{audio-examples}
 :track: a1/how-to/invite-someone-and-reply-decline
-:mode: pairs
-:presenters: max, roman
-:title: Leider kann ich nicht
-:title-en: Sorry, I can't
-:tags: plans and invitations, politeness, informal
+:mode: examples
+:presenters: roman
+:title: Gern! Leider kann ich nicht.
+:title-en: I'd love to! Sorry, I can't.
+:tags: plans and invitations, politeness
 
-Hast du am Freitag Lust auf einen Spieleabend?
-: Do you fancy a games night on Friday?
+Gern!
+: I'd love to!
+
+Ja, gerne! Um wie viel Uhr?
+: Yes, I'd love to! What time?
+
+Sehr gern! Was soll ich mitbringen?
+: I'd love to! What shall I bring?
+
+Sehr gern, vielen Dank für die Einladung!
+: I'd love to, thank you for the invitation!
+
+Oh, danke! Das ist lieb.
+: Oh, thank you! That's sweet of you.
+
+Ich würde gern kommen, aber ich kann leider nicht.
+: I'd love to come, but unfortunately I can't.
+
 Leider kann ich nicht.
 : Unfortunately I can't.
 
-Schade! Warum nicht?
-: What a shame! Why not?
 Ich muss am Samstag früh aufstehen.
 : I have to get up early on Saturday.
 
-Wie früh?
-: How early?
-Um fünf. Ich fotografiere am See.
-: At five. I'm taking photos at the lake.
+Um fünf fotografiere ich am See.
+: At five I'm taking photos at the lake.
 
-Kommst du am Sonntag mit ins Kino?
-: Are you coming to the cinema on Sunday?
 Am Sonntag esse ich leider bei meiner Mutter.
 : On Sunday I'm having dinner at my mother's, I'm afraid.
 
-Schade. Vielleicht ein anderes Mal?
-: What a shame. Maybe another time?
-Ja, gern. Nächste Woche?
-: Yes, I'd like that. Next week?
-
-Spielst du mit uns Videospiele?
-: Will you play video games with us?
-Nein, danke. Das ist nichts für mich.
-: No, thanks. That's not for me.
-
-Kommst du mit nach Portugal?
-: Are you coming to Portugal with me?
 Leider habe ich keine Zeit. Ich habe viel Arbeit.
 : Sadly I don't have time. I have a lot of work.
 
-Und nächstes Wochenende?
-: And next weekend?
-Nächstes Wochenende passt gut.
-: Next weekend works well.
+Schade!
+: What a shame!
 
-Super, dann bis Samstag!
-: Great, see you Saturday then!
+Vielleicht ein anderes Mal?
+: Maybe another time?
+
+Nächste Woche passt gut.
+: Next week works well.
+
 Bis Samstag!
 : See you Saturday!
 :::
@@ -200,8 +200,8 @@ Bis Samstag!
 :::{admonition} Key points
 :class: note
 
-- *Hast du Lust?* and *Kommst du mit?* invite. *Gern!* or *Gerne!* accepts.
-- A kind no is *Leider kann ich nicht*, a reason, and another day.
+- *Möchtest du …?*, *Hast du Lust?* and *Kommst du mit?* invite. *Gern!* or *Gerne!* accepts.
+- A kind no is *Leider kann ich nicht*, a reason, and another day. *Ich würde gern kommen, aber …* softens it.
 - *Schade!* answers a no.
 - *Ich lade dich ein* in a café means the inviter pays.
 :::
@@ -209,14 +209,14 @@ Bis Samstag!
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Hast du Lust für einen Kaffee?* → Hast du Lust **auf** einen Kaffee? (*Lust* takes *auf*)
-- *\*Leider ich kann nicht.* → Leider **kann ich** nicht. (the verb comes straight after *leider*; learn more in [Word order](#a1-grammar-sentence-structure-wortstellung))
+- Using *für* after *Lust*: *Lust* takes *auf*. It is Hast du Lust **auf** einen Kaffee?
+- Keeping the subject next after *leider* at the start: the verb comes straight after *leider*, as [word order](#a1-grammar-sentence-structure-wortstellung) explains. It is Leider **kann ich** nicht.
 :::
 
 ## Related articles
 
 :::{related-articles}
+a1-grammar-verbs-trennbare-verben
 a1-writing-email-informal-2
 a1-writing-sms-informal-1
-a1-how-to-make-an-appointment
 :::

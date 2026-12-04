@@ -14,177 +14,238 @@ myst:
 (a1-how-to-make-an-appointment)=
 # Make an appointment
 
-Making an appointment in German takes a day, a time and a yes. Someone suggests a slot, the other person accepts it or offers another, and both repeat it at the end.
+Making an appointment in German takes a day, a time and a yes. Someone suggests a slot, and the other person accepts it or offers another.
 
-Who the appointment is with decides the words. A doctor's practice or an office gets *Ich möchte einen Termin machen* (I'd like to make an appointment) and *Sie*. A friend gets *Hast du Zeit?* and *Wollen wir …?*, with no need for *Termin*. The days and times stay the same either way.
+Who the appointment is with decides the words. A doctor's practice or an office gets *Ich möchte einen Termin machen* (I'd like to make an appointment) and *Sie*. A friend gets *Hast du Zeit?*, with no need for *Termin*. Days take *am* and clock times take *um* either way: *am Dienstag um zehn*.
 
-## When to use it
+:::{admonition} When to use it
+:class: note
+- [At the doctor's](#a1-topics-at-the-doctors)
+- [At the hairdresser's](#a1-topics-at-the-hairdressers)
+- [Meeting a friend at the weekend](#a1-topics-meeting-a-friend)
+:::
 
-- Phoning a doctor's practice for an appointment
-- Booking a time at the hairdresser's
-- Arranging to meet a friend at the weekend
-- Moving a meeting because the first time doesn't work
-
-## Key phrases
-
-### Finding a time
+## Asking for an appointment
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Ich möchte einen Termin machen. \| I'd like to make an appointment.` | for a practice, an office or a hairdresser |
-| {stack}`… kann ich leider nicht. \| I can't do … , unfortunately.` | *leider* makes a no polite |
-| {stack}`Geht es auch …? \| Would … work too?` | offering another day or time |
+| {stack}`Ich hätte gern einen Termin. \| I'd like an appointment.` | just as polite |
+| {stack}`Haben Sie am … einen Termin frei? \| Do you have an appointment free on …?` | asks about one day |
+| {stack}`… kann ich leider nicht. \| I can't do …, unfortunately.` | *leider* makes the no polite |
+| {stack}`Geht es auch …? \| Would … work too?` | offers another day or time |
 | {stack}`Das passt gut. \| That suits me.` | the yes |
-| {stack}`halb neun \| half past eight` | *halb* counts towards the next hour |
 | {stack}`Auf Wiederhören! \| Goodbye!` | formal, on the phone |
 
-### Asking about a time
+A no is polite with *leider* and another day or time. Repeating the slot at the end makes sure both sides wrote down the same one. A formal phone call ends with *Auf Wiederhören*, "until we hear each other again". For example,
 
-*Passt Ihnen …?* and *Passt dir …?* both mean "Does … suit you?". The person asked is in the {term}`dative <dative case>`, so the words are *Ihnen* and *dir*. [Personal pronouns](#a1-grammar-pronouns-personalpronomen) has the full set.
+:::{ol-examples}
+:presenters: max
+Am Montag kann ich {adv}`leider` nicht.
+: I can't do Monday, unfortunately.
+:::
+
+:::{audio-examples}
+:track: a1/how-to/make-an-appointment
+:mode: examples
+:presenters: max
+:title: Einen Termin machen
+:title-en: Make an appointment
+:tags: appointments, time and dates, formal
+
+Guten Tag, hier ist Max Lehmann.
+: Hello, this is Max Lehmann.
+
+Ich möchte einen Termin machen.
+: I'd like to make an appointment.
+
+Ich hätte gern einen Termin bei Frau Doktor Neumann.
+: I'd like an appointment with Dr Neumann.
+
+Haben Sie am Montag einen Termin frei?
+: Do you have an appointment free on Monday?
+
+Geht es am Dienstag?
+: Would Tuesday work?
+
+Geht es auch am Nachmittag?
+: Would the afternoon work too?
+
+Am Montag kann ich leider nicht.
+: I can't do Monday, unfortunately.
+
+Um zehn kann ich leider nicht. Ich muss arbeiten.
+: I can't do ten, unfortunately. I have to work.
+
+Lieber am Mittwoch.
+: Wednesday would be better.
+
+Ja, das passt gut.
+: Yes, that suits me.
+
+Mittwoch um halb neun passt gut.
+: Wednesday at half past eight suits me.
+
+Also Mittwoch um halb neun.
+: So Wednesday at half past eight.
+
+Lehmann, mit h und zwei n.
+: Lehmann, with an h and two n's.
+
+Vielen Dank! Auf Wiederhören!
+: Thank you very much! Goodbye!
+
+Guten Morgen, ich habe um halb neun einen Termin.
+: Good morning, I have an appointment at half past eight.
+:::
+
+## Understanding practice staff
+
+The practice asks for a name, a day and a time, always with *Sie*. Often it offers a slot straight away, and a yes is enough.
+
+:::{audio-examples}
+:track: a1/how-to/make-an-appointment-practice
+:mode: examples
+:presenters: lina
+:title: Praxis Neumann, guten Tag
+:title-en: Neumann practice, hello
+:tags: appointments, phone calls, formal
+
+Praxis Neumann, Haddad, guten Tag.
+: Neumann practice, Haddad speaking, hello.
+
+Wie ist Ihr Name, bitte?
+: What's your name, please?
+
+Wie schreibt man das?
+: How do you spell that?
+
+Waren Sie schon einmal bei uns?
+: Have you been here before?
+
+Wann haben Sie Zeit?
+: When are you free?
+
+Vormittags oder nachmittags?
+: Mornings or afternoons?
+
+Geht es am Dienstag um zehn?
+: Would Tuesday at ten work?
+
+Am Dienstag ist leider alles voll.
+: Tuesday is fully booked, unfortunately.
+
+Passt Ihnen Mittwoch um halb neun?
+: Does Wednesday at half past eight suit you?
+
+Morgen um elf ist noch ein Termin frei.
+: There's still an appointment free tomorrow at eleven.
+
+Gut, dann Mittwoch um halb neun.
+: Fine, Wednesday at half past eight then.
+
+Bitte bringen Sie Ihre Krankenkassenkarte mit.
+: Please bring your health insurance card.
+
+Auf Wiederhören!
+: Goodbye!
+:::
+
+## Arranging a time with a friend
+
+| Phrase | Notes |
+|---|---|
+| {stack}`Hast du am … Zeit? \| Are you free on …?` | the usual question between friends |
+| {stack}`Wann passt es dir? \| When suits you?` | lets the friend choose |
+| {stack}`Lieber … \| … would be better.` | offers another time: *Lieber um vier* |
+| {stack}`Treffen wir uns …? \| Shall we meet …?` | fixes the place: *am Eingang*, *vor dem Café* |
+| {stack}`Bis …! \| See you …!` | *Bis Samstag!*, *Bis dann!* |
+
+Between friends, the same questions take *du*. *Passt Ihnen …?* becomes *Passt dir …?*, both "Does … suit you?". The person asked is in the {term}`dative <dative case>`, so the words are *Ihnen* and *dir*, as [personal pronouns](#a1-grammar-pronouns-personalpronomen) shows.
 
 :::::{tab-set}
 
 ::::{tab-item} Formal (Sie)
 :::{ol-examples}
 :presenters: lina
-Wann haben Sie Zeit?
+Wann {verb}`haben` {pronoun}`Sie` Zeit?
 : When are you free?
 
-Geht es am Dienstag um zehn?
-: Would Tuesday at ten work?
-
-Passt Ihnen Mittwoch um halb neun?
+{verb}`Passt` {pronoun}`Ihnen` Mittwoch um halb neun?
 : Does Wednesday at half past eight suit you?
 :::
 ::::
 
 ::::{tab-item} Informal (du)
 :::{ol-examples}
-:presenters: lukas
-Hast du am Samstag Zeit?
-: Are you free on Saturday?
+:presenters: deniz
+Wann {verb}`hast` {pronoun}`du` Zeit?
+: When are you free?
 
-Wollen wir skaten gehen?
-: Shall we go skating?
-
-Passt dir drei Uhr?
+{verb}`Passt` {pronoun}`dir` drei Uhr?
 : Does three o'clock suit you?
 :::
 ::::
 
 :::::
 
-## At the doctor's practice
-
-Days take *am* and clock times take *um*: *am Dienstag um zehn*. [Temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen) covers both. Repeating the day and time at the end makes sure both sides wrote down the same slot. A formal phone call ends with *Auf Wiederhören*, "until we hear each other again".
-
-Here Max Lehmann phones the practice where Lina Haddad works.
-
-:::{audio-examples}
-:track: a1/how-to/make-an-appointment
-:mode: pairs
-:presenters: lina, max
-:title: Einen Termin machen
-:title-en: Make an appointment
-:tags: appointments, time and dates, formal
-
-Praxis Neumann, Haddad, guten Tag.
-: Neumann practice, Haddad speaking, hello.
-Guten Tag, hier ist Max Lehmann. Ich möchte einen Termin machen.
-: Hello, this is Max Lehmann. I'd like to make an appointment.
-
-Wann haben Sie Zeit?
-: When are you free?
-Am Montag oder am Dienstag.
-: On Monday or on Tuesday.
-
-Geht es am Dienstag um zehn?
-: Would Tuesday at ten work?
-Um zehn kann ich leider nicht. Ich muss arbeiten.
-: I can't do ten, unfortunately. I have to work.
-
-Am Dienstag ist sonst leider alles voll.
-: Otherwise Tuesday is fully booked, unfortunately.
-Und am Mittwoch?
-: And on Wednesday?
-
-Passt Ihnen Mittwoch um halb neun?
-: Does Wednesday at half past eight suit you?
-Ja, das passt gut.
-: Yes, that suits me.
-
-Wie schreibt man Lehmann?
-: How do you spell Lehmann?
-Lehmann mit h und zwei n.
-: Lehmann with an h and two n's.
-
-Gut, Herr Lehmann. Mittwoch um halb neun.
-: Fine, Mr Lehmann. Wednesday at half past eight.
-Mittwoch um halb neun. Vielen Dank!
-: Wednesday at half past eight. Thank you very much!
-
-Bitte bringen Sie Ihre Krankenkassenkarte mit.
-: Please bring your health insurance card.
-Ja, natürlich.
-: Yes, of course.
-
-Auf Wiederhören, Herr Lehmann!
-: Goodbye, Mr Lehmann!
-Auf Wiederhören!
-: Goodbye!
-:::
-
-## With a friend
-
-Between friends the plan comes first, with *Wollen wir …?* (shall we …?), and a no comes with a reason. Here Lukas Berger asks his friend Deniz Kaya about Saturday.
+What to do together is the subject of [Suggest something to do](#a1-how-to-suggest-something-to-do).
 
 :::{audio-examples}
 :track: a1/how-to/make-an-appointment-with-a-friend
-:mode: pairs
-:presenters: lukas, deniz
+:mode: examples
+:presenters: deniz
 :title: Sich verabreden
 :title-en: Arrange to meet a friend
 :tags: plans and invitations, time and dates, informal
 
 Hast du am Samstag Zeit?
 : Are you free on Saturday?
-Am Vormittag leider nicht. Da zeichne ich mit Max.
-: Not in the morning, sorry. I'm drawing with Max then.
 
-Und am Nachmittag?
-: And in the afternoon?
-Ja, am Nachmittag habe ich Zeit.
-: Yes, I'm free in the afternoon.
+Hast du morgen Zeit?
+: Are you free tomorrow?
 
-Wollen wir skaten gehen?
-: Shall we go skating?
-Gute Idee!
-: Good idea!
+Wann hast du Zeit?
+: When are you free?
+
+Wann passt es dir?
+: When suits you?
+
+Am Vormittag kann ich leider nicht. Da zeichne ich mit Max.
+: I can't do the morning, sorry. I'm drawing with Max then.
+
+Am Nachmittag habe ich Zeit.
+: I'm free in the afternoon.
+
+Morgen arbeite ich bis sechs.
+: Tomorrow I'm working until six.
 
 Passt dir drei Uhr?
 : Does three o'clock suit you?
+
 Lieber um vier.
 : Four would be better.
 
-Okay, um vier. Auf dem Tempelhofer Feld?
-: OK, at four. On Tempelhofer Feld?
-Ja, klar.
-: Yes, of course.
+Geht es auch um fünf?
+: Would five work too?
+
+Ja, um vier passt gut.
+: Yes, four suits me.
 
 Treffen wir uns am Eingang?
 : Shall we meet at the entrance?
-Ja, am Eingang um vier.
-: Yes, at the entrance at four.
 
-Kommt Max auch?
-: Is Max coming too?
-Vielleicht. Ich frage ihn.
-: Maybe. I'll ask him.
+Treffen wir uns vor dem Café?
+: Shall we meet outside the café?
 
-Ich schreibe dir am Samstag noch mal.
-: I'll message you again on Saturday.
-Okay. Bis Samstag!
-: OK. See you Saturday!
+Ich schreibe dir noch mal.
+: I'll message you again.
+
+Bis Samstag!
+: See you Saturday!
+
+Bis dann!
+: See you then!
 :::
 
 ## Summary
@@ -192,23 +253,23 @@ Okay. Bis Samstag!
 :::{admonition} Key points
 :class: note
 
-- *Ich möchte einen Termin machen* opens a call to a practice or an office.
+- *Ich möchte einen Termin machen* or *Ich hätte gern einen Termin* opens a call to a practice or an office.
 - *Passt Ihnen …?* and *Passt dir …?* check a slot. *Das passt gut* accepts it.
 - *Leider* and another time turn a no into an offer: *Um zehn kann ich leider nicht.*
-- Days take *am*, times take *um*, and both are repeated at the end.
+- Days take *am*, clock times take *um*: *am Mittwoch um halb neun*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Hearing *halb neun* as 9.30. → *halb neun* is **8.30**. (learn more in [Tell the time and day](#a1-how-to-tell-the-time-and-day))
-- *\*Passt du Montag?* → Passt **dir** Montag? (the person asked is in the dative; learn more in [Personal pronouns](#a1-grammar-pronouns-personalpronomen))
+- Using *du* after *passt*: the person asked is in the dative, as [personal pronouns](#a1-grammar-pronouns-personalpronomen) shows. It is Passt **dir** Montag? and Passt **Ihnen** Montag?
+- Reading *halb neun* as 9:30: *halb* names the coming hour, as [Tell the time and day](#a1-how-to-tell-the-time-and-day) explains. It is **8:30**.
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-how-to-tell-the-time-and-day
-a1-grammar-prepositions-temporale-praepositionen
 a1-grammar-pronouns-personalpronomen
+a1-grammar-prepositions-temporale-praepositionen
+a1-how-to-make-a-phone-call
 :::
