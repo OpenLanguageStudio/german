@@ -16,7 +16,7 @@ myst:
 
 Describing a flat in German takes three verbs. *Haben* counts the rooms, *es gibt* (there is) names what is there, and *sein* says what each room is like.
 
-German counts only the living room and the bedrooms as *Zimmer*. *Meine Wohnung hat zwei Zimmer* usually means a living room and one bedroom, plus a kitchen and a bathroom. Such a flat is a *Zweizimmerwohnung*, a two-room flat. [Home](#a1-topics-home-1) has the words for the rooms and the furniture.
+German counts only the living room and the bedrooms as *Zimmer*. *Meine Wohnung hat zwei Zimmer* usually means a living room and one bedroom, plus a kitchen and a bathroom. Such a flat is a *Zweizimmerwohnung*, a two-room flat.
 
 :::{admonition} When to use it
 :class: note
@@ -176,7 +176,7 @@ Die Wohnung gefällt mir.
 
 ## Asking about a home
 
-*Wie viele Zimmer hat deine Wohnung?* asks the size, and *Wie ist deine Wohnung?* asks what it is like. With *Sie*, "your" is *Ihre*: *Wie viele Zimmer hat Ihre Wohnung?*
+*Wie viele Zimmer hat deine Wohnung?* asks the size, and *Wie ist deine Wohnung?* asks what it is like. With *Sie*, "your" is *Ihre* instead of *deine*.
 
 :::::{tab-set}
 
