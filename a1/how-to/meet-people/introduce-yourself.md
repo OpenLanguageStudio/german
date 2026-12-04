@@ -18,17 +18,14 @@ Introducing yourself in German takes a handful of short sentences: a name, where
 
 Who is listening decides the questions. Adults met for the first time, staff in offices and shops, and new colleagues get the formal *Sie*. Friends, family, children and other people in a course get the informal *du*. The sentences about oneself stay the same either way. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers the choice in full.
 
-## When to use it
+:::{admonition} When to use it
+:class: note
+- [Evening German course](#a1-topics-evening-german-course)
+- [First day at a new job](#a1-topics-first-day-at-a-new-job)
+- [Birthday party](#a1-topics-birthday-party)
+:::
 
-- Meeting someone for the first time (course, work, neighbours, a party)
-- Checking in somewhere and giving personal details
-- Answering the most common first questions people ask a learner
-
-## Key phrases
-
-### Name, origin and home
-
-A name comes with *Ich bin* or *Ich heiße*, and both are everyday German. Three more {term}`verbs <verb>` carry the rest: *kommen* (to come), *wohnen* (to live) and *sprechen* (to speak).
+## Name, origin and home
 
 | Phrase | Notes |
 |---|---|
@@ -42,43 +39,94 @@ A name comes with *Ich bin* or *Ich heiße*, and both are everyday German. Three
 | {stack}`Freut mich! \| Nice to meet you!` | the reply to any introduction |
 | {stack}`Mich auch! \| Me too!` | the reply to *Freut mich* |
 
-### Asking back
+With *Sie*, people often add their surname and are then called *Frau Haddad* or *Herr Kaya*. With *du*, the first name is enough.
 
-Each question starts with a question word, *wie* (how), *woher* (where from) or *wo* (where), and the verb comes next. [Questions](#a1-grammar-sentence-structure-fragen) has the full set and the word order. With *Sie* the verb ends in *-en*. With *du* it ends in *-st*, as in *Wie heißt du?* and *Woher kommst du?*
+:::{culture-note}
+In formal settings Germans often give only their surname, *Ich heiße Haddad*, and shake hands at a first meeting.
+:::
+
+:::{audio-examples}
+:track: a1/how-to/introduce-yourself
+:mode: examples
+:presenters: lina
+:title: Sich vorstellen
+:title-en: Introduce yourself
+:tags: introductions, personal details
+
+Ich bin Lina.
+: I'm Lina.
+
+Ich heiße Lina Haddad.
+: My name is Lina Haddad.
+
+Mein Name ist Haddad.
+: My name is Haddad.
+
+Mein Name ist Lina Haddad.
+: My name is Lina Haddad.
+
+Ich komme aus Syrien.
+: I'm from Syria.
+
+Ich komme aus Damaskus.
+: I'm from Damascus.
+
+Ich wohne in Berlin.
+: I live in Berlin.
+
+Ich wohne in Neukölln.
+: I live in Neukölln.
+
+Ich bin einundvierzig.
+: I'm forty-one.
+
+Ich bin einundvierzig Jahre alt.
+: I'm forty-one years old.
+
+Ich spreche Arabisch und Deutsch.
+: I speak Arabic and German.
+
+Ich spreche auch Englisch.
+: I speak English too.
+
+Freut mich!
+: Nice to meet you!
+
+Freut mich, Frau Berger.
+: Nice to meet you, Ms Berger.
+
+Mich auch!
+: Me too!
+
+Freut mich auch.
+: Nice to meet you too.
+:::
+
+## Asking back
+
+Each question starts with a question word, *wie* (how), *woher* (where from) or *wo* (where), and the verb comes next. [Questions](#a1-grammar-sentence-structure-fragen) has the full set and the word order. With *Sie* the verb ends in *-en*, and with *du* it ends in *-st*.
 
 :::::{tab-set}
 
 ::::{tab-item} Formal (Sie)
 :::{ol-examples}
-:presenters: maria
-Wie heißen Sie?
-: What's your name?
+:presenters: roman
+Woher {verb}`kommen` Sie?
+: Where are you from? (formal)
 
-Woher kommen Sie?
-: Where are you from?
-
-Wo wohnen Sie?
-: Where do you live?
-
-Wie alt sind Sie?
-: How old are you?
+Wo {verb}`wohnen` Sie?
+: Where do you live? (formal)
 :::
 ::::
 
 ::::{tab-item} Informal (du)
 :::{ol-examples}
-:presenters: emilia
-Hallo! Wie heißt du?
-: Hi! What's your name?
+:presenters: roman
+Woher {verb}`kommst` du?
+: Where are you from? (informal)
 
-Woher kommst du?
-: Where are you from?
-
-Wo wohnst du?
-: Where do you live?
-
-Wie alt bist du?
-: How old are you?
+Wo {verb}`wohnst` du?
+: Where do you live? (informal)
 :::
 ::::
 
@@ -86,105 +134,58 @@ Wie alt bist du?
 
 *Und Sie?* or *Und du?* turns the last question around without repeating it.
 
-## A formal introduction
-
-With *Sie*, people often add their surname and are then called *Frau Haddad* or *Herr Kaya*. Here Maria Berger meets Lina Haddad for the first time.
-
-:::{culture-note}
-In formal settings Germans often give only their surname, *Ich heiße Haddad*, and shake hands at a first meeting. With *du*, the first name is enough.
-:::
-
-:::{audio-examples}
-:track: a1/how-to/introduce-yourself
-:mode: pairs
-:presenters: maria, lina
-:title: Sich vorstellen
-:title-en: Introduce yourself
-:tags: introductions, personal details, formal
-
-Guten Abend!
-: Good evening!
-Guten Abend!
-: Good evening!
-
-Wie heißen Sie?
-: What's your name?
-Ich heiße Lina Haddad.
-: My name is Lina Haddad.
-
-Woher kommen Sie?
-: Where are you from?
-Ich komme aus Syrien, aus Damaskus.
-: I'm from Syria, from Damascus.
-
-Wo wohnen Sie?
-: Where do you live?
-Ich wohne in Berlin, in Neukölln.
-: I live in Berlin, in Neukölln.
-
-Wie alt sind Sie?
-: How old are you?
-Ich bin einundvierzig.
-: I'm forty-one.
-
-Welche Sprachen sprechen Sie?
-: Which languages do you speak?
-Ich spreche Arabisch, Englisch und Deutsch.
-: I speak Arabic, English and German.
-
-Freut mich, Frau Haddad.
-: Nice to meet you, Ms Haddad.
-Freut mich auch, Frau Berger.
-: Nice to meet you too, Ms Berger.
-:::
-
-## An informal introduction
-
-Between people of the same age, at a party or in a course, *du* comes straight away and a first name is all anyone gives. Here Julia meets Deniz.
-
 :::{audio-examples}
 :track: a1/how-to/introduce-yourself-informally
-:mode: pairs
-:presenters: emilia, deniz
-:title: Sich vorstellen mit du
-:title-en: Introduce yourself informally
-:tags: introductions, personal details, informal
+:mode: examples
+:presenters: roman
+:title: Und Sie? Und du?
+:title-en: Ask back
+:tags: introductions, personal details
 
-Hallo! Wie heißt du?
-: Hi! What's your name?
-Ich bin Deniz. Und du?
-: I'm Deniz. And you?
+Wie heißen Sie?
+: What's your name? (formal)
 
-Ich bin Julia. Freut mich!
-: I'm Julia. Nice to meet you!
-Mich auch!
-: Me too!
+Wie heißt du?
+: What's your name? (informal)
+
+Woher kommen Sie?
+: Where are you from? (formal)
 
 Woher kommst du?
-: Where are you from?
-Ich komme aus Berlin.
-: I'm from Berlin.
+: Where are you from? (informal)
 
-Und deine Familie?
-: And your family?
-Meine Familie kommt aus der Türkei.
-: My family is from Turkey.
+Wo wohnen Sie?
+: Where do you live? (formal)
 
 Wo wohnst du?
-: Where do you live?
-Ich wohne in Kreuzberg.
-: I live in Kreuzberg.
+: Where do you live? (informal)
+
+Wie alt sind Sie?
+: How old are you? (formal)
 
 Wie alt bist du?
-: How old are you?
-Ich bin zweiundzwanzig.
-: I'm twenty-two.
+: How old are you? (informal)
 
-Sprichst du Türkisch?
-: Do you speak Turkish?
-Ja, Türkisch und Deutsch.
-: Yes, Turkish and German.
+Welche Sprachen sprechen Sie?
+: Which languages do you speak? (formal)
 
+Sprichst du Deutsch?
+: Do you speak German? (informal)
+
+Und Sie?
+: And you? (formal)
+
+Und du?
+: And you? (informal)
+
+Ich bin Roman. Und du?
+: I'm Roman. And you?
+
+Ich komme aus der Ukraine. Und Sie?
+: I'm from Ukraine. And you?
+
+Ich wohne in Lichtenberg. Und du?
+: I live in Lichtenberg. And you?
 :::
 
 ## Summary
@@ -193,22 +194,23 @@ Ja, Türkisch und Deutsch.
 :class: note
 
 - *Ich bin …* and *Ich heiße …* both give a name. *Ich komme aus …*, *Ich wohne in …* and *Ich spreche …* give the rest.
-- The questions start with *wie*, *woher* or *wo*, or simply *Und Sie? / Und du?*
-- *Sie* is for adults met for the first time, *du* for friends and people in a course. The sentences about oneself don't change.
+- The questions start with *wie*, *woher* or *wo*, or simply *Und Sie?* or *Und du?*
+- *Sie* is for adults met for the first time, *du* for friends and people in a course. The sentences about yourself don't change.
 - *Freut mich* answers an introduction, and *Mich auch* answers *Freut mich*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich bin von England.* → Ich komme **aus** England. (origin takes *aus*; learn more in [Dative prepositions](#a1-grammar-prepositions-dativ-praepositionen))
-- *\*Wo kommst du?* → **Woher** kommst du? (origin asks "where from"; learn more in [Questions](#a1-grammar-sentence-structure-fragen))
-- *\*Ich komme aus Türkei.* → Ich komme aus **der** Türkei. (a few countries take an article; learn more in [Countries and languages](#a1-topics-countries-and-languages-index))
+- Giving origin with *von*: where someone comes from takes *aus*. It is Ich komme **aus** England.
+- Asking about origin with *wo*: *wo* asks where someone is, *woher* where they come from, as [Questions](#a1-grammar-sentence-structure-fragen) shows. It is **Woher** kommst du?
+- Leaving out a country's article: a few countries keep it, such as *die Türkei* and *die Ukraine*. [Countries and languages](#a1-topics-countries-and-languages-index) gives each country with its article. It is Ich komme aus **der** Ukraine.
 :::
 
 ## Related articles
 
 :::{related-articles}
 a1-grammar-sentence-structure-fragen
-a1-how-to-choose-between-du-and-sie
+a1-topics-countries-and-languages-index
+a1-how-to-talk-about-work-and-origin
 :::
