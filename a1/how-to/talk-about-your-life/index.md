@@ -19,4 +19,5 @@ say-what-you-can-do
 say-what-you-think
 say-how-you-feel
 talk-about-the-weather
+talk-about-learning-german
 ```
