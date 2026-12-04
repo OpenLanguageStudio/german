@@ -200,8 +200,8 @@ Bringst du Weinblätter mit?
 Ich bringe Kuchen mit.
 : I'll bring cake.
 
-Danke, Tobias!
-: Thanks, Tobias!
+Danke, Lina!
+: Thanks, Lina!
 
 Bis Sonntag, Lina!
 : See you on Sunday, Lina!
