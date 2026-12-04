@@ -16,7 +16,7 @@ myst:
 
 Buying a train ticket in German starts with the destination: *Ich hätte gern eine Fahrkarte nach Hamburg.* The questions that follow are about one way or return, the day, the price and how to pay.
 
-At a counter the conversation keeps the same order almost every time. The person selling asks *Einfach oder hin und zurück?* (one way or return?) and then when. The price comes next, and the ticket last. Knowing the order makes each question easier to catch. Machines and apps ask the same questions on a screen.
+At a counter the conversation keeps the same order almost every time. The person selling asks *Einfach oder hin und zurück?* (one way or return?) and then when. The price comes next, and the ticket last. Knowing the order makes each question easier to catch. Machines and apps usually ask similar questions on a screen.
 
 :::{admonition} When to use it
 :class: note
