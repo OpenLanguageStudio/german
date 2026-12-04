@@ -6,13 +6,13 @@ myst:
   html_meta:
     description: "The top 10 German verbs that form the Perfekt with sein: sein, werden, passieren and seven more, each with its present, Perfekt and Präteritum forms."
     keywords: "sein verbs, german perfekt, past participle, gegangen, gekommen, german verbs"
-    "property=og:title": "Sein verbs: Top 10"
+    "property=og:title": "Verbs with sein: Top 10"
     "property=og:description": "The top 10 German verbs that form the Perfekt with sein: sein, werden, passieren and seven more, each with its present, Perfekt and Präteritum forms."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-vocabulary-sein-verbs-1)=
-# *Sein* verbs: Top 10
+# Verbs with *sein*: Top 10
 
 ## The words
 
@@ -33,7 +33,7 @@ myst:
 :track: a1/vocabulary/sein-verbs-1
 :presenters: jonas
 :title: Verben mit sein: Top 10
-:title-en: Sein Verbs: Top 10
+:title-en: Verbs with sein: Top 10
 :tags: Perfekt, past participle, present tense
 
 Ich bin heute im Café.

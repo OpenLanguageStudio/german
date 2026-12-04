@@ -45,7 +45,7 @@ The most common irregular verbs, ten to a pack.
 The most common separable verbs, ten to a pack.
 :::
 
-:::{grid-item-card} *Sein* verbs
+:::{grid-item-card} Verbs with *sein*
 :link: sein-verbs/index
 :link-type: doc
 

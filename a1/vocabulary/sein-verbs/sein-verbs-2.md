@@ -6,13 +6,14 @@ myst:
   html_meta:
     description: "German verbs 11 to 20 that form the Perfekt with sein: fallen, landen, aufwachen and seven more, each with its present, Perfekt and Präteritum forms."
     keywords: "sein verbs, german perfekt, past participle, aufgestanden, eingeschlafen, german verbs"
-    "property=og:title": "Sein verbs: 11 to 20"
+    "property=og:title": "Verbs with sein: 11 to 20"
     "property=og:description": "German verbs 11 to 20 that form the Perfekt with sein: fallen, landen, aufwachen and seven more, each with its present, Perfekt and Präteritum forms."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-vocabulary-sein-verbs-2)=
-# *Sein* verbs: 11 to 20
+<!-- OL-S1 bent: the series title names its rule, Verbs with sein, and the rank suffix makes it six words -->
+# Verbs with *sein*: 11 to 20
 
 ## The words
 
@@ -33,7 +34,7 @@ myst:
 :track: a1/vocabulary/sein-verbs-2
 :presenters: stefan
 :title: Verben mit sein: 11 bis 20
-:title-en: Sein Verbs: 11 to 20
+:title-en: Verbs with sein: 11 to 20
 :tags: Perfekt, past participle, present tense
 
 Im Winter fällt hier viel Schnee.
