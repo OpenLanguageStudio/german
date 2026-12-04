@@ -4,200 +4,277 @@ tags: [work, personal details]
 skills: [a1-talk-about-life, a1-meet-people]
 myst:
   html_meta:
-    description: "How to talk about work and origin in German: Was machst du beruflich?, Ich arbeite als, Ich komme aus and seit, in Sie and du."
-    keywords: "talking about work in german, was machst du beruflich, was sind sie von beruf, ich arbeite als, ich arbeite bei, woher kommst du"
+    description: "How to talk about work and origin in German: Ich bin Lehrerin, Ich arbeite bei …, Ich wohne seit … in …, and the questions in Sie and du."
+    keywords: "talking about work in german, was machst du beruflich, was sind sie von beruf, ich arbeite als, ich arbeite bei, wie lange wohnst du schon"
     "property=og:title": "Talk about work and origin"
-    "property=og:description": "How to talk about work and origin in German: Was machst du beruflich?, Ich arbeite als, Ich komme aus and seit, in Sie and du."
+    "property=og:description": "How to talk about work and origin in German: Ich bin Lehrerin, Ich arbeite bei …, Ich wohne seit … in …, and the questions in Sie and du."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-how-to-talk-about-work-and-origin)=
 # Talk about work and origin
 
-Talking about work in German comes straight after the names in most first conversations. The questions are what someone does, where they work, where they come from and how long they have lived here.
+Talking about work in German usually comes straight after the names. Then people ask where someone was born and how long they have lived here.
 
-## When to use it
+A job needs only *Ich bin* or *Ich arbeite als*, and with a company *Ich arbeite bei* names the employer. The country or city comes with *Ich komme aus …*, which [Introduce yourself](#a1-how-to-introduce-yourself) teaches. This page adds the words for a longer answer: where someone was born, where the family lives and how long they have been here.
 
-- The natural follow-up questions after names are exchanged
-- Job-related small talk at courses, at work, at a party or with neighbours
-- Explaining one's background as a newcomer
+:::{admonition} When to use it
+:class: note
+- [Small talk at a party](#a1-topics-small-talk-at-a-party)
+- [First day at work](#a1-topics-first-day-at-work)
+- [Meeting the neighbours](#a1-topics-meeting-the-neighbours)
+:::
 
-## Key phrases
-
-### Work
-
-A job comes straight after *Ich bin*, with no word for *a*: *Ich bin Fotograf* (I'm a photographer). *Ich arbeite als Fotograf* says the same thing. Most jobs also have a female form in *-in*, so a woman says *Ich bin Lehrerin*. [Work](#a1-topics-work-1) lists the common ones.
+## Naming the job & workplace
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich bin … \| I'm a …` | the job, with no article |
-| {stack}`Ich arbeite als … \| I work as a …` | the job again, with no article |
-| {stack}`Ich bin von Beruf … \| I'm a … by profession.` | {bdg-light}`formal`, echoes *Was sind Sie von Beruf?* |
+| {stack}`Ich bin … \| I'm a …` | the job with no article: *Ich bin Fotograf* |
+| {stack}`Ich arbeite als … \| I work as a …` | again with no article |
+| {stack}`Ich bin von Beruf … \| I'm a … by profession.` | {bdg-light}`formal`, the answer to *Was sind Sie von Beruf?* |
 | {stack}`Ich arbeite bei … \| I work at …` | a company: *bei Siemens* |
 | {stack}`Ich arbeite in … \| I work in …` | a place: *in einem Café*, *in einer Praxis* |
+| {stack}`Ich arbeite an … \| I work at …` | a school or a university: *an einer Schule* |
 | {stack}`Ich studiere … \| I'm studying …` | the subject: *Ich studiere Informatik* |
 
-A company follows *Ich arbeite bei*, as in *Ich arbeite bei Studio Brandt*. A place follows *Ich arbeite in*.
+Most jobs have a female form ending in *-in*. A man is *Journalist* and a woman is *Journalistin*:
 
-### Asking about work and origin
+:::{ol-examples}
+:presenters: lukas
+Meine Schwester ist Journalist{noun}`in`.
+: My sister is a journalist.
+:::
 
-With *Sie* the questions are *Was sind Sie von Beruf?* or *Was machen Sie beruflich?* (What do you do for a living?). With *du*, people ask *Was machst du beruflich?* and *Woher kommst du?* [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers which one fits.
+[Work](#a1-topics-work-1) lists the common jobs in both forms.
+
+:::{audio-examples}
+:track: a1/how-to/talk-about-work-and-origin
+:mode: examples
+:presenters: lukas
+:title: Über den Beruf sprechen
+:title-en: Talk about work
+:tags: work, personal details
+
+Ich bin Student.
+: I'm a student.
+
+Ich studiere Informatik.
+: I'm studying computer science.
+
+Ich studiere an der TU Berlin.
+: I'm studying at the TU Berlin.
+
+Ich arbeite auch.
+: I work too.
+
+Ich arbeite als Werkstudent.
+: I work as a working student.
+
+Ich arbeite bei Anpfiff.
+: I work at Anpfiff.
+
+Anpfiff ist eine kleine Firma in Friedrichshain.
+: Anpfiff is a small company in Friedrichshain.
+
+Wir machen eine App für Fußball.
+: We make an app for football.
+
+Ich arbeite gern bei Anpfiff.
+: I like working at Anpfiff.
+
+Mein Kollege Sam ist Softwareentwickler.
+: My colleague Sam is a software developer.
+
+Meine Schwester ist Journalistin.
+: My sister is a journalist.
+
+Sie arbeitet bei einer Zeitung.
+: She works for a newspaper.
+
+Meine Mutter ist von Beruf Lehrerin.
+: My mother is a teacher by profession.
+
+Sie arbeitet an einer Schule in Schöneberg.
+: She works at a school in Schöneberg.
+
+Mein Freund Deniz ist Barista.
+: My friend Deniz is a barista.
+
+Er arbeitet in einem Café am Kanal.
+: He works in a café by the canal.
+
+Er macht den ganzen Tag Kaffee.
+: He makes coffee all day.
+:::
+
+## Origin & time in a place
+
+| Phrase | Notes |
+|---|---|
+| {stack}`Ich bin in … geboren. \| I was born in …` | *geboren* goes to the end |
+| {stack}`Ich komme ursprünglich aus … \| I'm originally from …` | after a move: *ursprünglich* means "originally" |
+| {stack}`Meine Familie wohnt in … \| My family lives in …` | *noch* adds "still": *wohnt noch in …* |
+| {stack}`Ich wohne seit … in … \| I've lived in … for …` | present tense, where English says *I've lived* |
+| {stack}`Ich lebe seit … in Deutschland. \| I've lived in Germany for …` | *leben* is common for a country |
+| {stack}`seit acht Jahren \| for eight years` | *Jahr* becomes *Jahren* and *Monat* becomes *Monaten* after *seit* |
+
+German uses the present tense for something that began in the past and is still going on. *Seit* gives the time, and the verb stays in the present:
+
+:::{ol-examples}
+:presenters: max
+Ich {verb}`wohne` {prep}`seit` acht Jahren in Berlin.
+: I've lived in Berlin for eight years.
+:::
+
+:::{culture-note}
+Many people in Berlin grew up somewhere else, so the answer to *Woher kommst du?* is often another German city. Someone born in the city is sometimes called, half as a joke, *ein echter Berliner*.
+:::
+
+:::{audio-examples}
+:track: a1/how-to/talk-about-work-and-origin-informally
+:mode: examples
+:presenters: max
+:title: Woher kommst du?
+:title-en: Where are you from?
+:tags: personal details
+
+Ich komme ursprünglich aus Stuttgart.
+: I'm originally from Stuttgart.
+
+Ich bin in Stuttgart geboren.
+: I was born in Stuttgart.
+
+Meine Familie wohnt noch in Stuttgart.
+: My family still lives in Stuttgart.
+
+Ich wohne seit acht Jahren in Berlin.
+: I've lived in Berlin for eight years.
+
+Ich bin seit acht Jahren in Berlin.
+: I've been in Berlin for eight years.
+
+Jetzt wohne ich in Neukölln.
+: Now I live in Neukölln.
+
+Ich lebe gern in Berlin.
+: I like living in Berlin.
+
+Mein Freund Deniz ist in Berlin geboren.
+: My friend Deniz was born in Berlin.
+
+Seine Familie kommt ursprünglich aus der Türkei.
+: His family is originally from Turkey.
+
+Er ist ein echter Berliner.
+: He's a real Berliner.
+
+Ich bin kein echter Berliner.
+: I'm not a real Berliner.
+
+Roman kommt aus der Ukraine.
+: Roman is from Ukraine.
+
+Er lebt seit zwölf Jahren in Deutschland.
+: He's lived in Germany for twelve years.
+
+Seine Mutter wohnt seit vier Jahren in Berlin.
+: His mother has lived in Berlin for four years.
+
+Viele Leute in Berlin kommen aus einer anderen Stadt.
+: A lot of people in Berlin come from another city.
+:::
+
+## Asking about work & origin
+
+*Was machen Sie beruflich?* and *Was sind Sie von Beruf?* both ask what someone does for a living. *Wie lange …?* and *Seit wann …?* ask how long, and *schon* (already) is usually added: *Wie lange wohnst du schon in Berlin?* The questions are the same with *Sie* and with *du*. Only the verb ending and the word for "you" change. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers which one to use.
 
 :::::{tab-set}
 
 ::::{tab-item} Formal (Sie)
 :::{ol-examples}
 :presenters: maria
-Was machen Sie beruflich?
+Was {verb}`machen` {pronoun}`Sie` beruflich?
 : What do you do for a living?
 
-Arbeiten Sie bei einer Zeitung?
-: Do you work for a newspaper?
+Wo {verb}`sind` {pronoun}`Sie` geboren?
+: Where were you born?
 
-Woher kommen Sie?
-: Where are you from?
+Wie lange {verb}`wohnen` {pronoun}`Sie` schon in Berlin?
+: How long have you lived in Berlin?
 :::
 ::::
 
 ::::{tab-item} Informal (du)
 :::{ol-examples}
-:presenters: lukas
-Was machst du beruflich?
+:presenters: maria
+Was {verb}`machst` {pronoun}`du` beruflich?
 : What do you do for a living?
 
-Wo arbeitest du?
-: Where do you work?
+Wo {verb}`bist` {pronoun}`du` geboren?
+: Where were you born?
 
-Woher kommst du?
-: Where are you from?
+Wie lange {verb}`wohnst` {pronoun}`du` schon in Berlin?
+: How long have you lived in Berlin?
 :::
 ::::
 
 :::::
 
-### Origin
-
-Origin takes *aus* before a country or a city. A few countries take an article after it, as in *aus der Ukraine*, and [Countries and languages](#a1-topics-countries-and-languages-index) lists them.
-
-| Phrase | Notes |
-|---|---|
-| {stack}`Ich komme aus … \| I'm from …` | a country or a city |
-| {stack}`Ich wohne seit … in … \| I've lived in … for …` | present tense, where English says *I've lived* |
-| {stack}`seit acht Jahren \| for eight years` | *Jahr* becomes *Jahren* after *seit* |
-
-## A conversation with *Sie*
-
-Two adults who meet for the first time use *Sie*. The answers about work and home are the same as with *du*. Only the questions change, and *Und Sie?* turns a question around.
-
 :::{audio-examples}
-:track: a1/how-to/talk-about-work-and-origin
-:mode: pairs
-:presenters: maria, roman
-:title: Über Beruf und Herkunft sprechen
-:title-en: Talk about work and origin
-:tags: work, personal details, formal
+:track: a1/how-to/talk-about-work-and-origin-questions
+:mode: examples
+:presenters: maria
+:title: Fragen zu Beruf und Herkunft
+:title-en: Questions about work and origin
+:tags: work, personal details
 
 Was machen Sie beruflich?
 : What do you do for a living?
-Ich bin Fotograf. Und Sie?
-: I'm a photographer. And you?
 
-Ich bin Lehrerin.
-: I'm a teacher.
-Was unterrichten Sie?
-: What do you teach?
+Was sind Sie von Beruf?
+: What's your job?
 
-Deutsch und Geschichte.
-: German and history.
-Das ist interessant.
-: That's interesting.
+Wo arbeiten Sie?
+: Where do you work?
 
-Am Abend unterrichte ich auch Deutsch für Erwachsene.
-: In the evening I also teach German to adults.
-Meine Mutter lernt auch Deutsch!
-: My mother is learning German too!
+Was studieren Sie?
+: What are you studying?
 
-Arbeiten Sie bei einer Zeitung?
-: Do you work for a newspaper?
-Nein, ich arbeite für Zeitungen und für Firmen.
-: No, I work for newspapers and for companies.
+Woher kommen Sie ursprünglich?
+: Where are you originally from?
 
-Woher kommen Sie?
-: Where are you from?
-Ich komme aus der Ukraine. Und Sie?
-: I'm from Ukraine. And you?
+Wo sind Sie geboren?
+: Where were you born?
 
-Ich komme aus Polen.
-: I'm from Poland.
 Wie lange wohnen Sie schon in Berlin?
 : How long have you lived in Berlin?
 
-Seit dreiunddreißig Jahren. Und Sie?
-: For thirty-three years. And you?
-Seit zwölf Jahren.
-: For twelve years.
-:::
-
-## A conversation with *du*
-
-Between people of a similar age, at a party or a sports club, *du* comes straight away. The verb ends in *-st* after *du*: *Was machst du?*, *Wo arbeitest du?*
-
-:::{culture-note}
-Many people in Berlin grew up somewhere else, so *Woher kommst du?* often gets another German city as its answer. Someone born in the city is sometimes greeted, half joking, as *ein echter Berliner*.
-:::
-
-:::{audio-examples}
-:track: a1/how-to/talk-about-work-and-origin-informally
-:mode: pairs
-:presenters: lukas, max
-:title: Über Beruf und Herkunft sprechen mit du
-:title-en: Talk about work and origin informally
-:tags: work, personal details, informal
+Seit wann sind Sie in Deutschland?
+: How long have you been in Germany?
 
 Was machst du beruflich?
 : What do you do for a living?
-Ich bin Grafikdesigner.
-: I'm a graphic designer.
 
 Wo arbeitest du?
 : Where do you work?
-Ich arbeite bei Studio Brandt.
-: I work at Studio Brandt.
 
-Und was machst du da?
-: And what do you do there?
-Ich mache Logos für Firmen.
-: I make logos for companies.
-
-Ich studiere Informatik.
-: I'm studying computer science.
 Arbeitest du auch?
 : Do you work too?
 
-Ja, ich arbeite bei einer kleinen Firma.
-: Yes, I work at a small company.
-Was macht die Firma?
-: What does the company do?
+Was studierst du?
+: What are you studying?
 
-Eine App für Fußball.
-: An app for football.
-Cool!
-: Cool!
+Woher kommst du ursprünglich?
+: Where are you originally from?
 
-Woher kommst du?
-: Where are you from?
-Ich komme aus Stuttgart.
-: I'm from Stuttgart.
+Wo bist du geboren?
+: Where were you born?
 
 Wie lange wohnst du schon in Berlin?
 : How long have you lived in Berlin?
-Ich wohne seit acht Jahren in Berlin.
-: I've lived in Berlin for eight years.
 
-Ich komme aus Berlin.
-: I'm from Berlin.
-Ein echter Berliner!
-: A real Berliner!
+Seit wann bist du in Deutschland?
+: How long have you been in Germany?
 :::
 
 ## Summary
@@ -206,23 +283,24 @@ Ein echter Berliner!
 :class: note
 
 - A job follows *Ich bin* or *Ich arbeite als* with no article: *Ich bin Fotograf.*
-- A company takes *bei*, a place takes *in*: *bei Studio Brandt*, *in einem Café*.
-- *Ich komme aus …* gives origin, and *seit* with the present tense says how long: *Ich wohne seit acht Jahren in Berlin.*
-- *Was sind Sie von Beruf?* and *Was machst du beruflich?* ask about work.
+- Most jobs have a female form in *-in*: *Lehrer*, *Lehrerin*.
+- A company takes *bei*, a place takes *in*, a school takes *an*: *bei Anpfiff*, *in einem Café*, *an einer Schule*.
+- *Seit* with the present tense says how long: *Ich wohne seit acht Jahren in Berlin.*
+- *Was machen Sie beruflich?* and *Wie lange wohnen Sie schon hier?* are the usual questions.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich bin ein Fotograf.* → Ich bin **Fotograf**. (no article before a job)
-- *\*Ich bin Lehrer.*, said by a woman → Ich bin Lehrer**in**. (most jobs have a female form)
-- *\*Ich wohne in Berlin für acht Jahre.* → Ich wohne **seit** acht Jahren in Berlin. (learn more in [Temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen))
+- Putting *ein* before a job: a job after *ich bin* takes no article. It is Ich bin **Fotograf**.
+- Using the male form for a woman: most jobs add *-in* for a woman. A woman says Ich bin Lehrer**in**.
+- Using *für* and the past for "have lived for": German uses [*seit*](#a1-grammar-prepositions-temporale-praepositionen) and the present. It is Ich **wohne seit** acht Jahren in Berlin.
 :::
 
 ## Related articles
 
 :::{related-articles}
 a1-how-to-introduce-yourself
-a1-grammar-articles-artikel
+a1-topics-work-1
 a1-grammar-prepositions-temporale-praepositionen
 :::
