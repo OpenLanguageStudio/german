@@ -115,7 +115,7 @@ Danke schön.
 | {stack}`Darf ich …? \| May I …?` | also fine with friends; sounds a little more careful |
 | {stack}`…, ist das okay? \| …, is that okay?` | first says what one wants to do, then asks |
 
-With *du*, only the word for "your" changes: *dein* instead of *Ihr*.
+With *du*, the word for "your" is *dein* instead of *Ihr*, and the question stays the same.
 
 :::{audio-examples}
 :track: a1/how-to/ask-for-permission-informally
