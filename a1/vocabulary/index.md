@@ -14,6 +14,7 @@ Word packs in series, verbs first, then adjectives, then prepositions. Each pack
 regular-verbs/index
 irregular-verbs/index
 separable-verbs/index
+sein-verbs/index
 accusative-verbs/index
 dative-verbs/index
 adjectives/index
@@ -42,6 +43,13 @@ The most common irregular verbs, ten to a pack.
 :link-type: doc
 
 The most common separable verbs, ten to a pack.
+:::
+
+:::{grid-item-card} *Sein* verbs
+:link: sein-verbs/index
+:link-type: doc
+
+The most common verbs that form the Perfekt with *sein*.
 :::
 
 :::{grid-item-card} Accusative verbs
