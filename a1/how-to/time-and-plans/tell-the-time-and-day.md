@@ -22,7 +22,7 @@ Each kind of time takes its own small word in front. *Um* goes before a clock ti
 :class: note
 - [Asking the time in the street](#a1-topics-asking-the-time-in-the-street)
 - [At the station](#a1-topics-at-the-station)
-- [Planning a birthday party](#a1-topics-birthday-party)
+- [Birthday party](#a1-topics-birthday-party)
 :::
 
 ## Asking and telling the time

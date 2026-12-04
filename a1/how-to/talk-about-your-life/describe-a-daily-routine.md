@@ -20,7 +20,7 @@ A sentence can start with the time or with *dann*. The verb still comes second, 
 
 :::{admonition} When to use it
 :class: note
-- [Morning in a shared flat](#a1-topics-morning-in-a-shared-flat)
+- [Life in a shared flat](#a1-topics-life-in-a-shared-flat)
 - [Lunch with colleagues](#a1-topics-lunch-with-colleagues)
 :::
 

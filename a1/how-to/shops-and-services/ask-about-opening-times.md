@@ -21,7 +21,7 @@ There are two ways to ask. *Wann haben Sie geöffnet?* asks about the hours. *Wa
 :::{admonition} When to use it
 :class: note
 - [Hours at the pharmacy](#a1-topics-at-the-pharmacy)
-- [Sunday at the late-night shop](#a1-topics-at-the-spaeti)
+- [Sunday at the kiosk](#a1-topics-at-a-kiosk)
 :::
 
 ## Asking a shop

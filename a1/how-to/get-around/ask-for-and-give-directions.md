@@ -21,7 +21,6 @@ Asking is the easy half. The answer arrives at full speed, often with a pointing
 :::{admonition} When to use it
 :class: note
 - [Lost in a new town](#a1-topics-lost-in-a-new-town)
-- [Finding an address](#a1-topics-finding-an-address)
 - [Helping a tourist](#a1-topics-helping-a-tourist)
 :::
 

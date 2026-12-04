@@ -20,7 +20,7 @@ The answers use a few verbs that every learner knows: *lernen* (learn), *machen*
 
 :::{admonition} When to use it
 :class: note
-- [First evening of a German course](#a1-topics-first-evening-of-a-german-course)
+- [Evening German course](#a1-topics-evening-german-course)
 - [Meeting the neighbours](#a1-topics-meeting-the-neighbours)
 - [Signing up for a course](#a1-topics-signing-up-for-a-course)
 :::

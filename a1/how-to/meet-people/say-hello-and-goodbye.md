@@ -23,7 +23,7 @@ German greetings open almost every exchange, at a bakery counter as much as amon
 - [Lunch at a bakery](#a1-topics-at-a-bakery)
 - [At the doctor's](#a1-topics-at-the-doctors)
 - [Meeting the neighbours](#a1-topics-meeting-the-neighbours)
-- [Dinner at a friend's](#a1-topics-dinner-at-a-friends)
+- [Dinner at a friend's home](#a1-topics-dinner-at-a-friends-home)
 :::
 
 ## Greetings with *Sie*

@@ -21,7 +21,7 @@ A yes can be one word. Saying no politely in German takes three parts: *leider* 
 :::{admonition} When to use it
 :class: note
 - [Sunday coffee and cake](#a1-topics-sunday-coffee-and-cake)
-- [A birthday party](#a1-topics-birthday-party)
+- [Birthday party](#a1-topics-birthday-party)
 - [Dinner at a friend's home](#a1-topics-dinner-at-a-friends-home)
 :::
 

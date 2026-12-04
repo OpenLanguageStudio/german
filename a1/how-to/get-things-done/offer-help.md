@@ -22,7 +22,7 @@ An offer is either help with a job, such as a heavy bag, or a thing, such as a d
 :class: note
 - [Meeting the neighbours](#a1-topics-meeting-the-neighbours)
 - [On a train](#a1-topics-on-a-train)
-- [Guests for dinner](#a1-topics-guests-for-dinner)
+- [Dinner at a friend's home](#a1-topics-dinner-at-a-friends-home)
 :::
 
 ## Offering help

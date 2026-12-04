@@ -22,7 +22,7 @@ These phrases are for reading and listening, not for saying. Nobody expects a le
 :class: note
 - [Closed shop door](#a1-topics-closed-shop-door)
 - [At the station](#a1-topics-at-the-station)
-- [On the underground](#a1-topics-on-the-underground)
+- [On the U-Bahn](#a1-topics-on-the-u-bahn)
 :::
 
 ## Reading signs on doors and in shops

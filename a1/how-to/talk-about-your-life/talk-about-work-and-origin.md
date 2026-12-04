@@ -21,7 +21,7 @@ A job needs only *Ich bin* or *Ich arbeite als*, and with a company *Ich arbeite
 :::{admonition} When to use it
 :class: note
 - [Small talk at a party](#a1-topics-small-talk-at-a-party)
-- [First day at work](#a1-topics-first-day-at-work)
+- [First day at a new job](#a1-topics-first-day-at-a-new-job)
 - [Meeting the neighbours](#a1-topics-meeting-the-neighbours)
 :::
 

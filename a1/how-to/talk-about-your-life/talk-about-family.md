@@ -20,7 +20,7 @@ Talking about family in German needs a few words for people and two verbs, *habe
 
 :::{admonition} When to use it
 :class: note
-- [Family photos at lunch](#a1-topics-family-photos-at-lunch)
+- [Showing family photos](#a1-topics-showing-family-photos)
 - [Meeting a partner's parents](#a1-topics-meeting-a-partners-parents)
 - [Sunday lunch with the family](#a1-topics-sunday-lunch-with-the-family)
 :::

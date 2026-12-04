@@ -20,7 +20,7 @@ The hotel needs a few facts before anything else: the nights, the number of peop
 
 :::{admonition} When to use it
 :class: note
-- [Booking a hotel by phone](#a1-topics-booking-a-hotel-room)
+- [Booking a hotel room](#a1-topics-booking-a-hotel-room)
 - [Hotel reception](#a1-topics-at-the-hotel-reception)
 :::
 

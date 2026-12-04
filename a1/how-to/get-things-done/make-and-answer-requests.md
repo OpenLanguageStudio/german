@@ -22,7 +22,7 @@ As in English, a request sounds friendlier as a question than as an order. Who i
 :class: note
 - [On a train](#a1-topics-on-a-train)
 - [At the office](#a1-topics-at-the-office)
-- [Sunday lunch at home](#a1-topics-sunday-lunch-at-home)
+- [Sunday lunch with the family](#a1-topics-sunday-lunch-with-the-family)
 :::
 
 ## Asking politely

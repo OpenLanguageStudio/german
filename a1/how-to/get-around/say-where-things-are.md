@@ -21,8 +21,8 @@ A place phrase is a small word for the position, such as *auf* (on) or *neben* (
 :::{admonition} When to use it
 :class: note
 - [Searching the flat](#a1-topics-searching-the-flat)
-- [Guests at home](#a1-topics-guests-at-home)
-- [Showing a neighbour around](#a1-topics-showing-a-neighbour-around)
+- [Dinner at a friend's home](#a1-topics-dinner-at-a-friends-home)
+- [Showing a visitor round](#a1-topics-showing-a-visitor-round)
 :::
 
 ## Finding things at home

@@ -21,8 +21,8 @@ These questions come from staff and officials, so they use *Sie*. The answers ca
 :::{admonition} When to use it
 :class: note
 - [Registering at the doctor's](#a1-topics-registering-at-the-doctors)
-- [Signing up for a German course](#a1-topics-signing-up-for-a-course)
-- [Registering at the citizens' office](#a1-topics-at-the-citizens-office)
+- [Signing up for a course](#a1-topics-signing-up-for-a-course)
+- [At the citizens' office](#a1-topics-at-the-citizens-office)
 - [Joining a gym](#a1-topics-joining-a-gym)
 :::
 

@@ -20,9 +20,9 @@ Talking about the weather in German needs one question, a few describing words a
 
 :::{admonition} When to use it
 :class: note
-- [Chatting with a neighbour](#a1-topics-chatting-with-a-neighbour)
+- [Small talk with a neighbour](#a1-topics-small-talk-with-a-neighbour)
 - [Planning a day out](#a1-topics-planning-a-day-out)
-- [Phone call with family abroad](#a1-topics-phone-call-with-family-abroad)
+- [Phoning the family](#a1-topics-phoning-the-family)
 :::
 
 ## Describing the weather
