@@ -33,7 +33,7 @@ The email uses *du* from the first line to the last, with *dir*, *dich* and *dei
 
 > Julia is in Vienna for a week. She travelled there by night train for her travel column, and her friend Roman writes to her from Berlin.
 
-Roman asks four short questions before he says anything about himself, so Julia has plenty to answer. His own news takes three sentences. *Vielleicht* (maybe) suggests a plan without pushing, and *Schreib mir bald!* asks for a reply. The *Betreff* is a short question, like a headline.
+Roman asks four short questions before he says anything about himself, so Julia has plenty to answer. His own news takes four sentences. *Vielleicht* (maybe) suggests a plan without pushing, and *Schreib mir bald!* asks for a reply. The *Betreff* (email heading) is a short question, like a headline.
 
 :::{audio-examples}
 :track: a1/writing/email-informal-1

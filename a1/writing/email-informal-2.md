@@ -14,7 +14,7 @@ myst:
 (a1-writing-email-informal-2)=
 # Inviting a friend over
 
-An invitation email to a friend says what is happening, on which day and at what time, then asks *Kannst du kommen?* The reply says thank you and yes.
+An invitation email to a friend in German says what is happening, on which day and at what time, then asks *Kannst du kommen?* The reply says thank you and yes.
 
 The *Einladung* (invitation) uses *du* and needs no new grammar. The occasion comes first, then the plan for the evening. The start time gets a sentence of its own, so nobody misses it. The reply opens with *Danke für die Einladung!* and gives the answer straight away. It then answers the rest of the invitation, point by point.
 
@@ -33,7 +33,7 @@ The *Einladung* (invitation) uses *du* and needs no new grammar. The occasion co
 
 > Max has his birthday on Saturday. He is having a party in his shared flat in Neukölln and writes to his friend Deniz.
 
-The *Betreff* already asks the question, so Deniz knows what the email wants before he opens it. The plan for the evening fits in two sentences. *Bring gern Lukas mit* invites a friend of Deniz's too. *Ich freue mich!* (I'm looking forward to it) ends the invitation warmly.
+The *Betreff* (email heading) already asks the question, so Deniz knows what the email wants before he opens it. The plan for the evening takes three short sentences. *Bring gern Lukas mit* invites a friend of Deniz's too. *Ich freue mich!* (I'm looking forward to it) ends the invitation warmly.
 
 :::{audio-examples}
 :track: a1/writing/email-informal-2

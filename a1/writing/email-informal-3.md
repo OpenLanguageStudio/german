@@ -16,7 +16,7 @@ myst:
 
 A first email to a language partner introduces the writer: name, home, job, free time, likes and dislikes, and the language to practise. It ends with a question back.
 
-In a *Tandem*, two people teach each other their languages. A tandem partner is usually close in age and a stranger at first, but the email still uses *du*, as most tandems do. When the writer knows only the partner's ad, *Hallo* on its own is a fine greeting. The email is a short self-introduction, the same facts as in a first conversation ([Introducing yourself](#a1-how-to-introduce-yourself)). Each fact gets its own short sentence.
+In a *Tandem*, two people teach each other their languages. A tandem partner is a stranger at first, but the email still uses *du*, as tandem emails usually do. When the writer knows only the partner's ad, *Hallo* on its own is a fine greeting. The email is a short self-introduction, the same facts as in a first conversation ([Introducing yourself](#a1-how-to-introduce-yourself)). Each fact gets its own short sentence.
 
 ## Building blocks
 
