@@ -1,79 +1,74 @@
 ---
+target-title: Um einen Gefallen bitten
+tags: [asking for help, text message, informal]
+skills: [a1-get-things-done]
 myst:
   html_meta:
-    description: "A1 writing: asking a favour by text message. A short German chat exchange that asks for help clearly, says why, and thanks warmly."
-    keywords: "german, a1, writing, sms, text message, favour, kannst du, helfen, chat, informal"
-    "property=og:title": "Asking a Favour"
-    "property=og:description": "A1 writing: asking a favour by text message. A short German chat exchange that asks for help clearly, says why, and thanks warmly."
+    description: "A1 writing: asking a favour by text message in German. Kannst du mir helfen, one sentence on the situation, the request and the thanks."
+    keywords: "german, a1, writing, asking a favour, text message, kannst du mir helfen, kannst du vielleicht, soll ich"
+    "property=og:title": "Asking a favour"
+    "property=og:description": "A1 writing: asking a favour by text message in German. Kannst du mir helfen, one sentence on the situation, the request and the thanks."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-writing-sms-informal-2)=
 # Asking a favour
 
-A text message asking for a favour has to be clear enough to act on and short enough to read at a bus stop.
+A text message asking a favour in German has to be clear enough to act on and short enough to read at a bus stop.
 
-German does this with the *Kannst du ...?* frame, a question with the {term}`modal verb` *können*. *Kannst du mir helfen?* flags the favour before the details, and the situation takes one sentence. *Vielleicht* (maybe) keeps the request soft. Concrete facts about what, where and when let the friend say yes without a follow-up question, and warm thanks close the exchange.
+*Kannst du mir helfen?* opens the message, before any details, so the friend knows at once what kind of message it is. The situation then takes one sentence. The request itself, *Kannst du vielleicht …?*, is a question with the {term}`modal verb` *können*, and *vielleicht* (maybe) makes it softer. It holds every fact the friend needs: what, where and when. With those facts, the friend can say yes without a single question back.
 
-## Example: A pickup from football practice
+## Building blocks
 
-Lina is stuck at work, and her daughter Lana has football practice and a broken bike. Lina asks Tobias to collect her.
+| Phrase | Notes |
+|---|---|
+| {stack}`Kannst du mir helfen? \| Can you help me?` | the first line, before the details |
+| {stack}`Ich bin noch … \| I'm still …` | the situation in one sentence: *bei der Arbeit*, *im Zug* |
+| {stack}`Kannst du vielleicht …? \| Could you maybe …?` | the request; the second verb goes to the end: *Kannst du sie vielleicht abholen?* |
+| {stack}`Soll ich …? \| Shall I …?` | the friend offers more: *Soll ich das Fahrrad mitnehmen?* |
+| {stack}`Vielen Dank, du bist der Beste! \| Thanks so much, you're the best!` | to a woman: *du bist die Beste* |
 
-> **Lina:** Hallo Tobias, kannst du mir helfen? Ich bin noch bei der Arbeit und Lanas Fahrrad ist kaputt. Kannst du sie vielleicht vom Fußball abholen? Das Training ist um fünf Uhr fertig.
->
-> **Tobias:** Klar, kein Problem! Ich hole sie ab. Soll ich das Fahrrad auch mitnehmen? Ich repariere es am Wochenende.
->
-> **Lina:** Ja, super! Vielen Dank, du bist der Beste. Ich bin um sechs zu Hause.
+## Example: Pickup from football practice
 
-*Kannst du mir helfen?* flags a favour before the details, and the situation takes one sentence. *Vielleicht* keeps the request soft. The concrete facts let Tobias say yes without a follow-up question, and his *Soll ich ...?* reply shows the helper's side.
+> Lina is still at work, and her daughter Lana's bike is broken. Football practice ends at five, so Lina writes to her husband Tobias.
+
+Lina's first message holds everything Tobias needs: who, where and when. Tobias answers in three short sentences: yes, what he will do, and an offer with *Soll ich …?*. Lina's last message thanks him and says when she will be home.
 
 :::{audio-examples}
 :track: a1/writing/sms-informal-2
 :presenters: lina, tobias
-:title: Eine Nachricht - Kannst du mir helfen?
-:title-en: Asking a Favour
-:mode: dialogue
-:tags: text message, informal, asking for help
+:title: Um einen Gefallen bitten
+:title-en: Asking a favour
+:mode: correspondence
+:tags: asking for help, text message, informal
 
-lina: Hallo Tobias, kannst du mir helfen? Ich bin noch bei der Arbeit und Lanas Fahrrad ist kaputt. Kannst du sie vielleicht vom Fußball abholen? Das Training ist um fünf Uhr fertig.
-: Hi Tobias, can you help me? I'm still at work and Lana's bike is broken. Could you maybe pick her up from football? Training finishes at five o'clock.
-tobias: Klar, kein Problem! Ich hole sie ab. Soll ich das Fahrrad auch mitnehmen? Ich repariere es am Wochenende.
-: Sure, no problem! I'll pick her up. Should I take the bike too? I'll fix it at the weekend.
-lina: Ja, super! Vielen Dank, du bist der Beste. Ich bin um sechs zu Hause.
+lina:
+Hallo Tobias, kannst du mir helfen? Ich bin noch bei der Arbeit und Lanas Fahrrad ist kaputt. Kannst du sie vielleicht vom Fußball abholen? Das Training ist um fünf Uhr fertig.
+: Hi Tobias, can you help me? I'm still at work and Lana's bike is broken. Could you maybe pick her up from football? Practice finishes at five o'clock.
+
+tobias:
+Klar, kein Problem! Ich hole sie ab. Soll ich das Fahrrad auch mitnehmen? Ich repariere es am Wochenende.
+: Sure, no problem! I'll pick her up. Shall I take the bike too? I'll fix it at the weekend.
+
+lina:
+Ja, super! Vielen Dank, du bist der Beste. Ich bin um sechs zu Hause.
 : Yes, great! Thanks so much, you're the best. I'll be home at six.
 :::
-
-## Building blocks
-
-| Slot | Options |
-|---|---|
-| The flag | Kannst du mir helfen? / Ich habe eine Bitte. |
-| The situation | Ich bin noch bei der Arbeit. / Ich schaffe es nicht. |
-| The request | Kannst du vielleicht ...? |
-| The facts | Das Training ist um ... fertig. / Der Termin ist um ... |
-| Saying yes | Klar! / Kein Problem! / Mache ich. |
-| Offering more | Soll ich ...? |
-| The thanks | Vielen Dank, du bist der Beste! / Danke dir! |
-
-*Vielleicht* inside a request is the German equivalent of "any chance you could": one word, much softer.
 
 ## Summary
 
 :::{admonition} Key points
 :class: note
 
-- Flag first (*Kannst du mir helfen?*), then situation, then the concrete ask.
-- Soften with *vielleicht*; supply every fact the helper needs.
-- Saying yes is short: *Klar, kein Problem, mache ich.*
-- Thank with warmth: *du bist der Beste* costs nothing and lands well.
+- *Kannst du mir helfen?* first, then the situation in one sentence.
+- The request with *vielleicht*, and every fact the friend needs.
+- Saying yes is short: *Klar, kein Problem!*
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Details before the ask: start with **Kannst du mir helfen?**, then explain.
-- Missing facts: a favour without time and place triggers a chain of questions.
-- *\*Hol Lana ab.* as a first message: the bare {term}`imperative` reads as an order; wrap it in **Kannst du ...?**
+- The second verb in the middle: *Kannst du abholen sie vom Fußball?* With a [modal verb](#a1-grammar-verbs-modalverben) like *kannst*, the second verb goes to the end: **Kannst du sie vom Fußball abholen?**
 :::
 
 ## Related articles
