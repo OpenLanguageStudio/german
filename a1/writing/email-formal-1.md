@@ -1,101 +1,90 @@
 ---
+target-title: Eine E-Mail an den Chef
+tags: [email, formal, work]
+skills: [a1-get-things-done]
 myst:
   html_meta:
-    description: "A1 writing: emailing your boss. A formal German email requesting time off, with the Sie-register frame for workplace correspondence."
-    keywords: "german, a1, writing, email, formal, Sie, sehr geehrte, mit freundlichen grüßen, urlaub, boss"
-    "property=og:title": "Emailing Your Boss"
-    "property=og:description": "A1 writing: emailing your boss. A formal German email requesting time off, with the Sie-register frame for workplace correspondence."
+    description: "A1 writing: a formal email to a boss in German. Ask for time off, give the dates and the reason, and say what happens to the work."
+    keywords: "german, a1, writing, email to a boss, formal email, urlaub nehmen, ist das für sie in ordnung, mit freundlichen grüßen"
+    "property=og:title": "Emailing your boss"
+    "property=og:description": "A1 writing: a formal email to a boss in German. Ask for time off, give the dates and the reason, and say what happens to the work."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-writing-email-formal-1)=
 # Emailing your boss
 
-A formal email to a boss in German runs on *Sie*: a formal greeting, one clear request stated early, a reason, and a fixed sign-off.
+A formal email to a boss asks for time off in a few clear sentences: the dates, the reason and what happens to the work.
 
-*Sie* is the formal word for *you*, and it holds through every {term}`verb` and {term}`pronoun` in the email. German workplace culture expects directness with courtesy, so there is no small talk. The request comes first, softened with *ich möchte gern*. The frame stays the same, and only the request in the middle changes from one email to the next.
-
-## Example: Requesting time off
-
-Anna needs two weeks off in August and writes to Frau Weber.
-
-> **Betreff:** Urlaub im August
->
-> Sehr geehrte Frau Weber,
->
-> ich möchte gern vom vierten bis zum fünfzehnten August Urlaub nehmen. Meine Familie in Polen feiert ein großes Fest und ich möchte gern dabei sein.
->
-> Ich habe noch zwölf Urlaubstage. Frau Schmidt kann in dieser Zeit meine Arbeit machen. Ich habe schon mit ihr gesprochen und sie ist einverstanden.
->
-> Ist das für Sie in Ordnung? Vielen Dank für Ihre Antwort.
->
-> Mit freundlichen Grüßen
-> Anna Kowalska
-
-The request comes first, softened with *ich möchte gern*. The middle paragraph answers the boss's biggest worry: who covers the work. The closing question leaves the decision to the reader. There is no small talk.
-
-:::{audio-examples}
-:track: a1/writing/email-formal-1
-:presenters: emilia
-:title: Eine E-Mail an den Chef
-:title-en: Emailing Your Boss
-:mode: passage
-:tags: email, formal, work
-
-Betreff: Urlaub im August.
-Sehr geehrte Frau Weber,
-ich möchte gern vom vierten bis zum fünfzehnten August Urlaub nehmen. Meine Familie in Polen feiert ein großes Fest und ich möchte gern dabei sein.
-Ich habe noch zwölf Urlaubstage. Frau Schmidt kann in dieser Zeit meine Arbeit machen. Ich habe schon mit ihr gesprochen und sie ist einverstanden.
-Ist das für Sie in Ordnung? Vielen Dank für Ihre Antwort.
-Mit freundlichen Grüßen,
-Anna Kowalska
-: Subject: holiday in August.
-: Dear Ms Weber,
-: I would like to take holiday from the 4th to the 15th of August. My family in Poland is celebrating a big occasion, and I would like to be there.
-: I still have twelve days of holiday. Frau Schmidt can do my work during that time. I have already spoken with her, and she agrees.
-: Is that all right with you? Thank you very much for your reply.
-: With kind regards,
-: Anna Kowalska
-:::
+The request comes in the first sentence: *ich möchte gern … Urlaub nehmen* (I would like to take time off). The dates follow *vom … bis zum …* (from … to …). One short reason is enough, because the boss does not need the whole story. The email uses *Sie* throughout, so *Sie*, *Ihnen* and *Ihre* all start with a capital letter.
 
 ## Building blocks
 
-The formal frame, ready to reuse with any request:
-
-| Slot | Options |
+| Phrase | Notes |
 |---|---|
-| Greeting | Sehr geehrte Frau Weber, / Sehr geehrter Herr Braun, |
-| The request | ich möchte gern ... / ich habe eine Frage: ... |
-| The reason | Meine Familie ... / Ich habe am ... einen Termin. |
-| Asking | Ist das für Sie in Ordnung? / Können Sie mir bitte antworten? |
-| Thanks | Vielen Dank für Ihre Antwort. / Ich danke Ihnen im Voraus. |
-| Sign-off | Mit freundlichen Grüßen |
+| {stack}`Sehr geehrter Herr … \| Dear Mr …` | *Sehr geehrte Frau …* for a woman; the next line starts in lower case |
+| {stack}`Ich möchte gern vom … bis zum … Urlaub nehmen. \| I would like to take time off from … to …` | the dates as ordinal numbers: *vom vierten bis zum fünfzehnten August* |
+| {stack}`Ich habe noch … Urlaubstage. \| I still have … days of holiday.` | *noch* says how many are left |
+| {stack}`Ist das für Sie in Ordnung? \| Is that all right with you?` | leaves the decision to the boss |
+| {stack}`Vielen Dank für Ihre Antwort. \| Thank you very much for your reply.` | thanks before the reply comes |
+| {stack}`Mit freundlichen Grüßen \| Kind regards` | the formal sign-off, with no comma after it |
 
-*Mit freundlichen Grüßen* is the standard formal sign-off, and it never changes. The greeting comma rule holds here too: the text continues in lowercase (*ich möchte ...*).
+## Example: Asking for time off
+
+> Tobias wants two weeks off in August. He writes to his boss, Arun Mehta, the head of engineering at his company in Adlershof.
+
+The second paragraph answers the question every boss has before it is asked: what happens to the work? Ending the project before the holiday shows that Tobias has planned ahead. The last line thanks Herr Mehta for an answer he has not given yet.
+
+:::{audio-examples}
+:track: a1/writing/email-formal-1
+:presenters: tobias
+:title: Eine E-Mail an den Chef
+:title-en: Emailing your boss
+:mode: passage
+:tags: email, formal, work
+
+Betreff: Urlaub im August
+: Subject: Time off in August
+
+Sehr geehrter Herr Mehta,
+: Dear Mr Mehta,
+
+ich möchte gern vom vierten bis zum fünfzehnten August Urlaub nehmen. Mein Vater in Leipzig wird am sechsten August siebzig Jahre alt. Danach fahre ich mit meiner Familie an die Ostsee.
+: I would like to take time off from the 4th to the 15th of August. My father in Leipzig turns seventy on the 6th of August. After that I am going to the Baltic Sea with my family.
+
+Ich habe noch vierzehn Urlaubstage. Das Projekt für die Schule in Köpenick ist Ende Juli fertig. In dieser Zeit habe ich also keine Termine.
+: I still have fourteen days of holiday. The project for the school in Köpenick will be finished at the end of July. So I have no appointments during that time.
+
+Ist das für Sie in Ordnung? Vielen Dank für Ihre Antwort.
+: Is that all right with you? Thank you very much for your reply.
+
+Mit freundlichen Grüßen
+Tobias Schmitt
+: Kind regards,
+: Tobias Schmitt
+:::
 
 ## Summary
 
 :::{admonition} Key points
 :class: note
 
-- Formal frame: *Sehr geehrte/r ...* to open, *Mit freundlichen Grüßen* to close.
-- The point comes first, softened with *ich möchte gern*.
-- Anticipate the practical question (who covers the work) before it is asked.
-- Hold *Sie* through every verb and pronoun: *Ihnen, Ihre*.
+- The request first, then the reason, then the work.
+- *Vom … bis zum …* gives the dates.
+- *Ist das für Sie in Ordnung?* leaves the decision to the boss.
+- *Sie*, *Ihnen* and *Ihre* with a capital letter, from *Sehr geehrter* to *Mit freundlichen Grüßen*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Hallo Frau Weber* in a formal request: use **Sehr geehrte Frau Weber**.
-- *\*Wie geht es Ihnen?* as an opener: formal emails skip small talk entirely.
-- *\*Mit freundlichen Grüße* → Mit freundlichen Grüße**n**. (fixed chunk, fixed ending)
-- Burying the request in paragraph three: in German business style it leads.
+- A lower-case *sie* for the reader: *sie* means "she" or "they". The formal "you" always starts with a capital letter: *Ist das für **S**ie in Ordnung?*
+- *Grüße* without its *-n*: *mit* takes the [dative](#a1-grammar-cases-dativ), and the dative plural ends in *-n*. It is *Mit freundlichen Grüße**n***.
 :::
 
 ## Related articles
 
 :::{related-articles}
 a1-how-to-make-and-answer-requests
-a1-grammar-pronouns-personalpronomen
+a1-how-to-tell-the-time-and-day
 :::
