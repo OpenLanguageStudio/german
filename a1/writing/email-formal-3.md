@@ -30,7 +30,7 @@ The email has three parts: where the flat is, what is broken and what should hap
 
 ## Example: The heating is broken
 
-Julia shares a flat in Wedding. One cold November morning the heating stops, and she writes to the landlord, Herr Braun.
+> Julia shares a flat in Wedding. One cold November morning the heating stops, and she writes to the landlord, Herr Braun.
 
 The *Betreff* names the problem, so Herr Braun knows what it is about before he opens the email. *Können Sie bitte jemanden schicken?* asks for one clear action. The times when Julia is at home save a second email.
 
