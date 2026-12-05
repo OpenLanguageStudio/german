@@ -14,7 +14,7 @@ myst:
 (a1-writing-email-formal-2)=
 # Emailing the doctor's clinic
 
-A formal email to a doctor asks the practice, the *Arztpraxis*, for an appointment. It says what is wrong, since when, and when the writer can come.
+In German, a formal email to a doctor asks the practice, the *Arztpraxis*, for an appointment. It says what is wrong, since when, and when the writer can come.
 
 Nobody knows who will read the email: a doctor, a nurse or the receptionist. So the greeting is *Sehr geehrte Damen und Herren*, the formal greeting for a reader with no name. The request comes first: *Ich möchte gern einen Termin machen* (I would like to make an appointment). Concrete days and times save a second email. A phone number lets the practice answer with a quick call.
 
@@ -77,7 +77,6 @@ Max Lehmann
 :::{admonition} Common mistakes
 :class: caution
 
-- A past form with *seit*: English says "I have had", so learners write *Ich hatte seit drei Tagen Fieber*. For something that has not stopped, German uses the present tense: *Ich habe seit drei Tagen Fieber.* (learn more in [Time prepositions](#a1-grammar-prepositions-temporale-praepositionen))
 - *Seit* with the wrong ending: *seit* takes the [dative](#a1-grammar-prepositions-dativ-praepositionen), so a plural time span ends in *-n*. It is *seit drei Tage**n***.
 :::
 

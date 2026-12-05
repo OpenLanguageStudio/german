@@ -6,13 +6,13 @@ myst:
   html_meta:
     description: "A1 writing: a formal email about a flat in German. Answer a rental ad, ask if the flat is still free and what it costs, and ask for a viewing."
     keywords: "german, a1, writing, answering a rental ad, formal email, wohnungsanzeige, ist die wohnung noch frei, miete"
-    "property=og:title": "Asking about an apartment"
+    "property=og:title": "Asking about a flat"
     "property=og:description": "A1 writing: a formal email about a flat in German. Answer a rental ad, ask if the flat is still free and what it costs, and ask for a viewing."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-writing-email-formal-4)=
-# Asking about an apartment
+# Asking about a flat
 
 Answering a rental ad, a *Wohnungsanzeige*, takes a short formal email in German: which flat, a few questions, and a request to see it.
 
@@ -38,7 +38,7 @@ One sentence about Roman tells Frau Schulz who wants to live in her flat and why
 :track: a1/writing/email-formal-4
 :presenters: roman
 :title: Eine E-Mail zu einer Wohnungsanzeige
-:title-en: Asking about an apartment
+:title-en: Asking about a flat
 :mode: passage
 :tags: email, formal, home
 

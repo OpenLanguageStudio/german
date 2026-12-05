@@ -49,7 +49,7 @@ Betreff: Tandem Deutsch und Polnisch
 Hallo,
 : Hello,
 
-ich suche einen Tandempartner für Polnisch. Deine Anzeige passt sehr gut! Ich heiße Lukas und bin 25 Jahre alt. Ich komme aus Berlin und wohne in Moabit.
+ich suche einen Tandempartner für Polnisch. Deine Anzeige passt sehr gut! Ich heiße Lukas und bin fünfundzwanzig Jahre alt. Ich komme aus Berlin und wohne in Moabit.
 : I'm looking for a tandem partner for Polish. Your ad is a perfect fit! My name is Lukas and I'm 25 years old. I'm from Berlin and I live in Moabit.
 
 Ich studiere Informatik an der TU und arbeite auch bei einer Firma in Friedrichshain. In meiner Freizeit spiele ich Fußball und mache Musik. Ich koche gern, aber nur Pasta! Ich stehe nicht gern früh auf.

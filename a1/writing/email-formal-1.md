@@ -14,7 +14,7 @@ myst:
 (a1-writing-email-formal-1)=
 # Emailing your boss
 
-A formal email to a boss in German asks for time off in a few clear sentences: the dates, the reason and what happens to the work.
+A formal email to a boss in German asks for time off. It gives the dates, the reason and what happens to the work.
 
 The request comes in the first sentence: *ich möchte gern … Urlaub nehmen* (I would like to take time off). The dates follow *vom … bis zum …* (from … to …). One short reason is enough, because the boss does not need the whole story. The email uses *Sie* throughout, so *Sie*, *Ihnen* and *Ihre* all start with a capital letter.
 
@@ -52,8 +52,8 @@ Sehr geehrter Herr Mehta,
 ich möchte gern vom vierten bis zum fünfzehnten August Urlaub nehmen. Mein Vater in Leipzig wird am sechsten August siebzig Jahre alt. Danach fahre ich mit meiner Familie an die Ostsee.
 : I would like to take time off from the 4th to the 15th of August. My father in Leipzig turns seventy on the 6th of August. After that I am going to the Baltic Sea with my family.
 
-Ich habe noch vierzehn Urlaubstage. Das Projekt für die Schule in Köpenick ist Ende Juli fertig. In dieser Zeit habe ich also keine Termine.
-: I still have fourteen days of holiday. The project for the school in Köpenick will be finished at the end of July. So I have no appointments during that time.
+Ich habe noch vierzehn Urlaubstage. Das Projekt für die Schule in Köpenick ist Ende Juli fertig. Im August habe ich also keine Termine.
+: I still have fourteen days of holiday. The project for the school in Köpenick will be finished at the end of July. So I have no appointments in August.
 
 Ist das für Sie in Ordnung? Vielen Dank für Ihre Antwort.
 : Is that all right with you? Thank you very much for your reply.

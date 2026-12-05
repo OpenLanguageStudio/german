@@ -80,6 +80,6 @@ Deine Lina
 ## Related articles
 
 :::{related-articles}
-a1-how-to-tell-the-time-and-day
+a1-how-to-give-good-wishes
 a1-how-to-invite-someone-and-reply
 :::

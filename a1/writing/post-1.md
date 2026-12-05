@@ -1,6 +1,6 @@
 ---
 target-title: Ein Post mit Kommentaren
-tags: [leisure, the past, informal]
+tags: [post, leisure, the past]
 skills: [a1-time-and-plans]
 myst:
   html_meta:
@@ -41,7 +41,7 @@ Deniz's post gives one Perfekt sentence to each part of the day and ends with ho
 :title: Ein Post mit Kommentaren
 :title-en: Social media post
 :mode: correspondence
-:tags: leisure, the past, informal
+:tags: post, leisure, the past
 
 deniz:
 Mein Samstag auf dem Tempelhofer Feld: Ich bin drei Stunden Skateboard gefahren. Mittags habe ich im Gras gezeichnet und einen Döner gegessen. Das Wetter war perfekt. Ein super Tag!
