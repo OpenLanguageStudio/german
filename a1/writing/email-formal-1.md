@@ -31,7 +31,9 @@ The request comes in the first sentence: *ich möchte gern … Urlaub nehmen* (I
 
 ## Example: Asking for time off
 
-> Tobias wants two weeks off in August. He writes to his boss, Arun Mehta, the head of engineering at his company in Adlershof.
+:::{scene}
+Tobias wants two weeks off in August. He writes to his boss, Arun Mehta, the head of engineering at his company in Adlershof.
+:::
 
 The second paragraph answers the question every boss has before it is asked: what happens to the work? Ending the project before the holiday shows that Tobias has planned ahead. The last line thanks Herr Mehta for an answer he has not given yet.
 

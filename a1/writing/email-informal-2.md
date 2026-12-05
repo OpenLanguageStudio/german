@@ -31,7 +31,9 @@ The *Einladung* (invitation) uses *du* and needs no new grammar. The occasion co
 
 ## Example: A birthday invitation
 
-> Max has his birthday on Saturday. He is having a party in his shared flat in Neukölln and writes to his friend Deniz.
+:::{scene}
+Max has his birthday on Saturday. He is having a party in his shared flat in Neukölln and writes to his friend Deniz.
+:::
 
 The *Betreff* (email heading) already asks the question, so Deniz knows what the email wants before he opens it. The plan for the evening takes three short sentences. *Bring gern Lukas mit* invites a friend of Deniz's too. *Ich freue mich!* (I'm looking forward to it) ends the invitation warmly.
 
@@ -66,7 +68,9 @@ Max
 
 ## Example: Accepting the invitation
 
-> Deniz reads the email at work in the café. He writes back the same evening.
+:::{scene}
+Deniz reads the email at work in the café. He writes back the same evening.
+:::
 
 Deniz says yes in his second sentence, right after the thanks. Then he answers each point of the invitation: the time, the extra guest and the food. *Ich bringe … mit* offers something for the party, and *Brauchst du noch etwas?* leaves the host room to ask for more.
 

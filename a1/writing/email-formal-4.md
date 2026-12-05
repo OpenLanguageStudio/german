@@ -30,7 +30,9 @@ The landlord usually gets many emails for one flat, so short and clear wins. The
 
 ## Example: Answering a rental ad
 
-> Roman lives in a small flat in Lichtenberg. He finds an ad for a two-room flat in the Parkstraße and writes to the landlord, Frau Schulz.
+:::{scene}
+Roman lives in a small flat in Lichtenberg. He finds an ad for a two-room flat in the Parkstraße and writes to the landlord, Frau Schulz.
+:::
 
 One sentence about Roman tells Frau Schulz who wants to live in her flat and why he needs two rooms. Each question needs only a short answer, so she can reply in a minute.
 

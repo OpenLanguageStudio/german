@@ -31,7 +31,9 @@ In a *Tandem*, two people teach each other their languages. A tandem partner is 
 
 ## Example: A tandem in Polish
 
-> Lukas understands Polish well, but he hardly speaks it. On a tandem website he finds an ad from someone from Poland who is learning German, and he writes a first email.
+:::{scene}
+Lukas understands Polish well, but he hardly speaks it. On a tandem website he finds an ad from someone from Poland who is learning German, and he writes a first email.
+:::
 
 The first two sentences say why Lukas is writing, so the partner sees the point at once. The facts about Polish come last, because they lead straight to the questions. *Und du?* hands the conversation over, and the questions give the partner an easy start to a reply.
 

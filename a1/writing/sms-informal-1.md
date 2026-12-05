@@ -30,7 +30,9 @@ A text message between friends uses *du* and has no formal greeting and no sign-
 
 ## Example: Calling off a cinema evening
 
-> Julia and Roman want to see a film tonight. In the afternoon Julia gets a fever and writes to him.
+:::{scene}
+Julia and Roman want to see a film tonight. In the afternoon Julia gets a fever and writes to him.
+:::
 
 Julia's first message holds all three moves. Roman answers with a good wish and an offer of help, and the two agree on a new day in two more messages.
 

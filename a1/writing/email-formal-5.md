@@ -30,7 +30,9 @@ Many towns have a *Volkshochschule*, an adult education centre with evening cour
 
 ## Example: Registering for an Italian course
 
-> Maria wants to learn some Italian before a trip to Rome in the summer. She finds a beginners' course at the Volkshochschule in Schöneberg and writes to the office.
+:::{scene}
+Maria wants to learn some Italian before a trip to Rome in the summer. She finds a beginners' course at the Volkshochschule in Schöneberg and writes to the office.
+:::
 
 The *Betreff* holds the word *Anmeldung* and the course name, so the office knows what the email is about before it opens it. The day and the time make sure Maria gets the right course. The request for a *Bestätigung* comes last: a place is usually only booked once the office confirms it.
 

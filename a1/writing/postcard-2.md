@@ -30,7 +30,9 @@ A birthday card, the *Geburtstagskarte*, opens with wishes that never change: *A
 
 ## Example: Birthday card for Maria
 
-> Maria has her birthday on a Friday. Her best friend Lina works all day, so in the morning she puts a card in Maria's letter box.
+:::{scene}
+Maria has her birthday on a Friday. Her best friend Lina works all day, so in the morning she puts a card in Maria's letter box.
+:::
 
 Everything in Lina's middle part is about Maria: her children, the cake, the Sunday coffee. *Dieses Jahr backe ich* is a small joke, because Maria is the one who always bakes. *Deine Lina* is the warm sign-off for family and close friends.
 

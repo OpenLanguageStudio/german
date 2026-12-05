@@ -31,7 +31,9 @@ Nobody knows who will read the email: a doctor, a nurse or the receptionist. So 
 
 ## Example: Asking for an appointment
 
-> Max has had a sore throat and a fever for three days. On Sunday evening he writes to a doctor's practice in Neukölln.
+:::{scene}
+Max has had a sore throat and a fever for three days. On Sunday evening he writes to a doctor's practice in Neukölln.
+:::
 
 The *Betreff* says what Max wants, so the practice can sort the email at once. Two days, two halves of the day and one exact time give the practice several ways to say yes. The phone number comes last, because the practice may prefer to call.
 

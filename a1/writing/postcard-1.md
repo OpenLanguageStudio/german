@@ -31,7 +31,9 @@ A postcard, the *Postkarte*, has room for six or seven lines, so every sentence 
 
 ## Example: Greetings from Lisbon
 
-> Max is backpacking in Portugal. From Lisbon he sends a postcard to his friend Deniz in Berlin.
+:::{scene}
+Max is backpacking in Portugal. From Lisbon he sends a postcard to his friend Deniz in Berlin.
+:::
 
 Max writes to a close friend, so the promise is personal: coffee for a barista. The card stays in the present tense until *Gestern war ich am Meer*, the one day that is already over. *Am Sonntag fliege ich zurück* says when the holiday ends.
 

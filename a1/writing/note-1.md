@@ -30,7 +30,9 @@ A *Zettel* (note) is for people who share a home: a family or flatmates. It uses
 
 ## Example: Notes on the kitchen table
 
-> Lina, Tobias and their daughter Lana live in Neukölln. One busy Friday, Lina and Tobias hardly see each other and talk through notes on the kitchen table.
+:::{scene}
+Lina, Tobias and their daughter Lana live in Neukölln. One busy Friday, Lina and Tobias hardly see each other and talk through notes on the kitchen table.
+:::
 
 Each note says where the writer is and when they will be back, and the next note answers it. Tobias reports that the shopping is done before he says where he is going. The last note looks ahead to the next morning, so it says *morgen früh* (tomorrow morning).
 

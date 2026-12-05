@@ -30,7 +30,9 @@ A thank-you note, the *Dankeskarte*, rests on *Vielen Dank für …*. *Für* alw
 
 ## Example: Thanks for a birthday present
 
-> Julia had a birthday party in her shared flat on Saturday. Her friend Roman gave her an old travel guide and took photos all evening. On Monday she writes him a card.
+:::{scene}
+Roman gave Julia an old travel guide at her birthday party on Saturday and took photos all evening. On Monday she writes him a card.
+:::
 
 Each thank-you gets its own detail: Julia reads the guide every evening, and everyone in the photos looks happy. The joke about her brother is something only a friend writes. *Dann koche ich für dich* turns the invitation into a real plan.
 

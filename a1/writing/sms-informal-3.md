@@ -31,7 +31,9 @@ The first message checks that the friend is free, with *Was machst du am Samstag
 
 ## Example: Saturday at the Müggelsee
 
-> Roman wants to take photos at the Müggelsee early on Saturday. He knows that his friend Tobias often goes fishing there, so he writes to him.
+:::{scene}
+Roman wants to take photos at the Müggelsee early on Saturday. He knows that his friend Tobias often goes fishing there, so he writes to him.
+:::
 
 Roman's plan fits both of them: photos for him, fishing for Tobias. His answer about the meeting is a time and a place, and *Danach* adds breakfast in one word. Tobias offers to bring something, and Roman closes the plan with *Bis Samstag!*
 
