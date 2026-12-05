@@ -1,100 +1,124 @@
 ---
+target-title: Eine Einladung zum Geburtstag
+tags: [email, informal, plans and invitations]
+skills: [a1-time-and-plans]
 myst:
   html_meta:
-    description: "A1 writing: inviting a friend over. A casual German email inviting someone to a birthday party, with time, place, and a warm nudge to come."
-    keywords: "german, a1, writing, email, informal, einladung, party, geburtstag, invitation"
-    "property=og:title": "Inviting a Friend Over"
-    "property=og:description": "A1 writing: inviting a friend over. A casual German email inviting someone to a birthday party, with time, place, and a warm nudge to come."
+    description: "A1 writing: inviting a friend over by email in German, with the day, the time and Kannst du kommen?, then a reply that says Danke für die Einladung."
+    keywords: "german, a1, writing, invitation email, einladung, kannst du kommen, danke für die einladung, ich freue mich"
+    "property=og:title": "Inviting a friend over"
+    "property=og:description": "A1 writing: inviting a friend over by email in German, with the day, the time and Kannst du kommen?, then a reply that says Danke für die Einladung."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-writing-email-informal-2)=
 # Inviting a friend over
 
-An invitation is the friendliest informal email and among the most structured: what is happening, when it starts, and a warm push to say yes.
+An invitation email to a friend says what is happening, on which day and at what time, then asks *Kannst du kommen?* The reply says thank you and yes.
 
-The *Einladung* uses *du* throughout and needs no new grammar. The *Betreff* already asks the question, and the occasion and the plan follow straight away. The start time stands on its own line, where nobody can miss it. *Bring gern ... mit* makes the invitation generous, and *Ich freue mich* (I am looking forward to it) closes it warmly.
+The *Einladung* (invitation) uses *du* and needs no new grammar. The occasion comes first, then the plan for the evening. The start time gets a sentence of its own, so nobody misses it. The reply opens with *Danke für die Einladung!* and gives the answer straight away. It then answers the rest of the invitation, point by point.
+
+## Building blocks
+
+| Phrase | Notes |
+|---|---|
+| {stack}`Ich habe am … Geburtstag. \| It's my birthday on …` | *am Samstag*; German says "I have birthday" |
+| {stack}`Die Party beginnt um … Uhr. \| The party starts at …` | the time in a sentence of its own |
+| {stack}`Kannst du kommen? \| Can you come?` | the question that asks for an answer |
+| {stack}`Bring gern … mit. \| Feel free to bring …` | *mitbringen* splits: *mit* goes to the end |
+| {stack}`Danke für die Einladung! \| Thanks for the invitation!` | the first line of the reply |
+| {stack}`Ich komme gern. \| I'd love to come.` | after *Natürlich* the verb comes before *ich*: *Natürlich komme ich gern.* |
 
 ## Example: A birthday invitation
 
-Anna turns a year older on Saturday and wants Jonas there.
+> Max has his birthday on Saturday. He is having a party in his shared flat in Neukölln and writes to his friend Deniz.
 
-> **Betreff:** Kommst du am Samstag?
->
-> Lieber Jonas,
->
-> wie geht's? Ich habe am Samstag Geburtstag und mache eine kleine Party. Wir grillen im Garten und hören Musik. Der Garten ist groß, wir haben viel Platz. Es gibt auch Kuchen und kalte Getränke!
->
-> Die Party beginnt um sechs Uhr. Kannst du kommen? Bring gern deine Freundin mit.
->
-> Bis Samstag, ich freue mich!
->
-> Liebe Grüße
-> Anna
-
-The *Betreff* already asks the question, and the occasion and plan come together. The start time stands alone, where nobody can miss it. *Bring gern ... mit* makes the invitation generous without ceremony.
+The *Betreff* already asks the question, so Deniz knows what the email wants before he opens it. The plan for the evening fits in two sentences. *Bring gern Lukas mit* invites a friend of Deniz's too. *Ich freue mich!* (I'm looking forward to it) ends the invitation warmly.
 
 :::{audio-examples}
 :track: a1/writing/email-informal-2
-:presenters: emilia
+:presenters: max
 :title: Eine Einladung zum Geburtstag
-:title-en: Inviting a Friend Over
+:title-en: Inviting a friend over
 :mode: passage
 :tags: email, informal, plans and invitations
 
 Betreff: Kommst du am Samstag?
-Lieber Jonas,
-wie geht's? Ich habe am Samstag Geburtstag und mache eine kleine Party. Wir grillen im Garten und hören Musik. Der Garten ist groß, wir haben viel Platz. Es gibt auch Kuchen und kalte Getränke!
-Die Party beginnt um sechs Uhr. Kannst du kommen? Bring gern deine Freundin mit.
+: Subject: Are you coming on Saturday?
+
+Lieber Deniz,
+: Dear Deniz,
+
+wie geht's? Ich habe am Samstag Geburtstag und mache eine kleine Party in unserer Wohnung. Wir kochen zusammen, spielen Brettspiele und hören Musik. Meine Mitbewohner backen einen Kuchen. Es gibt auch kalte Getränke.
+: how are you? It's my birthday on Saturday and I'm having a small party in our flat. We're cooking together, playing board games and listening to music. My flatmates are baking a cake. There are cold drinks too.
+
+Die Party beginnt um sieben Uhr. Wir sind ungefähr zehn Leute. Kannst du kommen? Bring gern Lukas mit.
+: The party starts at seven o'clock. There will be about ten of us. Can you come? Feel free to bring Lukas along.
+
 Bis Samstag, ich freue mich!
-Liebe Grüße,
-Anna
-: Subject: are you coming on Saturday?
-: Dear Jonas,
-: how are you? It is my birthday on Saturday and I am having a small party. We are barbecuing in the garden and listening to music. The garden is big, we have lots of space. There is cake and cold drinks too!
-: The party starts at six o'clock. Can you come? Feel free to bring your girlfriend along.
-: See you Saturday, I am looking forward to it!
+: See you on Saturday, I'm looking forward to it!
+
+Viele Grüße
+Max
 : Best wishes,
-: Anna
+: Max
 :::
 
-## Building blocks
+## Example: Accepting the invitation
 
-| Slot | Options |
-|---|---|
-| Betreff | Kommst du am ...? / Einladung! |
-| The occasion | Ich habe am ... Geburtstag. / Wir machen eine Party. |
-| The plan | Wir grillen / kochen / hören Musik. Es gibt ... |
-| The practicals | Die Party beginnt um ... Uhr. / Wir treffen uns bei mir. |
-| The ask | Kannst du kommen? / Kommst du? |
-| The extra | Bring gern ... mit. |
-| Sign-off | Liebe Grüße / Bis Samstag! |
+> Deniz reads the email at work in the café. He writes back the same evening.
 
-*Ich freue mich* (I am looking forward to it) closes most German invitations, and it adds warmth in three words.
+Deniz says yes in his second sentence, right after the thanks. Then he answers each point of the invitation: the time, the extra guest and the food. *Ich bringe … mit* offers something for the party, and *Brauchst du noch etwas?* leaves the host room to ask for more.
+
+:::{audio-examples}
+:track: a1/writing/email-informal-2-reply
+:presenters: deniz
+:title: Eine Einladung annehmen
+:title-en: Accepting an invitation
+:mode: passage
+:tags: email, informal, plans and invitations
+
+Betreff: Ja, ich komme!
+: Subject: Yes, I'm coming!
+
+Lieber Max,
+: Dear Max,
+
+danke für die Einladung! Natürlich komme ich gern. Ich arbeite am Samstag bis sechs Uhr im Café. Um halb acht bin ich bei dir.
+: thanks for the invitation! Of course I'd love to come. On Saturday I'm working at the café until six o'clock. I'll be at yours at half past seven.
+
+Lukas kommt auch mit. Er bringt einen großen Topf Pasta mit. Ich bringe guten Kaffee aus dem Café mit. Brauchst du noch etwas? Ein Geschenk habe ich noch nicht, aber ich habe schon eine Idee.
+: Lukas is coming too. He's bringing a big pot of pasta. I'm bringing good coffee from the café. Do you need anything else? I don't have a present yet, but I already have an idea.
+
+Bis Samstag!
+: See you on Saturday!
+
+Liebe Grüße
+Deniz
+: Love,
+: Deniz
+:::
 
 ## Summary
 
 :::{admonition} Key points
 :class: note
 
-- Occasion, plan, practicals, ask: four moves, in that order.
-- *Es gibt ...* announces food and drink; no invitation is complete without it.
-- *Bring gern ... mit* extends the invitation to a plus-one.
-- Close with *Ich freue mich!* and the register stays warm.
+- The invitation: the occasion, the plan, the time, then *Kannst du kommen?*
+- The reply: thanks, the answer, then each point of the invitation.
+- *Mitbringen* splits in a sentence: *Ich bringe Kaffee mit.*
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Forgetting the start time: *Kannst du kommen?* without *um sechs Uhr* guarantees a follow-up question.
-- *\*Ich habe Geburtstag am Samstag und mache ...* piles up; keep sentences short and let the excitement carry.
-- *\*Bringst du gern deine Freundin mit.* as a statement → **Bring** gern deine Freundin **mit**. (invitation, so {term}`imperative`)
+- The verb after the subject at the start: *Natürlich ich komme gern.* The verb comes second, before the subject: *Natürlich komme ich gern* (learn more in [Word order](#a1-grammar-sentence-structure-wortstellung)).
+- *Mitbringen* in one piece: *Ich mitbringe Kaffee.* In a sentence *mit* goes to the end: *Ich bringe Kaffee mit* (learn more in [Separable verbs](#a1-grammar-verbs-trennbare-verben)).
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-writing-email-informal-1
-a1-how-to-make-an-appointment
-a1-grammar-verbs-imperativ
+a1-how-to-invite-someone-and-reply
+a1-how-to-tell-the-time-and-day
 :::
