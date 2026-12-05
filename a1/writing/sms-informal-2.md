@@ -16,7 +16,7 @@ myst:
 
 A text message asking a favour in German has to be clear enough to act on and short enough to read at a bus stop.
 
-*Kannst du mir helfen?* opens the message, before any details, so the friend knows at once what kind of message it is. The situation then takes one sentence. The request itself, *Kannst du vielleicht …?*, is a question with the {term}`modal verb` *können*, and *vielleicht* (maybe) makes it softer. It holds every fact the friend needs: what, where and when. With those facts, the friend can say yes without a single question back.
+*Kannst du mir helfen?* opens the message, before any details, so the friend knows at once what kind of message it is. The situation then takes one sentence. The request itself, *Kannst du vielleicht …?*, is a question with the {term}`modal verb` *können*, and *vielleicht* (maybe) makes it softer. The message holds every fact the friend needs: what, where and when. With those facts, the friend can say yes without a single question back.
 
 ## Building blocks
 
@@ -32,7 +32,7 @@ A text message asking a favour in German has to be clear enough to act on and sh
 
 > Lina is still at work, and her daughter Lana's bike is broken. Football practice ends at five, so Lina writes to her husband Tobias.
 
-Lina's first message holds everything Tobias needs: who, where and when. Tobias answers in three short sentences: yes, what he will do, and an offer with *Soll ich …?*. Lina's last message thanks him and says when she will be home.
+Lina's first message holds everything Tobias needs: who, where and when. Tobias answers yes, says what he will do and offers more with *Soll ich …?*. Lina's last message thanks him and says when she will be home.
 
 :::{audio-examples}
 :track: a1/writing/sms-informal-2
@@ -68,7 +68,7 @@ Ja, super! Vielen Dank, du bist der Beste. Ich bin um sechs zu Hause.
 :::{admonition} Common mistakes
 :class: caution
 
-- The second verb in the middle: *Kannst du abholen sie vom Fußball?* With a [modal verb](#a1-grammar-verbs-modalverben) like *kannst*, the second verb goes to the end: **Kannst du sie vom Fußball abholen?**
+- The second verb in the middle: *Kannst du abholen sie vom Fußball?* With a modal verb like *kannst*, the second verb goes to the end: **Kannst du sie vom Fußball abholen?** (learn more in [Modal verbs](#a1-grammar-verbs-modalverben))
 :::
 
 ## Related articles

@@ -5,7 +5,7 @@ skills: [a1-talk-about-life]
 myst:
   html_meta:
     description: "A1 writing: a thank-you note in German. Vielen Dank für and danke auch für with the accusative, one detail per thank-you and an invitation back."
-    keywords: "german, a1, writing, thank-you note, dankeskarte, vielen dank für, danke für, danke auch für"
+    keywords: "german, a1, writing, thank-you note, dankeskarte, vielen dank für, danke auch für"
     "property=og:title": "Thank-you note"
     "property=og:description": "A1 writing: a thank-you note in German. Vielen Dank für and danke auch für with the accusative, one detail per thank-you and an invitation back."
     "property=og:type": "article"
@@ -16,7 +16,7 @@ myst:
 
 A thank-you note in German needs three things: what the thanks are for, one detail that shows it mattered, and an invitation back.
 
-A thank-you note, the *Dankeskarte*, rests on *Vielen Dank für …*. *Für* always takes the [accusative](#a1-grammar-cases-akkusativ), so a {term}`masculine` *der* becomes *den*: *für den schönen Abend*. *Das* and *die* stay as they are. A second thing gets *Danke auch für …*, and an invitation closes the card.
+A thank-you note, the *Dankeskarte*, rests on *Vielen Dank für …*. *Für* always takes the [accusative](#a1-grammar-cases-akkusativ), so a {term}`masculine` *der* becomes *den*, as in *für den schönen Abend*. *Das* and *die* stay as they are. A second thing gets *Danke auch für …*, and an invitation closes the card.
 
 ## Building blocks
 
@@ -74,7 +74,7 @@ Julia
 :class: caution
 
 - *Vielen Danke*: after *vielen* the noun is *Dank*, with no *e*: **Vielen Dank!** On its own, the word is *Danke!*
-- The dative after *für*: *für dem Geschenk*. *Für* is one of the [accusative prepositions](#a1-grammar-prepositions-akkusativ-praepositionen), so it is **für das Geschenk**, **für den Abend**.
+- The dative after *für*: *für dem Geschenk*. *Für* always takes the accusative, so it is **für das Geschenk**, **für den Abend** (learn more in [Accusative prepositions](#a1-grammar-prepositions-akkusativ-praepositionen)).
 :::
 
 ## Related articles

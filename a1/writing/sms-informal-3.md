@@ -16,7 +16,7 @@ myst:
 
 Making plans with a friend by text message in German follows a rhythm: ask, propose, settle the details, confirm.
 
-The first message checks that the friend is free: *Was machst du am Samstag?* The plan follows at once, with an invitation, *Kommst du mit?* The friend asks the time with *Um wie viel Uhr treffen wir uns?* The answer is often just a time and a place, with no verb. A clear yes closes the plan.
+The first message checks that the friend is free, with *Was machst du am Samstag?* The plan follows at once, with an invitation, *Kommst du mit?* The friend asks the time with *Um wie viel Uhr treffen wir uns?* The answer is often just a time and a place, with no verb. A clear yes closes the plan.
 
 ## Building blocks
 
@@ -78,7 +78,7 @@ Nein danke, ich bringe Brötchen mit. Bis Samstag!
 :class: caution
 
 - *Treffen* without *uns*: English says "when shall we meet?", so learners write *Wann treffen wir?* To meet each other, German adds *uns*: **Wann treffen wir uns?**
-- The subject before the verb after a time word: *Danach wir frühstücken.* In German [word order](#a1-grammar-sentence-structure-wortstellung) the verb comes second, so the subject moves behind it: **Danach frühstücken wir.**
+- The subject before the verb after a time word: *Danach wir frühstücken.* In German the verb comes second, so the subject moves behind it: **Danach frühstücken wir.** (learn more in [Word order](#a1-grammar-sentence-structure-wortstellung))
 :::
 
 ## Related articles

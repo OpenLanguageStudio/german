@@ -75,7 +75,7 @@ Max
 :class: caution
 
 - *Von* for the place: English says "greetings from Lisbon", so learners write *Viele Grüße von Lissabon*. For a town or a country, German uses *aus*: **Viele Grüße aus Lissabon!**
-- *Mit* next to the verb: *mitbringen* is a [separable verb](#a1-grammar-verbs-trennbare-verben), so *mit* goes to the end. Not *Ich mitbringe dir Kaffee*, but **Ich bringe dir Kaffee mit.**
+- *Mit* next to the verb: *mitbringen* is a {term}`separable verb`, so *mit* goes to the end. Not *Ich mitbringe dir Kaffee*, but **Ich bringe dir Kaffee mit.** (learn more in [Separable verbs](#a1-grammar-verbs-trennbare-verben))
 :::
 
 ## Related articles

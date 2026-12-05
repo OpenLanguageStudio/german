@@ -16,7 +16,7 @@ myst:
 
 A short social media post in German says what the writer did at the weekend and how it was. The replies to the comments keep the conversation going.
 
-Things that are over go in the [Perfekt](#a1-grammar-tenses-perfekt), the past tense of everyday German: *Ich habe gezeichnet*, *Ich bin gefahren*. *War* says how it was. Friends who read the post write comments, short and with *du*. Anyone can read a reply, so it names the friend it answers. The verb for putting a post online is *posten* (to post).
+Things that are over go in the [Perfekt](#a1-grammar-tenses-perfekt), the past tense of everyday German, as in *Ich habe gezeichnet* and *Ich bin gefahren*. *War* says how it was. Friends who read the post write comments, short and with *du*. Anyone can read a reply, so it names the friend it answers. The verb for putting a post online is *posten* (to post).
 
 ## Building blocks
 
@@ -77,7 +77,7 @@ Ja, endlich! Aber ich bin oft hingefallen. Danke für deine Tipps, Lukas!
 :::{admonition} Common mistakes
 :class: caution
 
-- *Haben* with a verb of movement: *Ich habe Skateboard gefahren.* *Fahren*, *gehen* and *fallen* take *sein*: **Ich bin Skateboard gefahren.**
+- *Haben* with a verb of movement or a fall: *Ich habe oft hingefallen.* English says "I have fallen", but *fahren*, *gehen* and *fallen* take *sein*: **Ich bin oft hingefallen.** (learn more in [Perfekt](#a1-grammar-tenses-perfekt))
 - The {term}`participle <past participle>` in the middle: English says "I drew on the grass", so learners write *Ich habe gezeichnet im Gras.* The participle goes to the end: **Ich habe im Gras gezeichnet.**
 :::
 
