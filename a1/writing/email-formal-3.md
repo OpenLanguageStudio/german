@@ -93,7 +93,6 @@ The problem vocabulary is small and reusable: *kaputt* (broken), *funktioniert n
 ## Related articles
 
 :::{related-articles}
-a1-writing-email-formal-1
 a1-how-to-describe-your-home
 a1-how-to-make-and-answer-requests
 :::

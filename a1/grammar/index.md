@@ -57,7 +57,7 @@ Adjectives after *sein*, and the words *sehr*, *zu* and *nicht*.
 *Sein* and *haben*, verb endings, modal verbs, separable verbs and the past participle.
 :::
 
-:::{grid-item-card} The Perfekt tense
+:::{grid-item-card} Perfekt tense
 :link: perfekt
 :link-type: doc
 
