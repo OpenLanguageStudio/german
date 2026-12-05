@@ -14,7 +14,7 @@ myst:
 (a1-writing-email-formal-4)=
 # Asking about an apartment
 
-Answering a rental ad, a *Wohnungsanzeige*, takes a short formal email: which flat, a few questions, and a request to see it.
+Answering a rental ad, a *Wohnungsanzeige*, takes a short formal email in German: which flat, a few questions, and a request to see it.
 
 The landlord usually gets many emails for one flat, so short and clear wins. The *Betreff* names the ad. The first sentence, *Ich habe Ihre Anzeige gelesen* (I have read your ad), says why the writer is emailing. The questions are the ones every flat-hunter asks: *Ist die Wohnung noch frei?* (Is the flat still available?) and the rent, the *Miete*. The email ends with a request for a viewing on concrete days.
 

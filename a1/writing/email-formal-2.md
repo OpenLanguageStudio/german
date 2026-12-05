@@ -77,7 +77,7 @@ Max Lehmann
 :::{admonition} Common mistakes
 :class: caution
 
-- A past form with *seit*: English says "I have had", so learners write *Ich hatte seit drei Tagen Fieber*. For something that has not stopped, German uses the present tense: *Ich habe seit drei Tagen Fieber.*
+- A past form with *seit*: English says "I have had", so learners write *Ich hatte seit drei Tagen Fieber*. For something that has not stopped, German uses the present tense: *Ich habe seit drei Tagen Fieber.* (learn more in [Time prepositions](#a1-grammar-prepositions-temporale-praepositionen))
 - *Seit* with the wrong ending: *seit* takes the [dative](#a1-grammar-prepositions-dativ-praepositionen), so a plural time span ends in *-n*. It is *seit drei Tage**n***.
 :::
 

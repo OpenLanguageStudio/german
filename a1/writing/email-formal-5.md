@@ -14,7 +14,7 @@ myst:
 (a1-writing-email-formal-5)=
 # Registering for a course
 
-Registering for a course by email takes one formal sentence, *Ich möchte mich für den Kurs … anmelden*, and a few short questions.
+A formal email to register for a course takes one sentence, *Ich möchte mich für den Kurs … anmelden*, and a few short questions.
 
 Many towns have a *Volkshochschule*, an adult education centre with evening courses in languages, cooking or sport. Courses can often be booked online, but an email works too, and it can ask questions at the same time. The verb is *sich anmelden* (to register), so the sentence needs *mich*. The noun *Anmeldung* (registration) goes in the *Betreff*. The reader is an office with no name, so the greeting is *Sehr geehrte Damen und Herren*.
 

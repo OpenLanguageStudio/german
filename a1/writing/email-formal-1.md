@@ -14,7 +14,7 @@ myst:
 (a1-writing-email-formal-1)=
 # Emailing your boss
 
-A formal email to a boss asks for time off in a few clear sentences: the dates, the reason and what happens to the work.
+A formal email to a boss in German asks for time off in a few clear sentences: the dates, the reason and what happens to the work.
 
 The request comes in the first sentence: *ich möchte gern … Urlaub nehmen* (I would like to take time off). The dates follow *vom … bis zum …* (from … to …). One short reason is enough, because the boss does not need the whole story. The email uses *Sie* throughout, so *Sie*, *Ihnen* and *Ihre* all start with a capital letter.
 
