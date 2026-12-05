@@ -1,90 +1,85 @@
 ---
+target-title: Eine Karte zum Geburtstag
+tags: [celebrations, postcard, informal]
+skills: [a1-talk-about-life]
 myst:
   html_meta:
-    description: "A1 writing: a birthday greeting. A German birthday card with the wishing formulas alles Gute, ich wünsche dir, and a personal line."
-    keywords: "german, a1, writing, birthday, geburtstag, alles gute, glückwunsch, karte, greeting"
-    "property=og:title": "A Birthday Greeting"
-    "property=og:description": "A1 writing: a birthday greeting. A German birthday card with the wishing formulas alles Gute, ich wünsche dir, and a personal line."
+    description: "A1 writing: a birthday card in German. The fixed wishes alles Gute zum Geburtstag and ich wünsche dir, one personal line and a warm sign-off."
+    keywords: "german, a1, writing, birthday card, geburtstagskarte, alles gute zum geburtstag, ich wünsche dir, herzlichen glückwunsch"
+    "property=og:title": "Birthday card"
+    "property=og:description": "A1 writing: a birthday card in German. The fixed wishes alles Gute zum Geburtstag and ich wünsche dir, one personal line and a warm sign-off."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-writing-postcard-2)=
-# A birthday greeting
+# Birthday card
 
-A birthday greeting in German is built from fixed formulas plus one personal line, and the personal line makes the card.
+A birthday card in German is a few fixed wishes plus one personal line, and the personal line makes the card.
 
-Two formulas open the card: *Alles Gute zum Geburtstag* and *Ich wünsche dir ...*. They are learned once and reused for life. The personal middle then asks about the day or promises a visit. The sign-off *Deine Anna* is a warm form for family and close friends, and a man writes *Dein*.
-
-## Example: A card for Grandpa
-
-Anna's grandfather has a birthday, and a card is on its way.
-
-> Lieber Opa,
->
-> alles Gute zum Geburtstag! Ich wünsche dir Gesundheit und viel Glück.
->
-> Wie feierst du heute? Feierst du mit der ganzen Familie? Hoffentlich gibt es einen großen Kuchen! Ich denke an dich und besuche dich im August. Dann feiern wir zusammen und ich bringe dir ein Geschenk mit.
->
-> Bleib gesund und hab heute einen sehr schönen Tag!
->
-> Deine Anna
-
-Two formulas open the card: *Alles Gute zum Geburtstag* and *Ich wünsche dir ...*. The personal middle asks about the day and promises a visit. The sign-off *Deine Anna* (a man writes *Dein*) suits family and close friends.
-
-:::{audio-examples}
-:track: a1/writing/postcard-2
-:presenters: emilia
-:title: Eine Karte zum Geburtstag
-:title-en: A Birthday Greeting
-:mode: passage
-:tags: postcard, informal
-
-Lieber Opa,
-alles Gute zum Geburtstag! Ich wünsche dir Gesundheit und viel Glück.
-Wie feierst du heute? Feierst du mit der ganzen Familie? Hoffentlich gibt es einen großen Kuchen! Ich denke an dich und besuche dich im August. Dann feiern wir zusammen und ich bringe dir ein Geschenk mit.
-Bleib gesund und hab heute einen sehr schönen Tag!
-Deine Anna
-: Dear Grandpa,
-: happy birthday! I wish you health and lots of luck.
-: How are you celebrating today? Are you celebrating with the whole family? Hopefully there is a big cake! I am thinking of you and will visit you in August. Then we'll celebrate together, and I'll bring you a present.
-: Stay healthy and have a really lovely day today!
-: Your Anna
-:::
+A birthday card, the *Geburtstagskarte*, opens with wishes that never change: *Alles Gute zum Geburtstag!* or *Herzlichen Glückwunsch!*, then *Ich wünsche dir …*. They are learned once and fit every card. The middle is about the person: a question about the day, a plan to meet. Between friends and in the family the card uses *du*.
 
 ## Building blocks
 
-| Slot | Options |
+| Phrase | Notes |
 |---|---|
-| The formula | Alles Gute zum Geburtstag! / Herzlichen Glückwunsch! |
-| The wishes | Ich wünsche dir Gesundheit / viel Glück / viel Freude. |
-| The personal line | Wie feierst du? / Ich denke an dich. |
-| The promise | Ich besuche dich im ... / Wir feiern zusammen. |
-| The close | Bleib gesund! / Hab einen schönen Tag! |
-| Sign-off (close family) | Deine Anna / Dein Jonas |
+| {stack}`Alles Gute zum Geburtstag! \| Happy birthday!` | the fixed wish; *Herzlichen Glückwunsch!* works too |
+| {stack}`Ich wünsche dir … \| I wish you …` | nouns with no article: *Gesundheit*, *viel Glück* |
+| {stack}`Wie feierst du …? \| How are you celebrating …?` | the personal line: a question about the day |
+| {stack}`Hab einen schönen Tag! \| Have a lovely day!` | the good wish before the sign-off |
+| {stack}`Deine … / Dein … \| Love, …` | *Deine* when the writer is a woman, *Dein* when the writer is a man |
 
-*Ich wünsche dir ...* takes plain {term}`nouns <noun>`, no article: *Gesundheit, Glück, Freude*. Stack two or three and the formula is complete.
+## Example: Birthday card for Maria
+
+> Maria has her birthday on a Friday. Her best friend Lina works all day, so in the morning she puts a card in Maria's letter box.
+
+Everything in Lina's middle part is about Maria: her children, the cake, the Sunday coffee. *Dieses Jahr backe ich* is a small joke, because Maria is the one who always bakes. *Deine Lina* is the warm sign-off for family and close friends.
+
+:::{audio-examples}
+:track: a1/writing/postcard-2
+:presenters: lina
+:title: Eine Karte zum Geburtstag
+:title-en: Birthday card
+:mode: passage
+:tags: celebrations, postcard, informal
+
+Liebe Maria,
+: Dear Maria,
+
+alles Gute zum Geburtstag! Ich wünsche dir Gesundheit, viel Glück und viel Zeit für deinen Garten.
+: happy birthday! I wish you health, lots of luck and lots of time for your garden.
+
+Wie feierst du heute? Kommen Julia und Lukas zum Essen? Dieses Jahr backe ich einen Kuchen für dich. Hoffentlich schmeckt er!
+: How are you celebrating today? Are Julia and Lukas coming for dinner? This year I'm baking a cake for you. I hope it tastes good!
+
+Am Sonntag bringe ich den Kuchen mit. Dann trinken wir zusammen Kaffee und du erzählst mir alles.
+: On Sunday I'll bring the cake. Then we'll have coffee together and you'll tell me everything.
+
+Hab einen wunderschönen Tag!
+Deine Lina
+: Have a wonderful day!
+: Love, Lina
+:::
 
 ## Summary
 
 :::{admonition} Key points
 :class: note
 
-- The two formulas: *Alles Gute zum Geburtstag!* and *Herzlichen Glückwunsch!*
-- Wishes with *ich wünsche dir* + bare nouns: *Gesundheit und viel Glück*.
-- One personal line turns a formula into a card.
-- Family sign-off: *Deine/Dein* + name.
+- The fixed wishes first: *Alles Gute zum Geburtstag!* and *Ich wünsche dir …*.
+- One personal line about the person turns the wishes into a card.
+- *Deine* or *Dein* + the name, for family and close friends.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Alles Gute zum Geburtstag am nachhinein* for late wishes → **nachträglich alles Gute zum Geburtstag**. (learn the {term}`adverb` whole)
-- *\*Ich wünsche dir eine Gesundheit.* → Ich wünsche dir **Gesundheit**. (wishes drop the article)
-- Formula-only cards: add one personal sentence, or the card reads like a form letter.
+- "Happy birthday" word for word: *Glücklichen Geburtstag* is not a German wish. The fixed form is **Alles Gute zum Geburtstag!**
+- *Dein* or *Deine* by the reader: the ending goes with the writer. A woman signs **Deine Lina**, a man signs **Dein Max**, whoever reads the card.
 :::
 
 ## Related articles
 
 :::{related-articles}
 a1-how-to-tell-the-time-and-day
+a1-how-to-invite-someone-and-reply
 :::
