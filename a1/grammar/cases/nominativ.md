@@ -6,14 +6,14 @@ myst:
   html_meta:
     description: "The German nominative at A1: the base form of a noun and its article, the case of the subject, and the case on both sides of sein and heißen."
     keywords: "nominativ, nominative, subject, der die das, sein, heißen"
-    "property=og:title": "Nominativ: The nominative case"
+    "property=og:title": "Nominativ: Nominative case"
     "property=og:description": "The German nominative at A1: the base form of a noun and its article, the case of the subject, and the case on both sides of sein and heißen."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 
 (a1-grammar-cases-nominativ)=
-# The nominative case
+# Nominative case
 
 The nominative is the base form of a noun and its article. A dictionary lists every noun in the nominative.
 
@@ -72,7 +72,7 @@ so *der Bahnhof* and *mein Nachbar* keep the base form, and the name after *hei�
 :track: a1/grammar/nominativ
 :presenters: tobias
 :title: Der Nominativ
-:title-en: The nominative case
+:title-en: Nominative case
 :tags: nominative case
 
 Der Zug kommt um acht.

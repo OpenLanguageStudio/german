@@ -3,13 +3,13 @@ myst:
   html_meta:
     description: "A1 writing: a thank-you note. A German card thanking for a weekend visit and a present, with danke für plus accusative and warm closings."
     keywords: "german, a1, writing, thank you, danke, dankeskarte, geschenk, note"
-    "property=og:title": "A Thank-You Note"
+    "property=og:title": "Thank-You Note"
     "property=og:description": "A1 writing: a thank-you note. A German card thanking for a weekend visit and a present, with danke für plus accusative and warm closings."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-writing-postcard-3)=
-# A thank-you note
+# Thank-you note
 
 A thank-you note in German needs three things: what the thanks are for, why it was lovely, and an opening for the next visit.
 

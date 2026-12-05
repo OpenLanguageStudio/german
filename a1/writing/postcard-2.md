@@ -3,13 +3,13 @@ myst:
   html_meta:
     description: "A1 writing: a birthday greeting. A German birthday card with the wishing formulas alles Gute, ich wünsche dir, and a personal line."
     keywords: "german, a1, writing, birthday, geburtstag, alles gute, glückwunsch, karte, greeting"
-    "property=og:title": "A Birthday Greeting"
+    "property=og:title": "Birthday Greeting"
     "property=og:description": "A1 writing: a birthday greeting. A German birthday card with the wishing formulas alles Gute, ich wünsche dir, and a personal line."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-writing-postcard-2)=
-# A birthday greeting
+# Birthday greeting
 
 A birthday greeting in German is built from fixed formulas plus one personal line, and the personal line makes the card.
 

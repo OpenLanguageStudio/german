@@ -6,14 +6,14 @@ myst:
   html_meta:
     description: "The German past participle at A1: ge...t for regular verbs, ge...en for irregular verbs, separable verbs and verbs without ge-."
     keywords: "german past participle, partizip ii, gemacht, gesehen, eingekauft, telefoniert, participle"
-    "property=og:title": "Partizip II: The past participle"
+    "property=og:title": "Partizip II: Past participle"
     "property=og:description": "The German past participle at A1: ge...t for regular verbs, ge...en for irregular verbs, separable verbs and verbs without ge-."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 
 (a1-grammar-tenses-partizip-ii)=
-# The past participle
+# Past participle
 
 The German past participle, the *Partizip II*, is the *ge-* form of a verb: *gemacht*, *gesehen*, *gegessen*. It is needed for the spoken past tense.
 
@@ -43,7 +43,7 @@ A regular verb puts *ge-* in front of the {term}`stem <verb stem>` and *-t* at t
 :track: a1/grammar/partizip-ii
 :presenters: lukas
 :title: Das Partizip II regelmäßiger Verben
-:title-en: The past participle of regular verbs
+:title-en: Past participle of regular verbs
 :tags: past participle, regular verb, Perfekt
 
 Ich habe Deutsch gelernt.
@@ -97,7 +97,7 @@ An irregular verb puts *ge-* in front and usually *-en* at the end, and the vowe
 :track: a1/grammar/partizip-ii-irregular
 :presenters: lina
 :title: Das Partizip II unregelmäßiger Verben
-:title-en: The past participle of irregular verbs
+:title-en: Past participle of irregular verbs
 :tags: past participle, irregular verb, Perfekt
 
 Ich habe zu wenig geschlafen.
@@ -160,7 +160,7 @@ Du hast mich an{verb}`ge`rufen.
 :track: a1/grammar/partizip-ii-separable
 :presenters: max
 :title: Das Partizip II trennbarer Verben
-:title-en: The past participle of separable verbs
+:title-en: Past participle of separable verbs
 :tags: past participle, separable verb, Perfekt
 
 Ich habe am Samstag eingekauft.

@@ -3,13 +3,13 @@ myst:
   html_meta:
     description: "A1 writing: an email to a friend. A casual German email asking about a move to a new city, with the du-register frame to reuse for any topic."
     keywords: "german, a1, writing, email, informal, du, liebe, viele grüße, casual email"
-    "property=og:title": "An Email to a Friend"
+    "property=og:title": "Email to a Friend"
     "property=og:description": "A1 writing: an email to a friend. A casual German email asking about a move to a new city, with the du-register frame to reuse for any topic."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-writing-email-informal-1)=
-# An email to a friend
+# Email to a friend
 
 An informal email to a friend runs on *du*: a warm greeting, real questions, a line or two of news, and a quick sign-off.
 

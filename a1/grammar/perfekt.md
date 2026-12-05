@@ -6,14 +6,14 @@ myst:
   html_meta:
     description: "The German Perfekt at A1: the spoken past with haben or sein and the past participle, and war and hatte, the spoken past of sein and haben."
     keywords: "german perfekt, past tense, spoken past, haben, sein, war, hatte, past participle"
-    "property=og:title": "Perfekt: The Perfekt tense"
+    "property=og:title": "Perfekt: Perfekt tense"
     "property=og:description": "The German Perfekt at A1: the spoken past with haben or sein and the past participle, and war and hatte, the spoken past of sein and haben."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 
 (a1-grammar-tenses-perfekt)=
-# The Perfekt tense
+# Perfekt tense
 
 The Perfekt is the usual past tense of spoken German. It is built from *haben* or *sein* and the *ge-* form of the verb.
 
