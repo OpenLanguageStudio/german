@@ -1,100 +1,90 @@
 ---
+target-title: Eine E-Mail an eine Freundin
+tags: [email, informal, travel]
+skills: [a1-talk-about-life]
 myst:
   html_meta:
-    description: "A1 writing: an email to a friend. A casual German email asking about a move to a new city, with the du-register frame to reuse for any topic."
-    keywords: "german, a1, writing, email, informal, du, liebe, viele grüße, casual email"
-    "property=og:title": "An Email to a Friend"
-    "property=og:description": "A1 writing: an email to a friend. A casual German email asking about a move to a new city, with the du-register frame to reuse for any topic."
+    description: "A1 writing: an informal email to a friend in German. Open with Liebe or Lieber, ask questions, share a little news and close with Viele Grüße."
+    keywords: "german, a1, writing, email to a friend, informal email, liebe, lieber, viele grüße, schreib mir bald"
+    "property=og:title": "Email to a friend"
+    "property=og:description": "A1 writing: an informal email to a friend in German. Open with Liebe or Lieber, ask questions, share a little news and close with Viele Grüße."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-writing-email-informal-1)=
-# An email to a friend
+# Email to a friend
 
-An informal email to a friend runs on *du*: a warm greeting, real questions, a line or two of news, and a quick sign-off.
+An informal email to a friend in German has a warm greeting, a few real questions, a little news and a short sign-off.
 
-The register is the level of formality, and *du* marks the informal one. It is the most common register between German friends, and A1 exams often ask for this kind of personal email. The frame stays the same and carries any topic. The greeting changes with the person, and the first line after the greeting comma continues in lowercase.
-
-## Example: Asking about a move
-
-Lena has just moved to Leipzig, and Anna wants to hear everything.
-
-> **Betreff:** Deine neue Stadt
->
-> Liebe Lena,
->
-> wie geht es dir? Du wohnst jetzt schon zwei Wochen in Leipzig. Wie ist die neue Wohnung? Hat sie einen Balkon? Und wie sind die Nachbarn? Ich habe so viele Fragen!
->
-> Hier ist alles wie immer. Ich arbeite viel, aber am Wochenende habe ich Zeit. Vielleicht besuche ich dich im Oktober. Dann zeigst du mir die Stadt.
->
-> Schreib mir bald!
->
-> Viele Grüße
-> Anna
-
-The greeting *Liebe Lena* fits a woman, and a male friend gets *Lieber Jonas*. The questions invite an answer, one short paragraph gives news, and the close is warm. After the greeting comma, the first line continues in lowercase (*wie geht es dir?*).
-
-:::{audio-examples}
-:track: a1/writing/email-informal-1
-:presenters: emilia
-:title: Eine E-Mail an eine Freundin
-:title-en: An Email to a Friend
-:mode: passage
-:tags: email, informal
-
-Betreff: Deine neue Stadt.
-Liebe Lena,
-wie geht es dir? Du wohnst jetzt schon zwei Wochen in Leipzig. Wie ist die neue Wohnung? Hat sie einen Balkon? Und wie sind die Nachbarn? Ich habe so viele Fragen!
-Hier ist alles wie immer. Ich arbeite viel, aber am Wochenende habe ich Zeit. Vielleicht besuche ich dich im Oktober. Dann zeigst du mir die Stadt.
-Schreib mir bald!
-Viele Grüße,
-Anna
-: Subject: your new city.
-: Dear Lena,
-: how are you? You have been living in Leipzig for two weeks now. How is the new flat? Does it have a balcony? And what are the neighbours like? I have so many questions!
-: Here everything is the same as ever. I work a lot, but at the weekend I have time. Maybe I'll visit you in October. Then you'll show me the city.
-: Write to me soon!
-: Best wishes,
-: Anna
-:::
+The email uses *du* from the first line to the last, with *dir*, *dich* and *dein* ([Choosing between du and Sie](#a1-how-to-choose-between-du-and-sie)). The greeting changes with the friend: *Liebe* for a woman, *Lieber* for a man. The greeting ends in a comma, so the next line starts in lower case. The questions come before the news, because the email is about the friend first. *Viele Grüße* and the first name close it.
 
 ## Building blocks
 
-The informal frame, ready to reuse with any content:
-
-| Slot | Options |
+| Phrase | Notes |
 |---|---|
-| Greeting | Liebe Anna, / Lieber Jonas, / Hallo Lena, |
-| Opener | Wie geht es dir? / Wie geht's? / Danke für deine E-Mail! |
-| Asking | Wie ist ...? / Hast du ...? / Kannst du ...? |
-| Your news | Hier ist alles wie immer. / Bei mir ist viel los. |
-| Closing line | Schreib mir bald! / Bis bald! / Ich freue mich auf deine Antwort. |
-| Sign-off | Viele Grüße / Liebe Grüße |
+| {stack}`Liebe … / Lieber … \| Dear …` | *Liebe Julia*, *Lieber Roman*; *Hallo …* is more casual |
+| {stack}`wie geht es dir? \| how are you?` | the first line after the greeting, in lower case |
+| {stack}`Wie ist …? \| How is …? / What is … like?` | questions about the friend's news: *Wie ist das Hotel?* |
+| {stack}`Hier ist alles wie immer. \| Everything here is the same as ever.` | opens the writer's own news |
+| {stack}`Schreib mir bald! \| Write soon!` | the closing line, before the sign-off |
+| {stack}`Viele Grüße \| Best wishes` | or *Liebe Grüße*; the first name goes on the next line |
 
-Two habits are worth keeping: fill the *Betreff* line with two or three words, and continue in lowercase after the greeting comma.
+## Example: Asking about a trip
+
+> Julia is in Vienna for a week. She travelled there by night train for her travel column, and her friend Roman writes to her from Berlin.
+
+Roman asks four short questions before he says anything about himself, so Julia has plenty to answer. His own news takes four sentences. *Vielleicht* (maybe) suggests a plan without pushing, and *Schreib mir bald!* asks for a reply. The *Betreff* (email heading) is a short question, like a headline.
+
+:::{audio-examples}
+:track: a1/writing/email-informal-1
+:presenters: roman
+:title: Eine E-Mail an eine Freundin
+:title-en: Email to a friend
+:mode: passage
+:tags: email, informal, travel
+
+Betreff: Wie ist Wien?
+: Subject: How is Vienna?
+
+Liebe Julia,
+: Dear Julia,
+
+wie geht es dir? Du bist jetzt schon eine Woche in Wien. Wie war der Nachtzug? Wie ist das Hotel? Und wie ist das Wetter? Ich habe so viele Fragen!
+: how are you? You've been in Vienna for a week now. How was the night train? How is the hotel? And what is the weather like? I have so many questions!
+
+Hier ist alles wie immer. Ich arbeite viel, aber am Samstag habe ich frei. Dann fahre ich mit Tobias an den Müggelsee. Er angelt und ich fotografiere.
+: Everything here is the same as ever. I'm working a lot, but on Saturday I'm free. Then I'm going to the Müggelsee with Tobias. He fishes and I take photos.
+
+Wann kommst du zurück? Vielleicht essen wir dann zusammen und du erzählst mir alles. Schreib mir bald!
+: When are you coming back? Maybe we can have dinner together then and you can tell me everything. Write soon!
+
+Viele Grüße
+Roman
+: Best wishes,
+: Roman
+:::
 
 ## Summary
 
 :::{admonition} Key points
 :class: note
 
-- Informal frame: *Liebe/Lieber ...* to open, *Viele Grüße* or *Liebe Grüße* to close.
-- Warmth first: a greeting question before any content.
-- Lowercase after the greeting comma; short *Betreff* always.
-- Hold *du* through every {term}`verb` and {term}`pronoun`: *dir, dich, dein*.
+- Questions about the friend first, then a little news, then a closing line.
+- *Liebe* for a woman, *Lieber* for a man; lower case after the greeting comma.
+- *Du* all the way through: *dir*, *dich*, *dein*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Sehr geehrte Lena* to a friend: formal greeting, wrong register; use **Liebe Lena**.
-- Capitalising after the greeting: *Liebe Lena, Wie geht ...* → *Liebe Lena, **wie** geht ...*
-- Slipping into *Sie* mid-email: one register, start to finish.
-- An empty *Betreff* line: two words (*Deine neue Stadt*) are enough.
+- The wrong greeting ending: *Lieber Julia*. The ending follows the friend: *Liebe Julia*, *Lieber Roman*.
+- A capital letter after the greeting: the greeting ends in a comma, so the first sentence starts in lower case: *wie geht es dir?*
+- *Sie* forms in an email to a friend: *Wie geht es Ihnen?* belongs to a formal email. To a friend it is *Wie geht es dir?*
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-pronouns-personalpronomen
+a1-how-to-say-hello-and-goodbye
+a1-how-to-talk-about-the-past
 :::

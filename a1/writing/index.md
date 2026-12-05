@@ -23,4 +23,6 @@ email-formal-3
 email-informal-2
 sms-informal-3
 email-formal-5
+email-informal-3
+note-1
 ```
