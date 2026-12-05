@@ -6,14 +6,14 @@ myst:
   html_meta:
     description: "The German dative at A1: the article forms dem, der and den, and the seven prepositions that always take the dative."
     keywords: "dativ, dem, der, den, einem, einer"
-    "property=og:title": "Dativ: The dative case"
+    "property=og:title": "Dativ: Dative case"
     "property=og:description": "The German dative at A1: the article forms dem, der and den, and the seven prepositions that always take the dative."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 
 (a1-grammar-cases-dativ)=
-# The dative case
+# Dative case
 
 The dative marks the person who receives something. At A1 it appears mostly after a few small words such as *mit* and *aus*.
 
@@ -79,7 +79,7 @@ Seven {term}`prepositions <preposition>` always take the dative. They are *aus* 
 :track: a1/grammar/dativ
 :presenters: lukas
 :title: Der Dativ
-:title-en: The dative case
+:title-en: Dative case
 :tags: dative case, preposition
 
 Ich fahre mit dem Bus zur Uni.

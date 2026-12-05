@@ -10,16 +10,16 @@ Real German correspondence, one everyday situation at a time: emails, short mess
 ```{toctree}
 :maxdepth: 1
 
-postcard-2
-postcard-1
-postcard-3
-email-informal-1
 sms-informal-2
 email-formal-4
+postcard-2
 sms-informal-1
+email-informal-1
 email-formal-2
 email-formal-1
 email-formal-3
 email-informal-2
 sms-informal-3
+postcard-1
+postcard-3
 ```

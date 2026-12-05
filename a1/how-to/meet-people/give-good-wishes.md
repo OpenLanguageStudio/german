@@ -126,7 +126,7 @@ Schlaf gut!
 | {stack}`Guten Rutsch! \| Happy New Year!` | only in the days before New Year |
 | {stack}`Frohes neues Jahr! \| Happy New Year!` | from midnight on, and into January |
 
-Happy birthday in German is *Alles Gute zum Geburtstag!* or *Herzlichen Glückwunsch!* The birthday person says *Danke!* or *Vielen Dank!* [A birthday greeting](#a1-writing-postcard-2) shows the same wishes in a card. *Guten Rutsch!* means "a good slide" into the New Year.
+Happy birthday in German is *Alles Gute zum Geburtstag!* or *Herzlichen Glückwunsch!* The birthday person says *Danke!* or *Vielen Dank!* [Birthday greeting](#a1-writing-postcard-2) shows the same wishes in a card. *Guten Rutsch!* means "a good slide" into the New Year.
 
 :::{culture-note}
 Many Germans believe it brings bad luck to wish someone a happy birthday before the day. Cards, wishes and presents wait for the birthday itself. At a party the evening before, guests often wait until midnight.

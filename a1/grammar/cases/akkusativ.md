@@ -6,14 +6,14 @@ myst:
   html_meta:
     description: "The German accusative at A1: the case of the direct object, where only the masculine article changes, and the prepositions für and ohne."
     keywords: "akkusativ, accusative, direct object, den, einen, keinen, für, ohne"
-    "property=og:title": "Akkusativ: The accusative case"
+    "property=og:title": "Akkusativ: Accusative case"
     "property=og:description": "The German accusative at A1: the case of the direct object, where only the masculine article changes, and the prepositions für and ohne."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 
 (a1-grammar-cases-akkusativ)=
-# The accusative case
+# Accusative case
 
 The accusative marks the person or thing that an action is done to. Most everyday verbs need one.
 
@@ -99,7 +99,7 @@ just as it does after a verb. The [accusative prepositions](#a1-vocabulary-accus
 :track: a1/grammar/akkusativ
 :presenters: lina
 :title: Der Akkusativ
-:title-en: The accusative case
+:title-en: Accusative case
 :tags: accusative case
 
 Ich brauche einen Kaffee.

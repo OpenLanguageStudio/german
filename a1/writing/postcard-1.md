@@ -3,13 +3,13 @@ myst:
   html_meta:
     description: "A1 writing: a postcard from holiday. A German holiday postcard with the greeting-from formula, weather, activities, and a warm close."
     keywords: "german, a1, writing, postcard, postkarte, urlaub, viele grüße aus, holiday"
-    "property=og:title": "A Postcard from Holiday"
+    "property=og:title": "Postcard from Holidays"
     "property=og:description": "A1 writing: a postcard from holiday. A German holiday postcard with the greeting-from formula, weather, activities, and a warm close."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-writing-postcard-1)=
-# A postcard from holiday
+# Postcard from holidays
 
 A holiday postcard in German has a fixed order: greetings from the place, the weather, two activities, one highlight and a promise.
 

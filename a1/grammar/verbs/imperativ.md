@@ -6,14 +6,14 @@ myst:
   html_meta:
     description: "The German imperative at A1: instructions and requests in the du, ihr and Sie forms, from Komm! to Nehmen Sie Platz!"
     keywords: "german imperative, imperativ, commands, requests, komm, nimm, kommen Sie"
-    "property=og:title": "Imperativ: The imperative"
+    "property=og:title": "Imperativ: Imperative"
     "property=og:description": "The German imperative at A1: instructions and requests in the du, ihr and Sie forms, from Komm! to Nehmen Sie Platz!"
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 
 (a1-grammar-verbs-imperativ)=
-# The imperative
+# Imperative
 
 The German imperative asks or tells someone to do something. It has three forms, one for each German word for "you": *du*, *ihr* and *Sie*.
 
@@ -60,7 +60,7 @@ F{verb}`a`hr langsam!
 :track: a1/grammar/imperativ
 :presenters: maria
 :title: Der Imperativ mit du
-:title-en: The imperative with du
+:title-en: Imperative with du
 :tags: imperative, informal
 
 Komm bitte her!
@@ -117,7 +117,7 @@ The *ihr* form is the present tense form for *ihr* without *ihr*: *ihr kommt* be
 :track: a1/grammar/imperativ-ihr
 :presenters: deniz
 :title: Der Imperativ mit ihr
-:title-en: The imperative with ihr
+:title-en: Imperative with ihr
 :tags: imperative, informal
 
 Kommt bitte her!
@@ -168,7 +168,7 @@ The *Sie* form is the present tense form for *Sie* with the verb first: *Sie kom
 :track: a1/grammar/imperativ-sie
 :presenters: roman
 :title: Der Imperativ mit Sie
-:title-en: The imperative with Sie
+:title-en: Imperative with Sie
 :tags: imperative, formal
 
 Kommen Sie bitte mit!
