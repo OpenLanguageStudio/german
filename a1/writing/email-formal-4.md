@@ -1,102 +1,93 @@
 ---
+target-title: Eine E-Mail zu einer Wohnungsanzeige
+tags: [email, formal, home]
+skills: [a1-get-things-done]
 myst:
   html_meta:
-    description: "A1 writing: asking about an apartment. A formal German email answering a rental ad, with the questions every flat-hunter needs."
-    keywords: "german, a1, writing, email, formal, wohnung, anzeige, miete, besichtigung, rental"
-    "property=og:title": "Asking About an Apartment"
-    "property=og:description": "A1 writing: asking about an apartment. A formal German email answering a rental ad, with the questions every flat-hunter needs."
+    description: "A1 writing: a formal email about a flat in German. Answer a rental ad, ask if the flat is still free and what it costs, and ask for a viewing."
+    keywords: "german, a1, writing, answering a rental ad, formal email, wohnungsanzeige, ist die wohnung noch frei, miete"
+    "property=og:title": "Asking about a flat"
+    "property=og:description": "A1 writing: a formal email about a flat in German. Answer a rental ad, ask if the flat is still free and what it costs, and ask for a viewing."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-writing-email-formal-4)=
-# Asking about an apartment
+# Asking about a flat
 
-Flat-hunting in Germany happens by email, and a formal message to the landlord decides who gets a viewing. It names the ad, asks two or three clear questions, and requests a viewing.
+Answering a rental ad, a *Wohnungsanzeige*, takes a short formal email in German: which flat, a few questions, and a request to see it.
 
-Landlords receive dozens of these emails, so short and clear wins. The *Betreff* names the ad, which tells the reader which flat it is about before opening the message. The questions are numbered and easy to answer, and the viewing request comes with concrete days. The register is *Sie*, and the key words are *die Anzeige* (ad), *die Miete* (rent) and *frei* (available).
-
-## Example: Answering a rental ad
-
-Anna has found an ad for a flat in the Parkstraße and wants a viewing.
-
-> **Betreff:** Ihre Anzeige: Wohnung in der Parkstraße
->
-> Sehr geehrte Frau Schulz,
->
-> ich habe Ihre Anzeige gelesen. Die Wohnung in der Parkstraße gefällt mir sehr.
->
-> Ich habe drei Fragen: Ist die Wohnung noch frei? Was kostet sie im Monat? Und hat sie einen Balkon?
->
-> Kann ich die Wohnung am Wochenende sehen? Ich habe am Samstag und am Sonntag Zeit.
->
-> Vielen Dank für Ihre Antwort.
->
-> Mit freundlichen Grüßen
-> Anna Kowalska
-
-The *Betreff* names the ad, so the reader knows which flat it concerns. The questions are numbered and easy to answer, and the viewing request comes with concrete days.
-
-:::{audio-examples}
-:track: a1/writing/email-formal-4
-:presenters: emilia
-:title: Eine E-Mail zu einer Wohnungsanzeige
-:title-en: Asking About an Apartment
-:mode: passage
-:tags: email, formal, home
-
-Betreff: Ihre Anzeige: Wohnung in der Parkstraße.
-Sehr geehrte Frau Schulz,
-ich habe Ihre Anzeige gelesen. Die Wohnung in der Parkstraße gefällt mir sehr.
-Ich habe drei Fragen: Ist die Wohnung noch frei? Was kostet sie im Monat? Und hat sie einen Balkon?
-Kann ich die Wohnung am Wochenende sehen? Ich habe am Samstag und am Sonntag Zeit.
-Vielen Dank für Ihre Antwort.
-Mit freundlichen Grüßen,
-Anna Kowalska
-: Subject: your ad: the flat in Parkstraße.
-: Dear Ms Schulz,
-: I have read your ad. I like the flat in Parkstraße very much.
-: I have three questions: is the flat still available? What does it cost per month? And does it have a balcony?
-: Could I see the flat at the weekend? I have time on Saturday and Sunday.
-: Thank you very much for your reply.
-: With kind regards,
-: Anna Kowalska
-:::
+The landlord usually gets many emails for one flat, so short and clear wins. The *Betreff* names the ad. The first sentence, *Ich habe Ihre Anzeige gelesen* (I have read your ad), says why the writer is emailing. The questions are the ones every flat-hunter asks: *Ist die Wohnung noch frei?* (Is the flat still available?) and the rent, the *Miete*. The email ends with a request for a viewing on concrete days.
 
 ## Building blocks
 
-| Slot | Options |
+| Phrase | Notes |
 |---|---|
-| Betreff | Ihre Anzeige: Wohnung in der ... |
-| The reference | Ich habe Ihre Anzeige gelesen. |
-| Interest | Die Wohnung gefällt mir sehr. |
-| The questions | Ist die Wohnung noch frei? / Was kostet sie im Monat? / Hat sie ...? |
-| The viewing | Kann ich die Wohnung am ... sehen? |
-| Sign-off | Mit freundlichen Grüßen |
+| {stack}`Ihre Anzeige: Wohnung in der … \| Your ad: flat in …` | the *Betreff*: *in der* + the street name |
+| {stack}`Ich habe Ihre Anzeige gelesen. \| I have read your ad.` | the first sentence, a fixed phrase in the perfect tense |
+| {stack}`Ist die Wohnung noch frei? \| Is the flat still available?` | *frei* means "not taken", not "free of charge" |
+| {stack}`Was kostet die Wohnung im Monat? \| How much is the flat a month?` | asks the rent without the word *Miete* |
+| {stack}`Kann ich die Wohnung am … sehen? \| Could I see the flat on …?` | the viewing, with a day: *am Samstag* |
 
-The flat-hunting vocabulary: *die Anzeige* (ad), *die Miete* (rent), *frei* (available). *Was kostet sie im Monat?* asks the monthly rent without any special vocabulary at all.
+## Example: Answering a rental ad
+
+:::{scene}
+Roman lives in a small flat in Lichtenberg. He finds an ad for a two-room flat in the Parkstraße and writes to the landlord, Frau Schulz.
+:::
+
+One sentence about Roman tells Frau Schulz who wants to live in her flat and why he needs two rooms. Each question needs only a short answer, so she can reply in a minute.
+
+:::{audio-examples}
+:track: a1/writing/email-formal-4
+:presenters: roman
+:title: Eine E-Mail zu einer Wohnungsanzeige
+:title-en: Asking about a flat
+:mode: passage
+:tags: email, formal, home
+
+Betreff: Ihre Anzeige: Wohnung in der Parkstraße
+: Subject: Your ad: flat in Parkstraße
+
+Sehr geehrte Frau Schulz,
+: Dear Ms Schulz,
+
+ich habe Ihre Anzeige gelesen. Die Wohnung in der Parkstraße gefällt mir sehr. Ich bin Fotograf und brauche ein Zimmer für meine Arbeit.
+: I have read your ad. I like the flat in Parkstraße very much. I am a photographer and need a room for my work.
+
+Ich habe drei Fragen: Ist die Wohnung noch frei? Was kostet sie im Monat? Hat sie einen Keller?
+: I have three questions: is the flat still available? How much is it a month? Does it have a cellar?
+
+Kann ich die Wohnung am Wochenende sehen? Ich habe am Samstag und am Sonntag Zeit.
+: Could I see the flat at the weekend? I am free on Saturday and Sunday.
+
+Vielen Dank für Ihre Antwort.
+: Thank you very much for your reply.
+
+Mit freundlichen Grüßen
+Roman Petrenko
+: Kind regards,
+: Roman Petrenko
+:::
 
 ## Summary
 
 :::{admonition} Key points
 :class: note
 
-- Name the ad in the *Betreff*: *Ihre Anzeige: Wohnung in der Parkstraße*.
-- Open with the reference: *Ich habe Ihre Anzeige gelesen.*
-- Ask few, sharp questions: availability, price, one feature.
-- Request the viewing with concrete days.
+- The ad in the *Betreff*, the reference in the first sentence.
+- One sentence about the writer, then short questions.
+- The viewing with concrete days.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- An empty or vague *Betreff*: name the ad, or your email joins the pile.
-- Ten questions in one email: three answerable ones get a reply.
-- *\*Ich will die Wohnung sehen.* → **Kann ich** die Wohnung am Samstag **sehen?** (a request, not a demand)
+- *Ich will* for "I would like": *wollen* means "want", so *Ich will die Wohnung sehen* sounds like a demand. A [modal verb](#a1-grammar-verbs-modalverben) question asks politely: *Kann ich die Wohnung am Samstag sehen?*
+- The person as the subject of *gefallen*: with *gefallen*, the thing liked is the subject and the person is in the [dative](#a1-grammar-cases-dativ). It is *Die Wohnung gefällt mir*, not *Ich gefalle die Wohnung*.
 :::
 
 ## Related articles
 
 :::{related-articles}
 a1-how-to-describe-your-home
-a1-how-to-shop-and-pay
+a1-how-to-make-and-answer-requests
 :::

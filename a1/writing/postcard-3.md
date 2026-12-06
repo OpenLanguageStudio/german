@@ -1,94 +1,87 @@
 ---
+target-title: Eine Dankeskarte
+tags: [politeness, postcard, informal]
+skills: [a1-talk-about-life]
 myst:
   html_meta:
-    description: "A1 writing: a thank-you note. A German card thanking for a weekend visit and a present, with danke für plus accusative and warm closings."
-    keywords: "german, a1, writing, thank you, danke, dankeskarte, geschenk, note"
-    "property=og:title": "A Thank-You Note"
-    "property=og:description": "A1 writing: a thank-you note. A German card thanking for a weekend visit and a present, with danke für plus accusative and warm closings."
+    description: "A1 writing: a thank-you note in German. Vielen Dank für and danke auch für with the accusative, one detail per thank-you and an invitation back."
+    keywords: "german, a1, writing, thank-you note, dankeskarte, vielen dank für, danke auch für"
+    "property=og:title": "Thank-you note"
+    "property=og:description": "A1 writing: a thank-you note in German. Vielen Dank für and danke auch für with the accusative, one detail per thank-you and an invitation back."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-writing-postcard-3)=
-# A thank-you note
+# Thank-you note
 
-A thank-you note in German needs three things: what the thanks are for, why it was lovely, and an opening for the next visit.
+A thank-you note in German needs three things: what the thanks are for, one detail that shows it mattered, and an invitation back.
 
-A short written note carries more weight than a text message. Most of it rests on *danke für* plus the {term}`accusative <accusative case>`, the form that turns {term}`masculine` *der* into *den*: *danke für den schönen Tag*. Each thank-you gets one concrete detail, which shows that the gift or the visit was noticed. An invitation back, such as *Komm uns bald besuchen!*, closes it.
+A thank-you note, the *Dankeskarte*, rests on *Vielen Dank für …*. *Für* always takes the [accusative](#a1-grammar-cases-akkusativ), so a {term}`masculine` *der* becomes *den*, as in *für den schönen Abend*. *Das* and *die* stay as they are. A second thing gets *Danke auch für …*, and an invitation closes the card.
 
-## Example: Thanks for the weekend
+## Building blocks
 
-Anna spent a weekend at her aunt's and sends a card after getting home.
+| Phrase | Notes |
+|---|---|
+| {stack}`Vielen Dank für …! \| Thank you very much for …!` | *für* + accusative: *den Abend*, *das Geschenk*, *die Fotos* |
+| {stack}`Danke auch für … \| Thanks also for …` | the second thank-you |
+| {stack}`Ich … jeden Abend. \| I … every evening.` | the detail that shows the present is in use: *Ich lese ihn jeden Abend.* |
+| {stack}`Komm bald wieder zu uns! \| Come and see us again soon!` | the invitation back; *uns* for a shared home |
+| {stack}`Liebe Grüße \| Love` | the sign-off, with the name on the next line and no comma |
 
-> Liebe Tante Petra,
->
-> vielen Dank für das schöne Wochenende bei dir! Das Essen war lecker und der Ausflug an den See war super. Ich habe viel gelacht und sehr gut geschlafen.
->
-> Auch danke für das Geschenk. Das Buch gefällt mir sehr, ich lese es jeden Abend.
->
-> Komm uns bald besuchen! Wir freuen uns schon sehr auf dich.
->
-> Liebe Grüße
-> Anna
+## Example: Thanks for a birthday present
 
-The thanks come first and say what they are for (*für das schöne Wochenende*). Each thank-you gets one concrete detail, as in *ich lese es jeden Abend*. The invitation back (*Komm uns bald besuchen!*) turns gratitude into the next plan.
+:::{scene}
+Roman gave Julia an old travel guide at her birthday party on Saturday and took photos all evening. On Monday she writes him a card.
+:::
+
+Each thank-you gets its own detail: Julia reads the guide every evening, and everyone in the photos looks happy. The joke about her brother is something only a friend writes. *Dann koche ich für dich* turns the invitation into a real plan.
 
 :::{audio-examples}
 :track: a1/writing/postcard-3
 :presenters: emilia
 :title: Eine Dankeskarte
-:title-en: A Thank-You Note
+:title-en: Thank-you note
 :mode: passage
-:tags: postcard, informal, politeness
+:tags: politeness, postcard, informal
 
-Liebe Tante Petra,
-vielen Dank für das schöne Wochenende bei dir! Das Essen war lecker und der Ausflug an den See war super. Ich habe viel gelacht und sehr gut geschlafen.
-Auch danke für das Geschenk. Das Buch gefällt mir sehr, ich lese es jeden Abend.
-Komm uns bald besuchen! Wir freuen uns schon sehr auf dich.
-Liebe Grüße,
-Anna
-: Dear Aunt Petra,
-: thank you very much for the lovely weekend at your place! The food was delicious, and the trip to the lake was great. I laughed a lot and slept very well.
-: Thanks also for the present. I like the book very much, I read it every evening.
-: Come and visit us soon! We are already really looking forward to seeing you.
-: Best wishes,
-: Anna
+Lieber Roman,
+: Dear Roman,
+
+vielen Dank für das schöne Geschenk! Der alte Reiseführer über Nachtzüge ist toll. Ich lese ihn jeden Abend im Bett. Meine nächste Reise? Natürlich mit dem Nachtzug nach Wien!
+: thank you very much for the lovely present! The old travel guide about night trains is great. I read it in bed every evening. My next trip? By night train to Vienna, of course!
+
+Danke auch für die vielen Fotos von meiner Party. Alle sehen sehr glücklich aus, auch mein Bruder!
+: Thanks also for all the photos from my party. Everyone looks very happy, even my brother!
+
+Komm bald wieder zu uns nach Wedding. Dann koche ich für dich.
+: Come and see us in Wedding again soon. Then I'll cook for you.
+
+Liebe Grüße
+Julia
+: Love,
+: Julia
 :::
-
-## Building blocks
-
-| Slot | Options |
-|---|---|
-| The thanks | Vielen Dank für ... / Danke für ... |
-| The proof | Das Essen war lecker. / Der Tag war super. |
-| Second thanks | Auch danke für ... |
-| The detail | Das Buch gefällt mir sehr. / Ich benutze es jeden Tag. |
-| The invitation back | Komm uns bald besuchen! / Bis zum nächsten Mal! |
-| The close | Liebe Grüße / Wir freuen uns. |
-
-*Danke für* always takes the accusative: *für das Wochenende, für den schönen Tag, für die Blumen*.
 
 ## Summary
 
 :::{admonition} Key points
 :class: note
 
-- Name the thing: *Vielen Dank für das schöne Wochenende.*
-- Prove you noticed: one concrete detail per thank-you.
-- *Danke für* + accusative, every time.
-- Close by inviting back: *Komm uns bald besuchen!*
+- *Vielen Dank für …* + the accusative names the thing.
+- One concrete detail for each thank-you.
+- An invitation back closes the card.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Danke für dem Geschenk.* → Danke für **das** Geschenk. (für takes the accusative)
-- Generic thanks: *danke für alles* says less than one named detail.
-- *\*Ich bedanke mich herzlichst ...* at A1: stay simple; **Vielen Dank für ...** is warm and correct.
+- *Vielen Danke*: after *vielen* the noun is *Dank*, with no *e*: **Vielen Dank!** On its own, the word is *Danke!*
+- The dative after *für*: *für dem Geschenk*. *Für* always takes the accusative, so it is **für das Geschenk**, **für den Abend** (learn more in [Accusative prepositions](#a1-grammar-prepositions-akkusativ-praepositionen)).
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-prepositions-dativ-praepositionen
-a1-how-to-talk-about-the-past
+a1-how-to-say-thank-you-and-sorry
+a1-grammar-cases-akkusativ
 :::
