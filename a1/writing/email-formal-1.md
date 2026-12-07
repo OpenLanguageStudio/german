@@ -43,25 +43,31 @@ The second paragraph answers the question every boss has before it is asked: wha
 :title: Eine E-Mail an den Chef
 :title-en: Emailing your boss
 :mode: passage
+:display: inline
 :tags: email, formal, work
 
 Betreff: Urlaub im August
-: Subject: Time off in August
 
 Sehr geehrter Herr Mehta,
-: Dear Mr Mehta,
 
 ich möchte gern vom vierten bis zum fünfzehnten August Urlaub nehmen. Mein Vater in Leipzig wird am sechsten August siebzig Jahre alt. Danach fahre ich mit meiner Familie an die Ostsee.
-: I would like to take time off from the 4th to the 15th of August. My father in Leipzig turns seventy on the 6th of August. After that I am going to the Baltic Sea with my family.
 
 Ich habe noch vierzehn Urlaubstage. Das Projekt für die Schule in Köpenick ist Ende Juli fertig. Im August habe ich also keine Termine.
-: I still have fourteen days of holiday. The project for the school in Köpenick will be finished at the end of July. So I have no appointments in August.
 
 Ist das für Sie in Ordnung? Vielen Dank für Ihre Antwort.
-: Is that all right with you? Thank you very much for your reply.
 
 Mit freundlichen Grüßen
 Tobias Schmitt
+: Subject: Time off in August
+
+: Dear Mr Mehta,
+
+: I would like to take time off from the 4th to the 15th of August. My father in Leipzig turns seventy on the 6th of August. After that I am going to the Baltic Sea with my family.
+
+: I still have fourteen days of holiday. The project for the school in Köpenick will be finished at the end of July. So I have no appointments in August.
+
+: Is that all right with you? Thank you very much for your reply.
+
 : Kind regards,
 : Tobias Schmitt
 :::

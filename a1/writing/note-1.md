@@ -42,6 +42,7 @@ Each note says where the writer is and when they will be back, and the next note
 :title: Einen Zettel schreiben
 :title-en: Leaving a note
 :mode: correspondence
+:display: inline
 :tags: home, daily routine, informal
 
 lina:

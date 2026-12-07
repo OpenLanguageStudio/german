@@ -42,28 +42,35 @@ The *Betreff* holds the word *Anmeldung* and the course name, so the office know
 :title: Anmeldung für einen Kurs
 :title-en: Registering for a course
 :mode: passage
+:display: inline
 :tags: email, formal, languages and learning
 
 Betreff: Anmeldung: Italienisch für Anfänger
-: Subject: Registration: Italian for beginners
 
 Sehr geehrte Damen und Herren,
-: Dear Sir or Madam,
 
 ich möchte mich für den Kurs „Italienisch für Anfänger“ anmelden. Der Kurs ist am Dienstag von achtzehn bis neunzehn Uhr dreißig.
-: I would like to register for the course "Italian for beginners". The course is on Tuesday from six to half past seven in the evening.
 
 Ich spreche Deutsch und Polnisch, aber kein Wort Italienisch. Im Sommer fahre ich nach Rom. Dort möchte ich ein bisschen Italienisch sprechen.
-: I speak German and Polish, but not a word of Italian. In the summer I am going to Rome. I would like to speak a little Italian there.
 
 Ich habe zwei Fragen: Gibt es noch freie Plätze? Und wie kann ich bezahlen?
-: I have two questions: are there any places left? And how can I pay?
 
 Können Sie mir bitte eine Bestätigung schicken? Vielen Dank.
-: Could you please send me a confirmation? Many thanks.
 
 Mit freundlichen Grüßen
 Maria Berger
+: Subject: Registration: Italian for beginners
+
+: Dear Sir or Madam,
+
+: I would like to register for the course "Italian for beginners". The course is on Tuesday from six to half past seven in the evening.
+
+: I speak German and Polish, but not a word of Italian. In the summer I am going to Rome. I would like to speak a little Italian there.
+
+: I have two questions: are there any places left? And how can I pay?
+
+: Could you please send me a confirmation? Many thanks.
+
 : Kind regards,
 : Maria Berger
 :::

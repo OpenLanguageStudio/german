@@ -42,22 +42,27 @@ Everything in Lina's middle part is about Maria: her children, the cake, the Sun
 :title: Eine Karte zum Geburtstag
 :title-en: Birthday card
 :mode: passage
+:display: inline
 :tags: celebrations, postcard, informal
 
 Liebe Maria,
-: Dear Maria,
 
 alles Gute zum Geburtstag! Ich wünsche dir Gesundheit, viel Glück und viel Zeit für deinen Garten.
-: happy birthday! I wish you health, lots of luck and lots of time for your garden.
 
 Wie feierst du heute? Kommen Julia und Lukas zum Essen? Dieses Jahr backe ich einen Kuchen für dich. Hoffentlich schmeckt er!
-: How are you celebrating today? Are Julia and Lukas coming for dinner? This year I'm baking a cake for you. I hope it tastes good!
 
 Am Sonntag bringe ich den Kuchen mit. Dann trinken wir zusammen Kaffee und du erzählst mir alles.
-: On Sunday I'll bring the cake. Then we'll have coffee together and you'll tell me everything.
 
 Hab einen wunderschönen Tag!
 Deine Lina
+: Dear Maria,
+
+: happy birthday! I wish you health, lots of luck and lots of time for your garden.
+
+: How are you celebrating today? Are Julia and Lukas coming for dinner? This year I'm baking a cake for you. I hope it tastes good!
+
+: On Sunday I'll bring the cake. Then we'll have coffee together and you'll tell me everything.
+
 : Have a wonderful day!
 : Love, Lina
 :::

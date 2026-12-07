@@ -42,6 +42,7 @@ Lina's first message holds everything Tobias needs: who, where and when. Tobias 
 :title: Um einen Gefallen bitten
 :title-en: Asking a favour
 :mode: correspondence
+:display: inline
 :tags: asking for help, text message, informal
 
 lina:

@@ -42,6 +42,7 @@ Julia's first message holds all three moves. Roman answers with a good wish and 
 :title: Eine Verabredung absagen
 :title-en: Cancelling plans
 :mode: correspondence
+:display: inline
 :tags: text message, informal, plans and invitations
 
 emilia:

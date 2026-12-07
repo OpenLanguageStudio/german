@@ -43,25 +43,31 @@ Roman asks four short questions before he says anything about himself, so Julia 
 :title: Eine E-Mail an eine Freundin
 :title-en: Email to a friend
 :mode: passage
+:display: inline
 :tags: email, informal, travel
 
 Betreff: Wie ist Wien?
-: Subject: How is Vienna?
 
 Liebe Julia,
-: Dear Julia,
 
 wie geht es dir? Du bist jetzt schon eine Woche in Wien. Wie war der Nachtzug? Wie ist das Hotel? Und wie ist das Wetter? Ich habe so viele Fragen!
-: how are you? You've been in Vienna for a week now. How was the night train? How is the hotel? And what is the weather like? I have so many questions!
 
 Hier ist alles wie immer. Ich arbeite viel, aber am Samstag habe ich frei. Dann fahre ich mit Tobias an den Müggelsee. Er angelt und ich fotografiere.
-: Everything here is the same as ever. I'm working a lot, but on Saturday I'm free. Then I'm going to the Müggelsee with Tobias. He fishes and I take photos.
 
 Wann kommst du zurück? Vielleicht essen wir dann zusammen und du erzählst mir alles. Schreib mir bald!
-: When are you coming back? Maybe we can have dinner together then and you can tell me everything. Write soon!
 
 Viele Grüße
 Roman
+: Subject: How is Vienna?
+
+: Dear Julia,
+
+: how are you? You've been in Vienna for a week now. How was the night train? How is the hotel? And what is the weather like? I have so many questions!
+
+: Everything here is the same as ever. I'm working a lot, but on Saturday I'm free. Then I'm going to the Müggelsee with Tobias. He fishes and I take photos.
+
+: When are you coming back? Maybe we can have dinner together then and you can tell me everything. Write soon!
+
 : Best wishes,
 : Roman
 :::

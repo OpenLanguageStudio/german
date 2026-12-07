@@ -43,25 +43,31 @@ The *Betreff* says what Max wants, so the practice can sort the email at once. T
 :title: Eine E-Mail an die Arztpraxis
 :title-en: Emailing the doctor's clinic
 :mode: passage
+:display: inline
 :tags: email, formal, appointments
 
 Betreff: Termin für diese Woche
-: Subject: Appointment for this week
 
 Sehr geehrte Damen und Herren,
-: Dear Sir or Madam,
 
 ich möchte gern einen Termin machen. Ich habe seit drei Tagen Halsschmerzen und Fieber. Ich bin sehr müde und kann nicht arbeiten.
-: I would like to make an appointment. I have had a sore throat and a fever for three days. I am very tired and can't work.
 
 Ich kann am Montag und am Dienstag kommen, am Vormittag oder am Nachmittag. Geht es vielleicht am Montag um zehn Uhr?
-: I can come on Monday and on Tuesday, in the morning or in the afternoon. Is Monday at ten o'clock possible?
 
 Meine Telefonnummer ist null drei null, zwei drei eins zwei fünf, null vier sieben. Sie können mich gern anrufen.
-: My phone number is 030 23125 047. You are welcome to call me.
 
 Vielen Dank und freundliche Grüße
 Max Lehmann
+: Subject: Appointment for this week
+
+: Dear Sir or Madam,
+
+: I would like to make an appointment. I have had a sore throat and a fever for three days. I am very tired and can't work.
+
+: I can come on Monday and on Tuesday, in the morning or in the afternoon. Is Monday at ten o'clock possible?
+
+: My phone number is 030 23125 047. You are welcome to call me.
+
 : Many thanks and kind regards,
 : Max Lehmann
 :::
