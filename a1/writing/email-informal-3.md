@@ -43,31 +43,39 @@ The first two sentences say why Lukas is writing, so the partner sees the point 
 :title: Eine E-Mail an einen Tandempartner
 :title-en: Emailing a language partner
 :mode: passage
+:display: inline
 :tags: email, informal, introductions
 
 Betreff: Tandem Deutsch und Polnisch
-: Subject: German and Polish tandem
 
 Hallo,
-: Hello,
 
 ich suche einen Tandempartner für Polnisch. Deine Anzeige passt sehr gut! Ich heiße Lukas und bin fünfundzwanzig Jahre alt. Ich komme aus Berlin und wohne in Moabit.
-: I'm looking for a tandem partner for Polish. Your ad is a perfect fit! My name is Lukas and I'm 25 years old. I'm from Berlin and I live in Moabit.
 
 Ich studiere Informatik an der TU und arbeite auch bei einer Firma in Friedrichshain. In meiner Freizeit spiele ich Fußball und mache Musik. Ich koche gern, aber nur Pasta! Ich stehe nicht gern früh auf.
-: I study computer science at the TU and I also work at a company in Friedrichshain. In my free time I play football and make music. I like cooking, but only pasta! I don't like getting up early.
 
 Meine Mutter kommt aus Polen. Ich verstehe Polnisch sehr gut, aber ich spreche nicht so gut. Das möchte ich üben.
-: My mother is from Poland. I understand Polish very well, but I don't speak it very well. I'd like to practise that.
 
 Und du? Was machst du gern? Wann hast du Zeit? Vielleicht trinken wir am Wochenende einen Kaffee.
-: And you? What do you like doing? When do you have time? Maybe we can have a coffee at the weekend.
 
 Ich freue mich auf deine Antwort!
-: I look forward to your reply!
 
 Viele Grüße
 Lukas
+: Subject: German and Polish tandem
+
+: Hello,
+
+: I'm looking for a tandem partner for Polish. Your ad is a perfect fit! My name is Lukas and I'm 25 years old. I'm from Berlin and I live in Moabit.
+
+: I study computer science at the TU and I also work at a company in Friedrichshain. In my free time I play football and make music. I like cooking, but only pasta! I don't like getting up early.
+
+: My mother is from Poland. I understand Polish very well, but I don't speak it very well. I'd like to practise that.
+
+: And you? What do you like doing? When do you have time? Maybe we can have a coffee at the weekend.
+
+: I look forward to your reply!
+
 : Best wishes,
 : Lukas
 :::

@@ -42,22 +42,27 @@ Each thank-you gets its own detail: Julia reads the guide every evening, and eve
 :title: Eine Dankeskarte
 :title-en: Thank-you note
 :mode: passage
+:display: inline
 :tags: politeness, postcard, informal
 
 Lieber Roman,
-: Dear Roman,
 
 vielen Dank für das schöne Geschenk! Der alte Reiseführer über Nachtzüge ist toll. Ich lese ihn jeden Abend im Bett. Meine nächste Reise? Natürlich mit dem Nachtzug nach Wien!
-: thank you very much for the lovely present! The old travel guide about night trains is great. I read it in bed every evening. My next trip? By night train to Vienna, of course!
 
 Danke auch für die vielen Fotos von meiner Party. Alle sehen sehr glücklich aus, auch mein Bruder!
-: Thanks also for all the photos from my party. Everyone looks very happy, even my brother!
 
 Komm bald wieder zu uns nach Wedding. Dann koche ich für dich.
-: Come and see us in Wedding again soon. Then I'll cook for you.
 
 Liebe Grüße
 Julia
+: Dear Roman,
+
+: thank you very much for the lovely present! The old travel guide about night trains is great. I read it in bed every evening. My next trip? By night train to Vienna, of course!
+
+: Thanks also for all the photos from my party. Everyone looks very happy, even my brother!
+
+: Come and see us in Wedding again soon. Then I'll cook for you.
+
 : Love,
 : Julia
 :::

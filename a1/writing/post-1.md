@@ -43,6 +43,7 @@ Deniz's post gives one Perfekt sentence to each part of the day and ends with ho
 :title: Ein Post mit Kommentaren
 :title-en: Social media post
 :mode: correspondence
+:display: inline
 :tags: post, leisure, the past
 
 deniz:

@@ -42,25 +42,31 @@ The *Betreff* names the problem, so Herr Braun knows what it is about before he 
 :title: Eine E-Mail an den Vermieter
 :title-en: Emailing your landlord
 :mode: passage
+:display: inline
 :tags: email, formal, home
 
 Betreff: Die Heizung ist kaputt
-: Subject: The heating is broken
 
 Sehr geehrter Herr Braun,
-: Dear Mr Braun,
 
 ich wohne in der Utrechter Straße zwölf, im dritten Stock. Seit gestern ist die Heizung kaputt. Die Wohnung ist sehr kalt.
-: I live at Utrechter Straße 12, on the third floor. The heating has been broken since yesterday. The flat is very cold.
 
 Können Sie bitte jemanden schicken? Ich bin am Donnerstag und am Freitag ab vierzehn Uhr zu Hause. Sie können mich auch anrufen.
-: Could you please send someone? I am at home on Thursday and Friday from two o'clock. You can also call me.
 
 Vielen Dank für Ihre Hilfe.
-: Thank you very much for your help.
 
 Mit freundlichen Grüßen
 Julia Berger
+: Subject: The heating is broken
+
+: Dear Mr Braun,
+
+: I live at Utrechter Straße 12, on the third floor. The heating has been broken since yesterday. The flat is very cold.
+
+: Could you please send someone? I am at home on Thursday and Friday from two o'clock. You can also call me.
+
+: Thank you very much for your help.
+
 : Kind regards,
 : Julia Berger
 :::

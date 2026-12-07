@@ -43,6 +43,7 @@ Roman's plan fits both of them: photos for him, fishing for Tobias. His answer a
 :title: Sich verabreden
 :title-en: Making plans
 :mode: correspondence
+:display: inline
 :tags: plans and invitations, text message, informal
 
 roman:

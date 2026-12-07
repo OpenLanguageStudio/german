@@ -43,22 +43,27 @@ Max writes to a close friend, so the promise is personal: coffee for a barista. 
 :title: Eine Postkarte aus dem Urlaub
 :title-en: Postcard from holiday
 :mode: passage
+:display: inline
 :tags: postcard, travel, informal
 
 Lieber Deniz,
-: Dear Deniz,
 
 viele Grüße aus Lissabon! Das Wetter ist super, die Sonne scheint jeden Tag. Ich wohne in einem kleinen Hostel in der Altstadt. Ich laufe viel, zeichne in Cafés und esse jeden Tag Fisch.
-: greetings from Lisbon! The weather is great, the sun shines every day. I'm staying in a small hostel in the old town. I walk a lot, draw in cafés and eat fish every day.
 
 Gestern war ich am Meer. Das Wasser war sehr kalt, aber der Strand war wunderschön.
-: Yesterday I was at the sea. The water was very cold, but the beach was beautiful.
 
 Am Sonntag fliege ich zurück nach Berlin. Ich bringe dir Kaffee aus Portugal mit!
-: On Sunday I'm flying back to Berlin. I'll bring you coffee from Portugal!
 
 Bis bald und liebe Grüße
 Max
+: Dear Deniz,
+
+: greetings from Lisbon! The weather is great, the sun shines every day. I'm staying in a small hostel in the old town. I walk a lot, draw in cafés and eat fish every day.
+
+: Yesterday I was at the sea. The water was very cold, but the beach was beautiful.
+
+: On Sunday I'm flying back to Berlin. I'll bring you coffee from Portugal!
+
 : See you soon, love,
 : Max
 :::

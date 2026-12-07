@@ -42,28 +42,35 @@ One sentence about Roman tells Frau Schulz who wants to live in her flat and why
 :title: Eine E-Mail zu einer Wohnungsanzeige
 :title-en: Asking about a flat
 :mode: passage
+:display: inline
 :tags: email, formal, home
 
 Betreff: Ihre Anzeige: Wohnung in der Parkstraße
-: Subject: Your ad: flat in Parkstraße
 
 Sehr geehrte Frau Schulz,
-: Dear Ms Schulz,
 
 ich habe Ihre Anzeige gelesen. Die Wohnung in der Parkstraße gefällt mir sehr. Ich bin Fotograf und brauche ein Zimmer für meine Arbeit.
-: I have read your ad. I like the flat in Parkstraße very much. I am a photographer and need a room for my work.
 
 Ich habe drei Fragen: Ist die Wohnung noch frei? Was kostet sie im Monat? Hat sie einen Keller?
-: I have three questions: is the flat still available? How much is it a month? Does it have a cellar?
 
 Kann ich die Wohnung am Wochenende sehen? Ich habe am Samstag und am Sonntag Zeit.
-: Could I see the flat at the weekend? I am free on Saturday and Sunday.
 
 Vielen Dank für Ihre Antwort.
-: Thank you very much for your reply.
 
 Mit freundlichen Grüßen
 Roman Petrenko
+: Subject: Your ad: flat in Parkstraße
+
+: Dear Ms Schulz,
+
+: I have read your ad. I like the flat in Parkstraße very much. I am a photographer and need a room for my work.
+
+: I have three questions: is the flat still available? How much is it a month? Does it have a cellar?
+
+: Could I see the flat at the weekend? I am free on Saturday and Sunday.
+
+: Thank you very much for your reply.
+
 : Kind regards,
 : Roman Petrenko
 :::

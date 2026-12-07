@@ -43,25 +43,31 @@ The *Betreff* (email heading) already asks the question, so Deniz knows what the
 :title: Eine Einladung zum Geburtstag
 :title-en: Inviting a friend over
 :mode: passage
+:display: inline
 :tags: email, informal, plans and invitations
 
 Betreff: Kommst du am Samstag?
-: Subject: Are you coming on Saturday?
 
 Lieber Deniz,
-: Dear Deniz,
 
 wie geht's? Ich habe am Samstag Geburtstag und mache eine kleine Party in unserer Wohnung. Wir kochen zusammen, spielen Brettspiele und hören Musik. Meine Mitbewohner backen einen Kuchen. Es gibt auch kalte Getränke.
-: how are you? It's my birthday on Saturday and I'm having a small party in our flat. We're cooking together, playing board games and listening to music. My flatmates are baking a cake. There are cold drinks too.
 
 Die Party beginnt um sieben Uhr. Wir sind ungefähr zehn Leute. Kannst du kommen? Bring gern Lukas mit.
-: The party starts at seven o'clock. There will be about ten of us. Can you come? Feel free to bring Lukas along.
 
 Bis Samstag, ich freue mich!
-: See you on Saturday, I'm looking forward to it!
 
 Viele Grüße
 Max
+: Subject: Are you coming on Saturday?
+
+: Dear Deniz,
+
+: how are you? It's my birthday on Saturday and I'm having a small party in our flat. We're cooking together, playing board games and listening to music. My flatmates are baking a cake. There are cold drinks too.
+
+: The party starts at seven o'clock. There will be about ten of us. Can you come? Feel free to bring Lukas along.
+
+: See you on Saturday, I'm looking forward to it!
+
 : Best wishes,
 : Max
 :::
@@ -80,25 +86,31 @@ Deniz says yes in his second sentence, right after the thanks. Then he answers e
 :title: Eine Einladung annehmen
 :title-en: Accepting an invitation
 :mode: passage
+:display: inline
 :tags: email, informal, plans and invitations
 
 Betreff: Ja, ich komme!
-: Subject: Yes, I'm coming!
 
 Lieber Max,
-: Dear Max,
 
 danke für die Einladung! Natürlich komme ich gern. Ich arbeite am Samstag bis sechs Uhr im Café. Um halb acht bin ich bei dir.
-: thanks for the invitation! Of course I'd love to come. On Saturday I'm working at the café until six o'clock. I'll be at yours at half past seven.
 
 Lukas kommt auch mit. Er bringt einen großen Topf Pasta mit. Ich bringe guten Kaffee aus dem Café mit. Brauchst du noch etwas? Ein Geschenk habe ich noch nicht, aber ich habe schon eine Idee.
-: Lukas is coming too. He's bringing a big pot of pasta. I'm bringing good coffee from the café. Do you need anything else? I don't have a present yet, but I already have an idea.
 
 Bis Samstag!
-: See you on Saturday!
 
 Liebe Grüße
 Deniz
+: Subject: Yes, I'm coming!
+
+: Dear Max,
+
+: thanks for the invitation! Of course I'd love to come. On Saturday I'm working at the café until six o'clock. I'll be at yours at half past seven.
+
+: Lukas is coming too. He's bringing a big pot of pasta. I'm bringing good coffee from the café. Do you need anything else? I don't have a present yet, but I already have an idea.
+
+: See you on Saturday!
+
 : Love,
 : Deniz
 :::
