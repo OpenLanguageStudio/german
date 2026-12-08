@@ -192,7 +192,7 @@ Lukas' Handy ist kaputt.
 : Lukas' phone is broken.
 
 Das ist Max' Fahrrad.
-: That's Max' bicycle.
+: That's Max's bicycle.
 
 Julias Zimmer ist aufgeräumt.
 : Julia's room is tidy.
@@ -204,7 +204,7 @@ Das ist Sophies Jacke.
 : That's Sophie's jacket.
 
 Felix' Computer ist neu.
-: Felix' computer is new.
+: Felix's computer is new.
 
 Ich mag Lisas Kuchen.
 : I like Lisa's cake.
