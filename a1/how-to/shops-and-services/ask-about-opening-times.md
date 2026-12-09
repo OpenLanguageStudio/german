@@ -38,7 +38,7 @@ There are two ways to ask. *Wann haben Sie geöffnet?* asks about the hours. *Wa
 *Aufmachen* and *zumachen* are [separable verbs](#a1-grammar-verbs-trennbare-verben), so the *auf* or *zu* goes to the end.
 
 :::{ol-examples}
-:presenters: lina
+:presenters: arun
 Wann machen Sie morgens {verb}`auf`?
 : When do you open in the morning?
 :::
@@ -46,7 +46,7 @@ Wann machen Sie morgens {verb}`auf`?
 :::{audio-examples}
 :track: a1/how-to/ask-about-opening-times
 :mode: examples
-:presenters: lina
+:presenters: arun
 :title: Nach den Öffnungszeiten fragen
 :title-en: Ask about opening times
 :tags: time and dates, shopping, formal
@@ -196,7 +196,7 @@ Shops in Germany are generally not allowed to open on Sundays and public holiday
 :::{audio-examples}
 :track: a1/how-to/ask-about-opening-times-answers
 :mode: examples
-:presenters: deniz
+:presenters: sarah
 :title: Wir haben geöffnet
 :title-en: We're open
 :tags: time and dates, shopping

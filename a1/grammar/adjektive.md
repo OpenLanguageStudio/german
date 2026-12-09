@@ -20,7 +20,7 @@ An adjective describes a person or a thing: *groß* "big", *neu* "new", *billig*
 An adjective often comes after the verb *sein* "be". In that place it has no ending, whatever the {term}`gender` of the noun, in the {term}`singular` and the {term}`plural` alike. For example,
 
 :::{ol-examples}
-:presenters: roman
+:presenters: sam
 Der Kaffee ist {adj}`heiß`.
 : The coffee is hot.
 
@@ -47,7 +47,7 @@ In front of a noun an adjective takes an ending: *ein neues Haus*. Those endings
 Three small words stand in front of the adjective and change its meaning. *Sehr* means "very", *zu* means "too" and *nicht* means "not". For example,
 
 :::{ol-examples}
-:presenters: roman
+:presenters: sam
 Das Essen ist sehr gut.
 : The food is very good.
 
@@ -62,7 +62,7 @@ Das ist nicht schlecht.
 
 :::{audio-examples}
 :track: a1/grammar/praedikative-adjektive
-:presenters: roman
+:presenters: sam
 :title: Adjektive nach sein
 :title-en: Adjectives after sein
 :tags: adjective

@@ -47,7 +47,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/countries-and-languages-oceania-1
-:presenters: max
+:presenters: sarah
 :title: Länder und Sprachen: Ozeanien
 :title-en: Countries and languages: Oceania
 :tags: introductions, travel

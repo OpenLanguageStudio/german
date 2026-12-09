@@ -129,7 +129,7 @@ Ich glaube nicht.
 *Wie findest du …?* asks about one thing: a film, a flat, a plan. *Was meinst du?* asks about a question that is still open, and it often comes before the question itself,
 
 :::{ol-examples}
-:presenters: lina
+:presenters: lana
 Was {verb}`meinst` du, regnet es morgen?
 : What do you think, will it rain tomorrow?
 :::
@@ -143,7 +143,7 @@ In Germany, a plain *Das finde ich nicht so gut* is often taken as honest rather
 :::{audio-examples}
 :track: a1/how-to/say-what-you-think-agreeing
 :mode: examples
-:presenters: lina
+:presenters: lana
 :title: Was meinst du?
 :title-en: What do you think?
 :tags: opinions

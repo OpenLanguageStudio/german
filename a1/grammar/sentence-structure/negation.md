@@ -28,7 +28,7 @@ Ich esse {article}`kein` Fleisch.
 Everything else takes *nicht*: a {term}`verb`, an {term}`adjective`, a place, and a noun with *der*, *die*, *das* or *mein*,
 
 :::{ol-examples}
-:presenters: roman
+:presenters: arun
 Es ist {adv}`nicht` weit.
 : It is not far.
 
@@ -145,7 +145,7 @@ Kein Problem!
 When *nicht* negates the whole statement, it goes towards the end, after the {term}`object` and after a time such as *heute*. When it negates one part, it stands right before that part: *nicht neu*, *nicht in Berlin*, *nicht mein Schlüssel*. In a {term}`Satzklammer <sentence bracket>`, it stands before the second verb part at the end. In a {term}`main clause`, *nicht* never stands before the {term}`conjugated <conjugation>` verb. For example,
 
 :::{ol-examples}
-:presenters: roman
+:presenters: arun
 Ich verstehe das {adv}`nicht`.
 : I don't understand that.
 
@@ -158,7 +158,7 @@ Ich kann heute {adv}`nicht` kommen.
 
 :::{audio-examples}
 :track: a1/grammar/negation
-:presenters: roman
+:presenters: arun
 :title: Verneinung mit nicht
 :title-en: Negation with nicht
 :tags: negation, word order

@@ -20,7 +20,7 @@ The accusative marks the person or thing that an action is done to. Most everyda
 In the accusative, only the {term}`masculine` article changes. The {term}`feminine`, {term}`neuter` and {term}`plural` forms stay the same as in the {term}`nominative <nominative case>`. For example,
 
 :::{ol-examples}
-:presenters: lina
+:presenters: sarah
 Ich brauche ein{akk}`en` Kaffee.
 : I need a coffee.
 
@@ -43,7 +43,7 @@ All three nouns are {term}`direct objects <direct object>`. *Kaffee* is masculin
 A masculine article in the accusative ends in *-en*. *Der* becomes *den*, and *ein*, *kein* and the [possessive articles](#a1-grammar-articles-possessivartikel) add *-en*,
 
 :::{ol-examples}
-:presenters: lina
+:presenters: sarah
 Er sucht d{akk}`en` Schlüssel.
 : He is looking for the key.
 
@@ -66,7 +66,7 @@ while *die*, *das* and the plural *die* do not change. Next to the nominative, t
 A noun in the accusative does not have to come after the verb,
 
 :::{ol-examples}
-:presenters: lina
+:presenters: sarah
 {akk}`Den` Kaffee trinke ich schwarz.
 : I drink the coffee black.
 :::
@@ -85,7 +85,7 @@ Finding the direct {term}`object` of a sentence is grammar analysis, and a conve
 At A1, two {term}`prepositions <preposition>` always take the accusative: *für* "for" and *ohne* "without". The masculine article after them ends in *-en*,
 
 :::{ol-examples}
-:presenters: lina
+:presenters: sarah
 Das Geschenk ist für ein{akk}`en` Freund.
 : The present is for a friend.
 
@@ -97,7 +97,7 @@ just as it does after a verb. The [accusative prepositions](#a1-vocabulary-accus
 
 :::{audio-examples}
 :track: a1/grammar/akkusativ
-:presenters: lina
+:presenters: sarah
 :title: Der Akkusativ
 :title-en: The accusative case
 :tags: accusative case

@@ -95,7 +95,7 @@ An irregular verb puts *ge-* in front and usually *-en* at the end, and the vowe
 
 :::{audio-examples}
 :track: a1/grammar/partizip-ii-irregular
-:presenters: lina
+:presenters: lana
 :title: Das Partizip II unregelmäßiger Verben
 :title-en: The past participle of irregular verbs
 :tags: past participle, irregular verb, Perfekt
@@ -148,7 +148,7 @@ Sie hat mir ein Buch gegeben.
 A [separable verb](#a1-grammar-verbs-trennbare-verben) puts the *ge-* between the {term}`prefix` and the stem. The rest of the participle follows the verb's own pattern, *-t* for a regular verb and *-en* for an irregular one,
 
 :::{ol-examples}
-:presenters: max
+:presenters: sarah
 Ich habe am Samstag ein{verb}`ge`kauft.
 : I did the shopping on Saturday.
 
@@ -158,7 +158,7 @@ Du hast mich an{verb}`ge`rufen.
 
 :::{audio-examples}
 :track: a1/grammar/partizip-ii-separable
-:presenters: max
+:presenters: sarah
 :title: Das Partizip II trennbarer Verben
 :title-en: The past participle of separable verbs
 :tags: past participle, separable verb, Perfekt

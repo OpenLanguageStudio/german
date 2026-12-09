@@ -43,7 +43,7 @@ To count in German, start with 0 to 12: each of these numbers is its own word. T
 Between the tens, the unit comes first, then *und*, then the ten, all written as one word,
 
 :::{ol-examples}
-:presenters: lukas
+:presenters: arun
 ein{conj}`und`zwanzig, zwei{conj}`und`zwanzig
 : twenty-one, twenty-two
 
@@ -56,7 +56,7 @@ and *eins* loses its *s*: *einundzwanzig*. Above a hundred, the same parts join 
 :::{audio-examples}
 :track: a1/how-to/count-and-give-numbers
 :mode: examples
-:presenters: lukas
+:presenters: arun
 :title: Zählen bis hundert
 :title-en: Count to a hundred
 :tags: numbers

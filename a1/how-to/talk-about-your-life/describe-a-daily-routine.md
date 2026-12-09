@@ -189,7 +189,7 @@ Am Samstag zeichne ich mit Max.
 
 ::::{tab-item} Formal (Sie)
 :::{ol-examples}
-:presenters: lukas
+:presenters: sarah
 Wann {verb}`stehen` {pronoun}`Sie` auf?
 : When do you get up?
 
@@ -200,7 +200,7 @@ Wann {verb}`haben` {pronoun}`Sie` Feierabend?
 
 ::::{tab-item} Informal (du)
 :::{ol-examples}
-:presenters: lukas
+:presenters: sarah
 Wann {verb}`stehst` {pronoun}`du` auf?
 : When do you get up?
 
@@ -214,7 +214,7 @@ Wann {verb}`hast` {pronoun}`du` Feierabend?
 :::{audio-examples}
 :track: a1/how-to/describe-a-daily-routine-questions
 :mode: examples
-:presenters: lukas
+:presenters: sarah
 :title: Wie ist dein Tag?
 :title-en: What's your day like?
 :tags: daily routine
