@@ -134,7 +134,7 @@ Was machst du am Wochenende gern?
 *Mögen* changes its vowel: *ich mag*, *du magst*, *er* or *sie mag*, *wir mögen*, *Sie mögen*. A thing with no article takes *kein* in the negative. A thing with *der*, *die* or *das* keeps it and takes *nicht* at the end. [Negation](#a1-grammar-sentence-structure-negation) explains where each one goes,
 
 :::{ol-examples}
-:presenters: deniz
+:presenters: sam
 Ich mag {article}`keinen` Fisch.
 : I don't like fish.
 
@@ -147,7 +147,7 @@ Ich mag den Winter {adv}`nicht`.
 :::{audio-examples}
 :track: a1/how-to/talk-about-likes-and-dislikes-things
 :mode: examples
-:presenters: deniz
+:presenters: sam
 :title: Was magst du?
 :title-en: What do you like?
 :tags: likes and dislikes, food and drink

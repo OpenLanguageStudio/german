@@ -20,7 +20,7 @@ German questions are built with word order alone. Yes/no questions start with th
 English often needs the helper "do" in a question. German has no such helper. The {term}`conjugated <conjugation>` verb moves to the front, and the {term}`subject` comes straight after it. For example,
 
 :::{ol-examples}
-:presenters: roman
+:presenters: lana
 {verb}`Sprechen` Sie Englisch?
 : Do you speak English?
 :::
@@ -28,7 +28,7 @@ English often needs the helper "do" in a question. German has no such helper. Th
 A question word, when there is one, takes the first place, and the verb follows it in second place,
 
 :::{ol-examples}
-:presenters: emilia
+:presenters: arun
 Wo {verb}`wohnst` du?
 : Where do you live?
 :::
@@ -48,7 +48,7 @@ A yes/no question, in German a *Ja-Nein-Frage*, puts the verb first and the subj
 
 :::{audio-examples}
 :track: a1/grammar/fragen
-:presenters: roman
+:presenters: lana
 :title: Ja-Nein-Fragen
 :title-en: Yes/no questions
 :tags: word order
@@ -165,7 +165,7 @@ English has one word "where", and German has three. *Wo* means "where" and asks 
 
 :::{audio-examples}
 :track: a1/grammar/fragewoerter-umstaende
-:presenters: emilia
+:presenters: arun
 :title: Fragen mit wo, wohin und woher
 :title-en: Questions about places
 :tags: question word

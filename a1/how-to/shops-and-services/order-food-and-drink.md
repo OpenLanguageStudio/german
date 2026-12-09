@@ -42,7 +42,7 @@ The staff ask most of the questions, so ordering is mostly answering them. The q
 *Haben*, *möchten* and *nehmen* all take the [accusative](#a1-grammar-cases-akkusativ), and so does the short order with *bitte*. A {term}`masculine` dish or drink changes its article. *Der Kaffee* becomes *einen Kaffee*, and *der Fisch* becomes *den Fisch*.
 
 :::{ol-examples}
-:presenters: lina
+:presenters: sam
 {article}`Einen` Cappuccino, bitte.
 : A cappuccino, please.
 
@@ -59,7 +59,7 @@ Other dishes keep their article: *eine Cola*, *ein Wasser*, *die Suppe*.
 :::{audio-examples}
 :track: a1/how-to/order-food-and-drink
 :mode: examples
-:presenters: lina
+:presenters: sam
 :title: Essen und Trinken bestellen
 :title-en: Order food and drink
 :tags: food and drink, politeness
@@ -156,7 +156,7 @@ Before ordering, one short question about a dish is often enough. Most start wit
 :::{audio-examples}
 :track: a1/how-to/order-food-and-drink-questions
 :mode: examples
-:presenters: max
+:presenters: lana
 :title: Fragen zum Essen
 :title-en: Questions about the food
 :tags: food and drink
@@ -224,7 +224,7 @@ The questions are the same in both registers. Only the verb ending and the word 
 
 ::::{tab-item} Formal (Sie)
 :::{ol-examples}
-:presenters: roman
+:presenters: sam
 Was {verb}`möchten` {pronoun}`Sie` trinken?
 : What would you like to drink?
 
@@ -261,7 +261,7 @@ In a restaurant in Germany, staff come to the table to take the order. People ca
 :::{audio-examples}
 :track: a1/how-to/order-food-and-drink-staff
 :mode: examples
-:presenters: roman
+:presenters: sam
 :title: Was möchten Sie?
 :title-en: What would you like?
 :tags: food and drink, formal

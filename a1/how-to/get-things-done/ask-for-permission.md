@@ -120,7 +120,7 @@ With *du*, the word for "your" is *dein* instead of *Ihr*, and the question stay
 :::{audio-examples}
 :track: a1/how-to/ask-for-permission-informally
 :mode: examples
-:presenters: emilia
+:presenters: lana
 :title: Um Erlaubnis fragen mit du
 :title-en: Ask a friend for permission
 :tags: politeness, informal
@@ -184,7 +184,7 @@ Danke, das ist lieb.
 :::{audio-examples}
 :track: a1/how-to/ask-for-permission-answers
 :mode: examples
-:presenters: maria
+:presenters: sarah
 :title: Erlauben und ablehnen
 :title-en: Give and refuse permission
 :tags: politeness

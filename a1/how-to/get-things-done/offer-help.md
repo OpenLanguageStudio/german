@@ -132,7 +132,7 @@ Ich mache das schon.
 :::{audio-examples}
 :track: a1/how-to/offer-help-something
 :mode: examples
-:presenters: lina
+:presenters: sam
 :title: Etwas anbieten
 :title-en: Offer something
 :tags: politeness, food and drink

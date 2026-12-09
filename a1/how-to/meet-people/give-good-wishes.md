@@ -43,7 +43,7 @@ A wish usually comes back. The other person thanks and returns it with *Danke, g
 The short wishes leave out *Ich wünsche dir* or *Ich wünsche Ihnen* (I wish you), so the wish is in the [accusative](#a1-grammar-cases-akkusativ),
 
 :::{ol-examples}
-:presenters: maria
+:presenters: sarah
 Ich wünsche {pronoun}`Ihnen` ein schönes Wochenende!
 : I wish you a nice weekend!
 
@@ -56,7 +56,7 @@ and a {term}`masculine` word takes *-en*: *der Abend* becomes *Schönen Abend!*,
 :::{audio-examples}
 :track: a1/how-to/give-good-wishes
 :mode: examples
-:presenters: maria
+:presenters: sarah
 :title: Schönes Wochenende!
 :title-en: Have a nice weekend!
 :tags: politeness, greetings

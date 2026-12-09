@@ -44,7 +44,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/countries-and-languages-south-america-1
-:presenters: lukas
+:presenters: sam
 :title: Länder und Sprachen: Südamerika
 :title-en: Countries and languages: South America
 :tags: introductions, travel

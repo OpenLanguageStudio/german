@@ -20,7 +20,7 @@ Every German noun has a gender and its own plural. Both are learned with the wor
 A German noun always starts with a capital letter, wherever it stands in the sentence. Its gender shows in the article: *der* for {term}`masculine`, *die* for {term}`feminine` and *das* for {term}`neuter`. The plural article is always *die*, but the noun itself changes in one of several ways. For example,
 
 :::{ol-examples}
-:presenters: tobias
+:presenters: sarah
 {article}`Das` {noun}`Kind` spielt.
 : The child is playing.
 
@@ -106,7 +106,7 @@ Dictionaries and word lists always give the plural. Learn it from the start: *de
 
 :::{audio-examples}
 :track: a1/grammar/nomen-genus-plural
-:presenters: tobias
+:presenters: sarah
 :title: Der Plural
 :title-en: The plural
 :tags: gender, plural
@@ -177,7 +177,7 @@ Die Hotels sind teuer.
 German often joins two nouns into one word, a {term}`compound noun`. The last noun is the main word and gives the compound its gender and its plural. The first noun only says what kind. For example,
 
 :::{ol-examples}
-:presenters: roman
+:presenters: arun
 Die {noun}`Haustür` ist offen.
 : The front door is open.
 :::
@@ -186,7 +186,7 @@ Here *das Haus* "the house" and *die Tür* "the door" make *die Haustür* "the f
 
 :::{audio-examples}
 :track: a1/grammar/nomen-genus-plural-compounds
-:presenters: roman
+:presenters: arun
 :title: Zusammengesetzte Nomen
 :title-en: Compound nouns
 :tags: gender

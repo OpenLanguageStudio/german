@@ -20,7 +20,7 @@ The German imperative asks or tells someone to do something. It has three forms,
 The verb stands first. With *du* and *ihr*, the word for "you" is left out. For example,
 
 :::{ol-examples}
-:presenters: maria
+:presenters: lana
 {verb}`Komm` bitte her!
 : Come here, please!
 :::
@@ -28,7 +28,7 @@ The verb stands first. With *du* and *ihr*, the word for "you" is left out. For 
 *Sie* stays, right after the verb,
 
 :::{ol-examples}
-:presenters: roman
+:presenters: sarah
 {verb}`Kommen` {pronoun}`Sie` bitte mit!
 : Please come along!
 :::
@@ -43,7 +43,7 @@ With *bitte* "please", the imperative is a polite request, not an order. Instruc
 The *du* form is the present tense form for *du* without *-st* and without *du*: *du kommst* becomes *Komm!* A verb that changes *e* to *i* or *ie* in the [present tense](#a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben) keeps the change. A verb that changes *a* to *ä* loses it,
 
 :::{ol-examples}
-:presenters: maria
+:presenters: lana
 N{verb}`i`mm den Bus!
 : Take the bus!
 
@@ -58,7 +58,7 @@ F{verb}`a`hr langsam!
 
 :::{audio-examples}
 :track: a1/grammar/imperativ
-:presenters: maria
+:presenters: lana
 :title: Der Imperativ mit du
 :title-en: The imperative with du
 :tags: imperative, informal
@@ -115,7 +115,7 @@ The *ihr* form is the present tense form for *ihr* without *ihr*: *ihr kommt* be
 
 :::{audio-examples}
 :track: a1/grammar/imperativ-ihr
-:presenters: deniz
+:presenters: lana
 :title: Der Imperativ mit ihr
 :title-en: The imperative with ihr
 :tags: imperative, informal
@@ -166,7 +166,7 @@ The *Sie* form is the present tense form for *Sie* with the verb first: *Sie kom
 
 :::{audio-examples}
 :track: a1/grammar/imperativ-sie
-:presenters: roman
+:presenters: sarah
 :title: Der Imperativ mit Sie
 :title-en: The imperative with Sie
 :tags: imperative, formal
