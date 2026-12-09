@@ -75,6 +75,100 @@ Roman Petrenko
 : Roman Petrenko
 :::
 
+## Example: A room in a flat
+
+:::{scene}
+Lukas wants to live closer to his university and finds an ad for a room in Frau Schmidt's flat in Charlottenburg. Her ad uses *Sie*, so his answer does too.
+:::
+
+Lukas will live with Frau Schmidt, so she wants a flatmate as well as a tenant. Three short sentences say who he is, and one says he is quiet. Most ads for rooms in shared flats use *du*. The writer of the ad sets the register, and the answer keeps it.
+
+:::{audio-examples}
+:track: a1/writing/email-formal-4-room
+:presenters: lukas
+:title: Ein Zimmer suchen
+:title-en: Asking about a room
+:mode: passage
+:display: inline
+:tags: email, formal, home
+
+Betreff: Ihre Anzeige: Zimmer in der Goethestraße
+
+Sehr geehrte Frau Schmidt,
+
+ich habe Ihre Anzeige gelesen. Ich heiße Lukas Berger und bin fünfundzwanzig Jahre alt. Ich studiere Informatik an der TU. Von Ihrer Wohnung bin ich in zehn Minuten an der Uni.
+
+Ich bin ruhig und koche gern. Ich arbeite auch zwanzig Stunden in der Woche. Ist das Zimmer noch frei?
+
+Kann ich das Zimmer am Freitag sehen? Ich habe ab fünfzehn Uhr Zeit.
+
+Vielen Dank für Ihre Antwort.
+
+Mit freundlichen Grüßen
+Lukas Berger
+: Subject: Your ad: room in Goethestraße
+
+: Dear Ms Schmidt,
+
+: I have read your ad. My name is Lukas Berger and I am twenty-five years old. I study computer science at the TU. From your flat I can be at the university in ten minutes.
+
+: I am quiet and I like cooking. I also work twenty hours a week. Is the room still available?
+
+: Could I see the room on Friday? I am free from three o'clock.
+
+: Thank you very much for your reply.
+
+: Kind regards,
+: Lukas Berger
+:::
+
+## Example: A flat with a garden
+
+:::{scene}
+Lina, her husband and their daughter want a flat with a garden. Lina finds an ad for a three-room flat in Britz and writes to the landlord, Herr Peters.
+:::
+
+For a family flat, the landlord wants to know who will live there, so Lina names all three people in two short sentences. Her questions are a family's questions: the garden and the transport. *Können wir …?* asks for a viewing for two.
+
+:::{audio-examples}
+:track: a1/writing/email-formal-4-family
+:presenters: lina
+:title: Eine Wohnung für die Familie
+:title-en: Asking about a family flat
+:mode: passage
+:display: inline
+:tags: email, formal, home
+
+Betreff: Ihre Anzeige: Wohnung mit Garten in Britz
+
+Sehr geehrter Herr Peters,
+
+ich habe Ihre Anzeige gelesen. Ich bin Krankenschwester und mein Mann ist Ingenieur. Unsere Tochter ist sechzehn Jahre alt. Wir suchen schon lange eine Wohnung mit Garten.
+
+Ich habe drei Fragen: Ist die Wohnung noch frei? Wie groß ist der Garten? Gibt es eine U-Bahn in der Nähe?
+
+Können wir die Wohnung am Samstag sehen? Mein Mann und ich haben den ganzen Tag Zeit.
+
+Vielen Dank für Ihre Antwort.
+
+Mit freundlichen Grüßen
+Lina Haddad
+: Subject: Your ad: flat with a garden in Britz
+
+: Dear Mr Peters,
+
+: I have read your ad. I am a nurse and my husband is an engineer. Our daughter is sixteen years old. We have been looking for a flat with a garden for a long time.
+
+: I have three questions: Is the flat still available? How big is the garden? Is there an underground station nearby?
+
+: Could we see the flat on Saturday? My husband and I are free all day.
+
+: Thank you very much for your reply.
+
+: Kind regards,
+: Lina Haddad
+:::
+
 ## Summary
 
 :::{admonition} Key points
@@ -98,3 +192,5 @@ Roman Petrenko
 a1-how-to-describe-your-home
 a1-how-to-make-and-answer-requests
 :::
+
+<!-- OL-S44 bent: the A1 Formal Writing album needs three formal emails per theme (Sam, 2026-12-09) -->
