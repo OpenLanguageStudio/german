@@ -61,8 +61,8 @@ Sam Turner kommt aus Australien und lebt in Berlin.
 Er ist Australier und spricht Englisch und Deutsch.
 : He's Australian and speaks English and German.
 
-Seine Schwester ist Australierin und wohnt in Melbourne.
-: His sister is Australian and lives in Melbourne.
+Seine Schwester ist Australierin und wohnt in Sydney.
+: His sister is Australian and lives in Sydney.
 
 Viele junge Deutsche reisen nach Australien.
 : Many young Germans travel to Australia.
