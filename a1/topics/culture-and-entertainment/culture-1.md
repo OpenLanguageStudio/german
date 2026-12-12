@@ -137,11 +137,11 @@ Die Filme im Sommer sind oft neu.
 Im Kino läuft heute ein neuer Film.
 : A new film is on at the cinema today.
 
-Sarah geht am Dienstag ins Kino.
-: On Tuesday Sarah goes to the cinema.
+Sarah geht am Samstag ins Kino.
+: On Saturday Sarah goes to the cinema.
 
-Dann sind die Karten billiger.
-: Then the tickets are cheaper.
+Sie kauft die Karten online.
+: She buys the tickets online.
 
 In Berlin gibt es viele Kinos.
 : There are lots of cinemas in Berlin.
