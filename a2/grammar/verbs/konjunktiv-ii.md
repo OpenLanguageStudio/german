@@ -58,7 +58,7 @@ Each form takes the endings of the [modal verbs in the past](#a2-grammar-verbs-m
 :::{subtitle} would
 :::
 
-*Würde* means "would". It goes with a second verb, which stands at the end as an {term}`infinitive`, just as with a modal verb. *Ich würde gern …* says what someone would like to do, and *Würden Sie …?* is a polite way to [make a request](#a2-how-to-make-polite-requests). For most verbs, German uses *würde* and the infinitive instead of a Konjunktiv II form of their own,
+*Würde* means "would". It goes with a second verb, which stands at the end as an {term}`infinitive`, just as with a modal verb. *Ich würde gern …* says what someone would like to do, and *Würden Sie …?* is a polite way to [make a request](#a1-how-to-make-and-answer-requests). For most verbs, German uses *würde* and the infinitive instead of a Konjunktiv II form of their own,
 
 :::{ol-examples}
 :presenters: sam
@@ -265,7 +265,7 @@ Ohne mein Fahrrad wäre ich viel langsamer.
 :::{subtitle} could
 :::
 
-*Könnte* is the Konjunktiv II of *können*, and it means "could". *Könnten Sie …?* and *Könntest du …?* are the most common way to [make a polite request](#a2-how-to-make-polite-requests). *Wir könnten …* suggests an idea without pushing it, which is how people [plan an activity together](#a2-how-to-plan-an-activity-together). *Es könnte …* says that something is possible,
+*Könnte* is the Konjunktiv II of *können*, and it means "could". *Könnten Sie …?* and *Könntest du …?* are the most common way to [make a polite request](#a1-how-to-make-and-answer-requests). *Wir könnten …* suggests an idea without pushing it, which is how people [plan an activity together](#a2-how-to-plan-an-activity-together). *Es könnte …* says that something is possible,
 
 :::{ol-examples}
 :presenters: lukas
