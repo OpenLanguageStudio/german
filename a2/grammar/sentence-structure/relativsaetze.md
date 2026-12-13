@@ -1,417 +1,365 @@
 ---
+target-title: Relativsätze
+skills: [a2-clauses]
+tags: [relative clause, subordinate clause]
 myst:
   html_meta:
-    description: "A2 German grammar: Relativsätze in nominative and accusative with der, die, das, den, clear case choice, and verb-final word order."
-    keywords: "german, german learning, a2, grammar, relativsaetze, relative clauses, relativpronomen, nominativ, akkusativ, der die das den, nebensatz"
-    "property=og:title": "Relativsätze – Nominativ und Akkusativ – Relative Clauses at A2"
-    "property=og:description": "A2 German grammar: Relativsätze in nominative and accusative with der, die, das, den, clear case choice, and verb-final word order."
+    description: "German relative clauses at A2: the relative pronouns der, die and das in the nominative, accusative and dative, denen, and relative pronouns after prepositions."
+    keywords: "german relative clauses, relative pronouns, der die das, denen, relative clause with a preposition"
+    "property=og:title": "Relativsätze: Relative clauses"
+    "property=og:description": "German relative clauses at A2: the relative pronouns der, die and das in the nominative, accusative and dative, denen, and relative pronouns after prepositions."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (a2-grammar-sub-clauses-relativsaetze)=
-# Relativsätze – Nominativ und Akkusativ
+# Relative clauses
 
-*Relativsätze* help you add extra information about a noun without starting a new sentence. You will use this all the time in everyday German: describing people, things, places, and objects more clearly.
+German relative clauses describe a noun, like English clauses with *who*, *which* or *that*. The word that opens them changes with the noun and with the verb of the clause.
 
-:::{important}
-
-- A relative clause gives extra information about a noun: *der Mann, die Tasche, das Buch, die Leute*.
-- The relative pronoun keeps the noun's **gender** and **number**.
-- The case comes from the pronoun's role **inside the relative clause**.
-- In this A2 page, you learn only **Nominativ** and **Akkusativ** forms.
-- Relative clauses are separated by commas, and the conjugated verb goes to the end.
-- Dative and genitive relative clauses are B1 content and are not covered here.
-:::
-
----
-
-## What A Relative Clause Does
-
-A relative clause adds detail to a noun from the main clause. Instead of two short sentences, you can connect them into one smoother sentence.
+A relative clause is a {term}`subordinate clause` that says more about a noun in the {term}`main clause`. It starts with a {term}`relative pronoun`, which refers back to that noun. For example,
 
 :::{ol-examples}
 :presenters: emilia
-Das ist der Mann, **der** nebenan wohnt.
-: That is the man who lives next door.
-
-Ich suche das Buch, **das** auf dem Tisch liegt.
-: I am looking for the book that is on the table.
-
-Kennst du die Frau, **die** im Supermarkt arbeitet?
-: Do you know the woman who works in the supermarket?
-
-Wir besuchen Freunde, **die** in Köln wohnen.
-: We are visiting friends who live in Cologne.
+Kennst du den Mann, {pronoun}`der` dort steht?
+: Do you know the man who's standing over there?
 :::
 
----
+*Der* refers back to *den Mann*. In the main clause, *kennen* takes the [accusative](#a1-grammar-cases-akkusativ) {level}`A1`, so the article is *den*. In the relative clause, the man is the one who stands, the {term}`subject` of *steht*, so the relative pronoun is *der*. Like every subordinate clause, a relative clause is set off by commas, and its {term}`conjugated <conjugation>` verb goes to the end.
 
-## Relative Pronouns In Nominative And Accusative
-
-The forms are almost the same as the definite article. At A2, the key difference is simple: in accusative, only masculine changes from **der** to **den**.
-
-| Case | Masculine | Feminine | Neuter | Plural |
-|---|---|---|---|---|
-| Nominative | **der** | **die** | **das** | **die** |
-| Accusative | **den** | **die** | **das** | **die** |
-
-The pronoun's gender and number match the noun it refers to, but the case is chosen by what happens inside the relative clause.
-
-:::{ol-examples}
-:presenters: emilia
-Der Mann, **den** ich kenne, ist freundlich.
-: The man whom I know is friendly.
-
-Das Kind, **das** dort spielt, ist meine Nichte.
-: The child who is playing there is my niece.
-
-Die Frau, **die** du triffst, ist meine Lehrerin.
-: The woman whom you are meeting is my teacher.
+:::{admonition} Prerequisites
+:class: note
+- [Subordinate clauses with *weil*](#a2-grammar-sub-clauses-nebensatz-weil)
+- [The dative case](#a1-grammar-cases-dativ) {level}`A1`
 :::
+
+## Choosing the relative pronoun
+
+The relative pronoun takes its {term}`gender` and number from the noun it refers to. It takes its case from the relative clause: from the verb there, or from a {term}`preposition` before it. Its forms are those of the [definite article](#a1-grammar-articles-artikel) {level}`A1`, with one exception: the dative plural is *denen*, not *den*.
+
+| | Nominative | Accusative | Dative |
+|---|---|---|---|
+| Masculine | der | den | dem |
+| Feminine | die | die | der |
+| Neuter | das | das | dem |
+| Plural | die | die | **denen** |
 
 :::{tip}
-Think: same as *der/die/das* article table, plus one important change: masculine accusative is **den**.
+The verb of the relative clause decides the case. Native speakers know the case from hearing each verb with it. Learn every verb with its case too, from the [accusative verbs](#a1-vocabulary-accusative-verbs-1) {level}`A1` and the [dative verbs](#a1-vocabulary-dative-verbs-1) {level}`A1`.
 :::
 
----
+## Relative pronouns in the nominative
 
-## Nominative: The Pronoun Is The Subject
-
-Use nominative relative pronouns when the relative pronoun does the action in the relative clause.
-
-> noun + comma + **der/die/das/die** + ... + verb at the end
-
-:::{ol-examples}
-:presenters: emilia
-Der Mann, **der** dort steht, wartet auf den Bus.
-: The man who is standing there is waiting for the bus.
-
-Die Tasche, **die** auf dem Stuhl liegt, ist neu.
-: The bag that is on the chair is new.
-
-Das Mädchen, **das** singt, heißt Lara.
-: The girl who is singing is called Lara.
-
-Die Nachbarn, **die** immer grüßen, sind sehr nett.
-: The neighbors who always say hello are very nice.
+:::{subtitle} Relativpronomen im Nominativ
 :::
 
-:::{note}
-To test nominative, ask: who is doing the action in the relative clause?
-:::
-
----
-
-## Accusative: The Pronoun Is The Direct Object
-
-Use accusative relative pronouns when the relative pronoun receives the action (direct object) in the relative clause.
-
-> noun + comma + **den/die/das/die** + ... + verb at the end
-
-:::{ol-examples}
-:presenters: emilia
-Der Mann, **den** ich kenne, kommt aus Wien.
-: The man whom I know comes from Vienna.
-
-Das Buch, **das** ich lese, ist spannend.
-: The book that I am reading is exciting.
-
-Die Frau, **die** du suchst, ist im Büro.
-: The woman whom you are looking for is in the office.
-
-Die Fotos, **die** wir machen, sind für Oma.
-: The photos that we are taking are for grandma.
-:::
-
-:::{warning}
-Only masculine changes in accusative: **der -> den**. Feminine, neuter, and plural stay the same.
-:::
-
----
-
-## Word Order: Comma + Verb At The End
-
-Relative clauses are subordinate clauses. That means you always put a comma before them, and the conjugated verb goes to the end of the relative clause.
-
-If the relative clause is in the middle of a sentence, it is enclosed by two commas.
-
-:::{ol-examples}
-:presenters: emilia
-Der Film, den wir heute Abend **sehen**, ist neu.
-: The film that we are watching this evening is new.
-
-Das ist die Lehrerin, die uns Deutsch **unterrichtet**.
-: That is the teacher who teaches us German.
-
-Kennst du den Jungen, der neben dir **sitzt**?
-: Do you know the boy who is sitting next to you?
-
-Ich mag das Café, das um die Ecke **ist**.
-: I like the cafe that is around the corner.
-:::
-
-:::{tip}
-If you hear yourself saying the verb too early, pause and move it to the end of the relative clause.
-:::
-
----
-
-## How To Choose Nominative Or Accusative
-
-Use this quick check inside the relative clause:
-
-| Question inside the relative clause | Case | Pronoun set |
-|---|---|---|
-| Who does the action? | Nominative | der/die/das/die |
-| Whom/what does the subject act on? | Accusative | den/die/das/die |
-
-:::{ol-examples}
-:presenters: emilia
-Das ist der Mann, **den** ich jeden Tag sehe.
-: That is the man whom I see every day.
-
-Ich kenne die Frau, **die** im Krankenhaus arbeitet.
-: I know the woman who works in the hospital.
-
-Wir besuchen das Kind, **das** heute Geburtstag hat.
-: We are visiting the child who has a birthday today.
-
-Er sucht die Leute, **die** ihm helfen.
-: He is looking for the people who help him.
-:::
-
-:::{note}
-Dative and genitive relative clauses (for example with *dem/der/dessen/deren*) are B1 topics. This page focuses only on nominative and accusative forms at A2.
-:::
+When the relative pronoun is the subject of the relative clause, it is in the {term}`nominative <nominative case>`.
 
 :::{audio-examples}
-:track: a2/grammar/relativsatze-im-nominativ
+:track: a2/grammar/relativsaetze
 :presenters: emilia
-:title: Relativsätze im Nominativ
-:title-en: Relative Clauses in the Nominative
+:title: Relativpronomen im Nominativ
+:title-en: Relative pronouns in the nominative
 :tags: relative clause, nominative case
 
-Der Mann, der dort steht, ist mein Lehrer.
-: The man who is standing there is my teacher.
+Kennst du den Mann, der dort steht?
+: Do you know the man who's standing over there?
 
-Das Buch, das auf dem Tisch liegt, gehört mir.
-: The book that is lying on the table belongs to me.
+Die Frau, die im dritten Stock wohnt, ist Ärztin.
+: The woman who lives on the third floor is a doctor.
 
-Die Frau, die Deutsch spricht, kommt aus Berlin.
-: The woman who speaks German comes from Berlin.
+Das Café, das am Kanal liegt, ist sehr gemütlich.
+: The café that's on the canal is very cosy.
 
-Die Kinder, die draußen spielen, sind laut.
-: The children who are playing outside are loud.
+Die Kinder, die im Park spielen, sind sehr laut.
+: The children who are playing in the park are very loud.
 
-Der Student, der viel lernt, besteht die Prüfung.
-: The student who studies a lot passes the exam.
+Der Zug, der nach Hamburg fährt, hat Verspätung.
+: The train that goes to Hamburg is late.
 
-Das Auto, das vor dem Haus steht, ist neu.
-: The car that is in front of the house is new.
+Die Bäckerei, die an der Ecke ist, hat sonntags geöffnet.
+: The bakery that's on the corner is open on Sundays.
 
-Die Lehrerin, die uns unterrichtet, ist sehr nett.
-: The teacher who teaches us is very nice.
+Das Kind, das dort weint, ist müde.
+: The child who's crying over there is tired.
 
-Der Film, der gestern lief, war interessant.
-: The film that was showing yesterday was interesting.
+Die Leute, die hier wohnen, sind sehr nett.
+: The people who live here are very nice.
 
-Das Mädchen, das singt, hat eine schöne Stimme.
-: The girl who is singing has a beautiful voice.
+Der Bus, der zum Bahnhof fährt, kommt gleich.
+: The bus that goes to the station is coming soon.
 
-Die Stadt, die am Meer liegt, ist sehr beliebt.
-: The city that is by the sea is very popular.
+Er sucht einen Job, der ihm Spaß macht.
+: He's looking for a job that he enjoys.
 
-Der Zug, der nach Berlin fährt, hat Verspätung.
-: The train that goes to Berlin is delayed.
+Sie hat eine Freundin, die in Leipzig studiert.
+: She has a friend who studies in Leipzig.
 
-Das Restaurant, das um die Ecke ist, ist teuer.
-: The restaurant that is around the corner is expensive.
+Er nimmt das Zimmer, das einen Balkon hat.
+: He's taking the room that has a balcony.
 
-Die Leute, die hier wohnen, sind freundlich.
-: The people who live here are friendly.
+Das ist ein Film, der in Berlin spielt.
+: That's a film that's set in Berlin.
 
-Der Hund, der im Garten spielt, gehört uns.
-: The dog that is playing in the garden belongs to us.
+Wo ist die Tasche, die hier auf dem Tisch war?
+: Where's the bag that was here on the table?
 
-Das Haus, das einen Garten hat, kostet mehr.
-: The house that has a garden costs more.
-
-Die Musik, die läuft, gefällt mir.
-: The music that is playing, I like.
-
-Der Bus, der um zehn Uhr kommt, ist immer voll.
-: The bus that comes at ten o'clock is always full.
-
-Das Café, das gegenüber ist, macht guten Kaffee.
-: The café that is across the street makes good coffee.
-
-Die Sprache, die ich lerne, ist schwer.
-: The language that I'm learning is difficult.
-
-Der Arzt, der hier arbeitet, ist sehr gut.
-: The doctor who works here is very good.
-
-Das Problem, das wir haben, ist kompliziert.
-: The problem that we have is complicated.
+Hast du Freunde, die Deutsch sprechen?
+: Do you have friends who speak German?
 
 Die Wohnung, die frei ist, hat zwei Zimmer.
-: The apartment that is available has two rooms.
+: The flat that's free has two rooms.
+:::
 
-Der Computer, der dort steht, funktioniert nicht.
-: The computer that is standing there doesn't work.
+## Relative pronouns in the accusative
 
-Das Kind, das weint, ist müde.
-: The child who is crying is tired.
+:::{subtitle} Relativpronomen im Akkusativ
+:::
 
-Die Jacke, die im Schrank hängt, ist warm.
-: The jacket that is hanging in the closet is warm.
+When the verb of the relative clause takes the {term}`accusative <accusative case>`, as *sehen*, *kaufen* and *lesen* do, the relative pronoun is in the accusative. The subject of the relative clause then follows the relative pronoun. For example,
 
-Der Laden, der spät öffnet, ist praktisch.
-: The shop that opens late is practical.
+:::{ol-examples}
+:presenters: roman
+Der Film, {pronoun}`den` er gestern gesehen hat, war sehr gut.
+: The film that he saw yesterday was very good.
+:::
 
-Das Hotel, das am Strand liegt, ist schön.
-: The hotel that is on the beach is beautiful.
+*Sehen* takes the accusative and *Film* is {term}`masculine`, so the relative pronoun is *den*. Only the masculine differs from the nominative. *Die* and *das* stay the same.
 
-Die Aufgabe, die schwer ist, braucht Zeit.
-: The task that is difficult needs time.
+:::{audio-examples}
+:track: a2/grammar/relativsaetze-accusative
+:presenters: roman
+:title: Relativpronomen im Akkusativ
+:title-en: Relative pronouns in the accusative
+:tags: relative clause, accusative case
 
-Der Park, der groß ist, hat viele Bäume.
-: The park that is large has many trees.
+Der Film, den er gestern gesehen hat, war sehr gut.
+: The film that he saw yesterday was very good.
 
-Das Zimmer, das hell ist, gefällt mir besser.
-: The room that is bright, I like better.
+Die Jacke, die sie gekauft hat, ist zu klein.
+: The jacket that she bought is too small.
+
+Das Buch, das sie gerade liest, ist spannend.
+: The book that she's reading at the moment is exciting.
+
+Die Schuhe, die du trägst, sind schön.
+: The shoes that you're wearing are nice.
+
+Der Kaffee, den Deniz macht, ist sehr gut.
+: The coffee that Deniz makes is very good.
+
+Die Wohnung, die sie suchen, muss zwei Zimmer haben.
+: The flat that they're looking for must have two rooms.
+
+Das Fahrrad, das er repariert, ist sehr alt.
+: The bike that he's repairing is very old.
+
+Die Fotos, die er macht, sind sehr schön.
+: The photos that he takes are very good.
+
+Der Schlüssel, den er sucht, liegt auf dem Tisch.
+: The key that he's looking for is on the table.
+
+Das ist der Kuchen, den Maria gebacken hat.
+: That's the cake that Maria baked.
+
+Das Restaurant, das du empfiehlst, ist leider geschlossen.
+: Unfortunately, the restaurant that you recommend is closed.
+
+Die Leute, die er einlädt, kommen alle.
+: The people whom he invites are all coming.
+
+Der Brief, den sie schreibt, ist für ihre Oma.
+: The letter that she's writing is for her grandma.
+
+Die Stadt, die sie besuchen, liegt am Meer.
+: The town that they're visiting is by the sea.
+
+Das ist die alte Kamera, die ich von meinem Großvater habe.
+: This is the old camera that I have from my grandfather.
+
+Hast du das Foto, das ich dir geschickt habe?
+: Have you got the photo that I sent you?
+:::
+
+## Relative pronouns in the dative
+
+:::{subtitle} Relativpronomen im Dativ
+:::
+
+When the verb of the relative clause takes the {term}`dative <dative case>`, as *helfen*, *gehören* and *geben* do, the relative pronoun is in the dative. For example,
+
+:::{ol-examples}
+:presenters: sarah
+Der Patient, {pronoun}`dem` ich helfe, ist sehr nett.
+: The patient whom I'm helping is very nice.
+
+Die Nachbarn, {pronoun}`denen` der Hund gehört, sind im Urlaub.
+: The neighbours who own the dog are on holiday.
+:::
+
+*Helfen* takes the dative and *Patient* is masculine, so the relative pronoun is *dem*. *Gehören* takes the dative too, and *Nachbarn* is plural, so the relative pronoun is *denen*. It is the one form that differs from the article.
+
+:::{audio-examples}
+:track: a2/grammar/relativsaetze-dative
+:presenters: sarah
+:title: Relativpronomen im Dativ
+:title-en: Relative pronouns in the dative
+:tags: relative clause, dative case
+
+Der Mann, dem das Auto gehört, wohnt nebenan.
+: The man who owns the car lives next door.
+
+Die Freundin, der er Blumen schenkt, hat heute Geburtstag.
+: The friend he's giving flowers to has her birthday today.
+
+Das Kind, dem sie hilft, ist sechs Jahre alt.
+: The child whom she's helping is six years old.
+
+Die Nachbarn, denen der Hund gehört, sind im Urlaub.
+: The neighbours who own the dog are on holiday.
+
+Der Patient, dem ich helfe, ist sehr nett.
+: The patient whom I'm helping is very nice.
+
+Die Patientin, der sie Tabletten gibt, hat Fieber.
+: The patient she's giving tablets to has a temperature.
+
+Das Mädchen, dem die Tasche gehört, sitzt dort.
+: The girl who owns the bag is sitting over there.
+
+Die Kinder, denen sie hilft, lernen Deutsch.
+: The children whom she's helping are learning German.
+
+Das ist der Freund, dem sie oft schreibt.
+: That's the friend she often writes to.
+
+Wie heißt der Kollege, dem du das Buch gegeben hast?
+: What's the name of the colleague you gave the book to?
+
+Der Lehrer, dem sie eine Frage stellt, antwortet sofort.
+: The teacher she's asking a question answers straight away.
+
+Ist das die Frau, der du geantwortet hast?
+: Is that the woman you replied to?
+
+Die Gäste, denen das Essen geschmeckt hat, kommen wieder.
+: The guests who enjoyed the food are coming back.
+
+Die Freunde, denen er geholfen hat, laden ihn zum Essen ein.
+: The friends he helped are inviting him for a meal.
+
+Das ist der Nachbar, dem sie die Pakete bringt.
+: That's the neighbour she brings the parcels to.
+
+Die Leute, denen der Film gefallen hat, gehen noch einmal ins Kino.
+: The people who liked the film are going to the cinema again.
+:::
+
+## Relative pronouns after a preposition
+
+:::{subtitle} Relativpronomen mit Präposition
+:::
+
+Some verbs need a preposition, such as *arbeiten bei* or *sprechen von*. In a relative clause, the preposition comes first and the relative pronoun follows it. The preposition decides the case, as it does before a noun: *mit* takes the dative and *für* the accusative. For example,
+
+:::{ol-examples}
+:presenters: arun
+Der Kollege, {prep}`mit` {pronoun}`dem` ich arbeite, heißt Tobias.
+: The colleague I work with is called Tobias.
+
+Die Leute, {prep}`für` {pronoun}`die` er kocht, essen gern scharf.
+: The people he cooks for like spicy food.
+:::
+
+:::{important}
+English often ends a relative clause on its preposition: the colleague I work with. German never does. The preposition always stands first, before the relative pronoun.
 :::
 
 :::{audio-examples}
-:track: a2/grammar/relativsatze-im-akkusativ
-:presenters: emilia
-:title: Relativsätze im Akkusativ
-:title-en: Relative Clauses in the Accusative
-:tags: relative clause, accusative case
+:track: a2/grammar/relativsaetze-preposition
+:presenters: arun
+:title: Relativpronomen mit Präposition
+:title-en: Relative pronouns after a preposition
+:tags: relative clause, preposition
 
-Der Mann, den ich kenne, ist sehr nett.
-: The man whom I know is very nice.
+Der Kollege, mit dem ich arbeite, heißt Tobias.
+: The colleague I work with is called Tobias.
 
-Das Buch, das ich lese, ist interessant.
-: The book that I'm reading is interesting.
+Das ist die Firma, bei der ich arbeite.
+: That's the company I work for.
 
-Die Frau, die du siehst, ist meine Chefin.
-: The woman whom you see is my boss.
+Das ist das Haus, in dem sie wohnen.
+: That's the house they live in.
 
-Die Filme, die wir mögen, sind Komödien.
-: The films that we like are comedies.
+Die Freunde, mit denen er Schach spielt, sind sehr gut.
+: The friends he plays chess with are very good.
 
-Der Lehrer, den alle mögen, ist jung.
-: The teacher whom everyone likes is young.
+Die Leute, für die er kocht, essen gern scharf.
+: The people he cooks for like spicy food.
 
-Das Auto, das er kauft, ist teuer.
-: The car that he's buying is expensive.
+Das ist die Stadt, in der ich geboren bin.
+: That's the city I was born in.
 
-Die Musik, die sie hört, ist laut.
-: The music that she listens to is loud.
+Der Bus, auf den sie warten, kommt nicht.
+: The bus they're waiting for isn't coming.
 
-Der Film, den ich gesehen habe, war toll.
-: The film that I saw was great.
+Die Frau, von der er spricht, ist seine Lehrerin.
+: The woman he's talking about is his teacher.
 
-Das Haus, das sie verkaufen, ist alt.
-: The house that they're selling is old.
+Der Freund, bei dem sie wohnt, hat eine große Wohnung.
+: The friend she's staying with has a big flat.
 
-Die Stadt, die wir besuchen, ist schön.
-: The city that we're visiting is beautiful.
+Die Kinder, mit denen sie spielt, sind ihre Cousins.
+: The children she's playing with are her cousins.
 
-Der Kaffee, den ich trinke, ist stark.
-: The coffee that I'm drinking is strong.
+Die Stadt, aus der sie kommt, liegt am Meer.
+: The town she comes from is by the sea.
 
-Das Restaurant, das du empfiehlst, ist gut.
-: The restaurant that you recommend is good.
+Die Kollegin, für die er das Geschenk kauft, hat morgen Geburtstag.
+: The colleague he's buying the present for has her birthday tomorrow.
 
-Die Leute, die ich einlade, kommen gern.
-: The people whom I invite come gladly.
+Der Arzt, zu dem sie geht, ist sehr gut.
+: The doctor she goes to is very good.
 
-Der Job, den er sucht, ist schwer zu finden.
-: The job that he's looking for is hard to find.
+Die Wohnung, in der sie wohnen, ist hell.
+: The flat they live in is bright.
 
-Das Kleid, das sie trägt, ist schön.
-: The dress that she's wearing is beautiful.
+Das ist der Park, in dem er jeden Morgen spazieren geht.
+: That's the park he goes for a walk in every morning.
 
-Die Sprache, die wir lernen, ist Deutsch.
-: The language that we're learning is German.
-
-Der Kuchen, den ich gebacken habe, schmeckt gut.
-: The cake that I baked tastes good.
-
-Das Handy, das du hast, ist neu.
-: The phone that you have is new.
-
-Die Jacke, die er sucht, ist rot.
-: The jacket that he's looking for is red.
-
-Der Computer, den wir brauchen, ist teuer.
-: The computer that we need is expensive.
-
-Das Zimmer, das sie mietet, ist klein.
-: The room that she's renting is small.
-
-Die Aufgabe, die ich mache, ist schwer.
-: The task that I'm doing is difficult.
-
-Der Freund, den du kennst, heißt Tom.
-: The friend whom you know is called Tom.
-
-Das Problem, das wir haben, ist ernst.
-: The problem that we have is serious.
-
-Die Pizza, die ich esse, ist lecker.
-: The pizza that I'm eating is delicious.
-
-Der Artikel, den er schreibt, ist lang.
-: The article that he's writing is long.
-
-Das Spiel, das sie spielen, macht Spaß.
-: The game that they're playing is fun.
-
-Die Tasche, die du trägst, gefällt mir.
-: The bag that you're carrying, I like.
-
-Der Wein, den wir trinken, kommt aus Italien.
-: The wine that we're drinking comes from Italy.
-
-Das Bild, das ich male, wird schön.
-: The picture that I'm painting will be beautiful.
+Das Buch, über das wir sprechen, ist von einem indischen Autor.
+: The book we're talking about is by an Indian writer.
 :::
 
----
-
 ## Summary
+
+:::{important}
+The relative pronoun takes its gender and number from the noun, and its case from the verb or preposition inside the relative clause.
+:::
 
 :::{admonition} Key points
 :class: note
 
-- A relative clause adds information about a noun without starting a new sentence.
-- Relative pronouns match the noun in **gender and number**.
-- The case is decided by the pronoun's role inside the relative clause.
-- **Nominative:** der/die/das/die (pronoun is the subject).
-- **Accusative:** den/die/das/die (pronoun is the direct object; only masculine changes).
-- Use a comma before the relative clause, and put the conjugated verb at the end.
-- Dative and genitive relative clauses are B1 and not part of this A2 page.
+- A {term}`relative clause` describes a noun. It starts with a {term}`relative pronoun`, stands between commas, and its conjugated verb goes to the end.
+- The relative pronouns are the forms of the definite article, except the dative plural *denen*.
+- {term}`Nominative <nominative case>`: the relative pronoun is the subject of the relative clause.
+- {term}`Accusative <accusative case>` and {term}`dative <dative case>`: the verb of the relative clause takes that case.
+- A preposition opens the relative clause and decides the case: *mit dem*, *für den*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *Der Mann, der ich kenne, ...* -> Der Mann, **den** ich kenne, ... (inside the relative clause, the pronoun is the direct object)
-- *Das Buch, ich lese, ...* -> Das Buch, **das** ich lese, ... (German needs an explicit relative pronoun)
-- *Der Film den wir sehen ist gut.* -> Der Film**, den wir sehen,** ist gut. (set off the relative clause with commas)
-- *Das ist die Frau, den du suchst.* -> Das ist die Frau, **die** du suchst. (feminine accusative is **die**, not **den**)
-- *Der Mann, den dort steht, ...* -> Der Mann, **der** dort steht, ... (the pronoun is the subject here, so nominative)
+- **Leaving out the relative pronoun.** English can drop *that* or *who* (the book I'm reading). German always needs it. *\*Das Buch, ich lese, ist spannend* → Das Buch, **das** ich lese, ist spannend.
+- **Taking the case from the main clause.** The noun's case in the main clause does not matter. *\*Ich kenne den Mann, den dort steht* → Ich kenne den Mann, **der** dort steht.
+- **Using *den* for the dative plural.** The dative plural relative pronoun is *denen*. *\*die Kinder, den sie hilft* → die Kinder, **denen** sie hilft.
+- **Putting the preposition at the end, as in English.** *\*die Firma, der ich arbeite bei* → die Firma, **bei der** ich arbeite.
 :::
-
----
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-cases-akkusativ
-a1-grammar-cases-dativ
-a2-how-to-ask-indirect-questions
+a2-grammar-prepositions-verben-mit-praeposition
+b1-grammar-relativsaetze-was-wo
 :::
