@@ -11,4 +11,5 @@ Describing people, comparing, explaining a choice, childhood, education and care
 :maxdepth: 1
 
 compare-things
+describe-people
 ```
