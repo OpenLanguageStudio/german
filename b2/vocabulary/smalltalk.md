@@ -125,6 +125,6 @@ Jonas: Bis gleich – und danke für den angenehmen Einstieg.
 :::{related-articles}
 b1-grammar-konjunktiv-ii
 a2-how-to-ask-indirect-questions
-a2-how-to-ask-wish-and-advise-politely
+a2-how-to-give-advice
 b2-grammar-modalpartikeln
 :::

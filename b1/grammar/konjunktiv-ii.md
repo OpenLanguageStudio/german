@@ -281,7 +281,7 @@ Eine kurze Rückmeldung würde helfen.
 
 :::{related-articles}
 a2-grammar-verbs-konjunktiv-ii
-a2-how-to-ask-wish-and-advise-politely
+a2-how-to-give-advice
 b1-how-to-talk-about-imagined-situations
 b1-grammar-irreale-bedingungssaetze
 :::
