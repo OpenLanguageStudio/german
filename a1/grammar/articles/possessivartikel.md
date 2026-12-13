@@ -50,7 +50,13 @@ Each {term}`personal pronoun` has its own possessive article.
 | sie | {stack}`ihr \| their` |
 | Sie | {stack}`Ihr \| your` |
 
-Formal *Ihr* always starts with a capital letter. With a name, German adds *-s* and no apostrophe: *Annas Bruder* "Anna's brother". In speech, *von* and the name often come after the noun instead: *der Bruder von Anna*.
+Formal *Ihr* always starts with a capital letter. With a name, German adds *-s* and no apostrophe: *Annas Bruder* "Anna's brother". In speech, *von* and the name often come after the noun instead. For example,
+
+:::{ol-examples}
+:presenters: lina
+Der Bruder {prep}`von` Julia heißt Lukas.
+: Julia's brother is called Lukas.
+:::
 
 :::{important}
 *Sein* goes with a man, *ihr* with a woman. The owner decides, not the noun. His dog is *sein Hund* and her dog is *ihr Hund*.
@@ -175,7 +181,7 @@ Der Bruder von Julia heißt Lukas.
 :class: note
 
 - One possessive article for each person: *mein, dein, sein, ihr, unser, euer, ihr, Ihr*.
-- The endings are those of *ein*: *-e* for feminine and {term}`plural`, *-en* for a masculine noun in the {term}`accusative <accusative case>`, *-em* and *-er* in the {term}`dative <dative case>`.
+- The endings are those of *ein*: *-e* for feminine and {term}`plural`, *-en* for a masculine noun in the {term}`accusative <accusative case>`. In the {term}`dative <dative case>`: *-em* for masculine and neuter, *-er* for feminine, *-en* for the plural.
 - Formal *Ihr* starts with a capital letter.
 - A name adds *-s*: *Annas Bruder*. In speech: *der Bruder von Anna*.
 :::
