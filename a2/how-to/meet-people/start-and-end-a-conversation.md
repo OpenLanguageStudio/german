@@ -316,7 +316,6 @@ Grüß Deniz von mir!
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *treffen* after a first meeting: *treffen* is for meeting someone again or by arrangement, so it is **Es war schön, Sie kennenzulernen**.
 - Answering *Wie lange …?* in the {term}`Perfekt`: German uses the present tense with [*seit*](#a1-grammar-prepositions-temporale-praepositionen) for something still going on. It is **Ich wohne seit drei Jahren hier**.
 :::
 
