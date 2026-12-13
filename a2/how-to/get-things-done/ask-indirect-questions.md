@@ -196,7 +196,7 @@ Kannst du mal nachschauen, wann der Film anfängt?
 | {stack}`Keine Ahnung, … \| No idea …` | short and casual: *Keine Ahnung, wo das ist.* |
 | {stack}`Ich frage mal, ob … \| I'll ask if …` | offers to find out; *mal* makes it casual |
 
-These frames take the same order as a question, with the verb at the end of the second part. They say something rather than ask, so the sentence ends with a full stop.
+The second part is a subordinate clause, so its verb goes to the end, as after *Können Sie mir sagen*. These frames say something rather than ask, so the sentence ends with a full stop.
 
 :::{audio-examples}
 :track: a2/how-to/ask-indirect-questions-not-knowing
