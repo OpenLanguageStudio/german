@@ -143,6 +143,7 @@ The simplest way to keep a conversation going is a short answer followed by a qu
 | Phrase | Notes |
 |---|---|
 | {stack}`Und selbst? \| And you?` | sends the same question back; works with *du* and *Sie* |
+| {stack}`Und bei dir? \| And how about you?` | the same, with *Und bei Ihnen?* for *Sie* |
 | {stack}`Ach so! \| Oh, I see!` | shows that the answer has been understood |
 | {stack}`Wie lange … schon …? \| How long have … ?` | the present tense with *schon*, where English uses the present perfect |
 | {stack}`Wie gefällt es … hier? \| How do … like it here?` | *Ihnen* with *Sie*, *dir* with *du* |
@@ -171,6 +172,9 @@ Und selbst?
 
 Gut, danke. Und selbst?
 : Fine, thanks. And you?
+
+Gut, danke. Und bei dir?
+: Fine, thanks. And how about you?
 
 Ach so!
 : Oh, I see!
