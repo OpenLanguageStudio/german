@@ -120,7 +120,7 @@ Ich {verb}`zahle` das Geld morgen {verb}`ein`.
 and without *möchte* only the {term}`prefix` goes to the end.
 
 :::{culture-note}
-In Germany, a lost card can be blocked at any hour through the bank's own number. The central blocking number 116 116 works for many cards too.
+In Germany, a lost card can usually be blocked at any hour through the bank's own number. The central blocking number 116 116 works for many cards too.
 :::
 
 :::{audio-examples}
