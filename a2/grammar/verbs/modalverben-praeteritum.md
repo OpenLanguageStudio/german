@@ -356,6 +356,6 @@ Solltest du nicht arbeiten heute?
 ## Related articles
 
 :::{related-articles}
-a2-grammar-sub-clauses-nebensatz-als-wenn
+a2-grammar-sub-clauses-nebensatz-wenn
 a2-how-to-ask-wish-and-advise-politely
 :::
