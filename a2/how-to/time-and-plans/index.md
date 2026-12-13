@@ -11,4 +11,5 @@ Planning an activity together, and moving or cancelling an appointment.
 :maxdepth: 1
 
 move-or-cancel-an-appointment
+plan-an-activity-together
 ```
