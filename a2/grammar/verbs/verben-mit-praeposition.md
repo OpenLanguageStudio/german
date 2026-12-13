@@ -112,7 +112,7 @@ Am Samstag warte ich am Müggelsee auf die Fische.
 :::{subtitle} Fragen mit Präposition
 :::
 
-A question keeps the verb's preposition. About a thing, *wo-* and the preposition join into one word, with an *r* between them when the preposition starts with a vowel: *womit*, *worauf*. About a person, the preposition stands before *wen* or *wem*, the [question words](#a1-grammar-sentence-structure-fragen) {level}`A1` for a person, and the verb's case decides which one,
+A question keeps the verb's preposition. About a thing, *wo-* and the preposition join into one word, as in *womit*. An *r* goes between them when the preposition starts with a vowel, as in *worauf*. About a person, the preposition stands before *wen* or *wem*, the [question words](#a1-grammar-sentence-structure-fragen) {level}`A1` for a person, and the verb's case decides which one,
 
 :::{ol-examples}
 :presenters: deniz
@@ -193,13 +193,13 @@ Von wem träumst du?
 :::{subtitle} on it, for it & with it
 :::
 
-An answer can repeat the thing, as in *Auf den Bus*. To point back to it instead, German joins *da-* and the preposition, again with an *r* before a vowel: *damit*, *dafür*, *darauf*. For a person, the preposition takes a [personal pronoun](#a1-grammar-pronouns-personalpronomen) {level}`A1` instead, as in *auf ihn* or *mit ihr*,
+An answer can repeat the thing, as in *Auf den Bus*. To point back to it instead, German joins *da-* and the preposition, as in *damit* and *dafür*. Before a vowel, an *r* goes between them, as in *darauf*. For a person, the preposition takes a [personal pronoun](#a1-grammar-pronouns-personalpronomen) {level}`A1` instead, as in *auf ihn* or *mit ihr*,
 
 :::{ol-examples}
 :mode: dialogue
 :presenters: maria, lukas
-maria: Interessierst du dich für Fußball?
-: Are you interested in football?
+maria: Interessierst du dich für Computerspiele?
+: Are you interested in video games?
 lukas: Ja, ich interessiere mich sehr {prep}`dafür`.
 : Yes, I'm very interested in it.
 :::
@@ -217,8 +217,8 @@ lukas: Freust du dich auf Sonntag?
 maria: Ja, ich freue mich sehr darauf.
 : Yes, I'm really looking forward to it.
 
-maria: Interessierst du dich für Fußball?
-: Are you interested in football?
+maria: Interessierst du dich für Computerspiele?
+: Are you interested in video games?
 lukas: Ja, ich interessiere mich sehr dafür.
 : Yes, I'm very interested in it.
 
