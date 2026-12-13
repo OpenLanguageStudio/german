@@ -4,10 +4,10 @@ tags: [greetings, politeness]
 skills: [a2-meet-people]
 myst:
   html_meta:
-    description: "How to start and end a conversation in German: Ist hier noch frei?, Und selbst?, Ich muss leider los and Hat mich gefreut, for everyday small talk."
+    description: "How to start and end a conversation in German: Ist hier noch frei?, Und bei dir?, Ich muss leider los and Hat mich gefreut, for everyday small talk."
     keywords: "small talk in german, start a conversation in german, end a conversation in german, keep a conversation going, german conversation starters"
     "property=og:title": "Start and end a conversation"
-    "property=og:description": "How to start and end a conversation in German: Ist hier noch frei?, Und selbst?, Ich muss leider los and Hat mich gefreut, for everyday small talk."
+    "property=og:description": "How to start and end a conversation in German: Ist hier noch frei?, Und bei dir?, Ich muss leider los and Hat mich gefreut, for everyday small talk."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
@@ -142,7 +142,7 @@ The simplest way to keep a conversation going is a short answer followed by a qu
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Und selbst? \| And you?` | sends the same question back; works with *du* and *Sie* |
+| {stack}`Und bei dir? \| And how about you?` | sends the same question back; *Und bei Ihnen?* with *Sie* |
 | {stack}`Ach so! \| Oh, I see!` | shows that the answer has been understood |
 | {stack}`Wie lange … schon …? \| How long have … ?` | the present tense with *schon*, where English uses the present perfect |
 | {stack}`Wie gefällt es … hier? \| How do … like it here?` | *Ihnen* with *Sie*, *dir* with *du* |
@@ -166,11 +166,11 @@ Ich habe gehört, dass du einen neuen Job {verb}`hast`.
 :title-en: Keep a conversation going
 :tags: greetings, politeness
 
-Und selbst?
-: And you?
+Und bei dir?
+: And how about you?
 
-Gut, danke. Und selbst?
-: Fine, thanks. And you?
+Gut, danke. Und bei Ihnen?
+: Fine, thanks. And how about you?
 
 Ach so!
 : Oh, I see!
@@ -308,7 +308,7 @@ Grüß Deniz von mir!
 :class: note
 
 - A question about the place or the moment is the easiest start: *Ist hier noch frei?*, *Schönes Wetter heute, oder?*
-- Answer briefly, then ask back: *Und selbst?*, *Wie lange wohnen Sie schon hier?*
+- Answer briefly, then ask back: *Und bei dir?*, *Wie lange wohnen Sie schon hier?*
 - End with a reason and a friendly line: *Ich muss leider los. Hat mich gefreut!*
 - With a stranger, start with *Sie*. If the other person says *du*, you can too.
 :::
