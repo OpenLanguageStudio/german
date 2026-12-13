@@ -21,7 +21,7 @@ The customer says what the thing is for, who it is for and what it may cost. The
 :::{admonition} When to use it
 :class: note
 - [Electronics shop](#a2-topics-in-an-electronics-shop)
-- [Present in a bookshop](#a2-topics-buying-a-present)
+- [Buying a present](#a2-topics-buying-a-present)
 - [Bike shop](#a2-topics-at-the-bike-shop)
 :::
 
