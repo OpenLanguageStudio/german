@@ -86,7 +86,7 @@ Wir haben am Sonntag ein Spiel, deshalb trainieren wir am Freitag.
 : We have a match on Sunday, so we're training on Friday.
 
 Ihr wohnt so nah, deshalb könnt ihr zu Fuß kommen.
-: You live so close, so you can walk.
+: You live very close, so you can walk.
 
 Die Nachbarn haben ein Baby, deshalb sind sie oft müde.
 : The neighbours have a baby, so they're often tired.
