@@ -11,7 +11,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - German"
 ---
-(a2-how-to-talk-about-your-education-and-career)=
+(a2-how-to-talk-about-education-and-career)=
 # Talk about education and career
 
 Talking about education and career in German is mostly the Perfekt, one step at a time. *Seit* with the present tense says what is still going on.
@@ -54,7 +54,7 @@ Many jobs in Germany, from baker to bank clerk, are learned in an *Ausbildung*. 
 :::
 
 :::{audio-examples}
-:track: a2/how-to/talk-about-your-education-and-career
+:track: a2/how-to/talk-about-education-and-career
 :mode: examples
 :presenters: emilia
 :title: Schule und Studium
@@ -125,7 +125,7 @@ Ich {verb}`habe` fast dreißig Jahre lang Kraftwerke {verb}`gebaut`.
 :::
 
 :::{audio-examples}
-:track: a2/how-to/talk-about-your-education-and-career-experience
+:track: a2/how-to/talk-about-education-and-career-experience
 :mode: examples
 :presenters: arun
 :title: Berufserfahrung
@@ -213,7 +213,7 @@ Wie lange {verb}`arbeitest` {pronoun}`du` schon dort?
 :::
 
 :::{audio-examples}
-:track: a2/how-to/talk-about-your-education-and-career-questions
+:track: a2/how-to/talk-about-education-and-career-questions
 :mode: examples
 :presenters: maria
 :title: Was haben Sie studiert?

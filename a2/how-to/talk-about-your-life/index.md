@@ -13,6 +13,6 @@ Describing people, comparing, explaining a choice, childhood, education and care
 compare-things
 describe-people
 explain-a-choice
-talk-about-your-education-and-career
+talk-about-education-and-career
 talk-about-your-childhood
 ```
