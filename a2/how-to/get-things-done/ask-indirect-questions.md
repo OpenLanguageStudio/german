@@ -43,8 +43,8 @@ The frame comes first, then a comma and the question. The question becomes a [su
 ::::{tab-item} Formal (Sie)
 :::{ol-examples}
 :presenters: sam
-Können Sie mir sagen, wo die nächste Apotheke {verb}`ist`?
-: Can you tell me where the nearest pharmacy is?
+Entschuldigung, können Sie mir sagen, wo die nächste Apotheke {verb}`ist`?
+: Excuse me, can you tell me where the nearest pharmacy is?
 
 Wissen Sie, {conj}`ob` die Bibliothek am Samstag geöffnet {verb}`ist`?
 : Do you know if the library is open on Saturday?
