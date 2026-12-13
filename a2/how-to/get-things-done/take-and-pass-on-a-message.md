@@ -139,8 +139,8 @@ A message passed on changes its person. *Ich* in the caller's words becomes *er*
 Lina hat gesagt, dass {pronoun}`sie` später {verb}`kommt`.
 : Lina said that she's coming later.
 
-Du {verb}`sollst` Deniz {verb}`zurückrufen`.
-: Deniz wants you to call him back.
+Du {verb}`sollst` Lukas {verb}`zurückrufen`.
+: Lukas wants you to call him back.
 :::
 
 :::{audio-examples}
@@ -151,17 +151,14 @@ Du {verb}`sollst` Deniz {verb}`zurückrufen`.
 :title-en: You're to call back
 :tags: phone calls, family
 
-Lukas, Deniz hat angerufen.
-: Lukas, Deniz called.
+Julia, Lukas hat angerufen.
+: Julia, Lukas called.
 
-Du sollst Deniz zurückrufen.
-: Deniz wants you to call him back.
+Du sollst Lukas zurückrufen.
+: Lukas wants you to call him back.
 
-Er hat gefragt, wann du nach Hause kommst.
-: He asked when you're coming home.
-
-Julia, die Zeitung hat angerufen.
-: Julia, the newspaper called.
+Er hat gefragt, ob du am Sonntag zum Essen kommst.
+: He asked if you're coming to lunch on Sunday.
 
 Lina hat gesagt, dass sie später kommt.
 : Lina said that she's coming later.

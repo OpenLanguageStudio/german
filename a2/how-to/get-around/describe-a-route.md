@@ -207,7 +207,6 @@ Wenn du dich verläufst, ruf mich an.
 :class: caution
 
 - Keeping English word order after *zuerst* or *dann*: the verb comes second in a [German main clause](#a1-grammar-sentence-structure-wortstellung). It is Dann **gehst du** über die Brücke.
-- Putting *entlang* before the noun, as English does with "along": it is die Straße **entlang**.
 :::
 
 ## Related articles

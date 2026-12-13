@@ -106,8 +106,8 @@ Die Zugbindung ist aufgehoben.
 Der Flug nach Wien hat circa eine Stunde Verspätung.
 : The flight to Vienna is about an hour late.
 
-Der Flug nach Wien startet jetzt von Gate B zwölf.
-: The flight to Vienna now leaves from gate B twelve.
+Der Flug nach Wien geht heute von Gate B zwölf.
+: The flight to Vienna leaves from gate B twelve today.
 
 Wir bitten um Entschuldigung.
 : We apologise.
