@@ -17,7 +17,7 @@ myst:
 
 German adjective endings are the endings an adjective takes in front of a noun. Which ending it takes depends first on the article before it.
 
-After *sein*, an adjective has no ending: *Der Kaffee ist heiß*. In front of a noun it takes one. The ending changes with the {term}`gender` of the noun, its [case](#a1-grammar-cases-index) {level}`A1` and the article before it. The article matters most. *Heiß* "hot" takes a different ending after each kind of article,
+After *sein*, an adjective has no ending. In front of a noun it takes one. The ending changes with the {term}`gender` of the noun, its [case](#a1-grammar-cases-index) {level}`A1` and the article before it. The article matters most. Before *Kaffee*, *heiß* "hot" takes *-e* after *der*, and *-er* after *ein* or with no article,
 
 :::{ol-examples}
 :presenters: maria
@@ -222,9 +222,6 @@ Er hat kein großes Auto.
 :::
 
 ## Adjectives with no article
-
-:::{subtitle} Adjektive ohne Artikel
-:::
 
 Some nouns stand with no article: plurals such as *Schuhe*, things not counted such as *Milch*, and nouns after a number or *viele*. Then the adjective shows the gender and the case alone. It takes the last letter of the definite article that would stand in the same place. The table sets each ending beside the article it copies. German grammars call this set the strong endings.
 
