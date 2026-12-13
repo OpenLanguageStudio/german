@@ -116,6 +116,9 @@ Wenn wir früher nach Breslau gefahren sind, haben wir immer meine Tante besucht
 
 Wenn ich früher krank war, hat meine Mutter Suppe gekocht.
 : Whenever I was ill in the past, my mother made soup.
+
+Wann fährt dein Zug?
+: When does your train leave?
 :::
 
 ## *als*
