@@ -15,9 +15,9 @@ myst:
 (a2-grammar-adjectives-adjektivendungen)=
 # Adjective endings
 
-German adjective endings are the endings an adjective takes in front of a noun. Which ending it takes depends first on the article before it.
+German adjective endings appear when an adjective stands in front of a noun. The article before it decides which one.
 
-After *sein*, an adjective has no ending. In front of a noun it takes one. The ending changes with the {term}`gender` of the noun, its [case](#a1-grammar-cases-index) {level}`A1` and the article before it. The article matters most. Before *Kaffee*, *heiß* "hot" takes *-e* after *der*, and *-er* after *ein* or with no article,
+After *sein*, an adjective has no ending. Before a noun, the ending changes with the {term}`gender` of the noun, its [case](#a1-grammar-cases-index) {level}`A1` and the article before it. The article matters most. Before *Kaffee*, *heiß* "hot" takes *-e* after *der*, and *-er* after *ein* or with no article,
 
 :::{ol-examples}
 :presenters: maria
@@ -311,7 +311,6 @@ Where the article shows the gender and the case, the adjective takes *-e* or *-e
 :::{admonition} Key points
 :class: note
 
-- An adjective after *sein* has no ending. In front of a noun it takes one.
 - After *der*, *die*, *das*, *dieser* and *welcher*: *-e* or *-en*.
 - After *ein*, *kein* and the [possessive articles](#a1-grammar-articles-possessivartikel) {level}`A1`: the same as after *der*, except where *ein* has no ending. There the adjective takes *-er* (masculine) or *-es* (neuter).
 - With no article, the adjective takes the last letter of the definite article in the same place.
@@ -323,7 +322,6 @@ Where the article shows the gender and the case, the adjective takes *-e* or *-e
 
 - **Using *-e* after *ein* for a masculine noun.** *Ein* does not show that the noun is masculine, so the adjective has to. *\*ein neue Lehrer* → ein neu**er** Lehrer.
 - **Using *-e* in the plural after an article.** After *die*, *keine* or *meine* in the plural, the adjective takes *-en*. *\*die neue Schuhe* → die neu**en** Schuhe.
-- **Giving an adjective after *sein* an ending.** Only an adjective in front of a noun takes one. *\*Das Auto ist neues.* → Das Auto ist **neu**.
 :::
 
 ## Related articles
