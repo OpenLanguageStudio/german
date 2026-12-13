@@ -1,265 +1,330 @@
 ---
+target-title: Nebensätze
+skills: [a2-clauses]
+tags: [subordinate clause, word order]
 myst:
   html_meta:
-    description: "A2 German grammar: use Nebensätze with weil to give reasons with verb-final word order, comma rules, and clear denn contrast."
-    keywords: "german, german learning, a2, grammar, nebensatz, weil, because, causal clause, verb final, word order, comma, denn vs weil"
-    "property=og:title": "Nebensatz mit weil – Causal Subordinate Clauses"
-    "property=og:description": "A2 German grammar: use Nebensätze with weil to give reasons with verb-final word order, comma rules, and clear denn contrast."
+    description: "German subordinate clauses at A2: weil, dass, ob and question words send the verb to the end, and a clause that comes first puts two verbs side by side."
+    keywords: "german subordinate clauses, verb at the end, weil, dass, ob, indirect questions"
+    "property=og:title": "Nebensätze: Subordinate clauses"
+    "property=og:description": "German subordinate clauses at A2: weil, dass, ob and question words send the verb to the end, and a clause that comes first puts two verbs side by side."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (a2-grammar-sub-clauses-nebensatz-weil)=
-# Nebensatz mit weil
+# Subordinate clauses
 
-*Weil* gives the reason for something, and it is everywhere in everyday German, spoken and written. The most important rule is simple: in a *weil*-clause, the conjugated verb goes to the end.
+After *weil*, *dass*, *ob* and the question words, German puts the verb at the end. These words add a reason, a fact or a question to a sentence.
 
-*Examples:*
-
-- *I am staying home because I am tired.*
-- *Because the bus is late, we are walking.*
-- *I am learning German because I want to work in Berlin.*
-
----
-
-## weil introduces a reason
-
-*Weil* introduces a causal subordinate clause. It answers the question "Why?" and gives the reason for the main clause.
-
-> main clause **,** {conj}`weil` + subject + ... + {verb}`conjugated verb`
+A {term}`subordinate clause` cannot stand alone as a sentence. It depends on a {term}`main clause`. German subordinate clauses open with a word such as *weil* "because". In a main clause, the {term}`conjugated <conjugation>` verb stands in [second place](#a1-grammar-sentence-structure-wortstellung) {level}`A1`. In a subordinate clause, it moves to the end. A comma always separates the two {term}`clauses <clause>`. For example,
 
 :::{ol-examples}
-:presenters: emilia
-Ich bleibe zu Hause, {conj}`weil` ich krank {verb}`bin`.
-: I am staying home because I am sick.
-
-Sie fährt mit dem Fahrrad, {conj}`weil` der Bus zu spät {verb}`kommt`.
-: She goes by bike because the bus comes too late.
-
-Wir lernen heute Abend, {conj}`weil` wir morgen eine Prüfung {verb}`haben`.
-: We are studying this evening because we have an exam tomorrow.
-
-Er kauft Obst, {conj}`weil` er gesund essen {verb}`möchte`.
-: He is buying fruit because he wants to eat healthy food.
+:presenters: lina
+Sie bleibt heute zu Hause, {conj}`weil` sie krank {verb}`ist`.
+: She's staying at home today because she's ill.
 :::
+
+On its own, *Sie ist krank* has *ist* in second place. After *weil*, *ist* goes to the end of the clause.
+
+:::{admonition} Prerequisites
+:class: note
+- [Word order](#a1-grammar-sentence-structure-wortstellung) {level}`A1`
+- [Conjunctions](#a1-grammar-sentence-structure-konjunktionen) {level}`A1`
+:::
+
+## Placing the verb
+
+When a subordinate clause has two verb parts, the verb at the end is always the conjugated one. With a {term}`modal verb`, it comes after the {term}`infinitive`. In the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1`, *haben* or *sein* comes after the {term}`past participle`. For example,
+
+:::{ol-examples}
+:presenters: lina
+Ich gehe früh ins Bett, {conj}`weil` ich morgen früh arbeiten {verb}`muss`.
+: I'm going to bed early because I have to work early tomorrow.
+
+Sie ist müde, {conj}`weil` sie schlecht geschlafen {verb}`hat`.
+: She's tired because she slept badly.
+
+Ich rufe später an, {conj}`weil` der Film gleich {verb}`anfängt`.
+: I'll call later because the film is about to start.
+:::
+
+A [separable verb](#a1-grammar-verbs-trennbare-verben) {level}`A1` splits in a main clause: *Der Film fängt gleich an*. At the end of a subordinate clause it is one word again, *anfängt*.
+
+## Starting with the subordinate clause
+
+A subordinate clause can also open the sentence. Then the whole clause takes the first place of the main clause. The main clause goes on with its verb, which stays in second place, so the two verbs meet at the comma. For example,
+
+:::{ol-examples}
+:presenters: lina
+{conj}`Weil` es {verb}`regnet`, {verb}`bleiben` wir zu Hause.
+: Because it's raining, we're staying at home.
+:::
+
+## *weil*
+
+:::{subtitle} because
+:::
+
+*Weil* means "because" and gives a reason. It answers the question *warum?* "why?". It is the most common way to [give reasons](#a2-how-to-talk-about-your-life-give-reasons) in speech and in writing. [*Denn*](#a1-grammar-sentence-structure-konjunktionen) {level}`A1` also means "because", but it leaves the word order as it is. After *weil*, the verb goes to the end.
 
 :::{note}
-At A2, focus on *weil* first. It is very common in both spoken and written German. Compared with *da*, it is usually more frequent in everyday speech.
-:::
-
----
-
-## Verb-final word order and comma
-
-In standard German, the conjugated verb in the *weil*-clause is always in final position. Also, a comma always separates the main clause and the *weil*-clause.
-
-> main clause **,** {conj}`weil` + subject + other elements + {verb}`conjugated verb`
-
-:::{ol-examples}
-:presenters: emilia
-Ich gehe früh ins Bett, {conj}`weil` ich morgen um sechs Uhr aufstehen {verb}`muss`.
-: I am going to bed early because I have to get up at six tomorrow.
-
-Wir bleiben im Café, {conj}`weil` es draußen so kalt {verb}`ist`.
-: We are staying in the cafe because it is so cold outside.
-
-Sie kann heute nicht kommen, {conj}`weil` sie bis acht Uhr {verb}`arbeitet`.
-: She cannot come today because she is working until eight.
-
-Ich nehme einen Schirm mit, {conj}`weil` es später vielleicht {verb}`regnet`.
-: I am taking an umbrella because it might rain later.
-:::
-
-:::{warning}
-Do not forget the comma: *Ich bleibe zu Hause weil ich krank bin.* is incorrect in standard writing.
-:::
-
----
-
-## Both clause orders with inversion
-
-You can place the *weil*-clause after the main clause or before it. If the *weil*-clause comes first, the main clause starts with the conjugated verb after the comma.
-
-> {conj}`Weil` + subject + ... + {verb}`conjugated verb` **,** {verb}`main clause verb` + subject + ...
-
-| Order | Example |
-|---|---|
-| Main clause first | Ich gehe früh ins Bett, {conj}`weil` ich müde {verb}`bin`. |
-| Weil-clause first | {conj}`Weil` ich müde {verb}`bin`, {verb}`gehe` ich früh ins Bett. |
-
-:::{ol-examples}
-:presenters: emilia
-Ich bleibe heute zu Hause, {conj}`weil` ich Kopfschmerzen {verb}`habe`.
-: I am staying home today because I have a headache.
-
-{conj}`Weil` ich Kopfschmerzen {verb}`habe`, {verb}`bleibe` ich heute zu Hause.
-: Because I have a headache, I am staying home today.
-
-Wir gehen zu Fuß, {conj}`weil` die Bahn schon weg {verb}`ist`.
-: We are going on foot because the train is already gone.
-
-{conj}`Weil` die Bahn schon weg {verb}`ist`, {verb}`gehen` wir zu Fuß.
-: Because the train is already gone, we are going on foot.
-
-Er trinkt Tee, {conj}`weil` sein Hals weh {verb}`tut`.
-: He is drinking tea because his throat hurts.
-
-{conj}`Weil` sein Hals weh {verb}`tut`, {verb}`trinkt` er Tee.
-: Because his throat hurts, he is drinking tea.
-:::
-
-:::{note}
-When the *weil*-clause comes first, do not start the next clause with the subject. Put the verb first in the main clause.
-:::
-
----
-
-## Register note and contrast with denn
-
-*Weil* is normal in both spoken and written German. In casual speech, you may sometimes hear *weil* with main-clause word order (verb in position 2), for example: "Ich gehe jetzt, weil ich bin müde." Treat this as an awareness point only. In writing, tests, and careful speech, use standard verb-final *weil* clauses.
-
-Compared with *weil*, *denn* is a coordinating conjunction. That means the clause after *denn* keeps normal main-clause word order (verb in position 2). This is explained in more detail in [Konnektoren: denn, deshalb, trotzdem](#a2-grammar-sub-clauses-konnektoren).
-
-| | weil | denn |
-|---|---|---|
-| Type | subordinator | coordinator |
-| Word order | verb at the end in the weil-clause | normal main-clause order after denn |
-| Position | can start a sentence | cannot start a sentence |
-| Typical style | very common in speech and writing | common, often slightly more formal in writing |
-
-:::{ol-examples}
-:presenters: emilia
-Ich komme nicht, {conj}`weil` ich krank {verb}`bin`.
-: I am not coming because I am sick.
-
-Ich komme nicht, denn ich bin krank.
-: I am not coming, because I am sick.
-
-Umgangssprachlich: Ich komme nicht, weil ich bin krank.
-: Colloquial spoken German: I am not coming because I am sick.
-:::
-
-:::{warning}
-For A2 learners: actively produce the standard pattern with verb-final *weil*. Understand colloquial *weil + V2*, but avoid using it in writing and exams.
+In casual speech, many Germans say *weil* with the verb in second place, after a short pause: *Ich komme nicht, weil ich habe keine Zeit.* In writing, and whenever in doubt, the verb goes to the end.
 :::
 
 :::{audio-examples}
 :track: a2/grammar/nebensatz-mit-weil
-:presenters: emilia
-:title: Nebensatz mit weil
-:title-en: Subordinate Clauses with weil
+:presenters: lina
+:title: Nebensätze mit weil
+:title-en: Subordinate clauses with weil
 :tags: subordinate clause, reasons and consequences
 
-Ich bleibe zu Hause, weil ich krank bin.
-: I'm staying home because I'm sick.
+Ich gehe früh ins Bett, weil ich morgen früh arbeiten muss.
+: I'm going to bed early because I have to work early tomorrow.
 
-Er lernt Deutsch, weil er in Berlin arbeiten möchte.
-: He's learning German because he wants to work in Berlin.
+Ich rufe dich an, weil du heute Geburtstag hast.
+: I'm calling you because it's your birthday today.
 
-Wir gehen nicht spazieren, weil es regnet.
-: We're not going for a walk because it's raining.
+Er lernt Deutsch, weil er in Wien arbeiten möchte.
+: He's learning German because he'd like to work in Vienna.
+
+Sie bleibt heute zu Hause, weil sie krank ist.
+: She's staying at home today because she's ill.
+
+Wir gehen nicht in den Park, weil es regnet.
+: We're not going to the park because it's raining.
+
+Ich koche viel, weil wir heute Gäste haben.
+: I'm cooking a lot because we have guests today.
+
+Wir warten auf euch, weil ihr den Schlüssel habt.
+: We're waiting for you because you have the key.
+
+Meine Eltern rufen jeden Sonntag an, weil sie mich vermissen.
+: My parents call every Sunday because they miss me.
+
+Sie brauchen einen Termin, weil Sie neu in der Praxis sind.
+: You need an appointment because you're new at the practice.
+
+Weil es regnet, bleiben wir zu Hause.
+: Because it's raining, we're staying at home.
+
+Weil ich Hunger habe, koche ich jetzt etwas.
+: Because I'm hungry, I'm cooking something now.
+
+Weil der Bus nicht kommt, gehen wir zu Fuß.
+: Because the bus isn't coming, we're walking.
 
 Sie ist müde, weil sie schlecht geschlafen hat.
 : She's tired because she slept badly.
 
-Ich esse kein Fleisch, weil ich Vegetarier bin.
-: I don't eat meat because I'm vegetarian.
+Er kommt zu spät, weil er den Bus verpasst hat.
+: He's late because he missed the bus.
 
-Weil ich spät aufgestanden bin, habe ich den Bus verpasst.
-: Because I got up late, I missed the bus.
+Wir sind nicht gekommen, weil wir keine Zeit hatten.
+: We didn't come because we didn't have time.
 
-Er ist glücklich, weil er eine neue Arbeit gefunden hat.
-: He's happy because he found a new job.
+Ich rufe später an, weil der Film gleich anfängt.
+: I'll call later because the film is about to start.
 
-Wir können nicht kommen, weil wir keine Zeit haben.
-: We can't come because we don't have time.
-
-Sie mag Berlin, weil die Stadt so interessant ist.
-: She likes Berlin because the city is so interesting.
-
-Ich trinke viel Wasser, weil es gesund ist.
-: I drink a lot of water because it's healthy.
-
-Weil das Wetter schön ist, gehen wir in den Park.
-: Because the weather is nice, we're going to the park.
-
-Er kauft kein Auto, weil er kein Geld hat.
-: He's not buying a car because he has no money.
-
-Ich lerne Deutsch, weil ich nach Deutschland ziehen will.
-: I'm learning German because I want to move to Germany.
-
-Sie ist traurig, weil ihr Hund gestorben ist.
-: She's sad because her dog died.
-
-Wir essen oft Pizza, weil sie schnell geht.
-: We often eat pizza because it's quick.
-
-Weil ich keinen Hunger habe, esse ich nichts.
-: Because I'm not hungry, I'm not eating anything.
-
-Er fährt mit dem Rad, weil es umweltfreundlich ist.
-: He rides his bike because it's environmentally friendly.
-
-Ich rufe dich an, weil ich eine Frage habe.
-: I'm calling you because I have a question.
-
-Sie geht früh ins Bett, weil sie morgen arbeiten muss.
-: She goes to bed early because she has to work tomorrow.
-
-Wir bleiben heute drinnen, weil es zu kalt ist.
-: We're staying inside today because it's too cold.
-
-Weil der Zug Verspätung hat, kommen wir zu spät.
-: Because the train is delayed, we're arriving late.
-
-Er ist nervrös, weil er morgen eine Prüfung hat.
-: He's nervous because he has an exam tomorrow.
-
-Ich freue mich, weil ich bald Urlaub habe.
-: I'm happy because I have vacation soon.
-
-Sie lernt viel, weil die Prüfung schwer ist.
-: She's studying a lot because the exam is difficult.
-
-Wir fahren mit dem Bus, weil unser Auto kaputt ist.
-: We're taking the bus because our car is broken.
-
-Weil ich keine Zeit hatte, habe ich nicht angerufen.
-: Because I didn't have time, I didn't call.
-
-Er trinkt keinen Kaffee, weil er nicht schlafen kann.
-: He doesn't drink coffee because he can't sleep.
-
-Ich ziehe eine Jacke an, weil es windig ist.
-: I'm putting on a jacket because it's windy.
-
-Sie sind glücklich, weil sie ein Baby bekommen.
-: They're happy because they're having a baby.
-
-Wir gehen ins Restaurant, weil wir feiern wollen.
-: We're going to the restaurant because we want to celebrate.
+Er kauft heute ein, weil die Geschäfte morgen zu sind.
+: He's doing the shopping today because the shops are closed tomorrow.
 :::
 
----
+## *dass*
+
+:::{subtitle} that
+:::
+
+*Dass* means "that". Its clause holds what someone says, thinks, knows or hopes. It follows verbs such as *sagen* "say", *glauben* "believe", *hoffen* "hope" and *wissen* "know". It also follows phrases such as *Es ist wichtig* "It is important" and *Ich bin froh* "I'm glad". *Ich finde, dass …* is a way to [say what you think](#a1-how-to-say-what-you-think) {level}`A1`. For example,
+
+:::{ol-examples}
+:presenters: sam
+Ich finde, {conj}`dass` du sehr gut Deutsch {verb}`sprichst`.
+: I think you speak German very well.
+
+Es ist wichtig, {conj}`dass` du genug Wasser {verb}`trinkst`.
+: It's important that you drink enough water.
+:::
+
+*Dass* is spelt with double *s*. That sets it apart from the article *das*, which sounds the same.
+
+:::{note}
+After *glauben*, *denken*, *finden* and *hoffen*, spoken German often leaves out *dass*. The second clause is then a main clause, with the verb in second place: *Ich glaube, er kommt heute nicht.*
+:::
+
+:::{audio-examples}
+:track: a2/grammar/nebensatz-mit-dass
+:presenters: sam
+:title: Nebensätze mit dass
+:title-en: Subordinate clauses with dass
+:tags: subordinate clause, opinions
+
+Ich hoffe, dass ich am Sonntag spielen kann.
+: I hope that I can play on Sunday.
+
+Ich finde, dass du sehr gut Deutsch sprichst.
+: I think you speak German very well.
+
+Lukas sagt, dass er heute später kommt.
+: Lukas says that he's coming later today.
+
+Ich glaube, dass sie heute in der Praxis ist.
+: I think she's at the practice today.
+
+Ich hoffe, dass es morgen nicht regnet.
+: I hope it doesn't rain tomorrow.
+
+Es ist schade, dass wir am Sonntag verloren haben.
+: It's a pity that we lost on Sunday.
+
+Ich bin froh, dass ihr heute kommt.
+: I'm glad that you're coming today.
+
+Die Nachbarn sagen, dass sie im Sommer umziehen.
+: The neighbours say that they're moving in the summer.
+
+Ich glaube, dass Sie hier richtig sind.
+: I think you're in the right place.
+
+Ich denke, dass das eine gute Idee ist.
+: I think that's a good idea.
+
+Es ist wichtig, dass du genug Wasser trinkst.
+: It's important that you drink enough water.
+
+Sarah sagt, dass der Film um acht anfängt.
+: Sarah says that the film starts at eight.
+
+Wir hoffen, dass das Wetter am Samstag schön bleibt.
+: We hope the weather stays nice on Saturday.
+
+Mein Chef meint, dass wir mehr testen müssen.
+: My boss thinks that we need to test more.
+
+Ich bin sicher, dass du die Prüfung bestehst.
+: I'm sure that you'll pass the exam.
+
+Ich weiß, dass du heute viel zu tun hast.
+: I know that you have a lot to do today.
+
+Dass du heute da bist, freut mich sehr.
+: I'm really glad that you're here today.
+:::
+
+## Indirect questions
+
+:::{subtitle} Indirekte Fragen
+:::
+
+An indirect question is a question inside another sentence, after *Weißt du …?* "Do you know …?", *Können Sie mir sagen …?* "Can you tell me …?" or *Ich weiß nicht …* "I don't know …". It is a subordinate clause, so its verb goes to the end. A [question word](#a1-grammar-sentence-structure-fragen) {level}`A1` such as *wo* or *wann* stays at the start of the clause. A yes/no question opens with *ob* "if, whether". For example,
+
+:::{ol-examples}
+:presenters: arun
+Können Sie mir sagen, wo der Bahnhof {verb}`ist`?
+: Can you tell me where the station is?
+
+Weißt du, {conj}`ob` er heute {verb}`kommt`?
+: Do you know if he's coming today?
+:::
+
+The sentence takes a question mark only when the main clause asks something. *Ich weiß nicht, wo er wohnt* ends with a full stop. Indirect questions sound more polite than direct ones, so they are a good way to [ask for information](#a2-how-to-get-things-done-ask-indirect-questions).
+
+:::{important}
+In an indirect question, English "if" is *ob*: *Weißt du, ob er kommt?* *Wenn* means "if" only in a condition, such as "if it rains".
+:::
+
+:::{audio-examples}
+:track: a2/grammar/nebensaetze-indirect-questions
+:presenters: arun
+:title: Indirekte Fragen
+:title-en: Indirect questions
+:tags: subordinate clause, question word
+
+Ich weiß nicht, ob ich das richtig verstehe.
+: I don't know if I understand that correctly.
+
+Sag mir bitte, wann du ankommst.
+: Please tell me when you're arriving.
+
+Weißt du, ob er heute kommt?
+: Do you know if he's coming today?
+
+Ich frage Maria, ob sie das Buch schon kennt.
+: I'll ask Maria if she already knows the book.
+
+Ich weiß nicht, ob es morgen regnet.
+: I don't know if it's going to rain tomorrow.
+
+Wir wissen noch nicht, wann wir nach Indien fliegen.
+: We don't know yet when we're flying to India.
+
+Ich möchte wissen, was ihr am Sonntag macht.
+: I'd like to know what you're doing on Sunday.
+
+Meine Kinder wollen wissen, wann sie uns besuchen können.
+: My children want to know when they can visit us.
+
+Können Sie mir sagen, wo der Bahnhof ist?
+: Can you tell me where the station is?
+
+Können Sie mir sagen, wie spät es ist?
+: Can you tell me what time it is?
+
+Wissen Sie, wann der nächste Bus kommt?
+: Do you know when the next bus is coming?
+
+Wissen Sie, ob die Bäckerei sonntags geöffnet ist?
+: Do you know if the bakery is open on Sundays?
+
+Weißt du, wie viel das kostet?
+: Do you know how much that costs?
+
+Ich weiß nicht, warum der Zug Verspätung hat.
+: I don't know why the train is late.
+
+Können Sie mir sagen, wann der Film anfängt?
+: Can you tell me when the film starts?
+
+Weißt du, wer heute Abend kommt?
+: Do you know who's coming this evening?
+
+Ich verstehe nicht, was der Busfahrer sagt.
+: I don't understand what the bus driver is saying.
+
+Darf ich fragen, woher Sie kommen?
+: May I ask where you're from?
+
+Ich bin nicht sicher, ob ich alles richtig gemacht habe.
+: I'm not sure if I did everything right.
+:::
 
 ## Summary
+
+:::{important}
+In a subordinate clause, the conjugated verb goes to the end.
+:::
 
 :::{admonition} Key points
 :class: note
 
-- *Weil* introduces a reason and starts a subordinate clause.
-- In standard German, the conjugated verb goes to the end of the *weil*-clause.
-- A comma always separates main clause and *weil*-clause.
-- You can use both orders: main clause + *weil*-clause, or *weil*-clause + main clause.
-- If the *weil*-clause comes first, use inversion in the main clause.
-- *Denn* also means "because", but it is a coordinator and keeps normal main-clause word order.
+- *Weil*, *dass*, *ob* and question words open a {term}`subordinate clause`. A comma separates it from the main clause.
+- The conjugated verb comes last, after an infinitive or a participle. A separable verb is one word there.
+- When the subordinate clause comes first, the main clause goes on with its verb: *Weil es regnet, bleiben wir zu Hause.*
+- *Weil* gives a reason, *dass* gives what someone says or thinks, and *ob* or a question word opens an indirect question.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *Ich bleibe zu Hause, weil ich \*bin müde.* → Ich bleibe zu Hause, weil ich müde **bin**. (verb-final rule)
-- *Ich bleibe zu Hause weil ich müde bin.* → Ich bleibe zu Hause**,** weil ich müde bin. (comma is required)
-- *Weil ich müde bin, \*ich bleibe zu Hause.* → Weil ich müde bin, **bleibe ich** zu Hause. (inversion in main clause)
-- *\*Denn ich müde bin, bleibe ich zu Hause.* → Ich bleibe zu Hause, denn ich **bin** müde. (denn cannot open the sentence)
+- **Putting the {term}`subject` first after a subordinate clause.** The verb of the main clause comes straight after the comma. *\*Weil es regnet, wir bleiben zu Hause* → Weil es regnet, **bleiben wir** zu Hause.
+- **Keeping question word order in an indirect question.** The verb goes to the end, as in any subordinate clause. *\*Wissen Sie, wo ist der Bahnhof?* → Wissen Sie, wo der Bahnhof **ist**?
+- **Using *wenn* for "if" in an indirect question.** *Wenn* is for conditions. *\*Weißt du, wenn er kommt?* → Weißt du, **ob** er kommt?
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-grammar-sentence-structure-konjunktionen
+a1-grammar-sentence-structure-fragen
 :::
