@@ -14,7 +14,7 @@ myst:
 (a2-how-to-talk-about-your-childhood)=
 # Talk about your childhood
 
-Talking about childhood in German mixes three past forms. The Perfekt says what happened, *war* and *hatte* say how things were, and *durfte* or *musste* say what was allowed.
+Talking about childhood in German mixes three past forms. The Perfekt says what happened, *war* and *hatte* say how things were, and *durfte* or *musste* say what was allowed or required.
 
 Most childhood stories open with *Als ich klein war* "when I was little". [*Als*](#a2-grammar-sub-clauses-nebensatz-wenn) is the "when" for one time in the past that is over, and the verb after it goes to the end. The past itself is the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1` with *war* and *hatte*, as on [Talk about the past](#a1-how-to-talk-about-the-past) {level}`A1`. Childhood adds the [modal verbs in the past](#a2-grammar-verbs-modalverben-praeteritum), because so much of it was about rules and wishes.
 
