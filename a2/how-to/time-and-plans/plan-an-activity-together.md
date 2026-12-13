@@ -198,7 +198,7 @@ A plan is finished when the time, the place and the tasks are clear. A short sum
 | {stack}`Also noch mal: … \| So, once more: …` | sums up the plan before the goodbye |
 
 :::{tip}
-Goethe A2 Sprechen Teil 3, the last part of the speaking exam, is usually this task. Two candidates plan something together, such as a present or a visit, and each has a different diary for the day. They suggest, reply with reasons and finish with a plan both agree on.
+Goethe A2 Sprechen Teil 3, the last part of the speaking exam, is about planning an activity together. The format can change, so check the current exam information. Candidates suggest, reply with reasons and finish with a plan both agree on.
 :::
 
 :::{audio-examples}
@@ -279,7 +279,6 @@ Also noch mal: Du kaufst das Geschenk und ich schreibe die Karte.
 :class: caution
 
 - Leaving the verb in second place after *wenn* or *dass*: the verb goes to the end. It is **Was hältst du davon, wenn wir ins Kino gehen?**
-- Using *wann* for "if": *wann* only asks about time. A suggestion of this kind takes **wenn**: *Wie wäre es, wenn wir grillen?*
 :::
 
 ## Related articles
