@@ -5,7 +5,7 @@ tags: [modal verb, Präteritum]
 myst:
   html_meta:
     description: "German modal verbs in the past at A2: konnte, musste, wollte, durfte, sollte and mochte, and why speech uses them instead of the Perfekt."
-    keywords: "german modal verbs past, modal verbs in the past, konnte, musste, wollte, durfte, sollte, mochte"
+    keywords: "german modal verbs in the past, modal verbs in the past, konnte, musste, wollte, durfte, sollte, mochte"
     "property=og:title": "Modalverben im Präteritum: Modal verbs in the past"
     "property=og:description": "German modal verbs in the past at A2: konnte, musste, wollte, durfte, sollte and mochte, and why speech uses them instead of the Perfekt."
     "property=og:type": "article"
