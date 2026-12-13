@@ -280,7 +280,6 @@ Und wenn es nicht funktioniert?
 :class: caution
 
 - Using *wann* for "when" in a step: *wann* asks a question, and "when" in a step is *wenn*, as [*wenn* & *als*](#a2-grammar-sub-clauses-nebensatz-wenn) explains. It is **Wenn** die Lampe grün ist, drücken Sie hier.
-- Keeping a separable verb together in an order: its small first part goes to the end, as in every [separable verb](#a1-grammar-verbs-trennbare-verben). It is **Mach** den Herd **an**.
 :::
 
 ## Related articles

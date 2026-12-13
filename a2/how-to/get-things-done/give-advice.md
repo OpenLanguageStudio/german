@@ -279,7 +279,6 @@ Du musst unbedingt diesen Film sehen.
 :class: caution
 
 - Using *musst nicht* for "mustn't": *nicht müssen* means "not have to". A warning is Du **solltest nicht** allein fahren or Du **darfst nicht** allein fahren.
-- Putting the action straight after *solltest*: as with every [modal verb](#a1-grammar-verbs-modalverben), the second verb goes to the end. It is Du solltest mehr Wasser **trinken**.
 :::
 
 ## Related articles

@@ -212,7 +212,6 @@ Ich habe alles aufgeschrieben. Der Zettel liegt auf dem Tisch.
 :class: caution
 
 - Translating "take a message" word for word: German offers to pass something on. It is **Kann ich etwas ausrichten?**
-- Keeping the caller's *ich* in a message passed on: the caller is now *er* or *sie*. It is Lina hat gesagt, dass **sie** später kommt.
 :::
 
 ## Related articles
