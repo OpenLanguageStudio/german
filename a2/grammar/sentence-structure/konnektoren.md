@@ -70,6 +70,9 @@ Both sentences are ways to [give reasons](#a2-how-to-talk-about-your-life-give-r
 Ich habe morgen eine Prüfung, deshalb lerne ich heute Abend.
 : I have an exam tomorrow, so I'm studying this evening.
 
+Ich lerne heute Abend, weil ich morgen eine Prüfung habe.
+: I'm studying this evening because I have an exam tomorrow.
+
 Du bist krank, deshalb bleibst du heute zu Hause.
 : You're ill, so you're staying at home today.
 
