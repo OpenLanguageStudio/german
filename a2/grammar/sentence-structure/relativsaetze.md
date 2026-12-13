@@ -5,7 +5,7 @@ tags: [relative clause, subordinate clause]
 myst:
   html_meta:
     description: "German relative clauses at A2: the relative pronouns der, die and das in the nominative, accusative and dative, denen, and relative pronouns after prepositions."
-    keywords: "german relative clauses, relative pronouns, der die das, denen, relative clause with a preposition"
+    keywords: "german relative clauses, relative pronouns, relative clause, denen, relative clause with a preposition"
     "property=og:title": "Relativsätze: Relative clauses"
     "property=og:description": "German relative clauses at A2: the relative pronouns der, die and das in the nominative, accusative and dative, denen, and relative pronouns after prepositions."
     "property=og:type": "article"
@@ -155,7 +155,7 @@ Das Fahrrad, das er repariert, ist sehr alt.
 : The bike that he's repairing is very old.
 
 Die Fotos, die er macht, sind sehr schön.
-: The photos that he takes are very good.
+: The photos that he takes are very nice.
 
 Der Schlüssel, den er sucht, liegt auf dem Tisch.
 : The key that he's looking for is on the table.
@@ -261,7 +261,7 @@ Die Leute, denen der Film gefallen hat, gehen noch einmal ins Kino.
 :::{subtitle} Relativpronomen mit Präposition
 :::
 
-A relative clause may need a preposition, as with *arbeiten mit* or *kochen für*. Then the preposition comes first in the relative clause, and the relative pronoun follows it. The preposition decides the case, as it does before a noun. *Mit* takes the dative and *für* the accusative. For example,
+A relative clause with a preposition, as with *arbeiten mit* or *kochen für*, starts with the preposition, and the relative pronoun follows it. The preposition decides the case, as it does before a noun. *Mit* takes the dative and *für* the accusative. For example,
 
 :::{ol-examples}
 :presenters: arun
