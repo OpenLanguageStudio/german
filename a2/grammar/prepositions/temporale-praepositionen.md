@@ -38,7 +38,19 @@ Bitte macht die Hausaufgaben {prep}`bis` Donnerstag.
 :::{subtitle} from & until
 :::
 
-*Ab* means "from" and marks a start with no end in view: *ab Montag*, *ab acht Uhr*. *Bis* means "until" or "by". It marks an end or a last moment: *bis Freitag*, *bis morgen*. Before a day, a clock time or a date, neither takes an article. With an article, *ab* takes the {term}`dative <dative case>` (*ab dem ersten Mai*), and *bis* adds *zu*: *bis zum Abend*, *bis zur Pause*. *Bis wann …?* asks "until when …?".
+*Ab* means "from" and marks a start with no end in view. *Bis* means "until" or "by". It marks an end or a last moment. Before a day or a clock time, neither usually takes an article. With an article, *ab* takes the {term}`dative <dative case>` and *bis* adds *zu*. *Bis wann …?* asks "until when …?". For example,
+
+:::{ol-examples}
+:presenters: maria
+Es ist {prep}`ab` acht Uhr geöffnet.
+: It's open from eight o'clock.
+
+{prep}`Ab` {dativ}`dem` ersten Mai ist das Freibad offen.
+: From the first of May the outdoor pool is open.
+
+Der Kurs geht {prep}`bis zum` Sommer.
+: The course runs until the summer.
+:::
 
 :::{audio-examples}
 :track: a2/grammar/temporale-prapositionen
@@ -104,7 +116,19 @@ Wir warten bis zur Pause.
 :::{subtitle} over
 :::
 
-*Über* with a weekend, a holiday or the night means "over", for the whole of it: *übers Wochenende*, *über Weihnachten*, *über Nacht*. *Übers* is short for *über das*. Before a length of time, *über* means "more than": *über eine Stunde*.
+*Über* with a weekend, a holiday or the night means "over", for the whole of it. *Übers* is short for *über das*. Before a length of time, *über* means "more than". For example,
+
+:::{ol-examples}
+:presenters: emilia
+Ich fahre {prep}`übers` Wochenende mit dem Zug weg.
+: I'm going away by train over the weekend.
+
+Du bleibst {prep}`über` Nacht.
+: You're staying overnight.
+
+Wir haben {prep}`über` eine Stunde gewartet.
+: We waited for more than an hour.
+:::
 
 :::{audio-examples}
 :track: a2/grammar/temporale-praepositionen-over
@@ -169,7 +193,7 @@ Er wohnt seit über zehn Jahren hier.
 :::{admonition} Common mistakes
 :class: caution
 
-- ***Von* for a start with no end.** *Von* needs *bis*. A start on its own is *ab*: ***Ab** Montag habe ich Ferien.*
+- ***Von* for a start with no end.** *Von* marks a span together with *bis*. A start on its own is *ab*: ***Ab** Montag habe ich Ferien* (learn more in [Temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen)).
 :::
 
 ## Related articles
