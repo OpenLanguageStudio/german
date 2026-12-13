@@ -1,275 +1,265 @@
 ---
+target-title: Sätze mit zwei Objekten
+skills: [a2-cases-and-prepositions]
+tags: [word order, dative case, accusative case]
 myst:
   html_meta:
-    description: "A2 grammar: Verben mit Dativ und Akkusativ, learn two-object verbs, object order with nouns and pronouns, and questions with Wem? and Was?"
-    keywords: "german, german learning, a2, grammar, dativ, akkusativ, two objects, word order, geben, schenken, zeigen, bringen, schicken, erklären, leihen, anbieten, empfehlen"
-    "property=og:title": "Verben mit Dativ und Akkusativ – Verbs with Two Objects"
-    "property=og:description": "A2 grammar: Verben mit Dativ und Akkusativ, learn two-object verbs, object order with nouns and pronouns, and questions with Wem? and Was?"
+    description: "German sentences with two objects at A2: the order of the dative and accusative objects with two nouns, a pronoun and a noun, and two pronouns."
+    keywords: "two objects, german word order dative accusative, dative before accusative, pronoun before noun, accusative before dative"
+    "property=og:title": "Sätze mit zwei Objekten: Sentences with two objects"
+    "property=og:description": "German sentences with two objects at A2: the order of the dative and accusative objects with two nouns, a pronoun and a noun, and two pronouns."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (a2-grammar-cases-verben-mit-dativ-akkusativ)=
-# Verben mit Dativ und Akkusativ
+# Sentences with two objects
 
-:::{note}
-:class: dropdown
-Before reading this article, make sure you are comfortable with:
+Verbs such as *geben* and *zeigen* take two objects, one in the dative and one in the accusative. German word order puts the two in a set order, and pronouns change it.
 
-- [](#a1-grammar-cases-dativ)
-- [](#a1-grammar-cases-akkusativ)
-:::
-
-These verbs help you say that someone gets, receives, or hears something. You use one object for the person (*dative*, *Wem?*) and one object for the thing (*accusative*, *Was?*).
-
-:::{important}
-
-- Basic pattern: subject + verb + **dative person** + **accusative thing**
-- With two noun phrases, dative normally comes before accusative
-- If the accusative object is a pronoun, it usually comes before the dative object
-:::
-
-*Examples:*
-
-- *I give the child the book.*
-- *I give it to the child.*
-- *I explain it to him.*
-
----
-
-## Das Grundmuster: Person im Dativ, Sache im Akkusativ
-
-Many common verbs can take two objects at the same time. Ask *Wem?* for the dative person and *Was?* for the accusative thing.
-
-> Subject + verb + dative object (person, *Wem?*) + accusative object (thing, *Was?*)
-
-| Verb | Mini pattern |
-|---|---|
-| {stack}`geben \| to give` | jemandem etwas geben |
-| {stack}`schenken \| to gift` | jemandem etwas schenken |
-| {stack}`zeigen \| to show` | jemandem etwas zeigen |
-| {stack}`bringen \| to bring` | jemandem etwas bringen |
-| {stack}`schicken \| to send` | jemandem etwas schicken |
-| {stack}`erklären \| to explain` | jemandem etwas erklären |
-| {stack}`leihen \| to lend` | jemandem etwas leihen |
-| {stack}`anbieten \| to offer` | jemandem etwas anbieten |
-| {stack}`empfehlen \| to recommend` | jemandem etwas empfehlen |
+With *geben* "give", the {term}`dative <dative case>` object is usually a person and the {term}`accusative <accusative case>` object a thing. Their order depends on one question: is each {term}`object` a noun or a {term}`pronoun`? For example,
 
 :::{ol-examples}
-:presenters: emilia
-Ich gebe {dativ}`meiner Schwester` {akk}`das Buch`.
-: I give my sister the book.
-
-Wir schenken {dativ}`unserer Mutter` {akk}`Blumen`.
-: We give our mother flowers.
-
-Der Lehrer zeigt {dativ}`den Schülern` {akk}`eine Karte`.
-: The teacher shows the students a map.
-
-Kannst du {dativ}`mir` {akk}`deinen Stift` leihen?
-: Can you lend me your pen?
-
-Ich biete {dativ}`dir` {akk}`einen Kaffee` an.
-: I'm offering you a coffee.
-
-Sie empfiehlt {dativ}`ihrem Freund` {akk}`diesen Film`.
-: She recommends this film to her friend.
+:presenters: lina
+Die Ärztin erklärt {dativ}`dem Patienten` {akk}`das Rezept`.
+: The doctor explains the prescription to the patient.
 :::
-
-:::{tip}
-When you build a sentence, first find the person (*Wem?*), then the thing (*Was?*). This helps you pick the right case quickly.
-:::
-
----
-
-## Wortstellung: Nomen und Pronomen
-
-With two noun phrases, German usually puts the dative object before the accusative object. But pronouns are more "compact" and can move forward.
-
-| Situation | Typical order | Example |
-|---|---|---|
-| Dative noun + accusative noun | dative before accusative | Ich gebe dem Kind das Buch. |
-| Accusative pronoun + dative noun | accusative pronoun first | Ich gebe es dem Kind. |
-| Accusative pronoun + dative pronoun | accusative first, then dative | Ich gebe es ihm. |
 
 :::{ol-examples}
-:presenters: emilia
-Ich gebe {dativ}`dem Kind` {akk}`das Buch`.
-: I give the child the book.
-
-Ich gebe {akk}`es` {dativ}`dem Kind`.
-: I give it to the child.
-
-Ich gebe {akk}`es` {dativ}`ihm`.
-: I give it to him.
-
-Kannst du {akk}`es` {dativ}`mir` erklären?
-: Can you explain it to me?
-
-Der Kellner bringt {dativ}`dem Paar` {akk}`die Rechnung`.
-: The waiter brings the bill to the couple.
-
-Der Kellner bringt {akk}`sie` {dativ}`ihnen`.
-: The waiter brings it to them.
+:presenters: tobias
+Die Ärztin erklärt {akk}`es` {dativ}`dem Patienten`.
+: The doctor explains it to the patient.
 :::
-
-:::{warning}
-A common mistake is to keep noun order when you replace the accusative noun with a pronoun. Not: *Ich gebe dem Kind es.* Better: *Ich gebe es dem Kind.*
-:::
-
----
-
-## Fragen mit Wem? und Was?
-
-You can ask for each object separately. Ask *Wem?* for the dative person and *Was?* for the accusative thing.
-
-| What you ask for | Question pattern | Example |
-|---|---|---|
-| Dative object (person) | Wem + verb + subject + accusative object? | Wem gibst du das Buch? |
-| Accusative object (thing) | Was + verb + subject + dative object? | Was gibst du dem Kind? |
 
 :::{ol-examples}
-:presenters: emilia
-**Wem** gibst du das Buch?
-: Who are you giving the book to?
-
-**Was** gibst du dem Kind?
-: What are you giving the child?
-
-**Wem** schickst du die E-Mail?
-: Who are you sending the email to?
-
-**Was** schickst du deiner Freundin?
-: What are you sending your friend?
-
-**Wem** erklärt der Lehrer die Regel?
-: Who is the teacher explaining the rule to?
-
-**Was** erklärt der Lehrer den Kindern?
-: What is the teacher explaining to the children?
+:presenters: max
+Die Ärztin erklärt {akk}`es` {dativ}`ihm`.
+: The doctor explains it to him.
 :::
 
-:::{note}
-In answers, keep the same logic: dative answers *Wem?*, accusative answers *Was?*. This helps you check your own sentence.
+When *das Rezept* becomes *es*, it moves in front of *dem Patienten*. The case of each object stays the same. Only the order changes.
+
+:::{admonition} Prerequisites
+:class: note
+- [The dative case](#a1-grammar-cases-dativ) {level}`A1`
+- [Personal pronouns](#a1-grammar-pronouns-personalpronomen) {level}`A1`
 :::
+
+## Order of two nouns
+
+With two nouns, the dative object comes first and the accusative object second. Dative before accusative is the normal order, whatever the article.
+
+Verbs with two objects are learned with their cases, like every verb that takes the dative. *Geben*, *bringen*, *erklären* and *empfehlen* are among the [top ten dative verbs](#a1-vocabulary-dative-verbs-1) {level}`A1`. *Schicken*, *zeigen* and *wünschen* are among the [next ten](#a1-vocabulary-dative-verbs-2) {level}`A1`.
 
 :::{audio-examples}
-:track: a2/grammar/verben-mit-dativ-und-akkusativ
-:presenters: emilia
-:title: Verben mit Dativ und Akkusativ
-:title-en: Verbs with Dative and Accusative
-:tags: dative case, accusative case
+:track: a2/grammar/verben-mit-dativ-akkusativ
+:presenters: lina
+:title: Zwei Nomen: erst Dativ, dann Akkusativ
+:title-en: Two nouns: dative first, then accusative
+:tags: word order, dative case, accusative case
 
-Ich gebe dir das Buch.
-: I'm giving you the book.
+Die Ärztin erklärt dem Patienten das Rezept.
+: The doctor explains the prescription to the patient.
 
-Sie schenkt ihm eine Uhr.
-: She's giving him a watch.
+Ich gebe der Patientin die Tabletten.
+: I give the patient the tablets.
+
+Du zeigst dem Gast das Zimmer.
+: You show the guest the room.
+
+Er bringt seiner Frau einen Kaffee.
+: He brings his wife a coffee.
+
+Sie erklärt dem Kind die Regel.
+: She explains the rule to the child.
+
+Wir schenken unserer Tochter eine Kamera.
+: We're giving our daughter a camera.
+
+Ihr schickt euren Eltern ein Foto.
+: You send your parents a photo.
+
+Sie empfehlen den Gästen das Restaurant.
+: They recommend the restaurant to the guests.
+
+Der Kellner bringt dem Paar die Rechnung.
+: The waiter brings the couple the bill.
+
+Die Lehrerin erklärt den Schülern die Aufgabe.
+: The teacher explains the task to the pupils.
+
+Er leiht seinem Bruder das Auto.
+: He lends his brother the car.
+
+Sie schreibt ihrer Freundin eine Nachricht.
+: She writes her friend a message.
+
+Kannst du dem Kind das Buch geben?
+: Can you give the child the book?
+
+Der Verkäufer zeigt der Kundin die Jacke.
+: The shop assistant shows the customer the jacket.
+
+Sie erzählt den Kindern eine Geschichte.
+: She tells the children a story.
+
+Wir wünschen dem Paar alles Gute.
+: We wish the couple all the best.
+:::
+
+## Order of a pronoun and a noun
+
+When one object is a pronoun and the other a noun, the pronoun comes first, whatever its case. So a dative pronoun comes before an accusative noun, and an accusative pronoun before a dative noun. Pronoun before noun is the rule.
+
+:::{audio-examples}
+:track: a2/grammar/verben-mit-dativ-akkusativ-pronoun-and-noun
+:presenters: tobias
+:title: Erst das Pronomen, dann das Nomen
+:title-en: Pronoun first, then the noun
+:tags: word order, pronoun
+
+Die Ärztin erklärt ihm das Rezept.
+: The doctor explains the prescription to him.
+
+Die Ärztin erklärt es dem Patienten.
+: The doctor explains it to the patient.
+
+Ich gebe ihm das Buch.
+: I'm giving him the book.
+
+Ich gebe es dem Kind.
+: I'm giving it to the child.
 
 Kannst du mir den Schlüssel geben?
 : Can you give me the key?
 
-Er zeigt uns den Weg.
-: He's showing us the way.
+Kannst du ihn deinem Bruder geben?
+: Can you give it to your brother?
 
-Ich bringe dir einen Kaffee.
-: I'm bringing you a coffee.
+Der Kellner bringt uns die Rechnung.
+: The waiter brings us the bill.
 
-Sie schickt ihrem Freund ein Paket.
-: She's sending her boyfriend a package.
+Der Kellner bringt sie dem Gast.
+: The waiter brings it to the guest.
 
-Der Lehrer erklärt den Schülern die Grammatik.
-: The teacher is explaining the grammar to the students.
+Sie schickt ihm eine Nachricht.
+: She sends him a message.
 
-Kannst du mir dein Auto leihen?
-: Can you lend me your car?
+Sie schickt sie ihrer Freundin.
+: She sends it to her friend.
 
-Wir schenken unserer Mutter Blumen.
-: We're giving our mother flowers.
+Wir zeigen euch die Stadt.
+: We'll show you the city.
 
-Er zeigt mir seine Fotos.
-: He's showing me his photos.
+Wir zeigen sie unseren Freunden.
+: We'll show it to our friends.
+
+Er erklärt uns die Aufgabe.
+: He explains the task to us.
+
+Er erklärt sie den Kollegen.
+: He explains it to his colleagues.
+
+Ich repariere dir das Fahrrad.
+: I'll repair the bike for you.
+
+Können Sie mir ein Restaurant empfehlen?
+: Can you recommend a restaurant to me?
+:::
+
+## Order of two pronouns
+
+With two pronouns, the order turns round: the accusative pronoun comes first and the dative pronoun second. Accusative before dative holds only for pronouns. For example,
+
+:::{ol-examples}
+:presenters: max
+Das ist mein Schlüssel. Ich gebe {akk}`ihn` {dativ}`dir`.
+: This is my key. I'm giving it to you.
+:::
+
+*Ihn* stands for *den Schlüssel*, so it is in the accusative, and it comes before *dir*.
+
+:::{audio-examples}
+:track: a2/grammar/verben-mit-dativ-akkusativ-two-pronouns
+:presenters: max
+:title: Zwei Pronomen: erst Akkusativ, dann Dativ
+:title-en: Two pronouns: accusative first, then dative
+:tags: word order, pronoun
+
+Die Ärztin erklärt es ihm.
+: The doctor explains it to him.
+
+Das ist mein Schlüssel. Ich gebe ihn dir.
+: This is my key. I'm giving it to you.
 
 Ich gebe es dir morgen.
 : I'll give it to you tomorrow.
 
-Sie bringt ihn mir mit.
-: She's bringing him to me.
+Kannst du es mir erklären?
+: Can you explain it to me?
 
-Kannst du ihm das erklären?
-: Can you explain that to him?
+Die Fotos sind fertig. Ich schicke sie dir heute Abend.
+: The photos are ready. I'll send them to you this evening.
 
-Der Kellner bringt uns die Speisekarte.
-: The waiter is bringing us the menu.
+Sie schenkt es ihm zum Geburtstag.
+: She's giving it to him for his birthday.
 
-Ich schicke dir die Datei.
-: I'm sending you the file.
+Das Buch ist für Lukas. Ich gebe es ihm morgen.
+: The book is for Lukas. I'll give it to him tomorrow.
 
-Sie leiht ihrer Schwester das Kleid.
-: She's lending her sister the dress.
+Wir zeigen sie euch morgen.
+: We'll show them to you tomorrow.
 
-Er gibt mir den Rat.
-: He's giving me the advice.
+Gibst du ihn mir bitte?
+: Can you give it to me, please?
 
-Zeigst du uns deine Wohnung?
-: Will you show us your apartment?
+Er leiht es uns.
+: He's lending it to us.
 
-Ich bringe euch das Essen.
-: I'm bringing you (plural) the food.
+Kannst du es ihr sagen?
+: Can you tell her?
 
-Sie schenkt den Kindern Spielzeug.
-: She's giving the children toys.
+Sie erklärt es ihnen.
+: She explains it to them.
 
-Der Chef erklärt ihm die Aufgabe.
-: The boss is explaining the task to him.
+Zeig es mir mal!
+: Show it to me!
 
-Kannst du mir deinen Stift leihen?
-: Can you lend me your pen?
+Das ist Ihr Ticket. Ich gebe es Ihnen.
+: This is your ticket. I'm giving it to you.
 
-Wir zeigen euch den Park.
-: We're showing you (plural) the park.
+Er schickt es ihr.
+: He sends it to her.
 
-Ich gebe dir mein Wort.
-: I give you my word.
-
-Sie bringt ihrem Mann das Frühstück.
-: She's bringing her husband breakfast.
-
-Er schickt mir eine Nachricht.
-: He's sending me a message.
-
-Kannst du uns das Buch geben?
-: Can you give us the book?
-
-Die Mutter erklärt dem Kind die Regel.
-: The mother is explaining the rule to the child.
-
-Ich leihe dir mein Fahrrad.
-: I'm lending you my bicycle.
-
-Sie zeigt ihren Freunden die Stadt.
-: She's showing her friends the city.
+Kannst du es mir leihen?
+: Can you lend it to me?
 :::
 
----
-
 ## Summary
+
+:::{important}
+A pronoun comes before a noun. Only two nouns put the dative first, and only two pronouns put the accusative first.
+:::
 
 :::{admonition} Key points
 :class: note
 
-- With verbs like **geben, zeigen, schicken**, you often need two objects: dative person (*Wem?*) and accusative thing (*Was?*).
-- Normal order with two noun phrases is usually **dative before accusative**: *Ich gebe dem Kind das Buch.*
-- If the accusative object is a pronoun, it moves before the dative object: *Ich gebe es dem Kind.*
-- If both objects are pronouns, use **accusative first, then dative**: *Ich gebe es ihm.*
-- Questions help you check case choice: *Wem?* for dative, *Was?* for accusative.
+- Verbs such as *geben*, *zeigen* and *erklären* take a {term}`dative <dative case>` object and an {term}`accusative <accusative case>` object.
+- Two nouns: dative before accusative. *Ich gebe dem Kind das Buch.*
+- A pronoun and a noun: the pronoun first. *Ich gebe ihm das Buch. Ich gebe es dem Kind.*
+- Two pronouns: accusative before dative. *Ich gebe es ihm.*
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *Ich gebe dem Kind \*es.* → Ich gebe **es** dem Kind. (Accusative pronoun comes before the dative noun.)
-- *Ich erkläre \*ihm es.* → Ich erkläre **es ihm**. (With two pronouns: accusative first, then dative.)
-- *Wen gibst du dem Kind?* → **Was** gibst du dem Kind? (*Was?* asks for the thing in accusative.)
-- *Was gibst du \*der Kind?* → Was gibst du **dem** Kind? (*Kind* is neuter; dative singular article is *dem*.)
-- *Ich empfehle \*du den Film.* → Ich empfehle **dir** den Film. (*empfehlen* needs a dative person.)
+- **Keeping the noun order when the accusative becomes a pronoun.** The pronoun moves in front of the noun. *\*Ich gebe dem Kind es* → Ich gebe **es** dem Kind.
+- **Putting the dative first with two pronouns.** Two pronouns take the accusative first. *\*Ich gebe ihm es* → Ich gebe **es ihm**.
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-grammar-sentence-structure-wortstellung
+a1-vocabulary-dative-verbs-1
 :::
