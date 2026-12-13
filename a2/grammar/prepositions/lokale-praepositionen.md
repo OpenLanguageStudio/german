@@ -44,7 +44,19 @@ Du gehst {prep}`an` {dativ}`der` Kirche {prep}`vorbei`.
 :::{subtitle} through, over, around & along
 :::
 
-These four take the accusative. *Durch* "through" goes into a place and out the other side: *durch den Park*. *Über* "over, across" crosses something: *über die Straße*. Before a town it means "via": *über Leipzig nach München*. *Um … herum* "around" puts the noun between two words: *um den See herum*. *Entlang* "along" comes after the noun: *die Straße entlang*.
+These four take the accusative. *Durch* "through" goes into a place and out the other side. *Über* "over, across" crosses something. Before a town it means "via". *Um … herum* "around" puts the noun between two words. *Entlang* "along" comes after the noun. For example,
+
+:::{ol-examples}
+:presenters: roman
+Der Zug fährt {prep}`über` Leipzig nach München.
+: The train goes to Munich via Leipzig.
+
+Ich gehe {prep}`um` {akk}`den` See {prep}`herum`.
+: I walk around the lake.
+
+Sie geht {akk}`die` Straße {prep}`entlang`.
+: She walks along the street.
+:::
 
 :::{audio-examples}
 :track: a2/grammar/lokale-prapositionen-mit-akkusativ
@@ -107,7 +119,19 @@ Die Kinder laufen um das Haus herum.
 :::{subtitle} past, as far as & opposite
 :::
 
-These three take the dative. *An … vorbei* "past" puts the noun between two words: *am Bahnhof vorbei*. *Bis zu* "as far as" marks where a way ends, mostly as *bis zum* or *bis zur*. Before a town with no article, *bis* stands alone: *bis Hamburg*. *Gegenüber* "opposite" says where something is, not which way someone goes. After a {term}`pronoun` it comes second: *mir gegenüber*.
+These three take the dative. *An … vorbei* "past" puts the noun between two words. *Bis zu* "as far as" marks where a way ends, mostly as *bis zum* or *bis zur*. Before a town with no article, *bis* stands alone. *Gegenüber* "opposite" says where something is, not which way someone goes. After a {term}`pronoun` it comes second. For example,
+
+:::{ol-examples}
+:presenters: max
+Gehen Sie {prep}`an` {dativ}`der` Post {prep}`vorbei`.
+: Go past the post office.
+
+Wir laufen {prep}`bis zur` Ecke.
+: We walk as far as the corner.
+
+Sie sitzt mir {prep}`gegenüber`.
+: She's sitting opposite me.
+:::
 
 :::{audio-examples}
 :track: a2/grammar/lokale-prapositionen-mit-dativ
@@ -170,7 +194,7 @@ Sie sitzt mir gegenüber.
 :::{subtitle} Länder mit Artikel
 :::
 
-Most countries have no article and take *nach*: *nach Italien*. A few have one, such as *die Schweiz*, *die Türkei*, *der Iran* and the {term}`plural` names *die USA* and *die Niederlande*. These take *in*, a [two-way preposition](#a1-grammar-prepositions-wechselpraepositionen) {level}`A1`: the accusative for where someone goes, the dative for where someone is. For example,
+Most countries have no article and take *nach*. A few have one, such as *die Schweiz*, *die Türkei*, *der Iran* and the {term}`plural` names *die USA* and *die Niederlande*. These take *in*, a [two-way preposition](#a1-grammar-prepositions-wechselpraepositionen) {level}`A1`: the accusative for where someone goes, the dative for where someone is. For example,
 
 :::{ol-examples}
 :presenters: deniz
