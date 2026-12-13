@@ -196,7 +196,7 @@ To ask which is better in German, the question comes first and the options follo
 | Phrase | Notes |
 |---|---|
 | {stack}`Was ist besser, … oder …? \| Which is better, … or …?` | the two options come after the question; *was* even for "which" |
-| {stack}`Welcher / Welche / Welches … ist …er? \| Which … is …er?` | *welch-* takes the endings of [*der, die, das*](#a1-grammar-articles-dieser-welcher) {level}`A1` |
+| {stack}`Welcher / Welche / Welches … ist …er? \| Which … is …er?` | *welch-* takes the same endings as [*dieser*](#a1-grammar-articles-dieser-welcher) {level}`A1` |
 | {stack}`Was gefällt dir besser? \| Which do you like better?` | *Ihnen* with *Sie*: *Was gefällt Ihnen besser?* |
 | {stack}`Ist … …er als …? \| Is … …er than …?` | a yes/no question; the verb comes first |
 | {stack}`Wie viel …er ist …? \| How much …er is …?` | asks about the size of the difference |
@@ -275,7 +275,6 @@ Was trinkst du lieber, Tee oder Kaffee?
 :class: caution
 
 - Using *mehr* for "more" with a long adjective: every German [comparative](#a2-grammar-adjectives-komparativ-superlativ) takes *-er*. It is **teurer** and **bequemer**, never *mehr teuer*.
-- Using *wie* after a comparative: in standard German *-er* is followed by *als*. It is größer **als** Berlin.
 :::
 
 ## Related articles
