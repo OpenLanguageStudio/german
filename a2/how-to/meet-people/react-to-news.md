@@ -16,7 +16,7 @@ myst:
 
 To react to news in German, a short first reaction comes before anything else. A question that asks for more then keeps the other person talking.
 
-Most news is shared between friends, family and colleagues who say *du*, so the phrases here use *du*. With *Sie*, *dir* becomes *Ihnen* and *dich* becomes *Sie*. The first reaction is often one or two words. A longer reaction names the news in a [*dass* clause](#a2-grammar-sub-clauses-nebensatz-weil), with the verb at the end.
+Most news is shared between friends, family and colleagues who say *du*, so most phrases here use *du*. With *Sie*, the word for "you" and the verb ending change, as the tabs in the first section show. The first reaction is often one or two words. A longer reaction names the news in a [*dass* clause](#a2-grammar-sub-clauses-nebensatz-weil), with the verb at the end.
 
 :::{admonition} When to use it
 :class: note
@@ -41,11 +41,31 @@ Good news in German gets a warm, quick reaction. *Das freut mich* is the most pe
 | {stack}`Das hast du dir verdient! \| You've earned it!` | after a success at work, at school or in sport |
 | {stack}`Das müssen wir feiern! \| We have to celebrate that!` | for big news between friends |
 
+:::::{tab-set}
+
+::::{tab-item} Formal (Sie)
 :::{ol-examples}
 :presenters: emilia
-Schön, dass du die Stelle {verb}`bekommen hast`!
+Ich freue mich für {pronoun}`Sie`!
+: I'm happy for you!
+
+Schön, dass {pronoun}`Sie` die Stelle {verb}`bekommen haben`!
 : I'm so glad you got the job!
 :::
+::::
+
+::::{tab-item} Informal (du)
+:::{ol-examples}
+:presenters: emilia
+Ich freue mich für {pronoun}`dich`!
+: I'm happy for you!
+
+Schön, dass {pronoun}`du` die Stelle {verb}`bekommen hast`!
+: I'm so glad you got the job!
+:::
+::::
+
+:::::
 
 :::{audio-examples}
 :track: a2/how-to/react-to-news
@@ -92,6 +112,12 @@ Glückwunsch zur neuen Wohnung!
 : Congratulations on the new flat!
 
 Schön, dass du die Stelle bekommen hast!
+: I'm so glad you got the job!
+
+Ich freue mich für Sie!
+: I'm happy for you!
+
+Schön, dass Sie die Stelle bekommen haben!
 : I'm so glad you got the job!
 
 Schön, dass es geklappt hat!
@@ -289,7 +315,7 @@ Und was machst du jetzt?
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *Entschuldigung* for sympathy: *Entschuldigung* apologises for something the speaker did. Sympathy with bad news is **Das tut mir leid**.
+- Using *Entschuldigung* for sympathy: *Entschuldigung* apologises for something the speaker did, as [Say thank you and sorry](#a1-how-to-say-thank-you-and-sorry) explains. Sympathy with bad news is **Das tut mir leid**.
 - Leaving the verb in second place after *dass*: the verb of a *dass* clause goes to the end. It is **Schön, dass du die Stelle bekommen hast**.
 :::
 
