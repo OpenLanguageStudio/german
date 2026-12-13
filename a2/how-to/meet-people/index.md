@@ -11,4 +11,5 @@ Starting and ending a conversation, reacting to news, and apologising with a rea
 :maxdepth: 1
 
 apologise-and-explain
+react-to-news
 ```
