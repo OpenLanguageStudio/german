@@ -47,7 +47,7 @@ Meine Mama hat lang{adj}`e`, dunkl{adj}`e` Haare.
 | {stack}`Er / Sie sieht … aus. \| He / She looks …` | *aussehen* is [separable](#a1-grammar-verbs-trennbare-verben) {level}`A1`: *Sie sieht jünger aus* |
 | {stack}`Wie sieht er / sie aus? \| What does he / she look like?` | the question takes *wie*, where English says "what" |
 
-*Wie sieht er aus?* is the question for anyone who has to find a stranger, at a station or in a café. *Haare* and *Augen* are {term}`plural` nouns with no article, so the adjective before them takes *-e*. *Bart* is {term}`masculine`, and *haben* takes the [accusative](#a1-grammar-cases-akkusativ) {level}`A1`, so after *einen* the ending is *-en*. For example,
+*Wie sieht er aus?* is the question for anyone who has to find a stranger, at a station or in a café. *Bart* is {term}`masculine`, and *haben* takes the [accusative](#a1-grammar-cases-akkusativ) {level}`A1`, so after *einen* the ending is *-en*. For example,
 
 :::{ol-examples}
 :presenters: lana
@@ -122,14 +122,14 @@ Wie sieht dein Lehrer aus?
 |---|---|
 | {stack}`Er / Sie ist sehr … \| He / She is very …` | *nett*, *lustig*, *ruhig*, *geduldig*, *direkt* |
 | {stack}`Er / Sie ist ein bisschen … \| He / She is a bit …` | softens a weakness: *ein bisschen chaotisch* |
-| {stack}`Er / Sie ist nicht so … wie … \| He / She isn't as … as …` | another gentle way to name a weakness |
+| {stack}`Er / Sie ist nicht so … wie … \| He / She isn't as … as …` | another gentle way to name a weakness, as on [Compare things](#a2-how-to-compare-things) |
 | {stack}`Er / Sie ist ein … Mensch. \| He / She is a … person.` | *Mensch* is masculine for everyone, so *ein ruhiger Mensch* |
 | {stack}`Er / Sie kann gut … \| He / She is good at …` | a strength as an action: *gut zuhören*, *gut erklären* |
 | {stack}`Ich finde ihn / sie sehr sympathisch. \| I find him / her very likeable.` | *sympathisch* means "likeable", not "sympathetic" |
 | {stack}`Wie ist er / sie so? \| What's he / she like?` | asks about character; *so* makes it casual |
 | {stack}`Was für ein Mensch ist er / sie? \| What kind of person is he / she?` | [*was für ein*](#a2-grammar-pronouns-interrogativartikel-was-fuer-welche) asks for the kind |
 
-*Mensch* "person" is masculine, also for a woman. After *ein*, a masculine noun shows its {term}`gender` in the adjective, which takes *-er* in the {term}`nominative <nominative case>`. For example,
+After *ein*, a masculine noun shows its {term}`gender` in the adjective, which takes *-er* in the {term}`nominative <nominative case>`. For example,
 
 :::{ol-examples}
 :presenters: maria
@@ -287,7 +287,7 @@ Nein, der neben ihm, mit der Mütze.
 :class: caution
 
 - Asking about looks with *was*: English says "what", German says *wie*. It is **Wie** sieht er aus?
-- Using a plural for glasses: *Brille* is one thing in German. It is Er trägt **eine Brille**.
+- Using a {term}`plural` for glasses: *Brille* is one thing in German. It is Er trägt **eine Brille**.
 - Leaving out the ending before a noun: an adjective before a noun always takes an [adjective ending](#a2-grammar-adjectives-adjektivendungen). It is Sie hat **lange** Haare.
 :::
 
