@@ -5,7 +5,7 @@ tags: [negation]
 myst:
   html_meta:
     description: "German doch at A2: the yes that answers a negative question or contradicts a negative statement, as in Kommst du nicht? Doch!"
-    keywords: "german doch, doch answer, answering negative questions in german, ja nein doch, negative question"
+    keywords: "german doch, doch answer, negative question, negative statement, yes against a negative"
     "property=og:title": "doch: yes, against a negative"
     "property=og:description": "German doch at A2: the yes that answers a negative question or contradicts a negative statement, as in Kommst du nicht? Doch!"
     "property=og:type": "article"
@@ -28,7 +28,7 @@ lina: {adv}`Doch`, ich komme.
 : Yes, I am.
 :::
 
-*Kommst du nicht?* expects the answer no. *Doch* rejects that and says yes, I am coming.
+*Kommst du nicht?* is a negative question. *Doch* rejects the negative and says yes, I am coming.
 
 :::{admonition} Prerequisites
 :class: note
@@ -46,7 +46,7 @@ After a negative question, *doch* means yes. The answer no is still *nein*, as a
 | Negative: Hast du keine Zeit? | **Doch**, ich habe Zeit. | Nein, ich habe keine Zeit. |
 
 :::{important}
-*Ja* after a negative question is unclear in German. A listener can't tell whether it agrees with the negative or rejects it. To say yes, answer with *doch*.
+A bare *ja* after a negative question can be unclear in German. The listener may not know whether it agrees with the negative or rejects it. To say yes, answer with *doch*.
 :::
 
 ## Answers to a negative statement
@@ -66,8 +66,8 @@ lina: {adv}`Doch`, das stimmt.
 :track: a2/grammar/doch-nach-ja-nein-fragen
 :mode: pairs
 :presenters: deniz, lina
-:title: Doch nach negativen Fragen
-:title-en: doch after negative questions
+:title: Doch nach negativen Fragen und Aussagen
+:title-en: doch after negative questions & statements
 :tags: negation
 
 Kommst du nicht?
@@ -144,7 +144,7 @@ Doch, das funktioniert.
 ## Summary
 
 :::{important}
-To say yes to a negative question or statement, answer with *doch*, never *ja*.
+To say yes to a negative question or statement, answer with *doch*. A bare *ja* can be misunderstood.
 :::
 
 :::{admonition} Key points
@@ -158,7 +158,7 @@ To say yes to a negative question or statement, answer with *doch*, never *ja*.
 :::{admonition} Common mistakes
 :class: caution
 
-- **Answering a negative question with *ja*.** After a negative question, yes is *doch*. *Kommst du nicht? \*Ja, ich komme* → **Doch**, ich komme.
+- **Answering a negative question with *ja*.** A bare *ja* can be misunderstood, so yes is *doch*. *Kommst du nicht? \*Ja.* → **Doch**, ich komme.
 :::
 
 ## Related articles
