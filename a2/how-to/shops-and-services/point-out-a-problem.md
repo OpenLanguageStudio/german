@@ -129,7 +129,7 @@ Ich habe Ihnen fünfzig Euro gegeben.
 | {stack}`Wie lange dauert es noch? \| How much longer will it be?` | after a long wait |
 | {stack}`Kein Problem. \| No problem.` | the reply to an apology |
 
-*Jemand* takes an ending as the object of a verb, as [other indefinite pronouns](#a2-grammar-pronouns-pronomen-alles-etwas-nichts) do.
+*Jemand* takes an ending after a verb such as *schicken*: *jemanden*. More in [Indefinite pronouns](#a2-grammar-pronouns-pronomen-alles-etwas-nichts).
 
 :::{audio-examples}
 :track: a2/how-to/point-out-a-problem-fix
