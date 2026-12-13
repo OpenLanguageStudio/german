@@ -35,7 +35,7 @@ Kennst du den Mann, {pronoun}`der` dort steht?
 
 ## Choosing the relative pronoun
 
-The relative pronoun takes its {term}`gender` and number from the noun it refers to. It takes its case from the relative clause: from the verb there, or from a {term}`preposition` before it. Its forms are those of the [definite article](#a1-grammar-articles-artikel) {level}`A1`, with one exception: the dative plural is *denen*, not *den*.
+The relative pronoun takes its {term}`gender` and number from the noun it refers to. It takes its case from the relative clause: from the verb there, or from a {term}`preposition` before it. Its forms are those of the [definite article](#a1-grammar-articles-artikel) {level}`A1`, with one exception. The dative {term}`plural` is *denen*, not *den*.
 
 | | Nominative | Accusative | Dative |
 |---|---|---|---|
@@ -261,7 +261,7 @@ Die Leute, denen der Film gefallen hat, gehen noch einmal ins Kino.
 :::{subtitle} Relativpronomen mit Präposition
 :::
 
-Some verbs need a preposition, such as *arbeiten bei* or *sprechen von*. In a relative clause, the preposition comes first and the relative pronoun follows it. The preposition decides the case, as it does before a noun: *mit* takes the dative and *für* the accusative. For example,
+Some verbs need a preposition, such as *arbeiten bei* or *sprechen von*. In a relative clause, the preposition comes first and the relative pronoun follows it. The preposition decides the case, as it does before a noun. *Mit* takes the dative and *für* the accusative. For example,
 
 :::{ol-examples}
 :presenters: arun
