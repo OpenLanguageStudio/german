@@ -49,17 +49,28 @@ Ich {verb}`werde` bald siebzehn.
 :::{subtitle} „werden“ im Präsens
 :::
 
-With a job, German uses no article after *werden*: *Sie wird Ärztin*. With an age, *werden* means "turn", as in English "turn thirty". With *wollen*, it states what someone wants to become,
+With a job, German uses no article after *werden*. With an age, *werden* means "turn", as in English "turn thirty". With *wollen*, it states what someone wants to become,
 
 :::{ol-examples}
 :presenters: lana
+Sie {verb}`wird` Ärztin.
+: She's becoming a doctor.
+
 Ich will Ärztin {verb}`werden`.
 : I want to become a doctor.
 :::
 
-:::{important}
-*Bekommen* looks like "become", but it means "get" in the sense of "receive": *Ich bekomme ein Geschenk*. "I'm getting tired" is *Ich werde müde*.
+::::{important}
+*Bekommen* looks like "become", but it means "get" in the sense of "receive", as in
+
+:::{ol-examples}
+:presenters: lana
+Ich {verb}`bekomme` ein Geschenk.
+: I'm getting a present.
 :::
+
+To say "I'm getting tired", German uses *werden*.
+::::
 
 :::{audio-examples}
 :track: a2/grammar/das-verb-werden
@@ -105,7 +116,7 @@ Im Herbst wird es früh dunkel.
 : In autumn it gets dark early.
 
 Das Wetter wird morgen besser.
-: The weather is getting better tomorrow.
+: The weather will get better tomorrow.
 
 Meine Mutter wird immer nervös, wenn ich spät nach Hause komme.
 : My mother always gets nervous when I come home late.
@@ -121,6 +132,9 @@ Er wird im Mai dreißig.
 
 Beim Fußball werde ich nie müde.
 : I never get tired playing football.
+
+Ich bekomme ein Geschenk.
+: I'm getting a present.
 :::
 
 ## *wurde & ist geworden*
@@ -128,7 +142,7 @@ Beim Fußball werde ich nie müde.
 :::{subtitle} became
 :::
 
-Both past forms are used in speech. The Perfekt takes *sein*, as all verbs of change do, and the {term}`past participle` is *geworden*,
+Both past forms are used in speech. The Perfekt takes *sein*, as with *aufstehen*, and the {term}`past participle` is *geworden*,
 
 :::{ol-examples}
 :presenters: maria
