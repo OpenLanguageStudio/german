@@ -11,4 +11,8 @@ Describing people, comparing, explaining a choice, childhood, education and care
 :maxdepth: 1
 
 compare-things
+describe-people
+explain-a-choice
+talk-about-your-education-and-career
+talk-about-your-childhood
 ```
