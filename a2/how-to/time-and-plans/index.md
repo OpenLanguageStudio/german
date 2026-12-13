@@ -10,4 +10,5 @@ Planning an activity together, and moving or cancelling an appointment.
 ```{toctree}
 :maxdepth: 1
 
+move-or-cancel-an-appointment
 ```
