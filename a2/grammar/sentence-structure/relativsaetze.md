@@ -298,8 +298,8 @@ Die Freunde, mit denen er Schach spielt, sind sehr gut.
 Die Leute, für die er kocht, essen gern scharf.
 : The people he cooks for like spicy food.
 
-Das ist die Stadt, in der ich geboren bin.
-: That's the city I was born in.
+Das ist die Stadt, in der ich aufgewachsen bin.
+: That's the city I grew up in.
 
 Der Bus, auf den sie warten, kommt nicht.
 : The bus they're waiting for isn't coming.
