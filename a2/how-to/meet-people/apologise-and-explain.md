@@ -276,7 +276,7 @@ Ich schicke dir die Fotos heute Abend, versprochen.
 :class: caution
 
 - Leaving out *zu* in "I'm late": arriving after the agreed time is *zu spät*. It is **Entschuldigung, dass ich zu spät bin**.
-- Leaving the verb in second place after *weil*: the verb of a *weil* clause goes to the end. It is **Ich bin zu spät, weil der Bus nicht gekommen ist**.
+- Leaving the verb in second place after *weil*: many Germans do this in casual speech. Careful speech and writing put the verb of a [*weil* clause](#a2-grammar-sub-clauses-nebensatz-weil) at the end. It is **Ich bin zu spät, weil der Bus nicht gekommen ist**.
 :::
 
 ## Related articles
