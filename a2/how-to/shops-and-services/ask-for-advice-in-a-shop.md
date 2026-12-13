@@ -104,8 +104,8 @@ Es darf nicht mehr als fünfzig Euro kosten.
 Ich kenne mich mit Handys nicht aus.
 : I don't know much about mobile phones.
 
-Ich kenne mich mit Computern nicht so gut aus.
-: I don't know much about computers.
+Ich kenne mich mit Kameras nicht so gut aus.
+: I don't know much about cameras.
 :::
 
 ## Asking for a recommendation
