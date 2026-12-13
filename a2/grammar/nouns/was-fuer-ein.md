@@ -5,7 +5,7 @@ tags: [question word]
 myst:
   html_meta:
     description: "German was für ein at A2: asking what kind of thing someone means, the endings of ein in every case, was für with plurals, and Was ist das für ein ...?"
-    keywords: "german was für ein, what kind of in german, was für einen, was ist das für ein"
+    keywords: "german was für ein, what kind of, was für einen, was ist das für ein, was für"
     "property=og:title": "was für ein: what kind of"
     "property=og:description": "German was für ein at A2: asking what kind of thing someone means, the endings of ein in every case, was für with plurals, and Was ist das für ein ...?"
     "property=og:type": "article"
@@ -33,7 +33,7 @@ Was für {article}`einen` Kuchen backst du?
 - [Questions](#a1-grammar-sentence-structure-fragen) {level}`A1`
 :::
 
-## Endings of *ein*
+## Choosing the ending of *ein*
 
 The endings are those of *ein* before a noun in the same case. In the {term}`plural`, and before a noun that is not counted, such as *Musik*, there is no *ein*. A {term}`preposition` stands in front of *was für*, as in *in was für einem Haus*.
 
