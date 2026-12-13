@@ -172,8 +172,8 @@ Er erklärt die Regeln noch einmal, damit alle mitspielen können.
 Ich lasse den Schlüssel bei der Nachbarin, damit meine Mutter in die Wohnung kommt.
 : I'm leaving the key with the neighbour so that my mother can get into the flat.
 
-Wir sind leise, damit das Baby schlafen kann.
-: We're being quiet so that the baby can sleep.
+Wir sind leise, damit die Nachbarn schlafen können.
+: We're being quiet so that the neighbours can sleep.
 
 Ich habe dir eine Karte geschickt, damit du den Weg findest.
 : I've sent you a map so that you can find the way.
