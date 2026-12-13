@@ -16,7 +16,7 @@ myst:
 
 Explaining a choice in German, why this city, this job or this flat, mostly takes *weil* and *deshalb*. A few more words add the aim and what was given up.
 
-A choice is usually explained after it is made, so the question comes in the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1`: *Warum hast du dich für Berlin entschieden?* In the answer, the small word that links the reason to the choice decides where the verb goes.
+A choice is usually explained after it is made, so the question comes in the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1`. In the answer, the small word that links the reason to the choice decides where the verb goes.
 
 :::{admonition} When to use it
 :class: note
