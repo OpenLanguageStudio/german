@@ -244,8 +244,8 @@ Wie viel teurer ist das Ticket?
 Wie viel länger dauert es mit dem Bus?
 : How much longer does it take by bus?
 
-Was ist der Unterschied zwischen einer Schrippe und einem Brötchen?
-: What's the difference between a Schrippe and a Brötchen?
+Was ist der Unterschied zwischen einem Brötchen und einem Croissant?
+: What's the difference between a bread roll and a croissant?
 
 Wer ist schneller, Lukas oder ich?
 : Who's faster, Lukas or me?
