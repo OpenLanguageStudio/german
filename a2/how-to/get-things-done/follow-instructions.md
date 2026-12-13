@@ -16,7 +16,7 @@ myst:
 
 Following instructions in German, for a recipe, a machine or a task at work, means catching each step and each warning in between. A few questions check the next step before it goes wrong.
 
-Spoken instructions come as an order in the [imperative](#a1-grammar-verbs-imperativ) {level}`A1`, such as *Rühr um!*, or as a plain statement, such as *Du rührst um*. The statement sounds friendlier, and both mean the same. Written instructions are different. A recipe in German or a manual often leaves out the person. The verb goes to the end in its basic form: *Die Zwiebel klein schneiden*. People read these aloud just as they are written.
+Spoken instructions come as an order in the [imperative](#a1-grammar-verbs-imperativ) {level}`A1`, such as *Rühr um!*, or as a plain statement, such as *Du rührst um*. Both give the same step. Written instructions are different. A recipe in German or a manual often leaves out the person, and the verb goes to the end in its basic form. People read these aloud just as they are written.
 
 :::{admonition} When to use it
 :class: note
@@ -263,12 +263,6 @@ Und wenn die Lampe rot ist?
 
 Und wenn es nicht funktioniert?
 : And what if it doesn't work?
-
-Kannst du mir das noch mal zeigen?
-: Can you show me that again?
-
-Können Sie mir das noch einmal langsam erklären?
-: Could you explain that to me again slowly?
 :::
 
 ## Summary
