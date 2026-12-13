@@ -133,7 +133,7 @@ Wenn Sie sich verlaufen, rufen Sie mich einfach an.
 | {stack}`gegenüber … \| opposite …` | says where the place is, not which way to go |
 | {stack}`auf der linken / rechten Seite \| on the left / right` | the side of the street the place is on |
 
-Each of these takes one case. *Über*, *durch* and *entlang* take the [accusative](#a1-grammar-cases-akkusativ) {level}`A1`, and *an … vorbei*, *bis zu* and *gegenüber* take the [dative](#a1-grammar-cases-dativ) {level}`A1`. [Prepositions of route & place](#a2-grammar-prepositions-lokale-praepositionen) has the forms. A landmark also needs its adjective ending, as in *auf der linken Seite*, which [Adjective endings](#a2-grammar-adjectives-adjektivendungen) explains.
+In these uses each takes one case. *Über*, *durch* and *entlang* take the [accusative](#a1-grammar-cases-akkusativ) {level}`A1`, and *an … vorbei*, *bis zu* and *gegenüber* take the [dative](#a1-grammar-cases-dativ) {level}`A1`. [Prepositions of route & place](#a2-grammar-prepositions-lokale-praepositionen) has the forms. A landmark also needs its adjective ending, as in *auf der linken Seite*, which [Adjective endings](#a2-grammar-adjectives-adjektivendungen) explains.
 
 :::{audio-examples}
 :track: a2/how-to/describe-a-route-landmarks
