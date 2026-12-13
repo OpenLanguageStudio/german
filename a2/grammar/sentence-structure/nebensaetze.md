@@ -40,7 +40,7 @@ When a subordinate clause has two verb parts, the verb at the end is always the 
 :::{ol-examples}
 :presenters: lina
 Ich gehe früh ins Bett, {conj}`weil` ich morgen früh arbeiten {verb}`muss`.
-: I'm going to bed early because I have to work early tomorrow.
+: I'm going to bed early because I have to work tomorrow morning.
 
 Sie ist müde, {conj}`weil` sie schlecht geschlafen {verb}`hat`.
 : She's tired because she slept badly.
@@ -66,7 +66,7 @@ A subordinate clause can also open the sentence. Then the whole clause takes the
 :::{subtitle} because
 :::
 
-*Weil* means "because" and gives a reason. It answers the question *warum?* "why?". It is the most common way to [give reasons](#a2-how-to-talk-about-your-life-give-reasons) in speech and in writing. [*Denn*](#a1-grammar-sentence-structure-konjunktionen) {level}`A1` also means "because", but it leaves the word order as it is. After *weil*, the verb goes to the end.
+*Weil* means "because" and gives a reason. It answers the question *warum?* "why?". It is the everyday word to [give reasons](#a2-how-to-talk-about-your-life-give-reasons), in speech and in writing. [*Denn*](#a1-grammar-sentence-structure-konjunktionen) {level}`A1` also means "because", but it leaves the word order as it is. After *weil*, the verb goes to the end.
 
 :::{note}
 In casual speech, many Germans say *weil* with the verb in second place, after a short pause. In writing, and whenever in doubt, the verb goes to the end.
@@ -80,7 +80,7 @@ In casual speech, many Germans say *weil* with the verb in second place, after a
 :tags: subordinate clause, reasons and consequences
 
 Ich gehe früh ins Bett, weil ich morgen früh arbeiten muss.
-: I'm going to bed early because I have to work early tomorrow.
+: I'm going to bed early because I have to work tomorrow morning.
 
 Ich rufe dich an, weil du heute Geburtstag hast.
 : I'm calling you because it's your birthday today.
