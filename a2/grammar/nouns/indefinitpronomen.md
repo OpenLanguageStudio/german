@@ -1,342 +1,328 @@
 ---
+target-title: Indefinitpronomen
+skills: [a2-meet-people]
+tags: [pronoun]
 myst:
   html_meta:
-    description: "A2 German grammar: Pronomen alles, etwas, nichts, learn how to talk about things with indefinite pronouns, including common adjective patterns like etwas Neues."
-    keywords: "german, german learning, a2, grammar, pronomen, indefinitpronomen, alles, etwas, nichts, etwas neues, nichts besonderes, alles gute"
-    "property=og:title": "Pronomen: alles, etwas, nichts – Indefinite Pronouns For Things"
-    "property=og:description": "A2 German grammar: use alles, etwas, and nichts correctly, build patterns like etwas Neues, and avoid confusion with man, jemand, niemand."
+    description: "German indefinite pronouns at A2: jemand and niemand with their case forms, etwas and nichts, etwas Neues, alles, and einige, ein paar and manche."
+    keywords: "german indefinite pronouns, jemand niemand, jemanden, etwas nichts, etwas neues, alles, ein paar, manche"
+    "property=og:title": "Indefinitpronomen: Indefinite pronouns"
+    "property=og:description": "German indefinite pronouns at A2: jemand and niemand with their case forms, etwas and nichts, etwas Neues, alles, and einige, ein paar and manche."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (a2-grammar-pronouns-pronomen-alles-etwas-nichts)=
-# Pronomen: alles, etwas, nichts
+# Indefinite pronouns
 
-*Alles*, *etwas*, and *nichts* turn up constantly in daily German, wherever things are talked about in general terms. This page sets out when each word fits, how common patterns like *etwas Neues* are built, and where they get confused with the pronouns for people.
+German indefinite pronouns stand for people and things without naming them: someone, no one, something, nothing, everything, some.
 
-:::{important}
-
-- At A2 level, treat *alles*, *etwas*, and *nichts* as fixed forms in everyday use.
-- These three words refer to things, ideas, or situations, not to people.
-- *Etwas* can mean either "something" or "a little/some" depending on context.
-- After these pronouns, adjectives are often used like nouns and are capitalized: *etwas Neues*, *nichts Besonderes*, *alles Gute*.
-:::
-
----
-
-## Alles – “everything”
-
-Use *alles* when you mean the whole set of things or the full situation. In everyday A2 contexts, it is very common in short statements and reactions.
-
-A useful signal: with *alles*, the verb is usually singular in simple sentences.
+An indefinite pronoun stands for a person or a thing that is not named, or for part of a group. *Jemand* and *niemand* are for people. *Etwas*, *nichts* and *alles* are for things. *Einige*, *ein paar* and *manche* are for part of a group. For example,
 
 :::{ol-examples}
-:presenters: emilia
-{pronoun}`Alles` ist bereit.
-: Everything is ready.
-
-Ich habe {pronoun}`alles` verstanden.
-: I understood everything.
-
-Wir haben {pronoun}`alles` gekauft.
-: We bought everything.
-
-{pronoun}`Alles` sieht besser aus.
-: Everything looks better.
-
-Sie erzählt mir {pronoun}`alles`.
-: She tells me everything.
-
-Ist {pronoun}`alles` in Ordnung?
-: Is everything okay?
+:presenters: lukas
+{pronoun}`Jemand` hat angerufen.
+: Someone called.
 :::
 
-:::{tip}
-*Alles klar!* is one of the most common spoken phrases in German. It can mean “All good?”, “Everything clear?”, or “Okay?” depending on tone and context.
+:::{ol-examples}
+:presenters: lana
+Ich habe {pronoun}`nichts` gehört.
+: I didn't hear anything.
 :::
 
----
+*Jemand* is a person no one has named, and *nichts* is no thing at all. Some of these words change with the case, as *jemand* does. Others, such as *nichts*, never change.
 
-## Etwas – “something” and “a little”
+:::{admonition} Prerequisites
+:class: note
+- [Personal pronouns](#a1-grammar-pronouns-personalpronomen) {level}`A1`
+- [The dative case](#a1-grammar-cases-dativ) {level}`A1`
+:::
 
-*Etwas* has two very common jobs:
+## *jemand* & *niemand*
 
-1. pronoun: "something"
-2. quantity/degree word: "a little", "some", "a bit"
+:::{subtitle} someone & no one
+:::
 
-At A2, learn both uses early, because they appear in questions, requests, and small talk.
+*Jemand* means "someone" and *niemand* means "no one". Both take the same verb form as *er*, as in *jemand kommt*. In the {term}`accusative <accusative case>` and the {term}`dative <dative case>` they add the last letters of the articles *den* and *dem*. In everyday speech the form without an ending is common too, as in *Ich kenne niemand hier*.
 
-| Use | Meaning | Example |
+| | *jemand* | *niemand* |
 |---|---|---|
-| Pronoun | something | Hast du etwas gehört? |
-| Quantity word | a little / some | Ich brauche etwas Wasser. |
+| Nominative | jemand | niemand |
+| Accusative | jemand**en** | niemand**en** |
+| Dative | jemand**em** | niemand**em** |
+
+*Jemand* is one person who is not named. For people in general, German uses *man*, which is taught with the [personal pronouns](#a1-grammar-pronouns-personalpronomen) {level}`A1`.
+
+:::{audio-examples}
+:track: a2/grammar/indefinitpronomen
+:presenters: lukas
+:title: jemand und niemand
+:title-en: jemand & niemand
+:tags: pronoun, negation
+
+Jemand hat angerufen.
+: Someone called.
+
+Niemand ist zu Hause.
+: No one is at home.
+
+Ist hier jemand?
+: Is anyone here?
+
+Niemand weiß die Antwort.
+: No one knows the answer.
+
+Hat jemand meinen Schlüssel gesehen?
+: Has anyone seen my key?
+
+Niemand hat mich gefragt.
+: No one asked me.
+
+Kennst du jemanden in Hamburg?
+: Do you know anyone in Hamburg?
+
+Er kennt niemanden in der neuen Stadt.
+: He doesn't know anyone in the new town.
+
+Die Firma sucht jemanden mit Erfahrung.
+: The company is looking for someone with experience.
+
+Hast du niemanden gefragt?
+: Didn't you ask anyone?
+
+Er hat niemanden gesehen.
+: He didn't see anyone.
+
+Ich möchte mit jemandem sprechen.
+: I'd like to speak to someone.
+
+Sie hat mit niemandem gesprochen.
+: She didn't speak to anyone.
+
+Er hat es niemandem gesagt.
+: He didn't tell anyone.
+
+Gehört die Jacke jemandem hier?
+: Does the jacket belong to someone here?
+
+Sie wohnt bei jemandem aus ihrer Klasse.
+: She's staying with someone from her class.
+:::
+
+## *etwas* & *nichts*
+
+:::{subtitle} something & nothing
+:::
+
+*Etwas* means "something" and *nichts* means "nothing". Neither ever changes its form. In everyday speech *etwas* is often shortened to *was*, as in *Hast du was gesagt?*
+
+After *etwas* and *nichts*, an adjective becomes a noun. In the {term}`nominative <nominative case>` and {term}`accusative <accusative case>`, it takes a capital letter and the ending *-es*. For example,
 
 :::{ol-examples}
-:presenters: emilia
-Hast du {pronoun}`etwas` gehört?
-: Did you hear something?
-
-Ich möchte {pronoun}`etwas` essen.
-: I'd like to eat something.
-
-Wir brauchen {pronoun}`etwas` Zeit.
-: We need a little time.
-
-Der Kaffee ist {pronoun}`etwas` kalt.
-: The coffee is a bit cold.
-
-Gibt es {pronoun}`etwas` Neues?
-: Is there anything new?
-
-Kannst du mir {pronoun}`etwas` helfen?
-: Can you help me a little?
-:::
-
-:::{note}
-In everyday spoken German, you will also hear the shorter form *was* for *etwas*: *Hast du was gehört?* For clear A2 writing, keep using *etwas*.
-:::
-
----
-
-## Nichts – “nothing”
-
-Use *nichts* to say that no thing is there, happens, or is known. In simple terms, it is the negative partner of *etwas*.
-
-:::{ol-examples}
-:presenters: emilia
-Ich sehe {pronoun}`nichts`.
-: I see nothing / I don't see anything.
-
-Wir haben {pronoun}`nichts` zu tun.
-: We have nothing to do.
-
-{pronoun}`Nichts` funktioniert heute.
-: Nothing works today.
-
-Er sagt {pronoun}`nichts`.
-: He says nothing.
-
-Ich weiß {pronoun}`nichts` darüber.
-: I know nothing about that.
-
-Heute ist {pronoun}`nichts` los.
-: Nothing is going on today.
-:::
-
-:::{warning}
-Avoid double negation in basic A2 sentences. Use one clear negative form:
-
-- Correct: *Ich sehe nichts.*
-- Not A2 target form: *Ich sehe nicht nichts.*
-:::
-
----
-
-## Pattern: alles/etwas/nichts + capitalized adjective
-
-After these pronouns, German often uses an adjective as a noun-like word. The adjective is capitalized.
-
-You will often see this at A2 in short everyday expressions.
-
-| Pattern | Common form | Example |
-|---|---|---|
-| etwas + adjective | often -es | etwas Neues |
-| nichts + adjective | often -es | nichts Besonderes |
-| alles + adjective | often set phrase form | alles Gute |
-
-:::{ol-examples}
-:presenters: emilia
-Ich suche {pronoun}`etwas` {adj}`Neues`.
-: I'm looking for something new.
+:presenters: lana
+Gibt es {pronoun}`etwas` {adj}`Neues`?
+: Is there any news?
 
 Das ist {pronoun}`nichts` {adj}`Besonderes`.
 : That's nothing special.
-
-Möchtest du {pronoun}`etwas` {adj}`Kaltes` trinken?
-: Would you like something cold to drink?
-
-Heute gibt es {pronoun}`nichts` {adj}`Wichtiges`.
-: There is nothing important today.
-
-{pronoun}`Alles` {adj}`Gute` zum Geburtstag!
-: All the best for your birthday!
-
-Ich wünsche dir {pronoun}`alles` {adj}`Gute`.
-: I wish you all the best.
 :::
-
-:::{tip}
-At A2, learn high-frequency chunks as complete units: *etwas Neues*, *nichts Besonderes*, *alles Gute*. This makes your speaking faster and more natural.
-:::
-
----
-
-## Things vs. people: contrast with man/jemand/niemand
-
-This article's pronouns are for things and ideas. For people, German uses different words.
-
-| Type | For things/concepts | For people |
-|---|---|---|
-| Positive, non-specific | etwas | jemand |
-| Negative | nichts | niemand |
-| General totality | alles | man (general "one/people") |
-
-:::{ol-examples}
-:presenters: emilia
-Gibt es {pronoun}`etwas` zu essen?
-: Is there something to eat? (thing)
-
-Ist {pronoun}`jemand` zu Hause?
-: Is someone at home? (person)
-
-Ich weiß {pronoun}`nichts` über den Film.
-: I know nothing about the film. (thing/information)
-
-{pronoun}`Niemand` hat heute Zeit.
-: Nobody has time today. (person)
-
-In Deutschland sagt {pronoun}`man` oft „Alles klar?“.
-: In Germany, people often say "Alles klar?". (general people)
-
-{pronoun}`Alles` ist fertig, aber {pronoun}`niemand` ist da.
-: Everything is ready, but nobody is there. (thing + person)
-:::
-
-### Useful everyday phrases
-
-| German phrase | Note |
-|---|---|
-| {stack}`Alles klar! \| All good! / Got it!` | very common spoken reaction |
-| {stack}`Gibt es etwas Neues? \| Is there anything new?` | common in work/family updates |
-| {stack}`Nichts zu tun. \| Nothing to do.` | everyday status phrase |
 
 :::{audio-examples}
-:track: a2/grammar/pronomen-alles-etwas-und-nichts
-:presenters: emilia
-:title: Pronomen - alles, etwas und nichts
-:title-en: Pronouns: alles, etwas, and nichts
-:tags: pronoun
-
-Ich habe alles verstanden.
-: I understood everything.
-
-Brauchst du etwas?
-: Do you need something?
-
-Ich weiß nichts darüber.
-: I know nothing about it.
-
-Alles ist gut.
-: Everything is good.
-
-Möchtest du etwas trinken?
-: Would you like something to drink?
-
-Ich habe nichts gesagt.
-: I didn't say anything.
-
-Sie hat alles probiert.
-: She tried everything.
-
-Ich habe etwas vergessen.
-: I forgot something.
-
-Er weiß nichts von dem Plan.
-: He knows nothing about the plan.
-
-Alles klar!
-: All clear!
-
-Gibt es etwas Neues?
-: Is there anything new?
-
-Ich habe nichts zu tun.
-: I have nothing to do.
-
-Wir haben alles erledigt.
-: We've finished everything.
+:track: a2/grammar/indefinitpronomen-etwas-nichts
+:presenters: lana
+:title: etwas und nichts
+:title-en: etwas & nichts
+:tags: pronoun, negation
 
 Hast du etwas gehört?
 : Did you hear something?
 
-Nichts funktioniert heute.
-: Nothing is working today.
+Ich habe nichts gehört.
+: I didn't hear anything.
 
-Das ist alles für heute.
-: That's everything for today.
+Möchtest du etwas trinken?
+: Would you like something to drink?
 
-Ich möchte etwas essen.
-: I'd like to eat something.
+Er sagt nichts.
+: He doesn't say anything.
 
-Es gibt nichts zu sehen.
-: There's nothing to see.
+Ich habe etwas für dich.
+: I've got something for you.
 
-Sie weiß alles über ihn.
-: She knows everything about him.
+Im Kühlschrank ist nichts mehr.
+: There's nothing left in the fridge.
 
-Kann ich etwas helfen?
-: Can I help with something?
+Er hat etwas vergessen.
+: He's forgotten something.
 
-Wir haben nichts gefunden.
-: We found nothing.
+Es ist nichts passiert.
+: Nothing happened.
+
+Hast du was gesagt?
+: Did you say something?
+
+Gibt es etwas Neues?
+: Is there any news?
+
+Nein, nichts Neues.
+: No, nothing new.
+
+Das ist nichts Besonderes.
+: That's nothing special.
+
+Sie möchte etwas Süßes essen.
+: She'd like to eat something sweet.
+
+Ich suche etwas Schönes für meine Mutter.
+: I'm looking for something nice for my mother.
+
+Heute gibt es nichts Interessantes im Fernsehen.
+: There's nothing interesting on TV today.
+
+Hast du etwas Warmes zum Anziehen?
+: Have you got something warm to wear?
+:::
+
+## *alles*
+
+:::{subtitle} everything
+:::
+
+*Alles* means "everything". It takes the same verb form as *er*, as in *alles ist gut*. After *alles*, an adjective becomes a noun as after *etwas*, but it ends in *-e*, as in *alles Gute*. *Alles* appears in many fixed phrases, such as *Alles klar!* "All right!" and *Alles Gute zum Geburtstag!*
+
+:::{audio-examples}
+:track: a2/grammar/indefinitpronomen-alles
+:presenters: deniz
+:title: alles
+:title-en: alles
+:tags: pronoun
+
+Alles ist fertig.
+: Everything is ready.
+
+Ist alles in Ordnung?
+: Is everything all right?
+
+Alles klar!
+: All right!
+
+Ich habe alles verstanden.
+: I understood everything.
+
+Er hat alles gegessen.
+: He ate everything.
+
+Sie weiß alles über Fußball.
+: She knows everything about football.
+
+War das alles?
+: Was that everything?
+
+Das ist alles, danke.
+: That's everything, thanks.
+
+Heute geht alles schief.
+: Everything is going wrong today.
 
 Alles wird gut.
 : Everything will be fine.
 
-Ich brauche etwas Zeit.
-: I need some time.
+Alles Gute zum Geburtstag!
+: Happy birthday!
 
-Er hat nichts gelernt.
-: He learned nothing.
+Ich wünsche dir alles Gute.
+: I wish you all the best.
 
-Sie hat alles aufgeräumt.
-: She tidied everything up.
-
-Hast du etwas gesehen?
-: Did you see something?
-
-Ich verstehe nichts.
-: I don't understand anything.
-
-Das erklärt alles.
-: That explains everything.
-
-Willst du etwas kaufen?
-: Do you want to buy something?
-
-Nichts ist unmöglich.
-: Nothing is impossible.
+Danke für alles!
+: Thanks for everything!
 :::
 
----
+## *einige*, *ein paar* & *manche*
+
+:::{subtitle} some, a few & some
+:::
+
+These three words name part of a group, so they go with {term}`plural` nouns or stand alone in place of one. *Einige* "some, several" and *ein paar* "a few" give a small number. *Manche* "some" says that some of the group do something and others don't. *Einige* and *manche* take the endings of the plural article *die*, with *-n* in the dative. *Ein paar* never changes.
+
+| | *einige* | *manche* | *ein paar* |
+|---|---|---|---|
+| Nominative | einig**e** | manch**e** | ein paar |
+| Accusative | einig**e** | manch**e** | ein paar |
+| Dative | einig**en** | manch**en** | ein paar |
+
+:::{audio-examples}
+:track: a2/grammar/indefinitpronomen-einige-manche
+:presenters: sam
+:title: einige, ein paar und manche
+:title-en: einige, ein paar & manche
+:tags: pronoun, plural
+
+Einige Kollegen kommen heute nicht.
+: Some colleagues aren't coming today.
+
+Ich habe noch einige Fragen.
+: I've still got some questions.
+
+Sie war einige Tage in Hamburg.
+: She was in Hamburg for several days.
+
+Er wohnt seit einigen Jahren in Berlin.
+: He has lived in Berlin for several years.
+
+Einige sind schon da.
+: Some are already here.
+
+Ich brauche noch ein paar Minuten.
+: I need a few more minutes.
+
+Sie hat ein paar Freunde eingeladen.
+: She's invited a few friends.
+
+Er kommt in ein paar Tagen zurück.
+: He's coming back in a few days.
+
+Ein paar Leute warten draußen.
+: A few people are waiting outside.
+
+Manche Leute arbeiten am Wochenende.
+: Some people work at the weekend.
+
+Manche Kinder mögen kein Gemüse.
+: Some children don't like vegetables.
+
+Manche Wörter sind schwer.
+: Some words are difficult.
+
+In manchen Ländern fährt man links.
+: In some countries people drive on the left.
+
+Manche verstehen das nicht.
+: Some people don't understand that.
+:::
 
 ## Summary
 
 :::{admonition} Key points
 :class: note
 
-- *Alles*, *etwas*, and *nichts* are core A2 pronouns for things and concepts.
-- *Alles* = everything, *etwas* = something / a little, *nichts* = nothing.
-- At A2, use these as stable everyday forms and focus on meaning in context.
-- After these pronouns, adjectives are often capitalized because they function like nouns: *etwas Neues*, *nichts Besonderes*, *alles Gute*.
-- Use *jemand*, *niemand*, and *man* when you refer to people, not things.
+- *Jemand* "someone" and *niemand* "no one" are for people. In the {term}`accusative <accusative case>` they end in *-en*, in the {term}`dative <dative case>` in *-em*.
+- *Etwas* "something" and *nichts* "nothing" never change. In the {term}`nominative <nominative case>` and {term}`accusative <accusative case>`, an adjective after them takes a capital letter and *-es*: *etwas Neues*.
+- *Alles* means "everything". An adjective after it ends in *-e*: *alles Gute*.
+- *Einige*, *ein paar* and *manche* name part of a group. *Ein paar* never changes.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *Hast du jemanden gehört?* (when you mean a sound/thing) → Hast du **etwas** gehört? (use thing-pronoun for non-person reference)
-- *Ich weiß nicht über den Plan.* → Ich weiß **nichts** über den Plan. (*nichts* is the correct object here)
-- *Gibt es etwas neues?* → Gibt es etwas **Neues**? (capital letter for nominalized adjective)
-- *Das ist nichts besonders.* → Das ist nichts **Besonderes**. (use common -es form after *nichts*)
-- *Alles gutes zum Geburtstag!* → **Alles Gute** zum Geburtstag! (fixed everyday phrase)
+- **Writing the adjective after *etwas* or *nichts* as an adjective.** It is a noun, with a capital letter and *-es*. *\*nichts besonders* → nichts **Besonderes**.
+- **Using *-es* after *alles*.** After *alles* the ending is *-e*. *\*Alles Gutes zum Geburtstag* → Alles **Gute** zum Geburtstag.
+- **Using the accusative form after *mit*.** *Mit* takes the dative, so *jemand* ends in *-em*. *\*mit jemanden* → mit jemand**em**.
 :::
-
----
 
 ## Related articles
 
 :::{related-articles}
 a2-grammar-adjectives-adjektivendungen
-a1-grammar-cases-akkusativ
-a2-how-to-ask-indirect-questions
+a2-grammar-pronouns-doch-negative-fragen
 :::

@@ -11,6 +11,5 @@ Words like *jemand*, *etwas* and *nichts* stand for people and things without na
 :maxdepth: 1
 
 indefinitpronomen
-pronomen-man-jemand-niemand
 was-fuer-ein
 ```
