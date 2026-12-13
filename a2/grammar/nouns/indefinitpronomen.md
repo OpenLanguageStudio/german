@@ -117,7 +117,7 @@ Sie wohnt bei jemandem aus ihrer Klasse.
 
 *Etwas* means "something" and *nichts* means "nothing". Neither ever changes its form. In everyday speech *etwas* is often shortened to *was*, as in *Hast du was gesagt?*
 
-After *etwas* and *nichts*, an adjective becomes a noun. It takes a capital letter and the ending *-es*. For example,
+After *etwas* and *nichts*, an adjective becomes a noun. In the {term}`nominative <nominative case>` and {term}`accusative <accusative case>`, it takes a capital letter and the ending *-es*. For example,
 
 :::{ol-examples}
 :presenters: lana
@@ -243,7 +243,7 @@ Danke für alles!
 :::{subtitle} some, a few & some
 :::
 
-These three words name part of a group, so they go with {term}`plural` nouns or stand alone for one. *Einige* "some, several" and *ein paar* "a few" give a small number. *Manche* "some" says that some of the group do something and others don't. *Einige* and *manche* take the endings of the plural article *die*, with *-n* in the dative. *Ein paar* never changes.
+These three words name part of a group, so they go with {term}`plural` nouns or stand alone in place of one. *Einige* "some, several" and *ein paar* "a few" give a small number. *Manche* "some" says that some of the group do something and others don't. *Einige* and *manche* take the endings of the plural article *die*, with *-n* in the dative. *Ein paar* never changes.
 
 | | *einige* | *manche* | *ein paar* |
 |---|---|---|---|
@@ -307,7 +307,7 @@ Manche verstehen das nicht.
 :class: note
 
 - *Jemand* "someone" and *niemand* "no one" are for people. In the {term}`accusative <accusative case>` they end in *-en*, in the {term}`dative <dative case>` in *-em*.
-- *Etwas* "something" and *nichts* "nothing" never change. An adjective after them takes a capital letter and *-es*: *etwas Neues*.
+- *Etwas* "something" and *nichts* "nothing" never change. In the {term}`nominative <nominative case>` and {term}`accusative <accusative case>`, an adjective after them takes a capital letter and *-es*: *etwas Neues*.
 - *Alles* means "everything". An adjective after it ends in *-e*: *alles Gute*.
 - *Einige*, *ein paar* and *manche* name part of a group. *Ein paar* never changes.
 :::
