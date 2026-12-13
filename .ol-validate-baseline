@@ -1,8 +1,6 @@
 # Articles that failed `ol validate` when this baseline was written.
 # Remove a line once its article passes. Never add lines by hand.
 a2/how-to/index.md
-a2/how-to/get-things-done/ask-indirect-questions.md
-a2/how-to/get-things-done/give-advice.md
 b1/how-to/express-consequences.md
 b1/how-to/give-an-opinion.md
 b1/how-to/give-reasons.md
