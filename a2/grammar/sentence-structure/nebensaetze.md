@@ -49,7 +49,7 @@ Ich rufe später an, {conj}`weil` der Film gleich {verb}`anfängt`.
 : I'll call later because the film is about to start.
 :::
 
-A [separable verb](#a1-grammar-verbs-trennbare-verben) {level}`A1` splits in a main clause: *Der Film fängt gleich an*. At the end of a subordinate clause it is one word again, *anfängt*.
+A [separable verb](#a1-grammar-verbs-trennbare-verben) {level}`A1` splits in a main clause. At the end of a subordinate clause it is one word again, as *anfängt* shows.
 
 ## Starting with the subordinate clause
 
@@ -69,7 +69,7 @@ A subordinate clause can also open the sentence. Then the whole clause takes the
 *Weil* means "because" and gives a reason. It answers the question *warum?* "why?". It is the most common way to [give reasons](#a2-how-to-talk-about-your-life-give-reasons) in speech and in writing. [*Denn*](#a1-grammar-sentence-structure-konjunktionen) {level}`A1` also means "because", but it leaves the word order as it is. After *weil*, the verb goes to the end.
 
 :::{note}
-In casual speech, many Germans say *weil* with the verb in second place, after a short pause: *Ich komme nicht, weil ich habe keine Zeit.* In writing, and whenever in doubt, the verb goes to the end.
+In casual speech, many Germans say *weil* with the verb in second place, after a short pause. In writing, and whenever in doubt, the verb goes to the end.
 :::
 
 :::{audio-examples}
@@ -149,9 +149,15 @@ Es ist wichtig, {conj}`dass` du genug Wasser {verb}`trinkst`.
 
 *Dass* is spelt with double *s*. That sets it apart from the article *das*, which sounds the same.
 
-:::{note}
-After *glauben*, *denken*, *finden* and *hoffen*, spoken German often leaves out *dass*. The second clause is then a main clause, with the verb in second place: *Ich glaube, er kommt heute nicht.*
+::::{note}
+After *glauben*, *denken*, *finden* and *hoffen*, spoken German often leaves out *dass*. The second clause is then a main clause, with the verb in second place. For example,
+
+:::{ol-examples}
+:presenters: sam
+Ich glaube, er {verb}`kommt` heute nicht.
+: I don't think he's coming today.
 :::
+::::
 
 :::{audio-examples}
 :track: a2/grammar/nebensatz-mit-dass
@@ -231,7 +237,7 @@ Weißt du, {conj}`ob` er heute {verb}`kommt`?
 The sentence takes a question mark only when the main clause asks something. *Ich weiß nicht, wo er wohnt* ends with a full stop. Indirect questions sound more polite than direct ones, so they are a good way to [ask for information](#a2-how-to-get-things-done-ask-indirect-questions).
 
 :::{important}
-In an indirect question, English "if" is *ob*: *Weißt du, ob er kommt?* *Wenn* means "if" only in a condition, such as "if it rains".
+In an indirect question, English "if" is *ob*, never *wenn*. *Wenn* means "if" only in a condition, such as "if it rains".
 :::
 
 :::{audio-examples}
@@ -310,7 +316,7 @@ In a subordinate clause, the conjugated verb goes to the end.
 
 - *Weil*, *dass*, *ob* and question words open a {term}`subordinate clause`. A comma separates it from the main clause.
 - The conjugated verb comes last, after an infinitive or a participle. A separable verb is one word there.
-- When the subordinate clause comes first, the main clause goes on with its verb: *Weil es regnet, bleiben wir zu Hause.*
+- When the subordinate clause comes first, the verb of the main clause comes straight after the comma.
 - *Weil* gives a reason, *dass* gives what someone says or thinks, and *ob* or a question word opens an indirect question.
 :::
 
