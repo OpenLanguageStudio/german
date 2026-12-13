@@ -178,6 +178,9 @@ Lukas sagt, dass er heute später kommt.
 Ich glaube, dass sie heute in der Praxis ist.
 : I think she's at the practice today.
 
+Ich glaube, er kommt heute nicht.
+: I don't think he's coming today.
+
 Ich hoffe, dass es morgen nicht regnet.
 : I hope it doesn't rain tomorrow.
 
