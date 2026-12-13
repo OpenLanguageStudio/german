@@ -1,267 +1,133 @@
 ---
+target-title: what kind of
+skills: [a2-shops-and-services]
+tags: [question word]
 myst:
   html_meta:
-    description: "A2 grammar: was für ein and welch-, learn how to ask 'What kind of?' and 'Which one?' in German with declension tables and examples."
-    keywords: "german, german learning, a2, grammar, was für ein, welcher, welche, welches, interrogative determiner, interrogativartikel, what kind of, which one, german questions"
-    "property=og:title": "Interrogativartikel: was für ein und welch- – What kind of? vs. Which?"
-    "property=og:description": "A2 grammar: was für ein and welch-, learn how to ask 'What kind of?' and 'Which one?' in German with declension tables and examples."
+    description: "German was für ein at A2: asking what kind of thing someone means, the endings of ein in every case, was für with plurals, and Was ist das für ein ...?"
+    keywords: "german was für ein, what kind of in german, was für einen, was ist das für ein"
+    "property=og:title": "was für ein: what kind of"
+    "property=og:description": "German was für ein at A2: asking what kind of thing someone means, the endings of ein in every case, was für with plurals, and Was ist das für ein ...?"
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (a2-grammar-pronouns-interrogativartikel-was-fuer-welche)=
-# Interrogativartikel: was für ein und welch-
+# *was für ein*
 
-Two German question words often confuse learners at this level: *was für ein* and *welch-*. They look similar and can both be translated as "what", but they ask very different things. The difference is what makes a question precise rather than vague.
+German *was für ein* asks what kind of thing someone means. Its *ein* changes like the article *ein*.
 
----
+*Was für ein* asks about the kind of a thing, such as the kind of car or job someone has. Only *ein* changes, and it takes the endings of the [indefinite article](#a1-grammar-articles-artikel) {level}`A1`. The verb decides the case. For example,
 
-## Was für ein(e)...? – What kind of?
+:::{ol-examples}
+:presenters: maria
+Was für {article}`einen` Kuchen backst du?
+: What kind of cake are you baking?
+:::
 
-Use *was für ein* when you want to know the **type or nature** of something. You have no particular set of options in mind, the question is open. It is the equivalent of "What kind of?" or "What sort of?".
+*Backen* takes the [accusative](#a1-grammar-cases-akkusativ) {level}`A1` and *Kuchen* is {term}`masculine`, so *ein* becomes *einen*. To ask which one of a set of known things someone means, German uses [*welcher*](#a1-grammar-articles-dieser-welcher) {level}`A1` instead.
 
-The word *ein* declines just like the indefinite article – *ein, eine, einen*, etc. The noun after *was für ein* takes the case determined by its role in the sentence.
+:::{admonition} Prerequisites
+:class: note
+- [Definite & indefinite articles](#a1-grammar-articles-artikel) {level}`A1`
+- [Questions](#a1-grammar-sentence-structure-fragen) {level}`A1`
+:::
 
-| Case | Masculine | Feminine | Neuter |
+## Endings of *ein*
+
+The endings are those of *ein* before a noun in the same case. In the {term}`plural`, and before a noun that is not counted, such as *Musik*, there is no *ein*. A {term}`preposition` stands in front of *was für*, as in *in was für einem Haus*.
+
+| | Nominative | Accusative | Dative |
 |---|---|---|---|
-| Nom. | was für **ein** ... | was für **eine** ... | was für **ein** ... |
-| Akk. | was für **einen** ... | was für **eine** ... | was für **ein** ... |
-| Dat. | was für **einem** ... | was für **einer** ... | was für **einem** ... |
+| Masculine | was für ein | was für ein**en** | was für ein**em** |
+| Feminine | was für ein**e** | was für ein**e** | was für ein**er** |
+| Neuter | was für ein | was für ein | was für ein**em** |
+| Plural | was für | was für | was für |
 
-:::{note}
-With **plural nouns** and **uncountable nouns** (things you cannot count), drop the *ein* entirely and use bare *was für*:
-
-- Was für **Bücher** liest du? – What kind of books do you read?
-- Was für **Musik** magst du? – What kind of music do you like?
+:::{important}
+*Für* does not decide the case here, as it does as a preposition. The verb decides it. *Was für ein Film läuft heute?* has *ein*, because *Film* is the {term}`subject`.
 :::
 
-### Examples
+## Split form in speech
 
-:::{ol-examples}
-:presenters: emilia
-Was für **ein** {noun}`Auto` hast du?
-: What kind of car do you have?
-
-Was für **eine** {noun}`Wohnung` suchst du?
-: What kind of apartment are you looking for?
-
-Was für **einen** {noun}`Beruf` hat sie?
-: What kind of job does she have?
-
-Was für **ein** {noun}`Film` war das?
-: What kind of film was that?
-
-Was für **ein** {noun}`Buch` liest du gerade?
-: What kind of book are you reading at the moment?
-
-Was für **Sprachen** sprichst du?
-: What kind of languages do you speak?
-:::
-
----
-
-## Welch-...? – Which one?
-
-Use *welch-* when you are asking about a **specific choice from a known set**. There are particular options already in view, on a menu, in a shop, on a list, and you want to know which one is meant or preferred.
-
-*Welch-* declines like the definite article (*der/die/das*). Match the ending to the gender and case of the noun.
-
-| Case | Masculine | Feminine | Neuter | Plural |
-|---|---|---|---|---|
-| Nom. | **welcher** | **welche** | **welches** | **welche** |
-| Dat. | **welchem** | **welcher** | **welchem** | **welchen** |
-| Akk. | **welchen** | **welche** | **welches** | **welche** |
-
-:::{tip}
-A quick way to remember the endings: they follow the same pattern as *der, die, das* → *welcher, welche, welches*. If you know the definite article for a noun, you know the nominative form of *welch-*.
-:::
-
-### Examples
-
-:::{ol-examples}
-:presenters: emilia
-**Welches** {noun}`Zimmer` ist frei?
-: Which room is free?
-
-**Welchen** {noun}`Zug` nimmst du?
-: Which train are you taking?
-
-**Welche** {noun}`Jacke` gefällt dir am besten?
-: Which jacket do you like best?
-
-Mit **welchem** {noun}`Bus` fährst du?
-: Which bus are you taking?
-
-**Welche** {noun}`Filme` habt ihr gesehen?
-: Which films did you watch?
-
-**Welchen** {noun}`Kaffee` möchtest du?
-: Which coffee would you like?
-:::
-
----
-
-## The difference at a glance
-
-The choice between the two question words depends on one thing: **do you have a specific set in mind?**
-
-- **No specific set → was für ein** (open question about type)
-- **Known set in view → welch-** (choosing from specific options)
-
-| Situation | Question |
-|---|---|
-| You see someone with a car you don't recognise | {stack}`Was für ein Auto ist das? \| What kind of car is that?` |
-| You're at a car rental, choosing between three models | {stack}`Welches Auto nimmst du? \| Which car are you taking?` |
-| You're curious about someone's taste | {stack}`Was für Musik hörst du? \| What kind of music do you listen to?` |
-| You're holding up two concert tickets | {stack}`Welches Konzert möchtest du? \| Which concert would you like?` |
-
-:::{note}
-In practice, the two words can sometimes overlap. Germans may occasionally use *welch-* where *was für ein* would be more natural, and vice versa. At A2 level, focus on the core contrast: **type/kind = was für ein**, **specific choice = welch-**.
-:::
-
-### More contrast examples
-
-:::{ol-examples}
-:presenters: emilia
-Was für **einen** Tee möchtest du? (open, you haven't seen the options yet)
-: What kind of tea would you like?
-
-**Welchen** Tee möchtest du? (a menu or tea box is in front of you)
-: Which tea would you like?
-
-Was für **ein** Hotel habt ihr gebucht?
-: What kind of hotel did you book?
-
-**Welches** Hotel habt ihr gebucht? (choosing from a shortlist you both know)
-: Which hotel did you book?
-:::
+In everyday speech, *was* often stands first and *für ein* comes later in the question, as in *Was ist das für ein Baum?* The endings stay the same, and so does the meaning.
 
 :::{audio-examples}
-:track: a2/grammar/interrogativartikel-was-fur-ein-und-welcher
-:presenters: emilia
-:title: Interrogativartikel - Was für ein und Welcher
-:title-en: Interrogative Articles: Was für ein and Welcher
+:track: a2/grammar/was-fuer-ein
+:presenters: maria
+:title: Was für ein ...?
+:title-en: What kind of ...?
 :tags: question word
 
-Was für ein Auto hast du?
-: What kind of car do you have?
-
-Welches Auto gefällt dir besser?
-: Which car do you like better?
-
-Was für eine Jacke suchst du?
-: What kind of jacket are you looking for?
-
-Welche Jacke möchtest du?
-: Which jacket would you like?
-
-Was für ein Buch liest du gern?
-: What kind of book do you like to read?
-
-Welches Buch liest du gerade?
-: Which book are you reading right now?
-
-Was für Musik hörst du?
-: What kind of music do you listen to?
-
-Welche Musik gefällt dir am besten?
-: Which music do you like best?
-
-Was für einen Job möchtest du?
-: What kind of job do you want?
-
-Welchen Job hast du gewählt?
-: Which job did you choose?
-
-Was für eine Wohnung brauchst du?
-: What kind of apartment do you need?
-
-Welche Wohnung nimmst du?
-: Which apartment are you taking?
-
 Was für ein Film läuft heute?
-: What kind of film is showing today?
+: What kind of film is on today?
 
-Welcher Film hat dir gefallen?
-: Which film did you like?
+Was für eine Wohnung sucht ihr?
+: What kind of flat are you looking for?
 
-Was für Schuhe trägst du gern?
-: What kind of shoes do you like to wear?
+Was für ein Auto hast du?
+: What kind of car have you got?
 
-Welche Schuhe passen besser?
-: Which shoes fit better?
+Was für einen Kuchen backst du?
+: What kind of cake are you baking?
 
-Was für ein Handy hast du?
-: What kind of phone do you have?
+Was für einen Job hat er?
+: What kind of job does he have?
 
-Welches Handy ist neuer?
-: Which phone is newer?
+Was für eine Jacke möchtest du?
+: What kind of jacket would you like?
 
-Was für einen Kaffee möchtest du?
+Was für ein Buch liest du gerade?
+: What kind of book are you reading at the moment?
+
+Was für einen Kaffee möchten Sie?
 : What kind of coffee would you like?
 
-Welchen Kaffee trinkst du lieber?
-: Which coffee do you prefer?
+In was für einem Haus wohnt er?
+: What kind of house does he live in?
 
-Was für eine Sprache lernst du?
-: What kind of language are you learning?
+In was für einer Firma arbeitet sie?
+: What kind of company does she work for?
 
-Welche Sprache ist schwieriger?
-: Which language is more difficult?
+Was für Musik hörst du gern?
+: What kind of music do you like listening to?
+
+Was für Bücher liest du gern?
+: What kind of books do you like reading?
 
 Was für Sport machst du?
 : What kind of sport do you do?
 
-Welcher Sport macht mehr Spaß?
-: Which sport is more fun?
+Was ist das für ein Baum?
+: What kind of tree is that?
 
-Was für ein Tier möchtest du?
-: What kind of animal do you want?
+Was hast du für ein Handy?
+: What kind of phone have you got?
 
-Welches Tier findest du süßer?
-: Which animal do you find cuter?
-
-Was für Freunde hast du?
-: What kind of friends do you have?
-
-Welche Freunde kommen heute?
-: Which friends are coming today?
-
-Was für ein Restaurant suchst du?
-: What kind of restaurant are you looking for?
-
-Welches Restaurant ist besser?
-: Which restaurant is better?
+Was sind das für Blumen?
+: What kind of flowers are those?
 :::
-
----
 
 ## Summary
 
 :::{admonition} Key points
 :class: note
 
-- **was für ein(e)** asks about the **type or kind** of something, an open question with no specific set of options.
-  - The *ein* declines like the indefinite article to match gender and case.
-  - Plural and uncountable nouns: drop *ein*, just *was für* + noun.
-- **welch-** asks about a **specific choice** from a known or visible set of options.
-  - Declines like the definite article: *welcher / welche / welches / welche*.
-- The *für* in *was für ein* does **not** fix the case of the noun, the noun's case comes from its grammatical role in the sentence.
+- *Was für ein* asks what kind of thing someone means.
+- Its *ein* takes the endings of the [indefinite article](#a1-grammar-articles-artikel) {level}`A1`, in the case the verb gives it.
+- In the plural and before a noun that is not counted, there is no *ein*: *Was für Musik?*
+- To ask which one of a set of known things, use [*welcher*](#a1-grammar-articles-dieser-welcher) {level}`A1`.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *Was für \*welches Auto hast du?* → Use one or the other, not both: **Was für ein Auto hast du?**
-- *Was für **ein** Bücher liest du?* → Plural nouns drop the *ein*: **Was für Bücher liest du?**
-- *\*Welche Auto nimmst du?* (masculine noun, Akk) → **Welchen** Auto nimmst du?, match the ending to gender and case.
-- *Was für **einen** Film läuft im Kino?* → The film is the subject (Nom): **Was für ein Film** läuft im Kino?
-- Using *welch-* to ask about type when there are no visible options: prefer **was für ein** for open type questions.
+- **Taking the case from *für*.** The verb decides the case, not *für*. *\*Was für einen Film läuft heute?* → Was für **ein** Film läuft heute?
+- **Keeping *ein* in the plural.** Plural nouns have no *ein*. *\*Was für eine Bücher liest du?* → Was für Bücher liest du?
 :::
-
----
 
 ## Related articles
 
 :::{related-articles}
-a2-how-to-ask-indirect-questions
+a1-grammar-articles-dieser-welcher
 :::
