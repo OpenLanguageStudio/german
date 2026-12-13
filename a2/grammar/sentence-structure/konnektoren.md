@@ -58,7 +58,7 @@ Ich lerne heute Abend, {conj}`weil` ich morgen eine Prüfung {verb}`habe`.
 : I'm studying this evening because I have an exam tomorrow.
 :::
 
-Both sentences are ways to [give reasons](#a2-how-to-talk-about-your-life-give-reasons).
+Both sentences are ways to [give reasons](#a2-how-to-explain-a-choice).
 
 :::{audio-examples}
 :track: a2/grammar/konnektor-deshalb

@@ -142,7 +142,7 @@ Ich {verb}`bin` nach Berlin {verb}`gezogen` und {verb}`wollte` nur ein paar Jahr
 : I moved to Berlin and only wanted to stay a few years.
 :::
 
-*Bin gezogen* is the Perfekt of *ziehen*, and *wollte* is the Präteritum of *wollen*. This mix is how people [talk about their childhood](#a2-how-to-talk-about-your-life-talk-about-your-childhood) and tell what happened at the weekend.
+*Bin gezogen* is the Perfekt of *ziehen*, and *wollte* is the Präteritum of *wollen*. This mix is how people [talk about their childhood](#a2-how-to-talk-about-your-childhood) and tell what happened at the weekend.
 
 :::{audio-examples}
 :track: a2/grammar/modalverben-praeteritum-speech

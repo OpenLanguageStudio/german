@@ -1,6 +1,6 @@
 ---
 target-title: Komparativ & Superlativ
-skills: [a2-adjectives]
+skills: [a2-adjectives-and-pronouns]
 tags: [comparative, superlative, comparing]
 myst:
   html_meta:
@@ -39,7 +39,7 @@ Sie spricht langsam{adj}`er` als ihr Lehrer.
 : She speaks more slowly than her teacher.
 :::
 
-The comparative and the superlative are the way to [compare things](#a2-how-to-talk-about-your-life-compare-things), such as prices, places and people.
+The comparative and the superlative are the way to [compare things](#a2-how-to-compare-things), such as prices, places and people.
 
 :::{admonition} Prerequisites
 :class: note

@@ -1,6 +1,6 @@
 ---
 target-title: Adjektivendungen
-skills: [a2-adjectives]
+skills: [a2-adjectives-and-pronouns]
 tags: [adjective, declension]
 myst:
   html_meta:

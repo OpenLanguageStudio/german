@@ -1,6 +1,6 @@
 ---
 target-title: yes, against a negative
-skills: [a2-meet-people]
+skills: [a2-clauses]
 tags: [negation]
 myst:
   html_meta:
@@ -64,81 +64,82 @@ lina: {adv}`Doch`, das stimmt.
 
 :::{audio-examples}
 :track: a2/grammar/doch-nach-ja-nein-fragen
-:mode: pairs
+:mode: dialogue
 :presenters: deniz, lina
 :title: Doch nach negativen Fragen und Aussagen
 :title-en: doch after negative questions & statements
 :tags: negation
 
-Kommst du nicht?
+deniz: Kommst du nicht?
 : Aren't you coming?
-Doch, ich komme.
+lina: Doch, ich komme.
 : Yes, I am.
 
-Hast du keine Zeit?
+deniz: Hast du keine Zeit?
 : Don't you have time?
-Doch, ich habe Zeit.
+lina: Doch, ich habe Zeit.
 : Yes, I do.
 
-Sprichst du kein Arabisch?
+deniz: Sprichst du kein Arabisch?
 : Don't you speak Arabic?
-Doch, ich spreche Arabisch.
+lina: Doch, ich spreche Arabisch.
 : Yes, I do speak Arabic.
 
-Hast du keine Kinder?
+deniz: Hast du keine Kinder?
 : Don't you have children?
-Doch, ich habe eine Tochter.
+lina: Doch, ich habe eine Tochter.
 : Yes, I have a daughter.
 
-Kennst du Sarah nicht?
+deniz: Kennst du Sarah nicht?
 : Don't you know Sarah?
-Doch, ich arbeite bei ihr.
+lina: Doch, ich arbeite bei ihr.
 : Yes, I work for her.
 
-Kochst du nicht gern?
+deniz: Kochst du nicht gern?
 : Don't you like cooking?
-Doch, sehr gern.
+lina: Doch, sehr gern.
 : Yes, I love it.
 
-War niemand da?
+deniz: War niemand da?
 : Wasn't anyone there?
-Doch, Tobias war da.
+lina: Doch, Tobias war da.
 : Yes, Tobias was there.
 
-Hast du das nicht gewusst?
+deniz: Hast du das nicht gewusst?
 : Didn't you know that?
-Doch, natürlich!
+lina: Doch, natürlich!
 : Yes, of course!
 
-Hast du heute keinen Dienst?
+deniz: Hast du heute keinen Dienst?
 : Aren't you on duty today?
-Nein, heute habe ich frei.
+lina: Nein, heute habe ich frei.
 : No, I'm off today.
 
-Bist du nicht müde?
+deniz: Bist du nicht müde?
 : Aren't you tired?
-Nein, gar nicht.
+lina: Nein, gar nicht.
 : No, not at all.
 
-Das stimmt nicht.
+deniz: Das stimmt nicht.
 : That's not true.
-Doch, das stimmt.
+lina: Doch, das stimmt.
 : Yes, it is.
 
-Du hast nie Zeit.
+deniz: Du hast nie Zeit.
 : You never have time.
-Doch, heute Abend habe ich Zeit.
+lina: Doch, heute Abend habe ich Zeit.
 : I do, I have time this evening.
 
-Du kannst nicht kochen.
+deniz: Du kannst nicht kochen.
 : You can't cook.
-Doch, ich kann sehr gut kochen.
+lina: Doch, ich kann sehr gut kochen.
 : Yes, I can, I'm a very good cook.
 
-Das funktioniert nicht.
+deniz: Das funktioniert nicht.
 : That doesn't work.
-Doch, das funktioniert.
+lina: Doch, das funktioniert.
 : Yes, it does.
+
 :::
 
 ## Summary

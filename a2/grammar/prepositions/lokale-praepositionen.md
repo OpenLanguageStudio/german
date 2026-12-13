@@ -31,7 +31,7 @@ Du gehst {prep}`an` {dativ}`der` Kirche {prep}`vorbei`.
 : You walk past the church.
 :::
 
-*Über* takes the [accusative](#a1-grammar-cases-akkusativ) {level}`A1` when it describes a way, and *an … vorbei* always takes the [dative](#a1-grammar-cases-dativ) {level}`A1`. These are the words to [describe a route](#a2-how-to-get-around-describe-a-route).
+*Über* takes the [accusative](#a1-grammar-cases-akkusativ) {level}`A1` when it describes a way, and *an … vorbei* always takes the [dative](#a1-grammar-cases-dativ) {level}`A1`. These are the words to [describe a route](#a2-how-to-describe-a-route).
 
 :::{admonition} Prerequisites
 :class: note

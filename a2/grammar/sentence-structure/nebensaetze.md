@@ -66,7 +66,7 @@ A subordinate clause can also open the sentence. Then the whole clause takes the
 :::{subtitle} because
 :::
 
-*Weil* means "because" and gives a reason. It answers the question *warum?* "why?". It is the everyday word to [give reasons](#a2-how-to-talk-about-your-life-give-reasons), in speech and in writing. [*Denn*](#a1-grammar-sentence-structure-konjunktionen) {level}`A1` also means "because", but it leaves the word order as it is. After *weil*, the verb goes to the end.
+*Weil* means "because" and gives a reason. It answers the question *warum?* "why?". It is the everyday word to [give reasons](#a2-how-to-explain-a-choice), in speech and in writing. [*Denn*](#a1-grammar-sentence-structure-konjunktionen) {level}`A1` also means "because", but it leaves the word order as it is. After *weil*, the verb goes to the end.
 
 :::{note}
 In casual speech, many Germans say *weil* with the verb in second place, after a short pause. In writing, and whenever in doubt, the verb goes to the end.
@@ -237,7 +237,7 @@ Weißt du, {conj}`ob` er heute {verb}`kommt`?
 : Do you know if he's coming today?
 :::
 
-The sentence takes a question mark only when the main clause asks something. *Ich weiß nicht, wo er wohnt* ends with a full stop. Indirect questions sound more polite than direct ones, so they are a good way to [ask for information](#a2-how-to-get-things-done-ask-indirect-questions).
+The sentence takes a question mark only when the main clause asks something. *Ich weiß nicht, wo er wohnt* ends with a full stop. Indirect questions sound more polite than direct ones, so they are a good way to [ask for information](#a2-how-to-ask-indirect-questions).
 
 :::{important}
 In an indirect question, English "if" is *ob*, never *wenn*. *Wenn* means "if" only in a condition, such as "if it rains".

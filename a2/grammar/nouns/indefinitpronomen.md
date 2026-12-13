@@ -1,6 +1,6 @@
 ---
 target-title: Indefinitpronomen
-skills: [a2-meet-people]
+skills: [a2-adjectives-and-pronouns]
 tags: [pronoun]
 myst:
   html_meta:

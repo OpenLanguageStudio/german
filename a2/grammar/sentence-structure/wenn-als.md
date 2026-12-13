@@ -126,7 +126,7 @@ Wann fährt dein Zug?
 :::{subtitle} when
 :::
 
-*Als* means "when" for one event or one period in the past: a day, a move, a childhood. It is the word to [talk about your childhood](#a2-how-to-talk-about-your-life-talk-about-your-childhood). Its verb is in the past, mostly the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1` or *war* and *hatte*. For example,
+*Als* means "when" for one event or one period in the past: a day, a move, a childhood. It is the word to [talk about your childhood](#a2-how-to-talk-about-your-childhood). Its verb is in the past, mostly the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1` or *war* and *hatte*. For example,
 
 :::{ol-examples}
 :presenters: lana

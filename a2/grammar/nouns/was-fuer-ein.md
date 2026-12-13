@@ -1,6 +1,6 @@
 ---
 target-title: what kind of
-skills: [a2-shops-and-services]
+skills: [a2-adjectives-and-pronouns]
 tags: [question word]
 myst:
   html_meta:
