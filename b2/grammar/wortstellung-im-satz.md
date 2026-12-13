@@ -173,7 +173,7 @@ b2-grammar-nomen-verben-adjektive-praepositionen
 b1-grammar-verben-mit-praepositionen
 b1-grammar-relativsaetze
 a2-grammar-cases-verben-mit-dativ-akkusativ
-a2-grammar-prepositions-wechselpraepositionen
+a1-grammar-prepositions-wechselpraepositionen
 b2-grammar-negation
 b2-grammar-modalsaetze
 b2-grammar-modalpartikeln

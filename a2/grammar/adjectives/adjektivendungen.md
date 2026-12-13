@@ -504,7 +504,7 @@ Sie trinkt aus heißer Schokolade Tasse.
 
 :::{related-articles}
 a2-grammar-verbs-verb-werden
-a2-grammar-cases-dativ
-a2-grammar-cases-akkusativ
+a1-grammar-cases-dativ
+a1-grammar-cases-akkusativ
 a2-grammar-pronouns-pronomen-alles-etwas-nichts
 :::

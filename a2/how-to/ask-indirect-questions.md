@@ -33,6 +33,6 @@ a2-grammar-sub-clauses-nebensatz-als-wenn
 a2-grammar-prepositions-temporale-praepositionen
 a2-grammar-pronouns-doch-negative-fragen
 a2-grammar-sub-clauses-finalsaetze
-a2-grammar-sub-clauses-index
+a2-grammar-sentence-structure-index
 a2-grammar-prepositions-w-fragen-mit-praeposition
 :::

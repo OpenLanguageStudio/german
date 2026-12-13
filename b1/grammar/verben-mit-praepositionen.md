@@ -198,5 +198,5 @@ Only shorten to a zu-infinitive when the same person or thing is responsible for
 b1-grammar-pronominaladverbien
 a2-grammar-prepositions-verben-mit-praeposition
 a2-grammar-prepositions-w-fragen-mit-praeposition
-a2-grammar-sub-clauses-index
+a2-grammar-sentence-structure-index
 :::

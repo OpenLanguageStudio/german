@@ -337,6 +337,6 @@ Nichts ist unmöglich.
 
 :::{related-articles}
 a2-grammar-adjectives-adjektivendungen
-a2-grammar-cases-akkusativ
+a1-grammar-cases-akkusativ
 a2-how-to-ask-indirect-questions
 :::
