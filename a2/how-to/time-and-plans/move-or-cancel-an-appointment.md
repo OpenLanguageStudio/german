@@ -281,7 +281,7 @@ Bitte sagen Sie beim nächsten Mal einen Tag vorher ab.
 :::{admonition} Common mistakes
 :class: caution
 
-- Keeping *ab* in front of *sagen*: *absagen* is a separable verb. It is **Ich sage den Termin ab**, or with *müssen* **Ich muss den Termin absagen**.
+- Keeping *ab* in front of *sagen*: *absagen* is a [separable verb](#a1-grammar-verbs-trennbare-verben), so *ab* goes to the end. It is **Ich sage den Termin ab**, or with *müssen* **Ich muss den Termin absagen**.
 - Moving an appointment *zu* or *nach* a new day, as in English "to": *verschieben* takes *auf*. It is **Können wir den Termin auf Freitag verschieben?**
 :::
 
