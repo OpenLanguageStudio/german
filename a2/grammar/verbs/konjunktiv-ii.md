@@ -154,8 +154,8 @@ Er hätte gern ein Brötchen mit Käse.
 Sie hätte gern einen Termin am Montag.
 : She'd like an appointment on Monday.
 
-Es hätte gern ein Eis.
-: It would like an ice cream.
+Das Kind hätte gern ein Eis.
+: The child would like an ice cream.
 
 Wir hätten gern zwei Kaffee, bitte.
 : We'd like two coffees, please.
@@ -274,7 +274,7 @@ Wir {verb}`könnten` am Wochenende ins Kino {verb}`gehen`.
 :::
 
 :::{audio-examples}
-:track: a2/grammar/konjunktiv-ii-von-konnen-hofliche-bitten
+:track: a2/grammar/konjunktiv-ii-koennte
 :presenters: lukas
 :title: Konjunktiv II mit könnte
 :title-en: Konjunktiv II with könnte
@@ -347,7 +347,7 @@ Du {verb}`solltest` mehr Wasser {verb}`trinken`.
 :::
 
 :::{audio-examples}
-:track: a2/grammar/konjunktiv-ii-sollte-fur-ratschlage
+:track: a2/grammar/konjunktiv-ii-sollte
 :presenters: sarah
 :title: Konjunktiv II mit sollte
 :title-en: Konjunktiv II with sollte

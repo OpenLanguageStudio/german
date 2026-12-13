@@ -170,8 +170,8 @@ Er putzt sich die Zähne.
 Sie kämmt sich die Haare.
 : She's combing her hair.
 
-Es zieht sich die Schuhe an.
-: It's putting its shoes on.
+Das Kind zieht sich die Schuhe an.
+: The child is putting its shoes on.
 
 Wir sehen uns die Fotos an.
 : We're looking at the photos.
