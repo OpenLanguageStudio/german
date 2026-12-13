@@ -141,9 +141,15 @@ The dative forms differ from the accusative only after *ich* and *du*, so the ch
 | ihr | euch | euch |
 | sie, Sie | sich | sich |
 
-:::{note}
-For parts of the body, English says "my hands" and "your teeth". German uses the dative reflexive pronoun and *der*, *die* or *das* instead: *Ich putze mir die Zähne* means "I brush my teeth".
+::::{note}
+For parts of the body, English says "my hands" and "your teeth". German uses the dative reflexive pronoun and *der*, *die* or *das* instead,
+
+:::{ol-examples}
+:presenters: roman
+Ich putze {pronoun}`mir` die Zähne.
+: I'm brushing my teeth.
 :::
+::::
 
 :::{audio-examples}
 :track: a2/grammar/reflexive-verben-dative
@@ -178,6 +184,9 @@ Sie machen sich Sorgen.
 
 Nehmen Sie sich ruhig ein Stück Kuchen.
 : Do help yourself to a piece of cake.
+
+Ich putze mir die Zähne.
+: I'm brushing my teeth.
 
 Ich wasche mich.
 : I'm washing.
