@@ -14,6 +14,5 @@ modalverben-praeteritum
 konjunktiv-ii
 reflexive-verben
 verben-mit-praeposition
-w-fragen-mit-praeposition
 verb-werden
 ```
