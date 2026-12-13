@@ -1,306 +1,379 @@
 ---
+target-title: Komparativ & Superlativ
+skills: [a2-adjectives]
+tags: [comparative, superlative, comparing]
 myst:
   html_meta:
-    description: "A2 German grammar: how to form and use comparatives and superlatives, building and comparing with -er, am -sten, and key irregular forms."
-    keywords: "german, german learning, a2, grammar, comparative, superlative, Komparativ, Superlativ, umlaut adjectives, gut besser am besten, adjective comparison, als wie, A2 German"
-    "property=og:title": "Komparativ und Superlativ – Comparative and Superlative (A2)"
-    "property=og:description": "Learn how to form and use comparative and superlative adjectives in German at A2 level, including umlaut patterns and the three essential irregular forms."
+    description: "German comparative and superlative at A2: -er with als, so … wie and nicht so … wie, am schnellsten and der schnellste, and gut, viel, gern, hoch and nah."
+    keywords: "german comparative, superlative, als, besser, am besten, am liebsten"
+    "property=og:title": "Komparativ & Superlativ: Comparative & superlative"
+    "property=og:description": "German comparative and superlative at A2: -er with als, so … wie and nicht so … wie, am schnellsten and der schnellste, and gut, viel, gern, hoch and nah."
     "property=og:type": "article"
-    author: "German Learning Project"
-
+    author: "Open Language - German"
 ---
-(a2-grammar-adjectives-komparativ-superlativ)=
-# Komparativ und Superlativ
 
-Comparatives and superlatives let you describe differences and rank things. You use them every day: saying a train is *faster*, a city is *bigger*, or that something is simply *the best*. The good news is that German builds these forms with a handful of clear rules, and once you recognise the patterns, they become second nature.
+(a2-grammar-adjectives-komparativ-superlativ)=
+# Comparative & superlative
+
+The German comparative compares two things with the ending *-er*. The superlative picks out the one at the top with *-sten*.
+
+The {term}`comparative` adds *-er* to the adjective, as English does in "faster". German adds it to long adjectives too, where English says "more". The {term}`superlative` puts *am* before the adjective and adds *-sten*. For example,
+
+:::{ol-examples}
+:presenters: lana
+Der Zug ist schnell{adj}`er` als der Bus.
+: The train is faster than the bus.
+:::
+
+:::{ol-examples}
+:presenters: sam
+Der Zug ist {adj}`am` schnell{adj}`sten`.
+: The train is the fastest.
+:::
+
+The same forms also say how someone does something: *Sie läuft schneller*, "She runs faster". This is the way to [compare things](#a2-how-to-talk-about-your-life-compare-things), such as prices, places and people.
+
+:::{admonition} Prerequisites
+:class: note
+- [Adjectives](#a1-grammar-adjectives-adjektive) {level}`A1`
+- [Adjective endings](#a2-grammar-adjectives-adjektivendungen)
+:::
+
+## Comparative with *als*
+
+:::{subtitle} Komparativ mit „als“
+:::
+
+The comparative is the adjective with *-er*. Many short adjectives with *a*, *o* or *u* also take an {term}`umlaut`: *alt* becomes *älter*. An adjective that ends in *-er* or *-el* drops that *e*: *teuer* becomes *teurer*. The thing compared with comes after *als* "than", in the same case as the first: *größer als ich*.
+
+| Adjective | Comparative |
+|---|---|
+| {stack}`schnell \| fast` | schnell**er** |
+| {stack}`billig \| cheap` | billig**er** |
+| {stack}`alt \| old` | **ä**lt**er** |
+| {stack}`groß \| big, tall` | gr**ö**ß**er** |
+| {stack}`jung \| young` | j**ü**ng**er** |
+| {stack}`lang \| long` | l**ä**ng**er** |
+| {stack}`teuer \| expensive` | teu**rer** |
+| {stack}`dunkel \| dark` | dun**kler** |
+
+:::{audio-examples}
+:track: a2/grammar/komparativ-superlativ
+:presenters: lana
+:title: Komparativ mit als
+:title-en: Comparative with als
+:tags: comparative, comparing
+
+Ich bin jünger als meine Mutter.
+: I'm younger than my mother.
+
+Du bist größer als ich.
+: You're taller than me.
+
+Er ist älter als seine Schwester.
+: He's older than his sister.
+
+Sie ist schneller als ihr Bruder.
+: She's faster than her brother.
+
+Es ist heute kälter als gestern.
+: It's colder today than yesterday.
+
+Wir haben heute länger Schule als gestern.
+: We have school for longer today than yesterday.
+
+Ihr seid früher da als wir.
+: You're here earlier than us.
+
+Sie sind ruhiger als ihre Kinder.
+: They're quieter than their children.
+
+Sind Sie älter als Ihr Bruder?
+: Are you older than your brother?
+
+Berlin ist größer als Hamburg.
+: Berlin is bigger than Hamburg.
+
+Der Zug ist schneller als der Bus.
+: The train is faster than the bus.
+
+Im Juni sind die Tage länger als im Dezember.
+: In June the days are longer than in December.
+
+Das Fahrrad ist billiger als das Auto.
+: The bike is cheaper than the car.
+
+Mein Handy ist teurer als dein Handy.
+: My phone is more expensive than your phone.
+
+Im Winter ist es dunkler als im Sommer.
+: In winter it's darker than in summer.
+
+Der Film war interessanter als das Buch.
+: The film was more interesting than the book.
+
+Sie spricht langsamer als ihr Lehrer.
+: She speaks more slowly than her teacher.
+:::
+
+## *(genau) so … wie & nicht so … wie*
+
+:::{subtitle} (just) as … as & not as … as
+:::
+
+*So … wie* means "as … as" and says that two things are the same. *Genauso … wie* "just as … as" makes it stronger, and *nicht so … wie* "not as … as" says that the first has less. Between *so* and *wie* the adjective takes no ending. For example,
+
+:::{ol-examples}
+:presenters: arun
+Berlin ist {adv}`nicht so` groß {conj}`wie` Mumbai.
+: Berlin isn't as big as Mumbai.
+:::
 
 :::{important}
-
-- **Comparative**: add **-er** to the adjective – *schnell → schnell**er***
-- Many short adjectives with *a*, *o*, or *u* add an **umlaut**: *alt → **äl**ter*, *groß → **grö**ßer*
-- **Predicative superlative**: **am** + adjective + **-(e)sten** – *am schnell**sten***, *am nett**esten***
-- **Attributive superlative** (before a noun): **der/die/das** + adjective + **-(e)ste** – *der best**e** Film*
-- Three irregular forms: **gut → besser → am besten**; **viel → mehr → am meisten**; **gern → lieber → am liebsten**
-:::
-
----
-
-## Komparativ
-
-Add **-er** to the base adjective to form the comparative. When the adjective comes after a verb such as *sein*, no further changes are needed. Use **als** (than) to make a direct comparison.
-
-Many everyday one-syllable adjectives whose vowel is *a*, *o*, or *u* also add an **umlaut**. These are very common and worth learning as a group:
-
-| Base form | Comparative | Notes |
-|---|---|---|
-| alt | **äl**ter | umlaut on *a* |
-| jung | **jü**nger | umlaut on *u* |
-| groß | **grö**ßer | umlaut on *o* |
-| warm | **wä**rmer | umlaut on *a* |
-| kalt | **kä**lter | umlaut on *a* |
-| lang | **lä**nger | umlaut on *a* |
-
-Regular adjectives, whether short or long, simply add *-er* with no vowel change:
-*schnell → schnell**er***, *interessant → interessant**er***, *billig → billig**er***
-
-:::{ol-examples}
-:presenters: emilia
-Mein Bruder ist **älter** als ich.
-: My brother is older than me.
-
-Berlin ist **größer** als München.
-: Berlin is bigger than Munich.
-
-Das rote Auto fährt **schneller** als das blaue.
-: The red car drives faster than the blue one.
-
-Heute ist es **wärmer** als gestern.
-: Today it's warmer than yesterday.
-
-Diese Tasche ist **billiger** als die andere.
-: This bag is cheaper than the other one.
-
-Maria ist **jünger** als Thomas.
-: Maria is younger than Thomas.
-:::
-
-:::{tip}
-Use **als** for "more ... than" (*größer **als***) and **so ... wie** for "as ... as" (*so groß **wie***).
-They are never interchangeable.
-
-- Berlin ist größer **als** Hamburg. *(more than)*
-- Berlin ist so groß **wie** London. *(equal)*
-:::
-
----
-
-## Superlativ
-
-The **predicative superlative** is used when the adjective comes after a verb such as *sein*, *werden*, or *finden*. Build it with **am** + adjective + **-sten**.
-
-When the adjective ends in *-t*, *-d*, *-s*, *-ß*, *-z*, or *-sch*, add **-esten** instead of *-sten* to make the word easier to say. The same umlaut patterns from the comparative carry over here:
-
-| Base form | Superlative | Note |
-|---|---|---|
-| schnell | am schnell**sten** | regular |
-| nett | am nett**esten** | *-e-* inserted after *-t* |
-| heiß | am heiß**esten** | *-e-* inserted after *-ß* |
-| kalt | am kält**esten** | umlaut + *-e-* inserted after *-t* |
-| alt | am ält**esten** | umlaut + *-e-* inserted after *-t* |
-| jung | am jüng**sten** | umlaut, no *-e-* inserted |
-| groß | am größ**ten** | umlaut; no *-e-* despite ending in *-ß* (exception) |
-
-:::{ol-examples}
-:presenters: emilia
-Der ICE ist **am schnellsten**.
-: The ICE is the fastest.
-
-Im Sommer ist es **am heißesten**.
-: In summer it's the hottest.
-
-Im Januar ist es **am kältesten**.
-: In January it's the coldest.
-
-Dieses Café ist **am nettesten**.
-: This café is the nicest.
-
-Das neue Hotel ist **am teuersten**.
-: The new hotel is the most expensive.
-:::
-
-:::{note}
-*Am ...sten* is for the adjective after a verb (predicative). When the adjective sits directly in front of a noun, use a different pattern, see the next section.
-:::
-
----
-
-## Attributiver Superlativ
-
-When a superlative adjective comes **directly before a noun**, use **der/die/das** + adjective + **-(e)ste** instead of *am*. This is called the attributive superlative. The same pattern and umlaut rules apply as for the predicative form.
-
-> **der/die/das** + adjective + **-(e)ste**
-
-:::{ol-examples}
-:presenters: emilia
-Das ist **der beste** Film des Jahres.
-: That's the best film of the year.
-
-Das ist **die größte** Stadt in Deutschland.
-: That's the biggest city in Germany.
-
-Wir suchen **das billigste** Zimmer.
-: We're looking for the cheapest room.
-
-Das ist **der älteste** Baum in diesem Park.
-: That's the oldest tree in this park.
-:::
-
-:::{tip}
-A quick way to recognise this pattern: if you see *der*, *die*, or *das* directly before a superlative form, it is an adjective describing a noun. The adjective picks up a short ending after the article. Full declension in all cases (accusative, dative, etc.) is covered at B1 level, for now, focus on recognising and producing the nominative forms.
-:::
-
----
-
-## Unregelmäßige Formen
-
-Three very common German words form comparatives and superlatives in a completely irregular way. You will encounter these constantly, so it is worth learning them immediately:
-
-| Base form | Comparative | Superlative |
-|---|---|---|
-| {stack}`gut \| good` | {stack}`besser \| better` | {stack}`am besten \| (the) best` |
-| {stack}`viel \| much/many` | {stack}`mehr \| more` | {stack}`am meisten \| (the) most` |
-| {stack}`gern \| gladly` | {stack}`lieber \| preferably` | {stack}`am liebsten \| most of all` |
-
-:::{ol-examples}
-:presenters: emilia
-Das Essen hier schmeckt **besser** als zu Hause.
-: The food here tastes better than at home.
-
-Sie hat **mehr** Zeit als ich.
-: She has more time than me.
-
-Er spielt **lieber** Gitarre als Klavier.
-: He prefers playing guitar to piano.
-
-Das ist **das beste** Buch, das ich je gelesen habe.
-: That's the best book I've ever read.
-
-Ich trinke **am liebsten** Kaffee.
-: I like coffee best of all.
-
-Diese Woche haben wir **am meisten** Hausaufgaben.
-: This week we have the most homework.
-:::
-
-:::{note}
-*Gern*, *lieber*, and *am liebsten* are used with verbs, not nouns. They describe how much you enjoy doing something:
-
-- Ich spiele **gern** Fußball. *(I like playing football.)*
-- Ich spiele **lieber** Tennis. *(I prefer playing tennis.)*
-- Ich spiele **am liebsten** Volleyball. *(I most of all enjoy playing volleyball.)*
+*Als* goes with the comparative, *wie* with *so*: *größer als*, but *so groß wie*.
 :::
 
 :::{audio-examples}
-:track: a2/grammar/adjektive-komparativ-und-superlativ
-:presenters: emilia
-:title: Adjektive - Komparativ und Superlativ
-:title-en: Adjectives: Comparative and Superlative
-:tags: comparative, superlative, comparing
+:track: a2/grammar/komparativ-superlativ-so-wie
+:presenters: arun
+:title: so … wie und nicht so … wie
+:title-en: so … wie and nicht so … wie
+:tags: comparing, comparative
 
-Mein Auto ist schneller als dein Auto.
-: My car is faster than your car.
+Ich spreche nicht so schnell wie die Berliner.
+: I don't speak as fast as Berliners.
 
-Der ICE ist am schnellsten.
-: The ICE is the fastest.
+Du bist so groß wie dein Vater.
+: You're as tall as your father.
 
-Berlin ist größer als München.
-: Berlin is bigger than Munich.
+Er ist genauso alt wie sein Kollege.
+: He's just as old as his colleague.
 
-Tokio ist am größten.
-: Tokyo is the biggest.
+Sie ist heute nicht so müde wie gestern.
+: She isn't as tired today as yesterday.
 
-Dieser Film ist besser als der andere.
-: This film is better than the other one.
+Es ist heute so warm wie gestern.
+: It's as warm today as yesterday.
 
-Das ist der beste Film des Jahres.
-: That's the best film of the year.
+Wir sind in Berlin genauso glücklich wie in Pune.
+: We're just as happy in Berlin as in Pune.
 
-Ich trinke lieber Kaffee als Tee.
-: I prefer coffee to tea.
+Ihr seid so laut wie die Kinder.
+: You're as loud as the children.
 
-Am liebsten trinke ich Wasser.
-: I like water best of all.
+Sie sind nicht so reich wie ihre Nachbarn.
+: They aren't as rich as their neighbours.
 
-Sie hat mehr Geld als ich.
-: She has more money than me.
+Sind Sie so müde wie ich?
+: Are you as tired as me?
 
-Er hat am meisten Geld.
-: He has the most money.
+Berlin ist nicht so groß wie Mumbai.
+: Berlin isn't as big as Mumbai.
 
-Der Sommer ist wärmer als der Frühling.
-: Summer is warmer than spring.
+Im Winter ist Berlin nicht so warm wie Pune.
+: In winter Berlin isn't as warm as Pune.
 
-Der Juli ist am wärmsten.
-: July is the warmest.
+Der Tee ist so heiß wie der Kaffee.
+: The tea is as hot as the coffee.
 
-Diese Aufgabe ist schwieriger als die letzte.
-: This task is more difficult than the last one.
+Die neue Wohnung ist genauso teuer wie die alte.
+: The new flat is just as expensive as the old one.
 
-Mathe ist am schwersten.
-: Math is the hardest.
+Das Buch ist genauso interessant wie der Film.
+: The book is just as interesting as the film.
 
-Mein Bruder ist jünger als ich.
-: My brother is younger than me.
+Der Bus ist nicht so schnell wie die S-Bahn.
+: The bus isn't as fast as the S-Bahn.
 
-Das Baby ist am jüngsten.
-: The baby is the youngest.
-
-Gold ist teurer als Silber.
-: Gold is more expensive than silver.
-
-Diamanten sind am teuersten.
-: Diamonds are the most expensive.
-
-Die Berge sind höher als die Hügel.
-: The mountains are higher than the hills.
-
-Der Mount Everest ist am höchsten.
-: Mount Everest is the highest.
-
-Heute ist es kälter als gestern.
-: Today it's colder than yesterday.
-
-Im Januar ist es am kältesten.
-: It's coldest in January.
-
-Dieses Buch ist interessanter als das andere.
-: This book is more interesting than the other one.
-
-Das ist das interessanteste Buch.
-: That's the most interesting book.
-
-Sie läuft langsamer als er.
-: She runs slower than him.
-
-Ich laufe am langsamsten.
-: I run the slowest.
-
-Der neue Job ist stressiger als der alte.
-: The new job is more stressful than the old one.
-
-Das ist der stressigste Job.
-: That's the most stressful job.
+Mein Deutsch ist nicht so gut wie mein Englisch.
+: My German isn't as good as my English.
 :::
 
----
+## Superlative
+
+:::{subtitle} Superlativ
+:::
+
+After a verb, the superlative is *am* with the adjective and *-sten*: *am schnellsten*. Before a noun it takes *der*, *die* or *das* and the ending *-ste*, which changes like any [adjective ending after *der*](#a2-grammar-adjectives-adjektivendungen): *der schnellste Zug*. An adjective that takes an umlaut in the comparative takes it here too. After *-t*, *-d*, *-s*, *-ß*, *-z* or *-sch* an *e* comes in, so the word can be said: *am ältesten*. *Groß* is the exception, with *am größten*.
+
+| Adjective | After a verb | Before a noun |
+|---|---|---|
+| {stack}`schnell \| fast` | am schnell**sten** | der schnell**ste** Zug |
+| {stack}`billig \| cheap` | am billig**sten** | das billig**ste** Zimmer |
+| {stack}`jung \| young` | am j**ü**ng**sten** | die j**ü**ng**ste** Tochter |
+| {stack}`alt \| old` | am **ä**lt**esten** | die **ä**lt**este** Kirche |
+| {stack}`kurz \| short` | am k**ü**rz**esten** | der k**ü**rz**este** Weg |
+| {stack}`groß \| big` | am gr**ö**ß**ten** | die gr**ö**ß**te** Stadt |
+
+:::{audio-examples}
+:track: a2/grammar/komparativ-superlativ-superlativ
+:presenters: sam
+:title: Superlativ
+:title-en: Superlative
+:tags: superlative, comparing
+
+Ich finde Sydney am schönsten.
+: I think Sydney is the most beautiful.
+
+Du läufst am schnellsten.
+: You run the fastest.
+
+Er wohnt am längsten hier.
+: He has lived here the longest.
+
+Sie ist am jüngsten.
+: She's the youngest.
+
+Es ist im Januar am kältesten.
+: It's coldest in January.
+
+Wir sind am schnellsten fertig.
+: We're finished the fastest.
+
+Ihr seid am lautesten.
+: You're the loudest.
+
+Sie sind am ältesten.
+: They're the oldest.
+
+Was finden Sie am schönsten?
+: What do you think is the most beautiful?
+
+Welcher Weg ist am kürzesten?
+: Which way is the shortest?
+
+Im Sommer sind die Tage am längsten.
+: In summer the days are the longest.
+
+Der Zug ist am schnellsten.
+: The train is the fastest.
+
+Der ICE ist der schnellste Zug.
+: The ICE is the fastest train.
+
+Berlin ist die größte Stadt in Deutschland.
+: Berlin is the biggest city in Germany.
+
+Sydney ist die größte Stadt in Australien.
+: Sydney is the biggest city in Australia.
+
+Das ist das billigste Zimmer.
+: That's the cheapest room.
+
+Das ist der kürzeste Weg.
+: That's the shortest way.
+
+Der Dezember ist der dunkelste Monat.
+: December is the darkest month.
+
+Das ist die älteste Kirche in der Stadt.
+: That's the oldest church in the town.
+:::
+
+## Irregular forms
+
+:::{subtitle} Unregelmäßige Formen
+:::
+
+Five common words change their stem. *Gut*, *viel* and *gern* take a different word, and *hoch* and *nah* change a consonant. *Mehr* never takes an ending: *mehr Zeit*, *mehr Geld*. *Lieber* and *am liebsten* are the forms of *gern* that say what someone [likes doing more or most](#a1-how-to-talk-about-likes-and-dislikes) {level}`A1`.
+
+| Word | Comparative | Superlative |
+|---|---|---|
+| {stack}`gut \| good` | {stack}`besser \| better` | {stack}`am besten \| best` |
+| {stack}`viel \| a lot` | {stack}`mehr \| more` | {stack}`am meisten \| most` |
+| {stack}`gern \| gladly` | {stack}`lieber \| rather` | {stack}`am liebsten \| most of all` |
+| {stack}`hoch \| high` | {stack}`höher \| higher` | {stack}`am höchsten \| highest` |
+| {stack}`nah \| near` | {stack}`näher \| nearer` | {stack}`am nächsten \| nearest` |
+
+Before a noun, *der nächste* also means "the next", as in *der nächste Bus*.
+
+:::{audio-examples}
+:track: a2/grammar/komparativ-superlativ-irregular
+:presenters: sarah
+:title: gut, viel, gern, hoch und nah
+:title-en: gut, viel, gern, hoch and nah
+:tags: comparative, superlative
+
+Ich schwimme am liebsten morgens.
+: I like swimming best in the morning.
+
+Du kochst besser als ich.
+: You cook better than me.
+
+Er arbeitet mehr als seine Frau.
+: He works more than his wife.
+
+Sie trinkt lieber Tee als Kaffee.
+: She'd rather drink tea than coffee.
+
+Es geht ihm heute besser.
+: He's feeling better today.
+
+Wir gehen am liebsten am Wochenende ins Kino.
+: We like going to the cinema best at the weekend.
+
+Ihr wohnt näher am Bahnhof als wir.
+: You live nearer the station than us.
+
+Sie haben mehr Zeit als wir.
+: They have more time than us.
+
+Was trinken Sie am liebsten?
+: What do you like drinking best?
+
+Trinken Sie mehr Wasser!
+: Drink more water!
+
+Der Kaffee hier ist am besten.
+: The coffee here is the best.
+
+Das ist der beste Kuchen in Berlin.
+: That's the best cake in Berlin.
+
+Die Kinder essen am meisten.
+: The children eat the most.
+
+Die Zugspitze ist höher als der Brocken.
+: The Zugspitze is higher than the Brocken.
+
+Die Zugspitze ist der höchste Berg in Deutschland.
+: The Zugspitze is the highest mountain in Germany.
+
+Die Apotheke ist näher als der Supermarkt.
+: The pharmacy is nearer than the supermarket.
+
+Welche Haltestelle ist am nächsten?
+: Which stop is the nearest?
+
+Der nächste Bus kommt in zehn Minuten.
+: The next bus comes in ten minutes.
+
+Am liebsten koche ich mit Sam.
+: Most of all I like cooking with Sam.
+:::
 
 ## Summary
 
 :::{admonition} Key points
 :class: note
 
-- **Comparative**: adjective + **-er** (schnell → schneller); use **als** after the comparative for "more than"
-- **Umlaut** in both comparative and superlative for common short adjectives: *alt → älter → am ältesten*, *groß → größer → am größten*, *jung → jünger → am jüngsten*
-- **Predicative superlative**: **am** + adjective + **-(e)sten** – *am schnellsten*, *am nettesten*; insert *-e-* after *-t, -d, -s, -ß, -z, -sch*
-- **Attributive superlative** (before a noun): **der/die/das** + adjective + **-(e)ste** – *der beste Film*, *die größte Stadt*
-- Three irregular forms: **gut → besser → am besten**; **viel → mehr → am meisten**; **gern → lieber → am liebsten**
+- The comparative adds *-er*: *schneller*. Many short adjectives with *a*, *o* or *u* take an umlaut: *älter*.
+- *So … wie* says two things are the same, *nicht so … wie* that the first has less. The adjective has no ending.
+- The superlative is *am … -sten* after a verb, and *der, die, das … -ste* before a noun.
+- *gut, viel, gern, hoch* and *nah* are irregular: *besser, mehr, lieber, höher, näher*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *größer \*wie München* → größer **als** München (use *als*, not *wie*, for "more than")
-- *am gut\*sten* → **am besten** (*gut* is irregular, never add regular endings to it)
-- *\*alter / am altsten* → **älter** / **am ältesten** (don't forget the umlaut on these common adjectives)
-- *am meist\*en* → **am meisten** (*viel* is irregular, not *vieler / am vielsten*)
-- *\*am gernsten* → **am liebsten** (*gern* is irregular, the superlative is *am liebsten*, not *am gernsten*)
+- **Mixing up *als* and *wie*.** *Als* follows the comparative, *wie* follows *so*: *Er ist größer **als** ich*, *Er ist so groß **wie** ich*.
+- **Forgetting the umlaut.** Common short adjectives with *a*, *o* or *u* take it: *Mein Bruder ist **älter**.*
+- **Regular forms of an irregular word.** *Gut* becomes *besser* and *am besten*: *Der Kaffee hier ist **am besten**.*
 :::
-
----
 
 ## Related articles
 
 :::{related-articles}
-a2-how-to-compare-things
+a1-grammar-adjectives-adjektive
 b1-grammar-komparativ-superlativ
 :::
