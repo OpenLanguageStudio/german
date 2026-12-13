@@ -47,7 +47,7 @@ When *das Rezept* becomes *es*, it moves in front of *dem Patienten*. The case o
 
 ## Order of two nouns
 
-With two nouns, the dative object comes first and the accusative object second. Dative before accusative is the normal order, whatever the article.
+With two nouns, the dative object comes first and the accusative object second. Dative before accusative is the normal order.
 
 Verbs with two objects are learned with their cases, like every verb that takes the dative. *Geben*, *bringen*, *erklären* and *empfehlen* are among the [top ten dative verbs](#a1-vocabulary-dative-verbs-1) {level}`A1`. *Schicken*, *zeigen* and *wünschen* are among the [next ten](#a1-vocabulary-dative-verbs-2) {level}`A1`.
 
@@ -158,7 +158,7 @@ Er erklärt uns die Aufgabe.
 : He explains the task to us.
 
 Er erklärt sie den Kollegen.
-: He explains it to his colleagues.
+: He explains it to the colleagues.
 
 Ich repariere dir das Fahrrad.
 : I'll repair the bike for you.
@@ -238,7 +238,7 @@ Kannst du es mir leihen?
 ## Summary
 
 :::{important}
-A pronoun comes before a noun. Only two nouns put the dative first, and only two pronouns put the accusative first.
+A pronoun comes before a noun. Two nouns take the dative first, and two pronouns take the accusative first.
 :::
 
 :::{admonition} Key points

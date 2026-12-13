@@ -117,7 +117,7 @@ Sie wohnt bei jemandem aus ihrer Klasse.
 
 *Etwas* means "something" and *nichts* means "nothing". Neither ever changes its form. In everyday speech *etwas* is often shortened to *was*, as in *Hast du was gesagt?*
 
-After *etwas* and *nichts*, an adjective becomes a noun. It takes a capital letter and the ending *-es*, the last letters of *das*. For example,
+After *etwas* and *nichts*, an adjective becomes a noun. It takes a capital letter and the ending *-es*. For example,
 
 :::{ol-examples}
 :presenters: lana

@@ -261,7 +261,7 @@ Die Leute, denen der Film gefallen hat, gehen noch einmal ins Kino.
 :::{subtitle} Relativpronomen mit Präposition
 :::
 
-Some verbs need a preposition, such as *arbeiten bei* or *sprechen von*. In a relative clause, the preposition comes first and the relative pronoun follows it. The preposition decides the case, as it does before a noun. *Mit* takes the dative and *für* the accusative. For example,
+A relative clause may need a preposition, as with *arbeiten mit* or *kochen für*. Then the preposition comes first in the relative clause, and the relative pronoun follows it. The preposition decides the case, as it does before a noun. *Mit* takes the dative and *für* the accusative. For example,
 
 :::{ol-examples}
 :presenters: arun
