@@ -114,8 +114,8 @@ so *drei Tage* becomes *drei Tagen*. A feeling in the body, such as *Mir ist sch
 | Phrase | Notes |
 |---|---|
 | {stack}`Ich habe seit … \| I've had … for …` | the problem and how long: *seit gestern*, *seit einer Woche* |
-| {stack}`Mir ist schlecht. \| I feel sick.` | nausea: British "I feel sick", American "I feel nauseous" |
-| {stack}`Mir ist schwindelig. \| I feel dizzy.` | *mir*, as in *Mir ist kalt* |
+| {stack}`Mir ist schlecht. \| I feel sick.` | nausea; *mir*, as in *Mir ist kalt* |
+| {stack}`Mir ist schwindelig. \| I feel dizzy.` | dizziness, also with *mir* |
 | {stack}`Es tut weh, wenn … \| It hurts when …` | *[wenn](#a2-grammar-sub-clauses-nebensatz-wenn)* sends the verb to the end |
 | {stack}`Es ist schlimmer geworden. \| It's got worse.` | the Perfekt of *werden* |
 | {stack}`Ich habe schon … genommen. \| I've already taken …` | medicine taken before the visit |
