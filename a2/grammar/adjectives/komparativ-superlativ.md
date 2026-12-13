@@ -31,7 +31,15 @@ Der Zug ist {adj}`am` schnell{adj}`sten`.
 : The train is the fastest.
 :::
 
-The same forms also say how someone does something: *Sie läuft schneller*, "She runs faster". This is the way to [compare things](#a2-how-to-talk-about-your-life-compare-things), such as prices, places and people.
+The same forms also say how someone does something, for example,
+
+:::{ol-examples}
+:presenters: lana
+Sie spricht langsam{adj}`er` als ihr Lehrer.
+: She speaks more slowly than her teacher.
+:::
+
+The comparative and the superlative are the way to [compare things](#a2-how-to-talk-about-your-life-compare-things), such as prices, places and people.
 
 :::{admonition} Prerequisites
 :class: note
@@ -44,7 +52,13 @@ The same forms also say how someone does something: *Sie läuft schneller*, "She
 :::{subtitle} Komparativ mit „als“
 :::
 
-The comparative is the adjective with *-er*. Many short adjectives with *a*, *o* or *u* also take an {term}`umlaut`: *alt* becomes *älter*. An adjective that ends in *-er* or *-el* drops that *e*: *teuer* becomes *teurer*. The thing compared with comes after *als* "than", in the same case as the first: *größer als ich*.
+The comparative is the adjective with *-er*. Many short adjectives with *a*, *o* or *u* also take an {term}`umlaut`. An adjective that ends in *-er* or *-el* drops that *e*. The thing compared with comes after *als* "than", in the same case as the first. For example,
+
+:::{ol-examples}
+:presenters: lana
+Du bist größer als {pronoun}`ich`.
+: You're taller than me.
+:::
 
 | Adjective | Comparative |
 |---|---|
@@ -194,7 +208,7 @@ Mein Deutsch ist nicht so gut wie mein Englisch.
 :::{subtitle} Superlativ
 :::
 
-After a verb, the superlative is *am* with the adjective and *-sten*: *am schnellsten*. Before a noun it takes *der*, *die* or *das* and the ending *-ste*, which changes like any [adjective ending after *der*](#a2-grammar-adjectives-adjektivendungen): *der schnellste Zug*. An adjective that takes an umlaut in the comparative takes it here too. After *-t*, *-d*, *-s*, *-ß*, *-z* or *-sch* an *e* comes in, so the word can be said: *am ältesten*. *Groß* is the exception, with *am größten*.
+After a verb, the superlative is *am* with the adjective and *-sten*. Before a noun it takes *der*, *die* or *das* and the ending *-ste*, which changes like any [adjective ending after *der*](#a2-grammar-adjectives-adjektivendungen). An adjective that takes an umlaut in the comparative takes it here too. After *-t*, *-d*, *-s*, *-ß*, *-z* or *-sch* an *e* comes in, so the word can be said. *Groß* is the exception and takes no *e*.
 
 | Adjective | After a verb | Before a noun |
 |---|---|---|
@@ -275,7 +289,7 @@ Das ist die älteste Kirche in der Stadt.
 :::{subtitle} Unregelmäßige Formen
 :::
 
-Five common words change their stem. *Gut*, *viel* and *gern* take a different word, and *hoch* and *nah* change a consonant. *Mehr* never takes an ending: *mehr Zeit*, *mehr Geld*. *Lieber* and *am liebsten* are the forms of *gern* that say what someone [likes doing more or most](#a1-how-to-talk-about-likes-and-dislikes) {level}`A1`.
+Five common words change their stem. *Gut*, *viel* and *gern* take a different word, and *hoch* and *nah* change a consonant. *Mehr* never takes an ending. *Lieber* and *am liebsten* are the forms of *gern* that say what someone [likes doing more or most](#a1-how-to-talk-about-likes-and-dislikes) {level}`A1`.
 
 | Word | Comparative | Superlative |
 |---|---|---|
@@ -285,7 +299,13 @@ Five common words change their stem. *Gut*, *viel* and *gern* take a different w
 | {stack}`hoch \| high` | {stack}`höher \| higher` | {stack}`am höchsten \| highest` |
 | {stack}`nah \| near` | {stack}`näher \| nearer` | {stack}`am nächsten \| nearest` |
 
-Before a noun, *der nächste* also means "the next", as in *der nächste Bus*.
+Before a noun, *nächste* also means "next", for example,
+
+:::{ol-examples}
+:presenters: sarah
+Der {adj}`nächste` Bus kommt in zehn Minuten.
+: The next bus comes in ten minutes.
+:::
 
 :::{audio-examples}
 :track: a2/grammar/komparativ-superlativ-irregular
