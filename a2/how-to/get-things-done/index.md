@@ -11,5 +11,6 @@ Indirect questions, advice, instructions, and passing on a message.
 :maxdepth: 1
 
 ask-indirect-questions
+follow-instructions
 give-advice
 ```
