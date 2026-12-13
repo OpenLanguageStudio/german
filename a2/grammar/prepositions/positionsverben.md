@@ -114,7 +114,13 @@ Das Auto steht vor dem Haus.
 :::{subtitle} put & lie
 :::
 
-*Legen* and *liegen* are for things that lie flat: a phone, a key, a book, a blanket, and people in bed. Towns and buildings *liegen* too: *Berlin liegt an der Spree*.
+*Legen* and *liegen* are for things that lie flat: a phone, a key, a book, a blanket, and people in bed. Towns and buildings *liegen* too, for example,
+
+:::{ol-examples}
+:presenters: tobias
+Berlin {verb}`liegt` an {dativ}`der` Spree.
+: Berlin is on the Spree.
+:::
 
 :::{audio-examples}
 :track: a2/grammar/positionsverben-lie
@@ -177,12 +183,15 @@ Berlin liegt an der Spree.
 :::{subtitle} sit down & sit
 :::
 
-*Sich setzen* and *sitzen* are for people and animals. *Setzen* takes *sich*, because someone puts themselves on a chair: *Ich setze mich*. It is one of the [reflexive verbs](#a2-grammar-verbs-reflexive-verben). Without *sich*, it puts someone else in a seat: *Sie setzt das Kind auf den Stuhl*.
+*Sich setzen* and *sitzen* are for people and animals. *Setzen* takes *sich*, because someone puts themselves on a chair. It is one of the [reflexive verbs](#a2-grammar-verbs-reflexive-verben). Without *sich*, it puts someone else in a seat. For example,
 
 :::{ol-examples}
 :presenters: lukas
 Er {verb}`setzt` sich an {akk}`den` Tisch.
 : He sits down at the table.
+
+Sie {verb}`setzt` das Kind auf {akk}`den` Stuhl.
+: She sits the child on the chair.
 
 Er {verb}`sitzt` {dativ}`am` Tisch.
 : He's sitting at the table.
@@ -249,7 +258,16 @@ Sie sitzen im Garten.
 :::{subtitle} hang
 :::
 
-*Hängen* is one verb for both jobs. *Ich hänge das Bild an die Wand* puts a picture up, and *Das Bild hängt an der Wand* says where it is. The accusative or the dative after *an* shows which.
+*Hängen* is the same word for both jobs. The accusative or the dative after *an* shows which, for example,
+
+:::{ol-examples}
+:presenters: emilia
+Ich {verb}`hänge` das Bild an {akk}`die` Wand.
+: I'm hanging the picture on the wall.
+
+Das Bild {verb}`hängt` an {dativ}`der` Wand.
+: The picture is hanging on the wall.
+:::
 
 :::{audio-examples}
 :track: a2/grammar/positionsverben-hang
@@ -320,8 +338,8 @@ Wo hängt meine Jacke?
 :::{admonition} Common mistakes
 :class: caution
 
-- **Dative after a verb that puts.** *Stellen*, *legen* and *setzen* answer *wohin?*: *Ich lege das Buch auf **den** Tisch.*
-- **Leaving out *sich*.** Someone who sits down sits themselves down: *Wir setzen **uns** in die erste Reihe.*
+- **Dative after a verb that puts.** *Stellen*, *legen* and *setzen* answer *wohin?*: *Ich lege das Buch auf **den** Tisch* (learn more in [Two-way prepositions](#a1-grammar-prepositions-wechselpraepositionen)).
+- **Leaving out *sich*.** Someone who sits down sits themselves down: *Wir setzen **uns** in die erste Reihe* (learn more in [Reflexive verbs](#a2-grammar-verbs-reflexive-verben)).
 :::
 
 ## Related articles
