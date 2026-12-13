@@ -4,10 +4,10 @@ skills: [a1-nouns-and-articles]
 tags: [possessive article]
 myst:
   html_meta:
-    description: "German possessive articles at A1: mein, dein, sein, ihr, unser, euer and Ihr, their endings in the nominative and accusative, and names with -s."
+    description: "German possessive articles at A1: mein, dein, sein, ihr, unser, euer and Ihr, their endings in the nominative, accusative and dative, and names with -s."
     keywords: "german possessive articles, mein dein sein ihr, unser euer, possessivartikel, Annas Bruder"
     "property=og:title": "Possessivartikel: Possessive articles"
-    "property=og:description": "German possessive articles at A1: mein, dein, sein, ihr, unser, euer and Ihr, their endings in the nominative and accusative, and names with -s."
+    "property=og:description": "German possessive articles at A1: mein, dein, sein, ihr, unser, euer and Ihr, their endings in the nominative, accusative and dative, and names with -s."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
@@ -50,7 +50,7 @@ Each {term}`personal pronoun` has its own possessive article.
 | sie | {stack}`ihr \| their` |
 | Sie | {stack}`Ihr \| your` |
 
-Formal *Ihr* always starts with a capital letter. With a name, German adds *-s* and no apostrophe: *Annas Bruder* "Anna's brother".
+Formal *Ihr* always starts with a capital letter. With a name, German adds *-s* and no apostrophe: *Annas Bruder* "Anna's brother". In speech, *von* and the name often come after the noun instead: *der Bruder von Anna*.
 
 :::{important}
 *Sein* goes with a man, *ihr* with a woman. The owner decides, not the noun. His dog is *sein Hund* and her dog is *ihr Hund*.
@@ -78,6 +78,7 @@ mein Haus
 |---|---|---|---|---|
 | Nominative | mein | meine | mein | meine |
 | Accusative | meinen | meine | mein | meine |
+| Dative | meinem | meiner | meinem | meinen |
 
 *Euer* drops its middle *e* when it takes an ending: *euer Garten*, but *eure Wohnung*.
 
@@ -145,7 +146,22 @@ Sie liebt ihren Job.
 Wir besuchen unsere Freunde.
 : We are visiting our friends.
 
+Ich wohne mit meiner Tochter in Neukölln.
+: I live in Neukölln with my daughter.
+
+Er hilft seinem Vater.
+: He is helping his father.
+
+Sie spricht mit ihrem Bruder.
+: She is talking to her brother.
+
+Wir essen mit unseren Freunden.
+: We are eating with our friends.
+
 Julias Bruder heißt Lukas.
+: Julia's brother is called Lukas.
+
+Der Bruder von Julia heißt Lukas.
 : Julia's brother is called Lukas.
 :::
 
@@ -159,9 +175,9 @@ Julias Bruder heißt Lukas.
 :class: note
 
 - One possessive article for each person: *mein, dein, sein, ihr, unser, euer, ihr, Ihr*.
-- The endings are those of *ein*: *-e* for feminine and {term}`plural`, *-en* for a masculine noun in the {term}`accusative <accusative case>`.
+- The endings are those of *ein*: *-e* for feminine and {term}`plural`, *-en* for a masculine noun in the {term}`accusative <accusative case>`, *-em* and *-er* in the {term}`dative <dative case>`.
 - Formal *Ihr* starts with a capital letter.
-- A name adds *-s*: *Annas Bruder*.
+- A name adds *-s*: *Annas Bruder*. In speech: *der Bruder von Anna*.
 :::
 
 :::{admonition} Common mistakes
