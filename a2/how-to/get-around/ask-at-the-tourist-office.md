@@ -37,7 +37,9 @@ The staff know the town, so a good question is an open one. A visitor who says h
 | {stack}`Wissen Sie, ob …? \| Do you know if …?` | an indirect question: the verb goes to the end |
 | {stack}`Muss man … vorher buchen? \| Do you have to book … in advance?` | for a tour or a boat trip |
 
-*Man* means "people in general", like English "you" in "What can you do here?". It takes the same verb form as *er* and *sie*. A visitor who asks *Was kann man hier machen?* asks about the town, not about a plan of their own. A question about times often comes as an [indirect question](#a2-how-to-ask-indirect-questions), which sounds a little more polite. Its verb goes to the end of the sentence,
+*Man* means "people in general", like English "you" in "What can you do here?". It takes the same verb form as *er* and *sie*. A visitor who asks *Was kann man hier machen?* asks about the town, not about a plan of their own.
+
+A question about times often comes as an [indirect question](#a2-how-to-ask-indirect-questions), which sounds a little more polite. Its verb goes to the end of the sentence,
 
 :::{ol-examples}
 :presenters: max
@@ -217,7 +219,7 @@ Schönen Aufenthalt!
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *frei* for "free of charge": *frei* means "not taken" or "not busy", as in *Ist der Platz frei?*. A map that costs nothing is **kostenlos**.
+- Using *frei* for "free of charge": *frei* means "not taken" or "not busy", as in *Ist der Platz frei?*. A map that costs nothing is **kostenlos**. *Eintritt frei* is a fixed phrase on signs.
 :::
 
 ## Related articles
