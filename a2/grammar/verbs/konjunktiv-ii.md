@@ -343,7 +343,7 @@ Du {verb}`solltest` mehr Wasser {verb}`trinken`.
 :::
 
 :::{note}
-*Sollte* is also the past of *sollen*, "was supposed to". The rest of the sentence shows which one is meant. *Er sollte um acht da sein* can mean "He was supposed to be there at eight" or "He should be there at eight".
+*Sollte* is also the past of *sollen*, "was supposed to". The context shows which one is meant. *Er sollte um acht da sein* can mean "He was supposed to be there at eight" or "He should be there at eight".
 :::
 
 :::{audio-examples}
@@ -402,7 +402,7 @@ Du solltest heute zu Hause bleiben.
 ## Summary
 
 :::{important}
-In a request, the Konjunktiv II is the polite choice. *Könnten Sie …?* and *Würden Sie …?* sound friendlier than *Können Sie …?*.
+In a request, the Konjunktiv II is the softer choice. *Können Sie …?* is already polite, and *Könnten Sie …?* and *Würden Sie …?* sound a little softer.
 :::
 
 :::{admonition} Key points
