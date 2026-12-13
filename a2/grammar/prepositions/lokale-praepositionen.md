@@ -1,419 +1,285 @@
 ---
+target-title: Lokale Präpositionen
+skills: [a2-cases-and-prepositions]
+tags: [preposition, directions, travel]
 myst:
   html_meta:
-    description: "A2 German grammar: Lokale Präpositionen, fixed-case local prepositions for routes and directions, including an...vorbei, bis zu, gegenüber, durch, entlang, and um...herum."
-    keywords: "german, german learning, a2, grammar, lokale präpositionen, local prepositions, dativ, akkusativ, an vorbei, bis zu, gegenüber, durch, entlang, um herum, wegbeschreibung"
-    "property=og:title": "Lokale Präpositionen – Local Prepositions for Routes and Directions"
-    "property=og:description": "A2 German grammar: local prepositions with fixed dative or accusative for describing routes, places, and giving directions."
+    description: "German route prepositions at A2: durch, über, um … herum and entlang, an … vorbei, bis zu and gegenüber, and countries with an article: in die Schweiz."
+    keywords: "route prepositions, durch, entlang, gegenüber, bis zum, in die Schweiz"
+    "property=og:title": "Lokale Präpositionen: Prepositions of route & place"
+    "property=og:description": "German route prepositions at A2: durch, über, um … herum and entlang, an … vorbei, bis zu and gegenüber, and countries with an article: in die Schweiz."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (a2-grammar-prepositions-lokale-praepositionen)=
-# Lokale Präpositionen
+# Prepositions of route & place
 
-You use local prepositions to explain where something is and how to get somewhere. On this page, you learn the local prepositions that have a fixed case: some always use dative, others always use accusative.
+Route prepositions say which way someone goes: through a park, over a bridge, past a church. A few countries need a preposition of their own too.
 
-:::{important}
-
-- This page does not cover Wechselpräpositionen. Those have their own article.
-- Dative group here: an...vorbei, bis zu, gegenüber, plus short route uses of aus, nach, von, zu.
-- Accusative group here: durch, entlang, um...herum.
-- Word order matters: entlang usually comes after the noun phrase.
-:::
-
----
-
-## Lokale Präpositionen mit Dativ
-
-These prepositions are common in routes and location descriptions and always take dative.
-
-| Präposition | Typical pattern |
-|---|---|
-| {stack}`an...vorbei \| past` | an + dative noun phrase + vorbei |
-| {stack}`bis zu \| as far as, up to` | bis zu + dative noun phrase |
-| {stack}`gegenüber \| opposite, across from` | gegenüber + dative (or noun + gegenüber) |
-
-### an...vorbei
-
-Use an...vorbei when you pass a place while moving.
+[Dative prepositions](#a1-grammar-prepositions-dativ-praepositionen) {level}`A1` such as *zu*, *nach* and *aus* say where someone goes to or comes from. The prepositions on this page say what lies on the way. On a route, each one takes one case. For example,
 
 :::{ol-examples}
-:presenters: emilia
-Ich gehe {prep}`an` {dativ}`dem` Park vorbei.
-: I walk past the park.
-
-Wir fahren {prep}`an` {dativ}`der` Apotheke vorbei.
-: We drive past the pharmacy.
-
-Gehen Sie {prep}`an` {dativ}`der` Schule vorbei und dann nach rechts.
-: Go past the school and then to the right.
+:presenters: roman
+Er fährt {prep}`über` {akk}`die` Brücke.
+: He drives over the bridge.
 :::
-
-:::{tip}
-In everyday German, an dem is usually shortened to am: am Park vorbei.
-:::
-
-### bis zu
-
-Use bis zu to show the end point on a route.
 
 :::{ol-examples}
-:presenters: emilia
-Gehen Sie {prep}`bis zu` {dativ}`der` Kreuzung.
-: Go as far as the crossroads.
-
-Der Bus fährt {prep}`bis zu` {dativ}`dem` Bahnhof.
-: The bus goes as far as the station.
-
-Wir laufen {prep}`bis zu` {dativ}`dem` Supermarkt und warten dort.
-: We walk as far as the supermarket and wait there.
+:presenters: max
+Du gehst {prep}`an` {dativ}`der` Kirche {prep}`vorbei`.
+: You walk past the church.
 :::
 
-:::{note}
-You will often hear contractions in speech: bis zum Bahnhof, bis zur Kreuzung.
+*Über* takes the [accusative](#a1-grammar-cases-akkusativ) {level}`A1` when it describes a way, and *an … vorbei* always takes the [dative](#a1-grammar-cases-dativ) {level}`A1`. These are the words to [describe a route](#a2-how-to-get-around-describe-a-route).
+
+:::{admonition} Prerequisites
+:class: note
+- [Dative prepositions](#a1-grammar-prepositions-dativ-praepositionen) {level}`A1`
+- [Accusative prepositions](#a1-grammar-prepositions-akkusativ-praepositionen) {level}`A1`
 :::
 
-### gegenüber
+## *durch, über, um … herum & entlang*
 
-Use gegenüber to describe what is opposite something.
+:::{subtitle} through, over, around & along
+:::
+
+These four take the accusative. *Durch* "through" goes into a place and out the other side. *Über* "over, across" crosses something. Before a town it means "via". *Um … herum* "around" puts the noun between two words. *Entlang* "along" comes after the noun. For example,
 
 :::{ol-examples}
-:presenters: emilia
-Das Café ist {prep}`gegenüber` {dativ}`dem` Bahnhof.
-: The café is opposite the station.
+:presenters: roman
+Der Zug fährt {prep}`über` Leipzig nach München.
+: The train goes to Munich via Leipzig.
 
-Die Post liegt {prep}`gegenüber` {dativ}`der` Bank.
-: The post office is across from the bank.
+Ich gehe {prep}`um` {akk}`den` See {prep}`herum`.
+: I walk around the lake.
 
-Das Hotel ist {dativ}`dem` Park {prep}`gegenüber`.
-: The hotel is opposite the park.
-:::
-
-:::{tip}
-With pronouns, gegenüber is normally after the pronoun: mir gegenüber, uns gegenüber.
-:::
-
-### Kurzüberblick: aus, nach, von, zu in local context
-
-These are also fixed dative prepositions and are very common in route language.
-
-| Präposition | Example |
-|---|---|
-| {stack}`aus \| out of / from inside` | Ich komme aus dem Bahnhof. |
-| {stack}`nach \| to (city/country without article)` | Wir fahren nach Berlin. |
-| {stack}`von \| from (starting point)` | Ich komme vom Markt. |
-| {stack}`zu \| to (person/place as destination)` | Wir gehen zum Arzt. |
-
----
-
-## Lokale Präpositionen mit Akkusativ
-
-These prepositions describe movement routes and always take accusative.
-
-| Präposition | Typical pattern |
-|---|---|
-| {stack}`durch \| through` | durch + accusative noun phrase |
-| {stack}`entlang \| along` | accusative noun phrase + entlang |
-| {stack}`um...herum \| around` | um + accusative noun phrase + herum |
-
-### durch
-
-Use durch when you go through an area, gate, tunnel, or street.
-
-:::{ol-examples}
-:presenters: emilia
-Wir gehen {prep}`durch` {akk}`den` Park.
-: We walk through the park.
-
-Er fährt {prep}`durch` {akk}`die` Altstadt.
-: He drives through the old town.
-
-Gehen Sie {prep}`durch` {akk}`das` Tor und dann links.
-: Go through the gate and then left.
-:::
-
-### entlang
-
-Entlang is special: in everyday German it usually comes after the noun phrase.
-
-:::{ol-examples}
-:presenters: emilia
 Sie geht {akk}`die` Straße {prep}`entlang`.
 : She walks along the street.
-
-Wir laufen {akk}`den` Fluss {prep}`entlang`.
-: We walk along the river.
-
-Fahr {akk}`den` Weg hier {prep}`entlang`.
-: Go along this path.
-:::
-
-:::{warning}
-At A2 level, keep the everyday order: die Straße entlang. Do not start with entlang + noun.
-:::
-
-### um...herum
-
-Use um...herum for movement around something.
-
-:::{ol-examples}
-:presenters: emilia
-Sie läuft {prep}`um` {akk}`den` See herum.
-: She runs around the lake.
-
-Geh {prep}`um` {akk}`das` Gebäude herum.
-: Go around the building.
-
-Wir fahren {prep}`um` {akk}`die` Kirche herum.
-: We drive around the church.
-:::
-
-:::{tip}
-In spoken German, herum is sometimes dropped: Wir gehen um den See.
-:::
-
----
-
-## Wegbeschreibung in der Praxis
-
-When you give directions, you often combine several local prepositions in one short route.
-
-| Phrase | Notes |
-|---|---|
-| {stack}`Gehen Sie an ... vorbei. \| Go past ...` | |
-| {stack}`Gehen/Fahren Sie bis zu ... \| Go/drive as far as ...` | |
-| {stack}`Gehen Sie durch ... \| Go through ...` | |
-| {stack}`Gehen Sie ... entlang. \| Go along ...` | |
-| {stack}`Gehen Sie um ... herum. \| Go around ...` | |
-| {stack}`... ist gegenüber ... \| ... is opposite ...` | |
-
-### Mini route examples
-
-:::{ol-examples}
-:presenters: emilia
-Gehen Sie {prep}`an` {dativ}`dem` Museum vorbei und dann {prep}`durch` {akk}`den` Park.
-: Go past the museum and then through the park.
-
-Fahren Sie {prep}`bis zu` {dativ}`der` Ampel und dann links.
-: Drive as far as the traffic light and then left.
-
-Gehen Sie {akk}`die` Hauptstraße {prep}`entlang` bis {prep}`zu` {dativ}`dem` Rathaus.
-: Go along the main street up to the town hall.
-
-Die Apotheke ist {prep}`gegenüber` {dativ}`dem` Bahnhof.
-: The pharmacy is opposite the station.
-
-Gehen Sie {prep}`um` {akk}`das` Hotel herum, dann sehen Sie den Eingang.
-: Go around the hotel, then you will see the entrance.
-:::
-
-:::{audio-examples}
-:track: a2/grammar/lokale-prapositionen-mit-dativ
-:presenters: emilia
-:title: Lokale Präpositionen mit Dativ
-:title-en: Local Prepositions with the Dative
-:tags: preposition, dative case, directions
-
-Ich gehe am Park vorbei.
-: I walk past the park.
-
-Er fährt an der Kirche vorbei.
-: He drives past the church.
-
-Wir laufen am Museum vorbei.
-: We walk past the museum.
-
-Sie geht an meinem Haus vorbei.
-: She walks past my house.
-
-Das Auto fährt am Supermarkt vorbei.
-: The car drives past the supermarket.
-
-Ich gehe bis zum Bahnhof.
-: I walk as far as the train station.
-
-Er fährt bis zur Grenze.
-: He drives up to the border.
-
-Wir wandern bis zum Berg.
-: We hike up to the mountain.
-
-Sie läuft bis zur Ecke.
-: She runs to the corner.
-
-Das Kind geht bis zu den Eltern.
-: The child goes to the parents.
-
-Das Café ist gegenüber dem Bahnhof.
-: The café is opposite the train station.
-
-Meine Wohnung ist gegenüber der Schule.
-: My apartment is across from the school.
-
-Das Restaurant liegt gegenüber dem Hotel.
-: The restaurant is opposite the hotel.
-
-Er wohnt gegenüber unserem Haus.
-: He lives across from our house.
-
-Die Bank ist gegenüber der Post.
-: The bank is opposite the post office.
-
-Ich laufe am Fluss vorbei.
-: I walk past the river.
-
-Wir fahren am Rathaus vorbei.
-: We drive past the town hall.
-
-Er geht bis zum Ende der Straße.
-: He walks to the end of the street.
-
-Sie fährt bis zur nächsten Stadt.
-: She drives to the next city.
-
-Der Laden ist gegenüber dem Kino.
-: The shop is across from the cinema.
-
-Ich gehe an der Apotheke vorbei.
-: I walk past the pharmacy.
-
-Wir laufen bis zum Marktplatz.
-: We walk to the market square.
-
-Das Hotel liegt gegenüber dem Meer.
-: The hotel is opposite the sea.
-
-Er fährt an der Tankstelle vorbei.
-: He drives past the gas station.
-
-Sie geht bis zur Bushaltestelle.
-: She walks to the bus stop.
-
-Die Bäckerei ist gegenüber meiner Arbeit.
-: The bakery is across from my work.
-
-Wir fahren am Krankenhaus vorbei.
-: We drive past the hospital.
-
-Ich laufe bis zum Spielplatz.
-: I walk to the playground.
 :::
 
 :::{audio-examples}
 :track: a2/grammar/lokale-prapositionen-mit-akkusativ
-:presenters: emilia
-:title: Lokale Präpositionen mit Akkusativ
-:title-en: Local Prepositions with the Accusative
-:tags: preposition, accusative case, directions
+:presenters: roman
+:title: durch, über, um … herum und entlang
+:title-en: durch, über, um … herum and entlang
+:tags: preposition, directions, accusative case
 
-Wir gehen durch den Park.
-: We walk through the park.
+Ich gehe um den See herum.
+: I walk around the lake.
 
-Er fährt die Straße entlang.
-: He drives along the street.
+Du gehst durch den Park.
+: You walk through the park.
 
-Sie läuft um den See herum.
-: She runs around the lake.
+Er fährt über die Brücke.
+: He drives over the bridge.
 
-Ich gehe durch das Zentrum.
-: I walk through the city center.
+Sie geht die Straße entlang.
+: She walks along the street.
 
-Wir laufen den Fluss entlang.
-: We walk along the river.
+Es fährt durch den Tunnel.
+: It goes through the tunnel.
 
-Das Kind läuft um den Baum herum.
-: The child runs around the tree.
+Wir wandern durch den Wald.
+: We hike through the forest.
 
-Er fährt durch die Stadt.
-: He drives through the city.
+Ihr geht über die Straße.
+: You cross the street.
 
-Sie geht den Weg entlang.
-: She walks along the path.
+Sie laufen den Fluss entlang.
+: They walk along the river.
 
-Ich gehe um den Tisch herum.
-: I walk around the table.
+Gehen Sie über die Kreuzung.
+: Go across the crossroads.
 
-Sie fahren durch den Tunnel.
-: They drive through the tunnel.
+Fahren Sie um den Platz herum.
+: Drive around the square.
 
-Ich laufe die Küste entlang.
-: I walk along the coast.
+Gehen Sie die Hauptstraße entlang.
+: Go along the main street.
 
-Er geht um das Haus herum.
-: He walks around the house.
+Der Zug fährt durch den Tunnel.
+: The train goes through the tunnel.
 
-Er fährt durch die Stadt zum Bahnhof.
-: He drives through the city to the train station.
+Der Zug fährt über Leipzig nach München.
+: The train goes to Munich via Leipzig.
 
-Sie geht die Straße entlang bis zum Supermarkt.
-: She walks along the street to the supermarket.
+Der Bus fährt um die Altstadt herum.
+: The bus goes around the old town.
 
-Wir fahren um die Stadt herum zum See.
-: We drive around the city to the lake.
+Ich fahre mit dem Fahrrad durch die Stadt.
+: I cycle through the town.
 
-Sie laufen durch den Wald und hören die Vögel.
-: They walk through the forest and hear the birds.
-
-Sie gehen den Weg entlang und suchen das Hotel.
-: They walk along the path and look for the hotel.
-
-Sie läuft um den See herum und hört Musik.
-: She runs around the lake and listens to music.
-
-Ich gehe durch das Zentrum bis zum Bahnhof.
-: I walk through the city center to the train station.
-
-Wir wandern den Bergweg entlang bis zur Hütte.
-: We hike along the mountain path to the cabin.
-
-Das Kind läuft um den Baum herum und lacht.
-: The child runs around the tree and laughs.
-
-Wir gehen durch den Garten zum Eingang.
-: We walk through the garden to the entrance.
-
-Er läuft die Mauer entlang und zählt die Fenster.
-: He walks along the wall and counts the windows.
-
-Sie fahren um den Platz herum und suchen einen Parkplatz.
-: They drive around the square and look for a parking spot.
-
-Sie fährt durch das Dorf und hält kurz an.
-: She drives through the village and stops briefly.
-
-Sie läuft den Strand entlang und macht Fotos.
-: She runs along the beach and takes photos.
+Die Kinder laufen um das Haus herum.
+: The children run around the house.
 :::
 
----
+## *an … vorbei, bis zu & gegenüber*
+
+:::{subtitle} past, as far as & opposite
+:::
+
+These three take the dative. *An … vorbei* "past" puts the noun between two words. *Bis zu* "as far as" marks where a way ends, mostly as *bis zum* or *bis zur*. Before a town with no article, *bis* stands alone. *Gegenüber* "opposite" says where something is, not which way someone goes. After a {term}`pronoun` it comes second. For example,
+
+:::{ol-examples}
+:presenters: max
+Gehen Sie {prep}`an` {dativ}`der` Post {prep}`vorbei`.
+: Go past the post office.
+
+Wir laufen {prep}`bis zur` Ecke.
+: We walk as far as the corner.
+
+Sie sitzt mir {prep}`gegenüber`.
+: She's sitting opposite me.
+:::
+
+:::{audio-examples}
+:track: a2/grammar/lokale-prapositionen-mit-dativ
+:presenters: max
+:title: an … vorbei, bis zu und gegenüber
+:title-en: an … vorbei, bis zu and gegenüber
+:tags: preposition, directions, dative case
+
+Ich gehe jeden Morgen am Kottbusser Tor vorbei.
+: I walk past Kottbusser Tor every morning.
+
+Du gehst an der Kirche vorbei.
+: You walk past the church.
+
+Er fährt bis zum Bahnhof.
+: He goes as far as the station.
+
+Sie wohnt gegenüber der Schule.
+: She lives opposite the school.
+
+Es hält gegenüber dem Hotel.
+: It stops opposite the hotel.
+
+Wir laufen bis zur Ecke.
+: We walk as far as the corner.
+
+Ihr fahrt am Rathaus vorbei.
+: You drive past the town hall.
+
+Sie gehen bis zur Ampel.
+: They walk as far as the traffic lights.
+
+Gehen Sie an der Post vorbei.
+: Go past the post office.
+
+Fahren Sie bis zur Kreuzung.
+: Drive as far as the crossroads.
+
+Ist es weit bis zum Museum?
+: Is it far to the museum?
+
+Der Zug fährt nur bis Hamburg.
+: The train only goes as far as Hamburg.
+
+Der Bus fährt am Krankenhaus vorbei.
+: The bus goes past the hospital.
+
+Die Apotheke ist gegenüber dem Bahnhof.
+: The pharmacy is opposite the station.
+
+Die Haltestelle ist gegenüber der Bank.
+: The stop is opposite the bank.
+
+Sie sitzt mir gegenüber.
+: She's sitting opposite me.
+:::
+
+## Countries with an article
+
+:::{subtitle} Länder mit Artikel
+:::
+
+Most countries have no article and take *nach*. A few have one, such as *die Schweiz*, *die Türkei*, *der Iran* and the {term}`plural` names *die USA* and *die Niederlande*. These take *in*, a [two-way preposition](#a1-grammar-prepositions-wechselpraepositionen) {level}`A1`: the accusative for where someone goes, the dative for where someone is. For example,
+
+:::{ol-examples}
+:presenters: deniz
+Wir fahren {prep}`in` {akk}`die` Schweiz.
+: We're going to Switzerland.
+
+Er wohnt {prep}`in` {dativ}`der` Schweiz.
+: He lives in Switzerland.
+:::
+
+[Countries and languages](#a1-topics-countries-and-languages-index) {level}`A1` gives each country with its article.
+
+:::{audio-examples}
+:track: a2/grammar/lokale-praepositionen-countries
+:presenters: deniz
+:title: Länder mit Artikel
+:title-en: Countries with an article
+:tags: preposition, travel
+
+Ich fahre im Sommer in die Türkei.
+: I'm going to Turkey in the summer.
+
+Du fliegst in die USA.
+: You're flying to the USA.
+
+Er wohnt in der Schweiz.
+: He lives in Switzerland.
+
+Sie fährt in die Niederlande.
+: She's going to the Netherlands.
+
+Es ist im Sommer sehr heiß in der Türkei.
+: It's very hot in Turkey in the summer.
+
+Wir fahren in die Schweiz.
+: We're going to Switzerland.
+
+Ihr wohnt in den USA.
+: You live in the USA.
+
+Sie arbeiten in der Schweiz.
+: They work in Switzerland.
+
+Fahren Sie in die Türkei?
+: Are you going to Turkey?
+
+Er fliegt in den Iran.
+: He's flying to Iran.
+
+Sie lebt in den Niederlanden.
+: She lives in the Netherlands.
+
+Sie fährt in die Ukraine.
+: She's going to Ukraine.
+
+Meine Großeltern kommen aus der Türkei.
+: My grandparents come from Turkey.
+
+Wir fliegen nach Spanien.
+: We're flying to Spain.
+
+Ich fahre nach Italien.
+: I'm going to Italy.
+:::
 
 ## Summary
 
 :::{admonition} Key points
 :class: note
 
-- an...vorbei, bis zu, and gegenüber always use dative in local route descriptions.
-- aus, nach, von, and zu are also fixed dative prepositions often used for routes and starting points.
-- durch, entlang, and um...herum always use accusative in this route context.
-- In everyday German, entlang usually comes after the noun phrase: die Straße entlang.
-- These prepositions are practical tools for clear directions.
+- *durch*, *über*, *um … herum* and *entlang* take the accusative. *Entlang* comes after the noun: *die Straße entlang*.
+- *an … vorbei*, *bis zu* and *gegenüber* take the dative: *am Bahnhof vorbei*, *bis zum Bahnhof*, *gegenüber dem Bahnhof*.
+- A country with an article takes *in*: *in die Schweiz* for where someone goes, *in der Schweiz* for where someone is.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- _Ich gehe durch dem Park._ → Ich gehe **durch den** Park. (durch takes accusative)
-- _Wir fahren entlang die Straße._ → Wir fahren **die Straße entlang**. (entlang usually follows the noun phrase)
-- _Das Café ist gegenüber den Bahnhof._ → Das Café ist gegenüber **dem** Bahnhof. (gegenüber takes dative)
-- _Gehen Sie bis zu der Bahnhof._ → Gehen Sie bis zu **dem** Bahnhof / **bis zum** Bahnhof. (dative after bis zu)
-- _Sie läuft um dem See herum._ → Sie läuft **um den** See herum. (um takes accusative)
+- ***Nach* before a country with an article.** *Nach* is for countries with no article: *Wir fahren **in die** Schweiz.*
+- **Dative after *durch*.** *Durch* always takes the accusative: *Ich gehe durch **den** Park.*
 :::
-
----
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-cases-dativ
-a1-grammar-cases-akkusativ
+a1-grammar-prepositions-dativ-praepositionen
+a1-how-to-ask-for-and-give-directions
 :::

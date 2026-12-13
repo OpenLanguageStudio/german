@@ -1,444 +1,204 @@
 ---
+target-title: from, until & over
+skills: [a2-cases-and-prepositions]
+tags: [preposition, time and dates]
 myst:
   html_meta:
-    description: "A2 German grammar: temporal prepositions bis, um, über (accusative) and ab, an, seit, vor, nach (dative), for talking about schedules, appointments, and everyday time expressions."
-    keywords: "german, german learning, a2, grammar, temporal prepositions, Temporale Präpositionen, bis, um, über, ab, an, seit, vor, nach, accusative, dative, time expressions, schedules"
-    "property=og:title": "Temporale Präpositionen – Temporal Prepositions"
-    "property=og:description": "A2 German grammar: learn temporal prepositions bis, um, über (accusative) and ab, an, seit, vor, nach (dative) for everyday time expressions and schedules."
+    description: "German temporal prepositions at A2: ab for a start, bis for an end or deadline, über for a weekend or holiday: ab Montag, bis zum Abend, übers Wochenende."
+    keywords: "ab, bis, über, ab montag, bis wann, übers wochenende"
+    "property=og:title": "ab, bis & über: from, until & over"
+    "property=og:description": "German temporal prepositions at A2: ab for a start, bis for an end or deadline, über for a weekend or holiday: ab Montag, bis zum Abend, übers Wochenende."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (a2-grammar-prepositions-temporale-praepositionen)=
-# Temporale Präpositionen
+# *ab, bis & über*
 
-Temporal prepositions tell you *when* something happens, *how long* it lasts, or *how long ago* it was. In German, every temporal preposition requires either the **accusative** or the **dative** case, and the case is fixed per preposition. There are three accusative ones and five dative ones. Once you know these eight, you can talk about schedules, routines, appointments, and past events comfortably.
+*Ab* marks when something starts and *bis* when it ends. *Über* covers a whole weekend or holiday.
 
-:::{important}
-**Case overview at a glance:**
-
-| Präposition | Kasus |
-|---|---|
-| {stack}`bis \| until, by` | Akkusativ |
-| {stack}`um \| at (clock times)` | Akkusativ |
-| {stack}`über \| for over / more than` | Akkusativ |
-| {stack}`ab \| from (a starting point)` | Dativ |
-| {stack}`an \| on (days/dates), in (morning/evening)` | Dativ |
-| {stack}`seit \| since, for (still ongoing)` | Dativ |
-| {stack}`vor \| ago, before` | Dativ |
-| {stack}`nach \| after` | Dativ |
-
-- Three accusative: **bis**, **um**, **über**
-- Five dative: **ab**, **an**, **seit**, **vor**, **nach**
-- *an + dem* always contracts to **am**, you must write *am*, never *an dem*
-- *seit* is special: always use the **present tense** with it for ongoing situations
-:::
-
----
-
-## Präpositionen mit Akkusativ
-
-These three prepositions are always followed by the accusative case. Before bare time words (clock times, day names, *morgen*, *Ende August*) no article appears, so the case is invisible, but when an article is needed, it takes accusative forms (*einen*, *eine*, *ein*).
-
-### bis, until, by
-
-*bis* marks the end point in time: when something stops, or the latest moment to do something.
+[*Von … bis*](#a1-grammar-prepositions-temporale-praepositionen) {level}`A1` marks a span with both ends. *Ab* and *bis* each mark one end on their own. For example,
 
 :::{ol-examples}
-:presenters: emilia
-Das Café ist {prep}`bis` 22 Uhr geöffnet.
-: The café is open until 10 pm.
+:presenters: maria
+{prep}`Ab` Montag habe ich Ferien.
+: From Monday I'm on holiday.
 
-Wir haben {prep}`bis` Freitag Zeit.
-: We have until Friday.
-
-Kannst du {prep}`bis` morgen fertig sein?
-: Can you be done by tomorrow?
-
-Der Kurs läuft {prep}`bis` Ende August.
-: The course runs until the end of August.
-
-Ich warte {prep}`bis` 20 Uhr auf dich.
-: I'll wait for you until 8 pm.
+Bitte macht die Hausaufgaben {prep}`bis` Donnerstag.
+: Please do the homework by Thursday.
 :::
 
-:::{note}
-Before a noun with a definite article, *bis* pairs with *zu*: **bis zum** (bis zu + dem) and **bis zur** (bis zu + der). This *bis zu* construction takes dative.
-
-- bis **zum** Ende des Kurses, until the end of the course
-- **bis** Montag, until Monday (no article → no *zu* needed)
+:::{admonition} Prerequisites
+:class: note
+- [Temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen) {level}`A1`
 :::
 
-### um, at (clock times)
+## *ab & bis*
 
-*um* is used for precise times on the clock. It answers the question *Um wie viel Uhr?* (At what time?).
+:::{subtitle} from & until
+:::
+
+*Ab* means "from" and marks a start with no end in view. *Bis* means "until" or "by". It marks an end or a last moment. Before a day or a clock time, neither usually takes an article. With an article, *ab* takes the {term}`dative <dative case>` and *bis* adds *zu*. *Bis wann …?* asks "until when …?". For example,
 
 :::{ol-examples}
-:presenters: emilia
-Der Zug fährt {prep}`um` 9 Uhr ab.
-: The train departs at 9.
-
-Ich stehe {prep}`um` halb sieben auf.
-: I get up at half past six.
-
-Das Meeting beginnt {prep}`um` 14:30 Uhr.
-: The meeting starts at 2:30 pm.
-
-{prep}`Um` wie viel Uhr kommt er an?
-: At what time does he arrive?
-
-Wir treffen uns {prep}`um` Mitternacht.
-: We are meeting at midnight.
-:::
-
-:::{tip}
-*um* is only for clock times, never for days. For days, use *an*, which contracts to *am*:
-
-- *um 9 Uhr*, at 9 o'clock
-- *am Montag*, on Monday
-:::
-
-### über, for over, more than
-
-*über* describes a duration that exceeds a certain length – "more than" or "over".
-
-:::{ol-examples}
-:presenters: emilia
-Wir haben {prep}`über` {akk}`eine` Stunde gewartet.
-: We waited for over an hour.
-
-Das Konzert dauerte {prep}`über` {akk}`zwei` Stunden.
-: The concert lasted over two hours.
-
-Er war {prep}`über` {akk}`einen` Monat krank.
-: He was sick for over a month.
-
-Ich habe {prep}`über` {akk}`eine` Woche keine Nachrichten bekommen.
-: I had no news for over a week.
-:::
-
----
-
-## Präpositionen mit Dativ
-
-Five temporal prepositions always take the dative case. This affects articles: *der* → *dem*, *die* → *der*, *das* → *dem*, *ein* → *einem*, *eine* → *einer*.
-
-The most important contraction to remember:
-
-| Kombination | Kontraktion | Beispiel |
-|---|---|---|
-| an + dem | **am** | am Montag, am Abend |
-| nach + dem | nach dem | nach dem Essen |
-| vor + dem | vor dem | vor dem Kurs |
-| ab + dem | ab dem | ab dem ersten Mai |
-| seit + dem | seit dem | seit dem Sommer |
-
-*an + dem* is the only **required** contraction here, you must always write *am*, not *an dem*.
-
-### ab, from (a starting point)
-
-*ab* marks when something begins and continues from that point onwards.
-
-:::{ol-examples}
-:presenters: emilia
-{prep}`Ab` {dativ}`dem` ersten Mai beginnt der neue Kurs.
-: From the first of May the new course begins.
-
-{prep}`Ab` nächstem Montag arbeite ich im Büro.
-: From next Monday I'll be working in the office.
-
-{prep}`Ab` 18 Uhr haben wir frei.
-: We're free from 6 pm onwards.
-
-{prep}`Ab` morgen esse ich gesünder.
-: Starting tomorrow I'll eat more healthily.
-:::
-
-:::{note}
-*ab* often appears without an article in everyday speech – *ab Montag*, *ab morgen*, *ab drei Uhr*. Both forms (with and without article) are natural and correct.
-:::
-
-### an, on (days and dates)
-
-*an* is used before days of the week, specific dates, and parts of the day. It almost always contracts: **an + dem = am**.
-
-:::{ol-examples}
-:presenters: emilia
-Ich habe {prep}`am` Montag einen Termin.
-: I have an appointment on Monday.
-
-{prep}`Am` dritten März ist ihr Geburtstag.
-: Her birthday is on the third of March.
-
-Wir essen {prep}`am` Abend zusammen.
-: We eat together in the evening.
-
-{prep}`Am` Wochenende schlafe ich lange.
-: At the weekend I sleep late.
-
-{prep}`An` Feiertagen ist das Geschäft geschlossen.
-: On public holidays the shop is closed.
-:::
-
-:::{tip}
-*am* is also used for times of day: *am Morgen* (in the morning), *am Nachmittag* (in the afternoon), *am Abend* (in the evening). Only *in der Nacht* (at night) breaks this pattern.
-:::
-
-### seit, since / for (still ongoing)
-
-*seit* describes something that started in the past and is **still happening right now**. The key rule: German uses the **present tense** with *seit*, where English uses a past form.
-
-*Examples:*
-
-- *I have been learning German for a year.* (still learning now)
-- *He has been living here since 2020.* (still living here)
-- *She has been working there for six months.* (still working)
-
-:::{ol-examples}
-:presenters: emilia
-Ich lerne {prep}`seit` {dativ}`einem` Jahr Deutsch.
-: I have been learning German for a year.
-
-Er wohnt {prep}`seit` drei Monaten in Hamburg.
-: He has been living in Hamburg for three months.
-
-{prep}`Seit` {dativ}`dem` Sommer ist es viel wärmer.
-: Since summer it has been much warmer.
-
-Sie arbeitet {prep}`seit` 2022 bei dieser Firma.
-: She has been working at this company since 2022.
-
-Wir kennen uns {prep}`seit` {dativ}`der` Schule.
-: We have known each other since school.
-:::
-
-:::{warning}
-**seit + Präsens, not Perfekt**
-
-German uses the **present tense** with *seit* for ongoing actions:
-
-- Correct: Ich lerne **seit** einem Jahr Deutsch.
-- Wrong: ~~Ich habe seit einem Jahr Deutsch gelernt.~~ (This implies you stopped.)
-
-English says "I *have been* learning for a year" – German says "Ich *lerne* seit einem Jahr". The present tense in German does the same job as the English present perfect here.
-:::
-
-### vor, ago, before
-
-*vor* points backward in time. It tells you how long ago something happened, or that something comes before a given event.
-
-:::{ol-examples}
-:presenters: emilia
-Er hat {prep}`vor` {dativ}`einer` Woche angerufen.
-: He called a week ago.
-
-Ich war {prep}`vor` {dativ}`einem` Jahr in München.
-: I was in Munich a year ago.
-
-{prep}`Vor` {dativ}`dem` Essen wasche ich die Hände.
-: Before dinner I wash my hands.
-
-{prep}`Vor` {dativ}`dem` Kurs trinken wir noch einen Kaffee.
-: Before the class we have a coffee.
-:::
-
-### nach, after
-
-*nach* tells you that something happens after another event or point in time.
-
-:::{ol-examples}
-:presenters: emilia
-{prep}`Nach` {dativ}`dem` Unterricht gehen wir ins Café.
-: After class we go to the café.
-
-{prep}`Nach` {dativ}`der` Arbeit bin ich immer müde.
-: After work I am always tired.
-
-Was machst du {prep}`nach` {dativ}`dem` Frühstück?
-: What do you do after breakfast?
-
-{prep}`Nach` {dativ}`dem` Film gehen wir noch essen.
-: After the film we go out to eat.
-:::
-
-:::{tip}
-*vor* and *nach* are opposites – *vor* = before / ago (pointing backward in time), *nach* = after (pointing forward). They often pair naturally in daily routines:
-
-- *vor dem Frühstück*, before breakfast
-- *nach dem Frühstück*, after breakfast
-:::
-
----
-
-## In der Praxis: Termine, Pläne und Ereignisse
-
-In daily life, these prepositions organise the day and place events before or after now: opening hours, appointments, routines, and plans.
-
-| Situation | Useful prepositions | Typical phrase |
-|---|---|---|
-| Schedules and opening times | **bis**, **um**, **ab** | *bis 18 Uhr*, *um 9 Uhr*, *ab morgen* |
-| Appointments and routines | **an/am**, **nach**, **vor** | *am Montag*, *nach dem Essen*, *vor dem Termin* |
-| Past vs. ongoing vs. future | **vor**, **seit**, **ab** | *vor einem Jahr*, *seit einem Jahr*, *ab nächster Woche* |
-
-:::{ol-examples}
-:presenters: emilia
-Wir haben {prep}`am` Montag {prep}`um` 10 Uhr einen Arzttermin.
-: We have a doctor’s appointment on Monday at 10.
-
-Der Supermarkt ist {prep}`bis` 20 Uhr geöffnet, {prep}`ab` Samstag aber nur bis 18 Uhr.
-: The supermarket is open until 8 pm, but from Saturday only until 6 pm.
-
-{prep}`Nach` {dativ}`dem` Essen gehe ich direkt ins Meeting.
-: After lunch I go straight to the meeting.
-
-{prep}`Vor` {dativ}`einem` Jahr hatte ich noch keinen Deutschkurs.
-: A year ago I still didn’t have a German course.
-
-Ich lerne {prep}`seit` {dativ}`einem` Jahr Deutsch und mache jetzt mehr Termine auf Deutsch.
-: I have been learning German for a year and now I make more appointments in German.
-
-{prep}`Ab` nächster Woche trainieren wir wieder dienstags.
-: Starting next week, we train on Tuesdays again.
-:::
-
-:::{tip}
-Three very common chunks to memorise:
-
-- **am Montag**
-- **nach dem Essen**
-- **vor einem Jahr**
-
-If you learn these as fixed phrases, speaking about time becomes much faster.
+:presenters: maria
+Es ist {prep}`ab` acht Uhr geöffnet.
+: It's open from eight o'clock.
+
+{prep}`Ab` {dativ}`dem` ersten Mai ist das Freibad offen.
+: From the first of May the outdoor pool is open.
+
+Der Kurs geht {prep}`bis zum` Sommer.
+: The course runs until the summer.
 :::
 
 :::{audio-examples}
 :track: a2/grammar/temporale-prapositionen
-:presenters: emilia
-:title: Temporale Präpositionen
-:title-en: Temporal Prepositions
+:presenters: maria
+:title: ab und bis
+:title-en: ab and bis
 :tags: preposition, time and dates
 
-Ich arbeite bis 18 Uhr.
-: I work until 6 p.m.
+Ab Montag habe ich Ferien.
+: From Monday I'm on holiday.
 
-Der Zug fährt um 10 Uhr ab.
-: The train departs at 10 o'clock.
+Du hast bis Freitag Zeit.
+: You have until Friday.
 
-Wir bleiben über das Wochenende.
-: We're staying over the weekend.
+Er ist ab Mittwoch im Urlaub.
+: He's on holiday from Wednesday.
 
-Ab morgen esse ich gesund.
-: Starting tomorrow I'm eating healthy.
+Sie bleibt bis Sonntag in Hamburg.
+: She's staying in Hamburg until Sunday.
 
-Am Montag habe ich frei.
-: On Monday I have off.
+Es ist ab acht Uhr geöffnet.
+: It's open from eight o'clock.
 
-Ich wohne seit drei Jahren hier.
-: I've been living here for three years.
+Wir haben ab Juli einen neuen Kurs.
+: We have a new course from July.
 
-Vor zwei Stunden war er noch hier.
-: Two hours ago he was still here.
+Ihr bleibt bis zum Wochenende.
+: You're staying until the weekend.
 
-Nach dem Essen gehen wir spazieren.
-: After eating we're going for a walk.
+Sie arbeiten bis achtzehn Uhr.
+: They work until six in the evening.
 
-Die Bibliothek ist bis 20 Uhr geöffnet.
-: The library is open until 8 p.m.
+Bis wann haben Sie geöffnet?
+: Until when are you open?
 
-Das Meeting beginnt um 14 Uhr.
-: The meeting starts at 2 p.m.
+Ab wann kann ich kommen?
+: From when can I come?
 
-Sie ist über einen Monat verreist.
-: She's traveling for over a month.
+Die Bäckerei ist ab sechs Uhr geöffnet.
+: The bakery is open from six o'clock.
 
-Ab nächster Woche bin ich im Urlaub.
-: Starting next week I'm on vacation.
+Ab nächster Woche fährt der Bus wieder.
+: From next week the bus runs again.
 
-Am Wochenende besuche ich Freunde.
-: On the weekend I'm visiting friends.
+Das Ticket gilt ab heute.
+: The ticket is valid from today.
 
-Seit letztem Jahr lerne ich Deutsch.
-: I've been learning German since last year.
+Ab dem ersten Mai ist das Freibad offen.
+: From the first of May the outdoor pool is open.
 
-Vor einer Woche hatte ich Geburtstag.
-: A week ago I had my birthday.
+Bitte macht die Hausaufgaben bis Donnerstag.
+: Please do the homework by Thursday.
 
-Nach der Arbeit gehe ich ins Fitnessstudio.
-: After work I'm going to the gym.
+Der Kurs geht bis zum Sommer.
+: The course runs until the summer.
 
-Bis wann bleibst du in Berlin?
-: Until when are you staying in Berlin?
-
-Um wie viel Uhr treffen wir uns?
-: At what time are we meeting?
-
-Er studiert über fünf Jahre.
-: He's been studying for over five years.
-
-Ab dem 1. Januar gelten neue Regeln.
-: Starting January 1st new rules apply.
-
-Am Abend koche ich gern.
-: In the evening I like to cook.
-
-Seit dem Sommer wohne ich allein.
-: Since summer I've been living alone.
-
-Vor dem Frühstück dusche ich.
-: Before breakfast I shower.
-
-Nach dem Film gehen wir nach Hause.
-: After the movie we're going home.
-
-Ich warte bis 17 Uhr auf dich.
-: I'll wait for you until 5 p.m.
-
-Der Kurs beginnt um 9 Uhr.
-: The course starts at 9 o'clock.
-
-Sie schläft über zehn Stunden.
-: She sleeps for over ten hours.
-
-Ab heute rauche ich nicht mehr.
-: Starting today I'm not smoking anymore.
-
-Am Morgen trinke ich immer Kaffee.
-: In the morning I always drink coffee.
-
-Seit gestern habe ich Kopfschmerzen.
-: Since yesterday I've had a headache.
+Wir warten bis zur Pause.
+: We'll wait until the break.
 :::
 
----
+## *über*
+
+:::{subtitle} over
+:::
+
+*Über* with a weekend, a holiday or the night means "over", for the whole of it. *Übers* is short for *über das*. Before a length of time, *über* means "more than". For example,
+
+:::{ol-examples}
+:presenters: emilia
+Ich fahre {prep}`übers` Wochenende mit dem Zug weg.
+: I'm going away by train over the weekend.
+
+Du bleibst {prep}`über` Nacht.
+: You're staying overnight.
+
+Wir haben {prep}`über` eine Stunde gewartet.
+: We waited for more than an hour.
+:::
+
+:::{audio-examples}
+:track: a2/grammar/temporale-praepositionen-over
+:presenters: emilia
+:title: über
+:title-en: über
+:tags: preposition, time and dates
+
+Ich fahre übers Wochenende mit dem Zug weg.
+: I'm going away by train over the weekend.
+
+Du bleibst über Nacht.
+: You're staying overnight.
+
+Er fährt über Weihnachten zu seiner Familie.
+: He's going to his family over Christmas.
+
+Sie fährt über Ostern nach Polen.
+: She's going to Poland over Easter.
+
+Es hat über Nacht geschneit.
+: It snowed overnight.
+
+Wir bleiben übers Wochenende zu Hause.
+: We're staying at home over the weekend.
+
+Ihr bleibt über Silvester in Berlin.
+: You're staying in Berlin over New Year's Eve.
+
+Sie fahren über die Feiertage weg.
+: They're going away over the holidays.
+
+Bleiben Sie übers Wochenende?
+: Are you staying over the weekend?
+
+Das Geschäft ist über Mittag geschlossen.
+: The shop is closed over lunchtime.
+
+Wir haben über eine Stunde gewartet.
+: We waited for more than an hour.
+
+Der Film dauert über zwei Stunden.
+: The film lasts more than two hours.
+
+Die Reise dauert über zwanzig Stunden.
+: The journey takes more than twenty hours.
+
+Er wohnt seit über zehn Jahren hier.
+: He has lived here for more than ten years.
+:::
 
 ## Summary
 
 :::{admonition} Key points
 :class: note
 
-- **Accusative:** *bis* (until/by), *um* (at, clock times), *über* (for over/more than)
-- **Dative:** *ab* (from), *an* (on, days/dates), *seit* (since/for), *vor* (ago/before), *nach* (after)
-- *an + dem* always contracts to **am**, you must write *am Montag*, never *an dem Montag*
-- *seit* + **present tense** for ongoing situations: *Ich lerne seit einem Jahr Deutsch*
-- *vor* looks backward (ago/before); *nach* looks forward (after)
-- *um* is only for clock times; *an* is for days and dates
+- *ab* marks a start: *ab Montag*, *ab dem ersten Mai*.
+- *bis* marks an end or a last moment: *bis Freitag*. With an article it adds *zu*: *bis zum Abend*.
+- *über* covers a weekend or a holiday: *übers Wochenende*. Before a length of time it means "more than".
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*um Montag* → **am Montag** (*um* is for clock times; use *an* → *am* for days)
-- *\*an dem Dienstag* → **am Dienstag** (*an + dem* must contract to *am*, always)
-- *\*Ich habe seit drei Jahren Deutsch gelernt.* → **Ich lerne seit drei Jahren Deutsch.** (ongoing → present tense, not Perfekt)
-- *\*vor eine Woche* → **vor einer Woche** (*vor* takes dative, indefinite article feminine = *einer*, not *eine*)
-- *\*Nach dem Essen ich gehe* → **Nach dem Essen gehe ich...** (time phrase first → verb second, subject third)
+- ***Von* for a start with no end.** *Von* marks a span together with *bis*. A start on its own is *ab*: ***Ab** Montag habe ich Ferien* (learn more in [Temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen)).
 :::
-
----
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-cases-akkusativ
-a1-grammar-cases-dativ
-a2-how-to-ask-indirect-questions
+a1-grammar-prepositions-temporale-praepositionen
+a1-how-to-make-an-appointment
 :::

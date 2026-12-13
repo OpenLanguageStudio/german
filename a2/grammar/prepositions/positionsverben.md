@@ -1,317 +1,350 @@
 ---
+target-title: Positionsverben
+skills: [a2-cases-and-prepositions]
+tags: [two-way preposition, accusative case, dative case]
 myst:
   html_meta:
-    description: "A2 German grammar: Positionsverben, learn stellen/stehen, legen/liegen, hängen, setzen/sitzen, and stecken with two-way prepositions (Wohin? + accusative, Wo? + dative)."
-    keywords: "german, german learning, a2, grammar, positionsverben, position verbs, wechselpraepositionen, two-way prepositions, stellen stehen, legen liegen, haengen, setzen sitzen, stecken, wohin wo, accusative dative"
-    "property=og:title": "Positionsverben – Position Verbs with Wo/Wohin"
-    "property=og:description": "A2 German grammar: Positionsverben, use placement and position verbs correctly with two-way prepositions and the right case."
+    description: "German verbs of position at A2: stellen and stehen, legen and liegen, setzen and sitzen, hängen. One verb puts something somewhere, the other says where it is."
+    keywords: "verbs of position, stellen, stehen, legen, liegen, sitzen, hängen"
+    "property=og:title": "Positionsverben: Verbs of position"
+    "property=og:description": "German verbs of position at A2: stellen and stehen, legen and liegen, setzen and sitzen, hängen. One verb puts something somewhere, the other says where it is."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (a2-grammar-prepositions-positionsverben)=
-# Positionsverben
+# Verbs of position
 
-With *Positionsverben*, you decide if something is being moved to a place or if it is already in a place. This is the key to using two-way prepositions correctly at A2.
+German verbs of position come in pairs. One verb puts something in a place, and the other says where it then is.
 
-*Examples:*
-
-- *I put the cup on the table.*
-- *The cup is on the table.*
-- *She hangs the jacket on the hook. The jacket hangs on the hook.*
-
----
-
-## Put somewhere or be somewhere?
-
-German uses two groups of verbs here:
-
-- **Placement verbs** (you move something/someone): answer *Wohin?* and take an accusative prepositional phrase.
-- **Position verbs** (something/someone is already there): answer *Wo?* and take a dative prepositional phrase.
-
-| Meaning | Question | Verb type | Case after two-way preposition |
-|---|---|---|---|
-| Move / put to a place | *Wohin?* | transitive placement verb | accusative |
-| Be in a place | *Wo?* | intransitive position verb | dative |
+Where English says "put", German chooses a verb by how the thing ends up: standing, lying or sitting. Where English says "is", German often uses the matching verb of position. For example,
 
 :::{ol-examples}
-:presenters: emilia
-Ich {verb}`stelle` die Flasche {prep}`auf` {akk}`den` Tisch.
-: I put the bottle on the table.
+:presenters: lina
+Ich {verb}`stelle` die Blumen auf {akk}`den` Tisch.
+: I'm putting the flowers on the table.
 
-Die Flasche {verb}`steht` {prep}`auf` {dativ}`dem` Tisch.
-: The bottle is standing on the table.
-
-Wir {verb}`legen` die Zeitung {prep}`auf` {akk}`den` Stuhl.
-: We put the newspaper on the chair.
-
-Die Zeitung {verb}`liegt` {prep}`auf` {dativ}`dem` Stuhl.
-: The newspaper is lying on the chair.
-
-Er {verb}`hängt` den Mantel {prep}`an` {akk}`den` Haken.
-: He hangs the coat on the hook.
-
-Der Mantel {verb}`hängt` {prep}`an` {dativ}`dem` Haken.
-: The coat is hanging on the hook.
+Die Blumen {verb}`stehen` auf {dativ}`dem` Tisch.
+: The flowers are on the table.
 :::
 
-:::{note}
-Do not think "movement = accusative" in every sentence. With two-way prepositions, accusative is for a **change of location** (*Wohin?*). If the action happens in one location (*Wo?*), use dative.
+The verb that puts answers *wohin?*, so a [two-way preposition](#a1-grammar-prepositions-wechselpraepositionen) {level}`A1` after it takes the [accusative](#a1-grammar-cases-akkusativ) {level}`A1`. The verb that says where something is answers *wo?*, so the same word takes the [dative](#a1-grammar-cases-dativ) {level}`A1`.
+
+:::{admonition} Prerequisites
+:class: note
+- [Two-way prepositions](#a1-grammar-prepositions-wechselpraepositionen) {level}`A1`
 :::
 
----
+## Putting & being
 
-## The main verb pairs
+Each pair has one verb that puts and one that says where something is. Only *hängen* is the same word for both.
 
-These are the most important A2 position verb pairs.
-
-| Placement (Wohin?) | Position (Wo?) | Typical use |
-|---|---|---|
-| *stellen* | *stehen* | upright / vertical objects |
-| *legen* | *liegen* | flat / horizontal objects |
-| *hängen* (something) | *hängen* (be hanging) | hanging objects |
-| *(sich) setzen* | *sitzen* | people/animals sitting |
-| *stecken* | *stecken* / *sein* | things inserted into something |
-
-### *stellen* / *stehen*
-
-Use this pair for things with a "standing" position: bottles, cups, vases, books in a shelf.
-
-:::{ol-examples}
-:presenters: emilia
-Sie {verb}`stellt` die Tassen {prep}`in` {akk}`den` Schrank.
-: She puts the cups in the cupboard.
-
-Die Tassen {verb}`stehen` {prep}`in` {dativ}`dem` Schrank.
-: The cups are in the cupboard (standing there).
-:::
-
-### *legen* / *liegen*
-
-Use this pair for things lying flat: papers, blankets, books on a table.
-
-:::{ol-examples}
-:presenters: emilia
-Ich {verb}`lege` die Decke {prep}`auf` {akk}`das` Sofa.
-: I put the blanket on the sofa.
-
-Die Decke {verb}`liegt` {prep}`auf` {dativ}`dem` Sofa.
-: The blanket is on the sofa.
-:::
-
-### *hängen* / *hängen*
-
-Same infinitive, different meaning:
-
-- transitive: hang something somewhere (*Wohin?* + accusative)
-- intransitive: be hanging somewhere (*Wo?* + dative)
-
-:::{ol-examples}
-:presenters: emilia
-Wir {verb}`hängen` das Bild {prep}`an` {akk}`die` Wand.
-: We hang the picture on the wall.
-
-Das Bild {verb}`hängt` {prep}`an` {dativ}`der` Wand.
-: The picture is hanging on the wall.
-:::
-
-### *(sich) setzen* / *sitzen*
-
-Use this pair for people and animals.
-
-:::{ol-examples}
-:presenters: emilia
-Der Junge {verb}`setzt` sich {prep}`auf` {akk}`den` Stuhl.
-: The boy sits down on the chair.
-
-Der Junge {verb}`sitzt` {prep}`auf` {dativ}`dem` Stuhl.
-: The boy is sitting on the chair.
-:::
-
-### *stecken*
-
-Use *stecken* for putting something into a narrow opening or inside something (for example a pocket, a bag, a lock).
-
-:::{ol-examples}
-:presenters: emilia
-Sie {verb}`steckt` den Schlüssel {prep}`ins` Schloss.
-: She puts the key into the lock.
-
-Der Schlüssel {verb}`steckt` {prep}`im` Schloss.
-: The key is in the lock.
-:::
-
-:::{tip}
-When you are not sure if an object is "standing" or "lying," you can often use *sein* to avoid overthinking: *Das Buch ist auf dem Tisch.* Then, as you get more confident, choose the more specific verb (*liegt*/*steht*).
-:::
-
----
-
-## How the verb decides the case
-
-With two-way prepositions (*an, auf, hinter, in, neben, über, unter, vor, zwischen*), the verb meaning tells you the case.
-
-> placement verb + destination (*Wohin?*) = preposition phrase in accusative  
-> position verb + location (*Wo?*) = preposition phrase in dative
-
-| Pair with *in* | Meaning |
+| Putting: *wohin?* + accusative | Being: *wo?* + dative |
 |---|---|
-| Ich lege das Handy **in die** Tasche. | movement to location (*Wohin?*) |
-| Das Handy liegt **in der** Tasche. | location (*Wo?*) |
+| {stack}`stellen \| put (standing)` | {stack}`stehen \| stand` |
+| {stack}`legen \| put (lying)` | {stack}`liegen \| lie` |
+| {stack}`sich setzen \| sit down` | {stack}`sitzen \| sit` |
+| {stack}`hängen \| hang (up)` | {stack}`hängen \| hang` |
 
-| Pair with *auf* | Meaning |
-|---|---|
-| Wir stellen die Gläser **auf den** Tisch. | movement to location (*Wohin?*) |
-| Die Gläser stehen **auf dem** Tisch. | location (*Wo?*) |
+## *stellen & stehen*
 
-| Pair with *an* | Meaning |
-|---|---|
-| Er hängt die Jacke **an den** Haken. | movement to location (*Wohin?*) |
-| Die Jacke hängt **an dem** Haken / **am** Haken. | location (*Wo?*) |
-
-:::{ol-examples}
-:presenters: emilia
-Ich {verb}`setze` mich {prep}`zwischen` {akk}`die` Kinder.
-: I sit down between the children.
-
-Ich {verb}`sitze` {prep}`zwischen` {dativ}`den` Kindern.
-: I am sitting between the children.
-
-Wir {verb}`stecken` das Geld {prep}`in` {akk}`die` Tasche.
-: We put the money in the bag.
-
-Das Geld {verb}`steckt` {prep}`in` {dativ}`der` Tasche.
-: The money is in the bag.
+:::{subtitle} put & stand
 :::
 
-:::{warning}
-A common A2 mistake is mixing cases: *Ich stelle die Flasche auf dem Tisch.* This is incorrect because *stellen* answers *Wohin?* Correct: *Ich stelle die Flasche auf den Tisch.*
-:::
+*Stellen* and *stehen* are for things that stand upright on a base: bottles, cups, furniture, a bike or a car. A parked car *steht* in German.
 
 :::{audio-examples}
 :track: a2/grammar/positionsverben
+:presenters: lina
+:title: stellen und stehen
+:title-en: stellen and stehen
+:tags: two-way preposition, home
+
+Ich stelle die Blumen auf den Tisch.
+: I'm putting the flowers on the table.
+
+Du stellst die Flaschen in den Kühlschrank.
+: You put the bottles in the fridge.
+
+Er stellt das Fahrrad in den Keller.
+: He puts the bike in the cellar.
+
+Sie stellt die Tassen in den Schrank.
+: She puts the cups in the cupboard.
+
+Es steht neben der Tür.
+: It's next to the door.
+
+Wir stellen den Tisch ans Fenster.
+: We're putting the table by the window.
+
+Ihr stellt die Stühle in die Küche.
+: You put the chairs in the kitchen.
+
+Sie stellen die Schuhe vor die Tür.
+: They put the shoes outside the door.
+
+Stellen Sie die Tasche bitte auf den Stuhl.
+: Please put the bag on the chair.
+
+Die Blumen stehen auf dem Tisch.
+: The flowers are on the table.
+
+Die Milch steht im Kühlschrank.
+: The milk is in the fridge.
+
+Das Fahrrad steht im Keller.
+: The bike is in the cellar.
+
+Der Tisch steht am Fenster.
+: The table is by the window.
+
+Die Schuhe stehen vor der Tür.
+: The shoes are outside the door.
+
+Wo steht das Auto?
+: Where is the car?
+
+Das Auto steht vor dem Haus.
+: The car is in front of the house.
+:::
+
+## *legen & liegen*
+
+:::{subtitle} put & lie
+:::
+
+*Legen* and *liegen* are for things that lie flat: a phone, a key, a book, a blanket, and people in bed. Towns and buildings *liegen* too, for example,
+
+:::{ol-examples}
+:presenters: tobias
+Berlin {verb}`liegt` an {dativ}`der` Spree.
+: Berlin is on the Spree.
+:::
+
+:::{audio-examples}
+:track: a2/grammar/positionsverben-lie
+:presenters: tobias
+:title: legen und liegen
+:title-en: legen and liegen
+:tags: two-way preposition, home
+
+Ich lege die Zeitung auf den Tisch.
+: I'm putting the newspaper on the table.
+
+Du legst das Handy auf den Tisch.
+: You put the phone on the table.
+
+Er legt den Schlüssel in die Tasche.
+: He puts the key in the bag.
+
+Sie legt das Baby ins Bett.
+: She puts the baby to bed.
+
+Es liegt auf dem Sofa.
+: It's on the sofa.
+
+Wir legen die Decke auf das Sofa.
+: We're putting the blanket on the sofa.
+
+Ihr legt die Bücher auf den Boden.
+: You put the books on the floor.
+
+Sie legen die Jacken aufs Bett.
+: They put the jackets on the bed.
+
+Legen Sie bitte Ihren Ausweis auf den Tisch.
+: Please put your ID on the table.
+
+Die Zeitung liegt auf dem Tisch.
+: The newspaper is on the table.
+
+Das Handy liegt auf dem Tisch.
+: The phone is on the table.
+
+Der Schlüssel liegt in der Tasche.
+: The key is in the bag.
+
+Das Baby liegt im Bett.
+: The baby is in bed.
+
+Die Bücher liegen auf dem Boden.
+: The books are on the floor.
+
+Wo liegt mein Schlüssel?
+: Where's my key?
+
+Berlin liegt an der Spree.
+: Berlin is on the Spree.
+:::
+
+## *sich setzen & sitzen*
+
+:::{subtitle} sit down & sit
+:::
+
+*Sich setzen* and *sitzen* are for people and animals. *Setzen* takes *sich*, because someone puts themselves on a chair. It is one of the [reflexive verbs](#a2-grammar-verbs-reflexive-verben). Without *sich*, it puts someone else in a seat. For example,
+
+:::{ol-examples}
+:presenters: lukas
+Er {verb}`setzt` sich an {akk}`den` Tisch.
+: He sits down at the table.
+
+Sie {verb}`setzt` das Kind auf {akk}`den` Stuhl.
+: She sits the child on the chair.
+
+Er {verb}`sitzt` {dativ}`am` Tisch.
+: He's sitting at the table.
+:::
+
+:::{audio-examples}
+:track: a2/grammar/positionsverben-sit
+:presenters: lukas
+:title: sich setzen und sitzen
+:title-en: sich setzen and sitzen
+:tags: two-way preposition, reflexive verb
+
+Ich setze mich neben Sam.
+: I sit down next to Sam.
+
+Du setzt dich aufs Sofa.
+: You sit down on the sofa.
+
+Er setzt sich an den Tisch.
+: He sits down at the table.
+
+Sie setzt das Kind auf den Stuhl.
+: She sits the child on the chair.
+
+Es sitzt auf dem Stuhl.
+: It's sitting on the chair.
+
+Wir setzen uns in die erste Reihe.
+: We sit down in the front row.
+
+Ihr setzt euch ans Fenster.
+: You sit down by the window.
+
+Sie setzen sich in den Garten.
+: They sit down in the garden.
+
+Setzen Sie sich bitte!
+: Please sit down!
+
+Ich sitze im Büro neben Sam.
+: I sit next to Sam in the office.
+
+Er sitzt am Tisch.
+: He's sitting at the table.
+
+Das Kind sitzt auf dem Stuhl.
+: The child is sitting on the chair.
+
+Wir sitzen in der ersten Reihe.
+: We're sitting in the front row.
+
+Die Katze sitzt auf dem Sofa.
+: The cat is sitting on the sofa.
+
+Wo sitzt du?
+: Where are you sitting?
+
+Sie sitzen im Garten.
+: They're sitting in the garden.
+:::
+
+## *hängen*
+
+:::{subtitle} hang
+:::
+
+*Hängen* is the same word for both jobs. The accusative or the dative after *an* shows which, for example,
+
+:::{ol-examples}
 :presenters: emilia
-:title: Positionsverben
-:title-en: Position Verbs
-:tags: two-way preposition, dative case, accusative case
+Ich {verb}`hänge` das Bild an {akk}`die` Wand.
+: I'm hanging the picture on the wall.
 
-Ich stelle die Flasche auf den Tisch.
-: I'm putting the bottle on the table.
+Das Bild {verb}`hängt` an {dativ}`der` Wand.
+: The picture is hanging on the wall.
+:::
 
-Die Flasche steht auf dem Tisch.
-: The bottle is standing on the table.
+:::{audio-examples}
+:track: a2/grammar/positionsverben-hang
+:presenters: emilia
+:title: hängen
+:title-en: hängen
+:tags: two-way preposition, home
 
-Er legt das Buch auf das Regal.
-: He's putting the book on the shelf.
+Ich hänge das Bild an die Wand.
+: I'm hanging the picture on the wall.
 
-Das Buch liegt auf dem Regal.
-: The book is lying on the shelf.
+Du hängst die Jacke an den Haken.
+: You hang the jacket on the hook.
 
-Sie hängt das Bild an die Wand.
-: She's hanging the picture on the wall.
+Er hängt den Mantel in den Schrank.
+: He hangs the coat in the wardrobe.
+
+Sie hängt die Lampe über den Tisch.
+: She hangs the lamp over the table.
+
+Es hängt an der Wand.
+: It's hanging on the wall.
+
+Wir hängen die Wäsche auf den Balkon.
+: We hang the washing on the balcony.
+
+Ihr hängt die Fotos in den Flur.
+: You hang the photos in the hall.
+
+Sie hängen das Schild an die Tür.
+: They hang the sign on the door.
+
+Hängen Sie Ihren Mantel bitte an den Haken.
+: Please hang your coat on the hook.
 
 Das Bild hängt an der Wand.
 : The picture is hanging on the wall.
 
-Wo stellst du die Tassen hin?
-: Where are you putting the cups?
+Die Jacke hängt am Haken.
+: The jacket is on the hook.
 
-Die Tassen stehen im Schrank.
-: The cups are standing in the cupboard.
+Der Mantel hängt im Schrank.
+: The coat is in the wardrobe.
 
-Ich lege meine Jacke auf das Bett.
-: I'm putting my jacket on the bed.
+Die Lampe hängt über dem Tisch.
+: The lamp hangs over the table.
 
-Meine Jacke liegt auf dem Bett.
-: My jacket is lying on the bed.
+Die Wäsche hängt auf dem Balkon.
+: The washing is on the balcony.
 
-Stell bitte die Milch in den Kühlschrank!
-: Please put the milk in the refrigerator!
+Die Fotos hängen im Flur.
+: The photos are in the hall.
 
-Die Milch steht schon im Kühlschrank.
-: The milk is already in the refrigerator.
-
-Leg die Zeitung auf den Tisch!
-: Put the newspaper on the table!
-
-Die Zeitung liegt auf dem Tisch.
-: The newspaper is lying on the table.
-
-Wir hängen den Mantel an den Haken.
-: We're hanging the coat on the hook.
-
-Der Mantel hängt schon an dem Haken.
-: The coat is already hanging on the hook.
-
-Stellst du die Blumen ins Wasser?
-: Are you putting the flowers in water?
-
-Die Blumen stehen im Wasser.
-: The flowers are standing in water.
-
-Sie legt das Baby ins Bett.
-: She's putting the baby in bed.
-
-Das Baby liegt im Bett.
-: The baby is lying in bed.
-
-Ich stelle meine Schuhe neben die Tür.
-: I'm putting my shoes next to the door.
-
-Meine Schuhe stehen neben der Tür.
-: My shoes are standing next to the door.
-
-Er legt die Schlüssel auf den Tisch.
-: He's putting the keys on the table.
-
-Die Schlüssel liegen auf dem Tisch.
-: The keys are lying on the table.
-
-Häng bitte deine Jacke in den Schrank!
-: Please hang your jacket in the closet!
-
-Die Jacke hängt im Schrank.
-: The jacket is hanging in the closet.
-
-Wir stellen die Stühle um den Tisch.
-: We're putting the chairs around the table.
-
-Die Stühle stehen um den Tisch.
-: The chairs are standing around the table.
-
-Sie legt die Decke aufs Sofa.
-: She's putting the blanket on the sofa.
+Wo hängt meine Jacke?
+: Where's my jacket?
 :::
-
----
 
 ## Summary
 
 :::{admonition} Key points
 :class: note
 
-- Placement verbs describe moving something somewhere and answer *Wohin?*.
-- Position verbs describe where something is and answer *Wo?*.
-- With two-way prepositions, *Wohin?* takes accusative, *Wo?* takes dative.
-- Core pairs: *stellen/stehen*, *legen/liegen*, *hängen/hängen*, *(sich) setzen/sitzen*, *stecken*.
-- Think in verb pairs: first the movement sentence, then the result sentence.
+- *stellen*, *legen*, *sich setzen* and *hängen* put something in a place and answer *wohin?*: accusative.
+- *stehen*, *liegen*, *sitzen* and *hängen* say where something is and answer *wo?*: dative.
+- *stellen* and *stehen* for things standing upright, *legen* and *liegen* for things lying flat, *sich setzen* and *sitzen* for people.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *Die Tasse steht auf den Tisch.* → Die Tasse steht **auf dem** Tisch. (*stehen* = location, so dative)
-- *Ich lege das Buch auf dem Tisch.* → Ich lege das Buch **auf den** Tisch. (*legen* = movement to location, so accusative)
-- *Wir setzen auf dem Stuhl.* → Wir **setzen uns** auf den Stuhl. (use reflexive *sich setzen* for "sit down")
-- *Ich hänge den Mantel an dem Haken.* → Ich hänge den Mantel **an den** Haken. (transitive *hängen* answers *Wohin?*)
-- *Der Schlüssel steckt ins Schloss.* → Der Schlüssel steckt **im** Schloss. (already in place, so *Wo?* + dative)
+- **Dative after a verb that puts.** *Stellen*, *legen* and *setzen* answer *wohin?*: *Ich lege das Buch auf **den** Tisch* (learn more in [Two-way prepositions](#a1-grammar-prepositions-wechselpraepositionen)).
+- **Leaving out *sich*.** Someone who sits down sits themselves down: *Wir setzen **uns** in die erste Reihe* (learn more in [Reflexive verbs](#a2-grammar-verbs-reflexive-verben)).
 :::
-
----
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-cases-akkusativ
-a1-grammar-cases-dativ
+a1-grammar-prepositions-wechselpraepositionen
 a2-grammar-verbs-reflexive-verben
 :::

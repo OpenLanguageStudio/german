@@ -12,5 +12,4 @@ Before a noun, a German adjective takes an ending, and the article in front deci
 
 adjektivendungen
 komparativ-superlativ
-vergleiche-als-wie
 ```
