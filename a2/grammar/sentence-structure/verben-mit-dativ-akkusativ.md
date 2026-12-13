@@ -5,7 +5,7 @@ tags: [word order, dative case, accusative case]
 myst:
   html_meta:
     description: "German sentences with two objects at A2: the order of the dative and accusative objects with two nouns, a pronoun and a noun, and two pronouns."
-    keywords: "two objects, german word order dative accusative, dative before accusative, pronoun before noun, accusative before dative"
+    keywords: "two objects, word order, dative before accusative, pronoun before noun, accusative before dative"
     "property=og:title": "Sätze mit zwei Objekten: Sentences with two objects"
     "property=og:description": "German sentences with two objects at A2: the order of the dative and accusative objects with two nouns, a pronoun and a noun, and two pronouns."
     "property=og:type": "article"
@@ -17,7 +17,7 @@ myst:
 
 Verbs such as *geben* and *zeigen* take two objects, one in the dative and one in the accusative. German word order puts the two in a set order, and pronouns change it.
 
-With *geben* "give", the {term}`dative <dative case>` object is usually a person and the {term}`accusative <accusative case>` object a thing. Their order depends on one question: is each {term}`object` a noun or a {term}`pronoun`? For example,
+With *erklären* "explain", the {term}`dative <dative case>` object is usually a person and the {term}`accusative <accusative case>` object a thing. Their order depends on one question: is each {term}`object` a noun or a {term}`pronoun`? For example,
 
 :::{ol-examples}
 :presenters: lina
