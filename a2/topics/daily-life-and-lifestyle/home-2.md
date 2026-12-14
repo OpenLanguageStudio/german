@@ -5,7 +5,7 @@ skills: [a2-everyday-words]
 myst:
   html_meta:
     description: "Twenty German words for renting and moving: the building from der Keller to das Stockwerk, der Vermieter and der Mietvertrag, and the verbs of moving."
-    keywords: "renting, moving house, Umzug, Vermieter, Mietvertrag, Nebenkosten, einziehen, kündigen"
+    keywords: "Umzug, Vermieter, Mietvertrag, Nebenkosten, Kaution, Hausmeister, einziehen, kündigen"
     "property=og:title": "Home 2"
     "property=og:description": "Twenty German words for renting and moving: the building from der Keller to das Stockwerk, der Vermieter and der Mietvertrag, and the verbs of moving."
     "property=og:type": "article"
