@@ -7,7 +7,7 @@ tags: [work, reasons and consequences, formal]
 myst:
   html_meta:
     description: "A2 German situation: a short job interview about studies, work experience and why the applicant chose this job."
-    keywords: "german, a2, situations, job interview, vorstellungsgespräch, talking about your experience, why do you want this job"
+    keywords: "german, a2, job interview, vorstellungsgespräch, Erfahrung, Werkstudent, Praktikum, Stelle"
     "property=og:title": "Job interview"
     "property=og:description": "A2 German situation: a short job interview about studies, work experience and why the applicant chose this job."
     "property=og:type": "article"
