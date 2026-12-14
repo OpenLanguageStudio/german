@@ -4,10 +4,10 @@ tags: [family, reflexive verb]
 skills: [a2-everyday-words]
 myst:
   html_meta:
-    description: "Twenty German words for love and friendship: couples, weddings and babies, an argument or a lie, and verbs from sich verlieben to vermissen."
+    description: "Nineteen German words for love and friendship: couples, weddings and babies, an argument or a lie, and verbs from sich verlieben to vermissen."
     keywords: "relationships, love, friendship, Liebe, Hochzeit, Baby, Beziehung, Freundschaft"
     "property=og:title": "Relationships"
-    "property=og:description": "Twenty German words for love and friendship: couples, weddings and babies, an argument or a lie, and verbs from sich verlieben to vermissen."
+    "property=og:description": "Nineteen German words for love and friendship: couples, weddings and babies, an argument or a lie, and verbs from sich verlieben to vermissen."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
@@ -80,8 +80,8 @@ Zwei Jahre später war die Hochzeit.
 Auf der Hochzeit haben alle bis drei Uhr morgens getanzt.
 : At the wedding everyone danced until three in the morning.
 
-Bei der Hochzeit hat meine Mutter den Namen von ihrem Ehepartner genommen.
-: At the wedding my mother took her spouse's name.
+Nach der Hochzeit hat meine Mutter den Namen von meinem Vater angenommen.
+: After the wedding my mother took my father's name.
 
 Seitdem heißt sie Berger.
 : Since then her name has been Berger.
