@@ -4,10 +4,10 @@ tags: [celebrations, separable verb]
 skills: [a2-everyday-words]
 myst:
   html_meta:
-    description: "Twenty German words for parties and presents: guests and invitations, cake and candles, and verbs from schenken and einpacken to anstoßen."
+    description: "Nineteen German words for parties and presents: guests and invitations, cake and candles, and verbs from schenken and einpacken to anstoßen."
     keywords: "celebrations, party, presents, Geschenk, Torte, Kerze, Überraschung, schenken"
     "property=og:title": "Celebrations"
-    "property=og:description": "Twenty German words for parties and presents: guests and invitations, cake and candles, and verbs from schenken and einpacken to anstoßen."
+    "property=og:description": "Nineteen German words for parties and presents: guests and invitations, cake and candles, and verbs from schenken and einpacken to anstoßen."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
@@ -134,8 +134,8 @@ Dann kommt Elif nach Hause, und wir rufen: Überraschung!
 Wir wollen sie wirklich überraschen.
 : We really want to surprise her.
 
-Letztes Jahr hat sie uns überrascht, denn sie wusste alles.
-: Last year she surprised us, because she knew everything.
+Letztes Jahr hat sie uns überrascht. Sie wusste alles und hat nichts gesagt.
+: Last year she surprised us. She knew everything and said nothing.
 
 Dann gratulieren ihr alle Gäste.
 : Then all the guests congratulate her.
