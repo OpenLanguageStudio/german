@@ -94,8 +94,8 @@ Tobias hat alles zweimal geprüft.
 Ich drücke auf den Knopf.
 : I press the button.
 
-Drückst du bitte die Tür?
-: Can you push the door, please?
+Drückst du bitte die Klingel?
+: Can you press the doorbell, please?
 
 Der Schuh drückt.
 : The shoe pinches.
