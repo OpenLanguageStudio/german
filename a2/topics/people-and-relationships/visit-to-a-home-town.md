@@ -6,7 +6,7 @@ tags: [the past, travel, informal]
 myst:
   html_meta:
     description: "A2 German situation: showing a friend round the town where you grew up: the old school, the old house and what you did as a child."
-    keywords: "german, a2, situations, visit to a home town, showing a friend where you grew up, talking about childhood, german dialogue"
+    keywords: "visit to a home town, old town, Wrocław, meine alte Schule, Lieblingsfach"
     "property=og:title": "Visit to a home town"
     "property=og:description": "A2 German situation: showing a friend round the town where you grew up: the old school, the old house and what you did as a child."
     "property=og:type": "article"
