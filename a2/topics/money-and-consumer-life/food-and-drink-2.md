@@ -4,10 +4,10 @@ tags: [food and drink]
 skills: [a2-everyday-words]
 myst:
   html_meta:
-    description: "Twenty German words for dishes, ingredients and taste: das Gericht, die Zutat and die Soße, braten and probieren, and süß, sauer, salzig and scharf."
+    description: "Twenty-one German words for dishes, ingredients and taste: das Gericht, die Zutat and die Soße, braten and probieren, and süß, sauer, salzig and scharf."
     keywords: "food and drink, Gericht, Zutat, Zitrone, Soße, sauer, scharf"
     "property=og:title": "Food and drink 2"
-    "property=og:description": "Twenty German words for dishes, ingredients and taste: das Gericht, die Zutat and die Soße, braten and probieren, and süß, sauer, salzig and scharf."
+    "property=og:description": "Twenty-one German words for dishes, ingredients and taste: das Gericht, die Zutat and die Soße, braten and probieren, and süß, sauer, salzig and scharf."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
