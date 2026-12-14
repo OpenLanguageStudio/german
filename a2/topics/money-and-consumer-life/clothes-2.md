@@ -4,10 +4,10 @@ tags: [clothes, shopping]
 skills: [a2-everyday-words]
 myst:
   html_meta:
-    description: "Twenty German words for clothes and accessories: der Anzug, die Bluse and der Schal, die Kette and der Ring, and the verbs anprobieren and sich umziehen."
+    description: "Nineteen German words for clothes and accessories: der Anzug, die Bluse and der Schal, die Kette and der Ring, and the verbs anprobieren and sich umziehen."
     keywords: "clothes, Mode, Anzug, Bluse, Schal, Schmuck, anprobieren, bequem"
     "property=og:title": "Clothes 2"
-    "property=og:description": "Twenty German words for clothes and accessories: der Anzug, die Bluse and der Schal, die Kette and der Ring, and the verbs anprobieren and sich umziehen."
+    "property=og:description": "Nineteen German words for clothes and accessories: der Anzug, die Bluse and der Schal, die Kette and der Ring, and the verbs anprobieren and sich umziehen."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
