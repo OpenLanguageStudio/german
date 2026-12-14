@@ -6,7 +6,7 @@ tags: [food and drink, informal]
 myst:
   html_meta:
     description: "A2 German situation: a friend talks you through his mother's recipe for small cheese pancakes, step by step, and you check each step as you cook."
-    keywords: "german, a2, situations, cooking with friends, following a recipe, zusammen kochen, german dialogue"
+    keywords: "cooking with friends, zusammen kochen, zuerst, danach, zum schluss, ist das so richtig, vorsicht"
     "property=og:title": "Cooking with friends"
     "property=og:description": "A2 German situation: a friend talks you through his mother's recipe for small cheese pancakes, step by step, and you check each step as you cook."
     "property=og:type": "article"
