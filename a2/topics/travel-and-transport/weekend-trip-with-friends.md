@@ -7,7 +7,7 @@ tags: [plans and invitations, comparing, travel, informal]
 myst:
   html_meta:
     description: "A2 German situation: two friends plan a weekend by the sea, compare the train and a hire car, a hostel and a holiday flat, and agree."
-    keywords: "german, a2, situations, weekend trip with friends, planning a trip in german, train or car, comparing options"
+    keywords: "weekend trip with friends, rügen, ostsee, ferienwohnung, jugendherberge, youth hostel, holiday flat, fahrkarten"
     "property=og:title": "Weekend trip with friends"
     "property=og:description": "A2 German situation: two friends plan a weekend by the sea, compare the train and a hire car, a hostel and a holiday flat, and agree."
     "property=og:type": "article"
@@ -35,10 +35,10 @@ emilia: Super Idee, da bin ich dabei!
 
 roman: Wir könnten ein Auto mieten. Mit dem Auto sind wir bestimmt schneller als mit dem Zug.
 : We could hire a car. By car we'd definitely be quicker than by train.
-emilia: Wirklich? Mit dem Zug dauert es ungefähr drei Stunden. Und mit dem Auto?
-: Really? By train it takes about three hours. And by car?
-roman: Hm, auch ungefähr drei Stunden. Das Auto ist nicht so schnell, wie ich dachte.
-: Hmm, about three hours too. The car isn't as quick as I thought.
+emilia: Wirklich? Mit dem Zug dauert es ungefähr dreieinhalb Stunden. Und mit dem Auto?
+: Really? By train it takes about three and a half hours. And by car?
+roman: Hm, mit dem Auto gut drei Stunden. Das ist nicht viel schneller.
+: Hmm, by car a good three hours. That isn't much quicker.
 emilia: Und der Zug ist billiger und viel entspannter. Ich kann lesen, und du kannst schlafen.
 : And the train is cheaper and much more relaxing. I can read, and you can sleep.
 roman: Na gut, einverstanden.
@@ -68,7 +68,7 @@ roman: Genau. Dann machen wir es so.
 ## What to listen for
 
 - *Ich hätte eine Idee: Wir fahren an die Ostsee, nach Rügen.* puts a plan on the table without deciding it alone.
-- *Das Auto ist nicht so schnell, wie ich dachte.* admits the first idea was not the better one, gently.
+- *Das ist nicht viel schneller.* admits the first idea was not much better, gently.
 - *Die Jugendherberge ist billiger, aber die Ferienwohnung ist näher am Strand.* compares the two places to stay on the point that matters to each.
 - *Also noch mal: Samstag früh mit dem Zug nach Rügen.* sums up the plan before they say goodbye.
 
