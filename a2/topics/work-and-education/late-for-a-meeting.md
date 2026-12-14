@@ -7,7 +7,7 @@ tags: [work, phone calls, formal]
 myst:
   html_meta:
     description: "A2 German situation: stuck on a train, an employee phones the boss to say sorry, explain the delay and move a meeting."
-    keywords: "german, a2, situations, late for a meeting, phoning ahead when late, apologising at work, moving a meeting"
+    keywords: "a2, late for a meeting, zu spät, Es tut mir leid, S-Bahn, verschieben, Besprechung, Verständnis"
     "property=og:title": "Late for a meeting"
     "property=og:description": "A2 German situation: stuck on a train, an employee phones the boss to say sorry, explain the delay and move a meeting."
     "property=og:type": "article"
