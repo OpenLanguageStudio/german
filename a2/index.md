@@ -58,6 +58,7 @@ A2 starts where A1 ends, with the basic sentence and everyday words in place. It
 
 how-to/index
 grammar/index
+writing/index
 vocabulary/index
 ```
 
@@ -78,6 +79,13 @@ Everyday tasks, one per page, such as greeting someone or asking the way.
 :link-type: doc
 
 How the language is built, one topic per page.
+:::
+
+:::{grid-item-card} Writing
+:link: writing/index
+:link-type: doc
+
+Model texts for everyday messages, from a friendly no to an enquiry.
 :::
 
 :::{grid-item-card} Vocabulary
