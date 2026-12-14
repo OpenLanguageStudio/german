@@ -7,7 +7,7 @@ tags: [family, describing people, informal]
 myst:
   html_meta:
     description: "A2 German situation: looking at old family photos with a friend, saying who is who, what they looked like and what life was like back then."
-    keywords: "german, a2, situations, family photos, describing family members, talking about childhood, german dialogue"
+    keywords: "family photos, photo album, Damaskus, Fotoalbum, Mutter"
     "property=og:title": "Family photos"
     "property=og:description": "A2 German situation: looking at old family photos with a friend, saying who is who, what they looked like and what life was like back then."
     "property=og:type": "article"
