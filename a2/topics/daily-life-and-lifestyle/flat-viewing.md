@@ -7,7 +7,7 @@ tags: [home, money, formal]
 myst:
   html_meta:
     description: "A2 German situation: viewing a flat with the landlady, asking about the rent, the heating and when the flat is free, and saying yes to it."
-    keywords: "german, a2, situations, flat viewing, wohnungsbesichtigung, questions for a landlord, german dialogue"
+    keywords: "flat viewing, wohnungsbesichtigung, wie hoch ist die miete, kaltmiete, nebenkosten, ich hätte großes interesse"
     "property=og:title": "Flat viewing"
     "property=og:description": "A2 German situation: viewing a flat with the landlady, asking about the rent, the heating and when the flat is free, and saying yes to it."
     "property=og:type": "article"
