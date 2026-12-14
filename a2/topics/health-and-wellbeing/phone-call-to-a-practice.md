@@ -67,5 +67,4 @@ lina: Auf Wiederhören, Herr Mehta.
 ## Related articles
 
 :::{related-articles}
-a2-topics-illness-and-medicine-1
 :::
