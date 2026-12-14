@@ -179,8 +179,8 @@ Den Kassenbon für die Waschmaschine habe ich aber noch.
 Auf die Waschmaschine habe ich zwei Jahre Garantie.
 : I've got a two-year guarantee on the washing machine.
 
-Ohne Kassenbon gibt es keine Garantie.
-: Without the receipt there's no guarantee.
+Ohne Kassenbon gibt es oft keine Garantie.
+: Without the receipt there is often no guarantee.
 
 Das Kaufhaus hat die Waschmaschine am Freitag geliefert.
 : The department store delivered the washing machine on Friday.
