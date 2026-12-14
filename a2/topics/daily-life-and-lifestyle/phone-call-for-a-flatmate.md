@@ -6,7 +6,7 @@ tags: [phone calls, home]
 myst:
   html_meta:
     description: "A2 German situation: someone calls for your flatmate, you take a message on the phone, then pass it on to your flatmate in a voice message."
-    keywords: "german, a2, situations, phone call for a flatmate, taking a phone message, nachricht ausrichten, german dialogue"
+    keywords: "phone call for a flatmate, kann ich etwas ausrichten, ich richte es ihm aus, er lässt fragen, auf wiederhören"
     "property=og:title": "Phone call for a flatmate"
     "property=og:description": "A2 German situation: someone calls for your flatmate, you take a message on the phone, then pass it on to your flatmate in a voice message."
     "property=og:type": "article"
