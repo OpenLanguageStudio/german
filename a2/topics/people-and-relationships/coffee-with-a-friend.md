@@ -7,7 +7,7 @@ tags: [feelings, advice, informal]
 myst:
   html_meta:
     description: "A2 German situation: over coffee a friend shares some bad news, and the other reacts, asks what happened and gives advice."
-    keywords: "german, a2, situations, coffee with a friend, reacting to bad news, giving a friend advice, german dialogue"
+    keywords: "coffee with a friend, Wedding, Alles in Ordnung, Erzähl mal"
     "property=og:title": "Coffee with a friend"
     "property=og:description": "A2 German situation: over coffee a friend shares some bad news, and the other reacts, asks what happened and gives advice."
     "property=og:type": "article"
