@@ -5,7 +5,7 @@ skills: [a2-everyday-words]
 myst:
   html_meta:
     description: "Twenty German words for connections and delays: der Fahrplan, der Anschluss and der Ersatzbus, the flight and the luggage, with verpassen and erreichen."
-    keywords: "travel, connections, german nouns, Fahrplan, Anschluss, Verbindung, Gepäck, verpassen"
+    keywords: "travel, connections, Ersatzbus, Fahrplan, Anschluss, Verbindung, Gepäck, verpassen"
     "property=og:title": "Travel and transport 2"
     "property=og:description": "Twenty German words for connections and delays: der Fahrplan, der Anschluss and der Ersatzbus, the flight and the luggage, with verpassen and erreichen."
     "property=og:type": "article"
