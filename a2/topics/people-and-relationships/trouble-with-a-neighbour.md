@@ -6,7 +6,7 @@ tags: [home, politeness, formal]
 myst:
   html_meta:
     description: "A2 German situation: a neighbour comes round about last night's noise, and the other apologises, explains and promises it won't happen again."
-    keywords: "german, a2, situations, trouble with a neighbour, apologising for noise, sich entschuldigen, german dialogue"
+    keywords: "trouble with a neighbour, board-game evening, Neukölln, Herr Schmitt, laut"
     "property=og:title": "Trouble with a neighbour"
     "property=og:description": "A2 German situation: a neighbour comes round about last night's noise, and the other apologises, explains and promises it won't happen again."
     "property=og:type": "article"
