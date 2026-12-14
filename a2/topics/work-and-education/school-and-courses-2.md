@@ -4,10 +4,10 @@ tags: [languages and learning]
 skills: [a2-everyday-words]
 myst:
   html_meta:
-    description: "Twenty German words for study and qualifications: from die Universität and das Semester to die Note and das Zeugnis, with the verbs that go with them."
-    keywords: "study, university, german vocabulary, Studium, Note, Zeugnis, Abschluss, übersetzen"
+    description: "Twenty-one German words for study and qualifications: from die Universität and das Semester to die Note and das Zeugnis, with the verbs that go with them."
+    keywords: "study, university, Studium, Note, Zeugnis, Abschluss, übersetzen"
     "property=og:title": "School and courses 2"
-    "property=og:description": "Twenty German words for study and qualifications: from die Universität and das Semester to die Note and das Zeugnis, with the verbs that go with them."
+    "property=og:description": "Twenty-one German words for study and qualifications: from die Universität and das Semester to die Note and das Zeugnis, with the verbs that go with them."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
