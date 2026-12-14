@@ -5,7 +5,7 @@ skills: [a2-everyday-words]
 myst:
   html_meta:
     description: "Twenty German words for moods and stress: from die Angst and die Freude to sich ärgern and sich Sorgen machen, with the adjectives that go with them."
-    keywords: "feelings, moods, german vocabulary, Angst, Stress, Sorge, traurig, nervös"
+    keywords: "feelings, moods, Angst, Stress, Sorge, traurig, nervös"
     "property=og:title": "Feelings"
     "property=og:description": "Twenty German words for moods and stress: from die Angst and die Freude to sich ärgern and sich Sorgen machen, with the adjectives that go with them."
     "property=og:type": "article"
