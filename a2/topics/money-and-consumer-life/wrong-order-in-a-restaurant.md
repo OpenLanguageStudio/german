@@ -7,7 +7,7 @@ tags: [food and drink, politeness, formal]
 myst:
   html_meta:
     description: "A2 German situation: in a restaurant the wrong dish arrives cold, and the bill has a drink nobody ordered. Both are put right politely."
-    keywords: "german, a2, situations, wrong order in a restaurant, das habe ich nicht bestellt, wrong bill in german, the food is cold"
+    keywords: "wrong order in a restaurant, das habe ich nicht bestellt, die rechnung stimmt nicht, restaurant, waiter, bill, aufs haus, apfelschorle"
     "property=og:title": "Wrong order in a restaurant"
     "property=og:description": "A2 German situation: in a restaurant the wrong dish arrives cold, and the bill has a drink nobody ordered. Both are put right politely."
     "property=og:type": "article"
