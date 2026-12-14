@@ -16,7 +16,7 @@ myst:
 
 Declining an invitation by email takes four steps: thanks, the reason, a good wish for the day and a plan to meet later.
 
-In person, a short *Leider kann ich nicht* is enough, as in [Invite someone and reply](#a1-how-to-invite-someone-and-reply). An email to a friend can say more, and it should, because the friend reads it alone. Thanks come first, so the no doesn't open the email. *Ich wäre so gern dabei, aber …* uses the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii) to show that the writer really wanted to come. The reason is one [clause with *weil*](#a2-grammar-sub-clauses-nebensatz-weil). A good wish and a new plan close the email, so the friend knows the friendship is fine. To absagen, cancel or decline, is easier when the email ends with a yes to something else.
+In person, a short *Leider kann ich nicht* is enough, as in [Invite someone and reply](#a1-how-to-invite-someone-and-reply). An email to a friend can say more, and it should, because the friend reads it alone. Thanks come first, so the no doesn't open the email. *Ich wäre so gern dabei, aber …* uses the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii) to show that the writer really wanted to come. The reason is one [clause with *weil*](#a2-grammar-sub-clauses-nebensatz-weil). A good wish and a new plan close the email, so the friend knows the friendship is fine. *Absagen* means "to decline" or "to cancel". It is easier when the email ends with a yes to something else.
 
 ## Building blocks
 
@@ -50,7 +50,7 @@ Liebe Katrin,
 
 vielen Dank für deine Einladung zur Einweihungsparty! Ich habe mich sehr gefreut. Ich wäre so gern dabei, aber ich kann leider nicht kommen, weil ich am Samstag im Nachtzug nach Wien sitze. Die Reise ist für meine Reisekolumne. Die Tickets habe ich schon im Mai gekauft.
 
-Ich wünsche euch ein schönes Fest und viel Glück in der neuen Wohnung! Lass uns bald nachfeiern: Hast du nächste Woche Zeit? Ich bringe dir auch etwas aus Wien mit.
+Ich wünsche euch ein schönes Fest und viel Glück in der neuen Wohnung! Lass uns bald nachfeiern. Hast du nächste Woche Zeit? Ich bringe dir auch etwas aus Wien mit.
 
 Liebe Grüße
 Julia
@@ -58,7 +58,7 @@ Julia
 
 : Thanks a lot for your invitation to the housewarming party! I was really pleased. I'd love to be there, but unfortunately I can't come, because on Saturday I'm on the night train to Vienna. The trip is for my travel column. I bought the tickets back in May.
 
-: I hope you all have a lovely party, and good luck in the new flat! Let's celebrate later: are you free next week? I'll bring you something from Vienna, too.
+: I hope you all have a lovely party, and good luck in the new flat! Let's celebrate later. Are you free next week? I'll bring you something from Vienna, too.
 
 : Love,
 : Julia
