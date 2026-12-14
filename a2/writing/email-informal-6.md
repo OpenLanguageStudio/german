@@ -5,7 +5,7 @@ skills: [a2-talk-about-life]
 myst:
   html_meta:
     description: "A2 writing: telling friends about a move by email in German. Wir sind umgezogen!, the new address, the new flat compared with the old one, and an invitation."
-    keywords: "german, a2, writing, new address, wir sind umgezogen, umziehen, komm uns besuchen"
+    keywords: "german, a2, writing, new address, wir sind umgezogen, umziehen, komm uns doch mal besuchen"
     "property=og:title": "Telling friends about a move"
     "property=og:description": "A2 writing: telling friends about a move by email in German. Wir sind umgezogen!, the new address, the new flat compared with the old one, and an invitation."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a2-writing-email-informal-6)=
 # Telling friends about a move
 
-An email about a move gives friends the news and the new address, says what the new place is like and invites them to visit.
+An email about a move in German gives friends the news and the new address, describes the new place and invites them to visit.
 
 The news comes in the first line, *Wir sind umgezogen!* The new address follows right after it, because that is what the friend needs to keep. Then the email describes the new place, most easily by [comparing](#a2-how-to-compare-things) it with the old one: *größer*, *heller*, *ruhiger als …*. The [comparative](#a2-grammar-adjectives-komparativ-superlativ) makes two short sentences enough. The email ends with an invitation, *Komm uns doch mal besuchen!*, where *doch mal* makes it warm and relaxed. Some people send the same email to all their friends. A personal one to a single friend, as below, says *du*.
 
