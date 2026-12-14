@@ -7,7 +7,7 @@ tags: [celebrations, plans and invitations, informal]
 myst:
   html_meta:
     description: "A2 German situation: two friends plan a joint birthday present, swap ideas and advice, share out the tasks and agree when to meet."
-    keywords: "german, a2, situations, birthday present for a friend, planning a present together, geschenk für einen freund, german dialogue"
+    keywords: "birthday present for a friend, Landwehrkanal, Geburtstag, Skizzenbuch, schenken"
     "property=og:title": "Birthday present for a friend"
     "property=og:description": "A2 German situation: two friends plan a joint birthday present, swap ideas and advice, share out the tasks and agree when to meet."
     "property=og:type": "article"
