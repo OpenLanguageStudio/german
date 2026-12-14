@@ -5,7 +5,7 @@ skills: [a2-everyday-words]
 myst:
   html_meta:
     description: "Twenty German words for holidays and places to stay: from das Hotel and die Jugendherberge to das Schloss, with buchen, packen and besichtigen."
-    keywords: "holidays, accommodation, german nouns, Unterkunft, Jugendherberge, Ferienwohnung, Sehenswürdigkeit, buchen"
+    keywords: "holidays, accommodation, Hotel, Unterkunft, Jugendherberge, Ferienwohnung, Sehenswürdigkeit, buchen"
     "property=og:title": "Holidays and accommodation"
     "property=og:description": "Twenty German words for holidays and places to stay: from das Hotel and die Jugendherberge to das Schloss, with buchen, packen and besichtigen."
     "property=og:type": "article"
@@ -96,8 +96,8 @@ In großen Städten gibt es viele Hotels.
 An der Rezeption bekommt man den Schlüssel.
 : You get the key at reception.
 
-Die Rezeption ist rund um die Uhr geöffnet.
-: Reception is open round the clock.
+Die Rezeption ist oft rund um die Uhr geöffnet.
+: Reception is often open round the clock.
 
 Eine Pension ist kleiner als ein Hotel.
 : A guesthouse is smaller than a hotel.
