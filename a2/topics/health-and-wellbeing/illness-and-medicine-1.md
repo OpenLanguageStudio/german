@@ -4,10 +4,10 @@ tags: [health]
 skills: [a2-everyday-words]
 myst:
   html_meta:
-    description: "Twenty German words for being ill and getting treated: from die Erkältung and die Grippe to das Rezept and die Krankenkasse, with the verbs that go with them."
-    keywords: "illness, medicine, german vocabulary, Erkältung, Grippe, Rezept, Krankenkasse, untersuchen"
+    description: "Twenty-two German words for illness and treatment: from die Erkältung and die Grippe to das Rezept and die Krankenkasse, with the verbs that go with them."
+    keywords: "illness, medicine, Erkältung, Grippe, Rezept, Krankenkasse, untersuchen"
     "property=og:title": "Illness and medicine"
-    "property=og:description": "Twenty German words for being ill and getting treated: from die Erkältung and die Grippe to das Rezept and die Krankenkasse, with the verbs that go with them."
+    "property=og:description": "Twenty-two German words for illness and treatment: from die Erkältung and die Grippe to das Rezept and die Krankenkasse, with the verbs that go with them."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
@@ -36,7 +36,7 @@ myst:
 | {stack}`das Pflaster \| the plaster` | {stack}`die Pflaster \| the plasters` |
 | {stack}`das Krankenhaus \| the hospital` | {stack}`die Krankenhäuser \| the hospitals` |
 | {stack}`die Krankenkasse \| the health insurance` | {stack}`die Krankenkassen \| the health insurance companies` |
-| {stack}`die Versichertenkarte \| the health insurance card` | {stack}`die Versichertenkarten \| the health insurance cards` |
+| {stack}`die Gesundheitskarte \| the health insurance card` | {stack}`die Gesundheitskarten \| the health insurance cards` |
 
 ### Verbs
 
@@ -167,10 +167,10 @@ Mit dem Rezept geht er in die Apotheke.
 Manche Medikamente gibt es nur mit Rezept.
 : Some medicines are only available on prescription.
 
-Jeder Patient bringt seine Versichertenkarte mit.
+Jeder Patient bringt seine Gesundheitskarte mit.
 : Every patient brings their health insurance card.
 
-Auf der Versichertenkarte steht der Name der Krankenkasse.
+Auf der Gesundheitskarte steht der Name der Krankenkasse.
 : The health insurance card shows the name of the insurance company.
 
 Die Krankenkasse bezahlt den Termin beim Arzt.
