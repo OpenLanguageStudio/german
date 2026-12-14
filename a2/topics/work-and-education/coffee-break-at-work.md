@@ -8,7 +8,7 @@ tags: [work, describing people, informal]
 myst:
   html_meta:
     description: "A2 German situation: Monday coffee with a colleague, with weekend news, a happy reaction and a few words about the new colleague."
-    keywords: "german, a2, situations, coffee break at work, small talk with a colleague, reacting to news, describing a new colleague"
+    keywords: "a2, coffee break at work, Vorstellungsgespräch, Ich freue mich für dich, Kollegin, Besprechung, wie war dein Wochenende"
     "property=og:title": "Coffee break at work"
     "property=og:description": "A2 German situation: Monday coffee with a colleague, with weekend news, a happy reaction and a few words about the new colleague."
     "property=og:type": "article"
