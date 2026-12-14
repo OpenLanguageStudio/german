@@ -6,7 +6,7 @@ tags: [travel, signs and announcements, informal]
 myst:
   html_meta:
     description: "A2 German situation: on the platform, a train to Leipzig is late, then ends early, and two passengers work out the replacement bus."
-    keywords: "german, a2, situations, delayed train, train delay in german, replacement bus, schienenersatzverkehr"
+    keywords: "delayed train, replacement bus, schienenersatzverkehr, verspätung, durchsage, bitterfeld, leipzig, ersatzbus"
     "property=og:title": "Delayed train"
     "property=og:description": "A2 German situation: on the platform, a train to Leipzig is late, then ends early, and two passengers work out the replacement bus."
     "property=og:type": "article"
