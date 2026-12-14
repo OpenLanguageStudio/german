@@ -4,10 +4,10 @@ tags: [work]
 skills: [a2-everyday-words]
 myst:
   html_meta:
-    description: "Twenty German words for everyday office life: from die Besprechung and das Projekt to der Drucker and die Kantine, with the verbs that go with them."
-    keywords: "work, office, german vocabulary, Besprechung, Projekt, Abteilung, Überstunde, erledigen"
+    description: "Twenty-one German words for everyday office life: from die Besprechung and das Projekt to der Drucker and die Kantine, with the verbs that go with them."
+    keywords: "work, office, Besprechung, Projekt, Abteilung, Überstunde, erledigen"
     "property=og:title": "Work 2"
-    "property=og:description": "Twenty German words for everyday office life: from die Besprechung and das Projekt to der Drucker and die Kantine, with the verbs that go with them."
+    "property=og:description": "Twenty-one German words for everyday office life: from die Besprechung and das Projekt to der Drucker and die Kantine, with the verbs that go with them."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
