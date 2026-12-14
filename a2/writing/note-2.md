@@ -14,7 +14,7 @@ myst:
 (a2-writing-note-2)=
 # Passing on a phone message
 
-A phone note passes on a call to someone who was out: who called, when, what it was about and what to do next.
+A phone note in German tells someone who was out about a call: who called, when, what it was about and what to do next.
 
 The note is in the order the reader needs it. *Anruf von …* names the caller in the first line, then comes the time, so the reader knows how old the message is. *Es geht um …* gives the reason in a few words. The last part is the action. A request to zurückrufen, "call back", gives the number: *Bitte ruf … unter … zurück*. *… ruft später noch mal an* means nothing needs doing. Between flatmates and close colleagues a phone note uses *du* and has no greeting and no sign-off except a name. How to take the call itself is in [Take and pass on messages](#a2-how-to-take-and-pass-on-a-message).
 
