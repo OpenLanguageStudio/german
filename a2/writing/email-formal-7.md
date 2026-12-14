@@ -14,7 +14,7 @@ myst:
 (a2-writing-email-formal-7)=
 # Asking for information
 
-An enquiry email asks a tourist office, a hostel or a club for information before a trip or a first visit. It says what the writer is interested in and asks a few clear questions.
+An enquiry email in German asks a tourist office, a hostel or a club for information before a trip or a first visit. It says what the writer is interested in and asks a few clear questions.
 
 The writer usually doesn't know who will read the email, so it opens with *Sehr geehrte Damen und Herren* and uses *Sie*. The first sentence names the interest with *Ich interessiere mich für …*. Then come the questions, one in each sentence, in the order the reader can answer them. One question can be indirect, *Ich möchte gern wissen, ob …*, which sounds softer than a list of direct questions. More ways to ask like this are in [Ask indirect questions](#a2-how-to-ask-indirect-questions). The close uses the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii): *Ich würde mich über eine Antwort freuen.*
 
