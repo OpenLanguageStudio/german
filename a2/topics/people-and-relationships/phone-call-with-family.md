@@ -6,7 +6,7 @@ tags: [family, phone calls, informal]
 myst:
   html_meta:
     description: "A2 German situation: a sister calls with family news, a baby on the way and a wedding, and her brother reacts and asks for more."
-    keywords: "german, a2, situations, phone call with family, reacting to family news, baby and wedding news, german dialogue"
+    keywords: "phone call with family, Tante Ewa, Wrocław, sister, Hast du kurz Zeit"
     "property=og:title": "Phone call with family"
     "property=og:description": "A2 German situation: a sister calls with family news, a baby on the way and a wedding, and her brother reacts and asks for more."
     "property=og:type": "article"
