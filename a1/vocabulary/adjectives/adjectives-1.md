@@ -31,6 +31,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/adjectives-1
+:display: inline
 :presenters: lana
 :title: Adjektive: Top 10
 :title-en: Adjectives: Top 10

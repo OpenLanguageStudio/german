@@ -32,6 +32,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/sein-verbs-2
+:display: inline
 :presenters: maria
 :title: Verben mit sein: 11 bis 20
 :title-en: Verbs with sein: 11 to 20

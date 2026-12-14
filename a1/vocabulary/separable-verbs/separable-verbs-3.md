@@ -31,6 +31,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/separable-verbs-3
+:display: inline
 :presenters: roman
 :title: Trennbare Verben: 21 bis 30
 :title-en: Separable Verbs: 21 To 30

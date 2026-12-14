@@ -31,6 +31,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/accusative-verbs-1
+:display: inline
 :presenters: max
 :title: Verben mit Akkusativ: Top 10
 :title-en: Accusative Verbs: Top 10

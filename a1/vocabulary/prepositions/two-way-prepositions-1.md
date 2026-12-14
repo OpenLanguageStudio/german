@@ -30,6 +30,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/two-way-prepositions-1
+:display: inline
 :presenters: lina
 :title: Wechselpräpositionen
 :title-en: Two-Way Prepositions

@@ -31,6 +31,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/irregular-verbs-2
+:display: inline
 :presenters: lina
 :title: Unregelmäßige Verben: 11 bis 20
 :title-en: Irregular Verbs: 11 To 20
