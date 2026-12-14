@@ -7,7 +7,7 @@ tags: [reasons and consequences, comparing, informal]
 myst:
   html_meta:
     description: "A2 German situation: a friend asks why you moved to a new city, and you explain your choice and compare the two cities and the two homes."
-    keywords: "german, a2, situations, moving to a new city, explaining why you moved, comparing two cities, german dialogue"
+    keywords: "moving to a new city, umzug in eine neue stadt, ich habe mich für berlin entschieden, nicht so ruhig wie, ich bereue es nicht"
     "property=og:title": "Moving to a new city"
     "property=og:description": "A2 German situation: a friend asks why you moved to a new city, and you explain your choice and compare the two cities and the two homes."
     "property=og:type": "article"
