@@ -31,6 +31,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/adjectives-2
+:display: inline
 :presenters: tobias
 :title: Adjektive: 11 bis 20
 :title-en: Adjectives: 11 to 20

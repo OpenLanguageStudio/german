@@ -31,6 +31,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/separable-verbs-2
+:display: inline
 :presenters: deniz
 :title: Trennbare Verben: 11 bis 20
 :title-en: Separable Verbs: 11 To 20

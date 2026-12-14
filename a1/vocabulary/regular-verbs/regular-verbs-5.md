@@ -31,6 +31,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/regular-verbs-5
+:display: inline
 :presenters: deniz
 :title: Regelmäßige Verben: 41 bis 50
 :title-en: Regular Verbs: 41 To 50

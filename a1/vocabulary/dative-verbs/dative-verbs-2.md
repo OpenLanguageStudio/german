@@ -31,6 +31,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/dative-verbs-2
+:display: inline
 :presenters: emilia
 :title: Verben mit Dativ: 11 bis 20
 :title-en: Dative Verbs: 11 To 20

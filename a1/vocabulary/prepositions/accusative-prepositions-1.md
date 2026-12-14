@@ -26,6 +26,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/accusative-prepositions-1
+:display: inline
 :presenters: sam
 :title: Präpositionen mit Akkusativ
 :title-en: Accusative Prepositions

@@ -31,6 +31,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/sein-verbs-1
+:display: inline
 :presenters: lukas
 :title: Verben mit sein: Top 10
 :title-en: Verbs with sein: Top 10

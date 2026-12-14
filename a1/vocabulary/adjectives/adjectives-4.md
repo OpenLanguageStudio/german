@@ -31,6 +31,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/adjectives-4
+:display: inline
 :presenters: deniz
 :title: Adjektive: 31 bis 40
 :title-en: Adjectives: 31 to 40

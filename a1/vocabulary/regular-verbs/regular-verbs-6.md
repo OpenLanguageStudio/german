@@ -31,6 +31,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/regular-verbs-6
+:display: inline
 :presenters: roman
 :title: Regelmäßige Verben: 51 bis 60
 :title-en: Regular Verbs: 51 To 60
