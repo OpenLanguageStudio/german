@@ -92,7 +92,7 @@ Word packs in series, such as the most common verbs with prepositions.
 :link: topics/index
 :link-type: doc
 
-The words of one field, such as health or travel, and short scenes that show a How to goal reached.
+The words of one field, such as travel, and short everyday scenes.
 :::
 ::::
 
