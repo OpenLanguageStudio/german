@@ -116,8 +116,8 @@ Bei Nebel sieht man aus dem Zug fast nichts.
 Letzten Sommer bin ich an die Ostseeküste gefahren.
 : Last summer I went to the Baltic coast.
 
-An der Küste ist der Wind immer stark.
-: On the coast the wind is always strong.
+An der Küste ist der Wind oft stark.
+: On the coast the wind is often strong.
 
 Rügen ist die größte Insel in Deutschland.
 : Rügen is the biggest island in Germany.
@@ -177,7 +177,7 @@ In der Natur erhole ich mich am besten.
 : I relax best in nature.
 
 Nach einer Woche an der Küste habe ich mich gut erholt.
-: After a week on the coast I'd had a good rest.
+: After a week on the coast I had a good rest.
 
 Habt ihr euch im Urlaub gut erholt?
 : Did you have a good rest on holiday?
