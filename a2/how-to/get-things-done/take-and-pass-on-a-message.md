@@ -217,6 +217,7 @@ Ich habe alles aufgeschrieben. Der Zettel liegt auf dem Tisch.
 ## Related articles
 
 :::{related-articles}
+a2-writing-note-2
 a1-how-to-make-a-phone-call
 a1-how-to-spell-names-and-words-aloud
 a2-grammar-cases-verben-mit-dativ-akkusativ

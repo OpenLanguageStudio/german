@@ -273,6 +273,7 @@ Ich muss erst nachschauen, ob ich am Freitag Zeit habe.
 ## Related articles
 
 :::{related-articles}
+a2-writing-email-formal-7
 a2-grammar-sub-clauses-nebensatz-weil
 a1-how-to-ask-for-help-and-clarification
 a1-how-to-make-and-answer-requests

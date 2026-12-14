@@ -284,6 +284,7 @@ Also noch mal: Du kaufst das Geschenk und ich schreibe die Karte.
 ## Related articles
 
 :::{related-articles}
+a2-writing-sms-informal-5
 a1-how-to-suggest-something-to-do
 a1-how-to-invite-someone-and-reply
 a2-grammar-verbs-konjunktiv-ii

@@ -284,6 +284,7 @@ Du musst unbedingt diesen Film sehen.
 ## Related articles
 
 :::{related-articles}
+a2-writing-post-2
 a2-grammar-verbs-konjunktiv-ii
 a1-how-to-suggest-something-to-do
 a1-how-to-say-what-you-think

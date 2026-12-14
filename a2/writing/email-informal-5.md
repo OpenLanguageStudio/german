@@ -90,6 +90,7 @@ Max
 ## Related articles
 
 :::{related-articles}
+a2-topics-weekend-trip-with-friends
 a1-how-to-talk-about-the-past
 a2-how-to-talk-about-your-childhood
 :::

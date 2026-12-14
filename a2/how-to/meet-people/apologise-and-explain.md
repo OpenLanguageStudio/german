@@ -282,6 +282,7 @@ Ich schicke dir die Fotos heute Abend, versprochen.
 ## Related articles
 
 :::{related-articles}
+a2-writing-email-formal-6
 a1-how-to-say-thank-you-and-sorry
 a2-grammar-sub-clauses-nebensatz-weil
 a2-grammar-verbs-modalverben-praeteritum

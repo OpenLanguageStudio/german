@@ -86,6 +86,7 @@ Arun
 ## Related articles
 
 :::{related-articles}
+a2-topics-moving-to-a-new-city
 a1-how-to-describe-your-home
 a2-how-to-view-a-flat
 :::

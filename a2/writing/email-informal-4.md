@@ -83,6 +83,7 @@ Julia
 ## Related articles
 
 :::{related-articles}
+a2-topics-dinner-plans-with-a-friend
 a2-how-to-apologise-and-explain
 a1-writing-email-informal-2
 :::

@@ -322,6 +322,7 @@ Und was machst du jetzt?
 ## Related articles
 
 :::{related-articles}
+a2-writing-postcard-4
 a1-how-to-give-good-wishes
 a1-how-to-say-thank-you-and-sorry
 a2-grammar-sub-clauses-nebensatz-weil

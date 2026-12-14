@@ -112,6 +112,7 @@ Lina
 ## Related articles
 
 :::{related-articles}
+a2-topics-phone-call-for-a-flatmate
 a2-how-to-take-and-pass-on-a-message
 a1-writing-note-1
 :::

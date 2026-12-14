@@ -159,6 +159,7 @@ Sam Hall
 ## Related articles
 
 :::{related-articles}
+a2-topics-neighbour-in-the-stairwell
 a1-how-to-make-and-answer-requests
 :::
 
