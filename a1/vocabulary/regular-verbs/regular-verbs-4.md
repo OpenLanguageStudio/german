@@ -31,6 +31,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/regular-verbs-4
+:display: inline
 :presenters: lina
 :title: Regelmäßige Verben: 31 bis 40
 :title-en: Regular Verbs: 31 To 40

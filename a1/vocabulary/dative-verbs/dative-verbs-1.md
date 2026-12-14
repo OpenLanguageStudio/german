@@ -31,6 +31,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/dative-verbs-1
+:display: inline
 :presenters: lukas
 :title: Verben mit Dativ: Top 10
 :title-en: Dative Verbs: Top 10

@@ -31,6 +31,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/regular-verbs-2
+:display: inline
 :presenters: lana
 :title: Regelmäßige Verben: 11 bis 20
 :title-en: Regular Verbs: 11 To 20

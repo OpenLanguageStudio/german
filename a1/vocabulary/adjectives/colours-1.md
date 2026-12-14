@@ -35,6 +35,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/colours-1
+:display: inline
 :presenters: deniz
 :title: Farben
 :title-en: Colours

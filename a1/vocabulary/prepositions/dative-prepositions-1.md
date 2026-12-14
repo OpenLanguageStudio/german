@@ -28,6 +28,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/dative-prepositions-1
+:display: inline
 :presenters: maria
 :title: Präpositionen mit Dativ
 :title-en: Dative Prepositions

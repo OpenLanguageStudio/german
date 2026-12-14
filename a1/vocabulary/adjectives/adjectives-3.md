@@ -31,6 +31,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/adjectives-3
+:display: inline
 :presenters: max
 :title: Adjektive: 21 bis 30
 :title-en: Adjectives: 21 to 30

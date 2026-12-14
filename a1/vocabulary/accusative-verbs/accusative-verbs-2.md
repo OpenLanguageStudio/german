@@ -31,6 +31,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/accusative-verbs-2
+:display: inline
 :presenters: maria
 :title: Verben mit Akkusativ: 11 bis 20
 :title-en: Accusative Verbs: 11 To 20

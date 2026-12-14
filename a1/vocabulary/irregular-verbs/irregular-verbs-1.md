@@ -31,6 +31,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/irregular-verbs-1
+:display: inline
 :presenters: lina
 :title: Unregelmäßige Verben: Top 10
 :title-en: Irregular Verbs: Top 10

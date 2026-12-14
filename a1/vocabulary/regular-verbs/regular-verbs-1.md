@@ -31,6 +31,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/regular-verbs-1
+:display: inline
 :presenters: maria
 :title: Regelmäßige Verben: Top 10
 :title-en: Regular Verbs: Top 10

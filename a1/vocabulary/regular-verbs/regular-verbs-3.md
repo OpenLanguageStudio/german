@@ -31,6 +31,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/regular-verbs-3
+:display: inline
 :presenters: tobias
 :title: Regelmäßige Verben: 21 bis 30
 :title-en: Regular Verbs: 21 To 30
