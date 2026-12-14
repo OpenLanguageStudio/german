@@ -72,7 +72,7 @@ Lukas Berger und Mitbewohner, dritter Stock
 A delivery driver couldn't find Maria's neighbour, Frau Krüger, at home. Maria took the parcel in and puts a note in Frau Krüger's letterbox.
 :::
 
-The note answers three questions: what Maria took, why, and when Frau Krüger can get it. The floor and the side, *zweiter Stock links*, show which door to ring at.
+The note answers three questions: what Maria took in (*ein Paket angenommen*), why, and when Frau Krüger can get it. The floor and the side, *zweiter Stock links*, show which door to ring at.
 
 :::{audio-examples}
 :track: a2/writing/note-3-parcel
@@ -104,7 +104,7 @@ Maria Berger, zweiter Stock links
 ## Example: A favour while away
 
 :::{scene}
-Sam and his wife Sarah are flying to his family in Melbourne for Christmas. Before they go, Sam writes to their neighbour, Herr Wolf.
+Sam and his wife Sarah are flying to his family in Sydney for Christmas. Before they go, Sam writes to their neighbour, Herr Wolf.
 :::
 
 A favour asks more than a warning, so Sam uses the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii) twice: *Wäre es möglich, dass …?* and *Könnten Sie …?* The dates come first, so Herr Wolf knows how big the favour is before he reads it.
@@ -127,7 +127,7 @@ Wäre es möglich, dass Sie in dieser Zeit unsere Post aus dem Briefkasten nehme
 Vielen Dank! Wir bringen Ihnen auch etwas aus Australien mit.
 
 Viele Grüße
-Sam Turner
+Sam Hall
 : Dear Mr Wolf,
 
 : My wife and I are flying to my family in Australia for Christmas. We'll be away from the twentieth of December to the fifth of January.
@@ -137,7 +137,7 @@ Sam Turner
 : Thank you very much! We'll bring you something back from Australia, too.
 
 : Best wishes,
-: Sam Turner
+: Sam Hall
 :::
 
 ## Summary
