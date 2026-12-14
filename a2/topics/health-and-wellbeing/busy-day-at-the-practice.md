@@ -6,7 +6,7 @@ tags: [phone calls, health, formal]
 myst:
   html_meta:
     description: "A2 German situation: a nurse at a busy practice takes a patient's message on the phone and passes it on to the doctor."
-    keywords: "german, a2, situations, busy day at the practice, taking a message on the phone, passing on a message, kann ich etwas ausrichten"
+    keywords: "a2, busy day at the practice, kann ich etwas ausrichten, am Apparat, Bescheid, zurückrufen, Auf Wiederhören"
     "property=og:title": "Busy day at the practice"
     "property=og:description": "A2 German situation: a nurse at a busy practice takes a patient's message on the phone and passes it on to the doctor."
     "property=og:type": "article"
