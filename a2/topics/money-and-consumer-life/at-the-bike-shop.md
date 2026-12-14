@@ -7,7 +7,7 @@ tags: [shopping, advice, formal]
 myst:
   html_meta:
     description: "A2 German situation: at a bike shop, the brakes don't work and a tyre is flat, and the mechanic helps choose between a repair and a new bike."
-    keywords: "german, a2, situations, at the bike shop, bike repair in german, fahrrad reparieren, asking a mechanic for advice"
+    keywords: "at the bike shop, bike shop, brakes, tyre, mechanic, bremsen, reifen, fahrrad"
     "property=og:title": "At the bike shop"
     "property=og:description": "A2 German situation: at a bike shop, the brakes don't work and a tyre is flat, and the mechanic helps choose between a repair and a new bike."
     "property=og:type": "article"
