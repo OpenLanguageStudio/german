@@ -7,7 +7,7 @@ tags: [travel, leisure, formal]
 myst:
   html_meta:
     description: "A2 German situation: a weekend in Dresden, and a visit to the tourist office to ask about a walking tour and a day trip by boat."
-    keywords: "german, a2, situations, at the tourist office, asking for tips in german, day trip, touristeninformation dialogue"
+    keywords: "at the tourist office, tourist office, stadtplan, walking tour, rundgang, dresden, pillnitz, touristeninformation"
     "property=og:title": "At the tourist office"
     "property=og:description": "A2 German situation: a weekend in Dresden, and a visit to the tourist office to ask about a walking tour and a day trip by boat."
     "property=og:type": "article"
@@ -52,8 +52,8 @@ maria: Ja, fahren Sie mit dem Schiff nach Pillnitz. Dort gibt es ein schönes Sc
 : Yes, take the boat to Pillnitz. There's a beautiful palace there with a big park.
 arun: Mit dem Schiff, das klingt gut. Wissen Sie, ob das Schloss am Sonntag geöffnet ist?
 : By boat, that sounds good. Do you know if the palace is open on Sunday?
-maria: Der Park ist jeden Tag geöffnet. Auf der Rückseite stehen alle Öffnungszeiten.
-: The park is open every day. All the opening times are on the back.
+maria: Der Park ist jeden Tag geöffnet. Die Öffnungszeiten vom Schloss stehen im Internet.
+: The park is open every day. The palace opening times are online.
 arun: Können Sie mir auch sagen, wann das letzte Schiff zurückfährt?
 : Can you also tell me when the last boat comes back?
 maria: Um halb sechs. Am Wochenende sind die Schiffe oft voll, also buchen Sie am besten heute.
