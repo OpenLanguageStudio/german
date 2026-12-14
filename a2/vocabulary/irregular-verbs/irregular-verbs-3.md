@@ -166,8 +166,8 @@ Wir haben viel zusammen unternommen.
 Ich rate dir, früh zu kommen.
 : I'd advise you to come early.
 
-Rätst du mal, wer gekommen ist?
-: Can you guess who's come?
+Was rätst du mir, Tee oder Kaffee?
+: What would you advise me, tea or coffee?
 
 Elif rät mir, einen Businessplan zu schreiben.
 : Elif advises me to write a business plan.
