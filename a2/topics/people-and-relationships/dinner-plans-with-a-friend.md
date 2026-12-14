@@ -42,8 +42,8 @@ sam: Tut mir leid, dass ich so kurzfristig absage. Hast du schon eingekauft?
 arun: Nur Linsen und Reis. Die können warten.
 : Only lentils and rice. They can wait.
 
-sam: Können wir das Essen auf nächste Woche verschieben? Wäre Samstag auch möglich?
-: Can we move the dinner to next week? Would Saturday be possible too?
+sam: Können wir das Essen verschieben? Wäre Samstag vielleicht möglich?
+: Can we move the dinner? Would Saturday perhaps be possible?
 arun: Am Samstag habe ich leider schon etwas vor. Wie wäre es mit Sonntag?
 : I'm afraid I've already got plans on Saturday. How about Sunday?
 sam: Sonntag passt mir gut. Aber erst abends, morgens spiele ich Fußball.
@@ -63,7 +63,7 @@ sam: Mache ich. Danke, Arun, bis Sonntag!
 
 - *Es tut mir wirklich leid, aber ich muss für Freitag leider absagen.* comes straight after the hello, so the bad news is not left hanging.
 - *Am Montag kommt eine neue Version von unserer App, deshalb muss ich am Freitag lange arbeiten.* gives a short, real reason.
-- *Können wir das Essen auf nächste Woche verschieben?* moves the dinner rather than dropping it.
+- *Können wir das Essen verschieben?* moves the dinner rather than dropping it.
 - *Und beim nächsten Mal bringe ich den Nachtisch mit, versprochen.* makes up for it with a promise.
 
 ## Related articles
