@@ -16,7 +16,7 @@ myst:
 (a2-topics-first-day-at-work)=
 # First day at work
 
-It is Arun's first day as head of engineering at a solar company in Adlershof. His colleague Tobias shows him the way round the building, then explains the printer and the coffee machine.
+It is Arun's first day at work as head of engineering at a solar company in Adlershof. His colleague Tobias shows him the way round the building, then explains the printer and the coffee machine.
 
 :::{audio-examples}
 :track: a2/topics/first-day-at-work

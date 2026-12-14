@@ -6,7 +6,7 @@ tags: [food and drink, informal]
 myst:
   html_meta:
     description: "A2 German situation: a friend talks you through his mother's recipe for small cheese pancakes, step by step, and you check each step as you cook."
-    keywords: "cooking with friends, zusammen kochen, zuerst, danach, zum schluss, ist das so richtig, vorsicht"
+    keywords: "cooking with friends, cooking together, zusammen kochen, zuerst, danach, zum schluss, ist das so richtig, vorsicht"
     "property=og:title": "Cooking with friends"
     "property=og:description": "A2 German situation: a friend talks you through his mother's recipe for small cheese pancakes, step by step, and you check each step as you cook."
     "property=og:type": "article"
@@ -15,7 +15,7 @@ myst:
 (a2-topics-cooking-with-friends)=
 # Cooking with friends
 
-Julia and her friend Roman are cooking in the kitchen of her shared flat in Wedding. Roman is showing her how to make syrniki, small Ukrainian cheese pancakes from his mother's recipe, and Julia does each step herself.
+Julia and her friend Roman are cooking together in the kitchen of her shared flat in Wedding. Roman is showing her how to make syrniki, small Ukrainian cheese pancakes from his mother's recipe, and Julia does each step herself.
 
 :::{audio-examples}
 :track: a2/topics/cooking-with-friends

@@ -16,7 +16,7 @@ myst:
 (a2-topics-flat-viewing)=
 # Flat viewing
 
-After eight years in a shared flat, Max wants a flat of his own. He is viewing a two-room flat in Schöneberg, and the landlady, Maria Berger, shows him round.
+After eight years in a shared flat, Max wants a flat of his own. At a flat viewing in Schöneberg, the landlady, Maria Berger, shows him round a two-room flat.
 
 :::{audio-examples}
 :track: a2/topics/flat-viewing

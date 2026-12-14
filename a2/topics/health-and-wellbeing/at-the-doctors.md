@@ -16,7 +16,7 @@ myst:
 (a2-topics-at-the-doctors)=
 # At the doctor's
 
-Maria has had a sore throat and a cough for a week. At the practice in Steglitz, Dr Sarah Neumann asks about her symptoms, examines her and gives her some advice.
+Maria has had a sore throat and a cough for a week. At the doctor's in Steglitz, Dr Sarah Neumann asks about her symptoms, examines her and gives her some advice.
 
 :::{audio-examples}
 :track: a2/topics/at-the-doctors

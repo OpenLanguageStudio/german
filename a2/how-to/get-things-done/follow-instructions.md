@@ -18,13 +18,6 @@ Following instructions in German, for a recipe, a machine or a task at work, mea
 
 Spoken instructions come as an order in the [imperative](#a1-grammar-verbs-imperativ) {level}`A1`, such as *Rühr um!*, or as a plain statement, such as *Du rührst um*. Both give the same step. Written instructions are different. A recipe in German or a manual often leaves out the person, and the verb goes to the end in its basic form. People read these aloud just as they are written.
 
-:::{admonition} When to use it
-:class: note
-- [Cooking with friends](#a2-topics-cooking-with-friends)
-- [New washing machine](#a2-topics-new-washing-machine)
-- [First day at work](#a2-topics-first-day-at-work)
-:::
-
 ## Catching the steps
 
 | Phrase | Notes |

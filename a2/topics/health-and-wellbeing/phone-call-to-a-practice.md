@@ -7,7 +7,7 @@ tags: [appointments, phone calls]
 myst:
   html_meta:
     description: "A2 German situation: a phone call to a doctor's practice to move an appointment, and an indirect question about an earlier time."
-    keywords: "a2, phone call to a practice, verschieben, wann würde es Ihnen denn passen, Auf Wiederhören, am Apparat"
+    keywords: "a2, phone call to a practice, phone call to the practice, verschieben, wann würde es Ihnen denn passen, Auf Wiederhören, am Apparat"
     "property=og:title": "Phone call to a practice"
     "property=og:description": "A2 German situation: a phone call to a doctor's practice to move an appointment, and an indirect question about an earlier time."
     "property=og:type": "article"

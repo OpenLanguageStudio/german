@@ -16,7 +16,7 @@ myst:
 (a2-topics-moving-to-a-new-city)=
 # Moving to a new city
 
-Max and Roman are having a coffee after a photo shoot at Max's agency in Kreuzberg. Roman asks why Max left Stuttgart for Berlin eight years ago, and Max explains his choice.
+Max and Roman are having a coffee after a photo shoot at Max's agency in Kreuzberg. Roman asks Max about moving to a new city, why he left Stuttgart for Berlin eight years ago, and Max explains his choice.
 
 :::{audio-examples}
 :track: a2/topics/moving-to-a-new-city

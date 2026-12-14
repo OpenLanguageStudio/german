@@ -18,13 +18,6 @@ Indirect questions in German put a question inside a polite frame, such as *Kön
 
 As in English, a frame makes a question softer. "Where is the post office?" becomes "Can you tell me where the post office is?", and the German works the same way. A stranger, a counter or a phone call gets *Sie*. Friends and family get *du* and a few frames of their own. The same word order also says what someone does not know: *Ich weiß nicht, ob …*.
 
-:::{admonition} When to use it
-:class: note
-- [At the citizens' office](#a2-topics-at-the-citizens-office)
-- [Neighbour in the stairwell](#a2-topics-neighbour-in-the-stairwell)
-- [Phone call to a practice](#a2-topics-phone-call-to-a-practice)
-:::
-
 ## Asking strangers and staff
 
 | Phrase | Notes |

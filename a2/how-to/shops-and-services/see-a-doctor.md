@@ -25,12 +25,6 @@ Before reading this article, make sure you are comfortable with:
 - [Make an appointment](#a1-how-to-make-an-appointment) {level}`A1`
 :::
 
-:::{admonition} When to use it
-:class: note
-- [At the doctor's](#a2-topics-at-the-doctors)
-- [At the pharmacy](#a2-topics-at-the-pharmacy)
-:::
-
 ## Checking in at reception
 
 The first sentence at the desk is the appointment time, or that there is no appointment. A new patient also hands over the health insurance card.

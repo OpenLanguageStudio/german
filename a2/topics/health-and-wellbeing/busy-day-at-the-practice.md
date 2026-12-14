@@ -15,7 +15,7 @@ myst:
 (a2-topics-busy-day-at-the-practice)=
 # Busy day at the practice
 
-It is a busy Monday at Dr Neumann's practice in Steglitz. Lina takes a call from the patient Roman Petrenko, who wants to speak to the doctor, and later passes his message on to Sarah.
+It is Monday, a busy day at the practice of Dr Neumann in Steglitz. Lina takes a call from the patient Roman Petrenko, who wants to speak to the doctor, and later passes his message on to Sarah.
 
 :::{audio-examples}
 :track: a2/topics/busy-day-at-the-practice

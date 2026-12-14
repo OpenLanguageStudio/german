@@ -16,7 +16,7 @@ myst:
 (a2-topics-at-the-pharmacy)=
 # At the pharmacy
 
-Sam has a bad cough and a prescription from the doctor. At a pharmacy in Lichterfelde he hands it in, then asks the pharmacist for something that will help him sleep through the night.
+Sam has a bad cough and a prescription from the doctor. At the pharmacy in Lichterfelde he hands it in, then asks the pharmacist for something that will help him sleep through the night.
 
 :::{audio-examples}
 :track: a2/topics/at-the-pharmacy

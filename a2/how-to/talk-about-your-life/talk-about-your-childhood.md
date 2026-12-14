@@ -18,13 +18,6 @@ Talking about childhood in German mixes three past forms. The Perfekt says what 
 
 Most childhood stories open with *Als ich klein war* "when I was little". [*Als*](#a2-grammar-sub-clauses-nebensatz-wenn) is the "when" for one time in the past that is over, and the verb after it goes to the end. The past itself is the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1` with *war* and *hatte*, as on [Talk about the past](#a1-how-to-talk-about-the-past) {level}`A1`. Childhood adds the [modal verbs in the past](#a2-grammar-verbs-modalverben-praeteritum), because so much of it was about rules and wishes.
 
-:::{admonition} When to use it
-:class: note
-- [Family photos](#a2-topics-family-photos)
-- [Visit to a home town](#a2-topics-visit-to-a-home-town)
-- [Party at a friend's flat](#a2-topics-party-at-a-friends-flat)
-:::
-
 ## Saying where & how it was
 
 | Phrase | Notes |

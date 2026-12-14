@@ -6,7 +6,7 @@ tags: [plans and invitations, food and drink, informal]
 myst:
   html_meta:
     description: "A2 German situation: two friends plan a Saturday barbecue in the park, suggest a place and a time, turn one idea down and share out the jobs."
-    keywords: "grillen im park, wie wäre es mit, einverstanden, abgemacht, wer kümmert sich um, tempelhofer feld"
+    keywords: "barbecue in the park, grillen im park, wie wäre es mit, einverstanden, abgemacht, wer kümmert sich um, tempelhofer feld"
     "property=og:title": "Barbecue in the park"
     "property=og:description": "A2 German situation: two friends plan a Saturday barbecue in the park, suggest a place and a time, turn one idea down and share out the jobs."
     "property=og:type": "article"
@@ -15,7 +15,7 @@ myst:
 (a2-topics-barbecue-in-the-park)=
 # Barbecue in the park
 
-Deniz and Max are drawing together at the café on the Landwehrkanal on a sunny Saturday morning. Deniz wants to get their friends together for a barbecue next weekend, and the two of them plan it.
+Deniz and Max are drawing together at the café on the Landwehrkanal on a sunny Saturday morning. Deniz wants to get their friends together for a barbecue in the park next weekend, and the two of them plan it.
 
 :::{audio-examples}
 :track: a2/topics/barbecue-in-the-park

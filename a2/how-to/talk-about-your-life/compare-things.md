@@ -18,13 +18,6 @@ Comparing things in German takes one ending, *-er*, and two small words, *als* a
 
 Most comparisons help with a choice: which flat, which train, which jacket. The forms come from the [comparative and the superlative](#a2-grammar-adjectives-komparativ-superlativ). In conversation, people often choose the gentler pattern. *Nicht so teuer wie* is softer than a plain "cheaper", and *gefällt mir besser* gives a taste, not a fact.
 
-:::{admonition} When to use it
-:class: note
-- [Moving to a new city](#a2-topics-moving-to-a-new-city)
-- [Buying a phone](#a2-topics-buying-a-phone)
-- [Weekend trip with friends](#a2-topics-weekend-trip-with-friends)
-:::
-
 ## Comparing two things
 
 | Phrase | Notes |

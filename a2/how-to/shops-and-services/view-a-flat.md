@@ -18,12 +18,6 @@ Viewing a flat in German means asking about the money, the date and what comes w
 
 At a *Wohnungsbesichtigung* (flat viewing), the rent comes first. A German flat advert usually gives two figures. The *Kaltmiete* is the rent alone, and the *Nebenkosten* are the extra costs for heating, water and rubbish collection. Together they make the *Warmmiete*. A landlord or an agent uses *Sie*. A room in a shared flat, a *WG*, is usually viewed with *du*.
 
-:::{admonition} When to use it
-:class: note
-- [Flat viewing](#a2-topics-flat-viewing)
-- [Room in a shared flat](#a2-topics-room-in-a-shared-flat)
-:::
-
 ## Asking about the flat
 
 *Wie hoch ist …?* asks for an amount of money, such as the rent or the *Kaution* (deposit). *Ab wann …?* asks for the first day, with [*ab*](#a2-grammar-prepositions-temporale-praepositionen) and a date.

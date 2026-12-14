@@ -18,13 +18,6 @@ Asking for advice in a shop in German starts with the need, not the product. A s
 
 The customer says what the thing is for, who it is for and what it may cost. The assistant asks questions to narrow the choice, and the last step is usually a comparison of two models. To be advised in a shop is *sich beraten lassen*, and staff in most shops use *Sie*.
 
-:::{admonition} When to use it
-:class: note
-- [Buying a phone](#a2-topics-buying-a-phone)
-- [Buying a present](#a2-topics-buying-a-present)
-- [At the bike shop](#a2-topics-at-the-bike-shop)
-:::
-
 ## Describing what is needed
 
 The first sentence names a use or a person. *Ich suche etwas* leaves the product open for the assistant to suggest.

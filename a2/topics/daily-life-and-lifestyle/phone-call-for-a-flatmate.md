@@ -15,7 +15,7 @@ myst:
 (a2-topics-phone-call-for-a-flatmate)=
 # Phone call for a flatmate
 
-Lukas is alone in his shared flat in Moabit when Arun Mehta from the chess club phones for his flatmate Jonas. Lukas takes a message on the phone and then passes it on to Jonas in a voice message.
+Lukas is at home in Moabit when a phone call for a flatmate comes in. Arun Mehta from the chess club wants Jonas, so Lukas takes a message and passes it on in a voice message.
 
 :::{audio-examples}
 :track: a2/topics/phone-call-for-a-flatmate

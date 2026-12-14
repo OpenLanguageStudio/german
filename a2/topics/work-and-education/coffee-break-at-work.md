@@ -17,7 +17,7 @@ myst:
 (a2-topics-coffee-break-at-work)=
 # Coffee break at work
 
-It is Monday morning at Anpfiff, the startup in Friedrichshain. Sam meets his colleague Lukas at the coffee machine, hears his news from the weekend and tells him about the new colleague.
+It is Monday morning at Anpfiff, the startup in Friedrichshain. On a coffee break at work, Sam hears his colleague Lukas's news from the weekend and tells him about the new colleague.
 
 :::{audio-examples}
 :track: a2/topics/coffee-break-at-work

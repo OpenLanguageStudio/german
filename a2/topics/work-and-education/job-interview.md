@@ -16,7 +16,7 @@ myst:
 (a2-topics-job-interview)=
 # Job interview
 
-Lukas will finish his master's next year and has applied for a job as a software developer at a solar company in Adlershof. In the interview, the head of engineering, Arun Mehta, asks about his studies, his experience and his choice.
+Lukas will finish his master's next year and has applied for a job as a software developer at a solar company in Adlershof. In the job interview, the head of engineering, Arun Mehta, asks about his studies, his experience and his choice.
 
 :::{audio-examples}
 :track: a2/topics/job-interview

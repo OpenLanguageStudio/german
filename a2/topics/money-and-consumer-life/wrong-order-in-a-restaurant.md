@@ -1,7 +1,6 @@
 ---
 how-to:
   - /a2/how-to/shops-and-services/point-out-a-problem.md
-  - /a1/how-to/shops-and-services/pay-the-bill.md
 skills: [a2-shops-and-services]
 tags: [food and drink, politeness, formal]
 myst:

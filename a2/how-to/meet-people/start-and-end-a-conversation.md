@@ -18,13 +18,6 @@ Small talk in German follows three steps: a first question, more questions that 
 
 The greeting is the same as in [Say hello and goodbye](#a1-how-to-say-hello-and-goodbye). The harder part is what comes after it. The easiest way to start a conversation in German is a question about something both people share: the place, the event or the weather. The other person can answer it at once. A conversation with a stranger starts with *Sie*.
 
-:::{admonition} When to use it
-:class: note
-- [Party at a friend's flat](#a2-topics-party-at-a-friends-flat)
-- [Neighbour in the stairwell](#a2-topics-neighbour-in-the-stairwell)
-- [Coffee break at work](#a2-topics-coffee-break-at-work)
-:::
-
 ## Opening a conversation
 
 German conversation starters are usually short questions about the moment. A question that ends in *oder?* asks the other person to agree, so any answer already starts the conversation.

@@ -16,7 +16,7 @@ myst:
 (a2-topics-meeting-a-new-classmate)=
 # Meeting a new classmate
 
-It is the first break on the first evening of a German course. Arun sits down next to another student, Sam, and the two talk about their work, their studies and why they are learning German.
+It is the first break on the first evening of a German course. Arun is meeting a new classmate, Sam, and the two talk about their work, their studies and why they are learning German.
 
 :::{audio-examples}
 :track: a2/topics/meeting-a-new-classmate
