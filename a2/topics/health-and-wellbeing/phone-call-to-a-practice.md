@@ -7,7 +7,7 @@ tags: [appointments, phone calls]
 myst:
   html_meta:
     description: "A2 German situation: a phone call to a doctor's practice to move an appointment, and an indirect question about an earlier time."
-    keywords: "german, a2, situations, phone call to a practice, moving a doctor's appointment, termin verschieben, german dialogue"
+    keywords: "a2, phone call to a practice, verschieben, wann würde es Ihnen denn passen, Auf Wiederhören, am Apparat"
     "property=og:title": "Phone call to a practice"
     "property=og:description": "A2 German situation: a phone call to a doctor's practice to move an appointment, and an indirect question about an earlier time."
     "property=og:type": "article"
@@ -51,8 +51,12 @@ lina: Nein, bitte kommen Sie ohne Frühstück. Die Ärztin möchte Ihr Blut unte
 
 lina: Also, Montag um halb elf. Danke, dass Sie Bescheid sagen.
 : So, Monday at half past ten. Thanks for letting us know.
-arun: Ich danke Ihnen. Auf Wiederhören!
-: Thank you. Goodbye!
+arun: Soll ich noch etwas mitbringen?
+: Should I bring anything else?
+lina: Nur Ihre Gesundheitskarte, bitte.
+: Just your health insurance card, please.
+arun: Natürlich. Ich danke Ihnen. Auf Wiederhören!
+: Of course. Thank you. Goodbye!
 lina: Auf Wiederhören, Herr Mehta.
 : Goodbye, Mr Mehta.
 :::
