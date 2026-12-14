@@ -4,10 +4,10 @@ tags: [describing people, adjective]
 skills: [a2-everyday-words]
 myst:
   html_meta:
-    description: "Twenty German words for how people look and what they are like: face, hair, beard and glasses, and adjectives from blond to sympathisch."
+    description: "Twenty-one German words for how people look and what they are like: face, hair, beard and glasses, and adjectives from blond to sympathisch."
     keywords: "appearance, character, describing people, Haar, Brille, Bart, sympathisch, fleißig"
     "property=og:title": "Appearance and character"
-    "property=og:description": "Twenty German words for how people look and what they are like: face, hair, beard and glasses, and adjectives from blond to sympathisch."
+    "property=og:description": "Twenty-one German words for how people look and what they are like: face, hair, beard and glasses, and adjectives from blond to sympathisch."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
