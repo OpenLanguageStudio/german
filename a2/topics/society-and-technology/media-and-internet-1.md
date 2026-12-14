@@ -24,7 +24,7 @@ myst:
 | {stack}`die Zeitschrift \| the magazine` | {stack}`die Zeitschriften \| the magazines` |
 | {stack}`das Radio \| the radio` | {stack}`die Radios \| the radios` |
 | {stack}`die Sendung \| the programme, the show` | {stack}`die Sendungen \| the programmes, the shows` |
-| {stack}`das Programm \| the channel, the TV guide` | {stack}`die Programme \| the channels` |
+| {stack}`das Programm \| the schedule, the TV listings` | {stack}`die Programme \| the schedules` |
 | {stack}`die Serie \| the series` | {stack}`die Serien \| the series` |
 | {stack}`die Webseite \| the website, the web page` | {stack}`die Webseiten \| the websites, the web pages` |
 | {stack}`die Homepage \| the home page` | {stack}`die Homepages \| the home pages` |
