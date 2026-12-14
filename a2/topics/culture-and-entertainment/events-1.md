@@ -5,7 +5,7 @@ skills: [a2-everyday-words]
 myst:
   html_meta:
     description: "Twenty German words for events: die Ausstellung, das Festival and der Wettbewerb, the band on the stage and the fans, with stattfinden and teilnehmen."
-    keywords: "events, festival, german nouns, Veranstaltung, Ausstellung, Wettbewerb, Eintritt, teilnehmen"
+    keywords: "events, festival, Veranstaltung, Ausstellung, Wettbewerb, Eintritt, teilnehmen"
     "property=og:title": "Events"
     "property=og:description": "Twenty German words for events: die Ausstellung, das Festival and der Wettbewerb, the band on the stage and the fans, with stattfinden and teilnehmen."
     "property=og:type": "article"
@@ -147,8 +147,8 @@ Das Publikum klatscht nach jedem Lied.
 Am Ende haben alle laut geklatscht.
 : At the end everyone clapped loudly.
 
-Im Theater klatscht man erst am Ende.
-: In the theatre you only clap at the end.
+Im Theater klatscht man meistens erst am Ende.
+: In the theatre you usually only clap at the end.
 
 Die Karten für das Festival sind sehr teuer.
 : The tickets for the festival are very expensive.
