@@ -11,4 +11,6 @@ Verbs that always take the same preposition, with the case after it, ten to a pa
 :maxdepth: 1
 
 prepositional-verbs-1
+prepositional-verbs-2
+prepositional-verbs-3
 ```
