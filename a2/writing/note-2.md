@@ -48,14 +48,14 @@ Paul,
 
 Anruf von Herrn Braun, heute um halb drei. Er konnte dich auf dem Handy nicht erreichen. Es geht um das Fenster in deinem Zimmer. Der Handwerker kommt am Donnerstag zwischen acht und zehn Uhr. Ist da jemand zu Hause?
 
-Bitte ruf Herrn Braun heute noch unter null drei null, zwei acht vier, sechs neun eins zurück. Ich bin am Donnerstag leider nicht da.
+Bitte ruf Herrn Braun heute noch unter null drei null, zwei drei eins zwei fünf, sechs neun eins zurück. Ich bin am Donnerstag leider nicht da.
 
 Julia
 : Paul,
 
 : Call from Mr Braun, today at half past two. He couldn't reach you on your mobile. It's about the window in your room. The workman is coming on Thursday between eight and ten. Will someone be at home?
 
-: Please call Mr Braun back today on 030 284 691. Unfortunately I'm not here on Thursday.
+: Please call Mr Braun back today on 030 23125 691. Unfortunately I'm not here on Thursday.
 
 : Julia
 :::
@@ -81,14 +81,14 @@ Sarah,
 
 Anruf von Dr. Weber aus dem Krankenhaus, um zehn nach elf. Es geht um Herrn Albrecht. Die Ergebnisse vom Bluttest sind da. Dr. Weber möchte sie mit dir besprechen.
 
-Er ist bis vierzehn Uhr im Büro. Bitte ruf ihn unter null drei null, acht vier fünf, zwei zwei null zurück. Danach ist er im OP. Wenn er dich nicht erreicht, ruft er morgen früh noch mal an.
+Er ist bis vierzehn Uhr im Büro. Bitte ruf ihn unter null drei null, zwei drei eins zwei fünf, zwei zwei null zurück. Danach ist er im OP. Wenn er dich nicht erreicht, ruft er morgen früh noch mal an.
 
 Lina
 : Sarah,
 
 : Call from Dr Weber at the hospital, at ten past eleven. It's about Mr Albrecht. The blood test results are in. Dr Weber would like to go through them with you.
 
-: He's in his office until two o'clock. Please call him back on 030 845 220. After that he's in surgery. If he can't reach you, he'll call again tomorrow morning.
+: He's in his office until two o'clock. Please call him back on 030 23125 220. After that he's in surgery. If he can't reach you, he'll call again tomorrow morning.
 
 : Lina
 :::
