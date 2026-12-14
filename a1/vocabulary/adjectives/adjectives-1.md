@@ -31,7 +31,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/adjectives-1
-:presenters: emilia
+:presenters: lana
 :title: Adjektive: Top 10
 :title-en: Adjectives: Top 10
 :tags: adjective

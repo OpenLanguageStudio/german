@@ -41,7 +41,7 @@ These questions come from staff and officials, so they use *Sie*. The answers ca
 *Ihr* (your) changes with the word it goes with, as [Possessive articles](#a1-grammar-articles-possessivartikel) explains,
 
 :::{ol-examples}
-:presenters: lina
+:presenters: sarah
 Wie ist {article}`Ihr` Name?
 : What's your name?
 
@@ -54,7 +54,7 @@ because *der Name* is {term}`masculine` and *die Adresse* is {term}`feminine`.
 :::{audio-examples}
 :track: a1/how-to/give-your-personal-details-questions
 :mode: examples
-:presenters: lina
+:presenters: sarah
 :title: Wie ist Ihr Name?
 :title-en: What's your name?
 :tags: personal details, formal

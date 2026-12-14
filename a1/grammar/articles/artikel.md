@@ -20,7 +20,7 @@ German articles are the small words in front of a noun: *der*, *die* or *das* fo
 Every German {term}`noun` has a {term}`gender`: {term}`masculine`, {term}`feminine` or {term}`neuter`. The article shows the gender. For example,
 
 :::{ol-examples}
-:presenters: emilia
+:presenters: lana
 {article}`Der` Tisch ist neu.
 : The table is new.
 
@@ -53,7 +53,7 @@ The {term}`definite article` means "the". It points to a specific thing, one tha
 
 :::{audio-examples}
 :track: a1/grammar/bestimmter-artikel
-:presenters: emilia
+:presenters: lana
 :title: Der bestimmte Artikel
 :title-en: The definite article
 :tags: definite article, gender

@@ -20,7 +20,7 @@ German modal verbs add a meaning to another verb: a wish, an ability, a need, a 
 A {term}`modal verb` stands in second place in the sentence, and the other verb goes to the very end as an {term}`infinitive`,
 
 :::{ol-examples}
-:presenters: lukas
+:presenters: arun
 Wir {verb}`können` morgen zusammen {verb}`lernen`.
 : We can study together tomorrow.
 :::
@@ -32,7 +32,7 @@ The two verbs frame the rest of the sentence, a pattern called the {term}`Satzkl
 Each modal verb has one form for *ich* and *er*, *sie*, *es*, with no ending,
 
 :::{ol-examples}
-:presenters: lukas
+:presenters: arun
 Ich {verb}`kann` gut kochen.
 : I can cook well.
 
@@ -69,7 +69,7 @@ The other forms take the endings of [regular verbs](#a1-grammar-verbs-regelmaess
 
 :::{audio-examples}
 :track: a1/grammar/modalverben
-:presenters: max
+:presenters: arun
 :title: Das Modalverb möchten
 :title-en: The modal verb möchten
 :tags: modal verb
@@ -120,7 +120,7 @@ Ich möchte bitte bezahlen.
 
 :::{audio-examples}
 :track: a1/grammar/modalverben-can
-:presenters: lukas
+:presenters: arun
 :title: Das Modalverb können
 :title-en: The modal verb können
 :tags: modal verb
@@ -171,7 +171,7 @@ Hier kann man gut Fußball spielen.
 
 :::{audio-examples}
 :track: a1/grammar/modalverben-must
-:presenters: lina
+:presenters: sarah
 :title: Das Modalverb müssen
 :title-en: The modal verb müssen
 :tags: modal verb
@@ -226,7 +226,7 @@ Avoid *will* when ordering or asking for something. *Ich will einen Kaffee* soun
 
 :::{audio-examples}
 :track: a1/grammar/modalverben-want
-:presenters: emilia
+:presenters: lana
 :title: Das Modalverb wollen
 :title-en: The modal verb wollen
 :tags: modal verb
@@ -281,7 +281,7 @@ Ich will heute früh ins Bett gehen.
 
 :::{audio-examples}
 :track: a1/grammar/modalverben-may
-:presenters: roman
+:presenters: lana
 :title: Das Modalverb dürfen
 :title-en: The modal verb dürfen
 :tags: modal verb

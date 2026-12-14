@@ -127,7 +127,7 @@ Kann ich die Jacke umtauschen?
 Between friends the question is *Wie findest du …?* The answer uses *stehen* for the look and *passen* for the size, with the person in the [dative](#a1-grammar-cases-dativ).
 
 :::{ol-examples}
-:presenters: emilia
+:presenters: lana
 Das Kleid {verb}`steht` {pronoun}`dir` gut.
 : The dress suits you.
 
@@ -138,7 +138,7 @@ Die Jacke {verb}`passt` {pronoun}`dir` gut.
 :::{audio-examples}
 :track: a1/how-to/shop-for-clothes-together
 :mode: examples
-:presenters: emilia
+:presenters: lana
 :title: Zusammen Kleidung kaufen
 :title-en: Shop for clothes together
 :tags: clothes, opinions, informal

@@ -1,5 +1,39 @@
 ---
 menu_style: group
+skills:
+  - id: a2-cases-and-prepositions
+    kind: know
+    text: "Two objects, route prepositions and verbs of position."
+  - id: a2-adjectives-and-pronouns
+    kind: know
+    text: "Adjective endings, comparisons and indefinite pronouns."
+  - id: a2-clauses
+    kind: know
+    text: "Subordinate and relative clauses, purpose, and answering with doch."
+  - id: a2-verbs
+    kind: know
+    text: "Reflexive verbs, verbs with prepositions, past modals and the Konjunktiv II."
+  - id: a2-everyday-words
+    kind: know
+    text: "Words for work, study, health, travel, media and the home."
+  - id: a2-meet-people
+    kind: can
+    text: "Keep a conversation going, react to news and say no politely."
+  - id: a2-talk-about-life
+    kind: can
+    text: "Describe people, past events and work, and give reasons."
+  - id: a2-shops-and-services
+    kind: can
+    text: "See a doctor, use a bank and point out a problem."
+  - id: a2-get-around
+    kind: can
+    text: "Describe a route and follow travel announcements."
+  - id: a2-time-and-plans
+    kind: can
+    text: "Plan an activity together and move an appointment."
+  - id: a2-get-things-done
+    kind: can
+    text: "Ask politely, give advice and pass on a message."
 html_theme.sidebar_secondary.remove:
 ---
 
@@ -10,20 +44,13 @@ A2 starts where A1 ends, with the basic sentence and everyday words in place. It
 
 ## What learners know
 
-- The accusative and dative in depth, with the prepositions that take them.
-- Adjective endings, and comparisons with *als* and *wie*.
-- Subordinate clauses with *weil*, *dass*, *wenn* and *als*, and relative clauses.
-- Polite wishes and advice with the Konjunktiv II.
-- Reflexive verbs, and verbs that take a fixed preposition.
+:::{skills} know
+:::
 
 ## What learners can do
 
-- Describe daily life, family, work and surroundings in simple terms.
-- Compare people, places and things.
-- Give simple reasons for a choice or a plan.
-- Make polite requests and give simple advice.
-- Ask indirect questions, such as *Können Sie mir sagen, wo der Bahnhof ist?*
-- Understand short, clear texts and conversations on familiar topics.
+:::{skills} can
+:::
 
 ```{toctree}
 :maxdepth: 2

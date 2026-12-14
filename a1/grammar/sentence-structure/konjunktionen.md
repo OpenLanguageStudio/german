@@ -20,7 +20,7 @@ The conjunctions *und*, *oder*, *aber* and *denn* join short German sentences in
 A {term}`conjunction` is a word that joins words or sentences. These four stand outside both sentences they join, in a place before the first place, often called position zero. So they change nothing in either sentence. Each half keeps its normal [word order](#a1-grammar-sentence-structure-wortstellung), with the verb in second place. For example,
 
 :::{ol-examples}
-:presenters: maria
+:presenters: lana
 Ich trinke Kaffee {conj}`und` er {verb}`trinkt` Tee.
 : I drink coffee and he drinks tea.
 
@@ -44,7 +44,7 @@ Ich bleibe zu Hause, {conj}`denn` ich {verb}`bin` krank.
 *Und* and *oder* also join single words, and then they need no comma. *Aber* can join two adjectives, with a comma before it. For example,
 
 :::{ol-examples}
-:presenters: maria
+:presenters: lana
 Wir kaufen Brot {conj}`und` Käse.
 : We buy bread and cheese.
 
@@ -54,7 +54,7 @@ Das Hotel ist klein, {conj}`aber` schön.
 
 :::{audio-examples}
 :track: a1/grammar/konjunktionen
-:presenters: maria
+:presenters: lana
 :title: Konjunktionen und, oder, aber, denn
 :title-en: Conjunctions und, oder, aber, denn
 :tags: conjunction, main clause

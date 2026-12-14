@@ -47,7 +47,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/countries-and-languages-oceania-1
-:presenters: max
+:presenters: sarah
 :title: Länder und Sprachen: Ozeanien
 :title-en: Countries and languages: Oceania
 :tags: introductions, travel
@@ -55,14 +55,14 @@ myst:
 Ozeanien hat viele Inseln und viele Sprachen.
 : Oceania has many islands and many languages.
 
-Sam Turner kommt aus Australien und lebt in Berlin.
-: Sam Turner is from Australia and lives in Berlin.
+Sam Hall kommt aus Australien und lebt in Berlin.
+: Sam Hall is from Australia and lives in Berlin.
 
 Er ist Australier und spricht Englisch und Deutsch.
 : He's Australian and speaks English and German.
 
-Seine Schwester ist Australierin und wohnt in Melbourne.
-: His sister is Australian and lives in Melbourne.
+Seine Schwester ist Australierin und wohnt in Sydney.
+: His sister is Australian and lives in Sydney.
 
 Viele junge Deutsche reisen nach Australien.
 : Many young Germans travel to Australia.

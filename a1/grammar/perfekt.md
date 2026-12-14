@@ -96,7 +96,7 @@ Verbs that describe going from one place to another take *sein*: *gehen*, *fahre
 
 :::{audio-examples}
 :track: a1/grammar/perfekt-sein
-:presenters: deniz
+:presenters: sarah
 :title: Das Perfekt mit sein
 :title-en: The Perfekt with sein
 :tags: Perfekt, the past
@@ -151,7 +151,7 @@ Der Bus ist schon gefahren.
 As with the [modal verbs](#a1-grammar-verbs-modalverben), *ich* and *er*, *sie*, *es* share one form with no ending. The other forms add the endings of [regular verbs](#a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben) to *war* and *hatte*,
 
 :::{ol-examples}
-:presenters: maria
+:presenters: arun
 Er {verb}`war` in Berlin.
 : He was in Berlin.
 
@@ -173,7 +173,7 @@ Wir war{verb}`en` im Garten.
 
 :::{audio-examples}
 :track: a1/grammar/praeteritum-sein-haben
-:presenters: maria
+:presenters: arun
 :title: war und hatte
 :title-en: war and hatte
 :tags: Präteritum, the past

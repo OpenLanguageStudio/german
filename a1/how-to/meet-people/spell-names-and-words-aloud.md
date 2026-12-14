@@ -119,7 +119,7 @@ When the letters come too fast, *Noch einmal, bitte* and *Etwas langsamer, bitte
 :::{audio-examples}
 :track: a1/how-to/spell-names-and-words-aloud-questions
 :mode: examples
-:presenters: emilia
+:presenters: sarah
 :title: Wie schreibt man das?
 :title-en: How do you spell that?
 :tags: personal details, phone calls, formal

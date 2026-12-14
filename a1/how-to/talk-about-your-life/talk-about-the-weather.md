@@ -38,7 +38,7 @@ Talking about the weather in German needs one question, a few describing words a
 Weather verbs such as *regnen* (to rain) and *schneien* (to snow) take *es*, just as English takes *it*. German has no *-ing* form, so English *It's raining* is *Es regnet*, with no *ist*. Degrees take *sind*, because a number of degrees counts as more than one,
 
 :::{ol-examples}
-:presenters: emilia
+:presenters: arun
 Es {verb}`regnet`.
 : It's raining.
 
@@ -52,7 +52,7 @@ Es {verb}`sind` zwanzig Grad.
 :::{audio-examples}
 :track: a1/how-to/talk-about-the-weather
 :mode: examples
-:presenters: emilia
+:presenters: arun
 :title: Wie ist das Wetter?
 :title-en: What's the weather like?
 :tags: weather

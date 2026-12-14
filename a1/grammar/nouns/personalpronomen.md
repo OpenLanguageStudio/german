@@ -95,7 +95,7 @@ In the {term}`accusative <accusative case>`, *ich*, *du*, *wir* and *ihr* take n
 
 :::{audio-examples}
 :track: a1/grammar/personalpronomen-akkusativ
-:presenters: deniz
+:presenters: sam
 :title: Personalpronomen im Akkusativ
 :title-en: Personal pronouns in the accusative
 :tags: pronoun
@@ -146,7 +146,7 @@ In the {term}`dative <dative case>`, *ich* and *du* become *mir* and *dir*. The 
 
 :::{audio-examples}
 :track: a1/grammar/personalpronomen-dativ
-:presenters: lina
+:presenters: lana
 :title: Personalpronomen im Dativ
 :title-en: Personal pronouns in the dative
 :tags: pronoun
@@ -218,7 +218,7 @@ The same word has three meanings. Small *sie* is "she" or "they", and *Sie* with
 
 :::{audio-examples}
 :track: a1/grammar/man
-:presenters: tobias
+:presenters: arun
 :title: Das Pronomen man
 :title-en: The pronoun man
 :tags: pronoun

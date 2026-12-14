@@ -42,7 +42,7 @@ Strangers and staff get the *Sie* form, and friends get the *du* form with *noch
 
 ::::{tab-item} Formal (Sie)
 :::{ol-examples}
-:presenters: roman
+:presenters: arun
 {verb}`Können` {pronoun}`Sie` das bitte wiederholen?
 : Could you repeat that, please?
 
@@ -53,7 +53,7 @@ Strangers and staff get the *Sie* form, and friends get the *du* form with *noch
 
 ::::{tab-item} Informal (du)
 :::{ol-examples}
-:presenters: deniz
+:presenters: lana
 {verb}`Kannst` {pronoun}`du` das noch mal sagen?
 : Can you say that again?
 
@@ -75,7 +75,7 @@ Many Germans, especially in big cities, switch to English as soon as they hear a
 :::{audio-examples}
 :track: a1/how-to/ask-for-help-and-clarification
 :mode: examples
-:presenters: roman
+:presenters: arun
 :title: Nachfragen
 :title-en: Ask for clarification
 :tags: asking for help, politeness, formal
@@ -138,7 +138,7 @@ Vielen Dank, jetzt verstehe ich es.
 *Bedeuten* is for words. For people, German uses *meinen*, as in a question to a stranger about what they mean,
 
 :::{ol-examples}
-:presenters: lina
+:presenters: arun
 Was {verb}`meinen` {pronoun}`Sie`?
 : What do you mean?
 :::
@@ -146,7 +146,7 @@ Was {verb}`meinen` {pronoun}`Sie`?
 :::{audio-examples}
 :track: a1/how-to/ask-for-help-and-clarification-words
 :mode: examples
-:presenters: lina
+:presenters: arun
 :title: Nach Wörtern fragen
 :title-en: Ask about words
 :tags: asking for help
@@ -208,7 +208,7 @@ Between friends the questions get shorter, and *noch mal* replaces *noch einmal*
 :::{audio-examples}
 :track: a1/how-to/ask-for-help-and-clarification-informally
 :mode: examples
-:presenters: deniz
+:presenters: lana
 :title: Nachfragen mit du
 :title-en: Check with a friend
 :tags: asking for help, informal

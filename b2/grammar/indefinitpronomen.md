@@ -257,6 +257,5 @@ Click the link below to practice everything from this page with an interactive t
 :::{related-articles}
 b2-grammar-negation
 b2-grammar-relativsaetze-mit-wer
-a2-grammar-pronouns-pronomen-man-jemand-niemand
 a2-grammar-pronouns-pronomen-alles-etwas-nichts
 :::

@@ -42,7 +42,7 @@ Guests ask for the bill, and the staff usually take the money at the table. Two 
 *Wir würden gern zahlen* has the same shape as *Ich würde gern … nehmen* when [ordering](#a1-how-to-order-food-and-drink). *Würden gern* comes first, and the verb goes to the end. *Zahlen* and *bezahlen* both mean "to pay", and both are common here.
 
 :::{ol-examples}
-:presenters: lina
+:presenters: arun
 Wir würden gern {verb}`zahlen`.
 : We'd like to pay.
 :::
@@ -50,7 +50,7 @@ Wir würden gern {verb}`zahlen`.
 When each person pays for their own, they name it after *Ich zahle*. *Zahlen* takes the [accusative](#a1-grammar-cases-akkusativ), so a masculine drink or dish changes its article, and *der Kaffee* becomes *den Kaffee*.
 
 :::{ol-examples}
-:presenters: lina
+:presenters: arun
 Ich zahle nur {article}`den` Kaffee.
 : I'm only paying for the coffee.
 :::
@@ -58,7 +58,7 @@ Ich zahle nur {article}`den` Kaffee.
 :::{audio-examples}
 :track: a1/how-to/pay-the-bill
 :mode: examples
-:presenters: lina
+:presenters: arun
 :title: Die Rechnung bezahlen
 :title-en: Pay the bill
 :tags: food and drink, politeness
@@ -133,7 +133,7 @@ Das Essen war sehr gut, danke.
 The guest names the total with the tip, and the staff take that amount. For a bill of €23.80, *Machen Sie fünfundzwanzig* means "take 25 euros". With a card the guest names the total before paying, so the server can type it in. Many places let guests pay by card or by phone now, but some small cafés and bars still take cash only.
 
 :::{ol-examples}
-:presenters: lina
+:presenters: sam
 {verb}`Machen` Sie fünfundzwanzig.
 : Make it twenty-five.
 :::
@@ -145,7 +145,7 @@ Tipping in Germany is usual but not fixed. In a restaurant about five to ten per
 :::{audio-examples}
 :track: a1/how-to/pay-the-bill-tip
 :mode: examples
-:presenters: lina
+:presenters: sam
 :title: Stimmt so
 :title-en: Keep the change
 :tags: food and drink, numbers

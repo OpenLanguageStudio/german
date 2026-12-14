@@ -40,7 +40,7 @@ The conjugated verb takes the second place in every statement. Second place mean
 The subject often comes first, as in English. A sentence can also start with a time, a place or an object. Then the subject moves behind the verb, and the verb stays in second place. This is called inversion. It is normal, everyday German. For example,
 
 :::{ol-examples}
-:presenters: lina
+:presenters: sam
 {subj}`Ich` {verb}`trinke` morgens Kaffee.
 : I drink coffee in the morning.
 
@@ -53,7 +53,7 @@ Das {verb}`verstehe` {subj}`ich` nicht.
 
 :::{audio-examples}
 :track: a1/grammar/verb-position-2
-:presenters: lina
+:presenters: sam
 :title: Das Verb auf Position 2
 :title-en: The verb in second place
 :tags: word order, main clause

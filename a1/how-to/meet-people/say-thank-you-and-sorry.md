@@ -39,7 +39,7 @@ Two of these words do two jobs. *Bitte* means "please", and it is also the usual
 To say what the thanks are for, *für* and a noun follow *Danke* or *Vielen Dank*,
 
 :::{ol-examples}
-:presenters: emilia
+:presenters: sam
 Danke {prep}`für` die Hilfe!
 : Thanks for the help!
 
@@ -52,7 +52,7 @@ and a bigger thank-you often gets a bigger reply, such as *Gern geschehen*.
 :::{audio-examples}
 :track: a1/how-to/say-thank-you-and-sorry
 :mode: examples
-:presenters: emilia
+:presenters: sam
 :title: Danke und Entschuldigung
 :title-en: Say thank you and sorry
 :tags: politeness

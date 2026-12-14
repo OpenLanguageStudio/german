@@ -44,7 +44,7 @@ German greetings open almost every exchange, at a bakery counter as much as amon
 With *Sie*, a greeting often adds *Herr* or *Frau* and the surname,
 
 :::{ol-examples}
-:presenters: lina
+:presenters: lana
 Guten Morgen, {noun}`Frau Neumann`!
 : Good morning, Ms Neumann!
 
@@ -61,7 +61,7 @@ In a doctor's waiting room or a small lift, people often greet the whole room wi
 :::{audio-examples}
 :track: a1/how-to/say-hello-and-goodbye
 :mode: examples
-:presenters: lina
+:presenters: lana
 :title: Begrüßung und Abschied
 :title-en: Say hello and goodbye
 :tags: greetings, politeness, formal

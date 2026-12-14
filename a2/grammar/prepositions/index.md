@@ -1,23 +1,16 @@
 ---
 menu_hidden: true
-myst:
-  html_meta:
-    description: "A2 German grammar: prepositions, local, temporal, two-way, fixed verb prepositions, and position verbs."
-    keywords: "german, a2, grammar, prepositions, praepositionen, wechselpraepositionen, lokale, temporale"
+html_theme.sidebar_secondary.remove:
 ---
 (a2-grammar-prepositions-index)=
 # Prepositions
 
-Prepositions connect nouns to the rest of the sentence and control which grammatical case follows. Some always take accusative or dative; others switch depending on meaning.
+A2 adds the verbs that say where something is put or stands, the prepositions that describe a route, and more prepositions of time. They build on the A1 prepositions and their cases.
 
 ```{toctree}
 :maxdepth: 1
 
-praepositionen-ohne-mit
+positionsverben
 lokale-praepositionen
 temporale-praepositionen
-wechselpraepositionen
-positionsverben
-w-fragen-mit-praeposition
-verben-mit-praeposition
 ```

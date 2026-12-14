@@ -34,7 +34,7 @@ Sie koch{verb}`t` gern.
 A {term}`regular verb` keeps its stem in every form. An irregular verb changes the vowel in its stem in the *du* and *er*, *sie*, *es* forms and keeps the regular endings,
 
 :::{ol-examples}
-:presenters: roman
+:presenters: sam
 Ich f{verb}`a`hre mit dem Fahrrad.
 : I go by bike.
 
@@ -125,7 +125,7 @@ In *fahren* "go, drive" and *schlafen* "sleep", the *a* becomes *ä*: *du fährs
 
 :::{audio-examples}
 :track: a1/grammar/unregelmaessige-verben
-:presenters: roman
+:presenters: sam
 :title: Verben mit a und ä
 :title-en: Verbs with a and ä
 :tags: irregular verb, present tense
@@ -230,7 +230,7 @@ In *sehen* "see" and *lesen* "read", the *e* becomes *ie*: *du siehst*, *er lies
 
 :::{audio-examples}
 :track: a1/grammar/regelmaessige-und-unregelmaessige-verben-e-to-ie
-:presenters: lukas
+:presenters: lana
 :title: Verben mit e und ie
 :title-en: Verbs with e and ie
 :tags: irregular verb, present tense

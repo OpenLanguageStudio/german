@@ -1,338 +1,235 @@
 ---
+target-title: to become
+skills: [a2-verbs]
+tags: [irregular verb]
 myst:
   html_meta:
-    description: "A2 German grammar: Das Verb werden, how to use werden as a main verb for change (become/get/turn), with present, Präteritum, and Perfekt forms."
-    keywords: "german, german learning, a2, grammar, werden, verb werden, to become, to get, to turn, change of state, du wirst, er wird, wurde, ist geworden"
-    "property=og:title": "Das Verb werden – To Become / To Get / To Turn"
-    "property=og:description": "A2 German grammar: use werden as a main verb for change, with key conjugation patterns and everyday examples."
+    description: "The German verb werden at A2: wird, wurde and ist geworden for a change, with jobs, ages, the weather and feelings."
+    keywords: "german verb werden, become, wird, wurde, ist geworden"
+    "property=og:title": "werden: to become"
+    "property=og:description": "The German verb werden at A2: wird, wurde and ist geworden for a change, with jobs, ages, the weather and feelings."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (a2-grammar-verbs-verb-werden)=
-# Das Verb werden
+# *werden*
 
-The verb *werden* is how everyday German describes change: someone becoming something new, conditions shifting, one state turning into another.
-At A2 level, this page focuses only on *werden* as a **main verb**.
+The German verb *werden* describes a change: a new job, a new age, the weather turning cold, someone getting tired.
+
+*Werden* means "become" or "get" when something changes. English "get" has other meanings too. German uses *werden* only for a change of state, such as *müde werden* "get tired" and *kalt werden* "get cold". It goes with an adjective, a job or an age. For example,
+
+:::{ol-examples}
+:presenters: lana
+Ich {verb}`werde` bald siebzehn.
+: I'll be seventeen soon.
+:::
+
+## How to conjugate
+
+*Werden* is an {term}`irregular verb`. In the present, only *du* and *er*, *sie*, *es* change the {term}`stem <verb stem>`. The {term}`Präteritum` *wurde* takes the endings of the [modal verbs in the past](#a2-grammar-verbs-modalverben-praeteritum). The [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1` takes *sein*.
+
+| | Präsens | Präteritum | Perfekt |
+|---|---|---|---|
+| ich | werde | wurde | bin geworden |
+| du | **wirst** | wurdest | bist geworden |
+| er, sie, es | **wird** | wurde | ist geworden |
+| wir | werden | wurden | sind geworden |
+| ihr | werdet | wurdet | seid geworden |
+| sie, Sie | werden | wurden | sind geworden |
 
 :::{note}
-*werden* is also an auxiliary verb in two important B1 topics:
-
-- **Futur I** (*Ich werde lernen.*)
-- **Passiv** (*Der Brief wird geschrieben.*)
-
-These auxiliary uses are **not covered here**.
+*Werden* has two more jobs, both taught at B1:
+- It forms the [future](#b1-grammar-futur-i) {level}`B1`.
+- It forms the [passive](#b1-grammar-passiv) {level}`B1`.
 :::
 
----
+## *werden* in the present
 
-## werden in the present tense
+:::{subtitle} „werden“ im Präsens
+:::
 
-*werden* is irregular in the present tense. The most important forms to remember are:
-
-- **du wirst**
-- **er/sie/es wird**
-
-The other forms follow the regular pattern.
-
-| Person | Form |
-|---|---|
-| ich | **werde** |
-| du | **wirst** |
-| er / sie / es | **wird** |
-| wir | **werden** |
-| ihr | **werdet** |
-| sie / Sie | **werden** |
+With a job, German uses no article after *werden*. With an age, *werden* means "turn", as in English "turn thirty". With *wollen*, it states what someone wants to become,
 
 :::{ol-examples}
-:presenters: emilia
-Ich {verb}`werde` heute schnell müde.
-: I get tired quickly today.
-
-Du {verb}`wirst` nächstes Jahr 25.
-: You turn 25 next year.
-
-Er {verb}`wird` Ingenieur.
-: He is becoming an engineer.
-
-Wir {verb}`werden` langsam nervös.
-: We are getting nervous slowly.
-
-Was {verb}`wird` sie später?
-: What will she become later?
-:::
-
-:::{tip}
-If you remember only two irregular present forms, learn these first: **wirst** and **wird**.
-:::
-
----
-
-## werden as a main verb: meanings and common uses
-
-As a main verb, *werden* usually means **to become**, **to get/grow**, or **to turn**. It describes a change from one state to another.
-
-**Professions (to become)**
-
-Use *werden* for jobs and roles.
-
-:::{ol-examples}
-:presenters: emilia
-Mein Bruder {verb}`wird` Lehrer.
-: My brother is becoming a teacher.
-
+:presenters: lana
 Sie {verb}`wird` Ärztin.
-: She is becoming a doctor.
+: She's becoming a doctor.
 
-Was möchtest du {verb}`werden`?
-: What do you want to become?
+Ich will Ärztin {verb}`werden`.
+: I want to become a doctor.
 :::
 
-**Age**
-
-German says you *become* an age.
+::::{important}
+*Bekommen* looks like "become", but it means "get" in the sense of "receive", as in
 
 :::{ol-examples}
-:presenters: emilia
-Er {verb}`wird` nächsten Monat 25.
-: He turns 25 next month.
-
-Wann {verb}`wirst` du achtzehn?
-: When do you turn eighteen?
+:presenters: lana
+Ich {verb}`bekomme` ein Geschenk.
+: I'm getting a present.
 :::
 
-**Weather and natural change (to get/grow)**
-
-Use *werden* when conditions change.
-
-:::{ol-examples}
-:presenters: emilia
-Es {verb}`wird` kalt.
-: It's getting cold.
-
-Es {verb}`wird` dunkel.
-: It's getting dark.
-
-Das Wetter {verb}`wird` besser.
-: The weather is getting better.
-:::
-
-**States and feelings**
-
-Use *werden* when someone changes state or feeling.
-
-:::{ol-examples}
-:presenters: emilia
-Ich {verb}`werde` nervös.
-: I'm getting nervous.
-
-Das Kind {verb}`wird` müde.
-: The child is getting tired.
-
-Wir {verb}`werden` nach dem Sport hungrig.
-: We get hungry after sport.
-:::
-
-**Colors and visible changes (to turn)**
-
-:::{ol-examples}
-:presenters: emilia
-Die Blätter {verb}`werden` gelb.
-: The leaves turn yellow.
-
-Sein Gesicht {verb}`wird` rot.
-: His face turns red.
-:::
-
-:::{tip}
-With professions, German normally uses no article after *werden*:
-*Er wird Arzt*, *Sie wird Lehrerin*.
-:::
-
----
-
-## werden in the past: Präteritum and Perfekt
-
-### Präteritum: wurde
-
-In stories and reports, you often see and hear *wurde*. Two key forms are:
-
-- **ich wurde**
-- **er/sie/es wurde**
-
-At A2, these are especially useful for simple storytelling and past events.
-
-| Person | Präteritum |
-|---|---|
-| ich | **wurde** |
-| du | **wurdest** |
-| er / sie / es | **wurde** |
-| wir | **wurden** |
-| ihr | **wurdet** |
-| sie / Sie | **wurden** |
-
-:::{ol-examples}
-:presenters: emilia
-Ich {verb}`wurde` krank.
-: I got sick.
-
-Er {verb}`wurde` letztes Jahr Vater.
-: He became a father last year.
-
-Es {verb}`wurde` schnell kalt.
-: It got cold quickly.
-:::
-
-### Perfekt: ist geworden
-
-The Perfekt is built with **sein + geworden**.
-
-Because *werden* describes a change of state, it takes **sein** as auxiliary.
-
-:::{ol-examples}
-:presenters: emilia
-Er {verb}`ist` Ingenieur {verb}`geworden`.
-: He has become an engineer.
-
-Sie {verb}`sind` gute Freunde {verb}`geworden`.
-: They became good friends.
-
-Ich {verb}`bin` letztes Jahr 30 {verb}`geworden`.
-: I turned 30 last year.
-:::
-
-:::{note}
-Do not confuse:
-
-- **geworden** (main verb *werden*: *Er ist Arzt geworden.*)
-- **worden** (passive forms, B1 topic)
-:::
+To say "I'm getting tired", German uses *werden*.
+::::
 
 :::{audio-examples}
 :track: a2/grammar/das-verb-werden
-:presenters: emilia
-:title: Das Verb werden
-:title-en: The Verb werden
-:tags: irregular verb, future tense
+:presenters: lana
+:title: werden im Präsens
+:title-en: werden in the present
+:tags: irregular verb, present tense, feelings
 
-Ich werde Lehrerin.
-: I'm becoming a teacher.
+Ich werde bald siebzehn.
+: I'll be seventeen soon.
 
-Sie wird 25 Jahre alt.
-: She's turning 25 years old.
+Du wirst schnell müde.
+: You get tired quickly.
 
-Er wird müde.
-: He's getting tired.
-
-Wir werden glücklich.
-: We're becoming happy.
-
-Ihr werdet nervös vor der Prüfung.
-: You get nervous before the exam.
-
-Was willst du werden?
-: What do you want to become?
-
-Ich werde nervös vor der Prüfung.
-: I'm getting nervous before the exam.
+Er wird vor der Prüfung nervös.
+: He gets nervous before the exam.
 
 Sie wird Ärztin.
 : She's becoming a doctor.
 
-Es wird kalt draußen.
-: It's getting cold outside.
+Es wird dunkel.
+: It's getting dark.
 
-Er ist Ingenieur geworden.
-: He became an engineer.
+Wir werden langsam hungrig.
+: We're slowly getting hungry.
 
-Wir werden alt.
-: We're getting old.
+Ihr werdet bestimmt gute Freunde.
+: You'll definitely become good friends.
 
-Werdet ihr auch so müde am Abend?
-: Do you also get so tired in the evening?
+Sie werden im Winter oft krank.
+: They often get ill in winter.
 
-Sie wird rot im Gesicht.
-: She's turning red in the face.
+Werden Sie auch so schnell müde?
+: Do you get tired so quickly too?
 
-Mein Bruder wird bald 18.
-: My brother is turning 18 soon.
+Ich will Ärztin werden.
+: I want to become a doctor.
 
-Ich wurde krank letzte Woche.
-: I got sick last week.
+Was willst du später werden?
+: What do you want to be when you grow up?
 
-Ihr wurdet gestern sehr spät müde.
-: You got tired very late yesterday.
+Im Herbst wird es früh dunkel.
+: In autumn it gets dark early.
 
-Das Wetter wird besser.
-: The weather is getting better.
+Das Wetter wird morgen besser.
+: The weather will get better tomorrow.
 
-Sie sind Freunde geworden.
-: They became friends.
+Meine Mutter wird immer nervös, wenn ich spät nach Hause komme.
+: My mother always gets nervous when I come home late.
+
+Die Blätter werden im Herbst gelb.
+: The leaves turn yellow in autumn.
 
 Wird es heute warm?
 : Is it getting warm today?
 
-Ich will Programmierer werden.
-: I want to become a programmer.
+Er wird im Mai dreißig.
+: He turns thirty in May.
 
-Er wird langsam ungeduldig.
-: He's slowly getting impatient.
+Beim Fußball werde ich nie müde.
+: I never get tired playing football.
 
-Sie wurde traurig nach dem Film.
-: She got sad after the movie.
-
-Wir werden hungrig.
-: We're getting hungry.
-
-Das Kind wird groß.
-: The child is getting big.
-
-Ich bin letztes Jahr 30 geworden.
-: I turned 30 last year.
-
-Sie wird nervös vor Präsentationen.
-: She gets nervous before presentations.
-
-Es wird dunkel.
-: It's getting dark.
-
-Er wurde Vater im März.
-: He became a father in March.
-
-Wir wurden müde vom Wandern.
-: We got tired from hiking.
-
-Wird deine Schwester auch Lehrerin?
-: Is your sister also becoming a teacher?
+Ich bekomme ein Geschenk.
+: I'm getting a present.
 :::
 
----
+## *wurde & ist geworden*
+
+:::{subtitle} became
+:::
+
+Both past forms are used in speech. The Perfekt takes *sein*, as with *aufstehen*, and the {term}`past participle` is *geworden*,
+
+:::{ol-examples}
+:presenters: maria
+Ich {verb}`bin` in Berlin Lehrerin {verb}`geworden`.
+: I became a teacher in Berlin.
+
+Er {verb}`wurde` letztes Jahr Vater.
+: He became a father last year.
+:::
+
+:::{audio-examples}
+:track: a2/grammar/verb-werden-past
+:presenters: maria
+:title: wurde und ist geworden
+:title-en: wurde and ist geworden
+:tags: irregular verb, Perfekt, the past
+
+Ich bin in Berlin Lehrerin geworden.
+: I became a teacher in Berlin.
+
+Du bist so groß geworden!
+: You've grown so tall!
+
+Er wurde letztes Jahr Vater.
+: He became a father last year.
+
+Sie ist Krankenschwester geworden.
+: She became a nurse.
+
+Es wurde schnell dunkel.
+: It got dark quickly.
+
+Wir sind gute Freundinnen geworden.
+: We've become good friends.
+
+Ihr seid in Deutsch richtig gut geworden.
+: You've got really good at German.
+
+Sie wurden nach dem Essen müde.
+: They got tired after the meal.
+
+Wann sind Sie Lehrer geworden?
+: When did you become a teacher?
+
+Aus einem Jahr in Berlin sind über dreißig geworden.
+: One year in Berlin has turned into more than thirty.
+
+Im Garten wurde es plötzlich kalt.
+: In the garden it suddenly got cold.
+
+Meine Kinder sind schnell groß geworden.
+: My children grew up quickly.
+
+Der Kuchen ist leider zu trocken geworden.
+: Unfortunately the cake has turned out too dry.
+
+Er wurde ganz rot.
+: He went bright red.
+
+Das Wetter wurde am Nachmittag besser.
+: The weather got better in the afternoon.
+
+Wir wurden alle sehr nervös.
+: We all got very nervous.
+:::
 
 ## Summary
 
 :::{admonition} Key points
 :class: note
 
-- As a **main verb**, *werden* means **become/get/turn** and describes change.
-- Present tense is irregular in two key forms: **du wirst**, **er/sie/es wird**.
-- Common A2 uses: professions, age, weather, feelings/states, and visible changes (colors).
-- In past narration, **wurde** is very common: *ich wurde*, *er wurde*.
-- Perfekt is **sein + geworden**: *ist geworden*, never *hat geworden*.
-- Futur I and Passiv uses of *werden* exist, but those are B1 topics and not covered here.
+- *Werden* means "become" or "get" for a change: *Es wird kalt*.
+- In the present, *du wirst* and *er*, *sie*, *es wird* are irregular.
+- The past is *wurde* or *ist geworden*. The Perfekt takes *sein*.
+- *Bekommen* means "receive", not "become".
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *Er wird \*ein Lehrer.* → Er **wird Lehrer**. (no article before professions)
-- *Er \*hat Lehrer geworden.* → Er **ist** Lehrer geworden. (Perfekt uses *sein*, not *haben*)
-- *Ich \*werde gestern krank.* → Ich **wurde** gestern krank. (past event needs a past form)
-- *Du \*werdt schnell müde.* → Du **wirst** schnell müde. (*du* form is irregular)
+- **Adding an article before a job.** After *werden*, a job takes no article. *\*Er wird ein Arzt* → Er wird **Arzt**.
+- **Building the Perfekt with *haben*.** *Werden* is a change, so it takes *sein*. *\*Er hat Arzt geworden* → Er **ist** Arzt geworden.
 :::
-
----
 
 ## Related articles
 
 :::{related-articles}
-a2-grammar-adjectives-adjektivendungen
+a1-grammar-tenses-perfekt
+a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben
 :::

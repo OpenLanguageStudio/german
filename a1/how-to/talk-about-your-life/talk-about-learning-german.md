@@ -174,7 +174,7 @@ The questions are the same with *Sie* and with *du*. Only the verb ending and th
 
 ::::{tab-item} Formal (Sie)
 :::{ol-examples}
-:presenters: emilia
+:presenters: sam
 Wie lange {verb}`lernen` {pronoun}`Sie` schon Deutsch?
 : How long have you been learning German?
 
@@ -185,7 +185,7 @@ Wie lange {verb}`lernen` {pronoun}`Sie` schon Deutsch?
 
 ::::{tab-item} Informal (du)
 :::{ol-examples}
-:presenters: emilia
+:presenters: sam
 Wie lange {verb}`lernst` {pronoun}`du` schon Deutsch?
 : How long have you been learning German?
 
@@ -199,7 +199,7 @@ Wie lange {verb}`lernst` {pronoun}`du` schon Deutsch?
 :::{audio-examples}
 :track: a1/how-to/talk-about-learning-german-questions
 :mode: examples
-:presenters: emilia
+:presenters: sam
 :title: Fragen an Deutschlernende
 :title-en: Questions for German learners
 :tags: languages and learning

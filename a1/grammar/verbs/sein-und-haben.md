@@ -28,7 +28,7 @@ Ich {verb}`bin` Lehrerin.
 *Haben* says what someone has, and it also appears in phrases where English uses "be",
 
 :::{ol-examples}
-:presenters: deniz
+:presenters: sam
 Ich {verb}`habe` eine Schwester.
 : I have a sister.
 
@@ -121,7 +121,7 @@ German uses *haben* for hunger, thirst and free time. *Ich habe Hunger* means "I
 
 :::{audio-examples}
 :track: a1/grammar/sein-und-haben-have
-:presenters: deniz
+:presenters: sam
 :title: Das Verb haben
 :title-en: The verb haben
 :tags: irregular verb, present tense

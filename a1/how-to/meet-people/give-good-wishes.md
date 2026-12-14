@@ -43,7 +43,7 @@ A wish usually comes back. The other person thanks and returns it with *Danke, g
 The short wishes leave out *Ich wünsche dir* or *Ich wünsche Ihnen* (I wish you), so the wish is in the [accusative](#a1-grammar-cases-akkusativ),
 
 :::{ol-examples}
-:presenters: maria
+:presenters: sarah
 Ich wünsche {pronoun}`Ihnen` ein schönes Wochenende!
 : I wish you a nice weekend!
 
@@ -56,7 +56,7 @@ and a {term}`masculine` word takes *-en*: *der Abend* becomes *Schönen Abend!*,
 :::{audio-examples}
 :track: a1/how-to/give-good-wishes
 :mode: examples
-:presenters: maria
+:presenters: sarah
 :title: Schönes Wochenende!
 :title-en: Have a nice weekend!
 :tags: politeness, greetings
@@ -126,7 +126,7 @@ Schlaf gut!
 | {stack}`Guten Rutsch! \| Happy New Year!` | only in the days before New Year |
 | {stack}`Frohes neues Jahr! \| Happy New Year!` | from midnight on, and into January |
 
-Happy birthday in German is *Alles Gute zum Geburtstag!* or *Herzlichen Glückwunsch!* The birthday person says *Danke!* or *Vielen Dank!* [Birthday greeting](#a1-writing-postcard-2) shows the same wishes in a card. *Guten Rutsch!* means "a good slide" into the New Year.
+Happy birthday in German is *Alles Gute zum Geburtstag!* or *Herzlichen Glückwunsch!* The birthday person says *Danke!* or *Vielen Dank!* [Birthday card](#a1-writing-postcard-2) shows the same wishes in a card. *Guten Rutsch!* means "a good slide" into the New Year.
 
 :::{culture-note}
 Many Germans believe it brings bad luck to wish someone a happy birthday before the day. Cards, wishes and presents wait for the birthday itself. At a party the evening before, guests often wait until midnight.

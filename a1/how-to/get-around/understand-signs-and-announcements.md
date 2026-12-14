@@ -39,7 +39,7 @@ These phrases are for reading and listening, not for saying. Nobody expects a le
 Signs leave out the articles and often the verb. An instruction is *Bitte* with the verb at the end, in its {term}`infinitive` (the form in the dictionary):
 
 :::{ol-examples}
-:presenters: roman
+:presenters: lana
 Bitte {verb}`drücken`.
 : Please push.
 
@@ -52,7 +52,7 @@ Opening hours run *von … bis …*, and [Ask about opening times](#a1-how-to-as
 :::{audio-examples}
 :track: a1/how-to/understand-signs-and-announcements
 :mode: examples
-:presenters: roman
+:presenters: lana
 :title: Schilder verstehen
 :title-en: Understand signs
 :tags: signs and announcements, infinitive
@@ -126,7 +126,7 @@ Heute im Angebot: Äpfel, ein Kilo für zwei Euro.
 Station announcements repeat one pattern with new numbers. The words to catch are the place, *Gleis* with its number, and *Verspätung* with its minutes. *Ausfallen* (to be cancelled) is a [separable verb](#a1-grammar-verbs-trennbare-verben), so its *aus* comes at the end:
 
 :::{ol-examples}
-:presenters: emilia
+:presenters: sarah
 Der Zug nach Leipzig {verb}`fällt` heute {verb}`aus`.
 : The train to Leipzig is cancelled today.
 :::
@@ -134,7 +134,7 @@ Der Zug nach Leipzig {verb}`fällt` heute {verb}`aus`.
 :::{audio-examples}
 :track: a1/how-to/understand-signs-and-announcements-station
 :mode: examples
-:presenters: emilia
+:presenters: sarah
 :title: Durchsagen am Bahnhof
 :title-en: Announcements at the station
 :tags: signs and announcements, travel, numbers
