@@ -5,7 +5,7 @@ skills: [a2-everyday-words]
 myst:
   html_meta:
     description: "Twenty German words for job applications: from die Anzeige and der Lebenslauf to das Vorstellungsgespräch and der Vertrag, with the verbs that go with them."
-    keywords: "job applications, german vocabulary, Bewerbung, Lebenslauf, Stelle, Vorstellungsgespräch, Arbeitgeber, kündigen"
+    keywords: "job applications, Bewerbung, Lebenslauf, Stelle, Vorstellungsgespräch, Arbeitgeber, kündigen"
     "property=og:title": "Job applications"
     "property=og:description": "Twenty German words for job applications: from die Anzeige and der Lebenslauf to das Vorstellungsgespräch and der Vertrag, with the verbs that go with them."
     "property=og:type": "article"
