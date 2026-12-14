@@ -6,7 +6,7 @@ tags: [home, informal]
 myst:
   html_meta:
     description: "A2 German situation: a new washing machine is explained step by step, and you check each step, ask about the order and repeat it all back."
-    keywords: "german, a2, situations, new washing machine, how a washing machine works, waschmaschine bedienen, german dialogue"
+    keywords: "new washing machine, wie funktioniert sie, als erstes, waschmittel, ist das so richtig, wählst du das programm"
     "property=og:title": "New washing machine"
     "property=og:description": "A2 German situation: a new washing machine is explained step by step, and you check each step, ask about the order and repeat it all back."
     "property=og:type": "article"
