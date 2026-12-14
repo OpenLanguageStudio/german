@@ -7,7 +7,7 @@ tags: [languages and learning, introductions, informal]
 myst:
   html_meta:
     description: "A2 German situation: the first break in an evening German course, with talk about jobs, studies and why both are learning German."
-    keywords: "german, a2, situations, meeting a new classmate, german course small talk, talking about your job, why learn german"
+    keywords: "a2, german, meeting a new classmate, beruflich, kennenzulernen, Cricket, warum lernst du Deutsch"
     "property=og:title": "Meeting a new classmate"
     "property=og:description": "A2 German situation: the first break in an evening German course, with talk about jobs, studies and why both are learning German."
     "property=og:type": "article"
