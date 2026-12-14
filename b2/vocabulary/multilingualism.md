@@ -77,6 +77,6 @@ Heute würde ich sagen: Mehrsprachigkeit ist kein Wettbewerb, sondern eine Lands
 ## Related articles
 
 :::{related-articles}
-a2-grammar-sub-clauses-index
+a2-grammar-sentence-structure-index
 a2-grammar-sub-clauses-relativsaetze
 :::

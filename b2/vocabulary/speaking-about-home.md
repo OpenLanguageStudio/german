@@ -96,7 +96,7 @@ Heute sage ich: Heimat ist dort, wo ich gefragt werde, wie es mir wirklich geht,
 ## Related articles
 
 :::{related-articles}
-a2-grammar-sub-clauses-index
+a2-grammar-sentence-structure-index
 a2-grammar-sub-clauses-relativsaetze
 a2-grammar-prepositions-index
 a2-how-to-compare-things
