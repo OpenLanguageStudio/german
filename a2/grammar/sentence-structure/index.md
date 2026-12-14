@@ -11,10 +11,8 @@ A2 sentences join two clauses. In a subordinate clause the verb goes to the end,
 :maxdepth: 1
 
 nebensaetze
-nebensatz-dass
 konnektoren
 wenn-als
-nebensatz-als-wenn
 verben-mit-dativ-akkusativ
 relativsaetze
 finalsaetze

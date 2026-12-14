@@ -1,297 +1,294 @@
 ---
+target-title: Verben mit Präposition
+skills: [a2-verbs]
+tags: [preposition, question word]
 myst:
   html_meta:
-    description: "A2 grammar: Verben mit festen Präpositionen, learn key verb-preposition combinations, fixed cases, and common patterns you must memorize."
-    keywords: "german, german learning, a2, grammar, verben mit präposition, fixed prepositions, akkusativ, dativ, warten auf, denken an, sich interessieren für, helfen bei"
-    "property=og:title": "Verben mit festen Präpositionen – Verbs with Fixed Prepositions"
-    "property=og:description": "A2 grammar: fixed verb-preposition combinations in German with required accusative or dative case."
+    description: "German verbs with prepositions at A2: warten auf, denken an, sprechen mit, the case each takes, questions with worauf and auf wen, answers with darauf."
+    keywords: "german verbs with prepositions, warten auf, worauf, darauf, dafür"
+    "property=og:title": "Verben mit Präposition: Verbs with prepositions"
+    "property=og:description": "German verbs with prepositions at A2: warten auf, denken an, sprechen mit, the case each takes, questions with worauf and auf wen, answers with darauf."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (a2-grammar-prepositions-verben-mit-praeposition)=
-# Verben mit festen Präpositionen
+# Verbs with prepositions
 
-Many German verbs need a specific preposition, and this choice is usually fixed. You cannot rely on English here, because the German preposition is often different. The safest strategy is to learn each verb as one chunk: verb + preposition + case.
+German verbs with prepositions always take the same one, as in *warten auf* "wait for". The verb decides the preposition and the case after it.
 
-*Examples:*
-
-- *wait for* = warten **auf** (not "for")
-- *think about* can be denken **an** or nachdenken **über** (different meanings)
-- *be interested in* = sich interessieren **für**
-
----
-
-## What these verbs are (and why translation is risky)
-
-A fixed-preposition verb is a verb that regularly combines with one specific preposition. If you translate word by word from English, you will often choose the wrong preposition in German.
-
-For example, English "to wait for" uses *for*, but German uses *auf*: *warten auf*. English "to be interested in" uses *in*, but German uses *für*: *sich interessieren für*.
+Many verbs take a fixed {term}`preposition` before their {term}`object`. Examples are *warten auf* "wait for", *denken an* "think of" and *sich interessieren für* "be interested in". The preposition often differs from the English one, so it cannot be translated word for word. The verb also decides the case after it, so each verb is learned as one unit with its preposition and its case. For example,
 
 :::{ol-examples}
-:presenters: emilia
-Ich warte {prep}`auf` den Bus.
-: I am waiting for the bus.
-
-Wir sprechen {prep}`über` das Wetter.
-: We are talking about the weather.
-
-Er denkt oft {prep}`an` seine Familie.
-: He often thinks about his family.
-
-Sie interessiert sich {prep}`für` Musik.
-: She is interested in music.
+:presenters: tobias
+Du wartest schon lange {prep}`auf` {akk}`den` Bus.
+: You've been waiting for the bus for a long time.
 :::
 
-:::{warning}
-Do not build these combinations by translating prepositions from English. Learn the German combination directly as one unit.
+:::{admonition} Prerequisites
+:class: note
+- [The accusative case](#a1-grammar-cases-akkusativ) {level}`A1`
+- [The dative case](#a1-grammar-cases-dativ) {level}`A1`
 :::
 
----
+## Preposition & case of the verb
 
-## The two parts you must memorize: preposition + case
-
-With these verbs, memorizing the preposition is not enough. You must also memorize the case of the object after that preposition.
-
-> **Verb + fixed preposition + fixed case**
-
-For this topic, the main pattern is:
-
-| Pattern | Meaning |
-|---|---|
-| preposition + **Akkusativ** | Most combinations in this lesson |
-| preposition + **Dativ** | A smaller but important group |
+After a [dative preposition](#a1-grammar-prepositions-dativ-praepositionen) {level}`A1` such as *mit*, *von* or *zu*, the case is always the {term}`dative <dative case>`. *Auf*, *an* and *über* are [two-way prepositions](#a1-grammar-prepositions-wechselpraepositionen) {level}`A1`. After a verb they usually take the {term}`accusative <accusative case>`, but a few verbs take the dative with them. The verb decides, so *warten auf* takes the accusative and *teilnehmen an* takes the dative,
 
 :::{ol-examples}
-:presenters: emilia
-Wir warten {prep}`auf` {akk}`den` Zug.
-: We are waiting for the train.
+:presenters: tobias
+Wir nehmen {prep}`an` {dativ}`einem` Kurs teil.
+: We're taking part in a course.
 
-Sie denkt {prep}`an` {akk}`ihren` Termin.
-: She is thinking about her appointment.
-
-Ich spreche {prep}`mit` {dativ}`meiner` Nachbarin.
-: I am speaking with my neighbor.
-
-Er träumt {prep}`von` {dativ}`einem` Haus am See.
-: He dreams of a house by the lake.
+Er hat Angst {prep}`vor` {dativ}`dem` Zahnarzt.
+: He's afraid of the dentist.
 :::
 
 :::{tip}
-Use flashcards with three parts, not two: **warten + auf + Akk**, **helfen + bei + Dat**, **sich interessieren + für + Akk**.
-:::
-
----
-
-## Core A2 combinations by preposition
-
-Below are the most important A2 combinations grouped by preposition.
-
-### Akkusativ combinations
-
-| Preposition | Core A2 verbs |
-|---|---|
-| **auf + Akk** | warten auf, sich freuen auf, sich vorbereiten auf, hoffen auf, achten auf |
-| **an + Akk** | denken an, glauben an, sich erinnern an, sich gewöhnen an |
-| **über + Akk** | sprechen über, sich ärgern über, sich freuen über, sich beschweren über, nachdenken über |
-| **für + Akk** | sich interessieren für, danken für, sorgen für |
-
-### Dativ combinations
-
-| Preposition | Core A2 verbs |
-|---|---|
-| **mit + Dat** | sprechen mit, anfangen mit, aufhören mit |
-| **von + Dat** | träumen von, sprechen von |
-| **bei + Dat** | helfen bei |
-
-:::{ol-examples}
-:presenters: emilia
-Wir warten {prep}`auf` {akk}`den` Lehrer.
-: We are waiting for the teacher.
-
-Ich freue mich {prep}`auf` {akk}`den` Urlaub.
-: I am looking forward to the holiday.
-
-Sie bereitet sich {prep}`auf` {akk}`die` Prüfung vor.
-: She is preparing for the exam.
-
-Denkst du {prep}`an` {akk}`deinen` Termin?
-: Are you thinking about your appointment?
-
-Er glaubt {prep}`an` {akk}`die` Zukunft.
-: He believes in the future.
-
-Wir erinnern uns {prep}`an` {akk}`den` Film.
-: We remember the film.
-
-Ich ärgere mich {prep}`über` {akk}`den` Lärm.
-: I am annoyed about the noise.
-
-Sie beschwert sich {prep}`über` {akk}`das` Essen.
-: She is complaining about the food.
-
-Wir sprechen {prep}`über` {akk}`das` Problem.
-: We are talking about the problem.
-
-Er interessiert sich {prep}`für` {akk}`Musik`.
-: He is interested in music.
-
-Ich danke dir {prep}`für` {akk}`deine` Hilfe.
-: I thank you for your help.
-
-Wir sprechen {prep}`mit` {dativ}`dem` Arzt.
-: We are speaking with the doctor.
-
-Sie fängt {prep}`mit` {dativ}`der` Arbeit an.
-: She starts with the work.
-
-Er hört {prep}`mit` {dativ}`dem` Rauchen auf.
-: He stops smoking.
-
-Ich träume {prep}`von` {dativ}`einer` Reise nach Berlin.
-: I dream of a trip to Berlin.
-
-Wir sprechen oft {prep}`von` {dativ}`unserer` Kindheit.
-: We often talk about our childhood.
-
-Kannst du mir {prep}`bei` {dativ}`den` Hausaufgaben helfen?
-: Can you help me with the homework?
-:::
-
-:::{note}
-Many fixed-preposition verbs are reflexive: *sich freuen auf*, *sich freuen über*, *sich ärgern über*, *sich beschweren über*, *sich erinnern an*, *sich interessieren für*, *sich vorbereiten auf*, *sich gewöhnen an*.
-:::
-
-:::{note}
-Questions about the prepositional object often use **wo(r)-** forms for things, for example: *Worauf wartest du?*, *Woran denkst du?*, *Worüber sprecht ihr?* This is covered in the W-Fragen lesson.
+Nothing in the meaning shows which preposition or case a verb takes. Native speakers know *warten auf* with the accusative from hearing it. Learners get there by learning each verb with its preposition and case, starting with the [top verbs with prepositions](#a2-vocabulary-prepositional-verbs-prepositional-verbs-1).
 :::
 
 :::{audio-examples}
 :track: a2/grammar/verben-mit-praposition
-:presenters: emilia
+:presenters: tobias
 :title: Verben mit Präposition
-:title-en: Verbs with Prepositions
-:tags: preposition
+:title-en: Verbs with prepositions
+:tags: preposition, accusative case, dative case
 
-Ich freue mich auf das Wochenende.
-: I'm looking forward to the weekend.
+Ich denke oft an Leipzig.
+: I often think of Leipzig.
 
-Wir warten auf den Bus.
-: We're waiting for the bus.
+Du wartest schon lange auf den Bus.
+: You've been waiting for the bus for a long time.
 
-Denkst du oft an deine Familie?
-: Do you think about your family often?
+Er spricht mit seinem Chef über das Projekt.
+: He's talking to his boss about the project.
 
-Sie spricht gern über Musik.
-: She likes to talk about music.
+Sie freut sich auf den Urlaub.
+: She's looking forward to the holiday.
 
-Ich interessiere mich für Kunst.
-: I'm interested in art.
+Es passt gut zu deiner Jacke.
+: It goes well with your jacket.
 
-Er ärgert sich über das Wetter.
-: He's annoyed about the weather.
+Wir nehmen an einem Kurs teil.
+: We're taking part in a course.
 
-Wir bitten um Verständnis.
-: We ask for understanding.
+Ihr interessiert euch für Fußball.
+: You're interested in football.
 
-Sie träumt von einem neuen Auto.
-: She dreams of a new car.
+Sie träumen von einem Haus am See.
+: They dream of a house by the lake.
 
-Ich danke dir für deine Hilfe.
-: I thank you for your help.
+Denken Sie bitte an Ihren Termin.
+: Please remember your appointment.
 
-Er glaubt an die Zukunft.
-: He believes in the future.
+Ich erinnere mich gern an meine Zeit an der TU.
+: I like remembering my time at the TU.
 
-Wir beginnen mit der Arbeit.
-: We're beginning with the work.
+Wir sprechen beim Abendessen über den Tag.
+: We talk about the day over dinner.
 
-Sie gehört zu meinen besten Freunden.
-: She's one of my best friends.
+Lana bittet mich oft um Hilfe.
+: Lana often asks me for help.
 
-Ich achte auf gesundes Essen.
-: I pay attention to healthy eating.
+Ich kümmere mich um die Fahrräder.
+: I look after the bikes.
 
-Er leidet unter Kopfschmerzen.
-: He suffers from headaches.
+Er hat Angst vor dem Zahnarzt.
+: He's afraid of the dentist.
 
-Wir nehmen an dem Kurs teil.
-: We're participating in the course.
+Sie ärgert sich über den Lärm.
+: She's annoyed about the noise.
 
-Sie hört mit dem Rauchen auf.
-: She's quitting smoking.
+Ich helfe dir bei den Hausaufgaben.
+: I'll help you with your homework.
 
-Ich erinnere mich an den Tag.
-: I remember the day.
-
-Er bereitet sich auf die Prüfung vor.
-: He's preparing for the exam.
-
-Wir kümmern uns um die Kinder.
-: We're taking care of the children.
-
-Sie beschwert sich über den Service.
-: She's complaining about the service.
-
-Ich verzichte auf Zucker.
-: I'm doing without sugar.
-
-Er hofft auf besseres Wetter.
-: He hopes for better weather.
-
-Wir sprechen mit dem Chef.
-: We're talking with the boss.
-
-Sie fängt mit dem Studium an.
-: She's starting her studies.
-
-Ich beschäftige mich mit dem Thema.
-: I'm dealing with the topic.
-
-Er fragt nach dem Weg.
-: He's asking about the way.
-
-Wir denken an die Umwelt.
-: We're thinking about the environment.
-
-Sie freut sich über das Geschenk.
-: She's happy about the gift.
-
-Ich warte auf deine Antwort.
-: I'm waiting for your answer.
-
-Er interessiert sich für Geschichte.
-: He's interested in history.
+Am Samstag warte ich am Müggelsee auf die Fische.
+: On Saturday I wait for the fish at the Müggelsee.
 :::
 
----
+## Questions with a preposition
+
+:::{subtitle} Fragen mit Präposition
+:::
+
+A question keeps the verb's preposition. About a thing, *wo-* and the preposition join into one word, as in *womit*. An *r* goes between them when the preposition starts with a vowel, as in *worauf*. About a person, the preposition stands before *wen* or *wem*, the [question words](#a1-grammar-sentence-structure-fragen) {level}`A1` for a person, and the verb's case decides which one,
+
+:::{ol-examples}
+:presenters: deniz
+{prep}`Worauf` wartest du?
+: What are you waiting for?
+
+{prep}`Auf` wen wartest du?
+: Who are you waiting for?
+:::
+
+| Preposition | About a thing | About a person |
+|---|---|---|
+| auf | **wor**auf | auf wen |
+| an | **wor**an | an wen |
+| über | **wor**über | über wen |
+| für | **wo**für | für wen |
+| mit | **wo**mit | mit wem |
+| von | **wo**von | von wem |
+
+:::{audio-examples}
+:track: a2/grammar/w-fragen-mit-praposition
+:presenters: deniz
+:title: Fragen mit Präposition
+:title-en: Questions with a preposition
+:tags: question word, preposition
+
+Worauf wartest du?
+: What are you waiting for?
+
+Woran denkst du gerade?
+: What are you thinking about right now?
+
+Worüber sprecht ihr?
+: What are you talking about?
+
+Wofür interessierst du dich?
+: What are you interested in?
+
+Womit fängst du an?
+: What are you starting with?
+
+Wovon träumst du?
+: What do you dream of?
+
+Worüber ärgerst du dich?
+: What are you annoyed about?
+
+Worauf freust du dich am meisten?
+: What are you looking forward to most?
+
+Worauf haben Sie heute Lust?
+: What do you fancy today?
+
+Wofür brauchst du das Geld?
+: What do you need the money for?
+
+Auf wen wartest du?
+: Who are you waiting for?
+
+Mit wem sprichst du?
+: Who are you talking to?
+
+An wen denkst du?
+: Who are you thinking of?
+
+Über wen sprecht ihr?
+: Who are you talking about?
+
+Um wen kümmerst du dich?
+: Who are you looking after?
+
+Von wem träumst du?
+: Who do you dream of?
+:::
+
+## *darauf, dafür & damit*
+
+:::{subtitle} on it, for it & with it
+:::
+
+An answer can repeat the thing, as in *Auf den Bus*. To point back to it instead, German joins *da-* and the preposition, as in *damit* and *dafür*. Before a vowel, an *r* goes between them, as in *darauf*. For a person, the preposition takes a [personal pronoun](#a1-grammar-pronouns-personalpronomen) {level}`A1` instead, as in *auf ihn* or *mit ihr*,
+
+:::{ol-examples}
+:mode: dialogue
+:presenters: maria, lukas
+maria: Interessierst du dich für Computerspiele?
+: Are you interested in video games?
+lukas: Ja, ich interessiere mich sehr {prep}`dafür`.
+: Yes, I'm very interested in it.
+:::
+
+:::{audio-examples}
+:track: a2/grammar/verben-mit-praeposition-answers
+:mode: dialogue
+:presenters: maria, lukas
+:title: Fragen und Antworten mit Präposition
+:title-en: Questions & answers with prepositions
+:tags: preposition, question word, family
+
+lukas: Freust du dich auf Sonntag?
+: Are you looking forward to Sunday?
+maria: Ja, ich freue mich sehr darauf.
+: Yes, I'm really looking forward to it.
+
+maria: Interessierst du dich für Computerspiele?
+: Are you interested in video games?
+lukas: Ja, ich interessiere mich sehr dafür.
+: Yes, I'm very interested in it.
+
+lukas: Wartest du auf Julia?
+: Are you waiting for Julia?
+maria: Ja, ich warte auf sie.
+: Yes, I'm waiting for her.
+
+maria: Woran denkst du?
+: What are you thinking about?
+lukas: An meine Musik.
+: About my music.
+
+lukas: Sprichst du oft mit Lina?
+: Do you often talk to Lina?
+maria: Ja, ich spreche oft mit ihr.
+: Yes, I often talk to her.
+
+maria: Hast du Lust auf Apfelkuchen?
+: Do you fancy some apple cake?
+lukas: Ja, ich habe immer Lust darauf.
+: Yes, I always fancy it.
+
+lukas: Worüber sprecht ihr im Buchclub?
+: What do you talk about in the book club?
+maria: Über Romane aus Indien.
+: About novels from India.
+
+maria: Kümmerst du dich um deine Wäsche?
+: Are you taking care of your washing?
+lukas: Ja, ich kümmere mich darum.
+: Yes, I'm taking care of it.
+
+lukas: Erinnerst du dich an Papas Lieblingskuchen?
+: Do you remember Dad's favourite cake?
+maria: Ja, ich erinnere mich gern daran.
+: Yes, I like remembering it.
+
+maria: Mit wem spielst du am Sonntag Fußball?
+: Who are you playing football with on Sunday?
+lukas: Mit Sam und seiner Mannschaft.
+: With Sam and his team.
+:::
 
 ## Summary
+
+:::{important}
+Learn every verb with its preposition and its case: *warten auf* with the accusative, *sprechen mit* with the dative.
+:::
 
 :::{admonition} Key points
 :class: note
 
-- Fixed-preposition verbs must be learned as chunks, not translated word by word from English.
-- You must memorize two parts: the **preposition** and the **case**.
-- Most core A2 combinations here use **Akkusativ**; a smaller set uses **Dativ**.
-- Many of these verbs are reflexive, especially with *sich freuen*, *sich ärgern*, *sich interessieren*, *sich vorbereiten*, *sich erinnern*.
-- Questions about things often use **wo(r)-** forms (for example *worauf*, *woran*, *worüber*).
+- The verb decides the {term}`preposition` and the case after it.
+- A question about a thing joins *wo-* and the preposition: *worauf*, *womit*. A question about a person keeps the preposition before *wen* or *wem*: *auf wen*, *mit wem*.
+- An answer that points back to a thing joins *da-* and the preposition: *darauf*, *damit*. For a person, it uses the preposition and a {term}`pronoun`: *auf sie*.
+- An *r* comes between *wo-* or *da-* and a preposition that starts with a vowel.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *Ich warte **für** den Bus.* → Ich warte **auf den** Bus. (warten takes **auf + Akk**)
-- *Ich interessiere mich **an** Musik.* → Ich interessiere mich **für** Musik. (interessieren takes **für + Akk**)
-- *Wir sprechen **mit** das Problem.* → Wir sprechen **über das** Problem. (topic = **über + Akk**)
-- *Kannst du mir **bei die** Hausaufgaben helfen?* → Kannst du mir **bei den** Hausaufgaben helfen? (**bei + Dativ**)
-- *Ich freue mich über den Urlaub nächste Woche.* → Ich freue mich **auf** den Urlaub nächste Woche. (future event = **auf**, not **über**)
+- **Translating the preposition from English.** The German verb has its own preposition. *\*Ich warte für den Bus* → Ich warte **auf** den Bus.
+- **Splitting the question word.** German never leaves the preposition at the end of a question. *\*Was wartest du auf?* → **Worauf** wartest du?
+- **Using *da-* for a person.** *Darauf* and *dafür* point back to things only. *\*Ich warte darauf* (Julia) → Ich warte **auf sie**.
 :::
-
----
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-cases-akkusativ
-a1-grammar-cases-dativ
+a1-grammar-sentence-structure-fragen
+a1-grammar-prepositions-wechselpraepositionen
 :::

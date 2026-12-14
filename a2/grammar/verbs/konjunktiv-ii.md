@@ -1,402 +1,429 @@
 ---
+target-title: would, could & should
+skills: [a2-verbs]
+tags: [Konjunktiv II, politeness]
 myst:
   html_meta:
-    description: "A2 German grammar: Konjunktiv II with sollte and könnte for giving advice and making polite requests in everyday situations."
-    keywords: "german, german learning, a2, grammar, konjunktiv ii, sollte, koennte, advice, polite requests, modal verbs, should, could"
-    "property=og:title": "Konjunktiv II – sollte und könnte – Advice and polite requests"
-    "property=og:description": "A2 German grammar: use sollte for advice and könnte for polite requests in daily German."
+    description: "The German Konjunktiv II at A2: würde, hätte, wäre, könnte and sollte for polite requests, wishes, suggestions and advice."
+    keywords: "konjunktiv ii, würde, hätte, wäre, könnte, sollte, polite requests"
+    "property=og:title": "Konjunktiv II: would, could & should"
+    "property=og:description": "The German Konjunktiv II at A2: würde, hätte, wäre, könnte and sollte for polite requests, wishes, suggestions and advice."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (a2-grammar-verbs-konjunktiv-ii)=
-# Konjunktiv II – sollte und könnte
+# Konjunktiv II
 
-At A2 level, you can already use *Konjunktiv II* in a very practical way: with *sollte* for advice and *könnte* for polite requests. These forms help you sound friendly and natural in daily conversations at work, at home, and in shops.
+Five verb forms turn German orders into polite requests and make wishes and advice sound soft: *würde*, *hätte*, *wäre*, *könnte* and *sollte*.
 
-:::{note}
-This page covers only **sollte** and **könnte** in everyday A2 communication.
-Full *Konjunktiv II* with *würde, wäre, hätte* and hypothetical conditionals is B1 content and is not covered here.
-:::
-
-*Examples:*
-
-- *You should call your doctor.*
-- *Could you help me for a moment, please?*
-- *Could we start a bit earlier?*
-
----
-
-## sollte for advice and recommendations
-
-Use *sollte* when you want to give advice, a recommendation, or a gentle reminder. It is much softer than the imperative, so it sounds less direct and more friendly.
-
-### Conjugation of *sollte* (Konjunktiv II of *sollen*)
-
-| Person | Form |
-| --- | --- |
-| ich | **sollte** |
-| du | **solltest** |
-| er / sie / es | **sollte** |
-| wir | **sollten** |
-| ihr | **solltet** |
-| sie / Sie | **sollten** |
-
-### Sentence pattern
-
-> Subject + **sollte/solltest/sollten...** + ... + infinitive (at the end)
+These forms are the {term}`Konjunktiv II`, the verb form German uses for what is wished for, imagined or asked for with care. *Kannst du mir helfen?* asks for help. *Könntest du mir helfen?* asks the same thing more politely. Most of the forms look like the {term}`Präteritum` with an {term}`umlaut`: *hatte* becomes *hätte*, *war* becomes *wäre* and *konnte* becomes *könnte*. For example,
 
 :::{ol-examples}
-:presenters: emilia
-Du {verb}`solltest` heute früher schlafen {verb}`gehen`.
-: You should go to sleep earlier today.
-
-Ich {verb}`sollte` mehr Wasser {verb}`trinken`.
-: I should drink more water.
-
-Wir {verb}`sollten` den Bus {verb}`nehmen`.
-: We should take the bus.
-
-Ihr {verb}`solltet` den Text noch einmal {verb}`lesen`.
-: You should read the text one more time.
-
-Er {verb}`sollte` weniger Kaffee {verb}`trinken`.
-: He should drink less coffee.
-
-Sie {verb}`sollten` einen Termin beim Arzt {verb}`machen`.
-: You should make an appointment with the doctor.
+:presenters: lukas
+{verb}`Könntest` du mir bitte helfen?
+: Could you help me, please?
 :::
 
-:::{tip}
-Compare the tone:
-
-- Imperative: **Geh jetzt zum Arzt!** (strong)
-- Advice: **Du solltest jetzt zum Arzt gehen.** (softer)
+:::{admonition} Prerequisites
+:class: note
+- [Modal verbs](#a1-grammar-verbs-modalverben) {level}`A1`
+- [Modal verbs in the past](#a2-grammar-verbs-modalverben-praeteritum)
 :::
 
-Practice
+## How to conjugate
 
-Use the following link to practice this section.
+Each form takes the endings of the [modal verbs in the past](#a2-grammar-verbs-modalverben-praeteritum), so *ich* and *er*, *sie*, *es* share one form. *Würde* comes from *wurde*, the past of [*werden*](#a2-grammar-verbs-verb-werden). *Sollte* has no umlaut and looks the same as the past of *sollen*.
 
-## könnte for polite requests
+| | würde | hätte | wäre |
+|---|---|---|---|
+| ich | würde | hätte | wäre |
+| du | würdest | hättest | wärst |
+| er, sie, es | würde | hätte | wäre |
+| wir | würden | hätten | wären |
+| ihr | würdet | hättet | wärt |
+| sie, Sie | würden | hätten | wären |
 
-Use *könnte* when you ask someone to do something politely. You often add *bitte* to sound even more friendly.
+| | könnte | sollte |
+|---|---|---|
+| ich | könnte | sollte |
+| du | könntest | solltest |
+| er, sie, es | könnte | sollte |
+| wir | könnten | sollten |
+| ihr | könntet | solltet |
+| sie, Sie | könnten | sollten |
 
-### Conjugation of *könnte* (Konjunktiv II of *können*)
+## *würde*
 
-| Person | Form |
-| --- | --- |
-| ich | **könnte** |
-| du | **könntest** |
-| er / sie / es | **könnte** |
-| wir | **könnten** |
-| ihr | **könntet** |
-| sie / Sie | **könnten** |
+:::{subtitle} would
+:::
 
-### Direct vs polite request
-
-| More direct | More polite |
-| --- | --- |
-| **Kannst** du mir helfen? | **Könntest** du mir helfen? |
-| **Können** Sie das wiederholen? | **Könnten** Sie das bitte wiederholen? |
-
-### Request pattern
-
-> **Könnte/Könntest/Könnten ...?** + ... + infinitive (at the end)
+*Würde* means "would". It goes with a second verb, which stands at the end as an {term}`infinitive`, just as with a modal verb. *Ich würde gern …* says what someone would like to do, and *Würden Sie …?* is a polite way to [make a request](#a1-how-to-make-and-answer-requests). For most verbs, German uses *würde* and the infinitive instead of a Konjunktiv II form of their own,
 
 :::{ol-examples}
-:presenters: emilia
-{verb}`Könntest` du mir bitte kurz {verb}`helfen`?
-: Could you help me for a moment, please.
-
-{verb}`Könnten` Sie das bitte langsamer {verb}`sprechen`?
-: Could you speak more slowly, please.
-
-{verb}`Könntet` ihr morgen früher {verb}`kommen`?
-: Could you come earlier tomorrow?
-
-{verb}`Könnten` wir das Treffen auf 15 Uhr {verb}`verschieben`?
-: Could we move the meeting to 3 pm?
-
-{verb}`Könnte` ich bitte mit Frau Klein {verb}`sprechen`?
-: Could I speak with Ms Klein, please.
-
-{verb}`Könnte` er uns den Weg zum Bahnhof {verb}`zeigen`?
-: Could he show us the way to the station.
+:presenters: sam
+Ich {verb}`würde` dir gern Sydney {verb}`zeigen`.
+: I'd love to show you Sydney.
 :::
-
-:::{note}
-
-- *Könntest du ...?* is polite and informal.
-- *Könnten Sie ...?* is polite and formal.
-:::
-
-Practice
-
-Use the following link to practice this section.
-
-## Practical use: when to choose *sollte* or *könnte*
-
-Both forms are polite, but they do different jobs. Use *sollte* when you give advice. Use *könnte* when you ask someone for help or action.
-
-| Situation | Better form | Example |
-| --- | --- | --- |
-| You give advice | **sollte** | Du **solltest** mehr schlafen. |
-| You ask for help politely | **könnte** | **Könntest** du mir helfen? |
-| You suggest a practical step | **sollte** | Wir **sollten** jetzt losfahren. |
-| You ask in a formal setting | **könnte** | **Könnten** Sie das wiederholen? |
-
-:::{ol-examples}
-:presenters: emilia
-Du {verb}`solltest` heute zu Hause {verb}`bleiben`.
-: You should stay at home today.
-
-{verb}`Könntest` du bitte das Fenster {verb}`öffnen`?
-: Could you open the window, please.
-
-Wir {verb}`sollten` den Zug um 8 Uhr {verb}`nehmen`.
-: We should take the 8 o'clock train.
-
-{verb}`Könnten` Sie mir die Rechnung {verb}`geben`?
-: Could you give me the bill?
-
-Ich {verb}`sollte` mehr Deutsch {verb}`üben`.
-: I should practise more German.
-:::
-
-:::{warning}
-Do not use this page's forms for full hypothetical sentences like *Wenn ich mehr Zeit hätte, würde ich ...*. That wider *Konjunktiv II* system belongs to B1.
-:::
-
-Practice
-
-Use the following link to practice this section.
 
 :::{audio-examples}
-:track: a2/grammar/konjunktiv-ii-sollte-fur-ratschlage
+:track: a2/grammar/konjunktiv-ii-wuerde
+:presenters: sam
+:title: Konjunktiv II mit würde
+:title-en: Konjunktiv II with würde
+:tags: Konjunktiv II, politeness
+
+Ich würde gern mal wieder Weihnachten am Strand feiern.
+: I'd love to celebrate Christmas on the beach again.
+
+Du würdest Sydney bestimmt mögen.
+: You'd definitely like Sydney.
+
+Er würde gern mehr Fußball spielen.
+: He'd like to play more football.
+
+Sie würde gern in Spanien leben.
+: She'd like to live in Spain.
+
+Es würde mich sehr freuen.
+: It would make me very happy.
+
+Wir würden gern am Samstag grillen.
+: We'd like to have a barbecue on Saturday.
+
+Ihr würdet euch bestimmt gut verstehen.
+: You'd definitely get on well.
+
+Sie würden gern mitkommen.
+: They'd like to come along.
+
+Würden Sie bitte das Fenster schließen?
+: Would you close the window, please?
+
+Würden Sie bitte langsamer sprechen?
+: Would you speak more slowly, please?
+
+Würdest du mir kurz helfen?
+: Would you help me for a moment?
+
+Was würdest du gern machen?
+: What would you like to do?
+
+Ich würde lieber zu Hause bleiben.
+: I'd rather stay at home.
+
+Das würde ich nicht machen.
+: I wouldn't do that.
+
+Würdet ihr am Sonntag mitspielen?
+: Would you play with us on Sunday?
+
+Ich würde dir gern Sydney zeigen.
+: I'd love to show you Sydney.
+:::
+
+## *hätte*
+
+:::{subtitle} would have
+:::
+
+*Hätte* is the Konjunktiv II of *haben*. *Ich hätte gern …* means "I'd like …". Like *Ich möchte …*, it asks politely for something in a shop or a café, as in [ordering food and drink](#a1-how-to-order-food-and-drink) {level}`A1`. *Hätten Sie …?* asks politely whether someone has something, or has time,
+
+:::{ol-examples}
+:presenters: arun
+{verb}`Hätten` Sie kurz Zeit?
+: Do you have a moment?
+:::
+
+:::{audio-examples}
+:track: a2/grammar/konjunktiv-ii-haette
+:presenters: arun
+:title: Konjunktiv II mit hätte
+:title-en: Konjunktiv II with hätte
+:tags: Konjunktiv II, politeness, shopping
+
+Ich hätte gern einen guten Chai.
+: I'd like a good chai.
+
+Du hättest gern ein Stück Kuchen, oder?
+: You'd like a piece of cake, wouldn't you?
+
+Er hätte gern ein Brötchen mit Käse.
+: He'd like a cheese roll.
+
+Sie hätte gern einen Termin am Montag.
+: She'd like an appointment on Monday.
+
+Das Kind hätte gern ein Eis.
+: The child would like an ice cream.
+
+Wir hätten gern zwei Kaffee, bitte.
+: We'd like two coffees, please.
+
+Ihr hättet gern einen Tisch am Fenster, richtig?
+: You'd like a table by the window, right?
+
+Sie hätten gern die Rechnung.
+: They'd like the bill.
+
+Hätten Sie kurz Zeit?
+: Do you have a moment?
+
+Hätten Sie eine Tüte für mich?
+: Would you have a bag for me?
+
+Ich hätte eine Frage.
+: I have a question.
+
+Hättest du morgen Zeit?
+: Would you have time tomorrow?
+
+Ich hätte gern ein Kilo Tomaten.
+: I'd like a kilo of tomatoes.
+
+Hätten Sie die Jacke auch in Blau?
+: Would you have the jacket in blue too?
+
+Ich hätte gern eine Fahrkarte nach Potsdam.
+: I'd like a ticket to Potsdam.
+
+Wir hätten gern einen Tisch für vier Personen.
+: We'd like a table for four.
+:::
+
+## *wäre*
+
+:::{subtitle} would be
+:::
+
+*Wäre* is the Konjunktiv II of *sein*, and it means "would be". *Das wäre schön* says how something would be, and *Wäre das möglich?* asks with care whether something can happen. With *gern*, it states a wish,
+
+:::{ol-examples}
 :presenters: emilia
-:title: Konjunktiv II - sollte für Ratschläge
-:title-en: Konjunktiv II: sollte for Giving Advice
-:tags: Konjunktiv II, modal verb, advice
+Ich {verb}`wäre` jetzt gern im Nachtzug nach Wien.
+: I'd love to be on the night train to Vienna right now.
+:::
 
-Du solltest mehr schlafen.
-: You should sleep more.
+:::{audio-examples}
+:track: a2/grammar/konjunktiv-ii-waere
+:presenters: emilia
+:title: Konjunktiv II mit wäre
+:title-en: Konjunktiv II with wäre
+:tags: Konjunktiv II, politeness
 
-Er sollte zum Arzt gehen.
-: He should go to the doctor.
+Ich wäre jetzt gern im Nachtzug nach Wien.
+: I'd love to be on the night train to Vienna right now.
 
-Wir sollten früher aufstehen.
-: We should get up earlier.
+Du wärst bestimmt ein guter Koch.
+: You'd definitely be a good cook.
 
-Sie sollten mehr Sport machen.
-: You should do more sports.
+Er wäre gern bei uns.
+: He'd like to be with us.
 
-Ihr solltet die Hausaufgaben machen.
-: You should do the homework.
+Sie wäre gern Ärztin.
+: She'd like to be a doctor.
 
-Ihr solltet euch ausruhen.
-: You should rest. (plural)
+Es wäre am Samstag besser.
+: It would be better on Saturday.
 
-Man sollte gesund essen.
-: One should eat healthily.
+Wir wären jetzt gern am Meer.
+: We'd love to be at the sea right now.
 
-Du solltest nicht so viel rauchen.
-: You shouldn't smoke so much.
+Ihr wärt bestimmt gern dabei.
+: You'd definitely like to be there.
 
-Sie sollte mehr Wasser trinken.
-: She should drink more water.
+Sie wären gern schon zu Hause.
+: They'd like to be home already.
 
-Wir sollten pünktlich sein.
-: We should be punctual.
+Wäre Ihnen Montag recht?
+: Would Monday suit you?
 
-Ihr solltet das Museum besuchen.
-: You should visit the museum.
+Wäre das möglich?
+: Would that be possible?
 
-Er sollte Deutsch lernen.
-: He should learn German.
+Das wäre super!
+: That would be great!
 
-Du solltest ihm helfen.
-: You should help him.
+Das wäre sehr nett von dir.
+: That would be very kind of you.
 
-Sie sollten die Wahrheit sagen.
-: You should tell the truth.
+Wann wäre es für dich gut?
+: When would be good for you?
 
-Wir sollten früher losfahren.
-: We should leave earlier.
+Wäre morgen um zehn okay?
+: Would tomorrow at ten be okay?
 
-Ihr solltet euch beeilen.
-: You should hurry up. (plural)
+Ein Buch über Nachtzüge wäre mein Traum.
+: A book about night trains would be my dream.
 
-Sie sollte einen Kurs machen.
-: She should take a course.
+Ohne mein Fahrrad wäre ich viel langsamer.
+: Without my bike I'd be much slower.
+:::
 
-Ihr solltet mehr üben.
-: You should practice more.
+## *könnte*
+
+:::{subtitle} could
+:::
+
+*Könnte* is the Konjunktiv II of *können*, and it means "could". *Könnten Sie …?* and *Könntest du …?* are the most common way to [make a polite request](#a1-how-to-make-and-answer-requests). *Wir könnten …* suggests an idea without pushing it, which is how people [plan an activity together](#a2-how-to-plan-an-activity-together). *Es könnte …* says that something is possible,
+
+:::{ol-examples}
+:presenters: lukas
+Wir {verb}`könnten` am Wochenende ins Kino {verb}`gehen`.
+: We could go to the cinema at the weekend.
+:::
+
+:::{audio-examples}
+:track: a2/grammar/konjunktiv-ii-koennte
+:presenters: lukas
+:title: Konjunktiv II mit könnte
+:title-en: Konjunktiv II with könnte
+:tags: Konjunktiv II, politeness, plans and invitations
+
+Ich könnte heute Abend Pasta kochen.
+: I could cook pasta tonight.
+
+Du könntest Julia fragen.
+: You could ask Julia.
+
+Er könnte morgen mitspielen.
+: He could play with us tomorrow.
+
+Sie könnte uns vom Bahnhof abholen.
+: She could pick us up from the station.
+
+Es könnte heute Abend regnen.
+: It could rain tonight.
+
+Wir könnten am Wochenende ins Kino gehen.
+: We could go to the cinema at the weekend.
+
+Ihr könntet auch mitkommen.
+: You could come along too.
+
+Sie könnten den Bus um acht nehmen.
+: They could take the bus at eight.
+
+Könnten Sie das bitte wiederholen?
+: Could you repeat that, please?
+
+Könntest du mir bitte helfen?
+: Could you help me, please?
+
+Könntest du bitte etwas leiser sein?
+: Could you be a bit quieter, please?
+
+Könnte ich kurz mit Ihnen sprechen?
+: Could I speak to you for a moment?
+
+Könnten wir den Termin verschieben?
+: Could we move the appointment?
+
+Könntet ihr mir am Samstag helfen?
+: Could you help me on Saturday?
+
+Könnten Sie mir bitte sagen, wo der Bahnhof ist?
+: Could you tell me where the station is, please?
+
+Wir könnten auch Pizza bestellen.
+: We could order pizza too.
+:::
+
+## *sollte*
+
+:::{subtitle} should
+:::
+
+*Sollte* is the Konjunktiv II of *sollen*, and it means "should". It is the usual way to [give advice](#a2-how-to-give-advice). *Du solltest …* is a friendly suggestion, softer than an order in the [imperative](#a1-grammar-verbs-imperativ) {level}`A1`,
+
+:::{ol-examples}
+:presenters: sarah
+Du {verb}`solltest` mehr Wasser {verb}`trinken`.
+: You should drink more water.
+:::
+
+:::{note}
+*Sollte* is also the past of *sollen*, "was supposed to". The context shows which one is meant. *Er sollte um acht da sein* can mean "He was supposed to be there at eight" or "He should be there at eight".
+:::
+
+:::{audio-examples}
+:track: a2/grammar/konjunktiv-ii-sollte
+:presenters: sarah
+:title: Konjunktiv II mit sollte
+:title-en: Konjunktiv II with sollte
+:tags: Konjunktiv II, advice
+
+Ich sollte öfter eine Pause machen.
+: I should take a break more often.
+
+Du solltest mehr Wasser trinken.
+: You should drink more water.
+
+Er sollte weniger Kaffee trinken.
+: He should drink less coffee.
+
+Sie sollte mal einen Tag frei nehmen.
+: She should take a day off.
+
+Es sollte morgen wärmer werden.
+: It should get warmer tomorrow.
+
+Wir sollten bald losfahren.
+: We should leave soon.
+
+Ihr solltet eine Jacke mitnehmen.
+: You should take a jacket.
+
+Sie sollten zum Zahnarzt gehen.
+: They should go to the dentist.
+
+Sie sollten zwei Tage im Bett bleiben.
+: You should stay in bed for two days.
+
+Sie sollten die Tabletten nach dem Essen nehmen.
+: You should take the tablets after meals.
 
 Du solltest nicht so spät ins Bett gehen.
 : You shouldn't go to bed so late.
 
-Er sollte mehr Geduld haben.
-: He should have more patience.
+Man sollte jeden Tag ein bisschen Sport machen.
+: You should do a bit of exercise every day.
 
-Wir sollten das Problem lösen.
-: We should solve the problem.
+Wir sollten einen Tisch reservieren.
+: We should book a table.
 
-Sie sollten einen Termin machen.
-: You should make an appointment.
+Ihr solltet mal wieder ins Kino gehen.
+: You should go to the cinema again sometime.
 
-Du solltest die E-Mail beantworten.
-: You should answer the email.
-
-Sie sollte sich entschuldigen.
-: She should apologize.
-
-Ihr solltet vorsichtig sein.
-: You should be careful.
-
-Er sollte weniger arbeiten.
-: He should work less.
-
-Wir sollten Geld sparen.
-: We should save money.
-
-Du solltest dir einen Wecker kaufen.
-: You should buy yourself an alarm clock.
-
-Sie sollten die Regeln beachten.
-: You should follow the rules.
-
-Ich sollte mehr lesen.
-: I should read more.
+Du solltest heute zu Hause bleiben.
+: You should stay at home today.
 :::
-
-:::{audio-examples}
-:track: a2/grammar/konjunktiv-ii-von-konnen-hofliche-bitten
-:presenters: emilia
-:title: Konjunktiv II von können - höfliche Bitten
-:title-en: Konjunktiv II of können: Polite Requests
-:tags: Konjunktiv II, modal verb, politeness
-
-Könntest du mir bitte helfen?
-: Could you please help me?
-
-Könntet ihr mir bitte helfen?
-: Could you please help me? (plural)
-
-Könnten Sie mir den Weg zeigen?
-: Could you show me the way?
-
-Könnte ich bitte ein Glas Wasser haben?
-: Could I please have a glass of water?
-
-Könntest du mir das Salz geben?
-: Could you pass me the salt?
-
-Könntet ihr mir bitte sagen, wo der Bahnhof ist?
-: Could you please tell me where the train station is?
-
-Könnten wir das Fenster öffnen?
-: Could we open the window?
-
-Könnte ich kurz mit dir sprechen?
-: Could I speak with you briefly?
-
-Könntest du bitte leiser sein?
-: Could you please be quieter?
-
-Könnten Sie das bitte wiederholen?
-: Could you please repeat that?
-
-Könntet ihr bitte etwas langsamer sprechen?
-: Could you please speak a bit more slowly? (plural)
-
-Könnte ich morgen frei nehmen?
-: Could I take tomorrow off?
-
-Könntest du mir deinen Stift leihen?
-: Could you lend me your pen?
-
-Könnten wir uns später treffen?
-: Could we meet later?
-
-Könnte ich bitte die Rechnung haben?
-: Could I please have the bill?
-
-Könntet ihr bitte die Tür schließen?
-: Could you please close the door? (plural)
-
-Könntest du mir das Buch zeigen?
-: Could you show me the book?
-
-Könnten Sie bitte langsamer sprechen?
-: Could you please speak more slowly?
-
-Könnte ich dein Telefon benutzen?
-: Could I use your phone?
-
-Könntest du mir bitte den Weg erklären?
-: Could you please explain the way to me?
-
-Könntet ihr mir kurz euer Handy leihen?
-: Could you lend me your phone for a moment? (plural)
-
-Könnten wir die Musik etwas lauter machen?
-: Could we make the music a bit louder?
-
-Könnte ich bitte draußen sitzen?
-: Could I please sit outside?
-
-Könntest du mir beim Kochen helfen?
-: Could you help me with cooking?
-
-Könnten Sie mir bitte eine Information geben?
-: Could you please give me some information?
-
-Könntet ihr mir beim Umzug helfen?
-: Could you help me with moving? (plural)
-
-Könnte ich das Kleid anprobieren?
-: Could I try on the dress?
-
-Könntest du bitte die Tür schließen?
-: Could you please close the door?
-
-Könnten wir einen anderen Termin finden?
-: Could we find another appointment?
-
-Könnte ich bitte bezahlen?
-: Could I please pay?
-:::
-
----
 
 ## Summary
+
+:::{important}
+In a request, the Konjunktiv II is the softer choice. *Können Sie …?* is already polite, and *Könnten Sie …?* and *Würden Sie …?* sound a little softer.
+:::
 
 :::{admonition} Key points
 :class: note
 
-- At A2, you use *Konjunktiv II* mainly with **sollte** and **könnte**.
-- **sollte** = advice or recommendation, softer than an imperative.
-- **könnte** = polite request, often with *bitte*.
-- Conjugation patterns to remember:
-  - **sollte**: ich/er/sie/es sollte, du solltest, wir/sie/Sie sollten, ihr solltet
-  - **könnte**: ich/er/sie/es könnte, du könntest, wir/sie/Sie könnten, ihr könntet
-- In these patterns, the second verb usually stays as an infinitive at the end.
-- Full *Konjunktiv II* with *würde, wäre, hätte* and hypothetical conditionals is B1 content.
+- *würde* "would", *hätte* "would have", *wäre* "would be", *könnte* "could", *sollte* "should".
+- Most forms are the {term}`Präteritum` with an umlaut: *hatte* → *hätte*, *war* → *wäre*, *konnte* → *könnte*.
+- With *würde*, *könnte* and *sollte*, the second verb goes to the end as an infinitive.
+- *Ich hätte gern …* and *Ich würde gern …* say politely what someone would like.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *Du \*sollte mehr schlafen.* → Du **solltest** mehr schlafen. (Use the correct *du* form.)
-- *\*Können Sie bitte das wiederholen?* → **Könnten** Sie das bitte wiederholen? (*könnten* sounds more polite.)
-- *Du solltest mehr Wasser \*trinkst.* → Du solltest mehr Wasser **trinken**. (Use infinitive at the end.)
-- *Ich \*könntest Ihnen helfen.* → Ich **könnte** Ihnen helfen. (Match the verb to the subject.)
+- **Dropping the umlaut.** Without it, the verb is the [past](#a2-grammar-verbs-modalverben-praeteritum). *\*Konnten Sie mir helfen?* → **Könnten** Sie mir helfen?
+- **Keeping the second verb next to *würde*.** It goes to the end, as with a modal verb. *\*Ich würde kaufen das Fahrrad* → Ich würde das Fahrrad **kaufen**.
 :::
-
----
 
 ## Related articles
 
 :::{related-articles}
-a2-how-to-ask-wish-and-advise-politely
+a1-grammar-verbs-modalverben
+b1-grammar-irreale-bedingungssaetze
 :::

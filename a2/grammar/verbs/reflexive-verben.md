@@ -1,283 +1,259 @@
 ---
+target-title: Reflexive Verben
+skills: [a2-verbs]
+tags: [reflexive verb, reflexive pronoun]
 myst:
   html_meta:
-    description: "A2 German grammar: Reflexive Verben, learn reflexive verbs and reflexive pronouns (mich, dich, sich, uns, euch) with common verbs and word order rules."
-    keywords: "german, german learning, a2, grammar, reflexive verbs, reflexive Verben, reflexivpronomen, reflexive pronouns, mich dich sich, sich freuen, sich beeilen, sich waschen, sich setzen, accusative reflexive"
-    "property=og:title": "Reflexive Verben – Reflexive Verbs"
-    "property=og:description": "A2 German grammar: Reflexive Verben, learn reflexive verbs and reflexive pronouns in everyday German."
+    description: "German reflexive verbs at A2: the reflexive pronouns mich and mir, dich and dir, sich, uns and euch, when each is used and where they go in the sentence."
+    keywords: "german reflexive verbs, reflexive pronouns, sich, mich, mir, ich wasche mir die hände"
+    "property=og:title": "Reflexive Verben: Reflexive verbs"
+    "property=og:description": "German reflexive verbs at A2: the reflexive pronouns mich and mir, dich and dir, sich, uns and euch, when each is used and where they go in the sentence."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (a2-grammar-verbs-reflexive-verben)=
-# Reflexive Verben
+# Reflexive verbs
 
-A reflexive verb describes an action that comes back to the subject. In simple terms: the person doing the action and the person receiving it are the same. German marks this with a reflexive pronoun.
+German reflexive verbs come with a pronoun that points back to the subject, as in *ich wasche mich* "I wash". Many everyday verbs work this way.
 
-You usually see reflexive verbs in dictionaries with *sich* in front: *sich freuen*, *sich beeilen*, *sich anziehen*. German uses them more often than English, so translations often do not include the word "self".
-
-*Examples:*
-
-- *He hurries because he's late.*
-- *I'm looking forward to the weekend.*
-- *She sits down at the table.*
-
-:::{important}
-
-- Every reflexive verb needs a reflexive pronoun that matches the subject.
-- Most reflexive verbs at A2 level use **accusative** reflexive pronouns.
-- Many reflexive verbs pair with a fixed preposition, learn the verb and its preposition together as one unit.
-:::
-
----
-
-## Reflexivpronomen im Akkusativ
-
-At A2 level, reflexive pronouns are most often in the accusative. This means you will mostly use *mich, dich, sich, uns, euch, sich*. The pronoun must always match the subject.
-
-| Person | Reflexivpronomen |
-|---|---|
-| ich | {pronoun}`mich` |
-| du | {pronoun}`dich` |
-| er / sie / es | {pronoun}`sich` |
-| wir | {pronoun}`uns` |
-| ihr | {pronoun}`euch` |
-| sie / Sie | {pronoun}`sich` |
+A {term}`reflexive verb` takes a {term}`reflexive pronoun`, a {term}`pronoun` for the same person as the {term}`subject`. *Ich wasche das Auto* is about a car, but *Ich wasche mich* is about the speaker. Many German verbs are reflexive where English has no "-self", such as *sich freuen* "be happy" and *sich beeilen* "hurry". The pronoun cannot be left out. For example,
 
 :::{ol-examples}
-:presenters: emilia
-Ich freue {pronoun}`mich` auf das Wochenende.
-: I'm looking forward to the weekend.
-
-Fühlst du {pronoun}`dich` heute besser?
-: Are you feeling better today?
-
-Er beeilt {pronoun}`sich`, weil der Zug gleich kommt.
-: He's hurrying because the train is about to leave.
-
-Wir erholen {pronoun}`uns` am Wochenende.
-: We relax at the weekend.
-
-Ihr erinnert {pronoun}`euch` an den Film.
-: You remember the film.
-
-Sie treffen {pronoun}`sich` jeden Dienstag.
-: They meet every Tuesday.
+:presenters: lana
+Ich freue {pronoun}`mich` auf das Fußballspiel am Samstag.
+: I'm looking forward to the football match on Saturday.
 :::
 
-:::{note}
-Short dative note: when there is a second object (often a body part), German can use a dative reflexive pronoun. Compare: *Ich wasche **mich*** (no second object) and *Ich wasche **mir** die Hände* ("die Hände" is the direct object). For now, focus on the accusative forms and just recognise this pattern.
+:::{admonition} Prerequisites
+:class: note
+- [Personal pronouns](#a1-grammar-pronouns-personalpronomen) {level}`A1`
 :::
 
----
+## Reflexive pronouns in the accusative
 
-## Häufige Reflexivverben (A2)
-
-Here are the most important reflexive verbs at A2 level. Many of them require a specific preposition, note it carefully and learn each pairing as a fixed phrase.
-
-| Verb | Präposition |
-|---|---|
-| {stack}`sich anziehen \| to get dressed` | – |
-| {stack}`sich ärgern \| to get annoyed (about)` | über + Akk. |
-| {stack}`sich beeilen \| to hurry` | – |
-| {stack}`sich erinnern \| to remember` | an + Akk. |
-| {stack}`sich erholen \| to relax, recover` | – |
-| {stack}`sich freuen \| to look forward to` | auf + Akk. |
-| {stack}`sich freuen \| to be happy about` | über + Akk. |
-| {stack}`sich fühlen \| to feel` | – |
-| {stack}`sich interessieren \| to be interested in` | für + Akk. |
-| {stack}`sich konzentrieren \| to concentrate on` | auf + Akk. |
-| {stack}`sich kümmern \| to take care of` | um + Akk. |
-| {stack}`sich setzen \| to sit down` | – |
-| {stack}`sich treffen \| to meet (up)` | – |
-| {stack}`sich unterhalten \| to chat, to have a conversation` | mit + Dat. / über + Akk. |
-| {stack}`sich waschen \| to wash (oneself)` | – |
-
-:::{ol-examples}
-:presenters: emilia
-Sie interessiert {pronoun}`sich` für Musik.
-: She's interested in music.
-
-Ich erinnere {pronoun}`mich` an unseren ersten Urlaub.
-: I remember our first holiday.
-
-Er setzt {pronoun}`sich` ans Fenster.
-: He sits down by the window.
-
-Wir unterhalten {pronoun}`uns` gern über Filme.
-: We enjoy chatting about films.
-
-Kümmert ihr {pronoun}`euch` um den Hund?
-: Are you taking care of the dog?
-
-Sie zieht {pronoun}`sich` schnell an.
-: She gets dressed quickly.
+:::{subtitle} Reflexivpronomen im Akkusativ
 :::
+
+Most reflexive verbs take the pronoun in the {term}`accusative <accusative case>`. It is the same as the [personal pronoun](#a1-grammar-pronouns-personalpronomen) {level}`A1` in the accusative, except where the subject is *er*, *sie*, *es*, *sie* or *Sie*. There the reflexive pronoun is always *sich*.
+
+| | Personal pronoun | Reflexive pronoun |
+|---|---|---|
+| ich | mich | mich |
+| du | dich | dich |
+| er | ihn | **sich** |
+| sie | sie | **sich** |
+| es | es | **sich** |
+| wir | uns | uns |
+| ihr | euch | euch |
+| sie, Sie | sie, Sie | **sich** |
 
 :::{tip}
-*Sich freuen* changes meaning with the preposition. Use *sich freuen **auf*** to express looking forward to something upcoming: *Ich freue mich auf das Konzert.* Use *sich freuen **über*** to express happiness about something that has happened or is happening: *Ich freue mich über das Geschenk.* Both are very common, it is worth learning both forms from the start.
-:::
-
----
-
-## Stellung des Reflexivpronomens
-
-In a main clause, the reflexive pronoun sits directly after the conjugated verb. This is true even if the sentence starts with a time expression or another element rather than the subject.
-
-> **{verb}`Verb`** – **{pronoun}`Reflexivpronomen`**, rest of sentence
-
-When the sentence starts with something other than the subject, the subject and the reflexive pronoun swap, but the pronoun still stays right after the verb:
-
-> Time / other element – **{verb}`Verb`** – Subject – **{pronoun}`Reflexivpronomen`**, rest
-
-:::{ol-examples}
-:presenters: emilia
-Ich freue {pronoun}`mich` auf das Treffen.
-: I'm looking forward to the meeting. (normal subject-first order)
-
-Heute freue ich {pronoun}`mich` besonders auf das Treffen.
-: Today I'm especially looking forward to the meeting. (time expression first)
-
-Beeilt {pronoun}`euch`! Der Bus kommt gleich.
-: Hurry up! The bus is coming soon. (command, no subject, pronoun follows verb directly)
-
-Du musst dich nicht beeilen.
-: You don't need to hurry. (with a modal verb, pronoun follows the modal)
-
-Wir treffen {pronoun}`uns` morgen im Park.
-: We're meeting in the park tomorrow.
-:::
-
-:::{warning}
-When a sentence has a modal verb (like *müssen*, *können*, *wollen*), the conjugated verb is the modal. The reflexive pronoun still follows the modal, not the infinitive at the end: *Du musst **dich** beeilen.* not *Du musst beeilen dich.*
+Nothing in the meaning shows which verbs are reflexive in German. Native speakers know *sich freuen* and *sich beeilen* from hearing them with *sich*. Learners get there by learning each verb with its pronoun, starting with the [top reflexive verbs](#a2-vocabulary-reflexive-verbs-reflexive-verbs-1).
 :::
 
 :::{audio-examples}
 :track: a2/grammar/reflexive-verben
-:presenters: emilia
-:title: Reflexive Verben
-:title-en: Reflexive Verbs
-:tags: reflexive verb, reflexive pronoun
+:presenters: lana
+:title: Reflexivpronomen im Akkusativ
+:title-en: Reflexive pronouns in the accusative
+:tags: reflexive verb, reflexive pronoun, accusative case
 
-Ich freue mich auf das Wochenende.
-: I'm looking forward to the weekend.
+Ich freue mich auf das Fußballspiel am Samstag.
+: I'm looking forward to the football match on Saturday.
 
-Er beeilt sich, weil er spät ist.
-: He's hurrying because he's late.
+Du beeilst dich immer so.
+: You're always in such a hurry.
+
+Er setzt sich ans Fenster.
+: He sits down by the window.
 
 Sie zieht sich schnell an.
 : She gets dressed quickly.
 
-Wir treffen uns um 18 Uhr.
-: We're meeting at 6 p.m.
+Es freut sich über das Geschenk.
+: It's happy about the present.
 
-Ärgerst du dich über den Fehler?
-: Are you annoyed about the mistake?
+Wir treffen uns nach der Schule im Park.
+: We're meeting in the park after school.
 
-Ich wasche mich jeden Morgen.
-: I wash myself every morning.
+Ihr erholt euch am Wochenende.
+: You're relaxing at the weekend.
 
-Sie interessiert sich für Musik.
-: She's interested in music.
+Sie interessieren sich für Fotografie.
+: They're interested in photography.
 
-Er setzt sich auf den Stuhl.
-: He sits down on the chair.
-
-Wir erholen uns im Urlaub.
-: We're recovering on vacation.
-
-Fühlst du dich heute besser?
-: Are you feeling better today?
-
-Ich erinnere mich an meinen ersten Tag.
-: I remember my first day.
-
-Sie freut sich über das Geschenk.
-: She's happy about the present.
-
-Er konzentriert sich auf seine Arbeit.
-: He's concentrating on his work.
-
-Wir unterhalten uns gern über Politik.
-: We like to talk about politics.
-
-Ich ziehe mich warm an, weil es kalt ist.
-: I'm dressing warmly because it's cold.
-
-Sie kümmert sich um ihre Kinder.
-: She takes care of her children.
-
-Er wundert sich über das Wetter.
-: He's surprised about the weather.
-
-Beeilt euch! Der Bus kommt gleich.
-: Hurry up! The bus is coming soon.
-
-Ich freue mich sehr auf deinen Besuch.
-: I'm really looking forward to your visit.
-
-Sie setzen sich immer hier hin.
-: They always sit down here.
-
-Er ärgert sich über seinen Chef.
-: He's annoyed with his boss.
-
-Wir treffen uns jeden Freitag im Café.
-: We meet every Friday at the café.
-
-Interessierst du dich für Sport?
-: Are you interested in sports?
-
-Ich fühle mich heute nicht gut.
-: I'm not feeling well today.
-
-Sie wäscht sich die Hände vor dem Essen.
-: She washes her hands before eating.
-
-Er erinnert sich an seine Kindheit.
-: He remembers his childhood.
-
-Wir freuen uns auf die Ferien.
-: We're looking forward to the holidays.
-
-Setzt euch bitte!
+Setzen Sie sich bitte!
 : Please sit down!
 
-Ich unterhalte mich gern mit meinen Freunden.
-: I like to chat with my friends.
+Ich interessiere mich für Biologie.
+: I'm interested in biology.
+
+Erinnerst du dich an den Film?
+: Do you remember the film?
+
+Wir verabreden uns für Samstag.
+: We're arranging to meet on Saturday.
+
+Ärgerst du dich über die Note?
+: Are you annoyed about the mark?
+
+Er bewirbt sich bei einer Firma in Berlin.
+: He's applying to a company in Berlin.
+
+Ich fühle mich heute nicht gut.
+: I don't feel well today.
+
+Morgen treffen wir uns im Park.
+: We're meeting in the park tomorrow.
+
+Ich muss mich beeilen.
+: I have to hurry.
+
+Ich lerne gern, weil ich mich für Biologie interessiere.
+: I like studying because I'm interested in biology.
 :::
 
----
+## Reflexive pronouns in the dative
+
+:::{subtitle} Reflexivpronomen im Dativ
+:::
+
+Some verbs take the reflexive pronoun together with a thing: *sich die Hände waschen* "wash your hands", *sich etwas kaufen* "buy yourself something". The pronoun is then in the {term}`dative <dative case>`,
+
+:::{ol-examples}
+:presenters: roman
+Ich wasche {pronoun}`mich`.
+: I'm washing.
+
+Ich wasche {pronoun}`mir` die Hände.
+: I'm washing my hands.
+:::
+
+The dative forms differ from the accusative only after *ich* and *du*, so the change is heard only in *mir* and *dir*.
+
+| | Accusative | Dative |
+|---|---|---|
+| ich | mich | **mir** |
+| du | dich | **dir** |
+| er, sie, es | sich | sich |
+| wir | uns | uns |
+| ihr | euch | euch |
+| sie, Sie | sich | sich |
+
+::::{note}
+For parts of the body, English says "my hands" and "your teeth". German uses the dative reflexive pronoun and *der*, *die* or *das* instead,
+
+:::{ol-examples}
+:presenters: roman
+Ich putze {pronoun}`mir` die Zähne.
+: I'm brushing my teeth.
+:::
+::::
+
+:::{audio-examples}
+:track: a2/grammar/reflexive-verben-dative
+:presenters: roman
+:title: Reflexivpronomen im Dativ
+:title-en: Reflexive pronouns in the dative
+:tags: reflexive pronoun, dative case, the body
+
+Ich kaufe mir eine alte Kamera.
+: I'm buying myself an old camera.
+
+Du wäschst dir die Hände.
+: You're washing your hands.
+
+Er putzt sich die Zähne.
+: He's brushing his teeth.
+
+Sie kämmt sich die Haare.
+: She's combing her hair.
+
+Das Kind zieht sich die Schuhe an.
+: The child is putting its shoes on.
+
+Wir sehen uns die Fotos an.
+: We're looking at the photos.
+
+Ihr wünscht euch schönes Wetter.
+: You're hoping for nice weather.
+
+Sie machen sich Sorgen.
+: They're worried.
+
+Nehmen Sie sich ruhig ein Stück Kuchen.
+: Do help yourself to a piece of cake.
+
+Ich putze mir die Zähne.
+: I'm brushing my teeth.
+
+Ich wasche mich.
+: I'm washing.
+
+Ich wasche mir die Hände.
+: I'm washing my hands.
+
+Ich ziehe mir eine warme Jacke an.
+: I'm putting on a warm jacket.
+
+Was wünschst du dir zum Geburtstag?
+: What would you like for your birthday?
+
+Ich mache mir einen Kaffee.
+: I'm making myself a coffee.
+
+Er hat sich das Bein verletzt.
+: He's hurt his leg.
+
+Hast du dir den Film schon angesehen?
+: Have you watched the film yet?
+
+Ich sehe mir die Bilder in der Dunkelkammer an.
+: I look at the pictures in the darkroom.
+
+Merk dir die Adresse!
+: Remember the address!
+:::
+
+## Where the reflexive pronoun goes
+
+The reflexive pronoun stands near the front of the sentence, straight after the {term}`conjugated <conjugation>` verb. When a subject pronoun such as *wir* follows the verb, the reflexive pronoun comes after it. With a [modal verb](#a1-grammar-verbs-modalverben) {level}`A1`, it follows the modal verb, not the {term}`infinitive` at the end. In a {term}`clause` with *weil* or *dass*, it follows the subject,
+
+:::{ol-examples}
+:presenters: lana
+Morgen treffen wir {pronoun}`uns` im Park.
+: We're meeting in the park tomorrow.
+
+Ich muss {pronoun}`mich` beeilen.
+: I have to hurry.
+
+Ich lerne gern, weil ich {pronoun}`mich` für Biologie interessiere.
+: I like studying because I'm interested in biology.
+:::
 
 ## Summary
 
 :::{admonition} Key points
 :class: note
 
-- Reflexive verbs always include a **reflexive pronoun** that refers back to the subject.
-- Accusative forms: **ich → mich**, **du → dich**, **er/sie/es → sich**, **wir → uns**, **ihr → euch**, **sie/Sie → sich**.
-- The reflexive pronoun sits directly **after the conjugated verb** in a main clause.
-- Many reflexive verbs pair with a fixed preposition, learn the combination: *sich freuen auf*, *sich ärgern über*, *sich erinnern an*, *sich interessieren für*.
-- Some German reflexive verbs have no reflexive counterpart in English: *sich beeilen* = to hurry, *sich fühlen* = to feel, *sich treffen* = to meet.
+- A reflexive pronoun stands for the same person as the subject: *ich wasche mich*.
+- The {term}`accusative <accusative case>` forms are *mich*, *dich*, *sich*, *uns*, *euch*, *sich*.
+- With a thing or a part of the body, the pronoun is in the {term}`dative <dative case>`: *mir*, *dir*, *sich*, *uns*, *euch*, *sich*.
+- The pronoun goes straight after the conjugated verb, or after a subject pronoun that follows it.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *Er beeilt.* → Er beeilt **sich**. (the reflexive pronoun cannot be omitted)
-- *Ich freue sich.* → Ich freue **mich**. (the pronoun must match the subject, not stay as *sich*)
-- *Ich interessiere mich Musik.* → Ich interessiere mich **für** Musik. (fixed preposition required)
-- *Ich mich freue auf das Fest.* → Ich freue **mich** auf das Fest. (pronoun follows the verb, not the subject)
-- *Du musst beeilen dich.* → Du musst **dich** beeilen. (with a modal verb, the pronoun follows the modal)
+- **Leaving out the pronoun.** English has no "-self" with "be happy" or "hurry", but German needs the pronoun. *\*Ich freue auf den Urlaub* → Ich freue **mich** auf den Urlaub.
+- **Using *sich* for every person.** *Sich* is only for *er*, *sie*, *es*, *sie* and *Sie*. *\*Ich freue sich* → Ich freue **mich**.
+- **Using the accusative with a part of the body.** With *die Zähne* or *die Hände*, the pronoun is dative. *\*Ich putze mich die Zähne* → Ich putze **mir** die Zähne.
 :::
-
----
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-cases-akkusativ
+a1-grammar-pronouns-personalpronomen
 a1-grammar-cases-dativ
-a2-grammar-prepositions-verben-mit-praeposition
-a2-how-to-ask-wish-and-advise-politely
-a2-grammar-prepositions-positionsverben
 :::

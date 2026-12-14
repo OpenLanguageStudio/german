@@ -28,11 +28,11 @@ Weißt du, {subj}`wann` der Film {verb}`anfängt`?
 a2-grammar-sub-clauses-relativsaetze
 a2-grammar-pronouns-interrogativartikel-was-fuer-welche
 a2-grammar-pronouns-pronomen-alles-etwas-nichts
-a2-grammar-sub-clauses-nebensatz-dass
-a2-grammar-sub-clauses-nebensatz-als-wenn
+a2-grammar-sub-clauses-nebensatz-weil
+a2-grammar-sub-clauses-nebensatz-wenn
 a2-grammar-prepositions-temporale-praepositionen
 a2-grammar-pronouns-doch-negative-fragen
 a2-grammar-sub-clauses-finalsaetze
 a2-grammar-sentence-structure-index
-a2-grammar-prepositions-w-fragen-mit-praeposition
+a2-grammar-prepositions-verben-mit-praeposition
 :::

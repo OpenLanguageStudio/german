@@ -1,510 +1,333 @@
 ---
+target-title: Adjektivendungen
+skills: [a2-adjectives-and-pronouns]
+tags: [adjective, declension]
 myst:
   html_meta:
-    description: "A2 grammar: Adjektivdeklination, learn how German adjective endings change in nominative, accusative, and dative based on gender and article type."
-    keywords: "german, german learning, a2, grammar, adjective endings, adjective declension, Adjektivdeklination, Adjektivendungen, nominative, accusative, dative, definite indefinite article"
-    "property=og:title": "Adjektivdeklination – Adjective Endings (Nominative, Accusative, Dative)"
-    "property=og:description": "A2 grammar: learn how German adjective endings change in nominative, accusative, and dative based on gender and article type."
+    description: "German adjective endings at A2: after der, die and das, after ein, kein and mein, and with no article, in the nominative, accusative and dative."
+    keywords: "german adjective endings, adjective declension, weak endings, mixed endings, strong endings"
+    "property=og:title": "Adjektivendungen: Adjective endings"
+    "property=og:description": "German adjective endings at A2: after der, die and das, after ein, kein and mein, and with no article, in the nominative, accusative and dative."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (a2-grammar-adjectives-adjektivendungen)=
-# Adjektivdeklination
+# Adjective endings
 
-In German, adjectives that appear **directly before a noun** change their ending to match the noun's **gender**, the **case**, and the **type of article** before them. This page covers the three cases you use most: the **Nominativ** (subject), the **Akkusativ** (direct object), and the **Dativ** (indirect object and after common prepositions).
+German adjective endings appear when an adjective stands in front of a noun. The article before it decides which one.
 
-:::{note}
-Adjectives that follow a verb like *sein*, *werden*, or *bleiben* do **not** change:
-
-- *Das Wetter ist **schön**.* – The weather is nice.
-- *Der Kaffee wird **kalt**.* – The coffee is getting cold.
-
-Only adjectives that sit **directly before a noun** take an ending.
-:::
-
-:::{important}
-The ending depends on three things:
-
-1. **Gender** of the noun, masculine (*der*), feminine (*die*), neuter (*das*), or plural
-2. **Case**, what grammatical role the noun plays in the sentence
-3. **Article type**, definite (*der/die/das*), indefinite or possessive (*ein/mein/kein* …), or no article
-:::
-
----
-
-## Nominativ, the subject
-
-Use the Nominativ for the subject of a sentence, the noun that performs or describes something.
-
-**Endings:**
-
-| | Männlich | Feminin | Neutral | Plural |
-|---|---|---|---|---|
-| Definit (*der / die / das / die*) | -**e** | -**e** | -**e** | -**en** |
-| Indefinit / *kein* / Possessiv | -**er** | -**e** | -**es** | -**en** |
-| Kein Artikel | -**er** | -**e** | -**es** | -**e** |
-
-**Full examples with *alt* (old):**
-
-| | Männlich | Feminin | Neutral | Plural |
-|---|---|---|---|---|
-| Definit | der alt**e** Mann | die alt**e** Frau | das alt**e** Kind | die alt**en** Kinder |
-| Indefinit / *kein* | ein alt**er** Mann | eine alt**e** Frau | ein alt**es** Kind | keine alt**en** Kinder |
-| Kein Artikel | alt**er** Mann | alt**e** Frau | alt**es** Kind | alt**e** Kinder |
-
-:::{tip}
-After a definite article, the singular ending is always **-e**, never -er or -es. The article already shows which gender the noun is, so the adjective only needs a light touch.
-:::
-
-### Examples
+After *sein*, an adjective has no ending. Before a noun, the ending changes with the {term}`gender` of the noun, its [case](#a1-grammar-cases-index) {level}`A1` and the article before it. The article matters most. Before *Kaffee*, *heiß* "hot" takes *-e* after *der*, and *-er* after *ein* or with no article,
 
 :::{ol-examples}
-:presenters: emilia
-Der **neu**e Zug kommt pünktlich an.
-: The new train arrives on time. (masc, definite)
-
-Eine **klein**e Katze schläft auf dem Sofa.
-: A small cat is sleeping on the sofa. (fem, indefinite)
-
-Das **groß**e Fenster gibt viel Licht.
-: The large window lets in a lot of light. (neut, definite)
-
-Ein **kalt**er Wind kommt vom Berg.
-: A cold wind comes from the mountain. (masc, indefinite, note **-er**)
-
-**Frisch**es Brot riecht wunderbar.
-: Fresh bread smells wonderful. (neut, no article, note **-es**)
-
-Die **klein**en Kinder spielen draußen.
-: The small children are playing outside. (plural, definite)
+:presenters: maria
+{article}`Der` heiß{adj}`e` Kaffee ist für dich.
+: The hot coffee is for you.
 :::
-
----
-
-## Akkusativ, the direct object
-
-The Akkusativ is used for the direct object, the noun that directly receives the action of the verb.
-
-The good news: only the **masculine singular** forms are different from Nominativ. All other genders and plural stay exactly the same.
-
-**Endings:**
-
-| | Männlich | Feminin | Neutral | Plural |
-|---|---|---|---|---|
-| Definit (*den / die / das / die*) | -**en** | -e | -e | -en |
-| Indefinit / *kein* / Possessiv | -**en** | -e | -es | -en |
-| Kein Artikel | -**en** | -e | -es | -e |
-
-**Full examples with *neu* (new):**
-
-| | Männlich | Feminin | Neutral | Plural |
-|---|---|---|---|---|
-| Definit | den neu**en** Zug | die neu**e** Frau | das neu**e** Haus | die neu**en** Züge |
-| Indefinit / *kein* | einen neu**en** Zug | eine neu**e** Frau | ein neu**es** Haus | keine neu**en** Züge |
-| Kein Artikel | neu**en** Zug | neu**e** Frau | neu**es** Haus | neu**e** Züge |
-
-:::{tip}
-Only **masculine** changes between Nominativ and Akkusativ, it always takes **-en** in the accusative, regardless of the article type. Feminine, neuter, and plural are identical to their Nominativ forms.
-:::
-
-### Examples
 
 :::{ol-examples}
-:presenters: emilia
-Ich kaufe den **alt**en Pulli.
-: I'm buying the old sweater. (masc, definite)
-
-Er bestellt einen **groß**en Kaffee.
-: He orders a large coffee. (masc, indefinite, note **-en**, not -er)
-
-Wir besuchen die **alt**e Kirche.
-: We visit the old church. (fem, definite, same ending as Nominativ)
-
-Hast du ein **gut**es Buch für mich?
-: Do you have a good book for me? (neut, indefinite, same ending as Nominativ)
-
-Ich mag **frisch**en Orangensaft.
-: I like fresh orange juice. (masc, no article, note **-en**)
-
-Siehst du den **klein**en Hund dort drüben?
-: Do you see the small dog over there? (masc, definite)
+:presenters: tobias
+{article}`Ein` heiß{adj}`er` Kaffee kostet drei Euro.
+: A hot coffee costs three euros.
 :::
-
----
-
-## Dativ, indirect object and after prepositions
-
-Use the Dativ for the indirect object (the person who receives something) and after many common prepositions: *mit, in, auf, an, bei, nach, seit, von, zu, aus*, and others.
-
-The Dativ has the most predictable rule of all three cases: **after any article, the ending is almost always -en**. Only without an article are there differences across genders.
-
-**Endings:**
-
-| | Männlich | Feminin | Neutral | Plural |
-|---|---|---|---|---|
-| Definit (*dem / der / dem / den*) | -**en** | -**en** | -**en** | -**en** |
-| Indefinit / *kein* / Possessiv | -**en** | -**en** | -**en** | -**en** |
-| Kein Artikel | -**em** | -**er** | -**em** | -**en** |
-
-**Full examples with *gut* (good):**
-
-| | Männlich | Feminin | Neutral | Plural |
-|---|---|---|---|---|
-| Definit | dem gut**en** Freund | der gut**en** Freundin | dem gut**en** Kind | den gut**en** Freunden |
-| Indefinit / *kein* | einem gut**en** Freund | einer gut**en** Freundin | einem gut**en** Kind | keinen gut**en** Freunden |
-| Kein Artikel | gut**em** Freund | gut**er** Freundin | gut**em** Kind | gut**en** Freunden |
-
-:::{tip}
-A simple rule for Dativ: if there is any article before the adjective, use **-en**. Only without an article are the endings different: **-em** for masculine and neuter, **-er** for feminine, **-en** for plural.
-:::
-
-### Examples
 
 :::{ol-examples}
-:presenters: emilia
-Ich wohne in einem **klein**en Haus.
-: I live in a small house. (neut, indefinite – **-en**)
-
-Sie fährt mit dem **alt**en Bus.
-: She travels by the old bus. (masc, definite – **-en**)
-
-Er hilft dem **neu**en Lehrer.
-: He helps the new teacher. (masc, definite, indirect object – **-en**)
-
-Wir treffen uns bei einer **nett**en Freundin.
-: We're meeting at a nice friend's place. (fem, indefinite – **-en**)
-
-Mit **frisch**em Brot schmeckt das Frühstück besser.
-: With fresh bread, breakfast tastes better. (neut, no article – **-em**, not -en)
-
-Sie trinkt den Kaffee mit **warm**er Milch.
-: She drinks her coffee with warm milk. (fem, no article – **-er**)
+:presenters: deniz
+Heiß{adj}`er` Kaffee schmeckt im Winter gut.
+: Hot coffee tastes good in winter.
 :::
 
-:::{audio-examples}
-:track: a2/grammar/adjektivendungen-nominativ
-:presenters: emilia
-:title: Adjektivendungen – Nominativ
-:title-en: Adjective Endings: Nominative
-:tags: adjective, declension, nominative case
+*Der* already shows that *Kaffee* is {term}`masculine`, so the adjective takes a plain *-e*. *Ein* could also stand before a {term}`neuter` noun, so the adjective shows the gender itself, with the *-r* of *der*. With no article at all, the adjective does the same. This system of endings is called the adjective {term}`declension`. It has one set of endings for each kind of article.
 
-Der neue Lehrer ist sehr nett.
-: The new teacher is very nice.
-
-Das große Haus steht am See.
-: The big house is by the lake.
-
-Die kleine Katze schläft.
-: The small cat is sleeping.
-
-Die alten Bücher sind interessant.
-: The old books are interesting.
-
-Ein junger Mann wartet draußen.
-: A young man is waiting outside.
-
-Ein kleines Kind spielt im Park.
-: A small child is playing in the park.
-
-Eine schöne Frau sitzt dort.
-: A beautiful woman is sitting there.
-
-Der rote Pullover gefällt mir.
-: I like the red sweater.
-
-Das frische Brot riecht gut.
-: The fresh bread smells good.
-
-Die deutsche Sprache ist schwer.
-: The German language is difficult.
-
-Ein teures Auto steht vor dem Haus.
-: An expensive car is in front of the house.
-
-Eine gute Idee!
-: A good idea!
-
-Der kalte Winter kommt bald.
-: The cold winter is coming soon.
-
-Das warme Wetter ist schön.
-: The warm weather is nice.
-
-Die nächste Woche bin ich im Urlaub.
-: Next week I'm on vacation.
-
-Ein alter Freund hat angerufen.
-: An old friend called.
-
-Frischer Kaffee ist fertig.
-: Fresh coffee is ready.
-
-Kaltes Wasser ist gesund.
-: Cold water is healthy.
-
-Gute Musik macht glücklich.
-: Good music makes you happy.
-
-Der fleißige Student lernt viel.
-: The diligent student learns a lot.
-
-Das moderne Gebäude ist neu.
-: The modern building is new.
-
-Die freundliche Verkäuferin hilft mir.
-: The friendly saleswoman helps me.
-
-Ein interessantes Buch liegt auf dem Tisch.
-: An interesting book is on the table.
-
-Eine laute Musik stört mich.
-: Loud music bothers me.
-
-Schöne Blumen wachsen im Garten.
-: Beautiful flowers grow in the garden.
-
-Der beste Film des Jahres!
-: The best film of the year!
-
-Das letzte Mal war besser.
-: The last time was better.
-
-Die ersten Gäste sind da.
-: The first guests are here.
-
-Ein billiger Flug nach Rom.
-: A cheap flight to Rome.
-
-Heiße Schokolade schmeckt lecker.
-: Hot chocolate tastes delicious.
+:::{admonition} Prerequisites
+:class: note
+- [Adjectives](#a1-grammar-adjectives-adjektive) {level}`A1`
+- [Definite & indefinite articles](#a1-grammar-articles-artikel) {level}`A1`
 :::
 
-:::{audio-examples}
-:track: a2/grammar/adjektivendungen-akkusativ
-:presenters: emilia
-:title: Adjektivendungen – Akkusativ
-:title-en: Adjective Endings: Accusative
-:tags: adjective, declension, accusative case
+## Adjectives after *der, die & das*
 
-Ich sehe den neuen Lehrer.
-: I see the new teacher.
-
-Wir kaufen das große Haus.
-: We're buying the big house.
-
-Sie liebt die kleine Katze.
-: She loves the small cat.
-
-Er liest die alten Bücher.
-: He's reading the old books.
-
-Ich kenne einen jungen Mann.
-: I know a young man.
-
-Wir haben ein kleines Kind.
-: We have a small child.
-
-Er sucht eine schöne Wohnung.
-: He's looking for a nice apartment.
-
-Sie trägt den roten Pullover.
-: She's wearing the red sweater.
-
-Ich möchte das frische Brot.
-: I'd like the fresh bread.
-
-Wir lernen die deutsche Sprache.
-: We're learning the German language.
-
-Er kauft ein teures Auto.
-: He's buying an expensive car.
-
-Sie hat eine gute Idee.
-: She has a good idea.
-
-Ich mag den kalten Winter nicht.
-: I don't like the cold winter.
-
-Wir genießen das warme Wetter.
-: We're enjoying the warm weather.
-
-Sie plant die nächste Reise.
-: She's planning the next trip.
-
-Ich treffe einen alten Freund.
-: I'm meeting an old friend.
-
-Er trinkt frischen Kaffee.
-: He's drinking fresh coffee.
-
-Sie möchte kaltes Wasser.
-: She wants cold water.
-
-Wir hören gute Musik.
-: We're listening to good music.
-
-Ich brauche den fleißigen Studenten.
-: I need the diligent student.
-
-Sie sieht das moderne Gebäude.
-: She sees the modern building.
-
-Er fragt die freundliche Verkäuferin.
-: He asks the friendly saleswoman.
-
-Ich lese ein interessantes Buch.
-: I'm reading an interesting book.
-
-Sie hört eine laute Musik.
-: She hears loud music.
-
-Wir pflanzen schöne Blumen.
-: We're planting beautiful flowers.
-
-Ich habe den besten Film gesehen.
-: I saw the best film.
-
-Er erinnert sich an das letzte Mal.
-: He remembers the last time.
-
-Sie begrüßt die ersten Gäste.
-: She greets the first guests.
-
-Wir buchen einen billigen Flug.
-: We're booking a cheap flight.
-
-Ich trinke heiße Schokolade.
-: I'm drinking hot chocolate.
+:::{subtitle} Adjektive nach „der, die & das“
 :::
 
+The [definite article](#a1-grammar-articles-artikel) {level}`A1` shows the gender and the case by itself, so the adjective takes one of only two endings, *-e* or *-en*. The ending *-e* comes in the {term}`nominative <nominative case>` {term}`singular`. It also comes in the {term}`feminine` and neuter {term}`accusative <accusative case>`, where the article does not change from the nominative. Every other form takes *-en*, including the whole {term}`plural`. German grammars call this set the weak endings.
+
+| | Nominative | Accusative | Dative |
+|---|---|---|---|
+| Masculine | der neu**e** | den neu**en** | dem neu**en** |
+| Feminine | die neu**e** | die neu**e** | der neu**en** |
+| Neuter | das neu**e** | das neu**e** | dem neu**en** |
+| Plural | die neu**en** | die neu**en** | den neu**en** |
+
+[*Dieser* and *welcher*](#a1-grammar-articles-dieser-welcher) {level}`A1` take the endings of *der*, so an adjective after them takes the endings in the *der* table above. For example,
+
+:::{ol-examples}
+:presenters: maria
+{article}`Dieser` alt{adj}`e` Schrank ist schwer.
+: This old cupboard is heavy.
+
+{article}`Welchen` neu{adj}`en` Film möchtest du sehen?
+: Which new film would you like to see?
+:::
+
+*Schrank* is masculine and the {term}`subject`, so *alte* takes *-e*, as after *der*. *Möchten* takes the accusative and *Film* is masculine, so *neuen* takes *-en*, as after *den*.
+
 :::{audio-examples}
-:track: a2/grammar/adjektivendungen-dativ
-:presenters: emilia
-:title: Adjektivendungen – Dativ
-:title-en: Adjective Endings: Dative
-:tags: adjective, declension, dative case
+:track: a2/grammar/adjektivendungen
+:presenters: maria
+:title: Adjektivendungen nach dem bestimmten Artikel
+:title-en: Adjective endings after the definite article
+:tags: adjective, declension, definite article
 
-Ich helfe dem neuen Lehrer.
-: I help the new teacher.
+Der heiße Kaffee ist für dich.
+: The hot coffee is for you.
 
-Er wohnt in dem großen Haus.
-: He lives in the big house.
+Der neue Lehrer kommt aus Wien.
+: The new teacher comes from Vienna.
 
-Sie spielt mit der kleinen Katze.
-: She's playing with the small cat.
+Die kleine Bäckerei hat heute geschlossen.
+: The small bakery is closed today.
 
-Wir lernen aus den alten Büchern.
-: We're learning from the old books.
+Das neue Auto ist sehr schnell.
+: The new car is very fast.
 
-Sie spricht mit einem jungen Mann.
-: She's talking with a young man.
+Die neuen Schuhe sind bequem.
+: The new shoes are comfortable.
 
-Er gibt einem kleinen Kind ein Geschenk.
-: He gives a small child a present.
+Kennst du den neuen Lehrer?
+: Do you know the new teacher?
 
-Ich wohne bei einer schönen Familie.
-: I live with a nice family.
+Sie nimmt die blaue Jacke.
+: She's taking the blue jacket.
 
-Das passt zu dem roten Pullover.
-: That goes with the red sweater.
+Er kauft das große Sofa.
+: He's buying the big sofa.
 
-Sie kommt aus dem frischen Bäckerei.
-: She's coming from the fresh bakery.
+Sie liest die neuen Bücher.
+: She's reading the new books.
 
-Ich danke der deutschen Lehrerin.
-: I thank the German teacher.
+Er spricht mit dem neuen Lehrer.
+: He's talking to the new teacher.
 
-Er fährt mit einem teuren Auto.
-: He drives an expensive car.
+Sie wohnt in der kleinen Wohnung.
+: She lives in the small flat.
 
-Das ist eine gute Lösung nach meiner guten Idee.
-: That's a good solution based on my good idea.
+Er fährt mit dem alten Fahrrad zur Arbeit.
+: He rides the old bike to work.
 
-Wir gehen trotz dem kalten Winter spazieren.
-: We go walking despite the cold winter.
+Die Kinder helfen den neuen Nachbarn.
+: The children help the new neighbours.
 
-Sie sitzt in dem warmen Zimmer.
-: She sits in the warm room.
+Dieser alte Schrank ist schwer.
+: This old cupboard is heavy.
 
-Ich fahre nach der nächsten Woche.
-: I'm leaving after next week.
+Welche kleine Tasche gefällt dir?
+: Which small bag do you like?
+
+Welchen neuen Film möchtest du sehen?
+: Which new film would you like to see?
+
+Sie wohnt in diesem alten Haus.
+: She lives in this old house.
+
+Diese warmen Socken sind für den Winter.
+: These warm socks are for the winter.
+:::
+
+## Adjectives after *ein, kein & mein*
+
+:::{subtitle} Adjektive nach „ein, kein & mein“
+:::
+
+After the [indefinite article](#a1-grammar-articles-artikel) {level}`A1` *ein*, its negative *kein* and the [possessive articles](#a1-grammar-articles-possessivartikel) {level}`A1` such as *mein*, an adjective takes one shared set of endings. In most places *ein* shows the gender and the case, and the adjective takes the same ending as after *der*. In three places *ein* has no ending of its own: the masculine nominative, and the neuter nominative and accusative. There the adjective takes the last letter of *der* or *das* instead. For example,
+
+:::{ol-examples}
+:presenters: tobias
+{article}`Sein` alt{adj}`er` Computer ist langsam.
+: His old computer is slow.
+
+Er kauft {article}`ein` neu{adj}`es` Fahrrad.
+: He's buying a new bike.
+:::
+
+*Sein* has no ending, so *alter* takes the *-r* of *der Computer*. *Ein* before *Fahrrad* has none either, so *neues* takes the *-s* of *das Fahrrad*. German grammars call this set the mixed endings. *Ein* has no plural, so the table uses *keine*.
+
+| | Nominative | Accusative | Dative |
+|---|---|---|---|
+| Masculine | ein neu**er** | einen neu**en** | einem neu**en** |
+| Feminine | eine neu**e** | eine neu**e** | einer neu**en** |
+| Neuter | ein neu**es** | ein neu**es** | einem neu**en** |
+| Plural | keine neu**en** | keine neu**en** | keinen neu**en** |
+
+:::{audio-examples}
+:track: a2/grammar/adjektivendungen-indefinite
+:presenters: tobias
+:title: Adjektivendungen nach ein, kein & mein
+:title-en: Adjective endings after ein, kein & mein
+:tags: adjective, declension, indefinite article
+
+Ein heißer Kaffee kostet drei Euro.
+: A hot coffee costs three euros.
+
+Sein alter Computer ist langsam.
+: His old computer is slow.
+
+Eine kleine Bäckerei ist gleich um die Ecke.
+: There's a small bakery just around the corner.
+
+Ein neues Café macht morgen auf.
+: A new café opens tomorrow.
+
+Seine neuen Nachbarn sind sehr nett.
+: His new neighbours are very nice.
+
+Er sucht einen guten Arzt.
+: He's looking for a good doctor.
+
+Hast du keinen warmen Pullover?
+: Don't you have a warm jumper?
+
+Sie sucht eine günstige Wohnung.
+: She's looking for a cheap flat.
+
+Er kauft ein neues Fahrrad.
+: He's buying a new bike.
+
+Sie haben keine kleinen Kinder.
+: They don't have young children.
 
 Er spricht mit einem alten Freund.
-: He's talking with an old friend.
+: He's talking to an old friend.
 
-Sie trinkt Milch mit frischem Kaffee.
-: She drinks milk with fresh coffee.
+Sie wohnt bei einer netten Familie.
+: She lives with a nice family.
 
-Wir schwimmen in kaltem Wasser.
-: We swim in cold water.
+Er wohnt in einem kleinen Dorf.
+: He lives in a small village.
 
-Das Buch liegt auf gutem Papier.
-: The book is printed on good paper.
+Sie spielt mit ihren kleinen Kindern.
+: She's playing with her young children.
 
-Ich gratuliere dem fleißigen Studenten.
-: I congratulate the diligent student.
+Das ist kein schlechter Film.
+: That's not a bad film.
 
-Sie arbeitet in dem modernen Gebäude.
-: She works in the modern building.
+Ist das dein neues Handy?
+: Is that your new phone?
 
-Er kauft bei der freundlichen Verkäuferin.
-: He shops with the friendly saleswoman.
+Ihre neue Wohnung ist sehr hell.
+: Her new flat is very bright.
 
-Ich lese von einem interessanten Projekt.
-: I'm reading about an interesting project.
-
-Das Kind läuft zu einer lauten Musik.
-: The child runs toward loud music.
-
-Wir sitzen zwischen schönen Blumen.
-: We sit among beautiful flowers.
-
-Sie ist mit dem besten Film zufrieden.
-: She's satisfied with the best film.
-
-Ich erinnere mich an das letzte Mal seit langem.
-: I've been remembering the last time for a long time.
-
-Er spricht mit den ersten Gästen.
-: He's talking with the first guests.
-
-Wir fliegen mit einem billigen Flug.
-: We're flying on a cheap flight.
-
-Sie trinkt aus heißer Schokolade Tasse.
-: She drinks from a hot chocolate cup.
+Er hat kein großes Auto.
+: He doesn't have a big car.
 :::
 
----
+## Adjectives with no article
+
+Some nouns stand with no article: plurals such as *Schuhe*, things not counted such as *Milch*, and nouns after a number or *viele*. Then the adjective shows the gender and the case alone. It takes the last letter of the definite article that would stand in the same place. The table sets each ending beside the article it copies. German grammars call this set the strong endings.
+
+| | Nominative | Accusative | Dative |
+|---|---|---|---|
+| Masculine | de**r** → neu**er** | de**n** → neu**en** | de**m** → neu**em** |
+| Feminine | di**e** → neu**e** | di**e** → neu**e** | de**r** → neu**er** |
+| Neuter | da**s** → neu**es** | da**s** → neu**es** | de**m** → neu**em** |
+| Plural | di**e** → neu**e** | di**e** → neu**e** | de**n** → neu**en** |
+
+Many greetings and wishes are an adjective and a noun with no article. They take the same endings as the table above. *Guten Tag* is short for *Ich wünsche Ihnen einen guten Tag*. So it is in the accusative, and *guten* takes the *-n* of *den Tag*. *Schönes Wochenende* takes the *-s* of *das Wochenende*.
+
+:::{audio-examples}
+:track: a2/grammar/adjektivendungen-no-article
+:presenters: deniz
+:title: Adjektivendungen ohne Artikel
+:title-en: Adjective endings with no article
+:tags: adjective, declension
+
+Heißer Kaffee schmeckt im Winter gut.
+: Hot coffee tastes good in winter.
+
+Frische Milch ist im Kühlschrank.
+: There's fresh milk in the fridge.
+
+Frisches Brot riecht gut.
+: Fresh bread smells good.
+
+Neue Schuhe sind oft unbequem.
+: New shoes are often uncomfortable.
+
+Er trinkt schwarzen Tee.
+: He drinks black tea.
+
+Sie isst gern warme Suppe.
+: She likes eating hot soup.
+
+Er trinkt nur kaltes Wasser.
+: He only drinks cold water.
+
+Mein Vater repariert alte Handys.
+: My father repairs old phones.
+
+Sie isst Brot mit frischem Käse.
+: She eats bread with fresh cheese.
+
+Er trinkt Tee mit warmer Milch.
+: He drinks tea with warm milk.
+
+Sie kocht mit frischem Gemüse.
+: She cooks with fresh vegetables.
+
+Die Kinder spielen mit kleinen Autos.
+: The children are playing with little cars.
+
+Zwei kleine Kinder spielen im Park.
+: Two small children are playing in the park.
+
+Viele junge Leute wohnen in Kreuzberg.
+: Lots of young people live in Kreuzberg.
+
+Guten Morgen!
+: Good morning!
+
+Guten Tag!
+: Hello!
+
+Schönes Wochenende!
+: Have a nice weekend!
+
+Herzlichen Glückwunsch zum Geburtstag!
+: Happy birthday!
+
+Gute Besserung!
+: Get well soon!
+
+Viele Grüße aus Berlin!
+: Best wishes from Berlin!
+:::
 
 ## Summary
+
+:::{important}
+Where the article shows the gender and the case, the adjective takes *-e* or *-en*. Where it doesn't, the adjective shows them itself.
+:::
 
 :::{admonition} Key points
 :class: note
 
-- Adjective endings only apply when the adjective is **directly before a noun**, not after *sein*, *werden*, or *bleiben*
-- Three things control the ending: **gender** (masc/fem/neut/plural), **case** (Nom/Akk/Dat), and **article type** (definite / indefinite-possessive / no article)
-- **Nominativ → Akkusativ:** only **masculine singular** changes, all other genders and plural are identical across both cases
-- **Dativ after any article:** almost always **-en**; without an article: **-em** (masc/neut), **-er** (fem), **-en** (plural)
-- Genitive endings are a B1 topic, you do not need them yet
+- After *der*, *die*, *das*, *dieser* and *welcher*: *-e* or *-en*.
+- After *ein*, *kein* and the [possessive articles](#a1-grammar-articles-possessivartikel) {level}`A1`: the same as after *der*, except where *ein* has no ending. There the adjective takes *-er* (masculine) or *-es* (neuter).
+- With no article, the adjective takes the last letter of the definite article in the same place.
+- In the {term}`dative <dative case>` and in the plural, every adjective after an article takes *-en*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *ein neu**e** Mann* → ein neu**er** Mann (masculine Nominativ after indefinite article: **-er**, not -e)
-- *mit dem alt**e** Bus* → mit dem alt**en** Bus (Dativ after any article: always **-en**)
-- *einen neu**er** Freund* → einen neu**en** Freund (masculine Akkusativ: **-en**, not -er)
-- *das alt**es** Haus* → das alt**e** Haus (after a definite article, the ending is **-e**, never use strong endings like -es)
+- **Using *-e* after *ein* for a masculine noun.** *Ein* does not show that the noun is masculine, so the adjective has to. *\*ein neue Lehrer* → ein neu**er** Lehrer.
+- **Using *-e* in the plural after an article.** After *die*, *keine* or *meine* in the plural, the adjective takes *-en*. *\*die neue Schuhe* → die neu**en** Schuhe.
 :::
-
----
 
 ## Related articles
 
 :::{related-articles}
-a2-grammar-verbs-verb-werden
-a1-grammar-cases-dativ
-a1-grammar-cases-akkusativ
-a2-grammar-pronouns-pronomen-alles-etwas-nichts
+a1-grammar-adjectives-adjektive
+a1-grammar-articles-possessivartikel
+a1-vocabulary-adjectives-1
 :::

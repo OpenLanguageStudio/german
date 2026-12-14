@@ -1,361 +1,226 @@
 ---
+target-title: Modalverben im Präteritum
+skills: [a2-verbs]
+tags: [modal verb, Präteritum]
 myst:
   html_meta:
-    description: "A2 German grammar: Learn the Präteritum of modal verbs, konnte, musste, wollte, durfte, sollte, with full conjugation tables and everyday examples."
-    keywords: "german, german learning, a2, grammar, modalverben, modal verbs, präteritum, simple past, konnte, musste, wollte, durfte, sollte, german past tense modal verbs"
-    "property=og:title": "Modalverben im Präteritum – Modal Verbs in Simple Past"
-    "property=og:description": "Learn the Präteritum of German modal verbs at A2 level, konnte, musste, wollte, durfte, sollte with full conjugation and everyday examples."
+    description: "German modal verbs in the past at A2: konnte, musste, wollte, durfte, sollte and mochte, and why speech uses them instead of the Perfekt."
+    keywords: "german modal verbs in the past, modal verbs in the past, konnte, musste, wollte, durfte, sollte, mochte"
+    "property=og:title": "Modalverben im Präteritum: Modal verbs in the past"
+    "property=og:description": "German modal verbs in the past at A2: konnte, musste, wollte, durfte, sollte and mochte, and why speech uses them instead of the Perfekt."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
-(a2-grammar-verbs-modalverben-praeteritum)=
-# Modalverben im Präteritum
 
-When you want to talk about what you could do, had to do, or were not allowed to do in the past, you use the Präteritum forms of the modal verbs. These five forms – **konnte**, **musste**, **wollte**, **durfte**, and **sollte**, come up constantly in everyday German, and they are more straightforward to learn than they might look.
+(a2-grammar-verbs-modalverben-praeteritum)=
+# Modal verbs in the past
+
+German modal verbs in the past have a one-word form: *konnte*, *musste*, *wollte*, *durfte*, *sollte* and *mochte*. Spoken German uses it where most other verbs take the Perfekt.
+
+In speech, most German verbs form the past with the {term}`Perfekt`. The {term}`modal verbs <modal verb>` are different. Like *war* and *hatte*, they use the {term}`Präteritum`, even in a casual chat. The second verb still goes to the end as an {term}`infinitive`, just as in the present. For example,
+
+:::{ol-examples}
+:presenters: lina
+Ich {verb}`durfte` drei Jahre lang nicht als Krankenschwester {verb}`arbeiten`.
+: For three years I wasn't allowed to work as a nurse.
+:::
+
+:::{admonition} Prerequisites
+:class: note
+- [Modal verbs](#a1-grammar-verbs-modalverben) {level}`A1`
+- [The Perfekt tense](#a1-grammar-tenses-perfekt) {level}`A1`
+:::
+
+## How to conjugate
+
+The Präteritum of a modal verb is its {term}`stem <verb stem>` with no {term}`umlaut`, plus *-te*. *Können* becomes *konnte*, and *müssen* becomes *musste*. *Wollen* and *sollen* have no umlaut to lose, and *mögen* also changes its *g* to *ch*. As with [*war* and *hatte*](#a1-grammar-tenses-perfekt) {level}`A1`, *ich* and *er*, *sie*, *es* share one form with no ending of its own.
+
+| | können | müssen | dürfen |
+|---|---|---|---|
+| ich | konnte | musste | durfte |
+| du | konntest | musstest | durftest |
+| er, sie, es | konnte | musste | durfte |
+| wir | konnten | mussten | durften |
+| ihr | konntet | musstet | durftet |
+| sie, Sie | konnten | mussten | durften |
+
+| | wollen | sollen | mögen |
+|---|---|---|---|
+| ich | wollte | sollte | mochte |
+| du | wolltest | solltest | mochtest |
+| er, sie, es | wollte | sollte | mochte |
+| wir | wollten | sollten | mochten |
+| ihr | wolltet | solltet | mochtet |
+| sie, Sie | wollten | sollten | mochten |
 
 :::{important}
-
-- Modal verbs use **Präteritum** for the past tense in both writing and conversation, avoid the Perfekt form with modals in speech.
-- Form the Präteritum by removing the umlaut (if any) from the stem and adding **-te** plus a personal ending.
-- The **ich** form and the **er/sie/es** form are always identical: *ich konnte = er konnte*.
-- The modal verb is conjugated and placed in second position; any other verb in the sentence goes to the **end as an infinitive**.
-
+The umlaut makes the difference. *Konnte* is the past, "could" in the sense of "was able to". *Könnte* is the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii), "could" in a polite request or a possibility. *Ich konnte nicht kommen* means "I couldn't come", and *Könnten Sie mir helfen?* means "Could you help me?".
 :::
 
----
-
-## Warum Präteritum?
-
-In spoken German, most past-tense sentences use the Perfekt: *Ich habe gegessen*, *Wir haben gespielt*. Modal verbs are an exception. Using Perfekt with a modal and a second verb creates an awkward double-infinitive construction at the end of the sentence. German speakers avoid this and use the simpler Präteritum instead, even in casual conversation.
-
-| Verb type | Spoken past | Example |
-|---|---|---|
-| regular verb | Perfekt | *Ich habe gespielt.* – I played. |
-| modal verb | Präteritum | *Ich konnte nicht spielen.* – I couldn't play. |
-
-Compare the Perfekt of a modal verb with the preferred Präteritum:
-
-| Perfekt (awkward) | Präteritum (preferred) |
-|---|---|
-| *Ich habe nicht kommen können.* | *Ich konnte nicht kommen.* |
-| *Wir haben lange warten müssen.* | *Wir mussten lange warten.* |
-| *Sie hat nicht bleiben dürfen.* | *Sie durfte nicht bleiben.* |
+::::{note}
+*Möchten* has no past of its own. The past of *Ich möchte einen Tee* is *Ich wollte einen Tee*. *Mochte* is the past of *mögen* "like", so it means "liked",
 
 :::{ol-examples}
-:presenters: emilia
-Gestern {verb}`konnte` ich nicht schlafen.
-: Yesterday I couldn't sleep.
+:presenters: lina
+Sie {verb}`wollte` einen Tee, aber es gab nur Kaffee.
+: She wanted a tea, but there was only coffee.
 
-Wir {verb}`mussten` früh aufstehen.
-: We had to get up early.
+Als Kind {verb}`mochte` er kein Gemüse.
+: As a child he didn't like vegetables.
+:::
+::::
 
-Er {verb}`wollte` nicht mitkommen.
-: He didn't want to come along.
+:::{audio-examples}
+:track: a2/grammar/modalverben-im-prateritum
+:presenters: lina
+:title: Modalverben im Präteritum
+:title-en: Modal verbs in the past
+:tags: modal verb, Präteritum, the past
+
+Ich durfte drei Jahre lang nicht als Krankenschwester arbeiten.
+: For three years I wasn't allowed to work as a nurse.
+
+Du konntest gestern nicht kommen.
+: You couldn't come yesterday.
+
+Er wollte nach dem Studium nach Leipzig zurück.
+: He wanted to go back to Leipzig after university.
+
+Sie musste am Wochenende arbeiten.
+: She had to work at the weekend.
+
+Es sollte heute regnen.
+: It was supposed to rain today.
+
+Wir mochten die Wohnung sofort.
+: We liked the flat straight away.
+
+Ihr durftet bis Mitternacht bleiben.
+: You were allowed to stay until midnight.
+
+Sie konnten den Weg nicht finden.
+: They couldn't find the way.
+
+Konnten Sie gut schlafen?
+: Were you able to sleep well?
+
+Musstest du lange warten?
+: Did you have to wait long?
+
+Sie wollte einen Tee, aber es gab nur Kaffee.
+: She wanted a tea, but there was only coffee.
+
+Als Kind mochte er kein Gemüse.
+: As a child he didn't like vegetables.
+
+Wir mussten eine Stunde im Wartezimmer sitzen.
+: We had to sit in the waiting room for an hour.
+
+Durftest du als Kind allein in die Schule gehen?
+: Were you allowed to walk to school on your own as a child?
+
+Er sollte um acht Uhr in der Praxis sein.
+: He was supposed to be at the practice at eight.
+
+Mochtest du den Film?
+: Did you like the film?
+
+Wolltet ihr nicht ins Kino gehen?
+: Didn't you want to go to the cinema?
+
+Ich konnte gestern Abend nicht einschlafen.
+: I couldn't get to sleep last night.
 :::
 
-:::{tip}
-*Sein* (war) and *haben* (hatte) follow the same rule, they also prefer Präteritum in everyday speech. Modal verbs simply belong to the same group.
-:::
+## Talking about the past
 
----
-
-## Konjugation im Präteritum
-
-To form the Präteritum of a modal verb, take the infinitive, remove **-en**, drop the umlaut if there is one, and add **-te**. Personal endings are then added to this **-te** base.
-
-> **Stem (no umlaut) + -te + ending**
-
-| Infinitiv | Stamm | ich / er | du | wir / sie |
-|---|---|---|---|---|
-| können | konn- | konn**te** | konn**test** | konn**ten** |
-| müssen | muss- | muss**te** | muss**test** | muss**ten** |
-| wollen | woll- | woll**te** | woll**test** | woll**ten** |
-| dürfen | durf- | durf**te** | durf**test** | durf**ten** |
-| sollen | soll- | soll**te** | soll**test** | soll**ten** |
-
-Full conjugation for all five modals:
-
-| Person | *können* | *müssen* | *wollen* | *dürfen* | *sollen* |
-|---|---|---|---|---|---|
-| ich | konn**te** | muss**te** | woll**te** | durf**te** | soll**te** |
-| du | konn**test** | muss**test** | woll**test** | durf**test** | soll**test** |
-| er / sie / es | konn**te** | muss**te** | woll**te** | durf**te** | soll**te** |
-| wir | konn**ten** | muss**ten** | woll**ten** | durf**ten** | soll**ten** |
-| ihr | konn**tet** | muss**tet** | woll**tet** | durf**tet** | soll**tet** |
-| sie / Sie | konn**ten** | muss**ten** | woll**ten** | durf**ten** | soll**ten** |
+In speech, a story about the past mixes two forms. Most verbs take the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1`, but *sein*, *haben* and the modal verbs take the Präteritum. The Perfekt of a modal verb with a second verb ends in two infinitives, as in *Ich habe nicht kommen können*. It is correct, but it is long, and in a conversation *Ich konnte nicht kommen* is the usual way to say it. For example,
 
 :::{ol-examples}
-:presenters: emilia
-{verb}`Konntest` du die Aufgabe lösen?
-: Were you able to solve the task?
-
-Sie {verb}`musste` um 7 Uhr aufstehen.
-: She had to get up at 7 o'clock.
-
-Wir {verb}`wollten` einen Spaziergang machen.
-: We wanted to go for a walk.
-
-Ihr {verb}`durftet` nicht so laut sein.
-: You weren't allowed to be so loud.
-
-Die Kinder {verb}`sollten` um 20 Uhr im Bett sein.
-: The children were supposed to be in bed at 8 pm.
-
-Ich {verb}`konnte` ihn gut verstehen.
-: I could understand him well.
+:presenters: max
+Ich {verb}`bin` nach Berlin {verb}`gezogen` und {verb}`wollte` nur ein paar Jahre bleiben.
+: I moved to Berlin and only wanted to stay a few years.
 :::
 
-:::{note}
-**wollen** and **sollen** have no umlaut in the infinitive, so their stems stay unchanged. Their Präteritum forms (*wollte*, *sollte*) look just like ordinary weak verbs with **-te**.
+*Bin gezogen* is the Perfekt of *ziehen*, and *wollte* is the Präteritum of *wollen*. This mix is how people [talk about their childhood](#a2-how-to-talk-about-your-childhood) and tell what happened at the weekend.
+
+:::{audio-examples}
+:track: a2/grammar/modalverben-praeteritum-speech
+:presenters: max
+:title: Modalverben in der gesprochenen Vergangenheit
+:title-en: Modal verbs in the spoken past
+:tags: modal verb, Perfekt, the past
+
+Ich bin nach Berlin gezogen und wollte nur ein paar Jahre bleiben.
+: I moved to Berlin and only wanted to stay a few years.
+
+Du hast angerufen, aber ich konnte nicht antworten.
+: You called, but I couldn't answer.
+
+Er hat den Zug verpasst und musste eine Stunde warten.
+: He missed the train and had to wait an hour.
+
+Sie war krank und musste zu Hause bleiben.
+: She was ill and had to stay at home.
+
+Es hat den ganzen Tag geregnet und wir konnten nicht grillen.
+: It rained all day and we couldn't have a barbecue.
+
+Wir haben ein neues Brettspiel gekauft und wollten den ganzen Abend spielen.
+: We bought a new board game and wanted to play all evening.
+
+Ihr habt lange gearbeitet und konntet nicht mitkommen.
+: You worked late and couldn't come along.
+
+Sie haben das Konzert verpasst, weil sie arbeiten mussten.
+: They missed the concert because they had to work.
+
+Mussten Sie lange auf den Bus warten?
+: Did you have to wait long for the bus?
+
+Gestern war ich sehr müde und wollte früh ins Bett gehen.
+: Yesterday I was very tired and wanted to go to bed early.
+
+Der Kunde hat angerufen und ich sollte das Logo noch einmal ändern.
+: The client called and I was supposed to change the logo again.
+
+Am Sonntag hat meine Mutter angerufen und wollte wissen, wann ich nach Hause komme.
+: On Sunday my mother called and wanted to know when I'm coming home.
+
+Wir hatten keine Zeit und mussten schnell essen.
+: We had no time and had to eat quickly.
+
+Ich konnte nicht kommen, weil ich krank war.
+: I couldn't come because I was ill.
+
+Was wolltest du gestern sagen?
+: What did you want to say yesterday?
+
+Als Kind durfte er nie lange fernsehen.
+: As a child he was never allowed to watch TV for long.
 :::
 
----
-
-## Die fünf Modalverben im Alltag
-
-Each modal has a distinct meaning in the past. Here are all five with natural, everyday examples.
-
-### können, could, was able to
-
-Use **konnte** to talk about ability or possibility in the past.
-
-:::{ol-examples}
-:presenters: emilia
-Ich {verb}`konnte` kein Wort auf Deutsch verstehen.
-: I couldn't understand a single word of German.
-
-Als Kind {verb}`konnte` er sehr gut Fußball spielen.
-: As a child, he could play football very well.
-
-Wir {verb}`konnten` das Restaurant nicht finden.
-: We couldn't find the restaurant.
-:::
-
-### müssen, had to
-
-Use **musste** when someone was required or needed to do something.
-
-:::{ol-examples}
-:presenters: emilia
-Sie {verb}`musste` zum Arzt gehen.
-: She had to go to the doctor.
-
-Wir {verb}`mussten` den ganzen Tag im Büro bleiben.
-: We had to stay in the office all day.
-
-{verb}`Musstest` du gestern arbeiten?
-: Did you have to work yesterday?
-:::
-
-### dürfen, was allowed to
-
-Use **durfte** for permission or the absence of it in the past.
-
-:::{ol-examples}
-:presenters: emilia
-Wir {verb}`durften` als Kinder im Garten spielen.
-: We were allowed to play in the garden as children.
-
-Er {verb}`durfte` die Schule früher verlassen.
-: He was allowed to leave school early.
-
-Sie {verb}`durften` das Zimmer nicht betreten.
-: They weren't allowed to enter the room.
-:::
-
-### wollen, wanted to
-
-Use **wollte** for wishes or intentions in the past.
-
-:::{ol-examples}
-:presenters: emilia
-Das Kind {verb}`wollte` nicht schlafen.
-: The child didn't want to sleep.
-
-Ich {verb}`wollte` ihm helfen, aber ich hatte keine Zeit.
-: I wanted to help him, but I had no time.
-
-Wir {verb}`wollten` ins Kino gehen, aber der Film war ausverkauft.
-: We wanted to go to the cinema, but the film was sold out.
-:::
-
-### sollen, was supposed to
-
-Use **sollte** when someone had an obligation set by another person or prior arrangement.
-
-:::{ol-examples}
-:presenters: emilia
-Ich {verb}`sollte` um 8 Uhr am Bahnhof sein.
-: I was supposed to be at the station at 8 o'clock.
-
-Er {verb}`sollte` seine Hausaufgaben machen.
-: He was supposed to do his homework.
-
-Das Geschäft {verb}`sollte` um neun Uhr öffnen, aber die Tür war noch zu.
-: The shop was supposed to open at nine, but the door was still locked.
-:::
-
----
-
-## Präteritum vs. Konjunktiv II
-
-Anyone who has used a phrase like *Könntest du mir helfen?* (Could you help me?) has already met some Konjunktiv II forms. These can look very similar to Präteritum forms, but they carry a different meaning.
-
-The key difference: Konjunktiv II **adds the umlaut back**; Präteritum **has no umlaut**.
-
-| Form | Type | Example |
-|---|---|---|
-| **konnte** | Präteritum | {stack}`Ich konnte nicht kommen. \| I wasn't able to come. (past fact)` |
-| **könnte** | Konjunktiv II | {stack}`Könntest du mir helfen? \| Could you help me? (polite request)` |
-| **musste** | Präteritum | {stack}`Er musste arbeiten. \| He had to work. (past fact)` |
-| **müsste** | Konjunktiv II | {stack}`Ich müsste eigentlich lernen. \| I really should study. (not a past fact)` |
-| **durfte** | Präteritum | {stack}`Sie durfte nicht rauchen. \| She wasn't allowed to smoke. (past fact)` |
-| **dürfte** | Konjunktiv II | {stack}`Dürfte ich kurz fragen? \| Might I ask quickly? (formal permission)` |
-
-:::{warning}
-**wollen** and **sollen** have the same form in both Präteritum and Konjunktiv II: *wollte* and *sollte*. Only the context of the sentence tells you which one is meant.
-
-- *Ich sollte mehr lernen.*, past fact ("I was supposed to study more") or Konjunktiv II advice ("I should study more").
-:::
-
-:::{ol-examples}
-:presenters: emilia
-Ich {verb}`konnte` gestern nicht schlafen. *(Präteritum, past fact)*
-: I couldn't sleep yesterday.
-
-{verb}`Könntest` du mir bitte helfen? *(Konjunktiv II, polite request)*
-: Could you please help me?
-
-Er {verb}`musste` früh aufstehen. *(Präteritum, past necessity)*
-: He had to get up early.
-
-Ich {verb}`müsste` eigentlich früher aufstehen. *(Konjunktiv II, moral obligation)*
-: I really should get up earlier.
-:::
-
----
-
-## Zusammenfassung
+## Summary
 
 :::{admonition} Key points
 :class: note
 
-- Modal verbs prefer **Präteritum** in everyday speech: *konnte, musste, durfte, wollte, sollte*.
-- Formation: drop the umlaut + **-te** + ending – *können → konnte, müssen → musste, dürfen → durfte*. **wollen** and **sollen** just add -te directly.
-- **ich** and **er/sie/es** are always the same form: *ich konnte = er konnte*. No exceptions.
-- The modal verb is conjugated; the full verb goes to the **end as an infinitive**: *Ich konnte nicht kommen.*
-- Konjunktiv II adds the umlaut back (**könnte**, **müsste**, **dürfte**), these are not Präteritum forms.
+- The Präteritum of a modal verb is the stem with no umlaut, plus *-te*: *konnte*, *musste*, *durfte*, *wollte*, *sollte*, *mochte*.
+- *ich* and *er*, *sie*, *es* share one form with no ending of its own.
+- In speech, the modal verbs, *sein* and *haben* use the Präteritum. Most other verbs use the [Perfekt](#a1-grammar-tenses-perfekt).
+- The past of *möchte* is *wollte*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *Ich habe nicht kommen können.* → In everyday speech, prefer: **Ich konnte nicht kommen.**
-- *Er könnte gestern nicht kommen.* → **Er konnte gestern nicht kommen.** (*könnte* with umlaut = Konjunktiv II, not Präteritum)
-- *Ich konnte die Aufgabe.* → **Ich konnte die Aufgabe machen.** (the infinitive is needed unless the meaning is completely clear from context)
-- *Sie mußten warten.* → **Sie mussten warten.** (in modern German, use -ss- after a short vowel, not -ß-)
+- **Keeping the umlaut in the past.** *Könnte*, *müsste* and *dürfte* are the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii), not the past. *\*Ich könnte gestern nicht kommen* → Ich **konnte** gestern nicht kommen.
+- **Building a Perfekt with a [participle](#a1-grammar-tenses-partizip-ii).** A modal verb with a second verb has no *ge-* form. *\*Ich habe arbeiten gemusst* → Ich **musste** arbeiten.
 :::
-
-:::{audio-examples}
-:track: a2/grammar/modalverben-im-prateritum
-:presenters: emilia
-:title: Modalverben im Präteritum
-:title-en: Modal Verbs in the Simple Past
-:tags: modal verb, Präteritum, the past
-
-Ich konnte gestern nicht kommen.
-: I couldn't come yesterday.
-
-Er musste früh aufstehen.
-: He had to get up early.
-
-Wir wollten ins Kino gehen.
-: We wanted to go to the cinema.
-
-Sie durfte nicht rauchen im Restaurant.
-: She wasn't allowed to smoke in the restaurant.
-
-Ich sollte mehr lernen.
-: I should have studied more.
-
-Konntest du das Problem lösen?
-: Could you solve the problem?
-
-Er wollte nicht zur Party kommen.
-: He didn't want to come to the party.
-
-Wir mussten lange warten.
-: We had to wait a long time.
-
-Sie konnte sehr gut tanzen.
-: She could dance very well.
-
-Durftet ihr spät nach Hause kommen?
-: Were you allowed to come home late?
-
-Ich sollte die Hausaufgaben machen.
-: I was supposed to do the homework.
-
-Er konnte kein Wort Deutsch sprechen.
-: He couldn't speak a word of German.
-
-Wir wollten einen neuen Fernseher kaufen.
-: We wanted to buy a new TV.
-
-Sie musste zum Arzt gehen.
-: She had to go to the doctor.
-
-Konntet ihr die Aufgabe verstehen?
-: Could you understand the task?
-
-Ich durfte das Auto von meinem Vater nehmen.
-: I was allowed to take my father's car.
-
-Er sollte pünktlich sein.
-: He was supposed to be on time.
-
-Wir mussten viel arbeiten letztes Jahr.
-: We had to work a lot last year.
-
-Sie wollte Lehrerin werden.
-: She wanted to become a teacher.
-
-Ich konnte nicht schlafen letzte Nacht.
-: I couldn't sleep last night.
-
-Er musste eine Prüfung machen.
-: He had to take an exam.
-
-Durftest du das Konzert besuchen?
-: Were you allowed to attend the concert?
-
-Wir sollten um 8 Uhr da sein.
-: We were supposed to be there at 8 o'clock.
-
-Sie konnte die Lösung nicht finden.
-: She couldn't find the solution.
-
-Ich wollte dir helfen.
-: I wanted to help you.
-
-Er durfte keinen Alkohol trinken.
-: He wasn't allowed to drink alcohol.
-
-Wir konnten das Restaurant nicht finden.
-: We couldn't find the restaurant.
-
-Sie musste ihre Mutter anrufen.
-: She had to call her mother.
-
-Solltest du nicht arbeiten heute?
-: Weren't you supposed to work today?
-:::
-
----
 
 ## Related articles
 
 :::{related-articles}
-a2-grammar-sub-clauses-nebensatz-als-wenn
-a2-how-to-ask-wish-and-advise-politely
+a1-grammar-verbs-modalverben
+a1-grammar-tenses-perfekt
 :::

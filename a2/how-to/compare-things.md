@@ -190,6 +190,5 @@ Was isst du am liebsten?
 
 :::{related-articles}
 a2-grammar-adjectives-komparativ-superlativ
-a2-grammar-adjectives-vergleiche-als-wie
 a2-grammar-adjectives-adjektivendungen
 :::

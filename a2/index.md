@@ -4,12 +4,12 @@ skills:
   - id: a2-cases-and-prepositions
     kind: know
     text: "Two objects, route prepositions and verbs of position."
-  - id: a2-adjectives
+  - id: a2-adjectives-and-pronouns
     kind: know
-    text: "Adjective endings and comparisons."
+    text: "Adjective endings, comparisons and indefinite pronouns."
   - id: a2-clauses
     kind: know
-    text: "Subordinate clauses, relative clauses and clauses of purpose."
+    text: "Subordinate and relative clauses, purpose, and answering with doch."
   - id: a2-verbs
     kind: know
     text: "Reflexive verbs, verbs with prepositions, past modals and the Konjunktiv II."
