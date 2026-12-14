@@ -6,7 +6,7 @@ tags: [personal details, appointments, formal]
 myst:
   html_meta:
     description: "A2 German situation: registering a new address at the citizens' office, asking politely which papers are needed and whether it can be done today."
-    keywords: "german, a2, situations, at the citizens' office, bürgeramt anmelden, registering an address in germany, wohnung anmelden"
+    keywords: "at the citizens' office, im bürgeramt, neue adresse anmelden, wohnungsgeberbestätigung, meldebescheinigung, ich bin umgezogen"
     "property=og:title": "At the citizens' office"
     "property=og:description": "A2 German situation: registering a new address at the citizens' office, asking politely which papers are needed and whether it can be done today."
     "property=og:type": "article"
