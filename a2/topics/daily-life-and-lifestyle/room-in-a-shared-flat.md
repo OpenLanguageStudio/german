@@ -7,7 +7,7 @@ tags: [home, informal]
 myst:
   html_meta:
     description: "A2 German situation: viewing a free room in a shared flat, asking about the rent and the rules, and telling a future flatmate about yourself."
-    keywords: "german, a2, situations, room in a shared flat, wg zimmer, meeting new flatmates, german dialogue"
+    keywords: "room in a shared flat, zimmer in einer wg, wie hoch ist die miete, putzplan, ich melde mich bis mittwoch"
     "property=og:title": "Room in a shared flat"
     "property=og:description": "A2 German situation: viewing a free room in a shared flat, asking about the rent and the rules, and telling a future flatmate about yourself."
     "property=og:type": "article"
