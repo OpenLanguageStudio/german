@@ -6,7 +6,7 @@ tags: [travel, politeness, formal]
 myst:
   html_meta:
     description: "A2 German situation: at hotel reception, a guest says the shower is cold and the window won't close, and staff offer another room."
-    keywords: "german, a2, situations, hotel room problem, problem in a hotel in german, no hot water, another room please"
+    keywords: "hotel room problem, reception, shower, no hot water, key card, schlüsselkarte, another room, dusche"
     "property=og:title": "Hotel room problem"
     "property=og:description": "A2 German situation: at hotel reception, a guest says the shower is cold and the window won't close, and staff offer another room."
     "property=og:type": "article"
