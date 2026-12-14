@@ -414,6 +414,6 @@ Sie läuft den Strand entlang und macht Fotos.
 ## Related articles
 
 :::{related-articles}
-a2-grammar-cases-dativ
-a2-grammar-cases-akkusativ
+a1-grammar-cases-dativ
+a1-grammar-cases-akkusativ
 :::

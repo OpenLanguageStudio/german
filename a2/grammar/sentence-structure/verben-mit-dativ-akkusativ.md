@@ -15,8 +15,8 @@ myst:
 :class: dropdown
 Before reading this article, make sure you are comfortable with:
 
-- [](#a2-grammar-cases-dativ)
-- [](#a2-grammar-cases-akkusativ)
+- [](#a1-grammar-cases-dativ)
+- [](#a1-grammar-cases-akkusativ)
 :::
 
 These verbs help you say that someone gets, receives, or hears something. You use one object for the person (*dative*, *Wem?*) and one object for the thing (*accusative*, *Was?*).

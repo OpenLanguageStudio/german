@@ -1,21 +1,19 @@
 ---
 menu_hidden: true
-myst:
-  html_meta:
-    description: "A2 German grammar: verb forms – Perfekt, modal verbs, reflexive verbs, werden, and Konjunktiv II."
-    keywords: "german, a2, grammar, verbs, perfekt, konjunktiv, reflexive, werden"
+html_theme.sidebar_secondary.remove:
 ---
 (a2-grammar-verbs-index)=
 # Verbs
 
-Verb forms let you talk about the past, express wishes, and describe actions involving yourself or others.
+At A2, verbs carry more meaning: the modal verbs in the past, polite and hypothetical forms, actions done to oneself, and verbs that always take the same preposition.
 
 ```{toctree}
 :maxdepth: 1
 
-perfekt
 modalverben-praeteritum
-reflexive-verben
-verb-werden
 konjunktiv-ii
+reflexive-verben
+verben-mit-praeposition
+w-fragen-mit-praeposition
+verb-werden
 ```

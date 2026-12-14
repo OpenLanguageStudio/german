@@ -288,7 +288,7 @@ Die Freundin meines Sohnes hat Medizin studiert.
 ## Related articles
 
 :::{related-articles}
-a2-grammar-cases-genitiv-name-s
+a1-grammar-articles-possessivartikel
 b1-grammar-wegen-trotz
 b1-grammar-zeitangaben-praepositionen
 b1-grammar-relativsaetze

@@ -1,14 +1,11 @@
 ---
 menu_hidden: true
-myst:
-  html_meta:
-    description: "A2 German grammar: adjectives, endings, comparative, superlative, and comparisons."
-    keywords: "german, a2, grammar, adjectives, adjektivendungen, komparativ, superlativ, vergleiche"
+html_theme.sidebar_secondary.remove:
 ---
 (a2-grammar-adjectives-index)=
 # Adjectives
 
-Adjective endings change depending on the case, gender, and article type. You also use adjectives to compare things using the comparative and superlative.
+Before a noun, a German adjective takes an ending, and the article in front decides which one. Adjectives also compare things with the comparative and the superlative.
 
 ```{toctree}
 :maxdepth: 1

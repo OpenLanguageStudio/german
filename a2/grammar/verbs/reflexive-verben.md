@@ -275,8 +275,8 @@ Ich unterhalte mich gern mit meinen Freunden.
 ## Related articles
 
 :::{related-articles}
-a2-grammar-cases-akkusativ
-a2-grammar-cases-dativ
+a1-grammar-cases-akkusativ
+a1-grammar-cases-dativ
 a2-grammar-prepositions-verben-mit-praeposition
 a2-how-to-ask-wish-and-advise-politely
 a2-grammar-prepositions-positionsverben
