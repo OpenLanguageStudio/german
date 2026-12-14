@@ -7,7 +7,7 @@ tags: [health, advice, formal]
 myst:
   html_meta:
     description: "A2 German situation: a visit to the doctor with a sore throat and a cough, the examination, the doctor's advice and a sick note."
-    keywords: "german, a2, situations, at the doctor's, describing symptoms, sore throat and cough, sick note, krankschreiben"
+    keywords: "a2, at the doctor's, sick note, was fehlt Ihnen, Halsschmerzen, Husten, Erkältung, Gute Besserung"
     "property=og:title": "At the doctor's"
     "property=og:description": "A2 German situation: a visit to the doctor with a sore throat and a cough, the examination, the doctor's advice and a sick note."
     "property=og:type": "article"
