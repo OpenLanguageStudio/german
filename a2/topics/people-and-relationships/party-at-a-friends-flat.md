@@ -7,7 +7,7 @@ tags: [celebrations, the past, informal]
 myst:
   html_meta:
     description: "A2 German situation: two strangers start talking at a party, swap stories about growing up and say goodbye."
-    keywords: "german, a2, situations, party at a friend's flat, talking to a stranger at a party, childhood stories, german dialogue"
+    keywords: "party at a friend's flat, Moabit, shared flat, Woher kennst du Lukas, Freut mich"
     "property=og:title": "Party at a friend's flat"
     "property=og:description": "A2 German situation: two strangers start talking at a party, swap stories about growing up and say goodbye."
     "property=og:type": "article"
