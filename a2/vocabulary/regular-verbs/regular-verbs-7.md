@@ -52,7 +52,7 @@ Wir denken oft an den Sommer am Meer.
 : We often think about the summer by the sea.
 
 Denkt ihr an die Getränke für die Party?
-: Are you remembering the drinks for the party?
+: Are you thinking about the drinks for the party?
 
 Ich habe den ganzen Tag an dich gedacht.
 : I thought about you all day.
