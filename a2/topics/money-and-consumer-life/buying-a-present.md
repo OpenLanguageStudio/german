@@ -6,7 +6,7 @@ tags: [shopping, advice, formal]
 myst:
   html_meta:
     description: "A2 German situation: asking a shop assistant for a birthday present idea for a colleague, with a budget of forty euros."
-    keywords: "german, a2, situations, buying a present, geschenk kaufen, present for a colleague in german, asking for a present idea"
+    keywords: "buying a present, geschenk, gift shop, birthday, cookbook, kochbuch, colleague, shop assistant"
     "property=og:title": "Buying a present"
     "property=og:description": "A2 German situation: asking a shop assistant for a birthday present idea for a colleague, with a budget of forty euros."
     "property=og:type": "article"
