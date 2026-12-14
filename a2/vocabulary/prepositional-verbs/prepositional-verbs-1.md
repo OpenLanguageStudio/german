@@ -20,14 +20,18 @@ myst:
 |---|---|
 | {stack}`denken an + Akk. \| to think of, to remember` | Ich denke oft {prep}`an` meine Familie. |
 | {stack}`fragen nach + Dat. \| to ask about, to ask for` | Sie fragt {prep}`nach` dem Preis. |
-| {stack}`sprechen mit + Dat. / über + Akk. \| to talk to / about` | Er spricht {prep}`mit` seiner Ärztin {prep}`über` seine Schmerzen. |
+| {stack}`sprechen mit + Dat. / über + Akk. \| to talk to / about`¹ | Er spricht {prep}`mit` seiner Ärztin {prep}`über` seine Schmerzen. |
 | {stack}`warten auf + Akk. \| to wait for` | Ich warte {prep}`auf` den Bus. |
 | {stack}`helfen bei + Dat. \| to help with` | Sie hilft ihrem Sohn {prep}`bei` den Hausaufgaben. |
-| {stack}`sich freuen auf / über + Akk. \| to look forward to / to be pleased about` | Sie freut sich {prep}`über` die Einladung und {prep}`auf` das Fest. |
+| {stack}`sich freuen auf / über + Akk. \| to look forward to / to be pleased about`² | Sie freut sich {prep}`über` die Einladung und {prep}`auf` das Fest. |
 | {stack}`hoffen auf + Akk. \| to hope for` | Die Kinder hoffen {prep}`auf` Schnee. |
 | {stack}`sich erinnern an + Akk. \| to remember` | Erinnerst du dich {prep}`an` unseren Urlaub in Italien? |
 | {stack}`sich kümmern um + Akk. \| to look after, to take care of` | Er kümmert sich {prep}`um` den Hund. |
 | {stack}`sich interessieren für + Akk. \| to be interested in` | Sie interessiert sich {prep}`für` Musik. |
+
+¹ *Mit* names the person you talk to, and *über* names the topic. One sentence can have both: *mit Anna über den Urlaub*.
+
+² *Auf* is for something still to come, such as a holiday next month. *Über* is for something that is already here or has already happened, such as a present you've just opened.
 
 :::{audio-examples}
 :track: a2/vocabulary/prepositional-verbs-1
@@ -154,13 +158,6 @@ Sam hat sich schon immer für Cricket interessiert.
 Wofür interessieren Sie sich?
 : What are you interested in?
 :::
-
-<!-- OL-S41 bent: Sam asked for a short note after the track on when to use which preposition (preference 90, 2026-12-14) -->
-## Which preposition to use
-
-*Sich freuen auf* is for something still to come, such as a holiday next month. *Sich freuen über* is for something that is already here or has already happened, such as a present you've just opened.
-
-*Sprechen mit* names the person you talk to, and *sprechen über* names the topic. One sentence can have both: *mit Anna über den Urlaub*.
 
 ## Related articles
 
