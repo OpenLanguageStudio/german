@@ -156,8 +156,8 @@ Im Mietvertrag steht auch die Kaution.
 Die Kaution war so hoch wie drei Monatsmieten.
 : The deposit was as much as three months' rent.
 
-Wenn man auszieht, bekommt man die Kaution zurück.
-: When you move out, you get the deposit back.
+Wenn man auszieht, bekommt man die Kaution meistens zurück.
+: When you move out, you usually get the deposit back.
 
 Lina hat damals ihre alte Wohnung gekündigt.
 : Back then Lina gave notice on her old flat.
