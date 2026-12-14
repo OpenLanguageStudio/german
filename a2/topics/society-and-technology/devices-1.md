@@ -28,7 +28,7 @@ myst:
 | {stack}`der Kopfhörer \| the headphones` | {stack}`die Kopfhörer \| the pairs of headphones` |
 | {stack}`der Fernseher \| the TV set` | {stack}`die Fernseher \| the TV sets` |
 | {stack}`der Fotoapparat \| the camera` | {stack}`die Fotoapparate \| the cameras` |
-| {stack}`der Akku \| the battery (built in)` | {stack}`die Akkus \| the batteries (built in)` |
+| {stack}`der Akku \| the rechargeable battery` | {stack}`die Akkus \| the rechargeable batteries` |
 | {stack}`die Batterie \| the battery` | {stack}`die Batterien \| the batteries` |
 | {stack}`das Kabel \| the cable` | {stack}`die Kabel \| the cables` |
 | {stack}`das Ladegerät \| the charger` | {stack}`die Ladegeräte \| the chargers` |
