@@ -6,7 +6,7 @@ tags: [directions, phone calls, informal]
 myst:
   html_meta:
     description: "A2 German situation: a guest on the way to a party calls because he is lost, and the host talks him to the door step by step."
-    keywords: "german, a2, situations, directions to a party, giving directions on the phone, describing a route in german, lost on the way"
+    keywords: "directions to a party, lost, ampel, traffic lights, verlaufen, spielplatz, bridge, bäckerei"
     "property=og:title": "Directions to a party"
     "property=og:description": "A2 German situation: a guest on the way to a party calls because he is lost, and the host talks him to the door step by step."
     "property=og:type": "article"
