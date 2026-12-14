@@ -7,7 +7,7 @@ tags: [work, directions, formal]
 myst:
   html_meta:
     description: "A2 German situation: a first day at a new job, with the way round the building and how the printer and the coffee machine work."
-    keywords: "german, a2, situations, first day at work, showing a new colleague round, how the printer works, office instructions"
+    keywords: "a2, first day at work, Besprechungsraum, Drucker, Kaffeemaschine, Kantine, herzlich willkommen, Schreibtisch"
     "property=og:title": "First day at work"
     "property=og:description": "A2 German situation: a first day at a new job, with the way round the building and how the printer and the coffee machine work."
     "property=og:type": "article"
