@@ -22,7 +22,7 @@ Most news is shared between friends, family and colleagues who say *du*, so most
 :class: note
 - [Coffee with a friend](#a2-topics-coffee-with-a-friend)
 - [Phone call with family](#a2-topics-phone-call-with-family)
-- [Monday at the office](#a2-topics-monday-at-the-office)
+- [Coffee break at work](#a2-topics-coffee-break-at-work)
 :::
 
 ## Reacting to good news

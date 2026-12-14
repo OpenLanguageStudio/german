@@ -22,7 +22,7 @@ Most childhood stories open with *Als ich klein war* "when I was little". [*Als*
 :class: note
 - [Family photos](#a2-topics-family-photos)
 - [Visit to a home town](#a2-topics-visit-to-a-home-town)
-- [Evening with friends](#a2-topics-evening-with-friends)
+- [Party at a friend's flat](#a2-topics-party-at-a-friends-flat)
 :::
 
 ## Saying where & how it was

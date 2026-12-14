@@ -20,7 +20,7 @@ A stranger in the street needs only a few words and a pointing hand, as in [Ask 
 
 :::{admonition} When to use it
 :class: note
-- [Party at home](#a2-topics-party-at-home)
+- [Directions to a party](#a2-topics-directions-to-a-party)
 - [First day at work](#a2-topics-first-day-at-work)
 :::
 

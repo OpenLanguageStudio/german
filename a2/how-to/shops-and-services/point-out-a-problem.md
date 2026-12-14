@@ -20,9 +20,8 @@ The two steps stay separate. First comes what is wrong, opened with *Entschuldig
 
 :::{admonition} When to use it
 :class: note
-- [Wrong order in a restaurant](#a2-topics-wrong-order)
+- [Wrong order in a restaurant](#a2-topics-wrong-order-in-a-restaurant)
 - [Hotel room problem](#a2-topics-hotel-room-problem)
-- [Checking the bill](#a2-topics-checking-the-bill)
 :::
 
 ## Saying what is wrong

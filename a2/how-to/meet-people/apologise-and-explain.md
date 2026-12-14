@@ -21,7 +21,7 @@ A short *Entschuldigung* or *Tut mir leid* is enough for a small thing, as in [S
 :::{admonition} When to use it
 :class: note
 - [Late for a meeting](#a2-topics-late-for-a-meeting)
-- [Missing a friend's party](#a2-topics-missing-a-friends-party)
+- [Dinner plans with a friend](#a2-topics-dinner-plans-with-a-friend)
 - [Trouble with a neighbour](#a2-topics-trouble-with-a-neighbour)
 :::
 

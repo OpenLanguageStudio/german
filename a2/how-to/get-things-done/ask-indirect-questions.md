@@ -21,8 +21,8 @@ As in English, a frame makes a question softer. "Where is the post office?" beco
 :::{admonition} When to use it
 :class: note
 - [At the citizens' office](#a2-topics-at-the-citizens-office)
-- [Asking a neighbour](#a2-topics-asking-a-neighbour)
-- [Calling a doctor's practice](#a2-topics-calling-a-doctors-practice)
+- [Neighbour in the stairwell](#a2-topics-neighbour-in-the-stairwell)
+- [Phone call to a practice](#a2-topics-phone-call-to-a-practice)
 :::
 
 ## Asking strangers and staff

@@ -22,7 +22,6 @@ At a *Wohnungsbesichtigung* (flat viewing), the rent comes first. A German flat 
 :class: note
 - [Flat viewing](#a2-topics-flat-viewing)
 - [Room in a shared flat](#a2-topics-room-in-a-shared-flat)
-- [Call to a landlord](#a2-topics-call-to-a-landlord)
 :::
 
 ## Asking about the flat

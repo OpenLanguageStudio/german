@@ -21,8 +21,7 @@ A choice is usually explained after it is made, so the question comes in the [Pe
 :::{admonition} When to use it
 :class: note
 - [Moving to a new city](#a2-topics-moving-to-a-new-city)
-- [Choosing a flat](#a2-topics-choosing-a-flat)
-- [New job](#a2-topics-new-job)
+- [Job interview](#a2-topics-job-interview)
 :::
 
 ## Giving the reason

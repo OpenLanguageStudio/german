@@ -22,7 +22,7 @@ Spoken instructions come as an order in the [imperative](#a1-grammar-verbs-imper
 :class: note
 - [Cooking with friends](#a2-topics-cooking-with-friends)
 - [New washing machine](#a2-topics-new-washing-machine)
-- [Training at work](#a2-topics-training-at-work)
+- [First day at work](#a2-topics-first-day-at-work)
 :::
 
 ## Catching the steps
