@@ -7,7 +7,7 @@ tags: [money, formal]
 myst:
   html_meta:
     description: "A2 German situation: opening a bank account, asking politely what it costs, which papers are needed and when the card comes."
-    keywords: "german, a2, situations, opening a bank account, konto eröffnen, bank account in german, what do I need for a bank account"
+    keywords: "opening a bank account, konto eröffnen, bank account, savings account, sparkonto, girokonto, meldebescheinigung, adviser"
     "property=og:title": "Opening a bank account"
     "property=og:description": "A2 German situation: opening a bank account, asking politely what it costs, which papers are needed and when the card comes."
     "property=og:type": "article"
