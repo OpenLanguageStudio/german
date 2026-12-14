@@ -6,7 +6,7 @@ tags: [travel, signs and announcements, formal]
 myst:
   html_meta:
     description: "A2 German situation: at the airport, a flight changes gate and is an hour late, and a passenger asks the staff about his connection."
-    keywords: "german, a2, situations, waiting at the airport, flight delay in german, gate change, missed connection"
+    keywords: "waiting at the airport, connection, durchsage, anschluss, verspätung, gate, announcement, flug"
     "property=og:title": "Waiting at the airport"
     "property=og:description": "A2 German situation: at the airport, a flight changes gate and is an hour late, and a passenger asks the staff about his connection."
     "property=og:type": "article"
@@ -27,10 +27,10 @@ Sam is at Berlin airport, on his way home to Sydney for Christmas with a change 
 
 sam: Entschuldigung, ich habe die Durchsage nicht ganz verstanden. Geht der Flug nach Doha jetzt von einem anderen Gate?
 : Excuse me, I didn't quite understand the announcement. Is the flight to Doha going from another gate now?
-max: Ja, genau. Der Flug geht heute von Gate B zwölf, nicht von A drei.
-: Yes, exactly. The flight is going from Gate B twelve today, not A three.
-sam: B zwölf. Und hat der Flug auch Verspätung?
-: B twelve. And is the flight late too?
+max: Ja, genau. Der Flug geht heute von Gate D zwölf, nicht von C drei.
+: Yes, exactly. The flight is going from Gate D twelve today, not C three.
+sam: D zwölf. Und hat der Flug auch Verspätung?
+: D twelve. And is the flight late too?
 max: Leider ja, circa eine Stunde. Das Flugzeug ist zu spät gelandet.
 : Unfortunately, yes, about an hour. The plane landed late.
 
@@ -47,12 +47,12 @@ sam: Und wenn ich ihn doch verpasse?
 max: Dann bekommen Sie in Doha einen neuen Flug. Keine Sorge.
 : Then you'll get a new flight in Doha. Don't worry.
 
-sam: Okay. Wie komme ich zu Gate B zwölf?
-: Okay. How do I get to Gate B twelve?
+sam: Okay. Wie komme ich zu Gate D zwölf?
+: Okay. How do I get to Gate D twelve?
 max: Hier geradeaus und dann rechts. Das sind ungefähr zehn Minuten zu Fuß.
 : Straight on here and then right. It's about ten minutes on foot.
-sam: Habe ich das richtig verstanden: B zwölf, und jetzt eine Stunde später?
-: Did I get that right: B twelve, and an hour later now?
+sam: Habe ich das richtig verstanden: D zwölf, und jetzt eine Stunde später?
+: Did I get that right: D twelve, and an hour later now?
 max: Richtig. Guten Flug und frohe Weihnachten!
 : Right. Have a good flight and merry Christmas!
 sam: Danke, Ihnen auch!
@@ -64,7 +64,7 @@ sam: Danke, Ihnen auch!
 - *Ich habe die Durchsage nicht ganz verstanden.* is a simple, honest way to ask about an announcement that went past.
 - *Leider ja, circa eine Stunde.* gives the delay with *circa*, the word announcements use for "about".
 - *Erreiche ich meinen Anschluss in Doha noch?* is the question every passenger with a change asks after a delay.
-- *Habe ich das richtig verstanden: B zwölf, und jetzt eine Stunde später?* checks the gate and the time before he walks off.
+- *Habe ich das richtig verstanden: D zwölf, und jetzt eine Stunde später?* checks the gate and the time before he walks off.
 
 ## Related articles
 
