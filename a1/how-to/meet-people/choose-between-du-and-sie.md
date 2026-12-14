@@ -76,63 +76,102 @@ Ist das {pronoun}`dein` Fahrrad?
 :track: a1/how-to/choose-between-du-and-sie
 :mode: examples
 :presenters: max
-:title: Duzen und Siezen
-:title-en: Choose between du and Sie
-:tags: politeness, personal pronoun
+:title: Siezen
+:title-en: Say Sie
+:tags: politeness, formal, personal pronoun
 
-Möchten Sie einen Kaffee?
-: Would you like a coffee? (formal)
+Wie heißen Sie?
+: What's your name?
 
-Möchtest du einen Kaffee?
-: Would you like a coffee? (informal)
-
-Arbeiten Sie hier?
-: Do you work here? (formal)
-
-Arbeitest du hier?
-: Do you work here? (informal)
+Woher kommen Sie?
+: Where are you from?
 
 Sind Sie neu hier?
-: Are you new here? (formal)
+: Are you new here?
 
-Bist du neu hier?
-: Are you new here? (informal)
+Arbeiten Sie hier?
+: Do you work here?
+
+Wohnen Sie hier?
+: Do you live here?
 
 Sprechen Sie Englisch?
-: Do you speak English? (formal)
-
-Sprichst du Englisch?
-: Do you speak English? (informal)
-
-Haben Sie Zeit?
-: Do you have time? (formal)
-
-Hast du Zeit?
-: Do you have time? (informal)
+: Do you speak English?
 
 Wie geht es Ihnen?
-: How are you? (formal)
-
-Wie geht es dir?
-: How are you? (informal)
+: How are you?
 
 Danke, und Ihnen?
-: Thanks, and you? (formal)
+: Thanks, and you?
 
-Danke, und dir?
-: Thanks, and you? (informal)
+Möchten Sie einen Kaffee?
+: Would you like a coffee?
+
+Haben Sie Zeit?
+: Do you have time?
+
+Brauchen Sie Hilfe?
+: Do you need help?
 
 Können Sie mir helfen?
-: Can you help me? (formal)
+: Can you help me?
 
-Kannst du mir helfen?
-: Can you help me? (informal)
+Verstehen Sie mich?
+: Do you understand me?
 
 Ist das Ihr Fahrrad?
-: Is that your bike? (formal)
+: Is that your bike?
+:::
+
+:::{audio-examples}
+:track: a1/how-to/choose-between-du-and-sie-informally
+:mode: examples
+:presenters: max
+:title: Duzen
+:title-en: Say du
+:tags: politeness, informal, personal pronoun
+
+Wie heißt du?
+: What's your name?
+
+Woher kommst du?
+: Where are you from?
+
+Bist du neu hier?
+: Are you new here?
+
+Arbeitest du hier?
+: Do you work here?
+
+Wohnst du hier?
+: Do you live here?
+
+Sprichst du Englisch?
+: Do you speak English?
+
+Wie geht es dir?
+: How are you?
+
+Danke, und dir?
+: Thanks, and you?
+
+Möchtest du einen Kaffee?
+: Would you like a coffee?
+
+Hast du Zeit?
+: Do you have time?
+
+Brauchst du Hilfe?
+: Do you need help?
+
+Kannst du mir helfen?
+: Can you help me?
+
+Verstehst du mich?
+: Do you understand me?
 
 Ist das dein Fahrrad?
-: Is that your bike? (informal)
+: Is that your bike?
 :::
 
 ## Offering *du*
