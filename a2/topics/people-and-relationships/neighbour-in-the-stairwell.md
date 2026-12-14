@@ -7,7 +7,7 @@ tags: [home, greetings, formal]
 myst:
   html_meta:
     description: "A2 German situation: a short chat with a neighbour on the stairs, a polite indirect question about the caretaker, and a friendly goodbye."
-    keywords: "german, a2, situations, talking to a neighbour, small talk on the stairs, asking a neighbour, german dialogue"
+    keywords: "neighbour in the stairwell, Treppenhaus, Heizung, caretaker, Herr Lehmann"
     "property=og:title": "Neighbour in the stairwell"
     "property=og:description": "A2 German situation: a short chat with a neighbour on the stairs, a polite indirect question about the caretaker, and a friendly goodbye."
     "property=og:type": "article"
