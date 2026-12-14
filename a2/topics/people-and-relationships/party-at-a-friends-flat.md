@@ -57,8 +57,8 @@ sam: Das klingt schön. Und was wolltest du als Kind werden?
 deniz: Architekt. Ich habe es sogar ein Semester studiert. Jetzt mache ich Kaffee, und das gefällt mir viel besser.
 : An architect. I even studied it for a semester. Now I make coffee, and I like that much better.
 
-sam: Ein Barista! Dann sehen wir uns bestimmt mal in deinem Café. Oh, ich glaube, meine Frau sucht mich.
-: A barista! Then I'm sure we'll see each other at your café some time. Oh, I think my wife's looking for me.
+sam: Ein Barista! Dann komme ich bestimmt mal bei dir im Café vorbei. Oh, ich glaube, meine Frau sucht mich.
+: A barista! Then I'll be sure to drop by the café where you work some time. Oh, I think my wife's looking for me.
 deniz: Kein Problem. Hat mich gefreut, Sam!
 : No problem. Nice meeting you, Sam!
 sam: Mich auch. Wir sehen uns!
