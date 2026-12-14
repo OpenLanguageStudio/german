@@ -7,7 +7,7 @@ tags: [shopping, comparing, formal]
 myst:
   html_meta:
     description: "A2 German situation: buying a new phone in a small shop, asking the assistant for advice and comparing two models before choosing one."
-    keywords: "german, a2, situations, buying a phone, handy kaufen, comparing two phones in german, electronics shop"
+    keywords: "buying a phone, handy, phone shop, battery, akku, compare two models, two models, comparing"
     "property=og:title": "Buying a phone"
     "property=og:description": "A2 German situation: buying a new phone in a small shop, asking the assistant for advice and comparing two models before choosing one."
     "property=og:type": "article"
