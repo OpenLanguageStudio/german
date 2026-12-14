@@ -7,7 +7,7 @@ tags: [money, formal]
 myst:
   html_meta:
     description: "A2 German situation: the cash machine has kept a bank card, and at the counter the clerk blocks it, orders a new one and pays out cash."
-    keywords: "german, a2, situations, lost bank card, cash machine kept my card, karte sperren lassen, at the bank counter"
+    keywords: "lost bank card, cash machine, bank card, abheben, ausweis, pin, new card, sperre"
     "property=og:title": "Lost bank card"
     "property=og:description": "A2 German situation: the cash machine has kept a bank card, and at the counter the clerk blocks it, orders a new one and pays out cash."
     "property=og:type": "article"
