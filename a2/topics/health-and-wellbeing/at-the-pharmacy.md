@@ -7,7 +7,7 @@ tags: [health, shopping, formal]
 myst:
   html_meta:
     description: "A2 German situation: handing in a prescription at a pharmacy and asking the pharmacist for something for a cough at night."
-    keywords: "german, a2, situations, at the pharmacy, in der apotheke, something for a cough, how often to take medicine"
+    keywords: "a2, at the pharmacy, in der Apotheke, Rezept, Hustensaft, Tropfen, dreimal täglich, Gute Besserung"
     "property=og:title": "At the pharmacy"
     "property=og:description": "A2 German situation: handing in a prescription at a pharmacy and asking the pharmacist for something for a cough at night."
     "property=og:type": "article"
