@@ -14,7 +14,7 @@ myst:
 (a2-writing-sms-informal-5)=
 # Planning in a group chat
 
-A group chat plans one thing with several people at once: one person suggests, the others say yes, change the plan and share the jobs.
+A group chat in German plans one thing with several people: one person suggests, the others say yes, change the plan and share the jobs.
 
 The first message speaks to everyone: *Hallo zusammen!* and *ihr*, *Habt ihr Zeit?* A reply to one person in the group goes back to *du*. *Wer ist dabei?* asks who is coming, and the short answer is *Ich bin dabei!* The phrases for suggesting, saying no and sharing the jobs are in [Plan an activity together](#a2-how-to-plan-an-activity-together). In a chat they come short, one or two lines a message, and the last message settles the plan.
 
