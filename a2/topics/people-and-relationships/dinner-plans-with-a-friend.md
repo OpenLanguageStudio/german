@@ -7,7 +7,7 @@ tags: [plans and invitations, phone calls, informal]
 myst:
   html_meta:
     description: "A2 German situation: a phone call to a friend to cancel Friday's dinner, with an apology, the reason and a new day agreed."
-    keywords: "german, a2, situations, cancelling dinner with a friend, apologising to a friend, essen verschieben, german dialogue"
+    keywords: "dinner plans with a friend, Treptow, absagen, Es tut mir wirklich leid, Freitag"
     "property=og:title": "Dinner plans with a friend"
     "property=og:description": "A2 German situation: a phone call to a friend to cancel Friday's dinner, with an apology, the reason and a new day agreed."
     "property=og:type": "article"
