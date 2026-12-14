@@ -59,6 +59,7 @@ A2 starts where A1 ends, with the basic sentence and everyday words in place. It
 how-to/index
 grammar/index
 vocabulary/index
+topics/index
 ```
 
 ## Categories
@@ -85,6 +86,13 @@ How the language is built, one topic per page.
 :link-type: doc
 
 Word packs in series, such as the most common verbs with prepositions.
+:::
+
+:::{grid-item-card} Topics
+:link: topics/index
+:link-type: doc
+
+The words of one field, such as health or travel, and short scenes that show a How to goal reached.
 :::
 ::::
 
