@@ -6,7 +6,7 @@ tags: [describing people, travel, informal]
 myst:
   html_meta:
     description: "A2 German situation: a friend agrees to pick someone up from the station and asks what she looks like, what she wears and what she's like."
-    keywords: "german, a2, situations, picking someone up from the station, describing a person, what does she look like, german dialogue"
+    keywords: "picking someone up, Hauptbahnhof, abholen, Landwehrkanal, Fußballspiel"
     "property=og:title": "Picking someone up"
     "property=og:description": "A2 German situation: a friend agrees to pick someone up from the station and asks what she looks like, what she wears and what she's like."
     "property=og:type": "article"
