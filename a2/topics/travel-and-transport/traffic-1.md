@@ -5,7 +5,7 @@ skills: [a2-everyday-words]
 myst:
   html_meta:
     description: "Twenty German words for road traffic: das Auto, der Stau and die Baustelle, the bridge and the crossroads, with parken, abbiegen and reparieren."
-    keywords: "traffic, road, german nouns, Verkehr, Stau, Führerschein, Werkstatt, parken"
+    keywords: "traffic, road, Autobahn, Verkehr, Stau, Führerschein, Werkstatt, parken"
     "property=og:title": "Traffic"
     "property=og:description": "Twenty German words for road traffic: das Auto, der Stau and die Baustelle, the bridge and the crossroads, with parken, abbiegen and reparieren."
     "property=og:type": "article"
