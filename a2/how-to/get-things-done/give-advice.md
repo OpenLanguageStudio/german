@@ -21,8 +21,8 @@ Giving advice in German mostly takes *Du solltest …* "you should" or *An deine
 :::{admonition} When to use it
 :class: note
 - [At the doctor's](#a2-topics-at-the-doctors)
-- [Friend with a problem](#a2-topics-friend-with-a-problem)
-- [Choosing a present](#a2-topics-choosing-a-present)
+- [Coffee with a friend](#a2-topics-coffee-with-a-friend)
+- [Birthday present for a friend](#a2-topics-birthday-present-for-a-friend)
 :::
 
 ## Asking for advice

@@ -20,8 +20,7 @@ The staff know the town, so a good question is an open one. A visitor who says h
 
 :::{admonition} When to use it
 :class: note
-- [Day trip](#a2-topics-day-trip)
-- [Weekend away](#a2-topics-weekend-away)
+- [At the tourist office](#a2-topics-at-the-tourist-office)
 :::
 
 ## Asking for information

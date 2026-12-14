@@ -30,7 +30,7 @@ Meine Mama hat lang{adj}`e`, dunkl{adj}`e` Haare.
 :::{admonition} When to use it
 :class: note
 - [Picking someone up](#a2-topics-picking-someone-up)
-- [New colleague](#a2-topics-new-colleague)
+- [Coffee break at work](#a2-topics-coffee-break-at-work)
 - [Family photos](#a2-topics-family-photos)
 :::
 

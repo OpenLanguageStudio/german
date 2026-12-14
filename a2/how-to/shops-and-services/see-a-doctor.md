@@ -28,7 +28,6 @@ Before reading this article, make sure you are comfortable with:
 :::{admonition} When to use it
 :class: note
 - [At the doctor's](#a2-topics-at-the-doctors)
-- [At the dentist's](#a2-topics-at-the-dentists)
 - [At the pharmacy](#a2-topics-at-the-pharmacy)
 :::
 

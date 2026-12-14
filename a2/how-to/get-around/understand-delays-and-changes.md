@@ -21,7 +21,6 @@ A train delay in German comes with an announcement that says what has changed an
 :::{admonition} When to use it
 :class: note
 - [Delayed train](#a2-topics-delayed-train)
-- [Replacement bus](#a2-topics-replacement-bus)
 - [Waiting at the airport](#a2-topics-waiting-at-the-airport)
 :::
 

@@ -60,6 +60,7 @@ how-to/index
 grammar/index
 writing/index
 vocabulary/index
+topics/index
 ```
 
 ## Categories
@@ -93,6 +94,13 @@ Model texts for everyday messages, from a friendly no to an enquiry.
 :link-type: doc
 
 Word packs in series, such as the most common verbs with prepositions.
+:::
+
+:::{grid-item-card} Topics
+:link: topics/index
+:link-type: doc
+
+The words of one field, such as travel, and short everyday scenes.
 :::
 ::::
 

@@ -20,9 +20,9 @@ Most comparisons help with a choice: which flat, which train, which jacket. The 
 
 :::{admonition} When to use it
 :class: note
-- [Choosing a flat](#a2-topics-choosing-a-flat)
+- [Moving to a new city](#a2-topics-moving-to-a-new-city)
 - [Buying a phone](#a2-topics-buying-a-phone)
-- [Planning a trip](#a2-topics-planning-a-trip)
+- [Weekend trip with friends](#a2-topics-weekend-trip-with-friends)
 :::
 
 ## Comparing two things

@@ -20,9 +20,8 @@ Much everyday banking now happens in an app. A visit to a branch is usually for 
 
 :::{admonition} When to use it
 :class: note
-- [Opening an account](#a2-topics-opening-a-bank-account)
+- [Opening a bank account](#a2-topics-opening-a-bank-account)
 - [Lost bank card](#a2-topics-lost-bank-card)
-- [At the cash machine](#a2-topics-at-the-cash-machine)
 :::
 
 ## Opening an account
