@@ -81,6 +81,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/countries-and-languages-asia-1
+:display: inline
 :presenters: lina
 :title: Länder und Sprachen: Asien
 :title-en: Countries and languages: Asia

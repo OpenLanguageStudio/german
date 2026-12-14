@@ -49,6 +49,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/work-1
+:display: inline
 :presenters: max
 :title: Arbeit
 :title-en: Work

@@ -48,6 +48,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/family-1
+:display: inline
 :presenters: maria
 :title: Familie
 :title-en: Family

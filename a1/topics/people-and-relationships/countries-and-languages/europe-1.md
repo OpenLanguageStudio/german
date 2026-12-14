@@ -79,6 +79,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/countries-and-languages-europe-1
+:display: inline
 :presenters: roman
 :title: Länder und Sprachen: Europa
 :title-en: Countries and languages: Europe

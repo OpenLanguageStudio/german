@@ -54,6 +54,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/signs-and-announcements-1
+:display: inline
 :presenters: deniz
 :title: Schilder und Durchsagen
 :title-en: Signs and announcements

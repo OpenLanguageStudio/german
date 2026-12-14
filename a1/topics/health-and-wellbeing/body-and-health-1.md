@@ -49,6 +49,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/body-and-health-1
+:display: inline
 :presenters: lina
 :title: Körper und Gesundheit
 :title-en: Body and health
