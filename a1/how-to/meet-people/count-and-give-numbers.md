@@ -4,10 +4,10 @@ tags: [numbers, personal details]
 skills: [a1-everyday-words, a1-meet-people]
 myst:
   html_meta:
-    description: "How to count and give numbers in German: null to hundert, einundzwanzig with the unit first, zwo on the phone, and years such as 2015."
-    keywords: "german numbers, count in german, einundzwanzig, zwo, years in german"
+    description: "How to count and give numbers in German: null to hundert, einundzwanzig with the unit first, phone numbers, and years such as 2015."
+    keywords: "german numbers, count in german, einundzwanzig, phone number, years in german"
     "property=og:title": "Count and give numbers"
-    "property=og:description": "How to count and give numbers in German: null to hundert, einundzwanzig with the unit first, zwo on the phone, and years such as 2015."
+    "property=og:description": "How to count and give numbers in German: null to hundert, einundzwanzig with the unit first, phone numbers, and years such as 2015."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
@@ -122,7 +122,6 @@ tausend
 |---|---|
 | {stack}`Ich bin … Jahre alt. \| I'm … years old.` | *Jahre alt* is often left out: *Ich bin einundvierzig.* |
 | {stack}`Meine Telefonnummer ist … \| My phone number is …` | digit by digit or in pairs |
-| {stack}`zwo \| two` | replaces *zwei* on the phone, because *zwei* and *drei* sound alike |
 | {stack}`neunzehnhundert… \| nineteen hundred …` | years before 2000 go in hundreds |
 | {stack}`zweitausend… \| two thousand …` | years from 2000 on go in thousands |
 | {stack}`… Euro … \| … euros …` | a price: *drei Euro fünfzig* is 3,50 € |
@@ -173,7 +172,7 @@ Unsere Wohnung hat drei Zimmer.
 Die Vorwahl ist null, drei, null.
 : The area code is zero, three, zero.
 
-Meine Telefonnummer ist null, drei, null, zwo, drei, eins, zwo, fünf, null, zwo, drei.
+Meine Telefonnummer ist null, drei, null, zwei, drei, eins, zwei, fünf, null, zwei, drei.
 : My phone number is zero, three, zero, two, three, one, two, five, zero, two, three.
 
 Noch einmal: null, drei, null, dreiundzwanzig, zwölf, fünfzig, dreiundzwanzig.
@@ -194,7 +193,7 @@ Das Brot kostet drei Euro fünfzig.
 - 0 to 12 are single words. The teens add *zehn*: *dreizehn*, *vierzehn*.
 - From 21, the unit comes first: *einundzwanzig*, *neunundneunzig*.
 - *Sechzehn*, *siebzehn*, *sechzig* and *siebzig* drop letters, and *dreißig* ends in *-ßig*.
-- Years before 2000 go in hundreds, later years in thousands. *Zwo* stands for *zwei* on the phone.
+- Years before 2000 go in hundreds, later years in thousands.
 :::
 
 :::{admonition} Common mistakes
