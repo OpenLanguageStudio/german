@@ -48,6 +48,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/kitchen-1
+:display: inline
 :presenters: maria
 :title: Küche
 :title-en: Kitchen

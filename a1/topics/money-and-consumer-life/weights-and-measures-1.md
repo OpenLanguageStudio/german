@@ -47,6 +47,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/weights-and-measures-1
+:display: inline
 :presenters: deniz
 :title: Maße und Gewichte
 :title-en: Weights and measures

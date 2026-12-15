@@ -49,6 +49,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/food-and-drink-1
+:display: inline
 :presenters: deniz
 :title: Essen und Trinken
 :title-en: Food and drink

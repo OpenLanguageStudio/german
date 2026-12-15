@@ -48,6 +48,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/animals-1
+:display: inline
 :presenters: tobias
 :title: Tiere
 :title-en: Animals

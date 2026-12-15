@@ -45,6 +45,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/free-time-1
+:display: inline
 :presenters: lukas
 :title: Freizeit
 :title-en: Free time

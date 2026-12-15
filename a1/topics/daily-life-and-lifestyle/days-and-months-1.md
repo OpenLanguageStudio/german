@@ -58,6 +58,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/days-and-months-1
+:display: inline
 :presenters: maria
 :title: Tage und Monate
 :title-en: Days and months

@@ -49,6 +49,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/school-and-courses-1
+:display: inline
 :presenters: maria
 :title: Schule und Kurse
 :title-en: School and courses

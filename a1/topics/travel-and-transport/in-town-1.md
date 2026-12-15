@@ -48,6 +48,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/in-town-1
+:display: inline
 :presenters: max
 :title: In der Stadt
 :title-en: In town

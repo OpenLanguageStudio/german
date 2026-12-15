@@ -49,6 +49,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/travel-and-transport-1
+:display: inline
 :presenters: emilia
 :title: Reisen und Verkehr
 :title-en: Travel and transport

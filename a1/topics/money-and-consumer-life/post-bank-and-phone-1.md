@@ -48,6 +48,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/post-bank-and-phone-1
+:display: inline
 :presenters: lina
 :title: Post, Bank und Telefon
 :title-en: Post, bank and phone
