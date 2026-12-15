@@ -45,6 +45,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/clothes-1
+:display: inline
 :presenters: emilia
 :title: Kleidung
 :title-en: Clothes

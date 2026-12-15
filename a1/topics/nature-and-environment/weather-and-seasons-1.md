@@ -57,6 +57,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/weather-and-seasons-1
+:display: inline
 :presenters: roman
 :title: Wetter und Jahreszeiten
 :title-en: Weather and seasons

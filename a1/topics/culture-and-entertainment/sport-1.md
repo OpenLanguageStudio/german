@@ -45,6 +45,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/sport-1
+:display: inline
 :presenters: lina
 :title: Sport
 :title-en: Sport

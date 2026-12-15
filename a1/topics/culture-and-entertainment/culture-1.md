@@ -45,6 +45,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/culture-1
+:display: inline
 :presenters: emilia
 :title: Kultur
 :title-en: Culture

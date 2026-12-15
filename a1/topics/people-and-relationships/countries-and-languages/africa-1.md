@@ -87,6 +87,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/countries-and-languages-africa-1
+:display: inline
 :presenters: sarah
 :title: Länder und Sprachen: Afrika
 :title-en: Countries and languages: Africa

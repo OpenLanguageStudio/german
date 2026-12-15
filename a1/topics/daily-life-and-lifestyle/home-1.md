@@ -48,6 +48,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/home-1
+:display: inline
 :presenters: lukas
 :title: Wohnen
 :title-en: Home

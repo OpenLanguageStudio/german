@@ -56,6 +56,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/topics/personal-details-1
+:display: inline
 :presenters: lina
 :title: Persönliche Angaben
 :title-en: Personal details
