@@ -18,12 +18,6 @@ At a tourist office in German, a visitor asks for a map, for ideas and for times
 
 The staff know the town, so a good question is an open one. A visitor who says how long they are staying and what they like gets better tips than one who asks for a list. Most questions are about a *Stadtführung* (a guided tour of the town), a museum or a trip nearby. A visitor asks when it starts, how long it takes and what it costs. Staff and visitors say *Sie* to each other.
 
-:::{admonition} When to use it
-:class: note
-- [Day trip](#a2-topics-day-trip)
-- [Weekend away](#a2-topics-weekend-away)
-:::
-
 ## Asking for information
 
 | Phrase | Notes |

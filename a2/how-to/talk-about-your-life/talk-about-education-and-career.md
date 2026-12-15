@@ -18,13 +18,6 @@ Talking about education and career in German is mostly the Perfekt, one step at 
 
 [Talk about work and origin](#a1-how-to-talk-about-work-and-origin) {level}`A1` names the job. Here the job gets its story: the school, the training or the degree, and the jobs before. Each step is told in the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1`, often with a time, such as *nach dem Abitur*, *vor drei Jahren* or *zehn Jahre lang*.
 
-:::{admonition} When to use it
-:class: note
-- [Job interview](#a2-topics-job-interview)
-- [First day at work](#a2-topics-first-day-at-work)
-- [Meeting a new classmate](#a2-topics-meeting-a-new-classmate)
-:::
-
 ## School, training & studies
 
 | Phrase | Notes |

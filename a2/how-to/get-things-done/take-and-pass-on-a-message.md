@@ -18,12 +18,6 @@ To take a message in German, the speaker offers *Kann ich etwas ausrichten?* and
 
 [Make a phone call](#a1-how-to-make-a-phone-call) {level}`A1` covers the caller who leaves a message. Taking one is the other end of the line. Someone answers for a colleague, a flatmate or a family member, notes the message and passes it on later. On the way, the message changes its person. *Ich komme später* becomes *Sie kommt später*, because someone else now says it.
 
-:::{admonition} When to use it
-:class: note
-- [Busy day at the practice](#a2-topics-busy-day-at-the-practice)
-- [Phone call for a flatmate](#a2-topics-phone-call-for-a-flatmate)
-:::
-
 ## Taking a message
 
 | Phrase | Notes |
@@ -217,6 +211,7 @@ Ich habe alles aufgeschrieben. Der Zettel liegt auf dem Tisch.
 ## Related articles
 
 :::{related-articles}
+a2-writing-note-2
 a1-how-to-make-a-phone-call
 a1-how-to-spell-names-and-words-aloud
 a2-grammar-cases-verben-mit-dativ-akkusativ

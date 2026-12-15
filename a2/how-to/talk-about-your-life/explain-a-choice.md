@@ -18,13 +18,6 @@ Explaining a choice in German, why this city, this job or this flat, mostly take
 
 A choice is usually explained after it is made, so the question comes in the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1`. In the answer, the small word that links the reason to the choice decides where the verb goes.
 
-:::{admonition} When to use it
-:class: note
-- [Moving to a new city](#a2-topics-moving-to-a-new-city)
-- [Choosing a flat](#a2-topics-choosing-a-flat)
-- [New job](#a2-topics-new-job)
-:::
-
 ## Giving the reason
 
 | Phrase | Notes |

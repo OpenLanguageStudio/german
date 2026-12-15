@@ -18,13 +18,6 @@ To apologise in German for something specific, people say what happened and why.
 
 A short *Entschuldigung* or *Tut mir leid* is enough for a small thing, as in [Say thank you and sorry](#a1-how-to-say-thank-you-and-sorry). Missing a party, forgetting a birthday or keeping someone waiting needs more. The apology names what went wrong, then the reason follows, and a promise or an offer closes it.
 
-:::{admonition} When to use it
-:class: note
-- [Late for a meeting](#a2-topics-late-for-a-meeting)
-- [Missing a friend's party](#a2-topics-missing-a-friends-party)
-- [Trouble with a neighbour](#a2-topics-trouble-with-a-neighbour)
-:::
-
 ## Saying what happened
 
 *Entschuldigung, dass …* and *Es tut mir leid, dass …* name what went wrong in a [*dass* clause](#a2-grammar-sub-clauses-nebensatz-weil), with the verb at the end. Both work with *du* and *Sie*.
@@ -282,6 +275,7 @@ Ich schicke dir die Fotos heute Abend, versprochen.
 ## Related articles
 
 :::{related-articles}
+a2-writing-email-formal-6
 a1-how-to-say-thank-you-and-sorry
 a2-grammar-sub-clauses-nebensatz-weil
 a2-grammar-verbs-modalverben-praeteritum

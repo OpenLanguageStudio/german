@@ -18,13 +18,6 @@ Using a bank in German mostly means opening an account, sorting out a card or mo
 
 Much everyday banking now happens in an app. A visit to a branch is usually for something the app cannot do: a new account, a lost card, a question about fees. Many branches work by appointment, and staff use *Sie*.
 
-:::{admonition} When to use it
-:class: note
-- [Opening an account](#a2-topics-opening-a-bank-account)
-- [Lost bank card](#a2-topics-lost-bank-card)
-- [At the cash machine](#a2-topics-at-the-cash-machine)
-:::
-
 ## Opening an account
 
 To open an account is *ein Konto eröffnen*. The account for everyday money is a *Girokonto*: a current account in British English, a checking account in American English.

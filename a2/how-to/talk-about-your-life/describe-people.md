@@ -27,13 +27,6 @@ Meine Mama hat lang{adj}`e`, dunkl{adj}`e` Haare.
 : My mum has long dark hair.
 :::
 
-:::{admonition} When to use it
-:class: note
-- [Picking someone up](#a2-topics-picking-someone-up)
-- [New colleague](#a2-topics-new-colleague)
-- [Family photos](#a2-topics-family-photos)
-:::
-
 ## Describing appearance
 
 | Phrase | Notes |

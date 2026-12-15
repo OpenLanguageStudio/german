@@ -18,12 +18,6 @@ To describe a route in German, the speaker puts the steps in order and names wha
 
 A stranger in the street needs only a few words and a pointing hand, as in [Ask for and give directions](#a1-how-to-ask-for-and-give-directions) {level}`A1`. A *Wegbeschreibung* (a description of the way) to a flat, an office or a café is longer. It is often explained on the phone or in a message, so the words do all the work. A train, a walk, a turn at a church and a door on the left all need a sentence. Friends and family get *du*. A visitor or a colleague who says *Sie* gets *Sie*.
 
-:::{admonition} When to use it
-:class: note
-- [Party at home](#a2-topics-party-at-home)
-- [First day at work](#a2-topics-first-day-at-work)
-:::
-
 ## Putting steps in order
 
 | Phrase | Notes |
