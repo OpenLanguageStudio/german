@@ -4,7 +4,7 @@ html_theme.sidebar_secondary.remove:
 myst:
   html_meta:
     description: "Open Language - German: a free, open coursebook that explains German one point at a time and lets you hear each point in real sentences, from A1 to B2."
-    keywords: "german, german learning, german language, german grammar, a1, a2, b1, b2"
+    keywords: "german, a1, a2, b1, b2"
 ---
 (index-page)=
 # Introduction
@@ -33,7 +33,7 @@ A section can end with a track, marked *Hear it in practice*: about twenty sente
 
 ## Learning with the app
 
-Anyone can read every page, with no account. In the Open Language app, a free account adds a way to keep what you learn. Choose *Start learning* on a page, and its tracks go into the playlists made for you each day and each week. When a page is learned, its tracks come back when they are due for another listen, so what you learned last month stays fresh. Examples play a little slower at A1 and at natural pace from B2, and you can change the speed.
+Anyone can read every page, with no account. In the Open Language app, a free account adds a way to keep what you learn. Choose *Start learning* on a page, and its tracks go into the playlists made for you each day and each week. When a page is learned, its tracks come back when they are due for another listen, so what you learned last month stays fresh. Examples play a little slower at A1 and reach natural pace at B2, and the speed can be changed in your preferences.
 
 There are no points, no streaks and no locked levels. Nothing counts your days.
 
