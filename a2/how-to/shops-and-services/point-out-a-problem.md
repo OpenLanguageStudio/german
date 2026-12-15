@@ -18,13 +18,6 @@ Pointing out a problem in German, such as cold food, a broken light or a wrong b
 
 The two steps stay separate. First comes what is wrong, opened with *Entschuldigung*: *Die Suppe ist kalt* or *Die Heizung funktioniert nicht*. Then comes the request, in the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii), the same polite form as in any other request. Staff usually apologise and fix it straight away.
 
-:::{admonition} When to use it
-:class: note
-- [Wrong order in a restaurant](#a2-topics-wrong-order)
-- [Hotel room problem](#a2-topics-hotel-room-problem)
-- [Checking the bill](#a2-topics-checking-the-bill)
-:::
-
 ## Saying what is wrong
 
 *Entschuldigung* gets attention and softens what follows. *Ich glaube* and *leider* soften a sentence further, above all about a bill. *Ich glaube, da ist ein Fehler* sounds friendlier than a flat statement.

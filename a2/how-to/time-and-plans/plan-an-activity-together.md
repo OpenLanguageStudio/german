@@ -18,13 +18,6 @@ To plan an activity together in German, people make suggestions and reply to eac
 
 The first idea is covered in [Suggest something to do](#a1-how-to-suggest-something-to-do). Planning together goes further. A no comes with a reason and a new idea, and the talk ends only when the time, the place and the tasks are clear. Between friends and classmates, the planning is done with *du*.
 
-:::{admonition} When to use it
-:class: note
-- [Birthday present for a friend](#a2-topics-birthday-present-for-a-friend)
-- [Weekend trip with friends](#a2-topics-weekend-trip-with-friends)
-- [Barbecue in the park](#a2-topics-barbecue-in-the-park)
-:::
-
 ## Making a suggestion
 
 To make a suggestion in German that leaves room for other ideas, the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii) works best. *Wir könnten …* sounds like an idea, not a decision. After *wenn* and *dass*, the verb goes to the end, as in every [subordinate clause](#a2-grammar-sub-clauses-nebensatz-weil).
@@ -284,6 +277,7 @@ Also noch mal: Du kaufst das Geschenk und ich schreibe die Karte.
 ## Related articles
 
 :::{related-articles}
+a2-writing-sms-informal-5
 a1-how-to-suggest-something-to-do
 a1-how-to-invite-someone-and-reply
 a2-grammar-verbs-konjunktiv-ii

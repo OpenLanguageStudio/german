@@ -18,13 +18,6 @@ A train delay in German comes with an announcement that says what has changed an
 
 [Understand signs and announcements](#a1-how-to-understand-signs-and-announcements) {level}`A1` covers the basic words: *Gleis*, *Verspätung* and *fällt aus*. A change of plan adds a little more. The announcement names the train, says what is different today, gives a reason and ends with an apology. The words to catch are the change and what to do now. The rest can go past.
 
-:::{admonition} When to use it
-:class: note
-- [Delayed train](#a2-topics-delayed-train)
-- [Replacement bus](#a2-topics-replacement-bus)
-- [Waiting at the airport](#a2-topics-waiting-at-the-airport)
-:::
-
 ## Catching the change
 
 | Phrase | Notes |

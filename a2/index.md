@@ -58,6 +58,9 @@ A2 starts where A1 ends, with the basic sentence and everyday words in place. It
 
 how-to/index
 grammar/index
+writing/index
+vocabulary/index
+topics/index
 ```
 
 ## Categories
@@ -77,6 +80,27 @@ Everyday tasks, one per page, such as greeting someone or asking the way.
 :link-type: doc
 
 How the language is built, one topic per page.
+:::
+
+:::{grid-item-card} Writing
+:link: writing/index
+:link-type: doc
+
+Model texts for everyday messages, from a friendly no to an enquiry.
+:::
+
+:::{grid-item-card} Vocabulary
+:link: vocabulary/index
+:link-type: doc
+
+Word packs in series, such as the most common verbs with prepositions.
+:::
+
+:::{grid-item-card} Topics
+:link: topics/index
+:link-type: doc
+
+The words of one field, such as travel, and short everyday scenes.
 :::
 ::::
 

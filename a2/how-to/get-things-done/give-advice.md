@@ -18,13 +18,6 @@ Giving advice in German mostly takes *Du solltest …* "you should" or *An deine
 
 *Sollte* and *würde* are forms of the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii), the verb forms for what is imagined rather than real. They do the same job as English "should" and "would". Who gets the advice decides the register. A doctor, a colleague or a stranger gets *Sie*. Friends and family get *du*, and the advice can be more direct.
 
-:::{admonition} When to use it
-:class: note
-- [At the doctor's](#a2-topics-at-the-doctors)
-- [Friend with a problem](#a2-topics-friend-with-a-problem)
-- [Choosing a present](#a2-topics-choosing-a-present)
-:::
-
 ## Asking for advice
 
 | Phrase | Notes |
@@ -284,6 +277,7 @@ Du musst unbedingt diesen Film sehen.
 ## Related articles
 
 :::{related-articles}
+a2-writing-post-2
 a2-grammar-verbs-konjunktiv-ii
 a1-how-to-suggest-something-to-do
 a1-how-to-say-what-you-think

@@ -18,13 +18,6 @@ To react to news in German, a short first reaction comes before anything else. A
 
 Most news is shared between friends, family and colleagues who say *du*, so most phrases here use *du*. With *Sie*, the word for "you" and the verb ending change, as the tabs in the first section show. The first reaction is often one or two words. A longer reaction names the news in a [*dass* clause](#a2-grammar-sub-clauses-nebensatz-weil), with the verb at the end.
 
-:::{admonition} When to use it
-:class: note
-- [Coffee with a friend](#a2-topics-coffee-with-a-friend)
-- [Phone call with family](#a2-topics-phone-call-with-family)
-- [Monday at the office](#a2-topics-monday-at-the-office)
-:::
-
 ## Reacting to good news
 
 Good news in German gets a warm, quick reaction. *Das freut mich* is the most personal one: the news itself makes the speaker glad. For a new job or a passed exam, *Herzlichen Glückwunsch!* from [Give good wishes](#a1-how-to-give-good-wishes) fits too.
@@ -322,6 +315,7 @@ Und was machst du jetzt?
 ## Related articles
 
 :::{related-articles}
+a2-writing-postcard-4
 a1-how-to-give-good-wishes
 a1-how-to-say-thank-you-and-sorry
 a2-grammar-sub-clauses-nebensatz-weil

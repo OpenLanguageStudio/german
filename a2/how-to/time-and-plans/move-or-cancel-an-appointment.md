@@ -18,13 +18,6 @@ To move or cancel an appointment in German, people say what they need, give a sh
 
 Two verbs do most of the work. To move an appointment is *einen Termin verschieben*, and to cancel it is *einen Termin absagen*. Both work at a doctor's practice, at the office and between friends. Only the register changes. Making the first appointment is covered in [Make an appointment](#a1-how-to-make-an-appointment).
 
-:::{admonition} When to use it
-:class: note
-- [Phone call to a practice](#a2-topics-phone-call-to-a-practice)
-- [Dinner plans with a friend](#a2-topics-dinner-plans-with-a-friend)
-- [Meeting at work](#a2-topics-meeting-at-work)
-:::
-
 ## Moving an appointment
 
 To reschedule an appointment in German, *verschieben* takes *auf* with the new day or time: *auf Freitag*, *auf zehn Uhr*. A question in the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii) makes the request softer.
