@@ -1,4 +1,5 @@
 ---
+target-title: "Ein Zimmer in der WG"
 how-to:
   - /a2/how-to/shops-and-services/view-a-flat.md
   - /a2/how-to/talk-about-your-life/talk-about-education-and-career.md

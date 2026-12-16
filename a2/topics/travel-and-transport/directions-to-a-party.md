@@ -1,4 +1,5 @@
 ---
+target-title: "Der Weg zur Party"
 how-to:
   - /a2/how-to/get-around/describe-a-route.md
 skills: [a2-get-around]

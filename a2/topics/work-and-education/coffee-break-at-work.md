@@ -1,4 +1,5 @@
 ---
+target-title: "Kaffeepause im Büro"
 how-to:
   - /a2/how-to/meet-people/start-and-end-a-conversation.md
   - /a2/how-to/meet-people/react-to-news.md

@@ -1,4 +1,5 @@
 ---
+target-title: "Die Bankkarte ist weg"
 how-to:
   - /a2/how-to/shops-and-services/use-a-bank.md
   - /a2/how-to/shops-and-services/point-out-a-problem.md

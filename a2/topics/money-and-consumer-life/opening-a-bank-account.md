@@ -1,4 +1,5 @@
 ---
+target-title: "Ein Konto eröffnen"
 how-to:
   - /a2/how-to/shops-and-services/use-a-bank.md
   - /a2/how-to/get-things-done/ask-indirect-questions.md

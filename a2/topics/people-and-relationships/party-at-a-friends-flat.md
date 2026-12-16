@@ -1,4 +1,5 @@
 ---
+target-title: "Party bei Freunden"
 how-to:
   - /a2/how-to/meet-people/start-and-end-a-conversation.md
   - /a2/how-to/talk-about-your-life/talk-about-your-childhood.md

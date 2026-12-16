@@ -1,4 +1,5 @@
 ---
+target-title: "Ein Wochenendausflug"
 how-to:
   - /a2/how-to/time-and-plans/plan-an-activity-together.md
   - /a2/how-to/talk-about-your-life/compare-things.md

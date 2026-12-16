@@ -1,4 +1,5 @@
 ---
+target-title: "Telefonat mit der Familie"
 how-to:
   - /a2/how-to/meet-people/react-to-news.md
 skills: [a2-meet-people]

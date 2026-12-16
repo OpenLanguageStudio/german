@@ -1,4 +1,5 @@
 ---
+target-title: "Mit Freunden kochen"
 how-to:
   - /a2/how-to/get-things-done/follow-instructions.md
 skills: [a2-get-things-done]

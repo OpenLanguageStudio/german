@@ -1,4 +1,5 @@
 ---
+target-title: "Smalltalk im Büro"
 myst:
   html_meta:
     description: "B2 topic: Office small talk – vocabulary, phrases, model story and dialogue for casual professional interaction (colleague, boss, coffee machine)."

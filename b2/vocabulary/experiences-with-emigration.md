@@ -1,4 +1,5 @@
 ---
+target-title: "Erfahrungen mit der Auswanderung"
 myst:
   html_meta:
     description: "B2 topic: Experiences with emigration, vocabulary, phrases, a short story, and a dialogue about moving abroad, bureaucracy, integration, and belonging."
