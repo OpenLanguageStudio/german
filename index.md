@@ -141,6 +141,7 @@ a1/index
 a2/index
 b1/index
 b2/index
+citizenship/index
 ```
 
 <!-- OL-I17 bent: the Introduction takes in How to use and Contributing, so it has more sections (Sam, 2026-12-15: prototype of the merged front page) -->
