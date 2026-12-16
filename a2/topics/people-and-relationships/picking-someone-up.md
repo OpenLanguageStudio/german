@@ -1,4 +1,5 @@
 ---
+target-title: "Jemanden abholen"
 how-to:
   - /a2/how-to/talk-about-your-life/describe-people.md
 skills: [a2-talk-about-life]

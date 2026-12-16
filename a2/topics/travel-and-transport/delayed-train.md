@@ -1,4 +1,5 @@
 ---
+target-title: "Der Zug hat Verspätung"
 how-to:
   - /a2/how-to/get-around/understand-delays-and-changes.md
 skills: [a2-get-around]

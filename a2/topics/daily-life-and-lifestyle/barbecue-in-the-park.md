@@ -1,4 +1,5 @@
 ---
+target-title: "Grillen im Park"
 how-to:
   - /a2/how-to/time-and-plans/plan-an-activity-together.md
 skills: [a2-time-and-plans]

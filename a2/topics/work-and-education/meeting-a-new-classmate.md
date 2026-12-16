@@ -1,4 +1,5 @@
 ---
+target-title: "Neu im Kurs"
 how-to:
   - /a2/how-to/talk-about-your-life/talk-about-education-and-career.md
   - /a2/how-to/meet-people/start-and-end-a-conversation.md

@@ -1,4 +1,5 @@
 ---
+target-title: "Die Wohnungsbesichtigung"
 how-to:
   - /a2/how-to/shops-and-services/view-a-flat.md
   - /a2/how-to/get-things-done/ask-indirect-questions.md

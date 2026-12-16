@@ -1,4 +1,5 @@
 ---
+target-title: "Ein Problem mit dem Hotelzimmer"
 how-to:
   - /a2/how-to/shops-and-services/point-out-a-problem.md
 skills: [a2-shops-and-services]

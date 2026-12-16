@@ -1,4 +1,5 @@
 ---
+target-title: "Ein Geschenk kaufen"
 how-to:
   - /a2/how-to/shops-and-services/ask-for-advice-in-a-shop.md
 skills: [a2-shops-and-services]

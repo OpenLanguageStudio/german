@@ -1,4 +1,5 @@
 ---
+target-title: "Im Fahrradladen"
 how-to:
   - /a2/how-to/shops-and-services/ask-for-advice-in-a-shop.md
   - /a2/how-to/shops-and-services/point-out-a-problem.md

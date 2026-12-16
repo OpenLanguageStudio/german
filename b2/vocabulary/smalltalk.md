@@ -1,4 +1,5 @@
 ---
+target-title: "Smalltalk"
 myst:
   html_meta:
     description: "B2 topic: Small talk – vocabulary, phrases, a short story and dialogue for opening, maintaining and smoothly shifting casual or professional light conversation."

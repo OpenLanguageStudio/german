@@ -1,4 +1,5 @@
 ---
+target-title: "Kaffee mit einer Freundin"
 how-to:
   - /a2/how-to/meet-people/react-to-news.md
   - /a2/how-to/get-things-done/give-advice.md

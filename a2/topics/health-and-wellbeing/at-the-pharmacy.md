@@ -1,4 +1,5 @@
 ---
+target-title: "In der Apotheke"
 how-to:
   - /a2/how-to/shops-and-services/see-a-doctor.md
   - /a2/how-to/shops-and-services/ask-for-advice-in-a-shop.md

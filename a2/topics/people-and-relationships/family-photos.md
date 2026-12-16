@@ -1,4 +1,5 @@
 ---
+target-title: "Familienfotos"
 how-to:
   - /a2/how-to/talk-about-your-life/describe-people.md
   - /a2/how-to/talk-about-your-life/talk-about-your-childhood.md

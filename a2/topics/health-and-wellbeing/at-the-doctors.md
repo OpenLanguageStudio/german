@@ -1,4 +1,5 @@
 ---
+target-title: "Beim Arzt"
 how-to:
   - /a2/how-to/shops-and-services/see-a-doctor.md
   - /a2/how-to/get-things-done/give-advice.md
