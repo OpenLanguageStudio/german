@@ -130,17 +130,17 @@ To report a problem or suggest a change, open an issue on the [German coursebook
 
 - New to German: pick any A1 [How to](#a1-how-to-index) page, such as [Say hello and goodbye](#a1-how-to-say-hello-and-goodbye).
 - One specific problem: find its page in [Grammar](#a1-grammar-index), or search the site.
-- An unfamiliar term, such as *preposition*: look it up in the [Terminology](#terminology-page).
+- An unfamiliar term, such as *preposition*: look it up in the [Glossary](#terminology-page).
 
 ```{toctree}
 :maxdepth: 2
 :hidden:
 
-terminology
 a1/index
 a2/index
 b1/index
 b2/index
+glossary
 ```
 
 <!-- OL-I17 bent: the Introduction takes in How to use and Contributing, so it has more sections (Sam, 2026-12-15: prototype of the merged front page) -->
