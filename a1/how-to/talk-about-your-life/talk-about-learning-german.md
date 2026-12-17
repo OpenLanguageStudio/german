@@ -184,6 +184,7 @@ Wie lange {verb}`lernen` {pronoun}`Sie` schon Deutsch?
 ::::
 
 ::::{tab-item} Informal (du)
+<!-- OL-W8 bent: du only here; learners say du in a course and the track is du only (Sam, flag #12, 2026-12-17) -->
 :::{ol-examples}
 :presenters: sam
 Wie lange {verb}`lernst` {pronoun}`du` schon Deutsch?
