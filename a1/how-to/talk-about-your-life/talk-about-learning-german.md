@@ -168,33 +168,17 @@ Meine Tochter spricht sehr gut Deutsch.
 
 ## Asking a learner
 
-The questions are the same with *Sie* and with *du*. Only the verb ending and the word for "you" change. *Wie lange lernst du schon Deutsch?* is the usual question, with *schon* (already) after the verb. A compliment such as *Sie sprechen aber gut Deutsch!* comes often too, and *Danke!* is enough as an answer.
+People in a German course usually say *du* to each other, so the questions here use *du*. *Wie lange lernst du schon Deutsch?* is the usual question, with *schon* (already) after the verb. A compliment such as *Du sprichst aber gut Deutsch!* comes often too, and *Danke!* is enough as an answer. With *Sie*, only the verb ending and the word for "you" change: *Wie lange lernen Sie schon Deutsch?*
 
-:::::{tab-set}
-
-::::{tab-item} Formal (Sie)
-:::{ol-examples}
-:presenters: sam
-Wie lange {verb}`lernen` {pronoun}`Sie` schon Deutsch?
-: How long have you been learning German?
-
-{verb}`Machen` {pronoun}`Sie` einen Deutschkurs?
-: Are you doing a German course?
-:::
-::::
-
-::::{tab-item} Informal (du)
+<!-- OL-W8 bent: du only here; learners say du in a course and the track is du only (Sam, flag #12, 2026-12-17) -->
 :::{ol-examples}
 :presenters: sam
 Wie lange {verb}`lernst` {pronoun}`du` schon Deutsch?
 : How long have you been learning German?
 
-{verb}`Machst` {pronoun}`du` einen Kurs?
-: Are you doing a course?
+{verb}`Machst` {pronoun}`du` einen Deutschkurs?
+: Are you doing a German course?
 :::
-::::
-
-:::::
 
 :::{audio-examples}
 :track: a1/how-to/talk-about-learning-german-questions
@@ -204,50 +188,62 @@ Wie lange {verb}`lernst` {pronoun}`du` schon Deutsch?
 :title-en: Questions for German learners
 :tags: languages and learning
 
-Sprechen Sie Deutsch?
+Sprichst du Deutsch?
 : Do you speak German?
-
-Wie lange lernen Sie schon Deutsch?
-: How long have you been learning German?
-
-Seit wann lernen Sie Deutsch?
-: Since when have you been learning German?
-
-Wo lernen Sie Deutsch?
-: Where are you learning German?
-
-Machen Sie einen Deutschkurs?
-: Are you doing a German course?
-
-Warum lernen Sie Deutsch?
-: Why are you learning German?
-
-Ist Deutsch schwer für Sie?
-: Is German difficult for you?
-
-Sie sprechen aber gut Deutsch!
-: You speak good German!
 
 Wie lange lernst du schon Deutsch?
 : How long have you been learning German?
 
+Seit wann lernst du Deutsch?
+: Since when have you been learning German?
+
 Wo lernst du Deutsch?
 : Where are you learning German?
 
-Machst du einen Kurs?
-: Are you doing a course?
+Machst du einen Deutschkurs?
+: Are you doing a German course?
+
+Lernst du an der Volkshochschule?
+: Are you learning at the adult education centre?
 
 Wie oft hast du Unterricht?
 : How often do you have lessons?
 
+Hast du heute Unterricht?
+: Do you have lessons today?
+
+Wie heißt deine Lehrerin?
+: What is your teacher called?
+
 Lernst du mit einer App?
 : Are you learning with an app?
+
+Lernst du jeden Tag?
+: Do you learn every day?
 
 Warum lernst du Deutsch?
 : Why are you learning German?
 
 Findest du Deutsch schwer?
 : Do you find German difficult?
+
+Was ist für dich schwer?
+: What is difficult for you?
+
+Verstehst du alles?
+: Do you understand everything?
+
+Verstehst du mich?
+: Do you understand me?
+
+Welche Sprachen sprichst du?
+: Which languages do you speak?
+
+Sprichst du auch Englisch?
+: Do you speak English too?
+
+Wo hast du Deutsch gelernt?
+: Where did you learn German?
 
 Du sprichst aber gut Deutsch!
 : You speak good German!
@@ -261,7 +257,7 @@ Du sprichst aber gut Deutsch!
 - *Seit* with the present tense says how long: *Ich lerne seit drei Monaten Deutsch.*
 - A course takes *machen*: *Ich mache einen Deutschkurs.*
 - *Mein Deutsch ist nicht so gut* and *Ich verstehe viel* say how it is going.
-- *Wie lange lernen Sie schon Deutsch?* is the question almost every learner hears.
+- *Wie lange lernst du schon Deutsch?* is the question almost every learner hears.
 :::
 
 :::{admonition} Common mistakes
