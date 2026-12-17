@@ -32,7 +32,7 @@ Talking about family in German needs a few words for people and two verbs, *habe
 | {stack}`Ich habe einen … \| I have a …` | *einen* for a *der* word: *einen Bruder*, *einen Sohn* |
 | {stack}`Ich habe eine … \| I have a …` | *eine* for a *die* word: *eine Tochter* |
 | {stack}`Ich habe zwei Kinder. \| I have two children.` | a number needs no article |
-| {stack}`Ich habe keine Geschwister. \| I don't have any brothers or sisters.` | *kein* says there is nobody; *Geschwister* is far more common than English *siblings* |
+| {stack}`Ich habe keine Geschwister. \| I have no siblings.` | *kein* says there is nobody; *Geschwister* (siblings) is a plural word |
 | {stack}`Ich bin Einzelkind. \| I'm an only child.` | no article |
 | {stack}`Ich bin verheiratet. \| I'm married.` | *ledig* (single) is mostly a word for forms |
 | {stack}`Meine Familie ist … \| My family is …` | *klein*, *groß* |
@@ -63,7 +63,7 @@ Meine Tochter heißt Lana.
 : My daughter is called Lana.
 
 Sie hat keine Geschwister.
-: She doesn't have any brothers or sisters.
+: She has no siblings.
 
 Sie hat keinen Bruder und keine Schwester.
 : She doesn't have a brother or a sister.
@@ -219,7 +219,7 @@ Haben Sie Kinder?
 : Do you have children?
 
 Haben Sie Geschwister?
-: Do you have any brothers or sisters?
+: Do you have siblings?
 
 Sind Sie verheiratet?
 : Are you married?
@@ -240,7 +240,7 @@ Hast du Kinder?
 : Do you have children?
 
 Hast du Geschwister?
-: Do you have any brothers or sisters?
+: Do you have siblings?
 
 Bist du verheiratet?
 : Are you married?
