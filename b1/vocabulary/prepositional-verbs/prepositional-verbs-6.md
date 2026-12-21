@@ -20,16 +20,16 @@ myst:
 
 | Verb | Example |
 |---|---|
-| {stack}`sich beteiligen an + Dat. \| to take part in` | Viele Leute beteiligen sich {prep}`an` der Aktion. |
-| {stack}`sich erkundigen nach + Dat. \| to ask about` | Ich erkundige mich {prep}`nach` den Öffnungszeiten. |
-| {stack}`sich fürchten vor + Dat. \| to be afraid of` | Sie fürchtet sich {prep}`vor` dem Zahnarzt. |
-| {stack}`warnen vor + Dat. \| to warn about` | Der Wetterdienst warnt {prep}`vor` Glatteis. |
-| {stack}`sich einigen auf + Akk. \| to agree on` | Wir einigen uns {prep}`auf` einen Termin. |
-| {stack}`zweifeln an + Dat. \| to doubt` | Ich zweifle {prep}`an` dieser Zahl. |
+| {stack}`sich beteiligen an + Dat. \| to take part in` | Alle Nachbarn beteiligen sich {prep}`an` der Feier. |
+| {stack}`sich erkundigen nach + Dat. \| to ask about` | Er erkundigt sich {prep}`nach` dem Preis. |
+| {stack}`sich fürchten vor + Dat. \| to be afraid of` | Das Kind fürchtet sich {prep}`vor` dem Hund. |
+| {stack}`warnen vor + Dat. \| to warn about` | Die Ärztin warnt {prep}`vor` zu viel Zucker. |
+| {stack}`sich einigen auf + Akk. \| to agree on` | Die Kollegen einigen sich {prep}`auf` einen Plan. |
+| {stack}`zweifeln an + Dat. \| to doubt` | Sie zweifelt {prep}`an` der Geschichte. |
 | {stack}`leiden an + Dat. / unter + Dat. \| to suffer from`¹ | Meine Tante leidet {prep}`an` einer Allergie, ich leide {prep}`unter` dem Lärm. |
-| {stack}`bestehen aus + Dat. \| to consist of` | Das Frühstück besteht {prep}`aus` Brot, Käse und Obst. |
-| {stack}`führen zu + Dat. \| to lead to` | Der Weg führt {prep}`zu` einem kleinen See. |
-| {stack}`sich verstehen mit + Dat. \| to get on with` | Ich verstehe mich gut {prep}`mit` meiner Kollegin. |
+| {stack}`bestehen aus + Dat. \| to consist of` | Die Wohnung besteht {prep}`aus` drei Zimmern. |
+| {stack}`führen zu + Dat. \| to lead to` | Diese Straße führt {prep}`zu` einer alten Kirche. |
+| {stack}`sich verstehen mit + Dat. \| to get on with` | Er versteht sich gut {prep}`mit` seinem Chef. |
 
 ¹ *An* names an illness, *unter* a situation or a person that causes the suffering: *unter dem Lärm*, *unter dem Chef*.
 
@@ -50,8 +50,8 @@ Woran beteiligst du dich?
 Daran beteilige ich mich gern.
 : I'm happy to take part in that.
 
-Ich beteilige mich daran, dass der Park sauber bleibt.
-: I'm helping to keep the park clean.
+Ich beteilige mich jedes Jahr an der Aufräumaktion im Park.
+: Every year I take part in the clean-up in the park.
 
 Er hat sich an der Diskussion kaum beteiligt.
 : He hardly took part in the discussion.
@@ -86,8 +86,8 @@ Davor fürchte ich mich nicht.
 Vor wem fürchten sich die Kinder?
 : Who are the children afraid of?
 
-Ich fürchte mich davor, allein zu fliegen.
-: I'm afraid of flying alone.
+Ich fürchte mich davor, mit dem Flugzeug zu reisen.
+: I'm afraid of travelling by plane.
 
 Als Kind fürchtete ich mich vor Gewittern.
 : As a child I was afraid of thunderstorms.
@@ -102,7 +102,7 @@ Davor hat mich niemand gewarnt.
 : Nobody warned me about that.
 
 Vor wem warnt die Polizei?
-: Who is the police warning about?
+: Who are the police warning about?
 
 Ich warne dich davor, das zu unterschreiben.
 : I'm warning you against signing that.
@@ -188,8 +188,8 @@ Der Weg führt zu einem kleinen See.
 Wozu führt das?
 : What does that lead to?
 
-Dazu führt es nur, wenn niemand miteinander spricht.
-: It only leads to that if nobody talks to each other.
+Dazu führt es nur, wenn man nicht miteinander redet.
+: It only leads to that if people don't talk to each other.
 
 Zu wem führt uns dieser Hinweis?
 : Who does this clue lead us to?
