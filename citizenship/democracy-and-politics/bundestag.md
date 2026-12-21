@@ -97,9 +97,6 @@ Er wählt auch den Bundeskanzler oder die Bundeskanzlerin.
 Das Kabinett bildet der Bundeskanzler, nicht der Bundestag.
 : The chancellor forms the cabinet, not the Bundestag.
 
-Das Kabinett bilden also nicht die Abgeordneten, sondern der Kanzler und seine Minister.
-: So the cabinet is not formed by the members of parliament but by the chancellor and his ministers.
-
 Die Abgeordneten einer Partei bilden zusammen eine Fraktion.
 : The members of parliament of one party form a parliamentary group together.
 
