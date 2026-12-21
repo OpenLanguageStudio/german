@@ -8,7 +8,7 @@ tags: [feelings, family]
 myst:
   html_meta:
     description: "B1 German situation: a teenager tells her stepfather she fears her grades won't be good enough for medicine, and they imagine other routes."
-    keywords: "worried about the future, share your feelings, imagined situations, wenn ich, an deiner Stelle, Konjunktiv II, Sorgen, Angst"
+    keywords: "worried about the future, wenn ich, an deiner Stelle, Konjunktiv II, Sorgen, Angst"
     "property=og:title": "Worried about the future"
     "property=og:description": "B1 German situation: a teenager tells her stepfather she fears her grades won't be good enough for medicine, and they imagine other routes."
     "property=og:type": "article"
@@ -58,8 +58,8 @@ lana: Stimmt. Jetzt fühle ich mich schon ein bisschen besser.
 : True. I already feel a bit better now.
 tobias: Dann frag Mama morgen.
 : Then ask Mama tomorrow.
-lana: Mache ich. Aber erst nach dem Frühstück, sonst redet sie zwei Stunden.
-: I will. But only after breakfast, or she'll talk for two hours.
+lana: Mache ich. Aber nicht beim Frühstück, sonst redet sie zwei Stunden.
+: I will. But not at breakfast, or she'll talk for two hours.
 tobias: Das wäre typisch Mama.
 : That would be typical Mama.
 lana: Danke, Papa.
