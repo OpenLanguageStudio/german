@@ -11,4 +11,14 @@ The sixteen federal states, their capitals, parliaments and symbols.
 :maxdepth: 1
 
 berlin
+bremen
+hamburg
+schleswig-holstein
+lower-saxony
+mecklenburg-western-pomerania
+brandenburg
+saxony
+saxony-anhalt
+thuringia
+bavaria
 ```
