@@ -3,10 +3,10 @@ target-title: "Die DDR"
 tags: [history, politics]
 myst:
   html_meta:
-    description: "German words for East Germany, from *die Planwirtschaft* to *die Mauer*, and the facts behind the GDR questions of the citizenship test."
+    description: "German words for East Germany, from die Planwirtschaft to die Mauer, and the facts behind the GDR questions of the citizenship test."
     keywords: "citizenship test, East Germany, GDR, DDR, SED, Planwirtschaft, Warschauer Pakt, Eiserner Vorhang, Stasi, Mauer, Volksaufstand, Vertragsarbeiter"
     "property=og:title": "East Germany (GDR)"
-    "property=og:description": "German words for East Germany, from *die Planwirtschaft* to *die Mauer*, and the facts behind the GDR questions of the citizenship test."
+    "property=og:description": "German words for East Germany, from die Planwirtschaft to die Mauer, and the facts behind the GDR questions of the citizenship test."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
@@ -145,6 +145,9 @@ Die DDR holte Vertragsarbeiter aus dem Ausland.
 Die Vertragsarbeiter kamen vor allem aus Vietnam, Polen und Mosambik.
 : The contract workers came mainly from Vietnam, Poland and Mozambique.
 
+Ich komme aus Polen. Auch von dort kamen Vertragsarbeiter in die DDR.
+: I come from Poland. Contract workers came to the GDR from there too.
+
 Die größte Gruppe kam aus Vietnam.
 : The largest group came from Vietnam.
 :::
@@ -172,7 +175,7 @@ The sentences in the track above are based on the questions below. They come fro
 16. {stack}`In welchem Jahr wurde die Mauer in Berlin gebaut? | In which year was the Wall in Berlin built?`
 17. {stack}`Wann baute die DDR die Mauer in Berlin? | When did the GDR build the Wall in Berlin?`
 18. {stack}`Von 1961 bis 1989 war Berlin … | From 1961 to 1989 Berlin was …`
-19. {stack}`In der DDR lebten vor allem Migranten aus … | In the GDR, migrants lived mainly from …`
+19. {stack}`In der DDR lebten vor allem Migranten aus … | In the GDR there lived mainly migrants from …`
 
 ## Related articles
 
