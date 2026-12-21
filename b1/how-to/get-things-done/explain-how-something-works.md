@@ -137,8 +137,8 @@ Du musst darauf achten, dass du die Datei speicherst.
 :title-en: Warnings and what-ifs
 :tags: advice, work
 
-Du musst darauf achten, dass die Heizung nicht zu heiß wird.
-: You have to make sure that the heating doesn't get too hot.
+Du musst darauf achten, dass das Ventil offen ist.
+: You have to make sure that the valve is open.
 
 Du musst darauf achten, dass das Fenster zu ist.
 : You have to make sure that the window is closed.
