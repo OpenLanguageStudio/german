@@ -101,8 +101,8 @@ Danach entscheidet das Kind in den meisten Bundesländern selbst.
 Mitglieder der evangelischen und der katholischen Kirche zahlen meistens Kirchensteuer.
 : Members of the Protestant and the Catholic Church usually pay church tax.
 
-Die Kirchensteuer zieht der Staat für die Kirchen ein. Sie hängt an der Lohn- und Einkommensteuer.
-: The state collects the church tax for the churches. It is linked to wage tax and income tax.
+Die Kirchensteuer zieht der Staat für die Kirchen ein. Sie richtet sich nach der Lohn- und Einkommensteuer.
+: The state collects the church tax for the churches. It depends on wage tax and income tax.
 
 Deshalb muss man bei der Steuererklärung aufschreiben, ob man zu einer Kirche gehört oder nicht.
 : That is why on the tax return you have to write down whether you belong to a church or not.

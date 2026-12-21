@@ -103,8 +103,8 @@ Bei uns hängt die Hausordnung im Treppenhaus an der Wand.
 Darin steht zum Beispiel, wann die Mieter und Mieterinnen das Treppenhaus putzen und wohin der Müll kommt.
 : It says, for example, when the tenants clean the stairwell and where the rubbish goes.
 
-Meine Nachbarn und Nachbarinnen wollen abends schlafen.
-: My neighbours want to sleep in the evening.
+Meine Nachbarn und Nachbarinnen wollen nachts schlafen.
+: My neighbours want to sleep at night.
 
 Die Nachtruhe gilt meistens ab 22 Uhr.
 : The night quiet usually applies from 10 p.m.
