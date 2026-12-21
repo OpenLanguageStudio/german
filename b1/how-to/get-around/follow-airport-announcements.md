@@ -14,7 +14,7 @@ myst:
 (b1-how-to-follow-airport-announcements)=
 # Follow airport announcements
 
-Airport announcements in German come at normal speed, once, over noise. A traveller catches what matters: the flight, the gate and the time.
+Airport announcements in German come at normal speed and over noise. A traveller catches what matters: the flight, the gate and the time.
 
 Announcements use a fixed set of sentences, and the same words come back every time. [Understand signs and announcements](#a1-how-to-understand-signs-and-announcements) {level}`A1` covers the basic station announcement, and [Understand delays and changes](#a2-how-to-understand-delays-and-changes) {level}`A2` adds delays. This page goes on to the calls at the gate, on board and at the baggage belt. The phrases below are written as the announcer says them. The listening job is the same in each: flight number, gate or place, time.
 
@@ -32,7 +32,7 @@ Gate announcements call passengers by flight. *Passagiere des Fluges …* uses t
 | {stack}`Passagiere des Fluges … werden gebeten, … \| Passengers of flight … are asked to …` | the call by flight; the request ends the sentence |
 | {stack}`Letzter Aufruf für … \| Last call for …` | the final call: a name or a flight |
 | {stack}`Das Boarding beginnt. \| Boarding is starting.` | followed by the group or rows |
-| {stack}`Der Flug … wird jetzt an Gate … abgefertigt. \| Flight … is now being processed at gate …` | *abgefertigt* means the check-in for the flight is open |
+| {stack}`Der Flug … wird jetzt an Gate … abgefertigt. \| Flight … is now being processed at gate …` | *abfertigen* is airport language for handling a flight; at the gate it means boarding is under way |
 | {stack}`Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt. \| Please do not leave your luggage unattended.` | a standing request; *unbeaufsichtigt* means without anyone watching |
 
 :::{ol-examples}
@@ -151,7 +151,7 @@ Wir landen in etwa zwanzig Minuten.
 : We will land in about twenty minutes.
 
 Bitte bleiben Sie bis zum Stillstand des Flugzeugs angeschnallt.
-: Please stay seated with your seat belts fastened until the aircraft has stopped.
+: Please keep your seat belts fastened until the aircraft has come to a stop.
 
 Die Ortszeit in Berlin ist sieben Uhr dreißig.
 : The local time in Berlin is seven thirty.
