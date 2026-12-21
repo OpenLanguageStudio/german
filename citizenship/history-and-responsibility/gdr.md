@@ -21,7 +21,6 @@ myst:
 |---|---|
 | {stack}`die DDR \| the GDR, East Germany` |  |
 | {stack}`die SED \| the ruling party of the GDR` |  |
-| {stack}`die Besatzungszone \| the occupation zone` | {stack}`die Besatzungszonen \| the occupation zones` |
 | {stack}`die Planwirtschaft \| the planned economy` |  |
 | {stack}`der Warschauer Pakt \| the Warsaw Pact` |  |
 | {stack}`der Eiserne Vorhang \| the Iron Curtain` |  |
