@@ -5,7 +5,7 @@ tags: [Konjunktiv II, the past]
 myst:
   html_meta:
     description: "The German Konjunktiv II at B1: unreal conditions with wenn, wishes, the past with hätte and wäre, and guesses with könnte, dürfte and müsste."
-    keywords: "konjunktiv ii, unreal conditions german, wenn ich nur, hätte gewusst, konjunktiv ii past, wüsste, müsste, dürfte"
+    keywords: "konjunktiv ii, unreal conditions, wenn ich nur, konjunktiv ii of the past, wüsste, müsste, dürfte"
     "property=og:title": "Konjunktiv II: unreal conditions & wishes"
     "property=og:description": "The German Konjunktiv II at B1: unreal conditions with wenn, wishes, the past with hätte and wäre, and guesses with könnte, dürfte and müsste."
     "property=og:type": "article"
@@ -109,7 +109,7 @@ A wish for something that is not true can be a *wenn*-clause on its own. *Nur* o
 
 :::{ol-examples}
 :presenters: lana
-Wenn es {verb}`nur` nicht so kalt {verb}`wäre`!
+Wenn es {adv}`nur` nicht so kalt {verb}`wäre`!
 : If only it weren't so cold!
 :::
 
@@ -156,8 +156,8 @@ Wenn doch nur Samstag wäre!
 Wenn wir doch nur gewinnen würden!
 : If only we would win!
 
-Ich wünschte, ich wäre schon sechzehn.
-: I wish I were sixteen already.
+Ich wünschte, ich wäre schon achtzehn.
+: I wish I were eighteen already.
 
 Ich wünschte, wir hätten mehr Zeit zum Fotografieren.
 : I wish we had more time for taking photos.
@@ -174,7 +174,7 @@ Ich wünschte, es gäbe mehr Sportplätze.
 :::{subtitle} would have to, would be allowed to, would know, there would be & would come
 :::
 
-These forms are built like *könnte* at A2: the {term}`Präteritum` with an {term}`umlaut`. *Musste* becomes *müsste*, *durfte* becomes *dürfte*, *wusste* becomes *wüsste* and *kam* becomes *käme*. The endings are the same as in the [A2 forms](#a2-grammar-verbs-modalverben-praeteritum), so *ich* and *er*, *sie*, *es* share one form. *Gäbe* is the form of *es gibt* and is used only with *es*: *es gäbe* means "there would be". *Müsste*, *dürfte* and *wüsste* go with another verb or a *dass*-clause just as the present forms do,
+These forms are built like *könnte* at A2: the {term}`Präteritum` with an {term}`umlaut`. *Musste* becomes *müsste*, *durfte* becomes *dürfte*, *wusste* becomes *wüsste* and *kam* becomes *käme*. The endings are the same as in the [A2 forms](#a2-grammar-verbs-modalverben-praeteritum), so *ich* and *er*, *sie*, *es* share one form. *Gäbe* comes from *geben* and is mostly heard as *es gäbe*, "there would be". *Müsste* and *dürfte* take an infinitive at the end like any modal verb, and *wüsste* takes a clause, as *wissen* does.
 
 | | müsste | dürfte | wüsste | käme |
 |---|---|---|---|---|
@@ -237,11 +237,11 @@ Er wüsste bestimmt eine Lösung.
 Es gäbe eine Lösung.
 : There would be a solution.
 
-Gäbe es hier ein Café?
-: Would there be a café here?
+Wenn es hier ein Café gäbe, würde ich jeden Tag kommen.
+: If there were a café here, I would come every day.
 
-Wann käme der nächste Bus?
-: When would the next bus come?
+Ich käme gern mit, aber ich habe keine Zeit.
+: I would like to come along, but I have no time.
 
 Wenn sie morgen käme, wäre das perfekt.
 : If she came tomorrow, that would be perfect.
@@ -320,7 +320,7 @@ Wenn ich nur besser aufgepasst hätte!
 (b1-grammar-konjunktiv-ii-guesses)=
 ## Guessing with *könnte, dürfte* & *müsste*
 
-:::{subtitle} vermuten
+:::{subtitle} Vermutungen mit „könnte“, „dürfte“ & „müsste“
 :::
 
 These three forms say how sure the speaker is about something that is happening now. Each step is closer to certain. *Könnte* is the form from A2 for what is possible, and *dürfte* and *müsste* are the B1 layer. This is how people [make a guess](#b1-how-to-make-a-guess),
@@ -404,7 +404,7 @@ Use the Konjunktiv II for what is not real, and the Indikativ for what is. *Wenn
 
 - Unreal condition: *wenn* + *hätte*, *wäre* or a modal form, then *würde* + infinitive in the main clause.
 - Unreal wish: *Wenn … nur / doch …!* with the verb at the end, or *Ich wünschte, …*.
-- *müsste*, *dürfte*, *wüsste*, *käme* are the {term}`Präteritum` with an {term}`umlaut`. *Gäbe* is used only as *es gäbe*.
+- *müsste*, *dürfte*, *wüsste*, *käme* are the {term}`Präteritum` with an {term}`umlaut`. *Gäbe* is mostly *es gäbe*.
 - Past: *hätte* or *wäre* + {term}`past participle`, *wäre* for movement and change.
 - Guess: *könnte* (possible), *dürfte* (probable), *müsste* (almost certain).
 :::
@@ -413,7 +413,7 @@ Use the Konjunktiv II for what is not real, and the Indikativ for what is. *Wenn
 :class: caution
 
 - **Using the Indikativ for an unreal condition.** The mood shows whether a situation is real. *\*Wenn ich Zeit habe, würde ich kommen* → Wenn ich Zeit **hätte**, würde ich kommen.
-- **Building the past with *würde* and a participle.** The past form uses *hätte* or *wäre* only, as English "would have" does not translate word for word. *\*Ich würde gekommen sein* → Ich **wäre** gekommen.
+- **Building the past with *würde*.** English "would have" does not translate word for word. The everyday past form uses *hätte* or *wäre*. *Ich würde gekommen sein* is correct but stiff and rare → Ich **wäre** gekommen.
 :::
 
 ## Related articles
