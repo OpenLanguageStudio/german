@@ -191,10 +191,6 @@ A call is only worth something if it ends in a plan. Three requests secure it: a
 | {stack}`Können Sie mir das schriftlich bestätigen? \| Can you confirm that to me in writing?` | by email, usually; *bestätigen* means to confirm |
 | {stack}`Bis wann kann ich mit … rechnen? \| By when can I expect …?` | *mit* + dative: *mit einer Antwort*, *mit einem Techniker* |
 
-:::{culture-note}
-In Germany, a case number helps the next agent find the earlier call. A confirmation by email is what people usually keep if there is a dispute later.
-:::
-
 :::{audio-examples}
 :track: b1/how-to/call-a-service-hotline-next-steps
 :mode: examples
