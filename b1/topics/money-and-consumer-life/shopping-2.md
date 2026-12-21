@@ -99,8 +99,8 @@ Im Schaufenster habe ich eine tolle Jacke gesehen.
 Die Schaufenster in der Friedrichstraße sind zu Weihnachten sehr schön.
 : The shop windows on Friedrichstraße are very beautiful at Christmas.
 
-Das war ein Sonderangebot, nur noch bis Samstag.
-: That was a special offer, only until Saturday.
+Die Jacke ist ein Sonderangebot, nur noch bis Samstag.
+: The jacket is a special offer, only until Saturday.
 
 Die Sonderangebote im Supermarkt wechseln jede Woche.
 : The special offers in the supermarket change every week.
@@ -144,8 +144,8 @@ Solche Mängel muss der Händler beheben.
 Ich habe die Lampe sofort reklamiert.
 : I complained about the lamp straight away.
 
-Gestern habe ich noch einen Pullover reklamiert, weil er zu klein war.
-: Yesterday I made a claim on a jumper as well, because it was too small.
+Gestern habe ich noch einen Wasserkocher reklamiert, weil er nicht mehr funktionierte.
+: Yesterday I made a claim on a kettle as well, because it didn't work any more.
 
 Früher reklamierte ich fast nie etwas.
 : In the past I almost never complained about anything.
@@ -174,8 +174,8 @@ Der Kundendienst hat sich sofort bei mir gemeldet.
 Der Kundendienst bearbeitet Beschwerden meistens in einer Woche.
 : Customer service usually processes complaints within a week.
 
-Den Pullover schicke ich zurück.
-: I'm sending the jumper back.
+Den Pullover schicke ich zurück, weil er zu klein ist.
+: I'm sending the jumper back because it's too small.
 
 Ich habe die Lampe schon zurückgeschickt.
 : I've already sent the lamp back.
@@ -210,8 +210,8 @@ Der Umtausch hat nur fünf Minuten gedauert.
 Im Laden ist ein Umtausch meistens ohne Probleme möglich.
 : In a shop an exchange is usually possible without problems.
 
-Wenn die Ware kaputt ist, erstattet der Händler das Geld.
-: If the goods are broken, the retailer refunds the money.
+Wenn die Ware kaputt ist, erstattet der Händler oft das Geld.
+: If the goods are broken, the retailer often refunds the money.
 
 Der Händler hat mir den ganzen Betrag erstattet.
 : The retailer refunded me the whole amount.
