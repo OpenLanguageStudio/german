@@ -183,7 +183,13 @@ Nehmen Sie Medikamente?
 
 ## Understanding the doctor
 
-The doctor sums up and gives instructions. A referral is *die Überweisung*: the doctor refers the patient *an* a specialist. The advice often uses *sollten* ("should"). Instructions for medicine use the [passive](#b1-grammar-passiv), *werden* with the participle at the end.
+The doctor sums up and gives instructions. Instructions for medicine use the [passive](#b1-grammar-passiv), *werden* with the participle at the end.
+
+| Phrase | Notes |
+|---|---|
+| {stack}`Ich überweise Sie an … \| I'm referring you to …` | *die Überweisung*, the referral to a specialist; *an* + accusative |
+| {stack}`Sie sollten … vermeiden. \| You should avoid …` | advice with *sollten*: *schweres Heben vermeiden* |
+| {stack}`… wird … genommen. \| … is taken …` | how to take a medicine: *vor dem Essen*, *zweimal am Tag* |
 
 :::{ol-examples}
 :presenters: sarah
