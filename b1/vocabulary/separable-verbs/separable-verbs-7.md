@@ -194,7 +194,7 @@ Unsere Firma stellt im Januar drei Leute ein.
 : Our company is hiring three people in January.
 
 Wir stellen das Programm auf Deutsch ein.
-: We set the programme to German.
+: We set the program to German.
 
 Stellt ihr auch Studenten ein?
 : Do you also hire students?
@@ -206,7 +206,7 @@ Der Chef stellte mich nach dem ersten Gespräch ein.
 : The boss hired me after the first interview.
 
 Ich richte mein Arbeitszimmer neu ein.
-: I'm furnishing my study anew.
+: I'm refurnishing my study.
 
 Richtest du den Server heute ein?
 : Are you setting up the server today?
