@@ -67,7 +67,7 @@ Der volle Name von Deutschland ist Bundesrepublik Deutschland.
 Es heißt nicht Bundesstaat Deutschland, Bundesländer Deutschland oder Bundesbezirk Deutschland.
 : It is not called Bundesstaat Deutschland, Bundesländer Deutschland or Bundesbezirk Deutschland.
 
-Die Flagge von Deutschland ist schwarz-rot-gold. Sie hat drei Farben: schwarz, rot und gold.
+Die Flagge von Deutschland ist schwarz-rot-gold. Sie hat drei Farben: Schwarz, Rot und Gold.
 : The flag of Germany is black-red-gold. It has three colours: black, red and gold.
 
 Es sind drei waagerechte Streifen: oben schwarz, in der Mitte rot und unten gold.
@@ -91,8 +91,8 @@ Ich schaue immer zuerst auf die Farben und die Formen.
 Das Wappen zeigt einen schwarzen Adler mit einem Kopf.
 : The coat of arms shows a black eagle with one head.
 
-Der Adler steht auf einem goldenen Schild, das ist ein gelbes Feld.
-: The eagle is on a golden shield, which is a yellow field.
+Der Adler ist auf einem goldenen Schild. Auf dem Bild sieht der Schild gelb aus.
+: The eagle is on a golden shield. In the picture the shield looks yellow.
 
 Der Schnabel, die Zunge und die Krallen sind rot.
 : The beak, the tongue and the claws are red.
@@ -103,8 +103,8 @@ Das ist das Wappen der Bundesrepublik. Ein Wappen mit zwei Köpfen oder einer Kr
 Im Plenarsaal des Bundestages hängt der Bundesadler an der Wand.
 : In the plenary hall of the Bundestag the Bundesadler hangs on the wall.
 
-Er ist groß und schwarz, und man sieht ihn bei jeder Sitzung.
-: It is big and black, and you see it at every session.
+Er ist sehr groß, und man sieht ihn bei jeder Sitzung.
+: It is very big, and you see it at every session.
 
 Dort hängen weder die Fahne der Stadt Berlin noch der Reichsadler noch die Reichskrone.
 : Neither the flag of the city of Berlin nor the Reichsadler nor the imperial crown hangs there.
@@ -118,20 +118,20 @@ Das ist die dritte Strophe vom Deutschlandlied.
 „Völker, hört die Signale“ und „Freude schöner Götterfunken“ sind nicht die Hymne.
 : “Völker, hört die Signale” and “Freude schöner Götterfunken” are not the anthem.
 
-Bei Sportfesten höre ich die Hymne oft, und viele Leute singen leise mit.
-: At sports events I often hear the anthem, and many people sing along quietly.
+Bei Länderspielen im Fußball höre ich die Hymne oft, und viele Leute singen mit.
+: At football internationals I often hear the anthem, and many people sing along.
 
 Das Bundesverdienstkreuz ist ein Orden für besondere Leistungen.
 : The Bundesverdienstkreuz is an order for special achievements.
 
-Man kann dafür in der Politik, in der Wirtschaft, in der Kultur, im geistigen Leben oder im sozialen Bereich geehrt werden.
-: You can be honoured for it in politics, the economy, culture, intellectual life or social work.
+Wer in der Politik, in der Wirtschaft, in der Kultur, im geistigen Leben oder im sozialen Bereich viel leistet, kann damit geehrt werden.
+: Anyone who achieves a lot in politics, the economy, culture, intellectual life or social work can be honoured with it.
 
 Der Bundespräsident verleiht das Bundesverdienstkreuz.
 : The Federal President awards the Bundesverdienstkreuz.
 
-Der Bundesadler ist kein Orden, und einen „Held der DDR“ gibt es heute nicht mehr.
-: The Bundesadler is not an order, and there is no longer a “Hero of the GDR” today.
+Der Bundesadler ist kein Orden, und den Titel „Held der DDR“ gibt es heute nicht mehr.
+: The Bundesadler is not an order, and the title “Hero of the GDR” no longer exists today.
 :::
 
 <!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
