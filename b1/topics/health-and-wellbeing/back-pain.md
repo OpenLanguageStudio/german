@@ -32,14 +32,14 @@ arun: Guten Tag, Frau Doktor. Seit Sonntag habe ich Rückenschmerzen.
 : Hello, doctor. I've had back pain since Sunday.
 sarah: Was ist am Sonntag passiert?
 : What happened on Sunday?
-arun: Ich habe Cricket gespielt, und beim Werfen habe ich plötzlich einen Stich gespürt.
+arun: Ich habe Cricket gespielt und beim Werfen habe ich plötzlich einen Stich gespürt.
 : I played cricket, and when I threw I suddenly felt a stab of pain.
 
 sarah: Wo genau tut es weh?
 : Where exactly does it hurt?
 arun: Unten im Rücken, auf der rechten Seite. Es sticht, vor allem wenn ich mich nach vorn beuge.
 : Low down in the back, on the right side. It's stabbing, especially when I bend forward.
-sarah: Ist der Schmerz immer da, oder kommt und geht er?
+sarah: Ist der Schmerz immer da oder kommt und geht er?
 : Is the pain always there, or does it come and go?
 
 arun: Er kommt und geht. Am schlimmsten ist es morgens, da kann ich mich kaum bücken.
@@ -62,7 +62,7 @@ sarah: Spüren Sie ein Kribbeln oder Taubheit im Bein?
 : Do you feel any tingling or numbness in your leg?
 arun: Nein, im Bein spüre ich nichts.
 : No, I don't feel anything in my leg.
-sarah: Gut, das klingt nach einer Verspannung. Bleiben Sie in Bewegung, heben Sie nichts Schweres, und nehmen Sie das Schmerzmittel noch ein paar Tage.
+sarah: Gut, das klingt nach einer Verspannung. Bleiben Sie in Bewegung, heben Sie nichts Schweres und nehmen Sie das Schmerzmittel noch ein paar Tage.
 : Good, that sounds like a tense muscle. Keep moving, don't lift anything heavy, and take the painkiller for a few more days.
 arun: Hilft auch Wärme?
 : Does warmth help too?
