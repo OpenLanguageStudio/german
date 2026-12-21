@@ -3,10 +3,10 @@ target-title: "Die frühe Bundesrepublik"
 tags: [history, work]
 myst:
   html_meta:
-    description: "German words for the early Federal Republic, from die Gründung to das Wirtschaftswunder, and the facts behind the 1949, Gastarbeiter and Ostverträge questions."
+    description: "German words for the early Federal Republic, from die Gründung to das Wirtschaftswunder, and the facts behind its citizenship test questions."
     keywords: "citizenship test, early Federal Republic, Bundesrepublik, Gründung, Adenauer, Wirtschaftswunder, Gastarbeiter, Anwerbeabkommen, Ostverträge, Willy Brandt"
     "property=og:title": "The early Federal Republic"
-    "property=og:description": "German words for the early Federal Republic, from die Gründung to das Wirtschaftswunder, and the facts behind the 1949, Gastarbeiter and Ostverträge questions."
+    "property=og:description": "German words for the early Federal Republic, from die Gründung to das Wirtschaftswunder, and the facts behind its citizenship test questions."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
@@ -105,8 +105,8 @@ Meine Großeltern kamen Anfang der Siebzigerjahre aus der Türkei. Sie haben in 
 Man nannte sie Gastarbeiter. Aber viele sind geblieben, so wie meine Familie.
 : They were called Gastarbeiter. But many stayed, like my family.
 
-Viele Gastarbeiter wanderten nicht wieder aus. Ihre Kinder und Enkel leben heute hier.
-: Many guest workers did not leave again. Their children and grandchildren live here today.
+Viele Gastarbeiter gingen später in ihre Heimat zurück. Die Kinder und Enkel der anderen leben heute hier.
+: Many guest workers later went back to their home countries. The children and grandchildren of the others live here today.
 
 Die größte Gruppe der Menschen mit Einwanderungsgeschichte hat türkische Wurzeln.
 : The largest group of people with an immigration history has Turkish roots.

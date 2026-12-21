@@ -65,8 +65,8 @@ Der Weltkrieg dauerte von 1939 bis 1945.
 Mehr als 60 Millionen Menschen starben in diesem Krieg.
 : More than 60 million people died in this war.
 
-Am 30. April 1945 tötete sich Adolf Hitler selbst. Der Krieg war damit nicht zu Ende.
-: On 30 April 1945 Adolf Hitler killed himself. The war was not over because of that.
+Am 30. April 1945 tötete sich Adolf Hitler selbst.
+: On 30 April 1945 Adolf Hitler killed himself.
 
 Deutschland kapitulierte bedingungslos. Die Kapitulation wurde in der Nacht vom 8. auf den 9. Mai 1945 in Berlin-Karlshorst unterschrieben.
 : Germany surrendered unconditionally. The surrender was signed in Berlin-Karlshorst in the night of 8 to 9 May 1945.
