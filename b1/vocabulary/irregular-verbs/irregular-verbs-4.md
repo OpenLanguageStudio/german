@@ -124,11 +124,11 @@ Ich habe die Zettel in den Papierkorb geworfen.
 Er warf den Ball so weit, dass wir ihn nie wiederfanden.
 : He threw the ball so far that we never found it again.
 
-Ich enthalte mich bei der Abstimmung.
-: I'm abstaining in the vote.
+Enthält die Suppe Fleisch?
+: Does the soup contain meat?
 
-Enthältst du dich auch?
-: Are you abstaining too?
+Der Preis enthält das Frühstück.
+: The price includes breakfast.
 
 Der Saft enthält viel Zucker.
 : The juice contains a lot of sugar.
@@ -136,8 +136,8 @@ Der Saft enthält viel Zucker.
 Diese Kekse enthalten Nüsse.
 : These biscuits contain nuts.
 
-Enthaltet ihr euch bei der Wahl?
-: Are you abstaining in the election?
+Enthalten die Brötchen Milch?
+: Do the rolls contain milk?
 
 Die Mail hat keine Anlage enthalten.
 : The email didn't contain an attachment.

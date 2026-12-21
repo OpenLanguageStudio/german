@@ -100,8 +100,8 @@ Die Lehrerin hat uns das Gedicht vorgelesen.
 Als ich klein war, las mir meine Mutter jeden Abend vor.
 : When I was little, my mother read to me every evening.
 
-Ich sage für Samstag ab, ich habe eine Klausur.
-: I'm cancelling for Saturday, I have an exam.
+Ich sage für Samstag ab, ich muss für eine Klausur lernen.
+: I'm cancelling for Saturday, I have to study for an exam.
 
 Sagst du die Party ab?
 : Are you cancelling the party?

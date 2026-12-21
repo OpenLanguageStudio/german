@@ -70,8 +70,8 @@ Der Zug fällt heute aus.
 Viele Züge fallen wegen des Sturms aus.
 : Many trains are cancelled because of the storm.
 
-Fallt ihr diese Woche beim Yoga aus?
-: Are you missing yoga this week?
+Fällt euer Yogakurs diese Woche aus?
+: Is your yoga class cancelled this week?
 
 Mein Zug ist ausgefallen, deshalb komme ich zu spät.
 : My train was cancelled, so I'm late.
