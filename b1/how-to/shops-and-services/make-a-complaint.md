@@ -191,11 +191,15 @@ Ich möchte das schriftlich haben.
 
 ## Understanding staff
 
-Staff answer a complaint with a few set lines. Some say that someone will deal with it, some pass it on and some offer something in return. *Die Entschädigung* is what the company gives for the trouble: a voucher, a discount or a refund of part of the price. *Sich kümmern um* ("to take care of") is the usual verb for "we'll deal with it".
+Staff answer a complaint with a few set lines: someone will deal with it, it is passed on, or something is offered in return.
 
-:::{culture-note}
-In Germany, as a rule, a complaint is taken more seriously in writing. A call can be followed by an email, and it helps to note the date and the name of the person.
-:::
+| Phrase | Notes |
+|---|---|
+| {stack}`Wir kümmern uns darum. \| We'll take care of it.` | *sich kümmern um*, the usual verb for "we'll deal with it" |
+| {stack}`Ich gebe das weiter. \| I'll pass that on.` | to a manager or another department: *an … weitergeben* |
+| {stack}`Als Entschädigung … \| As compensation …` | *die Entschädigung*: a voucher, a discount or part of the price back |
+
+A complaint made by phone is worth following with an email that names the date and the person spoken to.
 
 :::{audio-examples}
 :track: b1/how-to/make-a-complaint-staff
