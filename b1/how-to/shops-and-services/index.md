@@ -11,4 +11,5 @@ Complaints, returns, repairs, service hotlines and describing symptoms.
 :maxdepth: 1
 
 make-a-complaint
+return-a-faulty-item
 ```
