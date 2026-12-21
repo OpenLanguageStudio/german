@@ -46,8 +46,8 @@ Hebst du Geld für den Ausflug ab?
 Papa hebt jeden Freitag Bargeld ab.
 : Dad withdraws cash every Friday.
 
-Meine Eltern heben nie Geld ab, sie zahlen mit Karte.
-: My parents never withdraw money, they pay by card.
+Meine Freundinnen heben nie Geld ab, sie zahlen mit dem Handy.
+: My friends never withdraw money, they pay with their phones.
 
 Hebt ihr vor der Reise Bargeld ab?
 : Do you withdraw cash before the trip?
@@ -121,11 +121,11 @@ Meine Mutter hat den Arzttermin abgesagt.
 Die Schule sagte die Klassenfahrt ab.
 : The school cancelled the class trip.
 
-Bei der Reise hänge ich noch von meinen Eltern ab.
-: For the trip I still depend on my parents.
+Ich hänge finanziell noch von meinen Eltern ab.
+: I still depend on my parents for money.
 
-Du hängst finanziell noch von deinen Eltern ab, oder?
-: You still depend on your parents for money, don't you?
+Hängst du auch noch von deinen Eltern ab?
+: Do you still depend on your parents too?
 
 Das hängt davon ab, wie das Wetter wird.
 : That depends on what the weather will be like.
