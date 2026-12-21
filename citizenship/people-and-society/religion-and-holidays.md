@@ -119,8 +119,8 @@ An Weihnachten feiern viele Familien zusammen.
 Zu Weihnachten schmücken die Menschen einen Tannenbaum. Man sagt auch Weihnachtsbaum.
 : At Christmas people decorate a Christmas tree. It is also called a Weihnachtsbaum.
 
-Bei uns steht der Tannenbaum im Wohnzimmer, und meine Mutter hängt immer ihre alten Kugeln auf.
-: At our place the Christmas tree stands in the living room, and my mother always hangs up her old baubles.
+Bei meiner Mutter steht der Tannenbaum im Wohnzimmer, und sie hängt immer ihre alten Kugeln auf.
+: At my mother's, the Christmas tree stands in the living room, and she always hangs up her old baubles.
 
 Am Rosenmontag tragen die Menschen bunte Kostüme und Masken.
 : On Rose Monday people wear colourful costumes and masks.
