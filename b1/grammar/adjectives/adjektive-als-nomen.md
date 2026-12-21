@@ -189,7 +189,6 @@ A noun made from an adjective or a participle keeps the adjective endings, so th
 
 - These nouns are written with a capital letter and name a person: *der Deutsche*, *die Bekannte*, *der Angestellte*, *die Reisenden*.
 - After *der* the ending is *-e* or *-en*, and after *ein* the masculine nominative takes *-er*: *ein Deutscher*. See the [adjective endings](#a2-grammar-adjectives-adjektivendungen) {level}`A2`.
-- *Etwas Neues* and *nichts Besonderes* are covered in the [indefinite pronouns](#a2-grammar-pronouns-pronomen-alles-etwas-nichts) {level}`A2`.
 :::
 
 :::{admonition} Common mistakes
