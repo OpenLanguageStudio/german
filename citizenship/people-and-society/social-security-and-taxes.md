@@ -48,7 +48,7 @@ myst:
 
 | Adjective | Example |
 |---|---|
-| {stack}`gesetzlich \| statutory` | Die Krankenversicherung ist gesetzlich. |
+| {stack}`gesetzlich \| statutory` | Die Sozialversicherung ist gesetzlich. |
 | {stack}`privat \| private` | Eine Lebensversicherung ist privat. |
 | {stack}`fest angestellt \| permanently employed` | Er ist fest angestellt. |
 
