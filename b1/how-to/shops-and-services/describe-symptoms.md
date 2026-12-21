@@ -5,7 +5,7 @@ skills: [b1-shops-and-services, b1-nouns-and-adjectives]
 myst:
   html_meta:
     description: "How to describe symptoms in German: stechende Schmerzen, Das kommt und geht, Ich vertrage … nicht, Haben Sie Vorerkrankungen? and the doctor's advice."
-    keywords: "describe symptoms in german, describing pain in german, stechende schmerzen, das kommt und geht, vorerkrankungen, überweisung"
+    keywords: "describe symptoms in german, stechende schmerzen, das kommt und geht, vorerkrankungen, überweisung"
     "property=og:title": "Describe symptoms"
     "property=og:description": "How to describe symptoms in German: stechende Schmerzen, Das kommt und geht, Ich vertrage … nicht, Haben Sie Vorerkrankungen? and the doctor's advice."
     "property=og:type": "article"

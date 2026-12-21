@@ -5,7 +5,7 @@ skills: [b1-shops-and-services, b1-clauses]
 myst:
   html_meta:
     description: "How to make a complaint in German: Ich möchte mich beschweren, Das ist schon das zweite Mal, Ich erwarte, dass … and the staff's replies."
-    keywords: "complaint in german, how to complain in german, ich möchte mich beschweren, ich erwarte, dass, entschädigung"
+    keywords: "complaint in german, ich erwarte, entschädigung, was schlagen sie vor, obwohl, sodass"
     "property=og:title": "Make a complaint"
     "property=og:description": "How to make a complaint in German: Ich möchte mich beschweren, Das ist schon das zweite Mal, Ich erwarte, dass … and the staff's replies."
     "property=og:type": "article"

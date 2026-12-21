@@ -5,7 +5,7 @@ skills: [b1-shops-and-services]
 myst:
   html_meta:
     description: "How to call a service hotline in German: Drücken Sie die …, Ich rufe wegen … an, Können Sie mir eine Vorgangsnummer geben? and Wie geht es jetzt weiter?"
-    keywords: "service hotline in german, call a hotline in german, ich rufe wegen an, kundennummer, vorgangsnummer, schriftlich bestätigen"
+    keywords: "service hotline in german, ich rufe wegen an, kundennummer, vorgangsnummer, schriftlich bestätigen"
     "property=og:title": "Call a service hotline"
     "property=og:description": "How to call a service hotline in German: Drücken Sie die …, Ich rufe wegen … an, Können Sie mir eine Vorgangsnummer geben? and Wie geht es jetzt weiter?"
     "property=og:type": "article"

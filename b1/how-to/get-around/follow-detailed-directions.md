@@ -5,7 +5,7 @@ skills: [b1-get-around, b1-clauses]
 myst:
   html_meta:
     description: "How to follow detailed directions in German: nach etwa 200 Metern, am Kreisverkehr die zweite Ausfahrt, Wenn Sie … sehen, sind Sie zu weit."
-    keywords: "detailed directions in german, follow directions in german, am kreisverkehr, kurz hinter, sie können es nicht verfehlen, im hinterhaus"
+    keywords: "detailed directions in german, am kreisverkehr, kurz hinter, sie können es nicht verfehlen, im hinterhaus"
     "property=og:title": "Follow detailed directions"
     "property=og:description": "How to follow detailed directions in German: nach etwa 200 Metern, am Kreisverkehr die zweite Ausfahrt, Wenn Sie … sehen, sind Sie zu weit."
     "property=og:type": "article"

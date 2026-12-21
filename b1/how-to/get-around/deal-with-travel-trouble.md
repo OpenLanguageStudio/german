@@ -5,7 +5,7 @@ skills: [b1-get-around, b1-tenses-and-passive]
 myst:
   html_meta:
     description: "How to deal with travel trouble in German: Ich habe meinen Anschluss verpasst, Mein Flug wurde gestrichen, Können Sie mich umbuchen? and what the staff say."
-    keywords: "travel trouble in german, missed connection in german, mein flug wurde gestrichen, können sie mich umbuchen, entschädigung, verlustmeldung"
+    keywords: "travel trouble in german, mein flug wurde gestrichen, können sie mich umbuchen, entschädigung, verlustmeldung"
     "property=og:title": "Deal with travel trouble"
     "property=og:description": "How to deal with travel trouble in German: Ich habe meinen Anschluss verpasst, Mein Flug wurde gestrichen, Können Sie mich umbuchen? and what the staff say."
     "property=og:type": "article"
