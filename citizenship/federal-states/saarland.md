@@ -73,8 +73,8 @@ Die Landeshauptstadt des Saarlandes ist Saarbrücken.
 Nicht Neunkirchen, Homburg oder Völklingen, sondern Saarbrücken ist die Landeshauptstadt.
 : The state capital is not Neunkirchen, Homburg or Völklingen, but Saarbrücken.
 
-Ein Freund aus Saarbrücken besucht mich oft in meinem Café.
-: A friend from Saarbrücken often visits me in my café.
+Ein Freund aus Saarbrücken besucht mich oft im Café.
+: A friend from Saarbrücken often visits me at the café.
 
 Das Wappen des Saarlandes hat vier Felder.
 : The coat of arms of Saarland has four fields.
@@ -118,8 +118,8 @@ Er oder sie regiert mit den Ministern, zum Beispiel dem Finanzminister oder der 
 Einen Außenminister hat das Saarland nicht. Die Außenpolitik macht der Bund.
 : Saarland has no foreign minister. Foreign policy is the job of the federal government.
 
-Am Sonntag fahre ich mit dem Skateboard nach Frankreich, auf einen Kaffee.
-: On Sunday I ride my skateboard to France, for a coffee.
+Wenn ich meinen Freund in Saarbrücken besuche, trinken wir manchmal in Frankreich einen Kaffee.
+: When I visit my friend in Saarbrücken, we sometimes have a coffee in France.
 
 Wer sich über Politik informieren möchte, geht zur Landeszentrale für politische Bildung.
 : Anyone who wants to find out about politics goes to the state centre for civic education.
