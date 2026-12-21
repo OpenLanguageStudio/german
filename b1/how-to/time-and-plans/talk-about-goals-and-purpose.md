@@ -159,11 +159,11 @@ Wenn alles klappt, {verb}`eröffne` ich im Herbst mein Café.
 Ich hoffe, bald mein eigenes Café zu eröffnen.
 : I hope to open my own café soon.
 
-Ich hoffe, nächstes Jahr genug gespart zu haben.
-: I hope to have saved enough by next year.
+Ich hoffe, nächstes Jahr genug Geld zu haben.
+: I hope to have enough money next year.
 
-Ich hoffe, die Prüfung zu bestehen.
-: I hope to pass the exam.
+Ich hoffe, einen guten Laden zu finden.
+: I hope to find a good shop.
 
 Ich hoffe, bald mehr Verantwortung zu bekommen.
 : I hope to get more responsibility soon.
@@ -177,8 +177,8 @@ Ich träume davon, in Kreuzberg ein Café zu eröffnen.
 Ich träume davon, den besten Kaffee der Stadt zu machen.
 : I dream of making the best coffee in the city.
 
-Ich träume davon, einmal nach Istanbul zu ziehen.
-: I dream of moving to Istanbul one day.
+Ich träume davon, mit meinem Café einmal in der Zeitung zu stehen.
+: I dream of being in the newspaper with my café one day.
 
 Wenn alles klappt, eröffne ich im Herbst mein Café.
 : If everything works out, I'll open my café in the autumn.
