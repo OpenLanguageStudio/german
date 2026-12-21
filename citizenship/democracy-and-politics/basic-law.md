@@ -61,11 +61,11 @@ myst:
 Die Verfassung von Deutschland heißt Grundgesetz.
 : The constitution of Germany is called the Basic Law.
 
-Das Grundgesetz gilt seit dem 23. Mai 1949.
-: The Basic Law has applied since 23 May 1949.
+Das Grundgesetz gibt es seit Mai 1949.
+: The Basic Law has existed since May 1949.
 
 Andere Namen wie „Bundesverfassung“ oder „Volksgesetz“ sind falsch.
-: Other names such as "Bundesverfassung“ or "Volksgesetz“ are wrong.
+: Other names such as "Bundesverfassung" or "Volksgesetz" are wrong.
 
 Im Grundgesetz stehen Artikel mit Regeln für den Staat und mit Rechten für die Menschen.
 : The Basic Law contains articles with rules for the state and with rights for people.
