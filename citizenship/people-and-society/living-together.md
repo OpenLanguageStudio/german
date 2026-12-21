@@ -46,7 +46,7 @@ myst:
 
 | Infinitiv | Perfekt | Präteritum |
 |---|---|---|
-| {stack}`sich halten an \| to keep to, to follow` | hat sich gehalten an | hielt sich an |
+| {stack}`sich halten an + Akk. \| to keep to, to follow` | hat sich an … gehalten | hielt sich an … |
 | {stack}`sich bewerben \| to apply (for a job)` | hat sich beworben | bewarb sich |
 | {stack}`benachteiligen \| to put at a disadvantage` | hat benachteiligt | benachteiligte |
 | {stack}`diskriminieren \| to discriminate against` | hat diskriminiert | diskriminierte |
@@ -73,8 +73,8 @@ myst:
 In Deutschland leben rund 84 Millionen Einwohner.
 : Around 84 million inhabitants live in Germany.
 
-Die Einwohnerinnen und Einwohner kommen aus vielen verschiedenen Familien und Kulturen.
-: The female and male inhabitants come from many different families and cultures.
+Die Einwohnerinnen und Einwohner kommen aus vielen verschiedenen Kulturen.
+: The inhabitants come from many different cultures.
 
 Das Zusammenleben funktioniert nur, wenn sich alle an Regeln halten.
 : Living together only works if everybody keeps to rules.
@@ -88,8 +88,8 @@ Ehrenamtlich heißt: freiwillig und unbezahlt, zum Beispiel in Vereinen und Verb
 Im Verein helfe ich ehrenamtlich beim Kindertraining.
 : At my club I help out with the children's training as a volunteer.
 
-Das Training ist unbezahlt, aber es macht mir viel Spaß.
-: The training is unpaid, but I enjoy it a lot.
+Das ist mein Ehrenamt. Ich bekomme kein Geld dafür, aber es macht mir viel Spaß.
+: That is my voluntary post. I don't get any money for it, but I enjoy it a lot.
 
 In den meisten Mietshäusern gibt es eine Hausordnung.
 : In most blocks of rented flats there is a set of house rules.
@@ -106,8 +106,8 @@ Darin steht zum Beispiel, wann die Mieter und Mieterinnen das Treppenhaus putzen
 Meine Nachbarn und Nachbarinnen wollen abends schlafen.
 : My neighbours want to sleep in the evening.
 
-Die Nachtruhe beginnt meistens ab 22 Uhr.
-: The night quiet usually starts at 10 p.m.
+Die Nachtruhe gilt meistens ab 22 Uhr.
+: The night quiet usually applies from 10 p.m.
 
 Nach 22 Uhr bin ich leise und drehe meine Musik runter.
 : After 10 p.m. I am quiet and turn my music down.
@@ -118,8 +118,8 @@ Wer laut ist, bekommt oft Ärger mit den Nachbarn.
 Niemand darf wegen seiner Hautfarbe oder wegen einer Behinderung benachteiligt werden.
 : Nobody may be put at a disadvantage because of their skin colour or a disability.
 
-Das gilt auch für Menschen mit Kindern. Das steht im Grundgesetz.
-: This also applies to people with children. It is in the Basic Law.
+Das gilt auch für Menschen mit Kindern.
+: This also applies to people with children.
 
 Wenn man jemanden schlechter behandelt, weil er anders ist, ist das Diskriminierung.
 : If you treat someone worse because they are different, that is discrimination.
@@ -127,8 +127,8 @@ Wenn man jemanden schlechter behandelt, weil er anders ist, ist das Diskriminier
 Eine Frau mit einem zweijährigen Kind bewirbt sich um eine Stelle. Sie bekommt die Stelle nur deshalb nicht, weil sie Mutter ist. Das ist Diskriminierung.
 : A woman with a two-year-old child applies for a job. She does not get the job only because she is a mother. That is discrimination.
 
-Ein Mann im Rollstuhl bewirbt sich als Buchhalter. Er bekommt die Stelle nur deshalb nicht, weil er im Rollstuhl sitzt. Das ist Diskriminierung.
-: A man in a wheelchair applies for a job as an accountant. He does not get the job only because he is in a wheelchair. That is discrimination.
+Ein Mann im Rollstuhl schickt eine Bewerbung für eine Stelle als Buchhalter. Er bekommt die Stelle nur deshalb nicht, weil er im Rollstuhl sitzt. Das ist Diskriminierung.
+: A man in a wheelchair sends a job application for a position as an accountant. He does not get the job only because he is in a wheelchair. That is discrimination.
 
 Ein Mann mit dunkler Haut bewirbt sich als Kellner. Er bekommt die Stelle nur deshalb nicht, weil er eine dunkle Haut hat. Das ist Diskriminierung.
 : A man with dark skin applies for a job as a waiter. He does not get the job only because he has dark skin. That is discrimination.
