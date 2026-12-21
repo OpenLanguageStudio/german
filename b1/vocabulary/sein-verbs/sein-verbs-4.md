@@ -59,8 +59,8 @@ Es geschah mitten in der Nacht.
 Niemand wusste, was geschehen war.
 : Nobody knew what had happened.
 
-Auf der Brache entsteht ein neues Viertel.
-: A new neighbourhood is coming up on the wasteland.
+Am Stadtrand entsteht ein neues Viertel.
+: A new neighbourhood is coming up on the edge of town.
 
 Wie entsteht eigentlich ein Gewitter?
 : How does a thunderstorm actually come about?
