@@ -37,15 +37,15 @@ emilia: Stimmt, Polska. Das ist komisch.
 
 emilia: Das wird wohl von meiner Mutter sein. Sie schickt mir manchmal Sachen.
 : That's probably from my mother. She sometimes sends me things.
-roman: Deine Mutter wohnt doch in Berlin. Ich nehme an, dass sie nicht aus Polen schickt.
-: But your mother lives in Berlin. I assume she wouldn't send it from Poland.
+roman: Deine Mutter wohnt doch in Berlin. Ich nehme an, dass sie es nicht aus Polen geschickt hat.
+: But your mother lives in Berlin. I assume she didn't send it from Poland.
 emilia: Stimmt. Dann ist es vermutlich von meiner Tante in Wrocław. Ich bin mir ziemlich sicher, dass sie meine Adresse hat.
 : True. Then it's probably from my aunt in Wrocław. I'm fairly sure she has my address.
 
 roman: Schüttle es mal. Hörst du etwas?
 : Give it a shake. Can you hear anything?
 emilia: Nein, nichts. Es ist flach und ziemlich leicht. Das dürfte ein Buch sein.
-: No, nothing. It's flat and quite light. That should be a book.
+: No, nothing. It's flat and quite light. That's likely to be a book.
 roman: Oder ein Kalender. Ich bin mir nicht so sicher wie du.
 : Or a calendar. I'm not as sure as you are.
 emilia: Es könnte auch ein Kalender sein, aber für einen Kalender ist es zu dick.
@@ -66,8 +66,8 @@ emilia: Und ein Buch war es auch. Ich rufe sie gleich an.
 ## What to listen for
 
 - *Das wird wohl von meiner Mutter sein.* guesses about the present and softens it with *wohl*.
-- *Ich nehme an, dass sie nicht aus Polen schickt.* gives a reasoned assumption and marks it as an assumption.
-- *Ich bin mir ziemlich sicher, dass sie meine Adresse hat.* says how sure the speaker is, in a higher degree than the guesses before.
+- *Ich nehme an, dass sie es nicht aus Polen geschickt hat.* gives a reasoned assumption and marks it as an assumption.
+- *Ich bin mir ziemlich sicher, dass sie meine Adresse hat.* says how sure the speaker is: more sure than in the guesses before.
 - *Das dürfte ein Buch sein.* guesses from what she can feel and hear.
 
 ## Related articles
