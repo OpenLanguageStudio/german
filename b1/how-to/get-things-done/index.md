@@ -9,4 +9,11 @@ Offices, detailed messages, a short presentation, instructions, missing words an
 
 ```{toctree}
 :maxdepth: 1
+
+deal-with-an-office
+explain-a-word-you-dont-know
+explain-how-something-works
+give-a-short-presentation
+leave-and-take-detailed-messages
+report-an-incident
 ```
