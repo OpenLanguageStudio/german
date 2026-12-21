@@ -76,8 +76,8 @@ Die Landeshauptstadt von Bayern heißt München.
 Nicht Nürnberg, nicht Regensburg und nicht Ingolstadt: München ist die Hauptstadt.
 : Not Nuremberg, not Regensburg and not Ingolstadt: Munich is the capital.
 
-Ich komme aus Sydney, aber ich gehe in München gern ins Stadion.
-: I come from Sydney, but I like going to the stadium in Munich.
+Ich wohne in Berlin, aber für ein Spiel fahre ich gern nach München ins Stadion.
+: I live in Berlin, but I like going to the stadium in Munich for a match.
 
 Im Wappen von Bayern sind weiße und blaue Rauten.
 : There are white and blue lozenges in Bavaria's coat of arms.
