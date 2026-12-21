@@ -17,7 +17,7 @@ myst:
 
 German connectors give a reason, a result or a "despite". Some send the verb to the end of their clause, and others keep it in second place.
 
-At B1, speakers give a reason, name the result of it and say that something happens in spite of it. A2 taught [*weil*](#a2-grammar-sub-clauses-nebensatz-weil) for a reason and [*deshalb* & *trotzdem*](#a2-grammar-sub-clauses-konnektoren) for a result and "anyway". This page adds the connectors that [give an opinion with reasons](#b1-how-to-give-an-opinion) more naturally. They are *da* and *nämlich* for reasons, *daher*, *also* and *sodass* for results, and *obwohl* for "although". For example,
+At B1, speakers give a reason, name the result of it and say that something happens in spite of it. A2 taught [*weil* clauses](#a2-grammar-sub-clauses-nebensatz-weil) for a reason and [*deshalb* & *trotzdem*](#a2-grammar-sub-clauses-konnektoren) for a result and "anyway". This page adds the connectors that [give an opinion with reasons](#b1-how-to-give-an-opinion) more naturally. They are *da* and *nämlich* for reasons, *daher*, *also* and *sodass* for results, and *obwohl* for "although". For example,
 
 :::{ol-examples}
 :presenters: emilia
@@ -191,12 +191,6 @@ A result is what follows from a reason. *Daher* and *also* connect two main clau
 :presenters: deniz
 Der Bus kommt nicht, {conj}`daher` {verb}`gehe` ich zu Fuß.
 : The bus isn't coming, so I'm walking.
-:::
-
-:::{ol-examples}
-:presenters: deniz
-Ihr habt Hunger, {conj}`also` {verb}`koche` ich etwas.
-: You're hungry, so I'll cook something.
 :::
 
 :::{note}
