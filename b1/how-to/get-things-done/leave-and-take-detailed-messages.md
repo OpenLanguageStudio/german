@@ -25,7 +25,7 @@ A short message (*Hier ist die Mailbox von …*, *Bitte rufen Sie mich zurück*)
 
 ## Leaving a message with several points
 
-A voicemail has no second chance, so the structure does the work. *Ich rufe aus zwei Gründen an: erstens …, zweitens …* announces the number of points before the first one comes. *Noch eine Sache: …* adds a point at the end. A voicemail should always end with how to reach the caller and a deadline for the call back.
+A voicemail has no second chance, so the structure does the work. *Ich rufe aus zwei Gründen an: erstens …, zweitens …* announces the number of points before the first one comes. *Noch eine Sache: …* adds a point at the end. The topic itself comes with *Es geht um …*, as in [Make a phone call](#a1-how-to-make-a-phone-call) {level}`A1`. A voicemail should always end with how to reach the caller and a deadline for the call back.
 
 Names and numbers are the points most often misheard. Spelling them slowly is normal. How to spell is in [Spell names and words aloud](#a1-how-to-spell-names-and-words-aloud) {level}`A1`.
 
@@ -33,7 +33,6 @@ Names and numbers are the points most often misheard. Spelling them slowly is no
 |---|---|
 | {stack}`Ich rufe aus zwei Gründen an: erstens …, zweitens … \| I'm calling for two reasons: first …, second …` | the colon opens the list; the number can change |
 | {stack}`Noch eine Sache: … \| One more thing: …` | the last point, after the main ones |
-| {stack}`Es geht um … \| It's about …` | names the topic in the first sentence |
 | {stack}`Sie erreichen mich am besten … \| The best way to reach me is …` | followed by a time or a number: *am besten vormittags* |
 | {stack}`Meine Nummer ist … \| My number is …` | said slowly, in groups of two or three digits |
 | {stack}`Rufen Sie mich bitte bis … zurück. \| Please call me back by …` | gives the deadline: *bis morgen Mittag* |
