@@ -3,10 +3,10 @@ target-title: "Friedliche Revolution und Einheit"
 tags: [history, politics]
 myst:
   html_meta:
-    description: "German words for 1989 and 1990, from *die Montagsdemonstration* to *die Wiedervereinigung*, and the facts behind the unity questions of the citizenship test."
+    description: "German words for 1989 and 1990, from die Montagsdemonstration to die Wiedervereinigung, and the facts behind the unity questions of the citizenship test."
     keywords: "citizenship test, peaceful revolution and unity, Montagsdemonstration, Wende, Maueröffnung, Wiedervereinigung, Beitritt, Tag der Deutschen Einheit, Helmut Kohl, Bundesländer"
     "property=og:title": "Peaceful revolution and unity"
-    "property=og:description": "German words for 1989 and 1990, from *die Montagsdemonstration* to *die Wiedervereinigung*, and the facts behind the unity questions of the citizenship test."
+    "property=og:description": "German words for 1989 and 1990, from die Montagsdemonstration to die Wiedervereinigung, and the facts behind the unity questions of the citizenship test."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
@@ -24,7 +24,6 @@ myst:
 | {stack}`die Wende \| the turning point (1989/90)` |  |
 | {stack}`die Maueröffnung \| the opening of the Wall` |  |
 | {stack}`die Volkskammer \| the parliament of the GDR` |  |
-| {stack}`der Vertrag \| the treaty` | {stack}`die Verträge \| the treaties` |
 | {stack}`der Beitritt \| the accession` |  |
 | {stack}`die Wiedervereinigung \| the reunification` |  |
 | {stack}`die Einheit \| the unity` |  |
@@ -84,11 +83,11 @@ Die Zeit im Herbst 1989 heißt auch die Wende.
 In dieser Zeit veränderte sich die DDR politisch von einer Diktatur zur Demokratie.
 : In this time the GDR changed politically from a dictatorship to a democracy.
 
-Am 9. November 1989 öffnete die DDR die Mauer in Berlin für alle.
-: On 9 November 1989 the GDR opened the Wall in Berlin for everyone.
+Am 9. November 1989 wurde die Mauer in Berlin für alle geöffnet.
+: On 9 November 1989 the Wall in Berlin was opened for everyone.
 
-Die Maueröffnung war das Ende der Teilung Berlins.
-: The opening of the Wall was the end of the division of Berlin.
+Mit der Maueröffnung begann das Ende der Teilung Berlins.
+: With the opening of the Wall, the end of Berlin’s division began.
 
 Heute wohne ich in Berlin. Wo früher die Mauer war, fahre ich jeden Tag mit dem Rad.
 : Today I live in Berlin. Where the Wall used to be, I ride my bike every day.
