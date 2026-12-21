@@ -25,7 +25,15 @@ This page covers that pattern. Making a first suggestion (*Wir könnten …*, *W
 
 ## Listing what's open
 
-Planning starts with the open points. *Wir müssen noch klären, …* leads into an indirect question, so the verb goes to the end: *Wir müssen noch klären, wer das Essen mitbringt.* This page uses *wer*, *wann*, *wo* and *ob* for it. Dividing the jobs (*Wer kümmert sich um …?*, *Ich kümmere mich um …*) is in [Plan an activity together](#a2-how-to-plan-an-activity-together) {level}`A2`.
+Planning starts with the open points. *Wir müssen noch klären, …* leads into an indirect question, so the verb goes to the end,
+
+:::{ol-examples}
+:presenters: lukas
+Wir müssen noch klären, wer den Kuchen {verb}`backt`.
+: We still have to sort out who's baking the cake.
+:::
+
+This page uses *wer*, *wann*, *wo* and *ob* for it. Dividing the jobs (*Wer kümmert sich um …?*, *Ich kümmere mich um …*) is in [Plan an activity together](#a2-how-to-plan-an-activity-together) {level}`A2`.
 
 | Phrase | Notes |
 |---|---|
@@ -106,7 +114,15 @@ Wir müssen noch klären, wer die Deko besorgt.
 
 ## Weighing the options
 
-With two choices, *entweder … oder …* puts both on the table: *Wir können entweder den Garten nehmen oder einen Raum mieten.* The two parts stand before the two options. There is no comma before *oder* (see [two-part connectors](#b1-grammar-zweiteilige-konnektoren)).
+With two choices, *entweder … oder …* puts both on the table,
+
+:::{ol-examples}
+:presenters: emilia
+Wir können {conj}`entweder` im Garten feiern {conj}`oder` einen Raum mieten.
+: We can either celebrate in the garden or rent a room.
+:::
+
+The two parts stand before the two options. There is no comma before *oder*. The pair is explained in [two-part connectors](#b1-grammar-zweiteilige-konnektoren).
 
 To compare two options, the [comparative](#b1-grammar-komparativ-superlativ) stands before the noun and takes an adjective ending: *ein größerer Raum*, *die günstigere Variante*.
 
@@ -116,7 +132,7 @@ To compare two options, the [comparative](#b1-grammar-komparativ-superlativ) sta
 | {stack}`Das Gute daran ist, dass … \| The good thing about it is that …` | names an advantage; *dass* sends the verb to the end |
 | {stack}`Das Problem dabei ist, dass … \| The problem with it is that …` | names a disadvantage |
 | {stack}`Was spricht dagegen? \| What speaks against it?` | asks for an objection; also: *Was spricht dafür?* |
-| {stack}`Dagegen spricht, dass … \| Against it speaks the fact that …` | the reason for a no |
+| {stack}`Dagegen spricht, dass … \| What speaks against it is that …` | the reason for a no |
 | {stack}`ein größerer Raum \| a bigger room` | comparative before a noun: *-er* plus the adjective ending |
 | {stack}`die günstigere Variante \| the cheaper option` | *günstig* becomes *günstiger*, then *-e* after *die* |
 | {stack}`Ich wäre eher für … \| I'd rather go for …` | a soft way to prefer one option |
@@ -169,10 +185,10 @@ Was spricht dafür?
 : What speaks for it?
 
 Dagegen spricht, dass es im Winter zu kalt ist.
-: Against it speaks the fact that it is too cold in winter.
+: What speaks against it is that it is too cold in winter.
 
 Dafür spricht, dass der Raum zentral liegt.
-: For it speaks the fact that the room is central.
+: What speaks for it is that the room is central.
 
 Ein größerer Raum wäre besser.
 : A bigger room would be better.
