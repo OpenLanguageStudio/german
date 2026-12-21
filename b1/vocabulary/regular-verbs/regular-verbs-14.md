@@ -101,7 +101,7 @@ Ein Gesetz regelte damals die Preise.
 : A law regulated prices at that time.
 
 Ich rette die Datei in letzter Sekunde.
-: I save the file at the last second.
+: I rescue the file at the last second.
 
 Rettest du mich vor der Besprechung?
 : Will you save me from the meeting?
@@ -139,8 +139,8 @@ Unterscheidet ihr zwischen Brötchen und Schrippen?
 Wir haben die beiden Entwürfe kaum unterschieden.
 : We hardly told the two drafts apart.
 
-Früher unterschied man Schriften nur nach ihrer Größe.
-: In the past, people told fonts apart only by their size.
+Der Lehrer unterschied die Zwillinge nur an der Stimme.
+: The teacher told the twins apart only by their voices.
 
 Ich gucke am Wochenende gern Filme.
 : I like watching films at the weekend.
@@ -160,8 +160,8 @@ Guckt ihr heute den Film?
 Ich habe schon in den Schrank geguckt.
 : I've already looked in the cupboard.
 
-Er guckte mich fragend an.
-: He looked at me questioningly.
+Er guckte jeden Abend Fußball.
+: He watched football every evening.
 
 Ich schütze meine Dateien mit einem Passwort.
 : I protect my files with a password.
