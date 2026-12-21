@@ -7,7 +7,7 @@ tags: [personal details, appointments, formal]
 myst:
   html_meta:
     description: "B1 German situation: Sam applies for permanent residence at the immigration office, learns which paper is missing and what the deadline is."
-    keywords: "immigration office, ausländerbehörde, unbefristeter aufenthalt, Unterlagen, Frist, Bescheinigung, Antrag stellen"
+    keywords: "immigration office, ausländerbehörde, niederlassungserlaubnis, Unterlagen, Frist, Bescheinigung"
     "property=og:title": "At the immigration office"
     "property=og:description": "B1 German situation: Sam applies for permanent residence at the immigration office, learns which paper is missing and what the deadline is."
     "property=og:type": "article"
@@ -28,8 +28,8 @@ Sam has lived in Berlin for six years and wants to apply for permanent residence
 
 maria: Guten Tag. Wie kann ich Ihnen helfen?
 : Good day. How can I help you?
-sam: Guten Tag. Ich habe um zehn Uhr einen Termin. Ich möchte einen Antrag auf eine unbefristete Aufenthaltserlaubnis stellen.
-: Good day. I have an appointment at ten o'clock. I would like to make an application for a permanent residence permit.
+sam: Guten Tag. Ich habe um zehn Uhr einen Termin. Ich möchte einen Antrag auf eine Niederlassungserlaubnis stellen.
+: Good day. I have an appointment at ten o'clock. I would like to make an application for a settlement permit.
 maria: Gut, dann setzen Sie sich bitte. Haben Sie Ihre Unterlagen dabei?
 : Good, then please take a seat. Have you brought your documents?
 sam: Ja, hier ist der Antrag, und hier ist meine Mappe mit allen Papieren.
@@ -72,7 +72,7 @@ maria: Gern geschehen. Auf Wiedersehen, Herr Hall.
 
 ## What to listen for
 
-- *Ich möchte einen Antrag auf eine unbefristete Aufenthaltserlaubnis stellen.* names the application and what it is for in one sentence.
+- *Ich möchte einen Antrag auf eine Niederlassungserlaubnis stellen.* names the application and what it is for in one sentence.
 - *Was genau muss darin stehen?* asks what a missing paper has to contain before anything is sent.
 - *Bis wann muss ich die Bescheinigung einreichen?* asks for the deadline before it is too late.
 - *Der Antrag kann erst bearbeitet werden, wenn alle Unterlagen vollständig sind.* is the official way to say what happens if something is missing.
