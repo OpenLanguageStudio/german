@@ -66,8 +66,8 @@ Die Wartezeit beträgt etwa zehn Minuten.
 Vielen Dank für Ihre Geduld.
 : Thank you for your patience.
 
-Kundenservice, mein Name ist Weber. Wie kann ich Ihnen helfen?
-: Customer service, my name is Weber. How can I help you?
+Kundenservice, mein Name ist Berger. Wie kann ich Ihnen helfen?
+: Customer service, my name is Berger. How can I help you?
 
 Ihre Kundennummer, bitte.
 : Your customer number, please.
@@ -105,8 +105,8 @@ The call has to explain a problem that nobody can see. *Ich rufe wegen … an* s
 |---|---|
 | {stack}`Ich rufe wegen … an. \| I'm calling about …` | [*wegen* with the genitive](#b1-grammar-wegen-trotz): *wegen meiner Rechnung*; *anrufen* is separable |
 | {stack}`Ich habe schon … versucht. \| I have already tried …` | *versucht* in the Perfekt, with a noun or an action: *den Neustart*, *es zu …* |
-| {stack}`Haben Sie schon … ? \| Have you already …?` | the agent's question; the answer is *ja, schon* or *noch nicht* |
-| {stack}`Seit … funktioniert … nicht mehr. \| Since … … hasn't worked any more.` | the time first, then the fault |
+| {stack}`Haben Sie schon …? \| Have you already …?` | the agent's question; the answer is *ja, schon* or *noch nicht* |
+| {stack}`Seit … funktioniert … nicht mehr. \| … hasn't worked since …` | the time first, then the fault |
 
 :::{ol-examples}
 :presenters: sarah
@@ -159,7 +159,7 @@ Haben Sie schon den Stecker gezogen?
 : Have you already unplugged it?
 
 Haben Sie schon einen anderen Anschluss probiert?
-: Have you already tried another socket?
+: Have you already tried another port?
 
 Ja, das habe ich schon gemacht.
 : Yes, I've already done that.
@@ -234,7 +234,7 @@ Ich möchte einen Rückruf.
 : I'd like a call back.
 
 Ich bin ab achtzehn Uhr erreichbar.
-: I can be reached from six o'clock.
+: I can be reached from six in the evening.
 
 Dann warte ich bis Freitag.
 : Then I'll wait until Friday.
