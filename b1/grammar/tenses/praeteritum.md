@@ -1,372 +1,305 @@
 ---
+target-title: simple past
+skills: [b1-tenses-and-passive, b1-talk-about-life]
+tags: [Präteritum, the past]
 myst:
   html_meta:
-    description: "Learn the German Präteritum (simple past) at B1 level, weak, strong, and mixed verb formation, plus auxiliaries and modal verbs."
-    keywords: "german, german learning, b1, grammar, präteritum, simple past, imperfekt, weak verbs, strong verbs, mixed verbs, schwache verben, starke verben, gemischte verben, german past tense"
-    "property=og:title": "Präteritum – Simple Past Tense"
-    "property=og:description": "Learn the German Präteritum (simple past) at B1 level, weak, strong, and mixed verb formation, plus auxiliaries and modal verbs."
+    description: "The German Präteritum at B1: regular, irregular and mixed verbs, and when to choose it over the Perfekt in stories, news and reports."
+    keywords: "präteritum, simple past german, präteritum or perfekt, irregular verbs präteritum, mixed verbs, written german past tense"
+    "property=og:title": "Präteritum: simple past"
+    "property=og:description": "The German Präteritum at B1: regular, irregular and mixed verbs, and when to choose it over the Perfekt in stories, news and reports."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b1-grammar-praeteritum)=
 # Präteritum
 
-The *Präteritum* is the simple past tense you encounter whenever you read German, in novels, newspapers, fairy tales, and formal reports. While spoken German generally prefers the *Perfekt* for completed actions, the *Präteritum* is the standard written narrative tense, and a small but important group of verbs (*sein*, *haben*, *werden*, modals) use it in everyday speech too.
+The Präteritum is the past tense of stories, news and reports. It builds the past from one verb form, with no helper verb.
 
----
-
-## Präteritum in written and spoken German
-
-The most important thing to know about *Präteritum* is when to use it. In spoken, everyday German the *Perfekt* is used for most past actions. The *Präteritum* belongs primarily to written and formal language.
-
-| Register | Preferred tense | Example |
-|---|---|---|
-| Written / formal | Präteritum | _Sie **schrieb** täglich in ihr Tagebuch._ |
-| Spoken / casual | Perfekt | _Sie **hat** täglich in ihr Tagebuch **geschrieben**._ |
-| Spoken (exceptions) | Präteritum | _Ich **war** gestern müde. Er **konnte** nicht kommen._ |
-
-The following verbs are so common that their *Präteritum* forms simply feel more natural, even in conversation: *sein → war*, *haben → hatte*, *werden → wurde*, and all six modal verbs.
+German has two ways to talk about the past. Speech mostly uses the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1`, and writing mostly uses the Präteritum. You already know the Präteritum of *sein* and *haben*, of the [modal verbs](#a2-grammar-verbs-modalverben-praeteritum) {level}`A2` and of [*werden*](#a2-grammar-verbs-verb-werden) {level}`A2`. This page adds every other verb. For example,
 
 :::{ol-examples}
-:presenters: emilia
-Das Buch {verb}`war` spannend, aber ich {verb}`hatte` keine Zeit, es zu lesen.
-: The book was gripping, but I didn't have time to read it.
-
-Sie {verb}`berichtete` über den Unfall. _(written, newspaper article)_
-: She reported on the accident.
-
-Der König {verb}`lebte` in einem großen Schloss. _(written, fairy tale)_
-: The king lived in a large castle.
-
-Als Kind {verb}`spielte` er jeden Tag Fußball auf der Straße. _(written, memoir)_
-: As a child he played football in the street every day.
+:presenters: maria
+Sie {verb}`öffnete` leise die Tür.
+: She quietly opened the door.
 :::
 
-:::{note}
-In southern Germany, Austria, and Switzerland, spoken German uses *Perfekt* even more broadly, sometimes even for *sein* and *haben*. If you learn in those regions, you may rarely hear *Präteritum* in speech at all. Central and northern German speakers, however, do use _war_ and _hatte_ freely in conversation.
+:::{admonition} Prerequisites
+:class: note
+- [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1`
 :::
 
----
+## Regular verbs
 
-## Weak (regular) verbs
+:::{subtitle} Regelmäßige Verben
+:::
 
-Most German verbs are weak (regular). To form the Präteritum, add **-te** to the verb stem and then the person ending.
+A {term}`regular verb` keeps its {term}`verb stem` and adds *-te* and the ending. The endings are the same as for the [modal verbs in the past](#a2-grammar-verbs-modalverben-praeteritum). After a stem that ends in *-t* or *-d*, an *-e* comes first, so that the word can be said: *arbeitete*, not *arbeitte*.
 
-> **Stem + -te + ending**
-
-| Person | Ending | _spielen_ | _kaufen_ |
+| | spielen | kaufen | arbeiten |
 |---|---|---|---|
-| ich | **-te** | spiel**te** | kauf**te** |
-| du | **-test** | spiel**test** | kauf**test** |
-| er / sie / es | **-te** | spiel**te** | kauf**te** |
-| wir | **-ten** | spiel**ten** | kauf**ten** |
-| ihr | **-tet** | spiel**tet** | kauf**tet** |
-| sie / Sie | **-ten** | spiel**ten** | kauf**ten** |
+| ich | spielte | kaufte | arbeitete |
+| du | spieltest | kauftest | arbeitetest |
+| er, sie, es | spielte | kaufte | arbeitete |
+| wir | spielten | kauften | arbeiteten |
+| ihr | spieltet | kauftet | arbeitetet |
+| sie, Sie | spielten | kauften | arbeiteten |
 
-:::{note}
-If the verb stem ends in **-d** or **-t**, insert an extra **-e-** before the endings to keep the word pronounceable: _arbeiten → arbeit**ete**_, _warten → wart**ete**_, _reden → red**ete**_. The same applies to stems ending in a consonant cluster with **-m** or **-n**, like _atmen → atm**ete**_.
+:::{audio-examples}
+:track: b1/grammar/praeteritum
+:presenters: maria
+:title: Präteritum der regelmäßigen Verben
+:title-en: Präteritum of regular verbs
+:tags: Präteritum, regular verb, the past
+
+Ich wohnte lange in Wrocław.
+: I lived in Wrocław for a long time.
+
+Du spieltest als Kind gern im Garten.
+: As a child you liked playing in the garden.
+
+Er arbeitete viele Jahre in einer Bäckerei.
+: He worked in a bakery for many years.
+
+Sie lernte schon als Kind Klavier.
+: She learned the piano as a child.
+
+Es regnete den ganzen Tag.
+: It rained all day.
+
+Wir kauften frisches Brot auf dem Markt.
+: We bought fresh bread at the market.
+
+Ihr wartetet schon eine Stunde am Bahnhof.
+: You had been waiting at the station for an hour.
+
+Sie machten jeden Sommer eine lange Reise.
+: They went on a long trip every summer.
+
+Wo wohnten Sie früher?
+: Where did you live before?
+
+Wir lernten zusammen für die Prüfung.
+: We studied together for the exam.
+
+Die Kinder spielten bis zum Abend im Park.
+: The children played in the park until the evening.
+
+Der Film dauerte drei Stunden.
+: The film lasted three hours.
+
+Er hörte die ganze Nacht Musik.
+: He listened to music all night.
+
+Sie öffnete leise die Tür.
+: She quietly opened the door.
+
+Ich zeigte ihm den Weg zum Bahnhof.
+: I showed him the way to the station.
+
+Wir feierten ihren Geburtstag im Garten.
+: We celebrated her birthday in the garden.
+
+Er badete jeden Morgen im See.
+: He swam in the lake every morning.
+
+Sie reiste mit dem Zug nach Wien.
+: She travelled to Vienna by train.
 :::
 
-:::{ol-examples}
-:presenters: emilia
-Ich {verb}`spielte` Gitarre, während sie {verb}`kochte`.
-: I played guitar while she cooked.
+## Irregular verbs
 
-Sie {verb}`arbeitete` den ganzen Tag im Büro.
-: She worked in the office all day.
-
-Wir {verb}`kauften` frisches Brot und Käse auf dem Markt.
-: We bought fresh bread and cheese at the market.
-
-Er {verb}`wartete` fast eine Stunde auf den Bus.
-: He waited for nearly an hour for the bus.
-
-Das Kind {verb}`redete` nicht mit dem fremden Mann.
-: The child did not talk to the stranger.
-
-Sie {verb}`schickten` uns eine Einladung zur Hochzeit.
-: They sent us an invitation to the wedding.
+:::{subtitle} Unregelmäßige Verben
 :::
 
----
+An {term}`irregular verb` changes its stem and takes no *-te*. In *ich* and in *er*, *sie*, *es* it has no ending at all. The new stem is different for every verb, so each one is learned with its stem. The [irregular verbs](#a1-vocabulary-irregular-verbs-index) {level}`A1` lists show the Präteritum of every verb.
 
-## Strong (irregular) verbs
-
-Strong verbs form their Präteritum by changing the stem vowel. No **-te** is added. The ich and er/sie/es forms are identical and end in nothing, no extra letter.
-
-> **Changed stem (no -te)**
-
-| Person | Ending | _schreiben_ (→ schrieb) | _fahren_ (→ fuhr) |
+| | kommen | gehen | sehen |
 |---|---|---|---|
-| ich | – | schrieb | fuhr |
-| du | **-st** | schrieb**st** | fuhr**st** |
-| er / sie / es | – | schrieb | fuhr |
-| wir | **-en** | schrieb**en** | fuhr**en** |
-| ihr | **-t** | schrieb**t** | fuhr**t** |
-| sie / Sie | **-en** | schrieb**en** | fuhr**en** |
+| ich | kam | ging | sah |
+| du | kamst | gingst | sahst |
+| er, sie, es | kam | ging | sah |
+| wir | kamen | gingen | sahen |
+| ihr | kamt | gingt | saht |
+| sie, Sie | kamen | gingen | sahen |
 
-The stem vowel change differs for every strong verb, you need to learn each one individually. Here are the most useful strong verbs at B1:
+:::{audio-examples}
+:track: b1/grammar/praeteritum-irregular
+:presenters: arun
+:title: Präteritum der unregelmäßigen Verben
+:title-en: Präteritum of irregular verbs
+:tags: Präteritum, irregular verb, the past
 
-| Infinitive | Präteritum (ich) |
-|---|---|
-| bleiben | {stack}`blieb \| stayed` |
-| fahren | {stack}`fuhr \| drove / travelled` |
-| finden | {stack}`fand \| found` |
-| gehen | {stack}`ging \| went` |
-| geben | {stack}`gab \| gave` |
-| kommen | {stack}`kam \| came` |
-| laufen | {stack}`lief \| ran` |
-| lesen | {stack}`las \| read` |
-| nehmen | {stack}`nahm \| took` |
-| sehen | {stack}`sah \| saw` |
-| schreiben | {stack}`schrieb \| wrote` |
-| sprechen | {stack}`sprach \| spoke` |
-| stehen | {stack}`stand \| stood` |
-| treffen | {stack}`traf \| met` |
-| trinken | {stack}`trank \| drank` |
+Ich ging jeden Morgen zum Bäcker.
+: I went to the baker's every morning.
 
-:::{ol-examples}
-:presenters: emilia
-Sie {verb}`schrieb` einen langen Brief an ihre Eltern.
-: She wrote a long letter to her parents.
+Du kamst gestern sehr spät nach Hause.
+: You came home very late yesterday.
 
-Wir {verb}`fuhren` mit dem Zug nach Hamburg.
-: We travelled to Hamburg by train.
+Er sah im Park ein Spiel.
+: He watched a game in the park.
 
-Er {verb}`sah` ein Licht am Ende des Tunnels.
-: He saw a light at the end of the tunnel.
+Sie fand ihren Schlüssel nicht.
+: She couldn't find her key.
 
-Die Kinder {verb}`liefen` durch den Park nach Hause.
-: The children ran home through the park.
+Es gab viel Arbeit.
+: There was a lot of work.
 
-Ich {verb}`fand` meinen Schlüssel unter dem Sofa.
-: I found my key under the sofa.
+Wir fuhren mit dem Bus ins Zentrum.
+: We took the bus into the centre.
 
-Sie {verb}`sprachen` die ganze Nacht über ihre Pläne.
-: They talked all night about their plans.
+Ihr bliebt zu lange im Büro.
+: You stayed too long at the office.
+
+Sie nahmen den Zug nach Potsdam.
+: They took the train to Potsdam.
+
+Wann fuhren Sie nach Hause?
+: When did you go home?
+
+Ich schrieb meiner Frau eine lange Nachricht.
+: I wrote my wife a long message.
+
+Er las jeden Morgen die Zeitung.
+: He read the newspaper every morning.
+
+Wir schliefen bis neun Uhr.
+: We slept until nine o'clock.
+
+Das Konzert begann um acht.
+: The concert began at eight.
+
+Ich trank einen heißen Chai.
+: I drank a hot chai.
+
+Sie saßen lange am Fenster.
+: They sat at the window for a long time.
+
+Ich verstand den Text nicht.
+: I didn't understand the text.
+
+Er bekam einen Brief von der Bank.
+: He got a letter from the bank.
 :::
-
-:::{tip}
-The *ich* and *er/sie/es* forms of strong verbs are always identical in *Präteritum*, both have no ending: _ich sah / er sah_, _ich fuhr / sie fuhr_. Use this as a quick check: if you know the *ich* form, you automatically know the *er/sie/es* form.
-:::
-
----
 
 ## Mixed verbs
 
-A small group of verbs, called *gemischte Verben* (mixed verbs), combine features of both weak and strong verbs. They change the stem vowel like strong verbs, but also add the -te endings like weak verbs.
-
-| Infinitive | Präteritum (ich) |
-|---|---|
-| bringen | {stack}`brachte \| brought` |
-| denken | {stack}`dachte \| thought` |
-| kennen | {stack}`kannte \| knew (a person/place)` |
-| nennen | {stack}`nannte \| named / called` |
-| rennen | {stack}`rannte \| ran` |
-| senden | {stack}`sandte \| sent` |
-| wissen | {stack}`wusste \| knew (a fact)` |
-
-The person endings are the same as for weak verbs: -te, -test, -te, -ten, -tet, -ten.
-
-:::{ol-examples}
-:presenters: emilia
-Er {verb}`dachte` lange über das Problem nach.
-: He thought about the problem for a long time.
-
-Ich {verb}`kannte` ihn schon seit Jahren.
-: I had known him for years.
-
-Sie {verb}`brachte` selbstgemachten Kuchen zur Party.
-: She brought homemade cake to the party.
-
-Das Team {verb}`wusste` nicht, wie es weitergehen sollte.
-: The team didn't know how to proceed.
-
-Der Moderator {verb}`nannte` drei Beispiele.
-: The presenter named three examples.
+:::{subtitle} Gemischte Verben
 :::
 
-:::{tip}
-Mixed verbs form a short, fixed list, unlike strong verbs, there are only around a dozen of them. It is worth learning them as a group so you don't accidentally use a regular -te ending on a verb that also needs a vowel change.
-:::
+A few common verbs do both: they change the stem like an irregular verb and add *-te* like a regular one. These are *denken*, *bringen*, *kennen* and *wissen*,
 
----
-
-## Sein, haben, werden und Modalverben
-
-These verbs use *Präteritum* in both written and spoken German, and they come up constantly. *Sein* and *haben* are familiar from A2. *Werden* is new at B1.
-
-### Sein, haben, werden
-
-| | sein (to be) | haben (to have) | werden (to become) |
-|---|---|---|---|
-| ich | war | hatte | wurde |
-| du | warst | hattest | wurdest |
-| er / sie / es | war | hatte | wurde |
-| wir | waren | hatten | wurden |
-| ihr | wart | hattet | wurdet |
-| sie / Sie | waren | hatten | wurden |
-
-### Modal verbs
-
-Modal verbs drop the umlaut in *Präteritum* and follow the weak verb endings:
-
-| Infinitive | ich / er / sie / es |
-|---|---|
-| können | {stack}`konnte \| could` |
-| müssen | {stack}`musste \| had to` |
-| wollen | {stack}`wollte \| wanted to` |
-| sollen | {stack}`sollte \| was supposed to` |
-| dürfen | {stack}`durfte \| was allowed to` |
-| mögen | {stack}`mochte \| liked` |
-
-:::{ol-examples}
-:presenters: emilia
-Gestern {verb}`war` das Wetter wunderschön.
-: Yesterday the weather was wonderful.
-
-Ich {verb}`hatte` leider keine Zeit, dich anzurufen.
-: Unfortunately I didn't have time to call you.
-
-Das Dorf {verb}`wurde` nach dem Erdbeben wieder aufgebaut.
-: The village was rebuilt after the earthquake.
-
-Sie {verb}`konnte` nicht schlafen, weil es zu laut war.
-: She couldn't sleep because it was too loud.
-
-Wir {verb}`mussten` lange am Bahnhof warten.
-: We had to wait a long time at the station.
-
-Er {verb}`wollte` die Stelle, aber er {verb}`durfte` sich nicht bewerben.
-: He wanted the job, but he wasn't allowed to apply.
-:::
+| | denken | bringen | kennen | wissen |
+|---|---|---|---|---|
+| ich | dachte | brachte | kannte | wusste |
+| du | dachtest | brachtest | kanntest | wusstest |
+| er, sie, es | dachte | brachte | kannte | wusste |
+| wir | dachten | brachten | kannten | wussten |
+| ihr | dachtet | brachtet | kanntet | wusstet |
+| sie, Sie | dachten | brachten | kannten | wussten |
 
 :::{audio-examples}
-:track: b1/grammar/prateritum
+:track: b1/grammar/praeteritum-mixed
 :presenters: emilia
-:title: Präteritum
-:title-en: The Simple Past
-:tags: Präteritum, the past
+:title: Präteritum der gemischten Verben
+:title-en: Präteritum of mixed verbs
+:tags: Präteritum, irregular verb, the past
 
-Ich war gestern zu müde.
-: I was too tired yesterday.
+Ich dachte an die lange Zugfahrt.
+: I thought about the long train journey.
 
-Warst du gestern zu Hause?
-: Were you at home yesterday?
+Du brachtest immer gute Laune.
+: You always brought a good mood.
 
-Sie hatte keine Lust auf Kino.
-: She didn't feel like going to the cinema.
+Er kannte jeden Bahnhof in Polen.
+: He knew every station in Poland.
 
-Wir waren im Supermarkt.
-: We were at the supermarket.
+Sie wusste schon alles.
+: She already knew everything.
 
-Konntest du den Bus nehmen?
-: Could you take the bus?
+Es brachte uns Glück.
+: It brought us luck.
 
-Er konnte nicht schlafen.
-: He couldn't sleep.
+Wir dachten oft an unsere Reise nach Wien.
+: We often thought about our trip to Vienna.
 
-Ich musste arbeiten.
-: I had to work.
+Ihr kanntet den Weg zum Markt.
+: You knew the way to the market.
 
-Sie wollte nach Hause gehen.
-: She wanted to go home.
+Sie wussten nichts von dem Plan.
+: They knew nothing about the plan.
 
-Wir durften nicht zu spät kommen.
-: We weren't allowed to come too late.
+Kanntest du den Autor?
+: Did you know the author?
 
-Er sollte den Arzt anrufen.
-: He was supposed to call the doctor.
+Wusstest du das schon?
+: Did you know that already?
 
-Ich mochte das Essen nicht.
-: I didn't like the food.
+Ich wusste nicht, wo der Bahnhof war.
+: I didn't know where the station was.
 
-Sie hatte Kopfschmerzen.
-: She had a headache.
+Wir kannten die Stadt nur aus Büchern.
+: We only knew the city from books.
 
-Wir waren sehr glücklich.
-: We were very happy.
+Sie brachte ihm jeden Tag eine Zeitung.
+: She brought him a newspaper every day.
 
-Er konnte Deutsch sprechen.
-: He could speak German.
+Er dachte oft an seine Heimat.
+: He often thought of his home country.
 
-Ich wollte nicht stören.
-: I didn't want to disturb.
+Er brachte die Fotos in die Redaktion.
+: He took the photos to the editorial office.
 
-Sie musste früh aufstehen.
-: She had to get up early.
-
-Wir hatten keine Zeit.
-: We had no time.
-
-Er war im Büro.
-: He was at the office.
-
-Ich durfte nicht fernsehen.
-: I wasn't allowed to watch TV.
-
-Sie sollte pünktlich sein.
-: She was supposed to be punctual.
-
-Wir mochten das neue Restaurant.
-: We liked the new restaurant.
-
-Er hatte Geburtstag.
-: It was his birthday.
-
-Ich war sehr müde.
-: I was very tired.
-
-Sie konnten uns besuchen.
-: They could visit us.
-
-Wir wollten Pizza bestellen.
-: We wanted to order pizza.
-
-Er musste zum Zahnarzt.
-: He had to go to the dentist.
-
-Sie waren zu Hause.
-: They were at home.
-
-Ich hatte Durst.
-: I was thirsty.
-
-Wir durften länger bleiben.
-: We were allowed to stay longer.
-
-Er sollte mehr lernen.
-: He was supposed to study more.
+Wir wussten, dass der Nachtzug Verspätung hatte.
+: We knew that the night train was late.
 :::
 
----
+(b1-grammar-praeteritum-or-perfekt)=
+## Choosing Präteritum or Perfekt
+
+Both tenses say that something is over. The choice depends on where the words are used. Writing and formal speech, such as news, stories and reports, use the Präteritum. For example,
+
+:::{ol-examples}
+:presenters: maria
+Sie {verb}`öffnete` leise die Tür.
+: She quietly opened the door.
+:::
+
+Conversation uses the Perfekt for the same event. This sentence is not in the tracks above, so it has no recording,
+
+:::{ol-examples}
+:presenters: maria
+Sie {verb}`hat` leise die Tür {verb}`geöffnet`.
+: She quietly opened the door.
+:::
+
+The exceptions are *sein*, *haben* and the modal verbs. They are so common that speakers use their Präteritum even in conversation: *Ich war müde*, *Ich hatte keine Zeit*, *Ich konnte nicht kommen*. To [tell a story](#b1-how-to-tell-past-events-in-order) in writing, the Präteritum carries the events and the [Plusquamperfekt](#b1-grammar-plusquamperfekt) says what happened earlier.
 
 ## Summary
 
+:::{important}
+In conversation, the Perfekt is the normal past. In writing, use the Präteritum. *Sein*, *haben* and the modal verbs take the Präteritum in both.
+:::
+
 :::{admonition} Key points
 :class: note
-- *Präteritum* is the default past tense in **written German**: stories, news, formal prose.
-- In **spoken German**, only *sein*, *haben*, *werden*, and **modal verbs** regularly appear in *Präteritum*. For other verbs, speakers use *Perfekt*.
-- **Weak verbs** form *Präteritum* with **-te** added to the stem: _machen → machte_.
-- **Strong verbs** change the **stem vowel** and add no -te: _schreiben → schrieb_.
-- **Mixed verbs** do both, change the vowel and add **-te**: _bringen → brachte_.
+
+- A regular verb adds *-te* to the stem: *spielte*, *arbeitete*. After *-t* or *-d*, an *-e* comes first.
+- An irregular verb changes its stem and takes no *-te*. *Ich* and *er*, *sie*, *es* have no ending: *kam*, *ging*, *sah*.
+- *Denken*, *bringen*, *kennen* and *wissen* change the stem and add *-te*: *dachte*, *brachte*, *kannte*, *wusste*.
+- Stories, news and reports use the Präteritum. Conversation uses the Perfekt.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
-- *Ich **gehte** ins Büro.* → Ich **ging** ins Büro. (*gehen* is strong, use vowel change, never add -te)
-- *Er **saht** mich nicht.* → Er **sah** mich nicht. (strong verbs: er/sie/es form has no ending)
-- *Sie **bringte** die Unterlagen.* → Sie **brachte** die Unterlagen. (*bringen* is mixed, stem changes to _brach-_ plus -te)
-- *Das Kind **wartte** auf die Mutter.* → Das Kind **wartete** auf die Mutter. (stem ends in -t: use -ete, not -te)
-- *Ich **mögte** das Essen nicht.* → Ich **mochte** das Essen nicht. (*mögen* has an irregular *Präteritum*, not *mögte*)
-- *Er **würde** gleich Arzt.* → Er **wurde** gleich Arzt. (*wurde* = became; *würde* is *Konjunktiv II* and means something quite different)
-:::
 
----
+- **Adding *-te* to an irregular verb.** The changed stem is already the past. *\*Ich kommte* → Ich **kam**.
+:::
 
 ## Related articles
 
 :::{related-articles}
-b1-grammar-plusquamperfekt
-b1-grammar-temporal-nebensaetze
+a1-grammar-tenses-perfekt
+b1-how-to-tell-past-events-in-order
 :::
