@@ -177,8 +177,8 @@ Eine Überschwemmung kann eine Katastrophe sein.
 Nach dem Regen gab es Überschwemmungen in vielen Orten.
 : After the rain there were floods in many places.
 
-Ein Sturm ist keine Katastrophe, aber ein Hochwasser kann eine sein.
-: A storm isn't a disaster, but a flood can be.
+Nicht jeder Sturm ist eine Katastrophe.
+: Not every storm is a disaster.
 
 Eine Katastrophe kommt oft ohne Warnung.
 : A disaster often comes without warning.
@@ -195,13 +195,13 @@ Gestern fror ich beim Skaten, weil die Temperatur plötzlich sank.
 Letzten Sommer stieg die Temperatur auf achtunddreißig Grad.
 : Last summer the temperature rose to thirty-eight degrees.
 
-In der Nacht blitzte und donnerte es, und der Sturm wurde stärker.
+In der Nacht blitzte und donnerte es und der Sturm wurde stärker.
 : In the night there was lightning and thunder, and the storm got stronger.
 
 Wer den Wetterbericht kennt, kann seinen Tag besser planen.
 : Whoever knows the weather report can plan their day better.
 
-Wie warm wird es morgen, und wann sinkt die Temperatur?
+Wie warm wird es morgen und wann sinkt die Temperatur?
 : How warm will it be tomorrow, and when will the temperature fall?
 
 Bei Wärme und Sonne ist das Tempelhofer Feld voll.
