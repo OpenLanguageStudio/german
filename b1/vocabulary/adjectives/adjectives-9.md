@@ -91,8 +91,8 @@ Ich bin gespannt, ob ich die Prüfung bestehe.
 Wir sind gespannt, wie der Film endet.
 : We're curious how the film ends.
 
-Ich war gespannt, weil die Ergebnisse heute kommen.
-: I was excited because the results come today.
+Ich bin gespannt, weil die Ergebnisse heute kommen.
+: I'm excited because the results are coming today.
 
 Alle hören gespannt zu.
 : Everyone listens with excitement.
@@ -113,7 +113,7 @@ Ich war einsam, weil ich noch niemanden kannte.
 : I was lonely because I didn't know anyone yet.
 
 Auf einer einsamen Insel ist niemand.
-: There's nobody on a lonely island.
+: There's nobody on a desert island.
 
 Nachts ist die Straße einsam.
 : At night the street is lonely.
