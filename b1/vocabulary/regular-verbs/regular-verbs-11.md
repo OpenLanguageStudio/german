@@ -97,8 +97,8 @@ Schaut ihr nach dem Essen noch einen Film?
 Ich habe lange auf den Fluss geschaut.
 : I looked at the river for a long time.
 
-Er schaute mich an und lächelte.
-: He looked at me and smiled.
+Sie schaute jeden Abend die Nachrichten.
+: She watched the news every evening.
 
 Ich biete dir fünfzig Euro für das Fahrrad.
 : I offer you fifty euros for the bike.
