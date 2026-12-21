@@ -39,7 +39,6 @@ myst:
 | Infinitiv | Perfekt | Präteritum |
 |---|---|---|
 | {stack}`liegen \| to lie, to be situated` | hat gelegen | lag |
-| {stack}`grenzen an \| to border on` | hat angegrenzt | grenzte an |
 | {stack}`wählen \| to elect, to vote` | hat gewählt | wählte |
 | {stack}`besuchen \| to visit` | hat besucht | besuchte |
 
@@ -97,7 +96,7 @@ Das Ammerland ist ein Landkreis im Nordwesten von Niedersachsen.
 : The Ammerland is a rural district in the north-west of Lower Saxony.
 
 Ich bin Ingenieur und arbeite in Berlin an Solaranlagen.
-: I am an engineer and I work in Berlin on solar systems.
+: I am an engineer and I work in Berlin on solar installations.
 
 Nächste Woche besuche ich eine Messe in Hannover.
 : Next week I am visiting a trade fair in Hannover.
