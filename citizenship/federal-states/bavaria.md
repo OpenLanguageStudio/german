@@ -22,7 +22,7 @@ myst:
 | {stack}`das Bundesland \| the federal state` | {stack}`die Bundesländer \| the federal states` |
 | {stack}`der Freistaat \| the free state` | {stack}`die Freistaaten \| the free states` |
 | {stack}`die Landeshauptstadt \| the state capital` | {stack}`die Landeshauptstädte \| the state capitals` |
-| {stack}`die Raute \| the lozenge` | {stack}`die Rauten \| the lozenges` |
+| {stack}`die Raute \| the diamond` | {stack}`die Rauten \| the diamonds` |
 | {stack}`die Krone \| the crown` | {stack}`die Kronen \| the crowns` |
 | {stack}`der Löwe \| the lion` | {stack}`die Löwen \| the lions` |
 | {stack}`das Wappen \| the coat of arms` | {stack}`die Wappen \| the coats of arms` |
@@ -80,10 +80,10 @@ Ich wohne in Berlin, aber für ein Spiel fahre ich gern nach München ins Stadio
 : I live in Berlin, but I like going to the stadium in Munich for a match.
 
 Im Wappen von Bayern sind weiße und blaue Rauten.
-: There are white and blue lozenges in Bavaria's coat of arms.
+: There are white and blue diamonds in Bavaria's coat of arms.
 
 Eine Raute ist ein kleines, schräges Viereck. Oben ist eine Krone.
-: A lozenge is a small, slanted square. There is a crown at the top.
+: A diamond is a small, slanted square. There is a crown at the top.
 
 Beim großen Wappen halten zwei goldene Löwen den Schild.
 : In the large coat of arms, two golden lions hold the shield.
@@ -92,7 +92,7 @@ Die Landesflagge von Bayern ist weiß und blau.
 : Bavaria's state flag is white and blue.
 
 Das sind zwei Streifen, oder es sind die weißen und blauen Rauten.
-: These are two stripes, or the white and blue lozenges.
+: These are two stripes, or the white and blue diamonds.
 
 Das Parlament von Bayern heißt Landtag.
 : Bavaria's parliament is called the Landtag.
