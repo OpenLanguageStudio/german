@@ -45,13 +45,6 @@ myst:
 | {stack}`schwanger sein \| to be pregnant` | ist schwanger gewesen | war schwanger |
 | {stack}`sich kümmern um \| to look after, to take care of` | hat sich gekümmert | kümmerte sich |
 
-### Adjectives
-
-| Adjective | Example |
-|---|---|
-| {stack}`schwanger \| pregnant` | Meine Nichte ist {adj}`schwanger`. |
-| {stack}`geschieden \| divorced` | Mein Onkel ist {adj}`geschieden`. |
-
 :::{audio-examples}
 :track: b1/topics/family-2
 :presenters: arun
@@ -66,7 +59,7 @@ Meine Frau Meera und ich sind seit vielen Jahren ein Ehepaar.
 Ein Ehepaar in Deutschland feiert oft die Silberhochzeit nach fünfundzwanzig Jahren.
 : A married couple in Germany often celebrates its silver wedding after twenty-five years.
 
-In Treptow wohnen mehrere Ehepaare in unserem Haus.
+In unserem Haus in Treptow wohnen mehrere Ehepaare.
 : Several married couples live in our building in Treptow.
 
 Wir haben zwei Kinder, beide sind schon erwachsen.
@@ -91,7 +84,7 @@ Ein Onkel ist der Bruder von Vater oder Mutter.
 : An uncle is the brother of your father or mother.
 
 Mein Onkel hat mir als Kind das Schachspielen beigebracht.
-: As a child my uncle taught me to play chess.
+: My uncle taught me to play chess when I was a child.
 
 Der Sohn von meinem Bruder ist mein Neffe.
 : My brother's son is my nephew.
@@ -120,8 +113,8 @@ Bei einer Krankheit informiert das Krankenhaus die Angehörigen.
 Die Angehörigen warten vor dem Zimmer.
 : The relatives are waiting outside the room.
 
-In unserer Familie leben drei Generationen unter einem Dach.
-: In our family three generations live under one roof.
+Früher lebten in unserer Familie drei Generationen unter einem Dach.
+: In the past three generations of our family lived under one roof.
 
 Die Generation meiner Eltern hat noch auf dem Land gelebt.
 : My parents' generation still lived in the country.
@@ -147,7 +140,7 @@ Wie erzieht man ein Kind richtig?
 Eltern erziehen nicht allein, auch Großeltern helfen.
 : Parents don't bring up children alone; grandparents help too.
 
-Wir haben unsere Kinder erzogen, selbst zu denken.
+Wir haben unsere Kinder dazu erzogen, selbst zu denken.
 : We brought up our children to think for themselves.
 
 Wenn die Kinder krank waren, hat sich Meera um sie gekümmert.
@@ -189,8 +182,8 @@ Das junge Ehepaar freut sich auf das Baby.
 Eine Scheidung ist für alle schwer, besonders für die Kinder.
 : A divorce is hard for everyone, especially for the children.
 
-Mein Onkel hat sich scheiden lassen und ist geschieden.
-: My uncle got divorced and is divorced.
+Mein Onkel hat sich vor zehn Jahren scheiden lassen.
+: My uncle got divorced ten years ago.
 
 Nach der Scheidung blieb er mit seinen Kindern gut befreundet.
 : After the divorce he stayed on good terms with his children.
@@ -198,8 +191,8 @@ Nach der Scheidung blieb er mit seinen Kindern gut befreundet.
 In Deutschland lassen sich viele Paare scheiden.
 : In Germany many couples get divorced.
 
-Eine Trennung dauert oft länger als die Beziehung.
-: A separation often lasts longer than the relationship.
+Eine Trennung tut oft sehr weh.
+: A separation often hurts a lot.
 
 Nach der Trennung zog er zu einem Verwandten.
 : After the separation he moved in with a relative.
@@ -207,14 +200,14 @@ Nach der Trennung zog er zu einem Verwandten.
 Eine Trennung und eine Scheidung sind nicht dasselbe.
 : A separation and a divorce are not the same.
 
-Meine Familie ist groß, und ich liebe jede Generation.
+Meine Familie ist groß und ich liebe jede Generation.
 : My family is big, and I love every generation.
 
 Wer in einer warmen Familie aufwächst, hat es später leichter.
 : Whoever grows up in a warm family has it easier later.
 
-Ein Ehepaar ist der Anfang jeder Familie.
-: A married couple is the beginning of every family.
+Nach so vielen Jahren sind Meera und ich immer noch ein glückliches Ehepaar.
+: After so many years Meera and I are still a happy married couple.
 :::
 
 ## Related articles
