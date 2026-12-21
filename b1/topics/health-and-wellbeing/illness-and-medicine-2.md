@@ -31,7 +31,7 @@ myst:
 | {stack}`die Übelkeit \| the nausea` |  |
 | {stack}`der Knochen \| the bone` | {stack}`die Knochen \| the bones` |
 | {stack}`der Muskel \| the muscle` | {stack}`die Muskeln \| the muscles` |
-| {stack}`die Haut \| the skin` | {stack}`die Häute \| the skins` |
+| {stack}`die Haut \| the skin` |  |
 
 ### Verbs
 

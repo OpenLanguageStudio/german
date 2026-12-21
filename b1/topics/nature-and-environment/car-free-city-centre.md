@@ -34,6 +34,8 @@ emilia: Warum denn?
 : Why is that?
 max: Die Luft ist schlecht, deshalb werden viele Menschen krank. Und die Straßen sind sehr voll, sodass Radfahrer kaum Platz haben.
 : The air is bad, so many people get ill. And the streets are very full, so that cyclists hardly have any room.
+emilia: Gibt es noch einen Grund?
+: Is there another reason?
 max: Außerdem wäre es leiser und dadurch würden die Cafés draußen mehr Gäste bekommen.
 : Besides, it would be quieter, and as a result the cafés would get more customers outside.
 
