@@ -76,8 +76,8 @@ Im Wappen von Hessen ist ein Löwe auf Blau.
 Der Löwe hat rote und weiße Streifen.
 : The lion has red and white stripes.
 
-Er trägt oben eine goldene Krone.
-: It wears a golden crown on top.
+Oben auf dem Wappen ist eine goldene Krone aus Blättern.
+: On top of the coat of arms is a golden crown of leaves.
 
 Die Landesflagge von Hessen ist rot und weiß.
 : The state flag of Hesse is red and white.
