@@ -113,8 +113,8 @@ Ein guter Vortrag hat einen Anfang, einen Hauptteil und einen Schluss.
 Ich trage mein Referat langsam und deutlich vor.
 : I deliver my presentation slowly and clearly.
 
-Mein Stiefvater Tobias hat uns zu Hause seinen ganzen Vortrag vorgetragen.
-: My stepfather Tobias delivered his whole talk to us at home.
+Mein Papa Tobias hat uns zu Hause seinen ganzen Vortrag vorgetragen.
+: My dad Tobias delivered his whole talk to us at home.
 
 Wir haben applaudiert, und er hat sich sehr gefreut.
 : We applauded and he was very pleased.

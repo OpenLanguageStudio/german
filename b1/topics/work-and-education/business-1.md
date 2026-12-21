@@ -28,7 +28,7 @@ myst:
 | {stack}`der Anbieter \| the provider, the supplier` | {stack}`die Anbieter \| the providers` |
 | {stack}`der Auftrag \| the order, the commission, the job` | {stack}`die Aufträge \| the orders` |
 | {stack}`die Konferenz \| the conference` | {stack}`die Konferenzen \| the conferences` |
-| {stack}`die Leitung \| the management, the head` | {stack}`die Leitungen \| the managements` |
+| {stack}`die Leitung \| the management, the head` |  |
 | {stack}`die Produktion \| the production` | {stack}`die Produktionen \| the productions` |
 | {stack}`die Konkurrenz \| the competition, the competitors` |  |
 | {stack}`der Export \| the export` | {stack}`die Exporte \| the exports` |

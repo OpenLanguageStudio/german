@@ -28,8 +28,8 @@ At the football-booking startup Anpfiff, Sam is out, and Lukas answers his phone
 
 lukas: Anpfiff, Lukas Berger am Apparat. Guten Tag.
 : Anpfiff, Lukas Berger speaking. Good day.
-tobias: Guten Tag, Weber hier, ich bin Vorsitzender vom SV Tempelhof. Ich möchte bitte mit Herrn Hall sprechen.
-: Good day, Weber here, I'm the chair of SV Tempelhof. I'd like to speak to Mr Hall, please.
+tobias: Guten Tag, Weber hier, ich bin Vorsitzender vom FC Spreeufer. Ich möchte bitte mit Herrn Hall sprechen.
+: Good day, Weber here, I'm the chair of FC Spreeufer. I'd like to speak to Mr Hall, please.
 lukas: Herr Hall ist leider gerade nicht am Platz. Kann ich ihm etwas ausrichten?
 : I'm afraid Mr Hall isn't at his desk right now. Can I pass something on to him?
 tobias: Ja, das wäre gut. Es ist ein bisschen länger, haben Sie einen Moment Zeit?
@@ -46,25 +46,25 @@ tobias: Nein, noch etwas: Bitte rufen Sie mich noch vor Freitag zurück.
 : No, one more thing: please call me back before Friday.
 lukas: Wie ist Ihre Nummer, und wie schreibt sich Ihr Name?
 : What is your number, and how is your name spelled?
-tobias: Weber, W wie Wilhelm, E, B wie Berta, E, R. Die Nummer ist null drei null, zwei vier sieben, eins eins neun sechs.
-: Weber, W for Wilhelm, E, B for Berta, E, R. The number is oh three oh, two four seven, one one nine six.
-lukas: Danke. Ich fasse noch mal zusammen: Der Platz war am Samstag doppelt gebucht, die App hat zweimal abgebucht, Sie möchten fünfundzwanzig Euro zurück, und Sie möchten vor Freitag einen Rückruf unter null drei null, zwei vier sieben, eins eins neun sechs.
-: Thank you. Let me sum up again: the pitch was double-booked on Saturday, the app charged twice, you want twenty-five euros back, and you want a call back before Friday on oh three oh, two four seven, one one nine six.
+tobias: Weber, W wie Wilhelm, E, B wie Berta, E, R. Die Nummer ist null drei null, zwei drei eins zwei fünf, eins neun sechs.
+: Weber, W for Wilhelm, E, B for Berta, E, R. The number is oh three oh, two three one two five, one nine six.
+lukas: Danke. Ich fasse noch mal zusammen: Der Platz war am Samstag doppelt gebucht, die App hat zweimal abgebucht, Sie möchten fünfundzwanzig Euro zurück, und Sie möchten vor Freitag einen Rückruf unter null drei null, zwei drei eins zwei fünf, eins neun sechs.
+: Thank you. Let me sum up again: the pitch was double-booked on Saturday, the app charged twice, you want twenty-five euros back, and you want a call back before Friday on oh three oh, two three one two five, one nine six.
 tobias: Genau, so ist es. Vielen Dank, Herr Berger.
 : Exactly, that's right. Thank you very much, Mr Berger.
 lukas: Ich gebe alles an Herrn Hall weiter. Auf Wiederhören, Herr Weber.
 : I'll pass everything on to Mr Hall. Goodbye, Mr Weber.
 
-lukas: Hey Sam, ein Herr Weber vom SV Tempelhof hat für dich angerufen. Er hat ein Problem, eigentlich sogar vier.
-: Hey Sam, a Mr Weber from SV Tempelhof called for you. He has a problem, actually four.
+lukas: Hey Sam, ein Herr Weber vom FC Spreeufer hat für dich angerufen. Er hat ein Problem, eigentlich sogar vier.
+: Hey Sam, a Mr Weber from FC Spreeufer called for you. He has a problem, actually four.
 sam: Oje. Schieß los.
 : Oh dear. Go ahead.
 lukas: Erstens war sein Platz am Samstag doppelt gebucht. Zweitens hat die App zweimal abgebucht. Drittens will er fünfundzwanzig Euro zurück, und viertens soll ihn jemand vor Freitag anrufen.
 : First, his pitch was double-booked on Saturday. Second, the app charged twice. Third, he wants twenty-five euros back, and fourth, someone should call him before Friday.
 sam: Okay, danke. Hast du seine Nummer?
 : Okay, thanks. Do you have his number?
-lukas: Ja, null drei null, zwei vier sieben, eins eins neun sechs. Ich lege dir den Zettel auf den Tisch.
-: Yes, oh three oh, two four seven, one one nine six. I'll put the note on your desk.
+lukas: Ja, null drei null, zwei drei eins zwei fünf, eins neun sechs. Ich lege dir den Zettel auf den Tisch.
+: Yes, oh three oh, two three one two five, one nine six. I'll put the note on your desk.
 sam: Super, ich rufe ihn gleich an. Danke dir.
 : Great, I'll call him right away. Thanks.
 :::
