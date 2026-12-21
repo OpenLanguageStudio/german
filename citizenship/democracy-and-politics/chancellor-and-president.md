@@ -116,8 +116,8 @@ Das ist ein wichtiges Amt, aber kein Amt für Politik im Alltag.
 Die Bürger können den Bundespräsidenten nicht direkt wählen.
 : Citizens cannot elect the federal president directly.
 
-Bundestagsabgeordnete und Landtagsabgeordnete kann man direkt wählen.
-: Members of the Bundestag and of the state parliaments can be elected directly.
+Die Abgeordneten im Bundestag, im Landtag und im EU-Parlament wählen die Bürger selbst.
+: The members of the Bundestag, the state parliaments and the EU Parliament are elected by the citizens themselves.
 
 Den Bundespräsidenten wählt die Bundesversammlung.
 : The Federal Convention elects the federal president.
@@ -162,7 +162,6 @@ The sentences in the track above are based on the questions below. They come fro
 
 :::{related-articles}
 citizenship-elections
-citizenship-bundestag
 citizenship-parties
 citizenship-separation-of-powers
 :::

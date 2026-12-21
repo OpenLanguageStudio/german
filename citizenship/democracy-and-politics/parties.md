@@ -103,9 +103,6 @@ Die SPD ist rot, die FDP ist gelb und die Grünen sind grün. Das sind die Farbe
 Von 2021 bis 2024 hat eine Ampelkoalition regiert.
 : From 2021 to 2024, a traffic-light coalition governed.
 
-Die Ampel ist keine Fraktion von CDU und CSU, und die Linke gehört nicht dazu.
-: The traffic light is not a group of CDU and CSU, and Die Linke is not part of it.
-
 Meine Freunde und ich sprechen oft über die Parteien, vor allem bei einer Wahl.
 : My friends and I often talk about the parties, especially at election time.
 

@@ -103,14 +103,11 @@ Die Abgeordneten einer Partei bilden zusammen eine Fraktion.
 Der Bundestagspräsident ist meistens ein Abgeordneter der stärksten Fraktion.
 : The president of the Bundestag is usually a member of parliament from the strongest group.
 
-Er ist nicht der älteste Abgeordnete und kein ehemaliger Bundeskanzler.
-: He is not the oldest member of parliament and not a former chancellor.
-
 Die Regierung braucht im Bundestag eine Mehrheit.
 : The government needs a majority in the Bundestag.
 
-Die Opposition sind alle Abgeordneten, die nicht zur Regierungspartei gehören.
-: The opposition is all the members of parliament who do not belong to the governing party.
+Die Opposition sind alle Abgeordneten, die nicht zu den Regierungsparteien gehören.
+: The opposition is all the members of parliament who do not belong to the governing parties.
 
 Die Opposition kontrolliert die Regierung.
 : The opposition monitors the government.
@@ -146,7 +143,6 @@ The sentences in the track above are based on the questions below. They come fro
 
 :::{related-articles}
 citizenship-elections
-citizenship-chancellor-and-president
 citizenship-separation-of-powers
 citizenship-state-symbols
 :::

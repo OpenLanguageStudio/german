@@ -149,6 +149,5 @@ The sentences in the track above are based on the questions below. They come fro
 ## Related articles
 
 :::{related-articles}
-citizenship-basic-rights
 citizenship-courts
 :::

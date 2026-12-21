@@ -166,7 +166,6 @@ The sentences in the track above are based on the questions below. They come fro
 ## Related articles
 
 :::{related-articles}
-citizenship-basic-law
 citizenship-living-together
 citizenship-democracy-and-rule-of-law
 citizenship-religion-and-holidays
