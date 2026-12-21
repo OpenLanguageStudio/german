@@ -238,14 +238,14 @@ Der Techniker löst den Fehler schnell.
 Wir lösen die Aufgabe gemeinsam.
 : We solve the task together.
 
-Löst ihr die Schrauben?
-: Are you loosening the screws?
+Löst ihr das Problem bis Freitag?
+: Will you solve the problem by Friday?
 
 Wir haben das Problem endlich gelöst.
 : We finally solved the problem.
 
-Er löste vorsichtig die Schrauben vom Rahmen.
-: He carefully loosened the screws on the frame.
+Lana löste das Rätsel als Erste.
+: Lana was the first to solve the puzzle.
 :::
 
 ## Related articles
