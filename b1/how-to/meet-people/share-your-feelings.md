@@ -16,7 +16,7 @@ myst:
 
 To talk about feelings in German, the feeling is named first. At B1 the reason is added too, and for most feelings it needs a preposition.
 
-[*Ich bin traurig*](#a1-how-to-say-how-you-feel) {level}`A1` and *Ich bin müde* name a feeling by itself. A feeling with a cause takes a [fixed preposition](#b1-grammar-verben-mit-praepositionen): *Ich freue mich auf* the weekend, *Ich habe Angst vor* the exam. The preposition stays the same when the cause has a verb of its own. It only changes shape. The same phrases also help when a friend is the one who is worried.
+[*Ich bin traurig*](#a1-how-to-say-how-you-feel) {level}`A1` and *Ich bin müde* name a feeling by itself. A feeling with a cause takes a [fixed preposition](#b1-grammar-verben-mit-praepositionen): *Ich freue mich auf* the weekend, *Ich habe Angst vor* the exam. When the cause has a verb of its own, the preposition stays but changes shape.
 
 :::{admonition} When to use it
 :class: note
@@ -31,8 +31,8 @@ Each feeling has its own preposition, and the preposition decides the case. *Auf
 |---|---|
 | {stack}`Ich freue mich auf … \| I'm looking forward to …` | *auf* + accusative: *auf den Urlaub* |
 | {stack}`Ich habe Angst vor … \| I'm afraid of …` | *vor* + dative: *vor dem Test*; German says *haben*, not *sein* |
-| {stack}`Ich mache mir Sorgen um … \| I'm worried about …` | *um* + accusative; *mir* does not change |
-| {stack}`Ich bin enttäuscht von … \| I'm disappointed with …` | *von* + dative: *von dem Ergebnis*, in speech *vom Ergebnis* |
+| {stack}`Ich mache mir Sorgen um … \| I'm worried about …` | *um* + accusative; *mir* changes with the person: *du machst dir Sorgen* |
+| {stack}`Ich bin enttäuscht von … \| I'm disappointed with …` | *von* + dative; *von dem* is usually shortened to *vom*: *vom Ergebnis* |
 | {stack}`Ich bin stolz auf … \| I'm proud of …` | *auf* + accusative: *auf meine Arbeit* |
 
 :::{audio-examples}
@@ -73,7 +73,7 @@ Ich mache mir Sorgen um das Geld.
 Ich mache mir manchmal Sorgen um die Zukunft.
 : I sometimes worry about the future.
 
-Ich bin enttäuscht von dem Ergebnis.
+Ich bin enttäuscht vom Ergebnis.
 : I'm disappointed with the result.
 
 Ich bin enttäuscht von den Bildern.
@@ -100,20 +100,20 @@ Two kinds of cause can follow. If the same person feels and acts, it is [*zu* + 
 
 :::{ol-examples}
 :presenters: lina
-Ich freue mich {akk}`auf` den Urlaub.
+Ich freue mich {prep}`auf` den Urlaub.
 : I'm looking forward to the holiday.
 
-Ich freue mich schon {akk}`darauf`, meine Familie zu sehen.
+Ich freue mich schon {prep}`darauf`, meine Familie zu sehen.
 : I'm already looking forward to seeing my family.
 
-Ich ärgere mich {akk}`darüber`, dass der Bus schon wieder zu spät ist.
+Ich ärgere mich {prep}`darüber`, {conj}`dass` der Bus schon wieder zu spät ist.
 : It annoys me that the bus is late again.
 :::
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Ich freue mich (schon) darauf, … zu … \| I'm (already) looking forward to …ing` | the same person; *schon* is common in speech |
-| {stack}`Ich freue mich darauf, dass … \| I'm looking forward to it that …` | another person or event: introduced by *dass* |
+| {stack}`Ich freue mich darauf, dass … \| I'm looking forward to the fact that …` | another person or event: introduced by *dass* |
 | {stack}`Ich ärgere mich darüber, dass … \| It annoys me that …` | *sich ärgern über*; *darüber* announces the *dass* part |
 | {stack}`Ich habe Angst davor, … zu … \| I'm afraid of …ing` | *Angst vor* becomes *Angst davor* |
 | {stack}`Es macht mich traurig / wütend, dass … \| It makes me sad / angry that …` | no *da-* word: *es* announces the *dass* part |
