@@ -63,8 +63,8 @@ Wir lesen einen Roman und sprechen über die Handlung.
 Der Schriftsteller hat den Roman vor über hundert Jahren veröffentlicht.
 : The writer published the novel over a hundred years ago.
 
-Der Roman hat zwanzig Kapitel.
-: The novel has twenty chapters.
+Der Roman hat sechsunddreißig Kapitel.
+: The novel has thirty-six chapters.
 
 Jedes Kapitel ist nicht länger als zehn Seiten.
 : Each chapter is no longer than ten pages.
@@ -88,7 +88,7 @@ Die Figuren sind sehr lebendig beschrieben.
 : The characters are described very vividly.
 
 Ich mag besonders die Figur des Vaters.
-: I especially like the father's character.
+: I especially like the character of the father.
 
 Literatur war immer mein Lieblingsfach.
 : Literature was always my favourite subject.
