@@ -5,7 +5,7 @@ tags: [preposition, subordinate clause]
 myst:
   html_meta:
     description: "Verbs with prepositions at B1: da(r)- before a dass-clause or zu + infinitive, wo(r)- in indirect questions, and when da(r)- can be left out."
-    keywords: "verbs with prepositions, darauf dass, darüber dass, worüber indirect question, da(r) before dass"
+    keywords: "verbs with prepositions, darauf dass, darüber dass, wo(r)- in indirect questions, da(r)- before a dass-clause"
     "property=og:title": "Verbs with prepositions: Verben mit Präpositionen"
     "property=og:description": "Verbs with prepositions at B1: da(r)- before a dass-clause or zu + infinitive, wo(r)- in indirect questions, and when da(r)- can be left out."
     "property=og:type": "article"
@@ -17,7 +17,7 @@ myst:
 
 Verbs with prepositions can point forward to a whole clause. *Da(r)-* then stands in the main clause, and the clause follows.
 
-At A2, a verb with a preposition takes a noun or a {term}`pronoun`: *Ich warte auf den Bus*, *Ich warte darauf*. At B1, the thing waited for can be a whole {term}`clause`, as in the following example. The A2 rules stay the same: the preposition, its case, *wo(r)-* questions and *auf wen* for a person,
+At A2, a verb with a preposition takes a noun or a {term}`pronoun`, such as *darauf*. At B1, what it points to can be a whole {term}`clause`. The A2 rules stay the same: the preposition, its case, *wo(r)-* questions and *auf wen* for a person. For example,
 
 :::{ol-examples}
 :presenters: lina
@@ -33,10 +33,10 @@ Ich freue mich {verb}`darauf`, {verb}`dass` meine Tochter bald Ferien hat.
 
 ## *da(r)-* before a *dass*-clause
 
-:::{subtitle} darauf, dass …
+:::{subtitle} „da(r)-“ vor einem „dass“-Satz
 :::
 
-The *da(r)-* compound belongs to the {term}`main clause` and points forward. The *dass*-clause says what it points to. The preposition is the one the verb always takes, so *sich freuen auf* gives *darauf* and *sich ärgern über* gives *darüber*. The verbs themselves are in the [Prepositional verbs](#a2-vocabulary-prepositional-verbs-index) packs. A comma stands before *dass*. This is how people [share their feelings](#b1-how-to-share-your-feelings): *Ich freue mich darüber, dass …*,
+The *da(r)-* compound belongs to the {term}`main clause` and points forward. The *dass*-clause says what it points to. The preposition is the one the verb always takes, so *sich freuen auf* gives *darauf* and *sich ärgern über* gives *darüber*. The verbs themselves are in the [Prepositional verbs](#a2-vocabulary-prepositional-verbs-index) packs. A comma stands before *dass*. This is how people [share their feelings](#b1-how-to-share-your-feelings),
 
 :::{ol-examples}
 :presenters: lina
@@ -84,8 +84,8 @@ Ich verlasse mich darauf, dass du kommst.
 Wir freuen uns darauf, dass ihr im Sommer kommt.
 : We are looking forward to you coming in the summer.
 
-Sie träumt davon, dass sie ein eigenes Haus hat.
-: She dreams of having her own house.
+Sie träumt davon, dass ihre Tochter studiert.
+: She dreams of her daughter going to university.
 
 Ich bin stolz darauf, dass du die Prüfung bestanden hast.
 : I am proud that you passed the exam.
@@ -102,10 +102,10 @@ Er ist enttäuscht darüber, dass niemand angerufen hat.
 
 ## *da(r)-* before *zu* + infinitive
 
-:::{subtitle} darauf, … zu
+:::{subtitle} „da(r)-“ vor „zu“ + Infinitiv
 :::
 
-When the subject of the main clause is also the subject of the second part, a [*zu* + infinitive](#b1-grammar-infinitiv-mit-zu) group replaces the *dass*-clause. *Da(r)-* stays: *Ich freue mich darauf, dich zu sehen*. With a different subject, *dass* is needed: *Ich freue mich darauf, dass du kommst*,
+When both parts have the same subject, a [*zu* + infinitive](#b1-grammar-infinitiv-mit-zu) group takes the place of the *dass*-clause. *Da(r)-* stays in the main clause,
 
 :::{ol-examples}
 :presenters: sam
@@ -171,7 +171,7 @@ Ich freue mich darauf, mit dir zu reden.
 
 ## *wo(r)-* in indirect questions
 
-:::{subtitle} Ich weiß nicht, worauf …
+:::{subtitle} „wo(r)-“ in indirekten Fragen
 :::
 
 An indirect question inside a sentence uses the same *wo(r)-* word as a direct question, but the verb goes to the end. For a person, the preposition and *wen* or *wem* stay separate: *auf wen*, *mit wem*,
@@ -240,10 +240,10 @@ Ich verstehe nicht, wofür das gut ist.
 
 ## Leaving out *da(r)-*
 
-:::{subtitle} darauf, dass oder nur dass
+:::{subtitle} „da(r)-“ weglassen
 :::
 
-With some verbs, *da(r)-* is optional before a *dass*-clause: *Ich freue mich (darüber), dass du da bist*, *Ich ärgere mich (darüber), dass es regnet*. This is the case with verbs of feeling about something that has already happened. With other verbs, it stays: *Es hängt davon ab, ob …*, *Ich warte darauf, dass …*, *Ich achte darauf, dass …*, *Ich verlasse mich darauf, dass …*. Keeping *da(r)-* is never wrong.
+With some verbs, *da(r)-* is optional before a *dass*-clause: *Ich freue mich (darüber), dass du da bist*, *Ich ärgere mich (darüber), dass es regnet*. This is the case with verbs of feeling, such as *sich freuen* and *sich ärgern*. With other verbs, it stays: *Es hängt davon ab, ob …*, *Ich warte darauf, dass …*, *Ich achte darauf, dass …*, *Ich verlasse mich darauf, dass …*. Keeping *da(r)-* is never wrong.
 
 ## Summary
 
