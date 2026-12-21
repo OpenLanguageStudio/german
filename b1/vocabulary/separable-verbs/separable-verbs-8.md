@@ -67,8 +67,8 @@ Nimmst du bitte ab?
 Mein Mitbewohner nimmt ab, seit er joggt.
 : My flatmate has been losing weight since he started jogging.
 
-Meine Eltern nehmen nicht ab, wenn die Nummer unbekannt ist.
-: My parents don't answer when the number is unknown.
+Viele Leute nehmen nicht ab, wenn die Nummer unbekannt ist.
+: Many people don't answer when the number is unknown.
 
 Nehmt ihr ab, wenn ich anrufe?
 : Will you answer when I call?
@@ -151,7 +151,7 @@ Schlägst du ein Datum vor?
 Mein Professor schlägt ein anderes Thema vor.
 : My professor suggests a different topic.
 
-Wir schlagen Samstag um zehn vor.
+Wir schlagen Samstag um zehn Uhr vor.
 : We suggest Saturday at ten.
 
 Was schlagt ihr für den Abend vor?
@@ -221,7 +221,7 @@ Findet ihr heraus, wann das Spiel anfängt?
 : Will you find out when the game starts?
 
 Ich habe endlich herausgefunden, warum das Programm abstürzt.
-: I've finally found out why the programme crashes.
+: I've finally found out why the program crashes.
 
 Er fand schnell heraus, wo der Fehler lag.
 : He quickly found out where the error was.
