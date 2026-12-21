@@ -1,354 +1,217 @@
 ---
+target-title: Präpositionen mit Genitiv
+skills: [b1-nouns-and-adjectives]
+tags: [preposition, genitive case]
 myst:
   html_meta:
-    description: "B1 grammar: wegen (because of) and trotz (despite) with the genitive case in German, including adjective endings and spoken dative variants."
-    keywords: "german, german learning, b1, grammar, wegen, trotz, genitiv, genitive, prepositions, because of, despite, wegen trotz genitiv"
-    "property=og:title": "wegen und trotz – Because of and Despite (Genitive Prepositions)"
-    "property=og:description": "B1 grammar: wegen (because of) and trotz (despite) with the genitive case in German, including adjective endings and spoken dative variants."
+    description: "German prepositions with the genitive at B1: wegen and trotz, während and innerhalb, the dative in speech, and when to use wegen or weil."
+    keywords: "german genitive prepositions, wegen genitiv, trotz genitiv, während, innerhalb, wegen dem, wegen or weil"
+    "property=og:title": "Präpositionen mit Genitiv: Prepositions with the genitive"
+    "property=og:description": "German prepositions with the genitive at B1: wegen and trotz, während and innerhalb, the dative in speech, and when to use wegen or weil."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b1-grammar-wegen-trotz)=
-# wegen und trotz
+# Prepositions with the genitive
 
-Two of the most useful prepositions in German are {prep}`wegen` ("because of") and {prep}`trotz` ("despite"). Both take the **genitive case** in standard written German, which means the nouns and articles after them change form. Once you get the hang of the genitive endings, you can add more variety and precision to your writing and speech.
+Four common prepositions take the genitive: *wegen*, *trotz*, *während* and *innerhalb*. They give reasons and times.
 
----
+The noun phrase after these prepositions is in the genitive, so the article and the noun change as they do on the genitive page. *Wegen* and *trotz* say why something happens or does not stop. *Während* and *innerhalb* say when. For example,
 
-## wegen + Genitiv
-
-{prep}`wegen` explains the **reason or cause** of something, it answers the question "why?" by pointing to a person, thing, or circumstance. It corresponds to "because of" or "due to" in English.
-
-**Structure:**
-
-> {prep}`wegen` + **genitive noun phrase** (rest of sentence)
-
-The genitive article forms for the noun after **wegen**:
-
-| | Masculine | Feminine | Neuter | Plural |
-|---|---|---|---|---|
-| Definite article | **des** ...-(e)s | **der** | **des** ...-(e)s | **der** |
-| Indefinite article | **eines** ...-(e)s | **einer** | **eines** ...-(e)s | – |
-
-:::{note}
-Masculines and neuters add **-s** (or **-es** for single-syllable nouns) to the noun itself: *der Stau → des Stau**s***, *das Wetter → des Wetter**s***, *der Lärm → des Lärm**es***. Feminines and plurals do not change the noun.
+:::{ol-examples}
+:presenters: max
+{prep}`Wegen` {article}`des` Wetters bleibe ich zu Hause.
+: Because of the weather, I'm staying at home.
 :::
 
-### Examples
+:::{admonition} Prerequisites
+:class: note
+- [Genitive case](#b1-grammar-genitiv)
+:::
+
+## *wegen* & *trotz*
+
+:::{subtitle} because of & despite
+:::
+
+*Wegen* means "because of" and gives a reason. *Trotz* means "despite" and gives a reason that did not stop something. The phrase can stand at the start of the sentence, and then the verb comes second, or after the verb. *Wegen* is also the word for [travel trouble](#b1-how-to-deal-with-travel-trouble), where something is late or cancelled,
+
+:::{ol-examples}
+:presenters: max
+{prep}`Wegen` {article}`des` Streiks fährt kein Zug.
+: Because of the strike, no train is running.
+
+{prep}`Trotz` {article}`des` Regens gehen wir zum Markt.
+: Despite the rain, we're going to the market.
+
+Ich bleibe {prep}`wegen` mein{article}`er` Erkältung zu Hause.
+: I'm staying at home because of my cold.
+:::
+
+and the noun phrase after both takes the genitive endings from the [genitive case](#b1-grammar-genitiv) page, adjective included: *trotz des hohen Preises*.
+
+:::{audio-examples}
+:track: b1/grammar/wegen-trotz
+:presenters: max
+:title: wegen und trotz
+:title-en: because of & despite
+:tags: preposition, reasons and consequences
+
+Wegen des Wetters bleibe ich zu Hause.
+: Because of the weather, I'm staying at home.
+
+Trotz des Wetters gehen wir spazieren.
+: Despite the weather, we're going for a walk.
+
+Wegen des Streiks fährt kein Zug.
+: Because of the strike, no train is running.
+
+Trotz des Regens gehen wir zum Markt.
+: Despite the rain, we're going to the market.
+
+Wegen meiner Erkältung bleibe ich zu Hause.
+: Because of my cold, I'm staying at home.
+
+Ich bleibe wegen meiner Erkältung zu Hause.
+: I'm staying at home because of my cold.
+
+Trotz meiner Erkältung gehe ich zur Arbeit.
+: Despite my cold, I'm going to work.
+
+Wegen eines Problems kommt der Zug später.
+: Because of a problem, the train is coming later.
+
+Wegen der Arbeit habe ich keine Zeit.
+: Because of work, I have no time.
+
+Trotz der Arbeit habe ich Zeit für dich.
+: Despite work, I have time for you.
+
+Wegen des Lärms kann ich nicht schlafen.
+: Because of the noise, I can't sleep.
+
+Wir kommen wegen des Staus zu spät.
+: We're late because of the traffic jam.
+
+Trotz des hohen Preises kaufe ich die Karte.
+: Despite the high price, I'm buying the ticket.
+
+Wegen der langen Arbeit bin ich müde.
+: Because of the long work, I'm tired.
+
+Das Konzert fällt wegen des Sturms aus.
+: The concert is cancelled because of the storm.
+
+Ich bleibe zu Hause, weil ich krank bin.
+: I'm staying at home because I'm ill.
+:::
+
+## *während* & *innerhalb*
+
+:::{subtitle} during & within
+:::
+
+*Während* means "during" and names the time in which something happens. *Innerhalb* means "within" and names a span of time that something must not outlast. *Innerhalb* also names a place, "inside". The time prepositions from [A1](#a1-grammar-prepositions-temporale-praepositionen) {level}`A1` take the dative, and these two take the genitive,
 
 :::{ol-examples}
 :presenters: emilia
-{prep}`Wegen` {article}`des` Regens mussten wir den Ausflug absagen.
-: Because of the rain, we had to cancel the trip.
+{prep}`Während` {article}`des` Urlaubs bin ich nicht im Büro.
+: During the holiday, I'm not in the office.
 
-Er kam zu spät, {prep}`wegen` {article}`des` Staus auf der Autobahn.
-: He arrived late because of the traffic jam on the motorway.
-
-{prep}`Wegen` ihrer Erkältung konnte sie nicht zur Arbeit gehen.
-: Because of her cold, she couldn't go to work.
-
-{prep}`Wegen` {article}`des` lauten Lärms konnte ich kaum schlafen.
-: Because of the loud noise, I could barely sleep.
-
-Er gab seinen Job {prep}`wegen` {article}`der` langen Arbeitszeiten auf.
-: He quit his job because of the long working hours.
-
-Die Veranstaltung wurde {prep}`wegen` eines technischen Problems verschoben.
-: The event was postponed because of a technical problem.
+{prep}`Innerhalb` {article}`eines` Monats bekommen Sie das Geld.
+: You'll get the money within a month.
 :::
 
-:::{tip}
-When the *wegen* phrase comes at the start of the sentence, the subject and verb swap positions, the verb must remain in second place:
+:::{audio-examples}
+:track: b1/grammar/wegen-trotz-zeit
+:presenters: emilia
+:title: während und innerhalb
+:title-en: during & within
+:tags: preposition, time and dates
 
-- *Wegen des Regens **bleibe ich** zu Hause.* (not: Wegen des Regens ich bleibe …)
+Während des Studiums habe ich viel gelesen.
+: During my studies, I read a lot.
+
+Während der Arbeit trinke ich Kaffee.
+: During work, I drink coffee.
+
+Während des Urlaubs bin ich nicht im Büro.
+: During the holiday, I'm not in the office.
+
+Während der Reise schreibe ich Artikel.
+: During the journey, I write articles.
+
+Während der Pause lese ich die Zeitung.
+: During the break, I read the newspaper.
+
+Während des Gesprächs schreibe ich Notizen.
+: During the conversation, I write notes.
+
+Während der Woche arbeite ich viel.
+: During the week, I work a lot.
+
+Während des Films darf man nicht telefonieren.
+: During the film, you must not make phone calls.
+
+Innerhalb einer Woche schicke ich den Text.
+: Within a week, I'll send the text.
+
+Innerhalb eines Monats bekommen Sie das Geld.
+: You'll get the money within a month.
+
+Innerhalb der Öffnungszeiten ist das Büro offen.
+: The office is open within the opening hours.
+
+Innerhalb des Landes gibt es viele Züge.
+: There are many trains within the country.
+
+Innerhalb der Stadt fahre ich mit dem Rad.
+: Within the city, I ride my bike.
+
+Innerhalb des Hauses darf man nicht rauchen.
+: You must not smoke inside the house.
 :::
 
----
+## The dative in speech
 
-## trotz + Genitiv
+*Wegen* and *trotz* are often said with the dative: *wegen dem Wetter*, *trotz dem Regen*. Everyone understands it, but writing and careful speech use the genitive, so *wegen des Wetters* is the form to learn and write. A {term}`feminine` or {term}`plural` noun has the same article in both cases (*wegen der Arbeit*). The difference is only heard with a {term}`masculine` or {term}`neuter` noun.
 
-{prep}`trotz` introduces a **contradiction or concession**, it says that something happens even though there is an obstacle or opposing factor. It corresponds to "despite" or "in spite of" in English.
+## *wegen* or *weil*
 
-**Structure:**
+:::{subtitle} wegen oder weil
+:::
 
-> {prep}`trotz` + **genitive noun phrase** (rest of sentence)
-
-The genitive article forms are the same as for **wegen** (see table above).
-
-### Examples
+*Wegen* is followed by a noun phrase and *weil* by a {term}`clause` with its own verb. Both give the same reason,
 
 :::{ol-examples}
-:presenters: emilia
-{prep}`Trotz` {article}`des` Regens gingen wir spazieren.
-: Despite the rain, we went for a walk.
-
-Sie kam {prep}`trotz` ihrer Müdigkeit zur Party.
-: She came to the party despite her tiredness.
-
-{prep}`Trotz` {article}`des` hohen Preises haben wir die Karte gekauft.
-: Despite the high price, we bought the ticket.
-
-Wir haben das Projekt {prep}`trotz` aller Schwierigkeiten abgeschlossen.
-: We finished the project despite all the difficulties.
-
-{prep}`Trotz` {article}`der` schlechten Nachrichten blieb sie optimistisch.
-: Despite the bad news, she remained optimistic.
-
-Er schaffte die Prüfung {prep}`trotz` seiner kurzen Vorbereitungszeit.
-: He passed the exam despite his short preparation time.
-:::
-
-:::{note}
-Do not confuse {prep}`trotz` + Genitiv with the adverb *trotzdem* ("nevertheless" / "anyway"). They are related in meaning but work very differently: *Trotz des Regens ...* (preposition + noun phrase) vs. *Es regnet. Ich gehe trotzdem.* (adverb in the main clause).
-:::
-
----
-
-## wegen versus weil
-
-Both {prep}`wegen` and {conj}`weil` give a reason, but they work differently. {prep}`wegen` is a **preposition** followed by a noun phrase; {conj}`weil` is a **subordinating conjunction** that introduces a full clause with the verb at the end.
-
-| | Structure | Example |
-|---|---|---|
-| **wegen** | preposition + genitive noun phrase | *Ich bleibe zu Hause **wegen meiner Erkältung**.* |
-| **weil** | conjunction + subject + … + verb (end) | *Ich bleibe zu Hause, **weil ich krank bin**.* |
-
-Both sentences mean the same thing. Use **wegen** when you have a noun phrase; use **weil** when you have a full subject + verb clause.
-
-### Examples
-
-:::{ol-examples}
-:presenters: emilia
-Ich bleibe zu Hause {prep}`wegen` meiner Erkältung.
-: I'm staying home because of my cold.
+:presenters: max
+Ich bleibe {prep}`wegen` meiner Erkältung zu Hause.
+: I'm staying at home because of my cold.
 
 Ich bleibe zu Hause, {conj}`weil` ich krank bin.
-: I'm staying home because I'm sick.
-
-Das Konzert wurde {prep}`wegen` eines Sturms abgesagt.
-: The concert was cancelled because of a storm.
-
-Das Konzert wurde abgesagt, {conj}`weil` ein Sturm drohte.
-: The concert was cancelled because a storm was approaching.
-
-{prep}`Wegen` des Streiks fahren keine Züge.
-: Because of the strike, no trains are running.
-
-Keine Züge fahren, {conj}`weil` die Mitarbeiter streiken.
-: No trains are running because the employees are on strike.
+: I'm staying at home because I'm ill.
 :::
 
-:::{tip}
-In everyday speech, *weil* is more common. Use *wegen* when you want to keep things short and noun-based, for example in news headlines, formal emails, or official notices.
-:::
-
----
-
-## Spoken German: dative variant
-
-In colloquial speech, especially in southern Germany, Austria, and Switzerland, both {prep}`wegen` and {prep}`trotz` are very often followed by the **dative** rather than the genitive:
-
-| Spoken (dative) | Standard written (genitive) |
-|---|---|
-| wegen dem Regen | wegen des Regens |
-| trotz dem Schnee | trotz des Schnees |
-| wegen der Arbeit | wegen der Arbeit *(same, feminine!)* |
-
-:::{note}
-For **feminine and plural nouns**, the dative and genitive article forms happen to look the same (*der* in both cases), so the distinction only shows up clearly with masculine and neuter nouns. In formal writing and exams, always use the **genitive**.
-:::
-
-:::{audio-examples}
-:track: b1/grammar/praposition-wegen
-:presenters: emilia
-:title: Präposition wegen
-:title-en: The Preposition wegen
-:tags: preposition, genitive case, reasons and consequences
-
-Wegen des Regens bleiben wir zu Hause.
-: Because of the rain, we're staying at home.
-
-Wegen der Verspätung kommen wir zu spät.
-: Because of the delay, we're arriving late.
-
-Er konnte wegen des Staus nicht pünktlich sein.
-: He couldn't be punctual because of the traffic jam.
-
-Wegen meiner Erkältung gehe ich nicht zur Arbeit.
-: Because of my cold, I'm not going to work.
-
-Sie ist wegen ihrer Arbeit nach Berlin gezogen.
-: She moved to Berlin because of her work.
-
-Wegen des schlechten Wetters wurde das Spiel abgesagt.
-: Because of the bad weather, the game was canceled.
-
-Ich bin müde wegen der langen Reise.
-: I'm tired because of the long journey.
-
-Wegen eines Unfalls ist die Straße gesperrt.
-: Because of an accident, the road is closed.
-
-Wegen der Kinder können wir nicht laut sein.
-: Because of the children, we can't be loud.
-
-Er hat wegen des Lärms nicht schlafen können.
-: He couldn't sleep because of the noise.
-
-Wegen des Feiertags sind die Geschäfte geschlossen.
-: Because of the holiday, the stores are closed.
-
-Ich komme wegen der Besprechung später.
-: I'm coming later because of the meeting.
-
-Wegen meines Beins kann ich nicht laufen.
-: Because of my leg, I can't walk.
-
-Sie hat wegen ihrer Prüfung keine Zeit.
-: She has no time because of her exam.
-
-Wegen des Preises kaufe ich es nicht.
-: Because of the price, I'm not buying it.
-
-Er ist wegen seiner Leistung befördert worden.
-: He was promoted because of his performance.
-
-Wegen euch müssen wir warten.
-: Because of you, we have to wait.
-
-Wegen der Hitze gehen wir schwimmen.
-: Because of the heat, we're going swimming.
-
-Sie weint wegen des traurigen Films.
-: She's crying because of the sad film.
-
-Wegen meines Fehlers haben wir verloren.
-: Because of my mistake, we lost.
-
-Er ist berühmt wegen seiner Musik.
-: He's famous because of his music.
-
-Wegen des Nebels können wir nichts sehen.
-: Because of the fog, we can't see anything.
-
-Ich freue mich wegen der guten Nachricht.
-: I'm happy because of the good news.
-
-Wegen ihm müssen wir früher gehen.
-: Because of him, we have to leave earlier.
-:::
-
-:::{audio-examples}
-:track: b1/grammar/praposition-trotz
-:presenters: emilia
-:title: Präposition trotz
-:title-en: The Preposition trotz
-:tags: preposition, genitive case
-
-Trotz des Regens gehen wir spazieren.
-: Despite the rain, we're going for a walk.
-
-Trotz der Kälte trägt er keine Jacke.
-: Despite the cold, he's not wearing a jacket.
-
-Sie ist trotz ihrer Krankheit zur Arbeit gegangen.
-: She went to work despite her illness.
-
-Trotz des schlechten Wetters war das Fest schön.
-: Despite the bad weather, the party was nice.
-
-Er ist trotz seiner Probleme glücklich.
-: He's happy despite his problems.
-
-Trotz meiner Angst habe ich es gemacht.
-: Despite my fear, I did it.
-
-Sie lächelt trotz ihrer Schmerzen.
-: She smiles despite her pain.
-
-Trotz der Verspätung sind wir pünktlich angekommen.
-: Despite the delay, we arrived on time.
-
-Er lernt weiter trotz seiner Müdigkeit.
-: He continues studying despite his tiredness.
-
-Sie fährt Fahrrad trotz des Windes.
-: She rides her bicycle despite the wind.
-
-Trotz seines Alters ist er sehr fit.
-: Despite his age, he's very fit.
-
-Wir haben Spaß trotz des Stresses.
-: We're having fun despite the stress.
-
-Trotz der hohen Kosten kaufen wir es.
-: Despite the high costs, we're buying it.
-
-Er ist freundlich trotz seiner schlechten Laune.
-: He's friendly despite his bad mood.
-
-Trotz meiner Bitte ist er gegangen.
-: Despite my request, he left.
-
-Sie arbeitet trotz ihrer Erkältung.
-: She works despite her cold.
-
-Trotz des Verbots rauchen manche Leute hier.
-: Despite the ban, some people smoke here.
-
-Wir gehen schwimmen trotz des kalten Wassers.
-: We're going swimming despite the cold water.
-
-Trotz allem bin ich optimistisch.
-: Despite everything, I'm optimistic.
-
-Trotz des Verkehrs sind wir rechtzeitig da.
-: Despite the traffic, we're there on time.
-
-Er joggt trotz des Schnees.
-: He jogs despite the snow.
-
-Trotz ihrer Müdigkeit hilft sie mir.
-: Despite her tiredness, she helps me.
-
-Wir machen weiter trotz der Schwierigkeiten.
-: We continue despite the difficulties.
-
-Trotz seines Erfolgs bleibt er bescheiden.
-: Despite his success, he remains modest.
-:::
-
----
+and in speech *weil* is the more common one. The clause with *weil* is taught on [Reason, result & concession](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv).
 
 ## Summary
+
+:::{important}
+*Wegen*, *trotz*, *während* and *innerhalb* take the {term}`genitive <genitive case>`: *wegen **des** Wetters*.
+:::
 
 :::{admonition} Key points
 :class: note
 
-- *wegen + Genitiv* = because of (gives a reason)
-- *trotz + Genitiv* = despite / in spite of (introduces a contrasting fact)
-- Masculine and neuter nouns add **-(e)s** in the genitive: *des Regen**s***, *des Wetter**s***
-- Adjectives after a definite or indefinite article in the genitive **always end in -en**: *wegen des schlechten Wetters*
-- In spoken German, dative is widely used instead: *wegen dem Regen*, *trotz dem Schnee*
+- *Wegen* "because of" gives a reason. *Trotz* "despite" gives a reason that did not stop something.
+- *Während* "during" names the time in which something happens. *Innerhalb* "within" names a span of time.
+- In speech, *wegen* and *trotz* often take the dative. Writing uses the genitive.
+- *Wegen* is followed by a noun phrase, *weil* by a clause: *wegen meiner Erkältung*, *weil ich krank bin*.
 :::
-
-:::{admonition} Common mistakes
-:class: caution
-
-- *wegen dem Regen* (in writing) → **wegen des Regens** (genitive in standard German; dative is only for speech)
-- *trotz dem schlechten Wetter* (in writing) → **trotz des schlechten Wetters** (genitive required)
-- *wegen des schlechte Wetter* → **wegen des schlechten Wetters** (adjective must end in **-en** after a genitive article)
-- *wegen des Regen* → **wegen des Regens** (masculine noun needs the **-s** ending in the genitive)
-- *Es regnet, wegen des Regens* → **Wegen des Regens** …  (*wegen* is a preposition, not a connector between two clauses, use *weil* for a clause)
-- *Wegen des Regens, ich bleibe zu Hause.* → **Wegen des Regens bleibe ich zu Hause.** (verb stays in second position, no comma after the preposition phrase)
-:::
-
----
 
 ## Related articles
 
 :::{related-articles}
-b1-how-to-give-reasons
-b1-grammar-genitiv
-b1-grammar-konzessiv-nebensaetze
+a1-grammar-prepositions-temporale-praepositionen
 :::
