@@ -46,8 +46,8 @@ Eis ist hart.
 Das Brot von gestern ist hart.
 : Yesterday's bread is hard.
 
-Eiche ist hartes Holz.
-: Oak is hard wood.
+Eiche ist ein hartes Holz.
+: Oak is a hard wood.
 
 Ein Kissen ist weich.
 : A pillow is soft.
@@ -103,8 +103,8 @@ Eine Nadel ist spitz.
 Ein Bleistift ist spitz.
 : A pencil is pointed.
 
-Ein Kaktus ist spitz.
-: A cactus is prickly.
+Ein Hai hat spitze Zähne.
+: A shark has pointed teeth.
 
 Der Turm hat ein spitzes Dach.
 : The tower has a pointed roof.
