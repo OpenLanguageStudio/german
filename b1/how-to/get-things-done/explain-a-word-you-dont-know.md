@@ -5,7 +5,7 @@ skills: [b1-get-things-done, b1-clauses]
 myst:
   html_meta:
     description: "How to explain a missing word in German: Mir fällt das Wort nicht ein, Das ist so ein Ding, mit dem man … and Weißt du, was ich meine?"
-    keywords: "explain a word you don't know in german, mir fällt das wort nicht ein, das ist so ein ding, das ist so eine art, weißt du was ich meine, wie heißt das noch mal"
+    keywords: "explain a missing word in german, mir fällt das wort nicht ein, das ist so ein ding, das ist so eine art, weißt du was ich meine, wie heißt das noch mal"
     "property=og:title": "Explain a missing word"
     "property=og:description": "How to explain a missing word in German: Mir fällt das Wort nicht ein, Das ist so ein Ding, mit dem man … and Weißt du, was ich meine?"
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (b1-how-to-explain-a-word-you-dont-know)=
 # Explain a missing word
 
-To explain a word you don't know in German, the trick is to keep talking. Say that the word is missing, describe the thing and check that the other person has understood.
+To explain a missing word in German, the trick is to keep talking. The speaker says that the word is missing, describes the thing and checks that the other person has understood.
 
 Asking what a word means or how to say it is in [Ask for help and clarification](#a1-how-to-ask-for-help-and-clarification) {level}`A1`.
 
@@ -34,7 +34,6 @@ Everyone loses a word sometimes, in any language. *Mir fällt das Wort nicht ein
 | {stack}`Ich weiß nicht, wie man das nennt. \| I don't know what it's called.` | for a word never learned; the verb is last |
 | {stack}`Ich habe das Wort gerade nicht. \| I haven't got the word right now.` | short and casual |
 | {stack}`Es liegt mir auf der Zunge. \| It's on the tip of my tongue.` | a set phrase |
-| {stack}`Wie sagt man das auf Deutsch? \| How do you say that in German?` | recap from A1 |
 
 :::{audio-examples}
 :track: b1/how-to/explain-a-word-you-dont-know
@@ -95,9 +94,25 @@ Wie sagt man das noch mal auf Deutsch?
 
 ## Describing the thing
 
-When the word is missing, a description is the way round. *Das ist so ein Ding, mit dem man …* uses a {term}`relative clause`. The {term}`pronoun` matches the {term}`gender` of *das Ding*. *Mit* puts it in the {term}`dative case`, so *mit dem*. After *etwas*, the pronoun is *was*: *Das ist etwas, was man im Bad braucht.* Both are in [relative clauses](#b1-grammar-relativsaetze).
+When the word is missing, a description is the way round. *Das ist so ein Ding, mit dem man …* uses a {term}`relative clause`. The {term}`pronoun` matches the {term}`gender` of *das Ding*. *Mit* puts it in the {term}`dative case`, so *mit dem*. After *etwas*, the pronoun is *was*,
 
-*Das ist so eine Art …* and *Das ist so ähnlich wie …* compare with something known, and *das Gegenteil von …* describes by contrast. *So einer* or *so eins* stand for "one like that": *Ich brauche so einen.* They are in [articles as pronouns](#b1-grammar-artikelwoerter-als-pronomen).
+:::{ol-examples}
+:presenters: roman
+Das ist etwas, {pronoun}`was` man im Bad braucht.
+: It's something you need in the bathroom.
+:::
+
+Both are in [relative clauses](#b1-grammar-relativsaetze).
+
+*Das ist so eine Art …* and *Das ist so ähnlich wie …* compare with something known, and *das Gegenteil von …* describes by contrast. *So einer* or *so eins* stand for "one like that",
+
+:::{ol-examples}
+:presenters: roman
+Ich brauche {pronoun}`so einen` für die Kamera.
+: I need one like that for the camera.
+:::
+
+They are in [articles as pronouns](#b1-grammar-artikelwoerter-als-pronomen).
 
 A word can also be built. *-er* often names a tool: *öffnen* gives *ein Öffner*, and with the thing opened, *der Dosenöffner*. A built word is a good guess, and it explains how German [forms words](#b1-grammar-nouns-wortbildung).
 
@@ -109,7 +124,7 @@ A word can also be built. *-er* often names a tool: *öffnen* gives *ein Öffner
 | {stack}`Das ist so ähnlich wie … \| It's similar to …` | compares with a known word |
 | {stack}`das Gegenteil von … \| the opposite of …` | *von* plus dative |
 | {stack}`Ich brauche so einen / so eine / so eins. \| I need one like that.` | the gender follows the missing word |
-| {stack}`ein Öffner / ein Schneider \| an opener / a cutter` | *-er* names a tool or a person; a built guess |
+| {stack}`ein Öffner / ein Wecker \| an opener / an alarm clock` | *-er* on a verb stem often names a tool: *wecken* gives *Wecker* |
 | {stack}`Es ist aus … und man benutzt es für … \| It's made of … and used for …` | material and use |
 
 :::{ol-examples}
@@ -192,7 +207,6 @@ A description only works if it lands. *Weißt du, was ich meine?* checks, and th
 | {stack}`Ach, du meinst …! \| Oh, you mean …!` | said by the helper when the word is found |
 | {stack}`Genau, das meine ich. \| Exactly, that's what I mean.` | confirms |
 | {stack}`Nein, nicht ganz. \| No, not quite.` | the description needs more |
-| {stack}`Meinst du den Dosenöffner? \| Do you mean the can opener?` | recap from A1 |
 
 :::{audio-examples}
 :track: b1/how-to/explain-a-word-you-dont-know-checking
