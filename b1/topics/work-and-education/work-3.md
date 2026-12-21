@@ -106,8 +106,8 @@ Sie beschäftigt aber nur zwei feste Angestellte.
 Ein Angestellter bekommt jeden Monat ein festes Gehalt.
 : An employee gets a fixed salary every month.
 
-Eine Angestellte im Büro hat meistens einen Vertrag ohne Ende.
-: A woman who is an office employee usually has a contract with no end date.
+Eine Angestellte im Büro hat meistens einen unbefristeten Vertrag.
+: A woman who is an office employee usually has a permanent contract.
 
 Mein erster Vertrag war befristet und lief nur ein Jahr.
 : My first contract was fixed-term and ran for only one year.
@@ -220,8 +220,8 @@ Für Studenten ist eine Beschäftigung neben dem Studium ganz normal.
 Ein Unternehmen kann mich nicht jeden Tag beschäftigen, wenn ich Vorlesungen habe.
 : A company can't keep me busy every day when I have lectures.
 
-Deshalb haben wir meine Arbeitszeit auf zwei Tage in der Woche befristet.
-: That's why we limited my working hours to two days a week for now.
+Deshalb arbeite ich nur an den Tagen ohne Vorlesungen.
+: That's why I only work on the days without lectures.
 
 Ich wünsche mir später eine Stelle mit einem guten Lohn und festen Zeiten.
 : Later I'd like a job with good pay and fixed hours.
