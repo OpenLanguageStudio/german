@@ -129,3 +129,10 @@ The sentences in the track above are based on the questions below. They come fro
 8. {stack}`Wo können Sie sich in Berlin über politische Themen informieren? | Where can you find out about political topics in Berlin?`
 9. {stack}`Wie nennt man den Regierungschef / die Regierungschefin des Stadtstaates Berlin? | What is the head of government of the city state of Berlin called?`
 10. {stack}`Welchen Senator / welche Senatorin hat Berlin nicht? | Which senator does Berlin not have?`
+
+## Related articles
+
+:::{related-articles}
+citizenship-federal-states-index
+citizenship-federalism
+:::
