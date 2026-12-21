@@ -86,7 +86,7 @@ Ich habe mich in den letzten Jahren sehr entwickelt.
 Mit fünf bin ich nach Berlin gekommen, und ich habe viel erlebt.
 : I came to Berlin when I was five, and I've experienced a lot.
 
-An die lange Reise erinnere ich mich nur in Stücken.
+An die lange Reise erinnere ich mich nur in Bruchstücken.
 : I only remember the long journey in pieces.
 
 Eine Erinnerung ist ganz deutlich: der Geruch im Bus.
@@ -98,8 +98,8 @@ Andere Erinnerungen kenne ich nur von Fotos.
 Meine Großeltern in Damaskus zeigen mir bei Videoanrufen alte Bilder.
 : My grandparents in Damascus show me old pictures on video calls.
 
-Damals war alles ein Abenteuer, hat meine Mutter gesagt, aber für sie war es hart.
-: Back then everything was an adventure, my mother said, but for her it was hard.
+Meine Mutter sagt: Für dich war damals alles ein Abenteuer.
+: My mother says: back then everything was an adventure for you.
 
 Für mich war es ein Abenteuer, für sie war es eine Herausforderung.
 : For me it was an adventure, for her it was a challenge.
@@ -110,7 +110,7 @@ Meine Mutter hat ihr Ziel erreicht: Sie ist heute Krankenschwester in Steglitz.
 Dafür hat sie drei Jahre gebraucht.
 : She needed three years for it.
 
-Ihre Karriere hat in Damaskus angefangen und in Berlin weitergemacht.
+Ihre Karriere hat in Damaskus angefangen und ist in Berlin weitergegangen.
 : Her career began in Damascus and carried on in Berlin.
 
 Ich bin stolz auf ihren Erfolg.
