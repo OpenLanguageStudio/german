@@ -1,189 +1,205 @@
 ---
+target-title: Adjektive als Nomen
+skills: [b1-nouns-and-adjectives]
+tags: [adjective, declension]
 myst:
   html_meta:
-    description: "B1: Adjektive als Nomen, learn how German adjectives become nouns, how to use der/die Bekannte, das Neue, etwas Schönes, and how to decline them correctly."
-    keywords: "german, german learning, b1, grammar, adjectives as nouns, nominalized adjectives, Adjektive als Nomen, substantivierte Adjektive, Bekannte, Verwandte, Angestellte, Fremde, Jugendliche, declension, Deklination"
-    "property=og:title": "Adjektive als Nomen – Nominalized Adjectives in German"
-    "property=og:description": "B1: Learn how German adjectives become nouns, der/die Bekannte, das Neue, etwas Schönes, and how to decline them correctly."
+    description: "German adjectives as nouns at B1: der Deutsche, ein Deutscher, die Bekannte, and participles such as der Angestellte and die Reisenden, with their endings."
+    keywords: "german adjectives as nouns, adjektive als nomen, der deutsche ein deutscher, der angestellte, die reisenden, der bekannte"
+    "property=og:title": "Adjektive als Nomen: Adjectives as nouns"
+    "property=og:description": "German adjectives as nouns at B1: der Deutsche, ein Deutscher, die Bekannte, and participles such as der Angestellte and die Reisenden, with their endings."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b1-grammar-adjektive-als-nomen)=
-# Adjektive als Nomen
+# Adjectives as nouns
 
-In German, any adjective can be turned into a noun just by capitalizing it. These **nominalized adjectives** (*substantivierte Adjektive*) name people by a characteristic – *der Bekannte* (the male acquaintance), *die Angestellte* (the female employee), or express abstract qualities like *das Neue* (the new thing) or *das Beste* (the best). The key insight is that these new nouns still **decline exactly like adjectives**: their endings follow the same rules as ordinary adjective declension.
+German adjectives as nouns name people, as in *der Deutsche* and *die Bekannte*. They are written with a capital letter and keep their adjective endings.
 
----
-
-## Forming nominalized adjectives
-
-Any German adjective can become a noun by capitalizing it and using it with the right article. The gender follows logically:
-
-- **Masculine** (der): refers to a male person
-- **Feminine** (die): refers to a female person
-- **Neuter** (das): refers to an abstract idea or quality
-- **Plural** (die): refers to a group of people
-
-Here are some of the most common nominalized adjectives you will encounter at B1 level:
-
-| Adjective | Noun (m./f.) |
-|---|---|
-| bekannt | {stack}`der/die Bekannte \| the acquaintance` |
-| verwandt | {stack}`der/die Verwandte \| the relative` |
-| angestellt | {stack}`der/die Angestellte \| the employee` |
-| fremd | {stack}`der/die Fremde \| the stranger` |
-| erwachsen | {stack}`der/die Erwachsene \| the adult` |
-| arbeitslos | {stack}`der/die Arbeitslose \| the unemployed person` |
-| jugendlich | {stack}`der/die Jugendliche \| the young person / teenager` |
+The noun *Deutsche* is the adjective *deutsch* "German" with a capital letter. It names a person, and it still changes its ending with the article, as an adjective does. *Der Deutsche* "the German man" becomes *ein Deutscher* "a German man", with *-r* where *ein* has no ending. The same holds for {term}`participles` used as nouns, such as *die Angestellte* "the employee". For example,
 
 :::{ol-examples}
-:presenters: emilia
-Das ist **meine Bekannte**, sie wohnt im selben Haus wie ich.
-: This is my acquaintance, she lives in the same building as me.
-
-Ich habe gestern **einen Verwandten** aus Wien besucht.
-: I visited a relative from Vienna yesterday.
-
-**Viele Jugendliche** in unserer Stadt treffen sich am Wochenende im Park.
-: Many young people in our city meet in the park at weekends.
-
-**Das Neue** an diesem Kurs ist die Online-Plattform.
-: The new thing about this course is the online platform.
-
-Der Direktor hat **den Angestellten** für seine gute Arbeit gelobt.
-: The director praised the employee for his good work.
+:presenters: deniz
+Ein Deutsch{adj}`er` wohnt im Haus nebenan.
+: A German man lives in the house next door.
 :::
 
-:::{tip}
-When you look up one of these words in a German dictionary, you will see an entry like **der/die Bekannte**. This notation signals a nominalized adjective – *der* for a male person, *die* for a female person, and their forms change with the article and case just like any adjective.
+:::{admonition} Prerequisites
+:class: note
+- [Adjective endings](#a2-grammar-adjectives-adjektivendungen) {level}`A2`
 :::
 
----
+## Adjectives that name people
 
-## Declension after an article or possessive
+The {term}`gender` of the noun follows the person: *der Deutsche* is a man, *die Deutsche* is a woman, and *die Deutschen* are several people. The ending is the one an adjective takes in the same place, so it depends on the article. After *der* the ending is *-e* or *-en*. After *ein* the {term}`masculine` {term}`nominative case` takes *-er*. The table sets the two side by side, with the endings that change in bold. A dictionary lists such a noun with both articles, *der/die Bekannte*.
 
-Nominalized adjectives decline exactly like regular adjectives placed before a noun. Which endings they take depends on what word precedes them. There are two patterns to know here.
+| | After *der* | After *ein* |
+|---|---|---|
+| Masculine nominative | der Deutsch**e** | ein Deutsch**er** |
+| Masculine accusative | den Deutsch**en** | einen Deutsch**en** |
+| Feminine nominative | die Deutsch**e** | eine Deutsch**e** |
+| Plural nominative | die Deutsch**en** | keine Deutsch**en** |
 
-**After a definite article** (der, die, das, die), or after *dieser/jeder/alle/alles*, the adjective takes **weak endings**: mostly -en, with -e in the nominative singular (all genders) and the accusative feminine and neuter.
-
-| | Masculine | Feminine | Neuter | Plural |
-|---|---|---|---|---|
-| Nom. | der Bekannt**e** | die Bekannt**e** | das Neu**e** | die Bekannt**en** |
-| Akk. | den Bekannt**en** | die Bekannt**e** | das Neu**e** | die Bekannt**en** |
-| Dat. | dem Bekannt**en** | der Bekannt**en** | dem Neu**en** | den Bekannt**en** |
-| Gen. | des Bekannt**en** | der Bekannt**en** | des Neu**en** | der Bekannt**en** |
-
-**After an indefinite article** (ein/eine), or after a possessive (*mein, dein, unser…*) or *kein/keine*, the adjective takes **mixed endings**: the same as above in most forms, except the masculine nominative changes to -er and the neuter nominative and accusative change to -es.
-
-| | Masculine | Feminine | Neuter | Plural |
-|---|---|---|---|---|
-| Nom. | ein Bekannt**er** | eine Bekannt**e** | ein Neu**es** | keine Bekannt**en** |
-| Akk. | einen Bekannt**en** | eine Bekannt**e** | ein Neu**es** | keine Bekannt**en** |
-| Dat. | einem Bekannt**en** | einer Bekannt**en** | einem Neu**en** | keinen Bekannt**en** |
-| Gen. | eines Bekannt**en** | einer Bekannt**en** | eines Neu**en** | keiner Bekannt**en** |
-
-Examples:
+Other adjectives that name people work the same way, for example *der Bekannte* "the acquaintance", *der Verwandte* "the relative" and *der Erwachsene* "the adult". The {term}`plural` of *der Jugendliche* is *die Jugendlichen*. For example,
 
 :::{ol-examples}
-:presenters: emilia
-**Der Bekannte** meiner Mutter ist Zahnarzt.
-: My mother's acquaintance is a dentist. (Nom., masculine, after _der_)
-
-Ich habe **die Angestellte** an der Kasse gefragt.
-: I asked the employee at the checkout. (Akk., feminine, after _die_)
-
-Wir haben **dem Fremden** den Weg durch die Stadt erklärt.
-: We explained the way through the city to the stranger. (Dat., masculine, after _dem_)
-
-Ich habe **eine Verwandte** in Hamburg.
-: I have a relative (f.) in Hamburg. (Nom., feminine, after _eine_)
-
-Er ist **ein Angestellter** bei der Stadtverwaltung.
-: He is an employee at the city council. (Nom., masculine, after _ein_)
-
-**Meine Verwandten** kommen dieses Jahr nicht zu Besuch.
-: My relatives are not coming to visit this year. (Nom., plural, after _meine_)
+:presenters: deniz
+Ich habe viele Verwandt{adj}`e` in Kreuzberg.
+: I have many relatives in Kreuzberg.
 :::
 
-:::{note}
-The two patterns differ in only three spots: masculine nominative (-er instead of -e) and neuter nominative/accusative (-es instead of -e). All other forms are identical. After *alles* (Type 1), the neuter takes -e: **alles Gute**, the classic phrase for birthday wishes.
+*Viele* stands before a plural with no article, so *Verwandte* takes *-e*, as an adjective with no article does.
+
+:::{audio-examples}
+:track: b1/grammar/adjektive-als-nomen
+:presenters: deniz
+:title: Adjektive als Nomen
+:title-en: Adjectives as nouns
+:tags: adjective, declension
+
+Ein Deutscher wohnt im Haus nebenan.
+: A German man lives in the house next door.
+
+Der Deutsche im Laden kauft ein Handy.
+: The German man in the shop is buying a phone.
+
+Ich kenne einen Deutschen aus Hamburg.
+: I know a German man from Hamburg.
+
+Wir sprechen mit dem Deutschen.
+: We're talking to the German man.
+
+Die Deutsche am Telefon will einen Termin.
+: The German woman on the phone wants an appointment.
+
+Das ist ein Bekannter von mir.
+: That's an acquaintance of mine.
+
+Mein Bekannter repariert Handys.
+: My acquaintance repairs phones.
+
+Ich treffe meine Bekannte im Café.
+: I'm meeting my acquaintance at the café.
+
+Ein Verwandter wohnt in Istanbul.
+: A relative lives in Istanbul.
+
+Mein Verwandter hat einen Laden.
+: My relative has a shop.
+
+Ich habe viele Verwandte in Kreuzberg.
+: I have many relatives in Kreuzberg.
+
+Die Verwandten kommen am Sonntag.
+: The relatives are coming on Sunday.
+
+Ein Fremder steht vor dem Laden.
+: A stranger is standing in front of the shop.
+
+Die Erwachsenen trinken Tee.
+: The adults are drinking tea.
+
+Die Jugendlichen spielen draußen Fußball.
+: The young people are playing football outside.
+
+Meine Eltern sind keine Fremden hier.
+: My parents aren't strangers here.
 :::
 
----
+## Participles as nouns
 
-## After etwas, nichts, and in the plural without an article
+:::{subtitle} Partizipien als Nomen
+:::
 
-When there is no article or article-like word at all, nominalized adjectives take **strong endings**, the adjective itself carries the full grammatical information.
-
-At B1 level, this matters in two main contexts:
-
-**After etwas and nichts**, the nominalized adjective is always **neuter** (regardless of whether you are talking about a person or a thing), and takes -es in the nominative and accusative:
-
-| | Example |
-|---|---|
-| Nominative | nichts Besonder**es**, etwas Neu**es** |
-| Accusative | etwas Gut**es**, etwas Interessant**es** |
-| Dative | mit etwas Gut**em** |
-
-**In the plural without an article**, or after *viele, einige, andere, mehrere*, the adjective takes strong plural endings:
-
-| | Example |
-|---|---|
-| Nominative | viele Arbeitslos**e**, einige Fremde |
-| Accusative | einige Bekannt**e** |
-| Dative | mit vielen Erwachsen**en** |
-
-Examples:
+A [participle used as an adjective](#b1-grammar-partizip-als-adjektiv) can name a person too. Both kinds follow the same rules as *Deutsche*. *Der Angestellte* comes from the Partizip II *angestellt*, and *der Reisende* "the traveller" comes from the Partizip I *reisend*. *Der Verantwortliche* "the person in charge" is an adjective, and it is the form to ask for in a [complaint](#b1-how-to-make-a-complaint). For example,
 
 :::{ol-examples}
-:presenters: emilia
-Hast du **etwas Gutes** zum Abendessen mitgebracht?
-: Did you bring something good for dinner? (neuter Akk., after _etwas_ → -es)
-
-**Nichts Besonderes** ist heute passiert.
-: Nothing special happened today. (neuter Nom., after _nichts_ → -es)
-
-Er hat uns **etwas Interessantes** aus seiner Reise erzählt.
-: He told us something interesting from his trip. (neuter Akk., after _etwas_ → -es)
-
-**Viele Arbeitslose** suchen gerade eine neue Stelle.
-: Many unemployed people are currently looking for a new position. (plural Nom., after _viele_ → -e)
-
-**Einige Bekannte** haben mich gestern Abend angerufen.
-: A few acquaintances called me yesterday evening. (plural Nom., after _einige_ → -e)
+:presenters: lina
+Ich möchte mit dem Verantwortlich{adj}`en` sprechen.
+: I'd like to speak to the person in charge.
 :::
 
-:::{warning}
-After **etwas** and **nichts**, the nominalized adjective is **always neuter**, regardless of context. Always use the -es ending: *etwas Gutes*, *nichts Neues*, *etwas Interessantes*. Never say *etwas Gute* or *etwas Guter*.
-:::
+*Mit* takes the {term}`dative case` and *Verantwortliche* is masculine, so the noun takes *-en*, as after *dem*.
 
----
+:::{audio-examples}
+:track: b1/grammar/adjektive-als-nomen-partizipien
+:presenters: lina
+:title: Partizipien als Nomen
+:title-en: Participles as nouns
+:tags: adjective, declension
+
+Die Angestellte am Empfang hilft Ihnen.
+: The employee at reception will help you.
+
+Ich bin Angestellte in einer Praxis.
+: I'm an employee at a practice.
+
+Er ist Angestellter bei der Stadt.
+: He's an employee of the city.
+
+Der Angestellte bringt die Unterlagen.
+: The employee brings the documents.
+
+Ich spreche mit der Angestellten.
+: I'm talking to the employee.
+
+Die Angestellten arbeiten bis fünf Uhr.
+: The employees work until five o'clock.
+
+Die Reisenden warten am Bahnhof.
+: The travellers are waiting at the station.
+
+Ein Reisender sucht den Weg zum Gleis.
+: A traveller is looking for the way to the platform.
+
+Wir helfen den Reisenden.
+: We're helping the travellers.
+
+Ich möchte mit dem Verantwortlichen sprechen.
+: I'd like to speak to the person in charge.
+
+Die Verantwortliche kommt gleich.
+: The person in charge is coming in a moment.
+
+Ich suche den Verantwortlichen für das Büro.
+: I'm looking for the person in charge of the office.
+
+Wer ist hier der Verantwortliche?
+: Who's the person in charge here?
+
+Der Verletzte wartet in der Notaufnahme.
+: The injured man is waiting in the emergency room.
+
+Die Verletzten brauchen schnell einen Arzt.
+: The injured need a doctor quickly.
+
+Wir kümmern uns um die Angestellten.
+: We're looking after the employees.
+:::
 
 ## Summary
 
+:::{important}
+A noun made from an adjective or a participle keeps the adjective endings, so the ending changes with the article.
+:::
+
 :::{admonition} Key points
 :class: note
-- Nominalized adjectives are capitalized and decline exactly like regular adjectives, the ending follows the article type and case
-- After **der/die/das**, dieser, alle, alles → weak endings: Nom. sing. and Akk. f./n. = **-e**; all other forms = **-en**
-- After **ein/eine**, possessives (mein, dein…), kein → mixed endings: Nom. masc. = **-er**; Nom./Akk. neut. = **-es**; rest = same as weak
-- After **etwas/nichts** → always neuter **-es**: etwas Gutes, nichts Neues
-- Common people-nouns: der/die Bekannte, Verwandte, Angestellte, Fremde, Jugendliche, Arbeitslose
+
+- These nouns are written with a capital letter and name a person: *der Deutsche*, *die Bekannte*, *der Angestellte*, *die Reisenden*.
+- After *der* the ending is *-e* or *-en*, and after *ein* the masculine nominative takes *-er*: *ein Deutscher*. See the [adjective endings](#a2-grammar-adjectives-adjektivendungen) {level}`A2`.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
-- *das ist ein bekannter hier* → Das ist ein **Bekannter** hier. (nominalized adjectives are nouns, always capitalize)
-- *ein Bekannte* → ein **Bekannter** (masc. Nom. after *ein* = **-er**, not *-e*)
-- *meine Verwandte* (plural) → meine **Verwandten** (plural after possessives = **-en**)
-- *etwas Gute* → etwas **Gutes** (after *etwas/nichts*, always neuter: use **-es**)
-- *Das ist das Neue im Büro.* (pointing at a person) → Das ist der **Neue** im Büro. (neuter is for abstract ideas, not people)
-:::
 
----
+- **Leaving out the ending after *ein*.** *Ein* has no ending in the masculine nominative, so the noun shows it. *\*Ein Deutsche* → ein Deutsch**er**.
+:::
 
 ## Related articles
 
 :::{related-articles}
 a2-grammar-adjectives-adjektivendungen
-b1-grammar-n-deklination
+a2-grammar-pronouns-pronomen-alles-etwas-nichts
 :::
