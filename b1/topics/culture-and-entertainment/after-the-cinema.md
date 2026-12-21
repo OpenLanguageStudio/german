@@ -7,7 +7,7 @@ tags: [media, leisure, informal]
 myst:
   html_meta:
     description: "B1 German situation: walking home from the cinema, Sarah tells Sam, who missed the film, what it is about, what she thought and whether he should see it."
-    keywords: "after the cinema, retell a film, plot, Handlung, Hauptfigur, Mir hat gefallen, empfehlen, Kino"
+    keywords: "after the cinema, plot, Hauptfigur, Mir hat gefallen, empfehlen, Kino"
     "property=og:title": "After the cinema"
     "property=og:description": "B1 German situation: walking home from the cinema, Sarah tells Sam, who missed the film, what it is about, what she thought and whether he should see it."
     "property=og:type": "article"
