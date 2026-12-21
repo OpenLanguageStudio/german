@@ -361,5 +361,5 @@ The relative pronoun takes its gender and number from the noun, and its case fro
 
 :::{related-articles}
 a2-grammar-prepositions-verben-mit-praeposition
-b1-grammar-relativsaetze-was-wo
+b1-grammar-relativsaetze
 :::

@@ -198,6 +198,6 @@ b2-grammar-wortstellung-im-satz
 b2-grammar-zweiteilige-konnektoren
 b2-grammar-negation
 b1-grammar-infinitiv-mit-zu
-b1-how-to-talk-about-goals-and-purpose
+a2-how-to-explain-a-choice
 b2-grammar-das-wort-es
 :::

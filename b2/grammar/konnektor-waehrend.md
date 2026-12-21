@@ -166,5 +166,5 @@ b2-grammar-wortstellung-im-satz
 b2-grammar-praepositionen-mit-genitiv
 b2-grammar-vergleichssaetze
 b1-grammar-temporal-nebensaetze
-b1-grammar-konzessiv-nebensaetze
+b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv
 :::
