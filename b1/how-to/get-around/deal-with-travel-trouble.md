@@ -18,13 +18,6 @@ When there is travel trouble in German, three things matter: what happened, what
 
 A missed connection, a cancelled flight, lost luggage and a breakdown all follow the same pattern, at a counter or on the phone. First the facts, then the options, then the paper that proves it. [Understand delays and changes](#a2-how-to-understand-delays-and-changes) {level}`A2` covers the announcement. Here the traveller has to act on it. Staff use *Sie*, and so does the traveller.
 
-:::{admonition} When to use it
-:class: note
-- [Car breakdown](#b1-topics-car-breakdown)
-- [Lost luggage](#b1-topics-lost-luggage)
-- [Missed connection](#b1-topics-missed-connection)
-:::
-
 ## Explaining what went wrong
 
 The first sentences say what happened. For a cancelled flight German uses the [passive in the Präteritum](#b1-grammar-passiv-praeteritum): *Mein Flug wurde gestrichen*. For a missed train it uses *weil* and the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1`: *Ich habe meinen Anschluss verpasst, weil mein Zug Verspätung hatte*. A breakdown also needs the place, since the helper has to find the car.

@@ -18,12 +18,6 @@ To retell a film in German, the speaker says what it is about, tells the plot an
 
 The plot is told in the present tense, whatever tense the book or film uses. The story of what happened to the speaker is a different task: [Tell a story](#b1-how-to-tell-past-events-in-order) uses the Präteritum.
 
-:::{admonition} When to use it
-:class: note
-- [After the cinema](#b1-topics-after-the-cinema)
-- [Book club evening](#b1-topics-book-club-evening)
-:::
-
 ## Saying what it is about
 
 The first sentence gives the topic, the main character and the setting. A character is usually introduced with a [relative clause](#b1-grammar-relativsaetze): *eine Frau, die …*. The verb stands at the end of that part.

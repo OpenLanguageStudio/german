@@ -18,11 +18,6 @@ To explain a missing word in German, the trick is to keep talking. The speaker s
 
 Asking what a word means or how to say it is in [Ask for help and clarification](#a1-how-to-ask-for-help-and-clarification) {level}`A1`.
 
-:::{admonition} When to use it
-:class: note
-- [Internship at the practice](#b1-topics-internship-at-the-practice)
-:::
-
 ## When the word won't come
 
 Everyone loses a word sometimes, in any language. *Mir fällt das Wort nicht ein* says so, and *Wie heißt das noch mal?* asks the listener for it. If the word has never been learned, *Ich weiß nicht, wie man das nennt* is the honest version.

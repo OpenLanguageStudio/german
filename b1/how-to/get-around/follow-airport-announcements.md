@@ -18,11 +18,6 @@ Airport announcements in German come at normal speed and over noise. A traveller
 
 Announcements use a fixed set of sentences, and the same words come back every time. [Understand signs and announcements](#a1-how-to-understand-signs-and-announcements) {level}`A1` covers the basic station announcement, and [Understand delays and changes](#a2-how-to-understand-delays-and-changes) {level}`A2` adds delays. This page goes on to the calls at the gate, on board and at the baggage belt. The phrases below are written as the announcer says them. The listening job is the same in each: flight number, gate or place, time.
 
-:::{admonition} When to use it
-:class: note
-- [Lost luggage](#b1-topics-lost-luggage)
-:::
-
 ## At the gate
 
 Gate announcements call passengers by flight. *Passagiere des Fluges …* uses the [genitive](#b1-grammar-genitiv): "passengers of the flight". The verb is in the [passive](#b1-grammar-passiv): *werden gebeten*, "are asked", followed by *zu* and an infinitive at the end. After the call comes boarding.

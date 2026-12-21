@@ -18,11 +18,6 @@ To leave a voicemail in German with several points, it helps to count them aloud
 
 A short message (*Hier ist die Mailbox von …*, *Bitte rufen Sie mich zurück*) is in [Make a phone call](#a1-how-to-make-a-phone-call) {level}`A1`. Passing a message on to someone else is in [Take and pass on a message](#a2-how-to-take-and-pass-on-a-message) {level}`A2`.
 
-:::{admonition} When to use it
-:class: note
-- [Message from a client](#b1-topics-message-from-a-client)
-:::
-
 ## Leaving a message with several points
 
 A voicemail has no second chance, so the structure does the work. *Ich rufe aus zwei Gründen an: erstens …, zweitens …* announces the number of points before the first one comes. *Noch eine Sache: …* adds a point at the end. The topic itself comes with *Es geht um …*, as in [Make a phone call](#a1-how-to-make-a-phone-call) {level}`A1`. A voicemail should always end with how to reach the caller and a deadline for the call back.

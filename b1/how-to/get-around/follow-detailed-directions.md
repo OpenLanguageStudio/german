@@ -18,11 +18,6 @@ Detailed directions in German give distances, junctions and landmarks one after 
 
 [Describe a route](#a2-how-to-describe-a-route) {level}`A2` covers the short route: *zuerst*, *dann*, *zum Schluss*. Long directions to an unknown place are often given by phone. They add a distance for every step, a landmark to watch for and the way to the door. A stranger is addressed with *Sie*. A friend on the phone says *du*, and the last section of the page follows that case.
 
-:::{admonition} When to use it
-:class: note
-- [At the trade fair](#b1-topics-at-the-trade-fair)
-:::
-
 ## Distances and junctions
 
 Each step starts with a distance (*nach etwa zweihundert Metern*) or a place (*am Kreisverkehr*). The instruction follows in the *Sie* form: *biegen Sie ab*, *fahren Sie*, *nehmen Sie*.

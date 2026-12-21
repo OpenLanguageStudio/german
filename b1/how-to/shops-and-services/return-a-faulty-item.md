@@ -18,11 +18,6 @@ To return a faulty item in German, say what was bought, what went wrong and sinc
 
 At the counter two things decide how it goes: the receipt and the reason for the return. A fault is handled differently from a change of mind, so the first sentences say which of the two it is. The register is *Sie*. Where the shop will not simply take the item back, [Make a complaint](#b1-how-to-make-a-complaint) takes over, and [Get something repaired](#b1-how-to-get-something-repaired) covers a repair on its own.
 
-:::{admonition} When to use it
-:class: note
-- [Faulty headphones](#b1-topics-faulty-headphones)
-:::
-
 ## Taking it back
 
 The story is told in the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1`: what was bought, where, and when it broke. *Kaputtgehen* takes *sein* (*ist kaputtgegangen*). After the story comes the wish, and *Ich hätte lieber …* picks between the three possible solutions.

@@ -18,13 +18,6 @@ To give an opinion in German at B1, a clear opener and a reason are enough. A fe
 
 [*Ich finde …*](#a1-how-to-say-what-you-think) {level}`A1` and *Ich glaube …* still work everywhere. The phrases here make a view sound considered. The opener decides where the verb goes, and each reason has its own connector.
 
-:::{admonition} When to use it
-:class: note
-- [Book club evening](#b1-topics-book-club-evening)
-- [Car-free city centre](#b1-topics-car-free-city-centre)
-- [Four-day week](#b1-topics-four-day-week)
-:::
-
 ## Stating a view
 
 An opener such as *Meiner Meinung nach* fills the first place in the sentence, so the verb comes straight after it.

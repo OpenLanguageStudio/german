@@ -18,12 +18,6 @@ To tell a story in German, the scene is set in the Präteritum and each step fol
 
 In everyday speech, most verbs go in the Perfekt, as in [Talk about the past](#a1-how-to-talk-about-the-past) {level}`A1`. *War*, *hatte* and the modal verbs go in the Präteritum even there. A longer story, told or written, moves further into the [Präteritum](#b1-grammar-praeteritum). The scene and each step use everyday verbs such as *kam*, *ging*, *sah*, *stand* and *dachte*.
 
-:::{admonition} When to use it
-:class: note
-- [Break-in at the flat](#b1-topics-break-in-at-the-flat)
-- [Lost passport in Portugal](#b1-topics-lost-passport-in-portugal)
-:::
-
 ## Setting the scene
 
 A story starts with a phrase that tells the listener something is coming. Then the scene gives the place, the time and who was there.

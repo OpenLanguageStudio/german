@@ -18,12 +18,6 @@ To make a complaint in German, say that the first request did not fix the proble
 
 [Point out a problem](#a2-how-to-point-out-a-problem) {level}`A2` covers the first request. Here the problem is still there, or it is bigger. A good complaint has three parts: what went wrong, how often and for how long, and what is expected now. The facts come first and the demand comes last. Hotels, shops and landlords all expect *Sie*, and a firm tone is no reason to drop the polite forms. A purchase that has to go back is covered in [Return a faulty item](#b1-how-to-return-a-faulty-item). A complaint to a company's phone line is covered in [Call a service hotline](#b1-how-to-call-a-service-hotline). A written one is covered in [Making a complaint](#b1-writing-email-formal-10).
 
-:::{admonition} When to use it
-:class: note
-- [Broken heating](#b1-topics-broken-heating)
-- [Damaged delivery](#b1-topics-damaged-delivery)
-:::
-
 ## Making the complaint
 
 The opening names the complaint. After it, the history is what counts: it was not the first time, and something was already tried. *Obwohl* ("although") and *sodass* ("so that", in the sense of a result) tie the history to its effect. Both send the verb to the end.

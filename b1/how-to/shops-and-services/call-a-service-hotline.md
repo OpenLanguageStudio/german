@@ -18,11 +18,6 @@ A call to a service hotline in German goes through a menu and a number. Then com
 
 The call opening and the goodbye are covered in [Make a phone call](#a1-how-to-make-a-phone-call) {level}`A1`. A hotline adds a recorded menu, an agent who asks for numbers and a problem that has to be explained in a few clear sentences. The agent uses *Sie*, and so does the caller. If the matter is a bigger dispute, [Make a complaint](#b1-how-to-make-a-complaint) covers what to say.
 
-:::{admonition} When to use it
-:class: note
-- [Damaged delivery](#b1-topics-damaged-delivery)
-:::
-
 ## Getting through
 
 A recorded voice leads first. It offers numbered choices (*Drücken Sie die Eins …*) and then puts the caller in a queue. The agent who finally answers asks for a number so that the file can be found.

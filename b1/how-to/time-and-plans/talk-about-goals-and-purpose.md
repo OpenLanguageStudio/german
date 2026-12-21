@@ -18,11 +18,6 @@ To talk about goals in German, a few fixed phrases cover a goal, a hope and the 
 
 The A1 phrases *Ich möchte …* and *Ich will …* are in [Talk about your plans](#a1-how-to-talk-about-your-plans) {level}`A1`. The purpose of an action (*um … zu*, *damit*) is in [Explain a choice](#a2-how-to-explain-a-choice) {level}`A2`.
 
-:::{admonition} When to use it
-:class: note
-- [Newspaper interview](#b1-topics-newspaper-interview)
-:::
-
 ## Naming a goal
 
 *Mein Ziel ist es, …* names a goal. *Ich habe vor, …* and *Ich habe mir vorgenommen, …* say what someone has decided to do. The details of *zu* are in [zu + infinitive](#b1-grammar-infinitiv-mit-zu). Each phrase is followed by a comma and an infinitive with *zu*,

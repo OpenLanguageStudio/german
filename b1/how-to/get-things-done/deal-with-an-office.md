@@ -18,11 +18,6 @@ To deal with an office in German, three things are needed: finding out what is r
 
 An office (*die Behörde*) is any public body: the immigration office, the registration office, the tax office. Everything on this page uses *Sie*.
 
-:::{admonition} When to use it
-:class: note
-- [At the immigration office](#b1-topics-at-the-immigration-office)
-:::
-
 ## Asking what's needed
 
 The first question is usually about documents. *Unterlagen* means the papers to bring. In this sense the word is used in the {term}`plural`. An *Antrag* is an application. Someone applies for something with *einen Antrag auf … stellen*, and the thing applied for follows *auf* in the {term}`accusative case`: *einen Antrag auf Verlängerung stellen*.

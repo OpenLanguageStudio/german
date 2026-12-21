@@ -18,11 +18,6 @@ To talk about imagined situations in German, one form does the work: the Konjunk
 
 At A2, *würde*, *hätte*, *wäre*, *könnte* and *sollte* make requests, wishes and advice, as in [Give advice](#a2-how-to-give-advice) {level}`A2`. B1 uses the same forms for a daydream (*Wenn ich … hätte, würde ich …*) and for a regret about the past (*Wenn ich das gewusst hätte, …*). The [Konjunktiv II](#b1-grammar-konjunktiv-ii) explains the forms, and [Konjunktiv II at A2](#a2-grammar-verbs-konjunktiv-ii) {level}`A2` has the basics.
 
-:::{admonition} When to use it
-:class: note
-- [Worried about the future](#b1-topics-worried-about-the-future)
-:::
-
 ## Imagining a different now
 
 The *wenn* part states the imagined situation, and the {term}`main clause` says what would follow. With *haben* and *sein*, *hätte* and *wäre* go in the *wenn* part. *Wenn ich Zeit haben würde* is heard in speech, but *Wenn ich Zeit hätte* is the neater form.

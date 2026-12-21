@@ -18,11 +18,6 @@ To organise an event in German, a group has to settle several points: the date, 
 
 This page covers that pattern. Making a first suggestion (*Wir könnten …*, *Wie wäre es, wenn …?*) is in [Plan an activity together](#a2-how-to-plan-an-activity-together) {level}`A2`.
 
-:::{admonition} When to use it
-:class: note
-- [Surprise party for Mum](#b1-topics-surprise-party-for-mum)
-:::
-
 ## Listing what's open
 
 Planning starts with the open points. *Wir müssen noch klären, …* leads into an indirect question, so the verb goes to the end,

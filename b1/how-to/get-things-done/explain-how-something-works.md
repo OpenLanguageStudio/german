@@ -18,11 +18,6 @@ To explain how something works in German, three things are needed: the steps, th
 
 Following instructions is in [Follow instructions](#a2-how-to-follow-instructions) {level}`A2`, including *Zuerst*, *Dann* and *Danach*. This page is about giving them. The phrases here use *du*, as between colleagues. With *Sie*, the verb endings change and the rest stays the same.
 
-:::{admonition} When to use it
-:class: note
-- [Internship at the practice](#b1-topics-internship-at-the-practice)
-:::
-
 ## Giving the steps
 
 *Das macht man so: …* opens an explanation, and *man* keeps it general. *Man kann …* with an {term}`infinitive` says what is possible. For a process that runs by itself, the [passive](#b1-grammar-passiv) is the natural form, because it says what happens and does not name who does it,

@@ -18,11 +18,6 @@ To get something repaired in German, say what is broken, ask about the cost and 
 
 A repair shop, a caretaker who comes to the flat and a bike mechanic all work the same way. First a look at the fault, then a price, then a date. With a cheap item the repairer may say it is not worth it. Then [Return a faulty item](#b1-how-to-return-a-faulty-item) may be the better route. The register is *Sie*.
 
-:::{admonition} When to use it
-:class: note
-- [Broken heating](#b1-topics-broken-heating)
-:::
-
 ## Describing the fault
 
 *Lassen* with another verb means "to have something done". The thing that is repaired comes after *lassen*, and the second verb stands at the end. This is covered in [*lassen* and the infinitive](#b1-grammar-lassen-infinitiv-kausativ). The fault itself is described with what it does and since when. *Seit* with the present tense is the same as in [Point out a problem](#a2-how-to-point-out-a-problem) {level}`A2`.

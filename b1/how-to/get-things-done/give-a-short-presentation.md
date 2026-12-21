@@ -18,11 +18,6 @@ To give a presentation in German, a few fixed phrases carry the whole talk: the 
 
 Giving an opinion on a point is in [Give an opinion](#b1-how-to-give-an-opinion). Reacting in a discussion afterwards is in [Join a discussion](#b1-how-to-join-a-discussion).
 
-:::{admonition} When to use it
-:class: note
-- [Presenting a project](#b1-topics-presenting-a-project)
-:::
-
 ## Opening and outline
 
 A short talk opens with the topic, then says how many parts it has. *Mein Thema ist …* is the standard opening. *Meine Präsentation hat drei Teile* tells the audience what to expect. The parts are then named with *Zuerst*, *Dann* and *Zum Schluss*, the step words from [Follow instructions](#a2-how-to-follow-instructions) {level}`A2`. *Die Folie* (the slide) is the word for each page of the talk. *Auf dieser Folie sehen Sie …* points to it, and *Jetzt komme ich zu …* moves to the next point.

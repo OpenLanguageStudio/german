@@ -18,11 +18,6 @@ To describe symptoms in German, say what kind of pain it is, where it goes and w
 
 [See a doctor](#a2-how-to-see-a-doctor) {level}`A2` covers reception and the first sentences: *Ich habe seit … Schmerzen*, *Es tut weh, wenn …*. At B1 the doctor needs more detail. A doctor decides by what the pain is like, how long it lasts and what changes it. Doctors use *Sie*, and so does the patient.
 
-:::{admonition} When to use it
-:class: note
-- [Back pain](#b1-topics-back-pain)
-:::
-
 ## Describing the pain
 
 The kind of pain stands before the noun as an adjective: *stechende Schmerzen* ("stabbing pains"). These words come from verbs and take the usual endings, as in [participles as adjectives](#b1-grammar-partizip-als-adjektiv). With no article the ending is *-e*: *stechende*, *drückende*, *ziehende*. After *einen* it is *-en*: *einen stechenden Schmerz*.

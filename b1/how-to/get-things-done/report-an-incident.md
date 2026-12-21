@@ -18,11 +18,6 @@ To report an incident in German, the facts come in a fixed order: what happened,
 
 This page is the report afterwards, when the danger is over. Calling for help in the moment (*Hilfe!*, 110, 112) is in [Get help in an emergency](#a1-how-to-get-help-in-an-emergency) {level}`A1`. The story in order is in [Tell past events in order](#b1-how-to-tell-past-events-in-order).
 
-:::{admonition} When to use it
-:class: note
-- [Break-in at the flat](#b1-topics-break-in-at-the-flat)
-:::
-
 ## Saying what happened
 
 *Ich möchte einen Diebstahl melden* names the kind of incident: *einen Diebstahl*, *einen Unfall*, *einen Schaden*. The thing that was stolen is the subject of the [passive in the past](#b1-grammar-passiv-praeteritum), which fits because the thief is unknown,

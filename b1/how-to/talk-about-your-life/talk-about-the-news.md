@@ -18,11 +18,6 @@ To talk about the news in German, the speaker passes on what happened, says wher
 
 The talk about a news item has two sides. This page passes the news on and reacts to it. The discussion that often follows is [Join a discussion](#b1-how-to-join-a-discussion).
 
-:::{admonition} When to use it
-:class: note
-- [Four-day week](#b1-topics-four-day-week)
-:::
-
 ## Passing on the news
 
 The first phrase brings the news up, and the source says how far it can be trusted. *Laut* names a source. *Angeblich* tells the listener that the speaker is not sure the report is true.

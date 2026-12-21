@@ -18,11 +18,6 @@ To make a guess in German, a verb or a small word says what is probably true. A 
 
 [*Ich glaube …*](#a1-how-to-say-what-you-think) {level}`A1` is the everyday guess. B1 adds more exact phrases for the same job. The speaker does not know the answer, and the phrase says how close to certain the guess is.
 
-:::{admonition} When to use it
-:class: note
-- [Mystery parcel](#b1-topics-mystery-parcel)
-:::
-
 ## Guessing
 
 A guess about something now or something already known uses a few set frames. *Ich nehme an* and *Ich vermute* both open a *dass* part with the verb at the end.

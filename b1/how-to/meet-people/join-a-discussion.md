@@ -18,11 +18,6 @@ To join a discussion in German, three things matter: getting a turn, agreeing or
 
 A discussion mixes more than one view, so it is also a place where the register shows. At work and in a course many people say *Sie*. Among friends it is *du*. Where the two differ, the phrases below come in both forms. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) {level}`A1` explains which to use. The view itself is [Give an opinion](#b1-how-to-give-an-opinion).
 
-:::{admonition} When to use it
-:class: note
-- [Four-day week](#b1-topics-four-day-week)
-:::
-
 ## Getting a turn
 
 A turn is asked for before it is taken. The question comes first, and the point follows.
