@@ -29,7 +29,7 @@ myst:
 | {stack}`sich langweilen \| to be bored` | hat sich gelangweilt | langweilte sich |
 | {stack}`sich erkälten \| to catch a cold` | hat sich erkältet | erkältete sich |
 
-¹ With the {term}`dative <dative case>`, *sich vorstellen* means "to imagine": *Ich stelle mir das vor*. With the accusative it means "to introduce yourself", as in [Reflexive verbs: Top 10](#a2-vocabulary-reflexive-verbs-reflexive-verbs-1).
+¹ With the {term}`dative <dative case>` (*mir*, *dir*), *sich vorstellen* means "to imagine". With the accusative (*mich*, *dich*) it means "to introduce yourself", as in [Reflexive verbs: Top 10](#a2-vocabulary-reflexive-verbs-reflexive-verbs-1).
 
 :::{audio-examples}
 :track: b1/vocabulary/reflexive-verbs-5
@@ -73,7 +73,7 @@ Wir stellen uns den Garten mit vielen Blumen vor.
 : We picture the garden full of flowers.
 
 Stellt ihr euch das nicht ein bisschen zu einfach vor?
-: Aren't you imagining that a bit too easily?
+: Aren't you imagining that as a bit too easy?
 
 Das habe ich mir schlimmer vorgestellt.
 : I imagined that to be worse.
