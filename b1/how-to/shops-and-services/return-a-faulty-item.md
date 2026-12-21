@@ -102,12 +102,12 @@ Ich habe es kaum benutzt.
 
 ## Understanding the conditions
 
-Staff first ask for proof of purchase and then say what the shop can do. *Der Kassenbon* is the receipt, and *auf Garantie* means that the fault is still covered. The shop may offer *einen Gutschein* instead of money. A claim sometimes goes to the maker, so the item has to be sent in and stays away for a while.
+Staff first ask for proof of purchase, then say what the shop can do.
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Haben Sie den Kassenbon? \| Do you have the receipt?` | *der Kassenbon* or *der Beleg*; a card statement or an email order may also do |
-| {stack}`Ist das noch auf Garantie? \| Is that still under guarantee?` | people say *auf Garantie* for both kinds of cover |
+| {stack}`Ist das noch auf Garantie? \| Is that still under guarantee?` | the fault is still covered |
 | {stack}`einen Gutschein statt Geld \| a voucher instead of money` | a shop may offer it; ask first if it is the only option |
 | {stack}`Wir müssen das einschicken. \| We have to send it in.` | *einschicken* is separable: *Wir schicken das ein.* |
 | {stack}`Umtausch nur mit Kassenbon \| Exchange only with a receipt` | a sign at the counter |
