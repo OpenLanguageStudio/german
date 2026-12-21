@@ -208,7 +208,6 @@ b2-grammar-vergleichssaetze
 b2-grammar-wortstellung-im-satz
 b2-grammar-negation
 b1-grammar-zweiteilige-konnektoren
-b1-grammar-je-desto
 b2-grammar-konnektor-waehrend
 b2-grammar-modalsaetze
 b2-grammar-infinitivkonnektoren

@@ -236,7 +236,7 @@ Click the link below to practice everything from this page with an interactive t
 
 :::{related-articles}
 b2-grammar-wortstellung-im-satz
-b1-grammar-brauchen-zu-infinitiv
+b1-grammar-infinitiv-mit-zu
 a2-grammar-pronouns-doch-negative-fragen
 b2-grammar-indefinitpronomen
 b2-grammar-zweiteilige-konnektoren

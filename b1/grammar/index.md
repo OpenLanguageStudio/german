@@ -8,68 +8,15 @@ myst:
 (b1-grammar-index)=
 # Grammar
 
-```{toctree}
-:maxdepth: 1
-:caption: Verb Forms and Tenses
-praeteritum
-plusquamperfekt
-futur-i
-konjunktiv-ii
-irreale-bedingungssaetze
-passiv
-```
+Placeholder from the structure commit; lane E writes this index.
 
 ```{toctree}
 :maxdepth: 1
-:caption: Infinitive and Participle Constructions
-infinitiv-mit-zu
-brauchen-zu-infinitiv
-lassen-infinitiv
-partizip-als-adjektiv
-```
+:hidden:
 
-```{toctree}
-:maxdepth: 1
-:caption: Nouns, Articles, and Adjectives
-genitiv
-n-deklination
-adjektive-als-nomen
-adjektive-ohne-artikel
-artikelwoerter-als-pronomen
-komparativ-superlativ
-```
-
-```{toctree}
-:maxdepth: 1
-:caption: Pronouns and Reference Words
-reflexivpronomen
-pronominaladverbien
-```
-
-```{toctree}
-:maxdepth: 1
-:caption: Prepositions
-zeitangaben-praepositionen
-verben-mit-praepositionen
-wegen-trotz
-```
-
-```{toctree}
-:maxdepth: 1
-:caption: Subordinate Clauses
-kausal-nebensaetze
-temporal-nebensaetze
-finalsaetze
-konzessiv-nebensaetze
-konsekutiv-nebensaetze
-relativsaetze
-relativsaetze-was-wo
-```
-
-```{toctree}
-:maxdepth: 1
-:caption: Connectors and Sentence Structure
-zweiteilige-konnektoren
-je-desto
-negation
+tenses/index
+verbs/index
+sentence-structure/index
+adjectives/index
+nouns/index
 ```

@@ -205,5 +205,5 @@ When the same person does both actions, German takes *um … zu*. When the perso
 
 :::{related-articles}
 a1-grammar-verbs-trennbare-verben
-b1-grammar-finalsaetze
+b1-grammar-infinitiv-mit-zu
 :::
