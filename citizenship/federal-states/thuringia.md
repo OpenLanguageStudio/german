@@ -112,8 +112,8 @@ Der Wartburgkreis ist ein Landkreis in Thüringen.
 Mit der Klasse besuchen wir die Wartburg in Eisenach. Das ist eine alte Burg.
 : We are visiting the Wartburg in Eisenach with the class. It is an old castle.
 
-Ich bin 16, und bei der Kommunalwahl darf ich in Thüringen schon wählen.
-: I am 16, and I can already vote in the local election in Thuringia.
+Ich bin 16. In Thüringen darf man in meinem Alter bei der Kommunalwahl schon wählen.
+: I am 16. In Thuringia people my age can already vote in the local election.
 
 Wer sich über Politik informieren möchte, geht zur Landeszentrale für politische Bildung.
 : Anyone who wants to find out about politics goes to the state centre for civic education.
