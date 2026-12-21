@@ -30,9 +30,9 @@ myst:
 | {stack}`die Energie \| the energy` | {stack}`die Energien \| the energies` |
 | {stack}`der Klimawandel \| the climate change` |  |
 | {stack}`der Kunststoff \| the plastic` | {stack}`die Kunststoffe \| the plastics` |
-| {stack}`die Verpackung \| the packaging` | {stack}`die Verpackungen \| the packages` |
+| {stack}`die Verpackung \| the packaging` | {stack}`die Verpackungen \| the kinds of packaging` |
 | {stack}`die Mülltrennung \| the separation of rubbish` |  |
-| {stack}`die Solaranlage \| the solar system` | {stack}`die Solaranlagen \| the solar systems` |
+| {stack}`die Solaranlage \| the solar installation, the solar panels` | {stack}`die Solaranlagen \| the solar installations` |
 
 ### Verbs
 
@@ -50,7 +50,7 @@ myst:
 | Adjective | Example |
 |---|---|
 | {stack}`umweltfreundlich \| environmentally friendly` | Eine Solaranlage ist {adj}`umweltfreundlich`. |
-| {stack}`erneuerbar \| renewable` | Sonne und Wind sind {adj}`erneuerbare` Energie. |
+| {stack}`erneuerbar \| renewable` | Sonne und Wind sind {adj}`erneuerbare` Energien. |
 
 :::{audio-examples}
 :track: b1/topics/environment-1
@@ -61,13 +61,13 @@ myst:
 :tags: nature
 
 Ich plane Solaranlagen für Schulen und Bürohäuser.
-: I plan solar systems for schools and office buildings.
+: I plan solar installations for schools and office buildings.
 
 Eine Solaranlage macht aus Sonne Energie.
-: A solar system turns sunshine into energy.
+: A solar installation turns sunshine into energy.
 
-Sonne und Wind sind erneuerbare Energie.
-: Sun and wind are renewable energy.
+Sonne und Wind sind erneuerbare Energien.
+: Sun and wind are renewable energies.
 
 Energie ist teuer, deshalb spare ich sie.
 : Energy is expensive, so I save it.
@@ -163,10 +163,10 @@ Wir haben Energie gespart und neue Fenster gekauft.
 : We saved energy and bought new windows.
 
 Mit einer Solaranlage kann man viel Geld sparen.
-: With a solar system you can save a lot of money.
+: With a solar installation you can save a lot of money.
 
-Das Dach der Schule schützt die Kinder, und die Solaranlage schützt die Umwelt.
-: The school roof protects the children, and the solar system protects the environment.
+Das Dach der Schule schützt die Kinder und die Solaranlage schützt die Umwelt.
+: The school roof protects the children and the solar installation protects the environment.
 
 Ein Wald schützt das Klima.
 : A forest protects the climate.
