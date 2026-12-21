@@ -137,7 +137,7 @@ Ich finde das übertrieben, weil es nur ein Kratzer ist.
 : I find that over the top because it's only a scratch.
 
 Der Preis ist übertrieben.
-: The price is exaggerated.
+: The price is over the top.
 
 Das war eine übertriebene Reaktion.
 : That was an exaggerated reaction.
