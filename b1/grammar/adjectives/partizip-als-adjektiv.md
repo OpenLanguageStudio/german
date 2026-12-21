@@ -5,7 +5,7 @@ tags: [adjective, declension, past participle]
 myst:
   html_meta:
     description: "German participles as adjectives at B1: Partizip I with -d (das schlafende Kind) and Partizip II (die geschlossene Tür) before a noun, with adjective endings."
-    keywords: "german participle as adjective, partizip als adjektiv, partizip i, partizip ii before a noun, das schlafende kind, die geschlossene tür"
+    keywords: "partizip i, partizip ii before a noun, das schlafende kind, die geschlossene tür"
     "property=og:title": "Partizip als Adjektiv: Participles as adjectives"
     "property=og:description": "German participles as adjectives at B1: Partizip I with -d (das schlafende Kind) and Partizip II (die geschlossene Tür) before a noun, with adjective endings."
     "property=og:type": "article"
@@ -88,7 +88,7 @@ Ein bellender Hund steht vor der Praxis.
 : A barking dog is standing in front of the practice.
 
 Sie hat einen drückenden Schmerz im Kopf.
-: She has a throbbing pain in her head.
+: She has a pressing pain in her head.
 
 Wir haben ein wachsendes Problem.
 : We have a growing problem.
@@ -167,8 +167,8 @@ Ich suche das geparkte Auto.
 Der geplante Ausflug fällt aus.
 : The planned trip is cancelled.
 
-Wir lesen die geschriebene Antwort.
-: We're reading the written answer.
+Der reservierte Tisch ist am Fenster.
+: The reserved table is by the window.
 :::
 
 ## Partizip I or Partizip II
@@ -182,7 +182,7 @@ The two participles say different things about the same verb. The Partizip I is 
 |---|---|---|
 | {stack}`schließen \| to close` | die schließende Tür "the door that is closing" | die geschlossene Tür "the door that has been closed" |
 | {stack}`kochen \| to cook` | das kochende Wasser "the water that is boiling" | das gekochte Ei "the egg that has been boiled" |
-| {stack}`öffnen \| to open` | die öffnende Hand "the hand that is opening" | die geöffnete Hand "the hand that has been opened" |
+| {stack}`lesen \| to read` | der lesende Mann "the man who is reading" | das gelesene Buch "the book that has been read" |
 
 ## Summary
 
