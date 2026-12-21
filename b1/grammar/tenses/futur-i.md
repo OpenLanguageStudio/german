@@ -1,231 +1,215 @@
 ---
+target-title: future tense
+skills: [b1-tenses-and-passive, b1-time-and-plans]
+tags: [future tense, plans and invitations]
 myst:
   html_meta:
-    description: "B1 German grammar: Futur I with werden + Infinitiv, express future plans, predictions, and probability in German."
-    keywords: "german, german learning, b1, grammar, futur i, future tense, werden, infinitiv, zukunft ausdrücken, predictions, probability, wohl"
-    "property=og:title": "Futur I – Expressing the Future in German"
-    "property=og:description": "B1 German grammar: Futur I with werden + Infinitiv, express future plans, predictions, and probability in German."
+    description: "The German Futur I at B1: werden with an infinitive for promises, predictions and plans, and werden with wohl for a guess about now."
+    keywords: "futur i, german future tense, werden infinitive, wird wohl, guess about now german"
+    "property=og:title": "Futur I: future tense"
+    "property=og:description": "The German Futur I at B1: werden with an infinitive for promises, predictions and plans, and werden with wohl for a guess about now."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b1-grammar-futur-i)=
 # Futur I
 
-*Futur I* lets you talk about the future, plans, predictions, and promises. You build it with **werden** plus an infinitive, and it works for anything from weekend plans to weather forecasts. In spoken German, the present tense with a time word often does the same job, but *Futur I* is essential in writing, adds emphasis, and has one unique use the present tense cannot cover: expressing what you think is probably true right now.
+Futur I is *werden* with an infinitive. German uses it for promises, predictions and guesses, and mostly uses the present for everything else about the future.
 
----
+The infinitive stands at the end of the sentence, as with a [modal verb](#a1-grammar-verbs-modalverben) {level}`A1`. For example,
 
-## Formation: werden + Infinitiv
+:::{ol-examples}
+:presenters: lukas
+Ich {verb}`werde` dir bei dem Umzug {verb}`helfen`.
+: I'll help you with the move.
+:::
 
-The conjugated form of **werden** takes the second position in the sentence, just like any finite verb. The infinitive of the main verb moves all the way to the end.
+:::{admonition} Prerequisites
+:class: note
+- [*werden*](#a2-grammar-verbs-verb-werden) {level}`A2`
+:::
 
-> **werden** (position 2) + … + **infinitive** (end)
+## How to conjugate
 
-| Person | werden | Example |
+The forms of *werden* are the ones from [*werden* in the present](#a2-grammar-verbs-verb-werden) {level}`A2`. Only *du* and *er*, *sie*, *es* change the {term}`stem <verb stem>`. With a participle instead of an infinitive, *werden* forms the [passive](#b1-grammar-passiv).
+
+| | werden | Futur I |
 |---|---|---|
-| ich | **werde** | Ich **werde** morgen früh **aufstehen**. |
-| du | **wirst** | Du **wirst** ihn sicher **treffen**. |
-| er/sie/es | **wird** | Es **wird** bald **regnen**. |
-| wir | **werden** | Wir **werden** das Thema **besprechen**. |
-| ihr | **werdet** | Ihr **werdet** die Prüfung **bestehen**. |
-| sie/Sie | **werden** | Sie **werden** pünktlich **ankommen**. |
-
-In a subordinate clause (after *dass*, *weil*, *obwohl*, etc.), the infinitive moves to the end of the clause and sits directly before the conjugated form of werden.
-
-> … + **infinitive** + **werden** (both at the end)
-
-:::{ol-examples}
-:presenters: emilia
-Ich bin sicher, dass er morgen pünktlich **ankommen wird**.
-: I'm sure that he will arrive on time tomorrow.
-
-Wir hoffen, dass das Wetter am Wochenende schön **sein wird**.
-: We hope that the weather will be nice at the weekend.
-:::
-
----
-
-## Future Plans and Predictions
-
-Futur I is the natural choice for announcing what will happen or stating a prediction with confidence. It turns up in news reports, weather forecasts, announcements, and wherever a speaker wants to underline that something is definitely going to happen.
-
-:::{ol-examples}
-:presenters: emilia
-Ich **werde** nächstes Jahr eine neue Stelle **suchen**.
-: I will look for a new job next year.
-
-Wir **werden** im Sommer nach Lissabon **reisen**.
-: We will travel to Lisbon in the summer.
-
-Das **wird** sehr schwierig **sein**.
-: That will be very difficult.
-
-Das Konzert **wird** leider ausverkauft **sein**.
-: Unfortunately, the concert will be sold out.
-
-Meine Schwester **wird** nächsten Monat **heiraten**.
-: My sister is getting married next month.
-
-Es **wird** morgen den ganzen Tag **regnen**.
-: It will rain all day tomorrow.
-:::
-
-:::{tip}
-In everyday spoken German, the present tense + a time word is more common and usually sounds more natural than *Futur I*.
-
-- *"Ich fahre morgen nach Berlin."*, very common in conversation
-- *"Ich werde morgen nach Berlin fahren."*, emphasises the future; suits writing or planned statements
-
-Use *Futur I* when there is no time word to signal the future, when you want to stress that something will definitely happen, or when writing more formally.
-:::
-
----
-
-## Probability and Assumptions
-
-*Futur I* has a use that surprises many learners: you can use it to express what you think is probably true **right now**. This works especially well with signal words like **wohl**, **wahrscheinlich**, **sicher**, and **bestimmt**, which tell your listener that you are making an informed guess rather than stating a certainty.
-
-:::{ol-examples}
-:presenters: emilia
-Er **wird** wohl noch im Büro **sein**.
-: He's probably still at the office.
-
-Das **wird** schon **stimmen**.
-: That's probably right.
-
-Das **wird** der neue Nachbar **sein**.
-: That's probably the new neighbor.
-
-Die Bahn **wird** sicher wieder Verspätung **haben**.
-: The train probably has a delay again.
-
-Sie **wird** das bestimmt **wissen**.
-: She probably knows that.
-
-Der Film **wird** gut **sein**, alle reden davon.
-: The film is probably good, everyone's talking about it.
-:::
-
-:::{note}
-The signal words are not grammatically required, but they make your intention clear. Without them, a listener might interpret the sentence as a future statement rather than a present probability. Adding **wohl** or **wahrscheinlich** removes the ambiguity and sounds natural.
-:::
+| ich | werde | werde kommen |
+| du | wirst | wirst kommen |
+| er, sie, es | wird | wird kommen |
+| wir | werden | werden kommen |
+| ihr | werdet | werdet kommen |
+| sie, Sie | werden | werden kommen |
 
 :::{audio-examples}
 :track: b1/grammar/futur-i
-:presenters: emilia
+:presenters: lukas
 :title: Futur I
-:title-en: Future Tense I
-:tags: future tense
+:title-en: Future tense
+:tags: future tense, plans and invitations
 
-Ich werde morgen nach Berlin fahren.
-: I will go to Berlin tomorrow.
+Ich werde nach dem Studium bei einer großen Firma arbeiten.
+: I'll work for a big company after my studies.
 
-Wird sie die Prüfung bestehen?
-: Will she pass the exam?
+Du wirst bestimmt viel Spaß haben.
+: You'll definitely have a lot of fun.
 
-Wir werden im Sommer verreisen.
-: We will travel in the summer.
+Er wird bald eine neue Wohnung suchen.
+: He'll soon look for a new flat.
 
-Morgen wird es wohl regnen.
-: It will probably rain tomorrow.
+Sie wird uns am Samstag besuchen.
+: She'll visit us on Saturday.
 
-Er wird noch schlafen, denke ich.
-: He's probably still sleeping, I think.
+Es wird morgen bestimmt regnen.
+: It will definitely rain tomorrow.
 
-Werden sie uns helfen können?
-: Will they be able to help us?
+Wir werden am Sonntag Fußball spielen.
+: We'll play football on Sunday.
 
-Ich werde dich später anrufen.
-: I will call you later.
+Ihr werdet die Pasta lieben.
+: You'll love the pasta.
 
-Das wird bestimmt schwierig werden.
-: That will certainly be difficult.
+Sie werden nächsten Monat nach Berlin kommen.
+: They'll come to Berlin next month.
 
-Was wird wohl passieren?
-: What will probably happen?
+Ich werde dir bei dem Umzug helfen.
+: I'll help you with the move.
 
-Sie wird sicher pünktlich kommen.
-: She will surely come on time.
+Ich werde nie wieder zu spät kommen.
+: I'll never be late again.
 
-Er wird das niemals glauben.
-: He will never believe that.
+Wir werden euch nicht vergessen.
+: We won't forget you.
 
-Werdet ihr Spaß haben?
-: Will you have fun?
+Wirst du morgen kochen?
+: Will you cook tomorrow?
 
-Es wird schon irgendwie klappen.
-: It will work out somehow.
+Werden Sie am Freitag da sein?
+: Will you be there on Friday?
 
-Das werde ich nie vergessen!
-: I will never forget that!
+Das werde ich nie vergessen.
+: I'll never forget that.
 
-Sie wird wohl recht haben, wie immer.
-: She'll probably be right, as always.
+In zehn Jahren werden alle Autos elektrisch fahren.
+: In ten years all cars will be electric.
 
-Wir werden leider nicht früher ankommen.
-: Unfortunately, we won't arrive earlier.
-
-Das wirst du noch bereuen.
-: You'll regret that someday.
-
-Wird er rechtzeitig da sein?
-: Will he be there on time?
-
-Sie werden es schon verstehen.
-: They'll understand it alright.
-
-Die Sonne wird morgen scheinen.
-: The sun will shine tomorrow.
-
-Wann wirst du mir schreiben?
-: When will you write to me?
-
-Sie werden sich später entscheiden müssen.
-: They will have to decide later.
-
-Wir werden ein neues Auto kaufen.
-: We will buy a new car.
-
-Es wird wohl nicht lange dauern.
-: It probably won't take long.
-
-Er wird sicher pünktlich sein.
-: He will surely be punctual.
-
-Wann wird sie zurückkommen?
-: When will she come back?
-
-Das werdet ihr schaffen!
-: You will manage that.
+Ich werde das Spiel niemals verpassen.
+: I'll never miss the game.
 :::
 
----
+## Futur I or the present
+
+German often uses the present for the future when a time word makes the time clear. *Morgen fahre ich nach Hamburg* needs no *werde*. For example,
+
+:::{ol-examples}
+:presenters: lukas
+Morgen {verb}`fahre` ich nach Hamburg.
+: Tomorrow I'm going to Hamburg.
+:::
+
+Futur I is the better choice in three cases. A promise or a decision, a prediction and a plan without a time word all use it, and it adds emphasis. A promise sounds firmer with *werden*: *Ich werde dir helfen*. A prediction about the future says what the speaker expects: *Es wird regnen*. The same forms help to [talk about goals](#b1-how-to-talk-about-goals-and-purpose), where a time word is often missing,
+
+:::{ol-examples}
+:presenters: lukas
+Ich {verb}`werde` nach dem Studium bei einer großen Firma {verb}`arbeiten`.
+: I'll work for a big company after my studies.
+:::
+
+(b1-grammar-futur-i-assumptions)=
+## Guessing with *wohl*
+
+:::{subtitle} Vermutungen mit „wohl“
+:::
+
+Futur I with *wohl* is a guess about now, not about the future. *Er wird wohl im Stau stehen* means "He's probably stuck in traffic". *Wohl* stands after the verb and softens the sentence, as in English "probably" or "I suppose". The sentence is a good way to [make a guess](#b1-how-to-make-a-guess),
+
+:::{ol-examples}
+:presenters: sarah
+Er {verb}`wird` wohl im Stau {verb}`stehen`.
+: He's probably stuck in traffic.
+:::
+
+:::{audio-examples}
+:track: b1/grammar/futur-i-wohl
+:presenters: sarah
+:title: Futur I mit wohl
+:title-en: Futur I with wohl
+:tags: future tense, opinions
+
+Ich werde wohl eine Erkältung haben.
+: I probably have a cold.
+
+Du wirst wohl müde sein.
+: You're probably tired.
+
+Er wird wohl im Stau stehen.
+: He's probably stuck in traffic.
+
+Sie wird wohl schon im Kino sein.
+: She's probably at the cinema already.
+
+Es wird wohl bald regnen.
+: It will probably rain soon.
+
+Wir werden wohl zu spät kommen.
+: We'll probably be late.
+
+Ihr werdet wohl schon Hunger haben.
+: You're probably hungry already.
+
+Sie werden wohl noch in der Praxis sein.
+: They're probably still at the practice.
+
+Sie werden wohl noch Fragen haben.
+: You probably still have questions.
+
+Das wird wohl stimmen.
+: That's probably true.
+
+Er wird wohl zu Hause sein.
+: He's probably at home.
+
+Das Wartezimmer wird wohl voll sein.
+: The waiting room is probably full.
+
+Es wird wohl nichts Ernstes sein.
+: It's probably nothing serious.
+
+Der Bus wird wohl Verspätung haben.
+: The bus is probably late.
+
+Sie wird wohl noch schlafen.
+: She's probably still asleep.
+
+Sein Handy ist aus. Er wird wohl im Flugzeug sitzen.
+: His phone is off. He's probably on a plane.
+:::
 
 ## Summary
 
+:::{important}
+*Werden* with an infinitive and *wohl* is a guess about now. Without *wohl*, Futur I looks ahead.
+:::
+
 :::{admonition} Key points
 :class: note
-- **Form:** **werden** (conjugated, position 2) + **infinitive** (at the end of the clause)
-- **Subordinate clause:** the infinitive comes directly before conjugated *werden*, both go to the end
-- **Three core uses:** future plans and predictions; promises and assurances; present-tense probability (with *wohl*, *wahrscheinlich*, *sicher*)
-- **Spoken tip:** present tense + time word (*morgen*, *nächste Woche*) sounds more natural in casual speech; reach for Futur I for emphasis or in writing
+
+- Futur I is a form of *werden* and an infinitive at the end: *Ich werde kommen*.
+- With a time word, the present is enough: *Morgen fahre ich nach Hamburg*.
+- Futur I fits promises, predictions and plans without a time word.
+- *Wird wohl* guesses about the present: *Er wird wohl zu Hause sein*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
-- *Ich werde morgen \*arbeitete.* → Ich werde morgen **arbeiten**. (the second verb is always the bare infinitive, never a conjugated form)
-- *Ich \*werden gehen.* → Ich **werde** gehen. (*werden* must be conjugated for the subject)
-- *\*Weil ich werde morgen arbeiten.* → Weil ich morgen **arbeiten werde**. (in a subordinate clause, both verbs go to the end, infinitive first, then *werden*)
-- *Sie \*werde bald ankommen.* → Sie **wird** bald ankommen. (third person singular is **wird**, not *werde*)
-- Using *Futur I* for every future statement in conversation – "Ich **fahre** morgen nach München" sounds more natural in speech than "Ich **werde** morgen nach München fahren"
-:::
 
----
+- **Leaving the infinitive in the middle.** It goes to the end, as with a modal verb. *\*Ich werde kommen morgen zu dir* → Ich werde morgen zu dir **kommen**.
+:::
 
 ## Related articles
 
 :::{related-articles}
 a2-grammar-verbs-verb-werden
-b1-grammar-konjunktiv-ii
-b1-how-to-talk-about-goals-and-purpose
 :::
