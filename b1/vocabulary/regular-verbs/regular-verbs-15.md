@@ -40,8 +40,8 @@ myst:
 Ich zerstöre keine alten Negative.
 : I don't destroy old negatives.
 
-Zerstörst du mit dem Blitz nicht das Licht?
-: Don't you destroy the light with the flash?
+Zerstörst du mit dem Blitz nicht die Stimmung?
+: Don't you destroy the mood with the flash?
 
 Der Sturm zerstört das Dach.
 : The storm destroys the roof.
@@ -114,9 +114,6 @@ Wir stammen beide aus Städten am Meer.
 
 Stammt ihr aus Berlin?
 : Are you from Berlin?
-
-Die Kamera hat aus den Siebzigerjahren gestammt.
-: The camera dated from the seventies.
 
 Die Kamera stammte aus Opas Schrank.
 : The camera came from Grandpa's cupboard.
