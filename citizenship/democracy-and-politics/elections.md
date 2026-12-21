@@ -35,6 +35,7 @@ myst:
 | {stack}`die Briefwahl \| the postal vote` |  |
 | {stack}`der Stimmzettel \| the ballot paper` | {stack}`die Stimmzettel \| the ballot papers` |
 | {stack}`der Wahlhelfer \| the election volunteer` | {stack}`die Wahlhelfer \| the election volunteers` |
+| {stack}`das Ehrenamt \| the honorary post` | {stack}`die Ehrenämter \| the honorary posts` |
 
 ### Verbs
 
@@ -103,11 +104,26 @@ Mit der Erststimme wähle ich eine Person aus meinem Wahlkreis.
 Mit der Zweitstimme wähle ich eine Partei.
 : With the second vote I vote for a party.
 
+Darum heißt das Wahlsystem Mehrheits- und Verhältniswahlrecht.
+: That is why the electoral system is called a majority and proportional system.
+
+Auf dem Stimmzettel gibt es zwei Spalten: links die Erststimme, rechts die Zweitstimme.
+: The ballot paper has two columns: the first vote on the left, the second vote on the right.
+
+Der Stimmzettel ist gültig, wenn ich links ein Kreuz und rechts ein Kreuz mache.
+: The ballot paper is valid if I put one cross on the left and one cross on the right.
+
+Zwei Kreuze in einer Spalte sind falsch. Dann zählt diese Stimme nicht.
+: Two crosses in one column are wrong. Then that vote does not count.
+
 Je mehr Zweitstimmen eine Partei bekommt, desto mehr Sitze hat sie im Bundestag.
 : The more second votes a party gets, the more seats it has in the Bundestag.
 
 Eine Partei braucht mindestens fünf Prozent der Zweitstimmen. Das ist die Fünf-Prozent-Hürde.
 : A party needs at least five percent of the second votes. That is the five percent threshold.
+
+Die Hürde ist also ein Mindestanteil an Stimmen. Erst dann kommt die Partei ins Parlament.
+: So the threshold is a minimum share of the votes. Only then does the party get into parliament.
 
 Die Hürde gibt es, weil viele kleine Parteien die Regierungsbildung schwer machen.
 : The threshold exists because many small parties make it hard to form a government.
@@ -121,12 +137,6 @@ Die Abgeordneten einer Partei bilden im Bundestag eine Fraktion.
 Oft hat keine Partei allein die Mehrheit. Dann bilden zwei oder drei Parteien eine Koalition.
 : Often no party has a majority on its own. Then two or three parties form a coalition.
 
-Den Bundeskanzler wählt nicht das Volk, sondern der Bundestag.
-: The chancellor is elected not by the people but by the Bundestag.
-
-Den Bundespräsidenten wählt die Bundesversammlung.
-: The federal president is elected by the Federal Convention.
-
 Wenn ein Bundesland sein Parlament wählt, ist das eine Landtagswahl.
 : When a federal state elects its parliament, that is a state election.
 
@@ -138,6 +148,12 @@ Durch regelmäßige Wahlen kann die Mehrheit die Regierung wechseln.
 
 Nach der Wahl zählen die Wahlhelfer die Stimmen. Sie arbeiten ehrenamtlich.
 : After the election the election volunteers count the votes. They work as volunteers.
+
+Wahlhelfer ist ein Ehrenamt. Deutsche Staatsbürger müssen es übernehmen, wenn die Gemeinde sie fragt.
+: Election volunteer is an honorary post. German citizens have to take it on if the local council asks them.
+
+Ich war schon dreimal Wahlhelferin, im Wahllokal in unserer Schule.
+: I have already been an election volunteer three times, at the polling station in our school.
 :::
 
 <!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
@@ -158,20 +174,29 @@ The sentences in the track above are based on the questions below. They come fro
 11. {stack}`Wahlen in Deutschland sind frei. Was bedeutet das? | Elections in Germany are free. What does that mean?`
 12. {stack}`Was bekommen wahlberechtigte Bürger und Bürgerinnen in Deutschland vor einer Wahl? | What do citizens who are entitled to vote get before an election in Germany?`
 13. {stack}`Was ist bei Bundestags- und Landtagswahlen in Deutschland erlaubt? | What is allowed in federal and state elections in Germany?`
-14. {stack}`Je mehr „Zweitstimmen“ eine Partei bei einer Bundestagswahl bekommt, desto … | The more "second votes" a party gets in a federal election, the …`
-15. {stack}`Wie viel Prozent der Zweitstimmen müssen Parteien mindestens bekommen, um in den Deutschen Bundestag gewählt zu werden? | What percentage of the second votes must parties get at least to be elected to the German Bundestag?`
-16. {stack}`Eine Partei möchte in den Deutschen Bundestag. Sie muss aber einen Mindestanteil an Wählerstimmen haben. Das heißt … | A party wants to get into the German Bundestag. But it must have a minimum share of the votes. This is called …`
-17. {stack}`Warum gibt es die 5 %-Hürde im Wahlgesetz der Bundesrepublik Deutschland? Es gibt sie, weil … | Why is there a 5 % threshold in the electoral law of the Federal Republic of Germany? It exists because …`
-18. {stack}`Wahlen in Deutschland gewinnt die Partei, die … | Elections in Germany are won by the party that …`
-19. {stack}`Parlamentsmitglieder, die von den Bürgern und Bürgerinnen gewählt werden, nennt man … | Members of parliament who are elected by the citizens are called …`
-20. {stack}`Wer wählt in Deutschland die Abgeordneten zum Bundestag? | Who elects the members of the Bundestag in Germany?`
-21. {stack}`Wie nennt man in Deutschland die Vereinigung von Abgeordneten einer Partei im Parlament? | In Germany, what is the group of members of parliament from one party called?`
-22. {stack}`Die Zusammenarbeit von Parteien zur Bildung einer Regierung nennt man in Deutschland … | In Germany, parties working together to form a government is called …`
-23. {stack}`Wer wählt den Bundeskanzler / die Bundeskanzlerin in Deutschland? | Who elects the federal chancellor in Germany?`
-24. {stack}`Vom Volk gewählt wird in Deutschland … | In Germany, the people elect …`
-25. {stack}`Wer wählt in Deutschland den Bundespräsidenten / die Bundespräsidentin? | Who elects the federal president in Germany?`
-26. {stack}`Wen kann man als Bürger / Bürgerin in Deutschland nicht direkt wählen? | Whom can you not elect directly as a citizen in Germany?`
-27. {stack}`Wenn das Parlament eines deutschen Bundeslandes gewählt wird, nennt man das … | When the parliament of a German federal state is elected, that is called …`
-28. {stack}`Warum gibt es in einer Demokratie mehr als eine Partei? | Why is there more than one party in a democracy?`
-29. {stack}`In einer Demokratie ist eine Funktion von regelmäßigen Wahlen, … | In a democracy, one function of regular elections is …`
-30. {stack}`Was ist eine Aufgabe von Wahlhelfern / Wahlhelferinnen in Deutschland? | What is one task of election volunteers in Germany?`
+14. {stack}`Das Wahlsystem in Deutschland ist ein … | The electoral system in Germany is a …`
+15. {stack}`Welcher Stimmzettel wäre bei einer Bundestagswahl gültig? | Which ballot paper would be valid in a federal election?`
+16. {stack}`Je mehr „Zweitstimmen“ eine Partei bei einer Bundestagswahl bekommt, desto … | The more "second votes" a party gets in a federal election, the …`
+17. {stack}`Wie viel Prozent der Zweitstimmen müssen Parteien mindestens bekommen, um in den Deutschen Bundestag gewählt zu werden? | What percentage of the second votes must parties get at least to be elected to the German Bundestag?`
+18. {stack}`Eine Partei möchte in den Deutschen Bundestag. Sie muss aber einen Mindestanteil an Wählerstimmen haben. Das heißt … | A party wants to get into the German Bundestag. But it must have a minimum share of the votes. This is called …`
+19. {stack}`Was ist in Deutschland die „5 %-Hürde“? | What is the "5 % threshold" in Germany?`
+20. {stack}`Warum gibt es die 5 %-Hürde im Wahlgesetz der Bundesrepublik Deutschland? Es gibt sie, weil … | Why is there a 5 % threshold in the electoral law of the Federal Republic of Germany? It exists because …`
+21. {stack}`Wahlen in Deutschland gewinnt die Partei, die … | Elections in Germany are won by the party that …`
+22. {stack}`Parlamentsmitglieder, die von den Bürgern und Bürgerinnen gewählt werden, nennt man … | Members of parliament who are elected by the citizens are called …`
+23. {stack}`Wer wählt in Deutschland die Abgeordneten zum Bundestag? | Who elects the members of the Bundestag in Germany?`
+24. {stack}`Wie nennt man in Deutschland die Vereinigung von Abgeordneten einer Partei im Parlament? | In Germany, what is the group of members of parliament from one party called?`
+25. {stack}`Die Zusammenarbeit von Parteien zur Bildung einer Regierung nennt man in Deutschland … | In Germany, parties working together to form a government is called …`
+26. {stack}`Wenn das Parlament eines deutschen Bundeslandes gewählt wird, nennt man das … | When the parliament of a German federal state is elected, that is called …`
+27. {stack}`Warum gibt es in einer Demokratie mehr als eine Partei? | Why is there more than one party in a democracy?`
+28. {stack}`In einer Demokratie ist eine Funktion von regelmäßigen Wahlen, … | In a democracy, one function of regular elections is …`
+29. {stack}`Was ist eine Aufgabe von Wahlhelfern / Wahlhelferinnen in Deutschland? | What is one task of election volunteers in Germany?`
+30. {stack}`In Deutschland helfen ehrenamtliche Wahlhelfer und Wahlhelferinnen bei den Wahlen. Was ist eine Aufgabe von Wahlhelfern / Wahlhelferinnen? | In Germany, volunteer election helpers help at elections. What is one task of election volunteers?`
+31. {stack}`Welches Ehrenamt müssen deutsche Staatsbürger/Staatsbürgerinnen übernehmen, wenn sie dazu aufgefordert werden? | Which honorary post must German citizens take on if they are asked to?`
+
+## Related articles
+
+:::{related-articles}
+citizenship-chancellor-and-president
+citizenship-bundestag
+citizenship-parties
+:::
