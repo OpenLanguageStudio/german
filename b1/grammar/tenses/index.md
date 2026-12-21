@@ -28,7 +28,7 @@ Ich {verb}`kam` zum Bahnhof, aber der Zug {verb}`war` schon {verb}`abgefahren`.
 :::{admonition} Key points
 :class: note
 
-- Speech uses the Perfekt. Writing uses the Präteritum.
+- Speech mostly uses the Perfekt. Writing mostly uses the Präteritum.
 - The Plusquamperfekt is the past before another past event.
 - *Werden* has its own pages for the future and the passive.
 :::
