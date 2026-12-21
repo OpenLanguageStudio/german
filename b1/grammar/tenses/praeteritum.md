@@ -5,7 +5,7 @@ tags: [Präteritum, the past]
 myst:
   html_meta:
     description: "The German Präteritum at B1: regular, irregular and mixed verbs, and when to choose it over the Perfekt in stories, news and reports."
-    keywords: "präteritum, simple past german, präteritum or perfekt, irregular verbs präteritum, mixed verbs, written german past tense"
+    keywords: "präteritum, präteritum or perfekt, regular verbs, irregular verbs, mixed verbs, stories, news and reports"
     "property=og:title": "Präteritum: simple past"
     "property=og:description": "The German Präteritum at B1: regular, irregular and mixed verbs, and when to choose it over the Perfekt in stories, news and reports."
     "property=og:type": "article"
@@ -17,7 +17,7 @@ myst:
 
 The Präteritum is the past tense of stories, news and reports. It builds the past from one verb form, with no helper verb.
 
-German has two ways to talk about the past. Speech mostly uses the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1`, and writing mostly uses the Präteritum. You already know the Präteritum of *sein* and *haben*, of the [modal verbs](#a2-grammar-verbs-modalverben-praeteritum) {level}`A2` and of [*werden*](#a2-grammar-verbs-verb-werden) {level}`A2`. This page adds every other verb. For example,
+German has two ways to talk about the past. Speech mostly uses the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1`, and writing mostly uses the Präteritum. The Präteritum of *sein* and *haben*, of the [modal verbs](#a2-grammar-verbs-modalverben-praeteritum) {level}`A2` and of [*werden*](#a2-grammar-verbs-verb-werden) {level}`A2` is taught at earlier levels. This page adds every other verb. For example,
 
 :::{ol-examples}
 :presenters: maria
@@ -35,7 +35,7 @@ Sie {verb}`öffnete` leise die Tür.
 :::{subtitle} Regelmäßige Verben
 :::
 
-A {term}`regular verb` keeps its {term}`verb stem` and adds *-te* and the ending. The endings are the same as for the [modal verbs in the past](#a2-grammar-verbs-modalverben-praeteritum). After a stem that ends in *-t* or *-d*, an *-e* comes first, so that the word can be said: *arbeitete*, not *arbeitte*.
+A {term}`regular verb` keeps its {term}`verb stem` and adds *-te* and the ending. The endings are the same as for the [modal verbs in the past](#a2-grammar-verbs-modalverben-praeteritum). After a stem that ends in *-t* or *-d*, and after most stems that end in a consonant and *-n*, such as *öffn-* and *regn-*, an *-e* comes first, so that the word can be said: *arbeitete*, not *arbeitte*.
 
 | | spielen | kaufen | arbeiten |
 |---|---|---|---|
@@ -188,7 +188,7 @@ Er bekam einen Brief von der Bank.
 :::{subtitle} Gemischte Verben
 :::
 
-A few common verbs do both: they change the stem like an irregular verb and add *-te* like a regular one. These are *denken*, *bringen*, *kennen* and *wissen*,
+A few common verbs do both: they change the stem like an irregular verb and add *-te* like a regular one. The most common are *denken*, *bringen*, *kennen* and *wissen*.
 
 | | denken | bringen | kennen | wissen |
 |---|---|---|---|---|
@@ -209,8 +209,8 @@ A few common verbs do both: they change the stem like an irregular verb and add 
 Ich dachte an die lange Zugfahrt.
 : I thought about the long train journey.
 
-Du brachtest immer gute Laune.
-: You always brought a good mood.
+Du brachtest mir immer Blumen.
+: You always brought me flowers.
 
 Er kannte jeden Bahnhof in Polen.
 : He knew every station in Poland.
@@ -262,19 +262,21 @@ Both tenses say that something is over. The choice depends on where the words ar
 
 :::{ol-examples}
 :presenters: maria
-Sie {verb}`öffnete` leise die Tür.
-: She quietly opened the door.
+Wir {verb}`feierten` ihren Geburtstag im Garten.
+: We celebrated her birthday in the garden.
 :::
 
-Conversation uses the Perfekt for the same event. This sentence is not in the tracks above, so it has no recording,
+Conversation uses the Perfekt for the same event. For example,
 
 :::{ol-examples}
 :presenters: maria
-Sie {verb}`hat` leise die Tür {verb}`geöffnet`.
-: She quietly opened the door.
+Wir {verb}`haben` ihren Geburtstag im Garten {verb}`gefeiert`.
+: We celebrated her birthday in the garden.
 :::
 
-The exceptions are *sein*, *haben* and the modal verbs. They are so common that speakers use their Präteritum even in conversation: *Ich war müde*, *Ich hatte keine Zeit*, *Ich konnte nicht kommen*. To [tell a story](#b1-how-to-tell-past-events-in-order) in writing, the Präteritum carries the events and the [Plusquamperfekt](#b1-grammar-plusquamperfekt) says what happened earlier.
+The exceptions are *sein*, *haben* and the modal verbs. They are so common that speakers use their Präteritum even in conversation.
+
+To [tell a story](#b1-how-to-tell-past-events-in-order) in writing, the Präteritum carries the events and the [Plusquamperfekt](#b1-grammar-plusquamperfekt) says what happened earlier.
 
 ## Summary
 
@@ -285,7 +287,7 @@ In conversation, the Perfekt is the normal past. In writing, use the Präteritum
 :::{admonition} Key points
 :class: note
 
-- A regular verb adds *-te* to the stem: *spielte*, *arbeitete*. After *-t* or *-d*, an *-e* comes first.
+- A regular verb adds *-te* to the stem: *spielte*, *arbeitete*. After *-t* or *-d*, and after most stems in a consonant and *-n*, an *-e* comes first.
 - An irregular verb changes its stem and takes no *-te*. *Ich* and *er*, *sie*, *es* have no ending: *kam*, *ging*, *sah*.
 - *Denken*, *bringen*, *kennen* and *wissen* change the stem and add *-te*: *dachte*, *brachte*, *kannte*, *wusste*.
 - Stories, news and reports use the Präteritum. Conversation uses the Perfekt.
