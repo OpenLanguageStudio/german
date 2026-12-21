@@ -7,7 +7,7 @@ tags: [the past, travel, informal]
 myst:
   html_meta:
     description: "B1 German situation: Max tells Julia how he lost his passport on the first day in Portugal and why it was still the best holiday of his life."
-    keywords: "b1, lost passport, Portugal, Pass verloren, Zuerst, dann, Als ich, merkte ich, dass, Nachdem, Notfall, Urlaub"
+    keywords: "b1, lost passport, Portugal, Pass verloren, Zuerst, dann, Als ich, merkte ich, dass, Nachdem, Urlaub"
     "property=og:title": "Lost passport in Portugal"
     "property=og:description": "B1 German situation: Max tells Julia how he lost his passport on the first day in Portugal and why it was still the best holiday of his life."
     "property=og:type": "article"
@@ -35,8 +35,8 @@ max: Zuerst habe ich eingecheckt, dann bin ich in die Stadt gegangen. Als ich ab
 
 emilia: Oh nein! Und dann?
 : Oh no! And then?
-max: Nachdem ich den ganzen Rucksack ausgeleert hatte, war ich sicher. Ich war müde, und ich hatte Panik.
-: After I had emptied the whole backpack, I was sure. I was tired, and I was in a panic.
+max: Nachdem ich den ganzen Rucksack ausgeleert hatte, wusste ich: Der Pass ist wirklich weg. Ich war müde, und ich hatte Panik.
+: After I had emptied the whole backpack, I knew: the passport is really gone. I was tired, and I was in a panic.
 emilia: Was hast du dann gemacht?
 : What did you do then?
 
@@ -49,8 +49,8 @@ max: Ja! Wir sind zusammen hingefahren, und ich habe einen provisorischen Reisea
 
 emilia: Und dann musstest du nach Hause fliegen?
 : And then you had to fly home?
-max: Nein, ich durfte weiterreisen. Inês hat mir ihre Stadt gezeigt, und ich bin noch zwei Wochen geblieben.
-: No, I was allowed to travel on. Inês showed me her city, and I stayed for two more weeks.
+max: Nein, ich durfte bleiben. Inês hat mir ihre Stadt gezeigt, und ich bin noch zwei Wochen geblieben.
+: No, I was allowed to stay. Inês showed me her city, and I stayed for two more weeks.
 max: Den Pass habe ich nie wiedergesehen. Und trotzdem war es der beste Urlaub meines Lebens.
 : I never saw the passport again. And still it was the best holiday of my life.
 
@@ -68,7 +68,7 @@ max: Klar, aber schreib bitte nicht, dass ich dumm war.
 
 - *Zuerst habe ich eingecheckt, dann bin ich in die Stadt gegangen.* puts the first two events in order.
 - *Als ich abends zurückkam, merkte ich, dass mein Pass weg war.* is the turning point, told in the {term}`Präteritum`.
-- *Nachdem ich den ganzen Rucksack ausgeleert hatte, war ich sicher.* names what had already happened before.
+- *Nachdem ich den ganzen Rucksack ausgeleert hatte, wusste ich: Der Pass ist wirklich weg.* names what had already happened before.
 - *Hätte ich meinen Pass nicht verloren, hätte ich Inês nie kennengelernt.* ends the story with what it taught him.
 
 ## Related articles
