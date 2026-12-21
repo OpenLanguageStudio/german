@@ -41,7 +41,7 @@ myst:
 | Infinitiv | Perfekt | Präteritum |
 |---|---|---|
 | {stack}`tropfen \| to drip` | hat getropft | tropfte |
-| {stack}`verstopfen \| to block, to clog` | ist verstopft | verstopfte |
+| {stack}`verstopfen \| to block, to clog` | hat verstopft | verstopfte |
 | {stack}`ausfallen \| to fail, to stop working` | ist ausgefallen | fiel aus |
 | {stack}`befestigen \| to fasten, to fix in place` | hat befestigt | befestigte |
 | {stack}`austauschen \| to replace, to swap` | hat ausgetauscht | tauschte aus |
@@ -148,8 +148,8 @@ Das Waschbecken ist verstopft.
 Das Rohr ist mit Haaren verstopft, das passiert oft.
 : The pipe is blocked with hair, that happens often.
 
-Vorige Woche verstopfte das Rohr im Bad schon wieder.
-: Last week the pipe in the bathroom got blocked again.
+Vorige Woche haben Haare das Rohr im Bad schon wieder verstopft.
+: Last week hair blocked the pipe in the bathroom again.
 
 Mit einer Spirale kann man ein Rohr oft wieder frei machen.
 : With a drain snake you can often clear a pipe again.

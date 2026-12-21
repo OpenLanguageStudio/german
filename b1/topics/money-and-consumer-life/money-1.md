@@ -69,8 +69,8 @@ Mein Lohn ist meine einzige Einnahme, deshalb suche ich noch einen zweiten Job.
 Die Einnahmen sind jeden Monat ungefähr gleich.
 : The income is about the same every month.
 
-Am Sonntag spiele ich Fußball, aber das sind keine Einnahmen.
-: On Sundays I play football, but that isn't income.
+Letzten Monat hatte ich eine kleine Einnahme: Ich habe mein altes Fahrrad verkauft.
+: Last month I had a small income: I sold my old bike.
 
 Meine größte Ausgabe ist die Miete für mein Zimmer in Moabit.
 : My biggest expense is the rent for my room in Moabit.

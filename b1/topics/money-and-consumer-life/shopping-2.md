@@ -20,7 +20,7 @@ myst:
 
 | Singular | Plural |
 |---|---|
-| {stack}`der Umtausch \| the exchange` | {stack}`die Umtäusche \| the exchanges` |
+| {stack}`der Umtausch \| the exchange` |  |
 | {stack}`die Beschwerde \| the complaint` | {stack}`die Beschwerden \| the complaints` |
 | {stack}`die Reklamation \| the complaint about a product, the claim` | {stack}`die Reklamationen \| the complaints about a product, the claims` |
 | {stack}`die Lieferung \| the delivery` | {stack}`die Lieferungen \| the deliveries` |
