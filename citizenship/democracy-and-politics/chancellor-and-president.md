@@ -59,7 +59,7 @@ Ich bereite mich gerade auf den Einbürgerungstest vor. Am Anfang habe ich Kanzl
 Mein Merksatz: Der Kanzler regiert, der Präsident repräsentiert.
 : My mnemonic: the chancellor governs, the president represents.
 
-Der Bundeskanzler leitet die Bundesregierung und das Kabinett.
+Der Bundeskanzler oder die Bundeskanzlerin leitet die Bundesregierung und das Kabinett.
 : The federal chancellor leads the federal government and the cabinet.
 
 Im Kabinett sitzen die Minister und die Ministerinnen.
