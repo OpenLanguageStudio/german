@@ -120,7 +120,7 @@ Wir suchen einen neuen Anbieter für Kabel, weil der alte zu teuer ist.
 Letzte Woche haben wir einen großen Auftrag bekommen.
 : Last week we got a big order.
 
-Eine Schule in Brandenburg hat bei uns eine Solaranlage bestellt.
+Eine Schule in Rudow hat bei uns eine Solaranlage bestellt.
 : A school in Brandenburg ordered a solar system from us.
 
 Den Auftrag hat Tobias geplant, mein Kollege auf der anderen Seite des Tisches.
@@ -177,8 +177,8 @@ Viele Rohstoffe müssen wir dagegen importieren.
 Der Import von Silizium war lange billig.
 : The import of silicon was cheap for a long time.
 
-Deutschland hat im Jahr 2022 mehr Gas importiert als nötig.
-: Germany imported more gas than necessary in 2022.
+Früher hat Deutschland viel Gas aus Russland importiert.
+: Germany used to import a lot of gas from Russia.
 
 Im Mai gibt es eine Konferenz in Hamburg über erneuerbare Energie.
 : In May there's a conference in Hamburg on renewable energy.
@@ -192,8 +192,8 @@ Auf einer Konferenz trifft man viele Hersteller und Anbieter.
 Meine Frau Meera sagt, ich rede zu viel über Konferenzen.
 : My wife Meera says I talk too much about conferences.
 
-Ein junges Unternehmen gründet man nicht an einem Tag.
-: You don't found a young company in a day.
+Ein Unternehmen gründet man nicht an einem Tag.
+: You don't found a company in a day.
 
 Vor zwanzig Jahren hat ein Student unser Unternehmen gegründet.
 : Twenty years ago a student founded our company.
