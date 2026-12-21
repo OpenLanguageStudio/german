@@ -83,8 +83,8 @@ Der Tod Hitlers hat den Krieg nicht beendet. Offiziell endete er durch die bedin
 Das Kriegsende war im Jahr 1945.
 : The end of the war was in 1945.
 
-In der Schule habe ich gelernt: Der 8. Mai ist der Tag der Befreiung vom Nationalsozialismus.
-: At school I learned: 8 May is the day of liberation from National Socialism.
+Hier in Berlin habe ich gelernt: Viele nennen den 8. Mai den Tag der Befreiung vom Nationalsozialismus.
+: Here in Berlin I learned: many people call 8 May the day of liberation from National Socialism.
 
 Vier Länder besiegten Deutschland und besetzten es: die USA, die Sowjetunion, Großbritannien und Frankreich.
 : Four countries defeated Germany and occupied it: the USA, the Soviet Union, Great Britain and France.
@@ -128,14 +128,14 @@ Die Flugzeuge brachten Lebensmittel und Kohle in die Stadt.
 Die Berliner nannten sie Rosinenbomber.
 : The Berliners called them "raisin bombers".
 
-Am Tempelhofer Feld habe ich oft fotografiert. Dort landeten 1948 die Rosinenbomber.
+Auf dem Tempelhofer Feld habe ich oft fotografiert. Dort landeten 1948 die Rosinenbomber.
 : I have often taken photos at Tempelhofer Feld. That is where the "raisin bombers" landed in 1948.
 
-Die Versorgung aus der Luft funktionierte, und die Sowjetunion hob die Blockade auf.
+Die Versorgung aus der Luft funktionierte und die Sowjetunion hob die Blockade auf.
 : The supply by air worked, and the Soviet Union lifted the blockade.
 
-Danach entstanden aus den Westzonen die Bundesrepublik und aus der Ostzone die DDR.
-: After that the Federal Republic arose from the western zones and the GDR from the eastern zone.
+Danach entstanden aus den Westzonen die Bundesrepublik und aus der sowjetischen Zone die DDR.
+: After that the Federal Republic arose from the western zones and the GDR from the Soviet zone.
 :::
 
 <!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
