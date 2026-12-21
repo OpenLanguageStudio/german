@@ -24,6 +24,12 @@ The German coursebook for Open Language. Content only: articles in the level dir
 - Every listening block that writes a track carries `:tags:`: one to three tags from `track-tags.yml`, the main topic first. A `:duplicate:` block carries none. A new tag goes into `track-tags.yml` first.
 - Every check message starts with its code (`OL-W26: …`, `DE-W1: …`, `OL-S1: …`). OL-W and DE-W codes are writing rules: the global ones in the package's [writing rules](https://github.com/OpenLanguageStudio/open-language/blob/main/docs/reference/writing-rules.md), the German ones in `standards/writing-de.md`; `uv run ol validate --list-codes` lists every code. Any check can be bent with `<!-- CODE bent: reason -->`: on its own line directly above a line it covers that line only, anywhere else the whole page. A reason is required and `ol validate` lists every bend. Editor setup (`.vscode/tasks.json`, `ol lsp`): the package's [linting guide](https://github.com/OpenLanguageStudio/open-language/blob/main/docs/reference/linting.md).
 
+## Files shared by every coursebook
+
+Every Open Language coursebook is built from the [coursebook template](https://github.com/OpenLanguageStudio/coursebook-template), so the files below are the same in each one, apart from the language's name: this file, `README.md`, `LICENSE`, `conf.py`, `.gitignore`, `.vscode/tasks.json`, the issue forms and the workflows in `.github/`. Change them in the template, so that every coursebook gets the change. `.copier-answers.yml` records the template release this repository is on. Every Monday the Template update workflow opens a pull request when a newer release exists.
+
+Everything else belongs to this coursebook: the articles, `index.md`, `terminology.md`, `open-language.yml`, `glossary-terms.yml`, `track-tags.yml`, `standards/writing-de.md` and `pyproject.toml`, which pins the `open-language` release.
+
 ## Review
 
 Every pull request into `main` needs the content checks and an approving review from someone other than its author.
