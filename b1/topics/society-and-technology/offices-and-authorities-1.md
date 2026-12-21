@@ -50,7 +50,7 @@ myst:
 
 | Adjective | Example |
 |---|---|
-| {stack}`gültig \| valid` | Eine Aufenthaltserlaubnis ist nur {adj}`gültig`, solange man sie nicht überzieht. |
+| {stack}`gültig \| valid` | Eine Aufenthaltserlaubnis ist nur bis zu einem bestimmten Datum {adj}`gültig`. |
 | {stack}`zuständig \| responsible, in charge` | Welche Behörde ist für meinen Antrag {adj}`zuständig`? |
 | {stack}`erforderlich \| required, necessary` | Für den Antrag ist eine beglaubigte Urkunde {adj}`erforderlich`. |
 
@@ -80,14 +80,14 @@ Zuerst musste ich herausfinden, welche Behörde für mich zuständig ist.
 Eine Behörde schickt einen oft zu einer anderen Behörde.
 : One authority often sends you to another authority.
 
-Das Amt für Gesundheit war nicht dasselbe Amt wie das Bürgeramt.
-: The health office was not the same office as the citizens' office.
+Das Landesamt für Gesundheit war nicht dasselbe Amt wie das Bürgeramt.
+: The State Office for Health was not the same office as the citizens' office.
 
 In Berlin gibt es sehr viele Ämter, und jedes hat seine eigenen Vorschriften.
 : There are very many offices in Berlin, and each has its own regulations.
 
-Eine Vorschrift ist hart, aber meistens gibt es einen Grund dafür.
-: A regulation is hard, but there is usually a reason for it.
+Eine Vorschrift ist oft streng, aber meistens gibt es einen Grund dafür.
+: A regulation is often strict, but there is usually a reason for it.
 
 Ich habe damals einen Antrag auf Anerkennung gestellt.
 : At that time I made an application for recognition.
@@ -104,8 +104,8 @@ Ich habe alle Unterlagen eingereicht, aber ein Dokument hat gefehlt.
 Das Zeugnis aus Damaskus brauchte eine beglaubigte Übersetzung.
 : My certificate from Damascus needed a certified translation.
 
-Eine Urkunde ist nur gültig, wenn ein Stempel darauf ist.
-: A certificate is only valid if there is a stamp on it.
+Eine Urkunde aus dem Ausland braucht oft einen offiziellen Stempel.
+: A certificate from abroad often needs an official stamp.
 
 Ohne Stempel hat die Behörde meine Urkunde nicht angenommen.
 : Without a stamp, the authority did not accept my certificate.
@@ -113,8 +113,8 @@ Ohne Stempel hat die Behörde meine Urkunde nicht angenommen.
 Also bin ich zur Botschaft gegangen und habe um einen Stempel gebeten.
 : So I went to the embassy and asked for a stamp.
 
-Die Botschaft hat mir die Urkunde bescheinigt, aber das hat sechs Wochen gedauert.
-: The embassy certified the document for me, but that took six weeks.
+Die Botschaft hat mir bescheinigt, dass die Urkunde echt ist, aber das hat sechs Wochen gedauert.
+: The embassy certified for me that the certificate is genuine, but that took six weeks.
 
 Ein Konsulat macht dieselbe Arbeit, aber oft in einer anderen Stadt.
 : A consulate does the same work, but often in a different city.
@@ -122,8 +122,8 @@ Ein Konsulat macht dieselbe Arbeit, aber oft in einer anderen Stadt.
 Für jeden Antrag gibt es eine Frist.
 : For every application there is a deadline.
 
-Wenn man die Frist verpasst, muss man von vorn anfangen.
-: If you miss the deadline, you have to start again from the beginning.
+Wenn man die Frist verpasst, muss man oft von vorn anfangen.
+: If you miss the deadline, you often have to start again from the beginning.
 
 Ich habe mir die Fristen in meinen Kalender geschrieben, mit roter Farbe.
 : I wrote the deadlines in my calendar, in red.
@@ -158,8 +158,8 @@ Die Genehmigung kam mit der Post, in einem großen grauen Umschlag.
 Ich habe sie sofort fotografiert und meiner Mutter in Damaskus geschickt.
 : I photographed it at once and sent it to my mother in Damascus.
 
-Man beantragt viele Dinge in Deutschland: einen Pass, ein Visum, Kindergeld, eine Wohnung.
-: You apply for many things in Germany: a passport, a visa, child benefit, a flat.
+Man beantragt viele Dinge in Deutschland: einen Pass, ein Visum, Kindergeld, Elterngeld.
+: You apply for many things in Germany: a passport, a visa, child benefit, parental allowance.
 
 Wer aus dem Ausland kommt, braucht in der Regel eine Aufenthaltserlaubnis.
 : Anyone who comes from abroad generally needs a residence permit.
