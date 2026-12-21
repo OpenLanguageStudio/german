@@ -89,7 +89,7 @@ Ich bin stolz auf die Ausstellung.
 
 ## Saying what causes it
 
-When the cause has a verb of its own, the preposition moves into a small word in the {term}`main clause`, and the cause follows. The small word is *da-*, or *dar-* before a vowel: *auf* becomes *darauf*, *über* becomes *darüber*, *vor* becomes *davor*. The small words are explained in [pronominal adverbs](#b1-grammar-pronominaladverbien).
+When the cause has a verb of its own, the preposition moves into a small word in the {term}`main clause`, and the cause follows. The small word is *da-*, or *dar-* before a vowel: *auf* becomes *darauf*, *über* becomes *darüber*, *vor* becomes *davor*. The small words are explained in [Verbs with prepositions](#b1-grammar-verben-mit-praepositionen).
 
 Two kinds of cause can follow. If the same person feels and acts, it is [*zu* + infinitive](#b1-grammar-infinitiv-mit-zu). If the cause is another person or event, *dass* introduces it, with the verb at the end.
 
