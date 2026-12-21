@@ -104,8 +104,8 @@ Aber manche Autofahrer sehen mich nicht.
 Deshalb halte ich lieber an und schaue noch einmal.
 : So I'd rather stop and look once more.
 
-In meiner Straße gibt es eine Einbahnstraße.
-: There is a one-way street on my road.
+Meine Straße ist eine Einbahnstraße.
+: My street is a one-way street.
 
 Autos dürfen dort nur in eine Richtung fahren.
 : Cars are only allowed to drive in one direction there.
@@ -137,8 +137,8 @@ Die Umleitung war gut markiert.
 Trotzdem habe ich zehn Minuten länger gebraucht.
 : Even so, it took me ten minutes longer.
 
-Mein Kollege Tobias fährt mit dem Auto zur Arbeit.
-: My colleague Tobias drives to work.
+Mein Freund Tobias fährt mit dem Auto zur Arbeit.
+: My friend Tobias drives to work.
 
 Er nimmt die Autobahn und verlässt sie an der Ausfahrt Adlershof.
 : He takes the motorway and leaves it at the Adlershof exit.
