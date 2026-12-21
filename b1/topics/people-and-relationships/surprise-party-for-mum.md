@@ -7,7 +7,7 @@ tags: [plans and invitations, celebrations, informal]
 myst:
   html_meta:
     description: "B1 German situation: Julia and Lukas plan a surprise party for their mother, weigh two places, object with a reason, find a compromise and share the jobs."
-    keywords: "b1, surprise party for mum, Überraschungsparty, wie wäre es, wenn, ich finde das keine gute Idee, einverstanden, also"
+    keywords: "b1, surprise party for mum, Überraschungsparty, wie wäre es, wenn, das finde ich keine so gute Idee, einverstanden, also"
     "property=og:title": "Surprise party for Mum"
     "property=og:description": "B1 German situation: Julia and Lukas plan a surprise party for their mother, weigh two places, object with a reason, find a compromise and share the jobs."
     "property=og:type": "article"
@@ -26,7 +26,7 @@ Julia and Lukas plan a surprise party for Mum, their mother Maria, who turns 55 
 :presenters: emilia, lukas
 :tags: plans and invitations, celebrations, informal
 
-emilia: Mama wird bald fünfundfünfzig, und wir wollen ihr eine Überraschung machen. Was müssen wir alles klären?
+emilia: Mama wird bald fünfundfünfzig und wir wollen ihr eine Überraschung machen. Was müssen wir alles klären?
 : Mum is turning fifty-five soon, and we want to surprise her. What do we need to sort out?
 lukas: Wo wir feiern, wer kommt, was es zu essen gibt und was wir ihr schenken.
 : Where we celebrate, who comes, what there is to eat and what we give her.
@@ -56,7 +56,7 @@ lukas: Wie wäre es mit einem Fotobuch? Ich kümmere mich um die Bilder.
 emilia: Gute Idee. Und die Einladungen schreibe ich heute Abend.
 : Good idea. And I'll write the invitations tonight.
 
-emilia: Also: Wir feiern im Garten mit einem Zelt, Arun kocht, du machst die Nudeln, ich besorge die Getränke und den Kuchen, und das Geschenk ist ein Fotobuch.
+emilia: Also: Wir feiern im Garten mit einem Zelt, Arun kocht, du machst die Nudeln, ich besorge die Getränke und den Kuchen und das Geschenk ist ein Fotobuch.
 : So: we celebrate in the garden with a tent, Arun cooks, you make the pasta, I get the drinks and the cake, and the present is a photo book.
 lukas: Genau. Und niemand verrät Mama etwas!
 : Exactly. And nobody tells Mum anything!
