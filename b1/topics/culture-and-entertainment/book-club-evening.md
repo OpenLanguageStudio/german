@@ -8,7 +8,7 @@ tags: [opinions, media, informal]
 myst:
   html_meta:
     description: "B1 German situation: at the book club, Arun sums up Effi Briest, then he and Maria disagree about the ending and say whether they would recommend it."
-    keywords: "book club, Effi Briest, retell a book, give an opinion, ending, recommend, Meinung, Handlung"
+    keywords: "book club, Effi Briest, ending, recommend, Meinung"
     "property=og:title": "Book club evening"
     "property=og:description": "B1 German situation: at the book club, Arun sums up Effi Briest, then he and Maria disagree about the ending and say whether they would recommend it."
     "property=og:type": "article"
