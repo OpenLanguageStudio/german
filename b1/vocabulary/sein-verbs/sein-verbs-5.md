@@ -137,8 +137,8 @@ So etwas war an unserer Schule noch nie vorgekommen.
 Durch Neukölln fließt der Landwehrkanal.
 : The Landwehrkanal flows through Neukölln.
 
-Fließt das Wasser bei dir auch so langsam ab?
-: Does the water drain away so slowly at your place too?
+Weißt du, wohin der Landwehrkanal fließt?
+: Do you know where the Landwehrkanal flows?
 
 Der Verkehr fließt heute gut.
 : The traffic is flowing well today.
@@ -203,7 +203,7 @@ Ich bin auf den höchsten Baum im Park geklettert.
 Er kletterte über den Zaun und holte den Ball.
 : He climbed over the fence and got the ball.
 
-Wir waren schon fast oben geklettert, als es zu regnen begann.
+Wir waren schon fast bis oben geklettert, als es zu regnen begann.
 : We had almost climbed to the top when it began to rain.
 
 Ich biege an der Ampel rechts ab, dann bin ich da.
