@@ -1,0 +1,12 @@
+---
+menu_hidden: true
+html_theme.sidebar_secondary.remove:
+---
+(b1-how-to-shops-and-services-index)=
+# Shops and services
+
+Complaints, returns, repairs, service hotlines and describing symptoms.
+
+```{toctree}
+:maxdepth: 1
+```

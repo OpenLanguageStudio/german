@@ -251,5 +251,5 @@ Ich bereue es nicht.
 a2-grammar-sub-clauses-nebensatz-weil
 a2-grammar-sub-clauses-finalsaetze
 a2-grammar-sub-clauses-konnektoren
-b1-how-to-give-reasons
+b1-how-to-give-an-opinion
 :::
