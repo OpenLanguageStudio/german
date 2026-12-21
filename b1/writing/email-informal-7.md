@@ -5,7 +5,7 @@ skills: [b1-talk-about-life]
 myst:
   html_meta:
     description: "B1 writing: an email to a friend about what happened. Du glaubst nicht, was passiert ist, the story in the Präteritum, Ich war so …, dass … and a closing line."
-    keywords: "german, b1, writing, telling a friend what happened, du glaubst nicht, präteritum in an email, so dass, am ende ist alles gut gegangen"
+    keywords: "german, b1, writing, telling a friend what happened, du glaubst nicht, präteritum, so dass, am ende ist doch alles gut gegangen"
     "property=og:title": "Telling a friend what happened"
     "property=og:description": "B1 writing: an email to a friend about what happened. Du glaubst nicht, was passiert ist, the story in the Präteritum, Ich war so …, dass … and a closing line."
     "property=og:type": "article"
@@ -16,13 +16,13 @@ myst:
 
 Telling a friend what happened in an email means saying what the event was, how it went and how it felt. A question or a plan closes it.
 
-The email opens with a hook, *Du glaubst nicht, was passiert ist!*, and names the day and the place. The events follow in the order they happened, joined by *als*, *nachdem* and *bevor* as in [time clauses](#b1-grammar-temporal-nebensaetze). The feeling comes with *so …, dass …*, as in [result clauses](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv-result). The last lines say how it ended and look ahead to the next meeting. The story itself reads more naturally in the [Präteritum](#b1-grammar-praeteritum): *Er stand auf* and *Sie tanzten*. *War*, *hatte* and the modal verbs are in the Präteritum in speech too. The chatty frame around the story stays in the {term}`Perfekt` and the present: *Du glaubst nicht, was passiert ist*. At A2, [an email about a trip](#a2-writing-email-informal-5) tells the story in the {term}`Perfekt`. Telling the same story aloud is [Tell a story](#b1-how-to-tell-past-events-in-order).
+The email opens with a hook, *Du glaubst nicht, was passiert ist!*, and names the day and the place. The events follow in the order they happened, joined by *als*, *nachdem* and *bevor* as in [time clauses](#b1-grammar-temporal-nebensaetze). The feeling comes with *so …, dass …*, as in [result clauses](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv-result). The last lines say how it ended and look ahead to the next meeting. In German, the story itself reads more naturally in the [Präteritum](#b1-grammar-praeteritum): *Er stand auf* and *Sie tanzten*. *War*, *hatte* and the modal verbs are in the Präteritum in speech too. The chatty frame around the story stays in the {term}`Perfekt` and the present: *Du glaubst nicht, was passiert ist*. At A2, [an email about a trip](#a2-writing-email-informal-5) tells the story in the {term}`Perfekt`. Telling the same story aloud is [Tell a story](#b1-how-to-tell-past-events-in-order).
 
 ## Building blocks
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Du glaubst nicht, was mir … passiert ist! \| You won't believe what happened to me ...!` | the hook; for an event, *was bei … passiert ist* |
+| {stack}`Du glaubst nicht, was mir … passiert ist! \| You won't believe what happened to me …!` | the hook; for an event, *was bei … passiert ist* |
 | {stack}`Als wir …, … \| When we …, …` | one event in the past, then the main clause; the verb of *als* goes to the end |
 | {stack}`Ich war so …, dass … \| I was so … that …` | the feeling and its result; the verb of *dass* goes to the end |
 | {stack}`Am Ende ist doch alles gut gegangen. \| In the end everything went well after all.` | closes the story; *doch* says it was not certain |
@@ -49,7 +49,7 @@ Lieber Roman,
 
 du glaubst nicht, was am Samstag bei Tinas Hochzeit passiert ist!
 
-Als wir um sieben im Restaurant ankamen, war der DJ nicht da. Er war krank geworden und niemand hatte einen Ersatz. Die Gäste saßen fast eine Stunde still an den Tischen und ich war so nervös, dass ich kaum etwas essen konnte. Dann stand mein Bruder Lukas auf, holte seinen Laptop und schloss ihn an die Lautsprecher an. Er spielte Tanzlisten, und nach zehn Minuten tanzte der ganze Saal. Wir gingen erst um zwei nach Hause. Am Ende ist doch alles gut gegangen.
+Als wir um sieben im Restaurant ankamen, war der DJ nicht da. Er war krank geworden und niemand hatte einen Ersatz. Die Gäste saßen fast eine Stunde still an den Tischen und ich war so nervös, dass ich kaum etwas essen konnte. Dann stand mein Bruder Lukas auf, holte seinen Laptop und schloss ihn an die Lautsprecher an. Er spielte Tanzmusik aus seinen Playlists und nach zehn Minuten tanzte der ganze Saal. Wir gingen erst um zwei nach Hause. Am Ende ist doch alles gut gegangen.
 
 Das muss ich dir beim nächsten Mal genauer erzählen. Hast du nächste Woche Zeit für einen Kaffee?
 
@@ -59,7 +59,7 @@ Julia
 
 : You won't believe what happened at Tina's wedding on Saturday!
 
-: When we arrived at the restaurant at seven, the DJ wasn't there. He had fallen ill and nobody had a replacement. The guests sat quietly at the tables for almost an hour and I was so nervous that I could hardly eat anything. Then my brother Lukas got up, fetched his laptop and plugged it into the speakers. He played dance playlists, and after ten minutes the whole room was dancing. We didn't go home until two. In the end everything went well after all.
+: When we arrived at the restaurant at seven, the DJ wasn't there. He had fallen ill and nobody had a replacement. The guests sat quietly at the tables for almost an hour and I was so nervous that I could hardly eat anything. Then my brother Lukas got up, fetched his laptop and plugged it into the speakers. He played dance music from his playlists, and after ten minutes the whole room was dancing. We didn't go home until two. In the end everything went well after all.
 
 : I'll have to tell you the details next time. Are you free for a coffee next week?
 
