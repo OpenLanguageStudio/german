@@ -20,16 +20,16 @@ myst:
 
 | Verb | Example |
 |---|---|
-| {stack}`nachdenken über + Akk. \| to think about` | Ich denke oft {prep}`über` meine Zukunft nach. |
-| {stack}`sich bemühen um + Akk. \| to try to get` | Er bemüht sich {prep}`um` einen Studienplatz. |
-| {stack}`verzichten auf + Akk. \| to do without` | Wir verzichten im Januar {prep}`auf` Süßigkeiten. |
-| {stack}`reagieren auf + Akk. \| to react to` | Sie reagiert ruhig {prep}`auf` die Kritik. |
-| {stack}`sich wundern über + Akk. \| to be surprised at` | Ich wundere mich {prep}`über` die hohen Preise. |
-| {stack}`sich aufregen über + Akk. \| to get worked up about` | Warum regst du dich {prep}`über` so etwas auf? |
-| {stack}`sich erholen von + Dat. \| to recover from` | Er erholt sich {prep}`von` einer Grippe. |
-| {stack}`sich verabschieden von + Dat. \| to say goodbye to` | Wir verabschieden uns {prep}`von` den Gästen. |
-| {stack}`sich trennen von + Dat. \| to split up with; to part with` | Sie hat sich {prep}`von` ihrem Freund getrennt. |
-| {stack}`gehören zu + Dat. \| to be part of` | Das Dessert gehört {prep}`zu` dem Menü. |
+| {stack}`nachdenken über + Akk. \| to think about` | Er denkt lange {prep}`über` die Frage nach. |
+| {stack}`sich bemühen um + Akk. \| to try to get` | Sie bemüht sich {prep}`um` eine neue Stelle. |
+| {stack}`verzichten auf + Akk. \| to do without` | Ich verzichte heute {prep}`auf` den Nachtisch. |
+| {stack}`reagieren auf + Akk. \| to react to` | Die Katze reagiert {prep}`auf` ihren Namen. |
+| {stack}`sich wundern über + Akk. \| to be surprised at` | Wir wundern uns {prep}`über` das schöne Wetter. |
+| {stack}`sich aufregen über + Akk. \| to get worked up about` | Mein Vater regt sich {prep}`über` den Verkehr auf. |
+| {stack}`sich erholen von + Dat. \| to recover from` | Sie erholt sich {prep}`von` der langen Reise. |
+| {stack}`sich verabschieden von + Dat. \| to say goodbye to` | Ich verabschiede mich {prep}`von` meinen Kollegen. |
+| {stack}`sich trennen von + Dat. \| to split up with; to part with` | Er trennt sich {prep}`von` seinem alten Auto. |
+| {stack}`gehören zu + Dat. \| to be part of` | Dieser Schlüssel gehört {prep}`zu` meinem Fahrrad. |
 
 :::{audio-examples}
 :track: b1/vocabulary/prepositional-verbs-5
@@ -156,7 +156,7 @@ Wovon erholst du dich?
 Davon erholt man sich schnell.
 : You recover from that quickly.
 
-Wir haben uns im Urlaub von dem Stress erholt.
+Wir haben uns im Urlaub vom Stress erholt.
 : We recovered from the stress on holiday.
 
 Sie erholte sich nur langsam von der Operation.
@@ -198,7 +198,7 @@ Ich muss mich von meinem alten Laptop trennen.
 Er trennte sich vor einem Jahr von seiner Firma.
 : A year ago he parted with his company.
 
-Das Dessert gehört zu dem Menü.
+Das Dessert gehört zum Menü.
 : The dessert is part of the menu.
 
 Wozu gehört dieser Schlüssel?
@@ -210,11 +210,11 @@ Dazu gehört auch ein bisschen Glück.
 Zu wem gehört der Hund?
 : Whose dog is that?
 
-Ich gehöre seit Jahren zu dem Team.
+Ich gehöre seit Jahren zum Team.
 : I've been part of the team for years.
 
 Er gehörte immer zu den Besten.
-: He always belonged to the best.
+: He was always one of the best.
 :::
 
 ## Related articles
