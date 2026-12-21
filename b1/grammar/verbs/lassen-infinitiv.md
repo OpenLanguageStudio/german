@@ -5,7 +5,7 @@ tags: [infinitive, modal verb]
 myst:
   html_meta:
     description: "The German lassen + infinitive at B1: having something done, letting someone do something, and the Perfekt with two infinitives at the end."
-    keywords: "lassen + infinitive, having something done german, lass mich, reparieren lassen, hat lassen"
+    keywords: "lassen + infinitive, having something done, lass mich, reparieren lassen, lassen in the perfekt"
     "property=og:title": "lassen + infinitive: lassen + Infinitiv"
     "property=og:description": "The German lassen + infinitive at B1: having something done, letting someone do something, and the Perfekt with two infinitives at the end."
     "property=og:type": "article"
@@ -49,7 +49,7 @@ Ich {verb}`lasse` mein Fahrrad {verb}`reparieren`.
 :::{subtitle} etwas machen lassen
 :::
 
-A person who does not do the work themselves, but pays or asks someone else to do it, uses *lassen*. The one who does the work is usually not named. This is how people [get something repaired](#b1-how-to-get-something-repaired). When the thing belongs to the speaker's body, a {term}`dative case` {term}`pronoun` shows who it is done to: *Ich lasse mir die Haare schneiden*,
+A person who does not do the work themselves, but pays or asks someone else to do it, uses *lassen*. The one who does the work is usually not named. This is how people [get something repaired](#b1-how-to-get-something-repaired). When the work is done to a person's own body, a {term}`dative case` {term}`pronoun` names that person,
 
 :::{ol-examples}
 :presenters: deniz
@@ -118,7 +118,7 @@ Wo lässt du deine Fahrradkette wechseln?
 :::{subtitle} jemanden etwas tun lassen
 :::
 
-*Lassen* can also mean "allow": a person lets someone do something. Here the person is named and stands in the {term}`accusative case` before the infinitive: *Lass mich helfen!* In the {term}`imperative`, *lass* is the *du* form without *t*, and *lasst* is the *ihr* form. This is the use behind *Lass mich in Ruhe!* and *Lass uns gehen!*,
+*Lassen* can also mean "let" or "allow". Here the person who acts is named, in the {term}`accusative case`, before the infinitive. In the {term}`imperative`, *lass* is the *du* form without *t*, and *lasst* is the *ihr* form. *Lass uns* with an infinitive is the everyday way to say "let's",
 
 :::{ol-examples}
 :presenters: maria
@@ -145,14 +145,14 @@ Er lässt uns heute früher gehen.
 Sie lässt den Hund im Garten laufen.
 : She lets the dog run in the garden.
 
-Meine Eltern lassen mich am Wochenende lange schlafen.
-: My parents let me sleep late at the weekend.
+Das Kind lässt mich nachts nicht schlafen.
+: The child doesn't let me sleep at night.
 
 Wir lassen die Schüler heute zu Hause lernen.
 : We are letting the pupils study at home today.
 
-Ihr lasst mich nicht allein.
-: You don't leave me alone.
+Ihr lasst mich nie mitspielen.
+: You never let me play along.
 
 Sie lassen ihn einfach reden.
 : They simply let him talk.
@@ -163,8 +163,8 @@ Lass mich das machen.
 Lass mich helfen.
 : Let me help.
 
-Lass mich bitte in Ruhe.
-: Please leave me alone.
+Lass mich bitte mitkommen.
+: Please let me come along.
 
 Lass uns zusammen kochen.
 : Let's cook together.
@@ -184,10 +184,10 @@ Sie lassen mich nie bis zum Ende erzählen.
 
 ## *lassen* in the Perfekt
 
-:::{subtitle} Perfekt mit zwei Infinitiven
+:::{subtitle} „lassen“ im Perfekt
 :::
 
-In the {term}`Perfekt`, *lassen* with another verb behaves like a modal verb: both verbs stand at the end as infinitives, and *lassen* comes last. The {term}`past participle` *gelassen* is not used here. *Gelassen* appears only when *lassen* has no second verb: *Ich habe das Handy zu Hause gelassen*,
+In the {term}`Perfekt`, *lassen* with another verb behaves like a modal verb. Both verbs stand at the end as infinitives, and *lassen* comes last. Some speakers say *gelassen* here too, but *lassen* is the standard form. When *lassen* has no second verb, the {term}`past participle` *gelassen* is the only form. For example,
 
 :::{ol-examples}
 :presenters: arun
@@ -262,13 +262,12 @@ After *lassen*, the infinitive has no *zu*. In the Perfekt, *lassen* also stays 
 
 - *lassen* + infinitive means "have something done" (*Ich lasse das Auto reparieren*) or "let someone do something" (*Lass mich helfen*).
 - {term}`Conjugation`: *ich lasse, du lässt, er lässt, wir lassen, ihr lasst, sie lassen*.
-- Perfekt: *haben* + infinitive + *lassen*, with both verbs at the end. *Gelassen* is only for *lassen* on its own.
+- Perfekt: *haben* + infinitive + *lassen*, with both verbs at the end. *Gelassen* is the standard form only for *lassen* on its own.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- **Using the participle *gelassen* with a second verb.** In the {term}`Perfekt`, a modal verb and *lassen* both take the infinitive. *\*Ich habe das Auto reparieren gelassen* → Ich habe das Auto reparieren **lassen**.
 - **Putting *zu* before the second verb.** *Lassen* takes the bare infinitive. *\*Ich lasse das Auto zu reparieren* → Ich lasse das Auto **reparieren**.
 :::
 
