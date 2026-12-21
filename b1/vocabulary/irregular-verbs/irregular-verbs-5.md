@@ -238,8 +238,8 @@ Der Lärm unterbricht den Unterricht.
 Meine Schüler unterbrechen sich ständig gegenseitig.
 : My pupils constantly interrupt each other.
 
-Unterbrecht ihr mich bitte nicht, bis ich fertig bin?
-: Will you please not interrupt me until I'm finished?
+Warum unterbrecht ihr mich immer?
+: Why do you always interrupt me?
 
 Ein Anruf hat den Unterricht unterbrochen.
 : A phone call interrupted the lesson.
