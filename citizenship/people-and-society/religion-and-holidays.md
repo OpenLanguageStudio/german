@@ -83,8 +83,8 @@ Es gibt Kirchen, Moscheen und Synagogen, und die Menschen sollen tolerant mitein
 Manche Menschen sind religiös, andere nicht. Der Glaube ist eine private Entscheidung.
 : Some people are religious, others are not. Belief is a private decision.
 
-Das Christentum hat die europäische und deutsche Kultur geprägt.
-: Christianity has shaped European and German culture.
+Eine Religion hat die europäische und deutsche Kultur besonders geprägt: das Christentum.
+: One religion has shaped European and German culture in particular: Christianity.
 
 Viele Feiertage in Deutschland sind christlich.
 : Many public holidays in Germany are Christian.
@@ -95,11 +95,11 @@ In der Schule gibt es Religionsunterricht.
 Bis zum 14. Lebensjahr entscheiden die Eltern, ob ihr Kind am Religionsunterricht teilnimmt.
 : Until the child is 14, the parents decide whether it takes part in religious education.
 
-Ab 14 entscheidet das Kind selbst.
-: From 14 the child decides for itself.
+Danach entscheidet das Kind in den meisten Bundesländern selbst.
+: After that, in most federal states, the child decides for itself.
 
-Wer zu einer Kirche gehört, zahlt die Kirchensteuer.
-: Anyone who belongs to a church pays church tax.
+Mitglieder der evangelischen und der katholischen Kirche zahlen meistens Kirchensteuer.
+: Members of the Protestant and the Catholic Church usually pay church tax.
 
 Die Kirchensteuer zieht der Staat für die Kirchen ein. Sie hängt an der Lohn- und Einkommensteuer.
 : The state collects the church tax for the churches. It is linked to wage tax and income tax.
@@ -116,14 +116,14 @@ In der Adventszeit schmücken viele Menschen ihre Wohnung.
 An Weihnachten feiern viele Familien zusammen.
 : At Christmas many families celebrate together.
 
-Zu Weihnachten schmücken die Menschen einen Tannenbaum. Man sagt auch Weihnachtsbaum.
-: At Christmas people decorate a Christmas tree. It is also called a Weihnachtsbaum.
+Ein Brauch zu Weihnachten: Die Menschen schmücken einen Tannenbaum. Man sagt auch Weihnachtsbaum.
+: A custom at Christmas: people decorate a Christmas tree. It is also called a Weihnachtsbaum.
 
 Bei meiner Mutter steht der Tannenbaum im Wohnzimmer, und sie hängt immer ihre alten Kugeln auf.
 : At my mother's, the Christmas tree stands in the living room, and she always hangs up her old baubles.
 
-Am Rosenmontag tragen die Menschen bunte Kostüme und Masken.
-: On Rose Monday people wear colourful costumes and masks.
+Am Rosenmontag tragen viele Menschen bunte Kostüme und Masken.
+: On Rose Monday many people wear colourful costumes and masks.
 
 Das gehört zum Karneval, im Süden sagt man auch Fasching.
 : It is part of carnival, which in the south is also called Fasching.
@@ -146,8 +146,8 @@ Für die Kinder versteckt man sie oft im Garten.
 Zu Ostern fährt meine Mutter zu ihrer Schwester nach Breslau.
 : At Easter my mother goes to see her sister in Wrocław.
 
-Pfingsten ist ein christlicher Feiertag, fünfzig Tage nach Ostern.
-: Pentecost is a Christian public holiday, fifty days after Easter.
+Pfingsten ist ein christlicher Feiertag, sieben Wochen nach Ostern.
+: Pentecost is a Christian public holiday, seven weeks after Easter.
 :::
 
 <!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
@@ -157,7 +157,7 @@ The sentences in the track above are based on the questions below. They come fro
 
 1. {stack}`Die Menschen in Deutschland leben nach dem Grundsatz der religiösen Toleranz. Was bedeutet das? | The people in Germany live by the principle of religious tolerance. What does that mean?`
 2. {stack}`Welche Religion hat die europäische und deutsche Kultur geprägt? | Which religion has shaped European and German culture?`
-3. {stack}`In Deutschland können Eltern bis zum 14. Lebensjahr ihres Kindes entscheiden, ob es in der Schule am … | In Germany, parents can decide until their child is 14 whether it takes part in … at school.`
+3. {stack}`In Deutschland können Eltern bis zum 14. Lebensjahr ihres Kindes entscheiden, ob es in der Schule am … | In Germany, parents can decide until their child is 14 whether at school it takes part in …`
 4. {stack}`Warum muss man in Deutschland bei der Steuererklärung aufschreiben, ob man zu einer Kirche gehört oder nicht? Weil ... | Why do you have to write down on the tax return in Germany whether you belong to a church or not? Because ...`
 5. {stack}`In Deutschland nennt man die letzten vier Wochen vor Weihnachten … | In Germany the last four weeks before Christmas are called …`
 6. {stack}`Was ist in Deutschland ein Brauch zu Weihnachten? | What is a custom at Christmas in Germany?`
