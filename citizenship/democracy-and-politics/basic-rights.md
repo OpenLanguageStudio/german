@@ -71,13 +71,13 @@ Auch die Glaubens- und Gewissensfreiheit ist ein Grundrecht: Jeder darf glauben,
 : Freedom of belief and conscience is also a basic right: everyone may believe what they want and live by their conscience.
 
 Waffenbesitz, Faustrecht und Selbstjustiz sind keine Grundrechte.
-: Owning weapons, the law of the fist and taking the law into your own hands are not basic rights.
+: Owning weapons, the law of the jungle and taking the law into your own hands are not basic rights.
 
 Wegen der Meinungsfreiheit darf man die Regierung offen kritisieren.
 : Because of freedom of opinion, people may openly criticise the government.
 
-Als Journalistin darf ich die Regierung kritisieren. Niemand liest meine Artikel vorher.
-: As a journalist I may criticise the government. Nobody reads my articles beforehand.
+Als Journalistin darf ich die Regierung kritisieren. Der Staat liest meine Artikel nicht vorher.
+: As a journalist I may criticise the government. The state does not read my articles beforehand.
 
 Meinungsfreiheit heißt zum Beispiel: Ich kann meine Meinung im Internet äußern.
 : Freedom of opinion means, for example: I can express my opinion on the internet.
@@ -91,7 +91,7 @@ Aber Passanten auf der Straße beschimpfen darf man nicht.
 Nazi-, Hamas- oder „Islamischer Staat“-Symbole darf man nicht öffentlich tragen.
 : You may not wear Nazi, Hamas or "Islamic State" symbols in public.
 
-Die Meinungsfreiheit hat eine Grenze: falsche Behauptungen über einzelne Personen darf man nicht öffentlich verbreiten.
+Die Meinungsfreiheit hat eine Grenze: Falsche Behauptungen über einzelne Personen darf man nicht öffentlich verbreiten.
 : Freedom of opinion has a limit: you may not publicly spread false claims about individual people.
 
 Die Pressefreiheit ist ein Grundrecht. Keine Partei kann sie abschaffen, auch nicht mit der Mehrheit im Bundestag.
