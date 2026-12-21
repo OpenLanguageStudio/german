@@ -343,4 +343,5 @@ Das war sehr hilfreich, danke.
 :::{related-articles}
 b1-how-to-give-an-opinion
 a2-how-to-follow-instructions
+b1-topics-school-and-courses-3
 :::

@@ -111,4 +111,6 @@ Passt so! Bis Freitag.
 
 :::{related-articles}
 a2-writing-sms-informal-5
+b1-how-to-organise-an-event-together
+b1-topics-message-from-a-client
 :::

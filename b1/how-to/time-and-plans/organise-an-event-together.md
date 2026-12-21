@@ -301,4 +301,5 @@ Gut, dann machen wir es so.
 :::{related-articles}
 a2-how-to-plan-an-activity-together
 b1-how-to-give-an-opinion
+b1-writing-sms-informal-6
 :::

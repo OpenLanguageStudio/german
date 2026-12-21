@@ -80,4 +80,5 @@ roman: Das stimmt genau. Wir kümmern uns darum, Frau Neumann. Auf Wiederhören!
 ## Related articles
 
 :::{related-articles}
+b1-writing-email-formal-10
 :::

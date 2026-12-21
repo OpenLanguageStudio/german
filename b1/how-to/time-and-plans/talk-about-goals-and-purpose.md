@@ -293,4 +293,5 @@ Zuerst muss ich mein Zeugnis abwarten.
 :::{related-articles}
 a1-how-to-talk-about-your-plans
 a2-how-to-explain-a-choice
+b1-topics-hopes-and-goals-1
 :::

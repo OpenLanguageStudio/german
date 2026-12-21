@@ -167,6 +167,10 @@ Maria Berger
 :::{related-articles}
 a1-writing-email-formal-3
 a2-writing-email-formal-7
+b1-how-to-make-a-complaint
+b1-how-to-return-a-faulty-item
+b1-topics-broken-heating
+b1-topics-damaged-delivery
 :::
 
 <!-- OL-S44 bent: the B1 Formal Writing album needs three formal emails per theme, as on A1 and A2 (Lex, 2026-12-21, b1-decisions.md) -->

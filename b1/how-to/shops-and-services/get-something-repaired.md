@@ -276,4 +276,5 @@ Auf die Reparatur gebe ich ein halbes Jahr Garantie.
 
 :::{related-articles}
 a2-how-to-point-out-a-problem
+b1-topics-repairs-1
 :::

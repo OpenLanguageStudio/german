@@ -288,4 +288,6 @@ Obwohl die Reise zwei Tage dauert, fliege ich nie.
 a1-how-to-say-what-you-think
 a2-how-to-explain-a-choice
 b1-grammar-zweiteilige-konnektoren
+b1-writing-post-3
+b1-topics-opinions-1
 :::

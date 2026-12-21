@@ -280,4 +280,5 @@ Ich schicke Ihnen eine Bestätigung per E-Mail.
 
 :::{related-articles}
 a2-how-to-point-out-a-problem
+b1-writing-email-formal-10
 :::

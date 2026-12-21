@@ -117,4 +117,5 @@ Dr. Sarah Neumann und das Praxisteam
 :::{related-articles}
 a2-how-to-react-to-news
 a2-writing-postcard-4
+b1-how-to-share-your-feelings
 :::

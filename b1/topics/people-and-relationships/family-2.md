@@ -34,6 +34,7 @@ myst:
 | {stack}`die Erziehung \| the upbringing, the education of a child` |  |
 | {stack}`der/die Verwandte \| the relative` | {stack}`die Verwandten \| the relatives` |
 | {stack}`der Cousin \| the cousin (male)` | {stack}`die Cousins \| the cousins` |
+| {stack}`die Cousine \| the cousin (female)` | {stack}`die Cousinen \| the cousins` |
 
 ### Verbs
 

@@ -78,4 +78,5 @@ max: Ich danke Ihnen. Auf Wiederhören!
 
 :::{related-articles}
 b1-topics-opinions-1
+b1-writing-post-3
 :::

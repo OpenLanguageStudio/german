@@ -291,4 +291,6 @@ Vielen Dank für Ihre Hilfe.
 :::{related-articles}
 a2-how-to-ask-indirect-questions
 b1-grammar-passiv
+b1-writing-email-formal-8
+b1-topics-offices-and-authorities-1
 :::

@@ -271,4 +271,5 @@ Das lernst du schnell.
 :::{related-articles}
 a2-how-to-follow-instructions
 b1-grammar-passiv
+b1-writing-note-4
 :::
