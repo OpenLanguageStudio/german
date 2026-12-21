@@ -105,7 +105,7 @@ Das geht an einem Abendgymnasium.
 Ein Mann mit 30 Jahren kann dort sein Abitur nachholen und danach vielleicht studieren.
 : A man aged 30 can catch up on his Abitur there and perhaps study afterwards.
 
-Nach dem Beruf besucht er abends den Unterricht.
+Nach der Arbeit besucht er abends den Unterricht.
 : After work he attends lessons in the evening.
 
 Für Erwachsene gibt es auch die Volkshochschule.
@@ -120,8 +120,8 @@ Dort gibt es Kurse für Sprachen, Computer oder Kochen.
 Meine Mutter hat abends Deutsch gelernt, in einem Kurs für neue Leute in Berlin.
 : My mother learned German in the evenings, in a course for people new to Berlin.
 
-Heute arbeitet sie als Krankenschwester und erklärt mir manchmal Wörter, die ich nicht kenne.
-: Today she works as a nurse and sometimes explains words to me that I do not know.
+Heute arbeitet sie als Krankenschwester und erklärt mir manchmal Wörter aus der Medizin.
+: Today she works as a nurse and sometimes explains medical words to me.
 
 Was man für die Arbeit können muss, ändert sich sehr schnell.
 : What you need to be able to do for work changes very fast.
