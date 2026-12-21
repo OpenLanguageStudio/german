@@ -16,7 +16,7 @@ myst:
 
 To get something repaired in German, say what is broken, ask about the cost and the date, and follow what the repairer says.
 
-For work that someone else does, German uses *lassen*, as English uses "have" or "get" ("I'm having my phone repaired"). A repair shop, a caretaker who comes to the flat and a bike mechanic all work the same way. First a look at the fault, then a price, then a date. With a cheap item the repairer may say it is not worth it. Then [Return a faulty item](#b1-how-to-return-a-faulty-item) may be the better route. The register is *Sie*.
+A repair shop, a caretaker who comes to the flat and a bike mechanic all work the same way. First a look at the fault, then a price, then a date. With a cheap item the repairer may say it is not worth it. Then [Return a faulty item](#b1-how-to-return-a-faulty-item) may be the better route. The register is *Sie*.
 
 :::{admonition} When to use it
 :class: note
@@ -33,7 +33,7 @@ For work that someone else does, German uses *lassen*, as English uses "have" or
 | {stack}`Können Sie sich das mal ansehen? \| Could you take a look at this?` | *mal* makes the request lighter; *sich* belongs to *ansehen* |
 | {stack}`… geht seit … nicht mehr an. \| … hasn't turned on since …` | *seit* with the present tense: *seit gestern*, *seit einer Woche* |
 | {stack}`… ist heruntergefallen. \| … fell down.` | *herunterfallen* takes *sein* in the Perfekt, so it is *ist* and not *hat* |
-| {stack}`Ich habe … schon einmal reparieren lassen. \| I've already had … repaired once.` | in the Perfekt both verbs stand at the end |
+| {stack}`Ich habe … schon einmal reparieren lassen. \| I've already had … repaired once.` | the Perfekt of [*lassen* with another verb](#b1-grammar-lassen-infinitiv) |
 
 :::{ol-examples}
 :presenters: roman
@@ -70,11 +70,11 @@ Können Sie sich das mal ansehen?
 Der Verschluss klemmt seit ein paar Wochen.
 : The shutter has been sticking for a few weeks.
 
-Der Belichtungsmesser zeigt nichts mehr an.
-: The light meter doesn't show anything any more.
+Das Display bleibt schwarz.
+: The display stays black.
 
-Der Filmtransport klemmt.
-: The film advance is stuck.
+Der Knopf klemmt.
+: The button is stuck.
 
 Die Kamera ist heruntergefallen.
 : The camera fell down.
@@ -85,8 +85,8 @@ Das Objektiv ist seit dem Urlaub kaputt.
 Es ist Wasser hineingekommen.
 : Water has got in.
 
-Die Lichtdichtung ist porös geworden.
-: The light seal has gone brittle.
+Der Akku hält nicht mehr lange.
+: The battery doesn't last long any more.
 
 Es macht ein komisches Geräusch.
 : It makes a strange noise.
