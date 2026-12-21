@@ -109,7 +109,7 @@ Each new event follows in the Präteritum. Something that happened *before* that
 | {stack}`Nachdem ich … hatte / war, … \| After I had …, …` | Plusquamperfekt in the *nachdem* clause, Präteritum after the comma |
 | {stack}`Auf einmal … / Plötzlich … \| Suddenly …` | the turning point; the verb comes straight after |
 | {stack}`Und dann ist es passiert: … \| And then it happened: …` | *passieren* takes *sein* in the Perfekt; the colon builds suspense |
-| {stack}`so …, dass … \| so …, that …` | the [result](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv-result): *so müde, dass …*; the verb goes to the end |
+| {stack}`so …, dass … \| so … that …` | the [result](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv-result): *so müde, dass …*; the verb goes to the end |
 
 :::{ol-examples}
 :presenters: roman
