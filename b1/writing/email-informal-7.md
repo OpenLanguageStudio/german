@@ -1,6 +1,6 @@
 ---
 target-title: Du glaubst nicht, was passiert ist!
-tags: [email, informal, the past]
+tags: [email, informal, the past, Präteritum]
 skills: [b1-talk-about-life]
 myst:
   html_meta:
@@ -43,7 +43,7 @@ Julia starts with the hook and then tells the evening in order: *Als wir ankamen
 :title-en: You won't believe what happened!
 :mode: passage
 :display: inline
-:tags: email, informal, the past
+:tags: email, informal, the past, Präteritum
 
 Lieber Roman,
 
