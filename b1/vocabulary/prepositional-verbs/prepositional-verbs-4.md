@@ -23,13 +23,13 @@ myst:
 | {stack}`halten von + Dat. \| to think of` | Ich halte viel {prep}`von` diesem Plan. |
 | {stack}`sich beschäftigen mit + Dat. \| to deal with, to work on` | Sie beschäftigt sich {prep}`mit` einem neuen Projekt. |
 | {stack}`sich gewöhnen an + Akk. \| to get used to` | Er gewöhnt sich {prep}`an` das frühe Aufstehen. |
-| {stack}`sich verlassen auf + Akk. \| to rely on` | Du kannst dich {prep}`auf` mich verlassen. |
-| {stack}`sich konzentrieren auf + Akk. \| to concentrate on` | Ich konzentriere mich {prep}`auf` meine Prüfung. |
-| {stack}`sich entscheiden für + Akk. \| to decide on, to choose` | Wir entscheiden uns {prep}`für` das günstige Angebot. |
-| {stack}`achten auf + Akk. \| to pay attention to` | Bitte achten Sie {prep}`auf` die Stufe. |
-| {stack}`sorgen für + Akk. \| to take care of` | Sie sorgt {prep}`für` ihre kranke Mutter. |
-| {stack}`abhängen von + Dat. \| to depend on` | Das hängt {prep}`von` dem Wetter ab. |
-| {stack}`handeln von + Dat. \| to be about (a film, a book)` | Der Film handelt {prep}`von` einer Reise durch Island. |
+| {stack}`sich verlassen auf + Akk. \| to rely on` | Ich verlasse mich {prep}`auf` meine Kollegen. |
+| {stack}`sich konzentrieren auf + Akk. \| to concentrate on` | Er konzentriert sich {prep}`auf` das Spiel. |
+| {stack}`sich entscheiden für + Akk. \| to decide on, to choose` | Sie entscheidet sich {prep}`für` das rote Kleid. |
+| {stack}`achten auf + Akk. \| to pay attention to` | Ich achte {prep}`auf` meine Gesundheit. |
+| {stack}`sorgen für + Akk. \| to take care of` | Die Eltern sorgen {prep}`für` ihre Kinder. |
+| {stack}`abhängen von + Dat. \| to depend on` | Der Preis hängt {prep}`von` der Größe ab. |
+| {stack}`handeln von + Dat. \| to be about (a film, a book)` | Das Buch handelt {prep}`von` einer Familie in Berlin. |
 
 :::{audio-examples}
 :track: b1/vocabulary/prepositional-verbs-4
@@ -67,7 +67,7 @@ Ich beschäftige mich viel mit Zeichnen.
 : I spend a lot of time on drawing.
 
 Wir beschäftigen uns damit, wie wir das Café umbauen.
-: We're working on how to rebuild the café.
+: We're working on how to remodel the café.
 
 Gestern habe ich mich den ganzen Tag mit Papierkram beschäftigt.
 : Yesterday I spent the whole day on paperwork.
@@ -180,7 +180,7 @@ Wer sorgt für die Getränke?
 Meine Eltern haben immer für uns gesorgt.
 : My parents always took care of us.
 
-Das hängt von dem Wetter ab.
+Das hängt vom Wetter ab.
 : That depends on the weather.
 
 Wovon hängt dein Plan ab?
@@ -195,7 +195,7 @@ Das hängt von dir ab.
 Von wem hängt die Entscheidung ab?
 : Who does the decision depend on?
 
-Alles hing davon ab, ob die Bahn fährt.
+Alles hing davon ab, ob die Bahn fuhr.
 : Everything depended on whether the train was running.
 
 Der Film handelt von einer Reise durch Island.
