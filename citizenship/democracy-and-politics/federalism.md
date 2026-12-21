@@ -69,8 +69,8 @@ Ich bin in Sachsen zur Schule gegangen. Lana geht in Berlin aufs Gymnasium, und 
 Jedes Bundesland hat eine eigene Regierung. Das ist die Landesregierung.
 : Every federal state has its own government. That is the state government.
 
-Jedes Bundesland hat auch ein eigenes Parlament. Es heißt Landtag.
-: Every federal state also has its own parliament. It is called the Landtag.
+Jedes Bundesland hat auch ein eigenes Parlament. Meistens heißt es Landtag.
+: Every federal state also has its own parliament. It is usually called the Landtag.
 
 Ein Bundesland hat aber keinen eigenen Außenminister.
 : But a federal state has no foreign minister of its own.
@@ -87,7 +87,7 @@ In den meisten Bundesländern heißt der Regierungschef Ministerpräsident oder 
 Berlin, Hamburg und Bremen haben andere Namen für ihren Regierungschef.
 : Berlin, Hamburg and Bremen have other names for their head of government.
 
-Die Ministerpräsidenten regieren in ihrem Bundesland, nicht im ganzen Land.
+Die Ministerpräsidenten regieren in ihrem Bundesland, nicht in ganz Deutschland.
 : The minister-presidents govern in their federal state, not in the whole country.
 
 Die Schulpolitik bestimmen die Bundesländer.
