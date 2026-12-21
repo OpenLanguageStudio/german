@@ -12,7 +12,6 @@ myst:
     author: "Open Language - German"
 ---
 (b1-vocabulary-noun-verb-phrases-noun-verb-phrases-1)=
-<!-- OL-S1 bent: the series title, Verbs with nouns, is three words, and the rank suffix makes it five -->
 # Verbs with nouns: Top 10
 
 ## The words
@@ -20,14 +19,14 @@ myst:
 | Phrase | Example |
 |---|---|
 | {stack}`eine Rolle spielen \| to matter, to play a part` | Das {verb}`spielt` keine Rolle. |
-| {stack}`eine Entscheidung treffen \| to make a decision` | Wir {verb}`treffen` die Entscheidung gemeinsam. |
-| {stack}`infrage kommen \| to be possible, to be an option` | Das {verb}`kommt` nicht infrage. |
-| {stack}`zur Verfügung stehen \| to be available` | Das Auto {verb}`steht` heute nicht zur Verfügung. |
+| {stack}`eine Entscheidung treffen \| to make a decision` | Bis Freitag {verb}`treffen` wir eine Entscheidung. |
+| {stack}`infrage kommen \| to be possible, to be an option` | Ein Auto {verb}`kommt` für uns nicht infrage. |
+| {stack}`zur Verfügung stehen \| to be available` | Der Saal {verb}`steht` uns bis sechs Uhr zur Verfügung. |
 | {stack}`sich Mühe geben \| to make an effort` | Sie {verb}`gibt` sich viel Mühe. |
-| {stack}`den Eindruck haben \| to have the impression` | Ich {verb}`habe` den Eindruck, dass das Beet zu wenig Sonne bekommt. |
+| {stack}`den Eindruck haben \| to have the impression` | Ich {verb}`habe` den Eindruck, dass er müde ist. |
 | {stack}`sich Gedanken machen über + Akk. \| to think about, to worry about` | Ich {verb}`mache` mir Gedanken {prep}`über` den nächsten Roman. |
-| {stack}`einen Vorschlag machen \| to make a suggestion` | Ich {verb}`mache` einen Vorschlag: Wir treffen uns um drei. |
-| {stack}`Wert legen auf + Akk. \| to value, to care about` | Ich {verb}`lege` Wert {prep}`auf` gute Aussprache. |
+| {stack}`einen Vorschlag machen \| to make a suggestion` | Darf ich einen Vorschlag {verb}`machen`? |
+| {stack}`Wert legen auf + Akk. \| to value, to care about` | Viele Firmen {verb}`legen` Wert {prep}`auf` Teamarbeit. |
 | {stack}`Rücksicht nehmen auf + Akk. \| to be considerate of` | Bitte {verb}`nehmt` Rücksicht {prep}`auf` die anderen Gäste. |
 
 :::{audio-examples}
@@ -71,8 +70,8 @@ Wir treffen die Entscheidung gemeinsam.
 Wann trefft ihr die Entscheidung?
 : When are you making the decision?
 
-Ich habe die Entscheidung nicht leicht getroffen.
-: I didn't find the decision easy to make.
+Ich habe die Entscheidung nach langem Überlegen getroffen.
+: I made the decision after thinking for a long time.
 
 Die Wohnung kommt für mich nicht infrage, sie ist zu dunkel.
 : The flat is out of the question for me, it's too dark.
