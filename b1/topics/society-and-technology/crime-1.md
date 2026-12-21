@@ -28,7 +28,7 @@ myst:
 | {stack}`das Opfer \| the victim` | {stack}`die Opfer \| the victims` |
 | {stack}`der Zeuge \| the witness` | {stack}`die Zeugen \| the witnesses` |
 | {stack}`der Verbrecher \| the criminal` | {stack}`die Verbrecher \| the criminals` |
-| {stack}`der Verdacht \| the suspicion` | {stack}`die Verdachte \| the suspicions` |
+| {stack}`der Verdacht \| the suspicion` |  |
 | {stack}`das Gefängnis \| the prison` | {stack}`die Gefängnisse \| the prisons` |
 | {stack}`die Strafe \| the punishment, the penalty` | {stack}`die Strafen \| the punishments` |
 | {stack}`der Richter \| the judge` | {stack}`die Richter \| the judges` |
