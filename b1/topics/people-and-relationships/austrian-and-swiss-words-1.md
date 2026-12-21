@@ -5,7 +5,7 @@ skills: [b1-words]
 myst:
   html_meta:
     description: "Austrian and Swiss everyday words beside the standard German word: Jänner, Paradeiser, Semmel, Matura, Velo, Billett, Perron and more."
-    keywords: "Austrian German words, Swiss German words, Jänner, Paradeiser, Velo, Billett, Perron, Matura"
+    keywords: "Jänner, Paradeiser, Velo, Billett, Perron, Matura"
     "property=og:title": "Austrian and Swiss words"
     "property=og:description": "Austrian and Swiss everyday words beside the standard German word: Jänner, Paradeiser, Semmel, Matura, Velo, Billett, Perron and more."
     "property=og:type": "article"
@@ -122,17 +122,17 @@ Die Verkäuferin gibt mir alles in ein „Sackerl“.
 Im „Jänner“ ist es in Wien oft kalt, aber sehr schön.
 : In "Jänner" it's often cold in Vienna, but very beautiful.
 
-Ein Bub fragt mich auf der Straße nach dem Weg.
+Ein „Bub“ fragt mich auf der Straße nach dem Weg.
 : A boy asks me the way in the street.
 
 Er erzählt, dass seine Schwester bald die „Matura“ macht.
 : He tells me that his sister will soon take her "Matura".
 
-Am Geldautomaten heißt es hier „Bankomat“, und ich hebe Geld ab.
-: Here it's called a "Bankomat" and I take out some money.
+Der Geldautomat heißt hier „Bankomat“, und ich hebe Geld ab.
+: Here the cash machine is called a "Bankomat", and I take out some money.
 
-Am nächsten Tag steige ich in den Zug nach Zürich.
-: The next day I get on the train to Zurich.
+Am nächsten Tag fahre ich nach Zürich.
+: The next day I travel to Zurich.
 
 Auf dem „Perron“ stehen schon viele Leute.
 : There are already a lot of people on the "Perron".
