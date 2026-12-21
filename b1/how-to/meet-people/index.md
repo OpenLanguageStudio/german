@@ -11,4 +11,7 @@ Giving an opinion, joining a discussion, sharing feelings and making a guess.
 :maxdepth: 1
 
 give-an-opinion
+join-a-discussion
+make-a-guess
+share-your-feelings
 ```
