@@ -5,7 +5,7 @@ tags: [preposition, genitive case]
 myst:
   html_meta:
     description: "German prepositions with the genitive at B1: wegen and trotz, während and innerhalb, the dative in speech, and when to use wegen or weil."
-    keywords: "german genitive prepositions, wegen genitiv, trotz genitiv, während, innerhalb, wegen dem, wegen or weil"
+    keywords: "prepositions with the genitive, wegen, trotz, während, innerhalb, wegen dem, wegen or weil"
     "property=og:title": "Präpositionen mit Genitiv: Prepositions with the genitive"
     "property=og:description": "German prepositions with the genitive at B1: wegen and trotz, während and innerhalb, the dative in speech, and when to use wegen or weil."
     "property=og:type": "article"
@@ -48,8 +48,6 @@ The noun phrase after these prepositions is in the genitive, so the article and 
 Ich bleibe {prep}`wegen` mein{article}`er` Erkältung zu Hause.
 : I'm staying at home because of my cold.
 :::
-
-and the noun phrase after both takes the genitive endings from the [genitive case](#b1-grammar-genitiv) page, adjective included: *trotz des hohen Preises*.
 
 :::{audio-examples}
 :track: b1/grammar/wegen-trotz
@@ -97,14 +95,20 @@ Wir kommen wegen des Staus zu spät.
 Trotz des hohen Preises kaufe ich die Karte.
 : Despite the high price, I'm buying the ticket.
 
-Wegen der langen Arbeit bin ich müde.
-: Because of the long work, I'm tired.
+Wegen der vielen Arbeit bin ich müde.
+: Because of all the work, I'm tired.
 
 Das Konzert fällt wegen des Sturms aus.
 : The concert is cancelled because of the storm.
 
 Ich bleibe zu Hause, weil ich krank bin.
 : I'm staying at home because I'm ill.
+
+Wegen dem Wetter bleibe ich zu Hause.
+: Because of the weather, I'm staying at home.
+
+Trotz dem Regen gehen wir zum Markt.
+: Despite the rain, we're going to the market.
 :::
 
 ## *während* & *innerhalb*
@@ -112,7 +116,7 @@ Ich bleibe zu Hause, weil ich krank bin.
 :::{subtitle} during & within
 :::
 
-*Während* means "during" and names the time in which something happens. *Innerhalb* means "within" and names a span of time that something must not outlast. *Innerhalb* also names a place, "inside". The time prepositions from [A1](#a1-grammar-prepositions-temporale-praepositionen) {level}`A1` take the dative, and these two take the genitive,
+*Während* means "during" and names the time in which something happens. *Innerhalb* means "within" and names a span of time, with something happening before it ends. *Innerhalb* also names a place, "inside". Time prepositions from [A1](#a1-grammar-prepositions-temporale-praepositionen) {level}`A1` such as *seit* and *vor* take the dative, and these two take the genitive,
 
 :::{ol-examples}
 :presenters: emilia
@@ -160,8 +164,8 @@ Innerhalb einer Woche schicke ich den Text.
 Innerhalb eines Monats bekommen Sie das Geld.
 : You'll get the money within a month.
 
-Innerhalb der Öffnungszeiten ist das Büro offen.
-: The office is open within the opening hours.
+Innerhalb der Öffnungszeiten können Sie anrufen.
+: You can call within the opening hours.
 
 Innerhalb des Landes gibt es viele Züge.
 : There are many trains within the country.
@@ -175,7 +179,18 @@ Innerhalb des Hauses darf man nicht rauchen.
 
 ## The dative in speech
 
-*Wegen* and *trotz* are often said with the dative: *wegen dem Wetter*, *trotz dem Regen*. Everyone understands it, but writing and careful speech use the genitive, so *wegen des Wetters* is the form to learn and write. A {term}`feminine` or {term}`plural` noun has the same article in both cases (*wegen der Arbeit*). The difference is only heard with a {term}`masculine` or {term}`neuter` noun.
+*Wegen* and *trotz* are often said with the dative,
+
+:::{ol-examples}
+:presenters: max
+{prep}`Wegen` {article}`dem` Wetter bleibe ich zu Hause.
+: Because of the weather, I'm staying at home.
+
+{prep}`Trotz` {article}`dem` Regen gehen wir zum Markt.
+: Despite the rain, we're going to the market.
+:::
+
+Everyone understands it, but writing and careful speech use the genitive, so *wegen des Wetters* is the form to learn and write. A {term}`feminine` or {term}`plural` noun has *der* in both cases, so the difference is only heard with a {term}`masculine` or {term}`neuter` noun.
 
 ## *wegen* or *weil*
 
