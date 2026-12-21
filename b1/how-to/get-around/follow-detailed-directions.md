@@ -84,11 +84,11 @@ Kurz hinter der Tankstelle biegen Sie links ab.
 Kurz hinter der Ampel sehen Sie den Parkplatz.
 : Just after the traffic light you see the car park.
 
-Kurz vor dem Bahnhof müssen Sie rechts fahren.
-: Just before the station you have to go right.
+Kurz vor dem Bahnhof müssen Sie rechts abbiegen.
+: Just before the station you have to turn right.
 
 An der zweiten Kreuzung halten Sie sich links.
-: At the second crossing you keep left.
+: At the second crossroads you keep left.
 
 Folgen Sie der Straße etwa drei Kilometer.
 : Follow the road for about three kilometres.
@@ -164,8 +164,8 @@ Auf der linken Seite sehen Sie einen Brunnen.
 Auf der rechten Seite sehen Sie eine Bäckerei.
 : On the right-hand side you see a bakery.
 
-Das gelbe Haus ist es.
-: The yellow house is the one.
+Es ist das gelbe Haus.
+: It's the yellow house.
 
 Sie können es nicht verfehlen.
 : You can't miss it.
@@ -190,7 +190,7 @@ In Germany, the *Erdgeschoss* is the ground floor, and *der erste Stock* is the 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`im Hinterhaus / im Seitenflügel \| in the rear building / in the side wing` | for a flat behind the street-side building |
+| {stack}`im Hinterhaus / im Seitenflügel \| in the rear building / in the side wing` | for a flat away from the street: behind the front building or in a wing to the side |
 | {stack}`im dritten Stock \| on the third floor` | *im* + ordinal + *Stock*; the *-en* comes from the dative |
 | {stack}`Klingel(n Sie) bei … \| Ring the bell for …` | *Klingel bei Müller* (*du*), *Klingeln Sie bei Müller* (*Sie*) |
 | {stack}`durch die Einfahrt in den Hof \| through the entrance into the courtyard` | *durch* + accusative; *in* + accusative for the movement |
@@ -265,7 +265,7 @@ Du kannst es nicht verfehlen.
 
 - Each step has a distance or a place: *nach etwa … Metern*, *am Kreisverkehr die zweite Ausfahrt*, *kurz vor / kurz hinter …*.
 - *Wenn Sie … sehen, sind Sie zu weit* tells the listener that a step was missed. A relative clause names a landmark.
-- Repeat the steps back to check them. *Sie können es nicht verfehlen* closes the description.
+- *Sie können es nicht verfehlen* closes the description.
 - A friend on the phone says *du*, and flats at the back are *im Hinterhaus* or *im Seitenflügel*. *Erster Stock* is the first floor in British English and the second in American English.
 :::
 
