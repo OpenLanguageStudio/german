@@ -157,7 +157,7 @@ Wir verhindern Infektionen mit sauberen Händen.
 Wie verhindert ihr Chaos in der Praxis?
 : How do you prevent chaos in the practice?
 
-Die Schwester hat einen Sturz verhindert.
+Die Pflegerin hat einen Sturz verhindert.
 : The nurse prevented a fall.
 
 Der Schnee verhinderte, dass wir pünktlich ankamen.

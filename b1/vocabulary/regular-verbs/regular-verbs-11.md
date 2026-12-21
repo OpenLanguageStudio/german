@@ -232,7 +232,7 @@ Ich wirke heute müde, oder?
 Du wirkst heute sehr ruhig.
 : You seem very calm today.
 
-Die Medizin wirkt schnell.
+Das Medikament wirkt schnell.
 : The medicine works quickly.
 
 Wir wirken ruhig, aber wir sind sehr nervös.

@@ -133,8 +133,8 @@ Nur die Farbe unterscheidet die beiden Logos.
 Wir unterscheiden zwischen Entwurf und Endfassung.
 : We distinguish between draft and final version.
 
-Unterscheidet ihr zwischen Brötchen und Schrippen?
-: Do you distinguish between Brötchen and Schrippen?
+Unterscheidet ihr die Zwillinge?
+: Can you tell the twins apart?
 
 Wir haben die beiden Entwürfe kaum unterschieden.
 : We hardly told the two drafts apart.
