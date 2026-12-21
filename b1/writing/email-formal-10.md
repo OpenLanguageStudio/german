@@ -5,7 +5,7 @@ skills: [b1-shops-and-services, b1-get-around]
 myst:
   html_meta:
     description: "B1 writing: a complaint email in German. Leider musste ich feststellen, dass …, Ich bitte Sie daher, … zu … and a deadline for the answer."
-    keywords: "german, b1, writing, complaint email, beschwerde schreiben, beschwerde e-mail, leider musste ich feststellen"
+    keywords: "german, b1, writing, complaint email, leider musste ich feststellen"
     "property=og:title": "Making a complaint"
     "property=og:description": "B1 writing: a complaint email in German. Leider musste ich feststellen, dass …, Ich bitte Sie daher, … zu … and a deadline for the answer."
     "property=og:type": "article"
@@ -16,7 +16,7 @@ myst:
 
 A complaint email says what went wrong, what the writer wants done and by when. It stays factual and polite, and it ends with a date for the answer.
 
-The email makes four moves in order. First, what you bought or booked, and when. Second, what is wrong, stated as a fact. Third, what you have already done. Fourth, what you expect, with a date. The register is the same as in the [A1 repair email](#a1-writing-email-formal-3): *Sehr geehrte Damen und Herren*, *Sie* and *Mit freundlichen Grüßen*. Firm does not mean angry: no exclamation marks and no insults. A *complaint email* is the written side of [Make a complaint](#b1-how-to-make-a-complaint); for a faulty item in a shop, see [Return a faulty item](#b1-how-to-return-a-faulty-item). To say what you already tried, a [clause with *obwohl*](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv-concession) fits well.
+The email makes four moves in order. First, what the writer bought or booked, and when. Second, what is wrong, stated as a fact. Third, what the writer has already done. Fourth, what the writer expects, with a date. The register is the same as in the [A1 repair email](#a1-writing-email-formal-3): *Sehr geehrte Damen und Herren*, *Sie* and *Mit freundlichen Grüßen*. A German complaint email is firm but never angry, with no exclamation marks and no insults. A complaint email is the written side of [Make a complaint](#b1-how-to-make-a-complaint). A faulty item taken back to a shop is [Return a faulty item](#b1-how-to-return-a-faulty-item). To say what the writer has already tried, a [clause with *obwohl*](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv-concession) fits well.
 
 ## Building blocks
 
@@ -49,7 +49,7 @@ Betreff: Beschwerde zur Bestellung Nr. 48213
 
 Sehr geehrte Damen und Herren,
 
-am 3. März habe ich bei Ihnen ein Grafiktablett bestellt. Leider musste ich feststellen, dass der Stift nach einer Woche nicht mehr funktioniert. Ich brauche das Tablett aber für meine Arbeit.
+am 3. März habe ich bei Ihnen ein Grafiktablett bestellt. Leider musste ich feststellen, dass der Stift nach einer Woche nicht mehr funktioniert hat. Ich brauche das Tablett aber für meine Arbeit.
 
 Obwohl ich Ihren Kundendienst schon zweimal angerufen habe, hat mir niemand geholfen. Ich bitte Sie daher, mir ein neues Gerät zu schicken oder mir den Kaufpreis zurückzuzahlen. Ich erwarte Ihre Antwort bis zum 20. März.
 
@@ -88,7 +88,7 @@ Betreff: Beschwerde zur Buchung Nr. 7731
 
 Sehr geehrte Damen und Herren,
 
-vom 12. bis zum 19. Juli habe ich mit meiner Familie bei Ihnen eine Ferienwohnung an der Ostsee gemietet. Leider musste ich feststellen, dass die Wohnung nicht so war, wie Sie sie beschrieben haben. Es gab keinen Meerblick, und die Dusche war kaputt. Sie wurde auch nach meinem Hinweis nicht repariert.
+vom 12. bis zum 19. Juli habe ich mit meiner Familie bei Ihnen eine Ferienwohnung an der Ostsee gemietet. Leider musste ich feststellen, dass die Wohnung nicht so war, wie Sie sie beschrieben haben. Es gab keinen Meerblick und die Dusche war kaputt. Sie wurde auch nach meinem Hinweis nicht repariert.
 
 Außerdem hat bei Ihrer Hotline nie jemand abgenommen. Ich bitte Sie daher, mir einen Teil des Preises zurückzuzahlen. Ich erwarte Ihre Antwort bis zum 5. August.
 
@@ -150,7 +150,7 @@ Maria Berger
 :::{admonition} Key points
 :class: note
 
-- Four moves: what you ordered or booked, what is wrong, what you have done already, what you expect.
+- Four moves: what was ordered or booked, what is wrong, what the writer has already done, what the writer expects.
 - Facts first, then the request, then a date for the answer.
 - The formal frame stays: *Sehr geehrte Damen und Herren*, *Sie*, *Mit freundlichen Grüßen*.
 :::
