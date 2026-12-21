@@ -1,217 +1,190 @@
 ---
+target-title: past perfect
+skills: [b1-tenses-and-passive, b1-talk-about-life]
+tags: [Plusquamperfekt, the past]
 myst:
   html_meta:
-    description: "Learn the German Plusquamperfekt (past perfect) at B1 level: form it with hatte/war + Partizip II, and use it in nachdem clauses to sequence past events."
-    keywords: "german, german learning, b1, grammar, plusquamperfekt, past perfect, pluperfect, nachdem, hatte, war, partizip ii, vorvergangenheit, temporale Nebensätze"
-    "property=og:title": "Plusquamperfekt – German Past Perfect"
-    "property=og:description": "Learn the German Plusquamperfekt (past perfect) at B1 level: form it with hatte/war + Partizip II, and use it in nachdem clauses."
+    description: "The German Plusquamperfekt at B1: hatte or war with the Partizip II, and how it puts one past event before another in a story."
+    keywords: "plusquamperfekt, past perfect german, hatte gemacht, war gegangen, earlier past german"
+    "property=og:title": "Plusquamperfekt: past perfect"
+    "property=og:description": "The German Plusquamperfekt at B1: hatte or war with the Partizip II, and how it puts one past event before another in a story."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b1-grammar-plusquamperfekt)=
-# Plusquamperfekt (Past Perfect)
+# Plusquamperfekt
 
-German has three main past tenses that map to different points on the timeline.
-The **Präsens** describes now; the **Perfekt** and **Präteritum** describe earlier
-events; and the **Plusquamperfekt** steps back even further, to "the past before
-the past". You use it to make clear that one thing had already happened when
-something else occurred.
+The Plusquamperfekt is the past before the past. It says that something had already happened when another past event took place.
 
-*Examples:*
-- *I had already eaten when she arrived.*
-- *He had left before the meeting started.*
-- *By the time we got there, the concert had already begun.*
-
----
-
-## Forming the Plusquamperfekt
-
-The *Plusquamperfekt* is built from two parts: the *Präteritum* form of **haben** or
-**sein**, followed by the **Partizip II** of the main verb. Because you already
-know the Partizip II from the Perfekt, the only new element here is switching the
-auxiliary to its Präteritum form.
-
-| Auxiliary | Ich | Du | Er/Sie/Es | Wir | Ihr | Sie/Sie |
-|---|---|---|---|---|---|---|
-| **haben** | hatte | hattest | hatte | hatten | hattet | hatten |
-| **sein** | war | warst | war | waren | wart | waren |
-
-The **Partizip II** comes at the end of the sentence (or clause).
+It is built like the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1`, with the Präteritum of the helper verb. *Haben* becomes *hatte* and *sein* becomes *war*, and the {term}`past participle` stands at the end. The choice between *haben* and *sein* is the same as in the Perfekt. For example,
 
 :::{ol-examples}
-:presenters: emilia
-Ich {verb}`hatte` den Film schon {verb}`gesehen`, bevor er im Kino anlief.
-: I had already seen the film before it was released in cinemas.
-
-Er {verb}`hatte` die Wohnung aufgeräumt und wartete auf die Gäste.
-: He had tidied the flat and was waiting for the guests.
-
-Sie {verb}`hatte` das Formular {verb}`ausgefüllt` und abgegeben.
-: She had filled in the form and handed it in.
-
-Das Konzert {verb}`hatte` schon {verb}`angefangen`, als wir ankamen.
-: The concert had already started when we arrived.
-
-Wir {verb}`hatten` alles {verb}`vorbereitet`, aber das Wetter spielte nicht mit.
-: We had prepared everything, but the weather didn't cooperate.
-
-Der Zug {verb}`war` schon {verb}`abgefahren`, als er den Bahnhof erreichte.
-: The train had already departed when he reached the station.
-
-Sie {verb}`waren` früh {verb}`aufgestanden` und hatten Zeit für ein ruhiges Frühstück.
-: They had got up early and had time for a quiet breakfast.
+:presenters: tobias
+Ich {verb}`hatte` schon alles {verb}`gepackt`.
+: I had already packed everything.
 :::
 
-:::{tip}
-Choose **war + Partizip II** for verbs that express movement from one place to
-another (*fahren, gehen, kommen, ankommen, fliegen, reisen*) or a change of state
-(*aufwachen, einschlafen, aufstehen, werden*). All other verbs take **hatte**.
-This is identical to the *haben*/*sein* rule you already know from the *Perfekt*.
+:::{admonition} Prerequisites
+:class: note
+- [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1`
+- [Präteritum](#b1-grammar-praeteritum)
 :::
 
----
+## How to conjugate
 
-## Plusquamperfekt with "nachdem"
+The helper verb takes the endings of the [Präteritum](#b1-grammar-praeteritum), so *ich* and *er*, *sie*, *es* share one form. Verbs of movement and change, such as *gehen* and *aufstehen*, take *war*. Most other verbs take *hatte*.
 
-One of the most important uses of the *Plusquamperfekt* is in **temporal clauses
-introduced by "nachdem"** (after). The rule is simple: the nachdem clause
-describes the earlier event, use the Plusquamperfekt there. The main clause
-describes what happened next, use the Präteritum or Perfekt there.
-
-> **{conj}`Nachdem`** + subject + ... + {verb}`Partizip II` + {verb}`hatte/war`,  
-> main clause in Präteritum or Perfekt.
-
-:::{note}
-In a *nachdem* clause the auxiliary (**hatte** or **war**) is always the last word.
-The *Partizip II* comes just before it: *...gegessen hatte*, *...angekommen war*.
-:::
-
-:::{ol-examples}
-:presenters: emilia
-{conj}`Nachdem` er {verb}`gefrühstückt hatte`, fuhr er zur Arbeit.
-: After he had had breakfast, he drove to work.
-
-{conj}`Nachdem` wir die Rechnung {verb}`bezahlt hatten`, verließen wir das Restaurant.
-: After we had paid the bill, we left the restaurant.
-
-{conj}`Nachdem` das Kind {verb}`eingeschlafen war`, räumten die Eltern auf.
-: After the child had fallen asleep, the parents tidied up.
-
-Er rief an, {conj}`nachdem` er die E-Mail {verb}`gelesen hatte`.
-: He called after he had read the email.
-
-{conj}`Nachdem` sie {verb}`umgezogen war`, lernte sie viele neue Leute kennen.
-: After she had moved (house), she got to know many new people.
-
-{conj}`Nachdem` wir alles {verb}`gepackt hatten`, konnten wir endlich losfahren.
-: After we had packed everything, we could finally set off.
-:::
-
-:::{tip}
-The *nachdem* clause can come at the start or the end of the sentence. When it
-comes first, the main clause begins with the verb (V2 word order still applies):
-*Nachdem er gegessen hatte, **ging** er spazieren.*
-When it comes second, the word order is normal:
-*Er ging spazieren, nachdem er gegessen hatte.*
-:::
+| | hatte + Partizip II | war + Partizip II |
+|---|---|---|
+| ich | hatte gemacht | war gegangen |
+| du | hattest gemacht | warst gegangen |
+| er, sie, es | hatte gemacht | war gegangen |
+| wir | hatten gemacht | waren gegangen |
+| ihr | hattet gemacht | wart gegangen |
+| sie, Sie | hatten gemacht | waren gegangen |
 
 :::{audio-examples}
 :track: b1/grammar/plusquamperfekt
-:presenters: emilia
+:presenters: tobias
 :title: Plusquamperfekt
-:title-en: The Past Perfect
+:title-en: Past perfect
 :tags: Plusquamperfekt, the past
 
-Wir hatten das Buch schon gelesen.
-: We had already read the book.
+Ich hatte schon alles gepackt.
+: I had already packed everything.
 
-Nachdem wir angekommen waren, haben wir sofort das Hotel gesucht.
-: After we had arrived, we immediately looked for the hotel.
+Du hattest den Schlüssel zu Hause vergessen.
+: You had forgotten the key at home.
 
-Nachdem sie angekommen war, hat sie mich angerufen.
-: After she had arrived, she called me.
+Er hatte lange auf den Bus gewartet.
+: He had waited a long time for the bus.
 
-Sie war nach Berlin gefahren, bevor sie mich getroffen hat.
-: She had traveled to Berlin before she met me.
+Sie war schon nach Hause gegangen.
+: She had already gone home.
 
-Nachdem ich aufgeräumt hatte, ging ich spazieren.
-: After I had cleaned up, I went for a walk.
+Es hatte die ganze Nacht geregnet.
+: It had rained all night.
 
-Ich war eingeschlafen, bevor der Film geendet hat.
-: I had fallen asleep before the film ended.
+Wir waren früh aufgestanden.
+: We had got up early.
 
-Nachdem wir gegessen hatten, machten wir einen Spaziergang.
-: After we had eaten, we took a walk.
+Ihr wart schon abgefahren.
+: You had already left.
 
-Sie hatte den Brief schon geschrieben.
-: She had already written the letter.
+Sie hatten das Fahrrad schon repariert.
+: They had already repaired the bike.
 
-Hatten wir uns vorher schon mal gesehen?
-: Had we seen each other before?
+Hatten Sie die E-Mail schon gelesen?
+: Had you already read the email?
 
-Er war krank geworden, deshalb ist er zu Hause geblieben.
-: He had gotten sick, so he stayed at home.
+Ich war nach dem Essen sofort eingeschlafen.
+: I had fallen asleep right after the meal.
 
-Nachdem sie geduscht hatte, ging sie ins Bett.
-: After she had showered, she went to bed.
+Wir hatten den Fisch schon gefangen.
+: We had already caught the fish.
 
-Ich hatte meinen Schlüssel vergessen.
-: I had forgotten my key.
+Er war zu spät angekommen.
+: He had arrived too late.
 
-Sie waren schon umgezogen, als ich davon hörte.
-: They had already moved when I heard about it.
+Hattest du das Werkzeug mitgebracht?
+: Had you brought the tools?
 
-Nachdem er aufgestanden war, trank er Kaffee.
-: After he had gotten up, he drank coffee.
+Sie waren schon oft in Berlin gewesen.
+: They had been to Berlin many times.
 
-Wir hatten alles vorbereitet, bevor die Gäste gekommen sind.
-: We had prepared everything before the guests came.
+Der Bus war schon abgefahren.
+: The bus had already left.
 
-Sie hatte den Film schon gesehen.
-: She had already seen the film.
-
-Er war eingeschlafen, weil er müde war.
-: He had fallen asleep because he was tired.
-
-Nachdem ich gefrühstückt hatte, bin ich zur Arbeit gefahren.
-: After I had had breakfast, I drove to work.
-
-Wir waren schon losgefahren, als du angerufen hast.
-: We had already left when you called.
-
-Er hatte seine Hausaufgaben gemacht, bevor er spielen ging.
-: He had done his homework before he went to play.
-
-Nachdem sie eingekauft hatte, hat sie das Abendessen gekocht.
-: After she had shopped, she cooked dinner.
+Ich hatte das Regal selbst gebaut.
+: I had built the shelf myself.
 :::
 
----
+## The earlier past in a story
+
+The Plusquamperfekt makes sense next to another past event. The story itself is told in the [Präteritum](#b1-grammar-praeteritum), and the Plusquamperfekt goes one step back. Words such as *schon*, *vorher* and *davor* often mark the earlier event. To [tell past events in order](#b1-how-to-tell-past-events-in-order), the earlier event gets the Plusquamperfekt even when it comes second in the text,
+
+:::{ol-examples}
+:presenters: roman
+Ich {verb}`kam` zum Bahnhof, aber der Zug {verb}`war` schon {verb}`abgefahren`.
+: I came to the station, but the train had already left.
+:::
+
+The word *nachdem* also brings the Plusquamperfekt. Its tense rule belongs to the [time clauses](#b1-grammar-temporal-nebensaetze).
+
+:::{audio-examples}
+:track: b1/grammar/plusquamperfekt-story
+:presenters: roman
+:title: Der frühere Zeitpunkt in einer Geschichte
+:title-en: The earlier past in a story
+:tags: Plusquamperfekt, Präteritum, the past
+
+Ich kam zum Bahnhof, aber der Zug war schon abgefahren.
+: I came to the station, but the train had already left.
+
+Wir erreichten den See. Die Sonne war schon aufgegangen.
+: We reached the lake. The sun had already risen.
+
+Er öffnete den Koffer. Vorher hatte er alles sorgfältig gepackt.
+: He opened the suitcase. Beforehand he had packed everything carefully.
+
+Ich machte das Foto. Vorher hatte ich lange gewartet.
+: I took the photo. Before that I had waited a long time.
+
+Sie rief an. Ich hatte ihre Nachricht noch nicht gelesen.
+: She called. I hadn't read her message yet.
+
+Wir kamen zu spät. Das Konzert hatte schon begonnen.
+: We were too late. The concert had already started.
+
+Wir fanden den Laden nicht. Er war schon vor einem Jahr umgezogen.
+: We couldn't find the shop. It had moved a year ago.
+
+Er hatte die Kamera vergessen. Deshalb fuhr er zurück nach Hause.
+: He had forgotten the camera. So he went back home.
+
+Ich besuchte meine Heimatstadt. Davor war ich zehn Jahre nicht dort gewesen.
+: I visited my home town. Before that I hadn't been there for ten years.
+
+Am Morgen war es kalt, denn es hatte in der Nacht geschneit.
+: It was cold in the morning, because it had snowed in the night.
+
+Sie wollte ihn anrufen, aber er hatte sein Handy ausgeschaltet.
+: She wanted to call him, but he had switched off his phone.
+
+Wir hatten schon gegessen, aber der Kellner brachte noch Kuchen.
+: We had already eaten, but the waiter still brought cake.
+
+Er kaufte ein neues Objektiv. Das alte war kaputtgegangen.
+: He bought a new lens. The old one had broken.
+
+Ich hatte kaum geschlafen. Trotzdem stand ich früh auf.
+: I had hardly slept. Still, I got up early.
+
+Meine Mutter kam im Herbst. Ich hatte vorher alles vorbereitet.
+: My mother came in autumn. I had prepared everything beforehand.
+
+Wir kamen ins Kino. Der Film war schon zu Ende.
+: We got to the cinema. The film was already over.
+:::
 
 ## Summary
 
+:::{important}
+Use the Plusquamperfekt only next to a second past event. Tell the story in the Präteritum, and use *hatte* or *war* for what came before.
+:::
+
 :::{admonition} Key points
 :class: note
-- Form: **hatte** or **war** (*Präteritum* of *haben*/*sein*) + **Partizip II**
-- Use **hatte + Partizip II** for most verbs; use **war + Partizip II** for movement and change-of-state verbs (same rule as in the *Perfekt*)
-- The *Partizip II* is identical to the one you already know from the *Perfekt*, nothing new to learn
-- After *nachdem*, always use the *Plusquamperfekt*; the auxiliary (*hatte*/*war*) goes to the very end of the clause
-:::
 
-:::{admonition} Common mistakes
-:class: caution
-- *Nachdem er \*gegessen hat, ging er schlafen.* → **gegessen hatte** (*Plusquamperfekt*, not *Perfekt*, is required after *nachdem*)
-- *Er \*hatte gegangen.* → Er **war gegangen**. (movement verbs take *war*, not *hatte*)
-- *Nachdem er hatte gegessen, ...* → Nachdem er gegessen **hatte**, ... (the auxiliary goes to the very end of the clause)
-- *Sie hatte das Buch \*lesen.* → Sie hatte das Buch **gelesen**. (*Partizip II*, not infinitive)
-- *Das Kind war \*geschlafen.* → Das Kind **hatte geschlafen**. (*schlafen* is a state, not a movement or change, it takes *hatte*)
+- The Plusquamperfekt is *hatte* or *war* and the past participle at the end: *hatte gemacht*, *war gegangen*.
+- *Haben* or *sein* is chosen as in the Perfekt.
+- It names the earlier of two past events. *Schon*, *vorher* and *davor* often mark it.
 :::
-
----
 
 ## Related articles
 
 :::{related-articles}
-b1-grammar-praeteritum
+a1-grammar-tenses-perfekt
 b1-how-to-tell-past-events-in-order
 :::
