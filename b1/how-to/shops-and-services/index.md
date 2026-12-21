@@ -10,6 +10,7 @@ Complaints, returns, repairs, service hotlines and describing symptoms.
 ```{toctree}
 :maxdepth: 1
 
+get-something-repaired
 make-a-complaint
 return-a-faulty-item
 ```
