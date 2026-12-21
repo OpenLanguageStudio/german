@@ -46,7 +46,7 @@ myst:
 
 | Adjective | Example |
 |---|---|
-| {stack}`europäisch \| European` | Das Europäische Parlament sitzt in mehreren Städten. |
+| {stack}`europäisch \| European` | Das Europäische Parlament arbeitet in drei Städten. |
 
 :::{audio-examples}
 :track: citizenship/topics/european-unification
@@ -122,17 +122,17 @@ Die Wahl heißt Europawahl.
 Bei der Europawahl wählen die Bürger die Abgeordneten des Europäischen Parlaments.
 : In the European election the citizens elect the members of the European Parliament.
 
-Bei der Europawahl dürfen alle EU-Bürger in Deutschland wählen.
-: All EU citizens in Germany are allowed to vote in the European election.
+Auch Bürger aus anderen EU-Ländern, die in Deutschland leben, dürfen hier bei der Europawahl wählen.
+: Citizens of other EU countries who live in Germany may also vote here in the European election.
 
 In Deutschland darf man seit 2024 schon ab 16 Jahren bei der Europawahl wählen.
 : In Germany, since 2024 you may vote in the European election from the age of 16.
 
-Das Europäische Parlament hat Sitze in mehreren Städten.
-: The European Parliament has seats in several cities.
+Das Europäische Parlament hat seinen offiziellen Sitz in Straßburg.
+: The European Parliament has its official seat in Strasbourg.
 
-Der Hauptsitz ist in Straßburg.
-: The main seat is in Strasbourg.
+Straßburg liegt in Frankreich.
+: Strasbourg is in France.
 
 Das Parlament arbeitet in Straßburg, Luxemburg und Brüssel.
 : The Parliament works in Strasbourg, Luxembourg and Brussels.
