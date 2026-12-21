@@ -62,8 +62,8 @@ Die unterste Stufe ist die Gemeinde.
 Stadträte, Landräte und Bezirksämter sind nicht die unterste politische Stufe.
 : City councils, district administrators and district offices are not the lowest political level.
 
-Eine Stadt ist auch eine Gemeinde. Ich wohne in Kreuzberg, das ist ein Teil von Berlin.
-: A city is also a Gemeinde. I live in Kreuzberg, which is part of Berlin.
+Eine Stadt ist auch eine Gemeinde.
+: A city is also a Gemeinde.
 
 An der Spitze der Gemeinde steht der Bürgermeister oder die Bürgermeisterin.
 : At the head of the Gemeinde is the mayor.

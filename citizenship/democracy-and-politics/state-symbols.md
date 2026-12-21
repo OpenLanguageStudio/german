@@ -97,8 +97,8 @@ Der Adler ist auf einem goldenen Schild. Auf dem Bild sieht der Schild gelb aus.
 Der Schnabel, die Zunge und die Krallen sind rot.
 : The beak, the tongue and the claws are red.
 
-Das ist das Wappen der Bundesrepublik. Ein Wappen mit zwei Köpfen oder einer Krone ist es nicht.
-: That is the coat of arms of the Federal Republic. A coat of arms with two heads or a crown is not it.
+Das ist das Wappen der Bundesrepublik.
+: That is the coat of arms of the Federal Republic.
 
 Im Plenarsaal des Bundestages hängt der Bundesadler an der Wand.
 : In the plenary hall of the Bundestag the Bundesadler hangs on the wall.
