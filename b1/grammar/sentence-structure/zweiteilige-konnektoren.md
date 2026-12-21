@@ -39,8 +39,8 @@ Ich komme {conj}`nicht` aus Kiew, {conj}`sondern` aus Odessa.
 
 :::{ol-examples}
 :presenters: roman
-Das ist {conj}`kein` Farbfilm, {conj}`sondern` ein Schwarz-Weiß-Film.
-: That isn't a colour film, it's a black-and-white film.
+Das ist {conj}`keine` neue Kamera, {conj}`sondern` eine sehr alte.
+: That isn't a new camera, it's a very old one.
 :::
 
 *Aber* also means "but", and it only adds a contrast. *Sondern* replaces what was denied.
@@ -76,8 +76,8 @@ Ihr trinkt nicht Kaffee, sondern Tee.
 Sie gehen nicht ins Kino, sondern ins Museum.
 : They're not going to the cinema, but to the museum.
 
-Das ist kein Farbfilm, sondern ein Schwarz-Weiß-Film.
-: That isn't a colour film, it's a black-and-white film.
+Das ist keine neue Kamera, sondern eine sehr alte.
+: That isn't a new camera, it's a very old one.
 
 Ich habe keinen Bruder, sondern eine Schwester.
 : I don't have a brother, I have a sister.
@@ -85,11 +85,11 @@ Ich habe keinen Bruder, sondern eine Schwester.
 Meine Mutter spricht nicht Russisch, sondern Ukrainisch.
 : My mother doesn't speak Russian, she speaks Ukrainian.
 
-Ich bleibe nicht zu Hause, sondern ich gehe in die Dunkelkammer.
-: I'm not staying at home, I'm going into the darkroom.
+Ich fahre heute nicht in die Stadt, sondern ich fotografiere am See.
+: I'm not going into town today, I'm taking photos at the lake.
 
-Die Fotos sind nicht schlecht, sondern sie sind zu dunkel.
-: The photos aren't bad, they're too dark.
+Die Fotos sind nicht zu hell, sondern zu dunkel.
+: The photos aren't too light, they're too dark.
 
 Das Bild ist nicht von mir, sondern von meinem Großvater.
 : The picture isn't by me, it's by my grandfather.
@@ -154,8 +154,8 @@ Ihr seid nicht nur freundlich, sondern auch geduldig.
 Sowohl Meera als auch ich kochen gern.
 : Both Meera and I like cooking.
 
-Sowohl Tobias als auch Arun arbeiten in Adlershof.
-: Both Tobias and Arun work in Adlershof.
+Sowohl Tobias als auch ich arbeiten in Adlershof.
+: Both Tobias and I work in Adlershof.
 
 Er isst sowohl Fleisch als auch Gemüse.
 : He eats both meat and vegetables.
@@ -184,7 +184,7 @@ Der Kurs ist sowohl für Anfänger als auch für Profis gut.
 
 :::{ol-examples}
 :presenters: lukas
-{conj}`Entweder` gehen wir ins Kino, {conj}`oder` wir spielen Fußball.
+{conj}`Entweder` gehen wir ins Kino {conj}`oder` wir spielen Fußball.
 : Either we go to the cinema or we play football.
 :::
 
@@ -193,7 +193,7 @@ Der Kurs ist sowohl für Anfänger als auch für Profis gut.
 :::{subtitle} neither … nor
 :::
 
-*Weder … noch* means "neither … nor". It denies two things at once. The pair is already negative, so a sentence with it never has *nicht* or *kein*. For example,
+*Weder … noch* means "neither … nor". It denies two things at once. For example,
 
 :::{ol-examples}
 :presenters: lukas
@@ -202,7 +202,7 @@ Ich habe {conj}`weder` Hunger {conj}`noch` Durst.
 :::
 
 :::{important}
-*Weder … noch* is already negative. *Ich habe weder Zeit noch Lust* never takes *nicht* or *kein* as well.
+*Weder … noch* is already negative, so a sentence with it never takes *nicht* or *kein* as well.
 :::
 
 :::{audio-examples}
@@ -212,13 +212,13 @@ Ich habe {conj}`weder` Hunger {conj}`noch` Durst.
 :title-en: Sentences with entweder … oder and weder … noch
 :tags: conjunction, word order
 
-Entweder gehen wir ins Kino, oder wir spielen Fußball.
+Entweder gehen wir ins Kino oder wir spielen Fußball.
 : Either we go to the cinema or we play football.
 
 Du kannst entweder Pasta oder Pizza essen.
 : You can eat either pasta or pizza.
 
-Entweder er kommt heute, oder er kommt gar nicht.
+Entweder er kommt heute oder er kommt gar nicht.
 : Either he comes today or he doesn't come at all.
 
 Sie nimmt entweder den Zug oder das Auto.
@@ -230,7 +230,7 @@ Wir treffen uns entweder am Freitag oder am Samstag.
 Ihr müsst entweder zahlen oder gehen.
 : You have to either pay or leave.
 
-Entweder lerne ich heute, oder ich gehe morgen früh in die Bibliothek.
+Entweder lerne ich heute oder ich gehe morgen früh in die Bibliothek.
 : Either I study today or I go to the library early tomorrow.
 
 Ich habe weder Hunger noch Durst.
@@ -256,6 +256,9 @@ Mein Mitbewohner kocht weder gern noch gut.
 :::
 
 ## Weighing: *zwar … aber* & *einerseits … andererseits*
+
+:::{subtitle} Abwägen: „zwar … aber“ & „einerseits … andererseits“
+:::
 
 ### *zwar … aber*
 
