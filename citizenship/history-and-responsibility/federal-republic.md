@@ -54,8 +54,8 @@ myst:
 Die Bundesrepublik Deutschland wurde 1949 gegründet.
 : The Federal Republic of Germany was founded in 1949.
 
-Am 23. Mai 1949 trat das Grundgesetz in Kraft. Das war die Gründung der Bundesrepublik.
-: On 23 May 1949 the Basic Law came into force. That was the founding of the Federal Republic.
+Am 23. Mai 1949 wurde das Grundgesetz unterschrieben. Das war die Gründung der Bundesrepublik.
+: On 23 May 1949 the Basic Law was signed. That was the founding of the Federal Republic.
 
 Der erste Bundeskanzler hieß Konrad Adenauer.
 : The first chancellor was Konrad Adenauer.
@@ -63,13 +63,13 @@ Der erste Bundeskanzler hieß Konrad Adenauer.
 Adenauer war Bundeskanzler von 1949 bis 1963.
 : Adenauer was chancellor from 1949 to 1963.
 
-In der Schule habe ich gelernt: Konrad Adenauer ist der erste Kanzler der Bundesrepublik.
-: At school I learned: Konrad Adenauer is the first chancellor of the Federal Republic.
+In der Schule habe ich gelernt: Konrad Adenauer war der erste Kanzler der Bundesrepublik.
+: At school I learned: Konrad Adenauer was the first chancellor of the Federal Republic.
 
 1948 gab es eine Währungsreform. Seitdem zahlten die Menschen in den Westzonen mit der D-Mark.
 : In 1948 there was a currency reform. Since then people in the western zones paid with the Deutschmark.
 
-In den 50er Jahren wuchs die Wirtschaft sehr schnell. Man nannte das Wirtschaftswunder.
+In den 50er Jahren wuchs die Wirtschaft sehr schnell. Das nannte man das Wirtschaftswunder.
 : In the 1950s the economy grew very fast. This was called the economic miracle.
 
 Ludwig Erhard war damals Wirtschaftsminister.
@@ -90,6 +90,9 @@ Die ersten Gastarbeiter kamen also aus Italien.
 1961 folgte ein Abkommen mit der Türkei. Weitere Länder kamen dazu.
 : In 1961 an agreement with Turkey followed. More countries were added.
 
+In den 60er Jahren wanderten viele Menschen in die Bundesrepublik ein.
+: In the 1960s many people immigrated to the Federal Republic.
+
 Ausländische Arbeitnehmer, die in den 50er und 60er Jahren angeworben wurden, nannte man Gastarbeiter und Gastarbeiterinnen.
 : Foreign employees who were recruited in the 1950s and 1960s were called Gastarbeiter, guest workers.
 
@@ -107,9 +110,6 @@ Viele Gastarbeiter wanderten nicht wieder aus. Ihre Kinder und Enkel leben heute
 
 Die größte Gruppe der Menschen mit Einwanderungsgeschichte hat türkische Wurzeln.
 : The largest group of people with an immigration history has Turkish roots.
-
-Auch in den 60er Jahren wanderten viele Menschen in die Bundesrepublik ein.
-: In the 1960s, too, many people immigrated to the Federal Republic.
 
 Willy Brandt war von 1969 bis 1974 Bundeskanzler.
 : Willy Brandt was chancellor from 1969 to 1974.
@@ -129,8 +129,8 @@ Willy Brandt steht für die Ostverträge.
 Für diese Politik der Versöhnung bekam er 1971 den Friedensnobelpreis.
 : For this policy of reconciliation he received the Nobel Peace Prize in 1971.
 
-Brandt kniete 1970 in Warschau am Denkmal für den Aufstand im Warschauer Ghetto. Mehr dazu steht im Artikel über jüdisches Leben und Erinnerung.
-: In 1970 Brandt knelt in Warsaw at the memorial to the Warsaw Ghetto Uprising. You can read more in the article on Jewish life and remembrance.
+Brandt kniete 1970 in Warschau am Denkmal für den Aufstand im Warschauer Ghetto.
+: In 1970 Brandt knelt in Warsaw at the memorial to the Warsaw Ghetto Uprising.
 :::
 
 <!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
