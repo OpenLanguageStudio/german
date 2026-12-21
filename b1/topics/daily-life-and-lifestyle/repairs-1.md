@@ -1,5 +1,5 @@
 ---
-target-title: "Reparaturen 1"
+target-title: "Reparaturen"
 tags: [home]
 skills: [b1-words]
 myst:
@@ -51,8 +51,8 @@ myst:
 :track: b1/topics/repairs-1
 :presenters: tobias
 :display: inline
-:title: Reparaturen 1
-:title-en: Repairs 1
+:title: Reparaturen
+:title-en: Repairs
 :tags: home
 
 Bei uns zu Hause repariere ich fast alles selbst.
@@ -106,8 +106,8 @@ Neulich tropfte der Wasserhahn in der Küche die ganze Nacht.
 Ein tropfender Wasserhahn kostet Wasser und Geld.
 : A dripping tap costs water and money.
 
-Der Wasserhahn hat schon den ganzen Winter getropft.
-: The tap has been dripping the whole winter.
+Bei unserem Nachbarn hat der Wasserhahn den ganzen Winter getropft.
+: At our neighbour's the tap dripped the whole winter.
 
 Die Wasserhähne in alten Häusern sind oft kaputt.
 : The taps in old buildings are often broken.
@@ -169,7 +169,7 @@ Der Schaden war zum Glück nicht groß.
 Wer zahlt die Schäden in der Wohnung?
 : Who pays for the damage in the flat?
 
-Auf der Wand ist ein Fleck von der Nässe.
+An der Wand ist ein Fleck von der Nässe.
 : There's a stain on the wall from the damp.
 
 Der Fleck auf dem Teppich geht nicht mehr weg.
@@ -178,7 +178,7 @@ Der Fleck auf dem Teppich geht nicht mehr weg.
 Rotwein macht hässliche Flecke.
 : Red wine makes ugly stains.
 
-Auf dem Fenster ist viel Schmutz.
+Am Fenster ist viel Schmutz.
 : There's a lot of dirt on the window.
 
 Den Schmutz entferne ich mit einem feuchten Tuch.
