@@ -195,7 +195,6 @@ Click the link below to practice everything from this page with an interactive t
 :::{related-articles}
 b2-grammar-wortstellung-im-satz
 b1-grammar-relativsaetze
-b1-grammar-relativsaetze-was-wo
 a2-grammar-sub-clauses-relativsaetze
 b2-grammar-indefinitpronomen
 :::

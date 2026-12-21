@@ -2,74 +2,61 @@
 menu_hidden: true
 myst:
   html_meta:
-    description: "B1 German grammar index: links to all B1 grammar topics."
-    keywords: "german, german learning, german language, b1, grammar, index"
+    description: "B1 German grammar: the Präteritum and the passive, the Konjunktiv II, clauses and relative clauses, participles as adjectives and the genitive."
+    keywords: "b1, präteritum, plusquamperfekt, passive, konjunktiv ii, relative clauses, participles as adjectives, genitive, n-declension"
+html_theme.sidebar_secondary.remove:
 ---
 (b1-grammar-index)=
 # Grammar
 
-```{toctree}
-:maxdepth: 1
-:caption: Verb Forms and Tenses
-praeteritum
-plusquamperfekt
-futur-i
-konjunktiv-ii
-irreale-bedingungssaetze
-passiv
-```
+Each grammar article covers one topic: its rules, forms, examples and common mistakes. B1 builds on the A2 grammar: stories in the past, unreal wishes and conditions, longer sentences with several clauses, and the endings that make nouns and adjectives precise. Any page can be read first.
 
 ```{toctree}
 :maxdepth: 1
-:caption: Infinitive and Participle Constructions
-infinitiv-mit-zu
-brauchen-zu-infinitiv
-lassen-infinitiv
-partizip-als-adjektiv
+:hidden:
+
+tenses/index
+verbs/index
+sentence-structure/index
+adjectives/index
+nouns/index
 ```
 
-```{toctree}
-:maxdepth: 1
-:caption: Nouns, Articles, and Adjectives
-genitiv
-n-deklination
-adjektive-als-nomen
-adjektive-ohne-artikel
-artikelwoerter-als-pronomen
-komparativ-superlativ
-```
+::::{grid} 1 1 2 2
+:gutter: 3
 
-```{toctree}
-:maxdepth: 1
-:caption: Pronouns and Reference Words
-reflexivpronomen
-pronominaladverbien
-```
+:::{grid-item-card} Tenses & passive
+:link: tenses/index
+:link-type: doc
 
-```{toctree}
-:maxdepth: 1
-:caption: Prepositions
-zeitangaben-praepositionen
-verben-mit-praepositionen
-wegen-trotz
-```
+The Präteritum, the Plusquamperfekt, the future with *werden* and the passive.
+:::
 
-```{toctree}
-:maxdepth: 1
-:caption: Subordinate Clauses
-kausal-nebensaetze
-temporal-nebensaetze
-finalsaetze
-konzessiv-nebensaetze
-konsekutiv-nebensaetze
-relativsaetze
-relativsaetze-was-wo
-```
+:::{grid-item-card} Verbs
+:link: verbs/index
+:link-type: doc
 
-```{toctree}
-:maxdepth: 1
-:caption: Connectors and Sentence Structure
-zweiteilige-konnektoren
-je-desto
-negation
-```
+The Konjunktiv II, *zu* with the infinitive, *lassen* and verbs with prepositions.
+:::
+
+:::{grid-item-card} Sentence building
+:link: sentence-structure/index
+:link-type: doc
+
+Clauses of reason, result and concession, time clauses, two-part connectors and relative clauses.
+:::
+
+:::{grid-item-card} Adjectives
+:link: adjectives/index
+:link-type: doc
+
+Comparatives before a noun, participles as adjectives and adjectives as nouns.
+:::
+
+:::{grid-item-card} Nouns and pronouns
+:link: nouns/index
+:link-type: doc
+
+The genitive and its prepositions, the n-declension, article words as pronouns and word formation.
+:::
+::::

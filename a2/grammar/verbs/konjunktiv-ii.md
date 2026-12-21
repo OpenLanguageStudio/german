@@ -425,5 +425,5 @@ In a request, the Konjunktiv II is the softer choice. *Können Sie …?* is alre
 
 :::{related-articles}
 a1-grammar-verbs-modalverben
-b1-grammar-irreale-bedingungssaetze
+b1-grammar-konjunktiv-ii
 :::
