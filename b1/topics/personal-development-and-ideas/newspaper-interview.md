@@ -3,11 +3,11 @@ target-title: "Ein Interview für die Zeitung"
 how-to:
   - /b1/how-to/time-and-plans/talk-about-goals-and-purpose.md
 skills: [b1-talk-about-life]
-tags: [work, the past, plans and invitations]
+tags: [work, the past, informal]
 myst:
   html_meta:
     description: "B1 German situation: a journalist interviews a nurse for a newspaper article about three years of recognition paperwork and her goals and hopes."
-    keywords: "newspaper interview, talk about goals, mein Ziel ist es, ich hoffe dass, ich habe vor, qualification recognised, interview, Krankenschwester"
+    keywords: "newspaper interview, mein Ziel ist es, ich hoffe dass, ich habe vor, qualification recognised, interview, Krankenschwester"
     "property=og:title": "Newspaper interview"
     "property=og:description": "B1 German situation: a journalist interviews a nurse for a newspaper article about three years of recognition paperwork and her goals and hopes."
     "property=og:type": "article"
@@ -42,7 +42,7 @@ lina: Ich hatte so viele Stempel, dass ich ein Album hätte füllen können.
 
 emilia: Wie hast du das alles geschafft?
 : How did you manage all that?
-lina: Abends habe ich bei deiner Mutter Deutsch gelernt. Dort habe ich auch Tobias getroffen, und am ersten Abend habe ich seine Grammatik verbessert.
+lina: Abends habe ich bei deiner Mutter Deutsch gelernt. Dort habe ich auch Tobias kennengelernt, und am ersten Abend habe ich seine Grammatik verbessert.
 : In the evenings I learned German with your mother. That's also where I met Tobias, and on the first evening I corrected his grammar.
 emilia: Und was hast du in dieser Zeit gelernt?
 : And what did you learn during that time?
@@ -55,8 +55,8 @@ lina: Mein Ziel ist es, jungen Kolleginnen zu helfen, die denselben Weg gehen.
 : My goal is to help young colleagues who are taking the same path.
 lina: Ich habe vor, nächstes Jahr einen Kurs zu machen, um besser ausbilden zu können.
 : I'm planning to take a course next year so I can train people better.
-lina: Und ich hoffe, dass Lana ihren Traum erreicht und Ärztin wird.
-: And I hope that Lana reaches her dream and becomes a doctor.
+lina: Und ich hoffe, dass Lana ihr Ziel erreicht und Ärztin wird.
+: And I hope that Lana reaches her goal and becomes a doctor.
 
 emilia: Das ist ein schöner Schluss für den Artikel. Danke, Lina.
 : That's a lovely ending for the article. Thank you, Lina.
@@ -67,7 +67,7 @@ emilia: Das ist ein schöner Schluss für den Artikel. Danke, Lina.
 - *Ich war zehn Jahre Krankenschwester gewesen* uses the {term}`Plusquamperfekt` to look back before the story starts.
 - *Mein Ziel ist es, jungen Kolleginnen zu helfen* names a goal with *zu* and a verb.
 - *Ich habe vor, nächstes Jahr einen Kurs zu machen, um besser ausbilden zu können* gives a plan and its purpose.
-- *Ich hoffe, dass Lana ihren Traum erreicht* says a hope about someone else.
+- *Ich hoffe, dass Lana ihr Ziel erreicht* says a hope about someone else.
 
 ## Related articles
 
