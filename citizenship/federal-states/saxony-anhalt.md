@@ -76,11 +76,11 @@ Ich habe in Leipzig studiert. Halle liegt in Sachsen-Anhalt, aber die Hauptstadt
 Nicht Dessau und nicht Wittenberg: Magdeburg ist die Hauptstadt.
 : Not Dessau and not Wittenberg: Magdeburg is the capital.
 
-Im Wappen von Sachsen-Anhalt ist ein schwarzer Bär auf einer roten Mauer.
-: There is a black bear on a red wall in Saxony-Anhalt's coat of arms.
+Im Wappen von Sachsen-Anhalt ist unten ein schwarzer Bär auf einer roten Mauer.
+: At the bottom of Saxony-Anhalt's coat of arms there is a black bear on a red wall.
 
-Im Wappen sind auch schwarze und goldene Streifen.
-: There are also black and gold stripes in the coat of arms.
+Oben sind die schwarzen und goldenen Streifen mit dem grünen Kranz von Sachsen.
+: At the top are the black and gold stripes with the green wreath of Saxony.
 
 Die Landesflagge von Sachsen-Anhalt ist gelb und schwarz.
 : Saxony-Anhalt's state flag is yellow and black.
