@@ -46,7 +46,7 @@ myst:
 | Adjective | Example |
 |---|---|
 | {stack}`verfassungswidrig \| unconstitutional` | Eine Partei gegen die Verfassung ist verfassungswidrig. |
-| {stack}`christlich \| Christian` | Die CDU ist eine christliche Partei im Namen. |
+| {stack}`christlich \| Christian` | Die CDU hat das Wort „christlich“ im Namen. |
 | {stack}`demokratisch \| democratic` | Die FDP heißt Freie Demokratische Partei. |
 | {stack}`sozial \| social` | Die CSU heißt Christlich Soziale Union. |
 
@@ -80,7 +80,7 @@ Die Namen sind lang, aber man kann sie lernen: christlich, sozial, demokratisch.
 : The names are long, but you can learn them: Christian, social, democratic.
 
 Seit der Bundestagswahl 2025 sind CDU/CSU und AfD die zwei größten Fraktionen.
-: Since the federal election of 2025, CDU/CSU and AfD are the two largest parliamentary groups.
+: Since the federal election of 2025, CDU/CSU and AfD have been the two largest parliamentary groups.
 
 Von 2021 bis 2025 waren CDU/CSU und SPD die zwei größten Fraktionen.
 : From 2021 to 2025, CDU/CSU and SPD were the two largest parliamentary groups.
@@ -103,8 +103,8 @@ Die SPD ist rot, die FDP ist gelb und die Grünen sind grün. Das sind die Farbe
 Von 2021 bis 2024 hat eine Ampelkoalition regiert.
 : From 2021 to 2024, a traffic-light coalition governed.
 
-Die Ampel ist keine Fraktion von CDU und CSU, und sie hat nichts mit Die Linke zu tun.
-: The traffic light is not a group of CDU and CSU, and it has nothing to do with Die Linke.
+Die Ampel ist keine Fraktion von CDU und CSU, und die Linke gehört nicht dazu.
+: The traffic light is not a group of CDU and CSU, and Die Linke is not part of it.
 
 Meine Freunde und ich sprechen oft über die Parteien, vor allem bei einer Wahl.
 : My friends and I often talk about the parties, especially at election time.
