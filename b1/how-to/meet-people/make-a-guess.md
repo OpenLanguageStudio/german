@@ -27,7 +27,7 @@ To make a guess in German, a verb or a small word says what is probably true. A 
 
 A guess about something now or something already known uses a few set frames. *Ich nehme an* and *Ich vermute* both open a *dass* part with the verb at the end.
 
-*Könnte* and *dürfte* are forms of the [Konjunktiv II](#b1-grammar-konjunktiv-ii-guesses): *könnte* says "possible", *dürfte* says "very likely". *Wird wohl* is the [Futur I](#b1-grammar-futur-i-assumptions) used for a guess about now, not about the future.
+*Könnte* and *dürfte* are forms of the [Konjunktiv II](#b1-grammar-konjunktiv-ii-guesses): *könnte* says "possible", *dürfte* says "probably". *Wird wohl* is the [Futur I](#b1-grammar-futur-i-assumptions) used for a guess about now, not about the future.
 
 | Phrase | Notes |
 |---|---|
@@ -197,7 +197,7 @@ Er ist kaum zu erreichen.
 :class: note
 
 - *Ich nehme an, dass …* and *Ich vermute, dass …* send the verb to the end.
-- *Das könnte … sein* means "possible", and *Das dürfte … sein* means "very likely".
+- *Das könnte … sein* means "possible", and *Das dürfte … sein* means "probably".
 - *Wird wohl* is a guess about now: *Sie wird wohl im Stau stehen*.
 - *Ich bin mir nicht sicher, ob …* is "not sure whether". The scale runs *bestimmt*, *wahrscheinlich*, *vielleicht*, *kaum*.
 :::
