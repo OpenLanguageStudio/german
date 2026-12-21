@@ -99,7 +99,7 @@ Beteiligt ihr euch an der Aktion?
 Alle haben sich an dem Geschenk beteiligt.
 : Everyone chipped in for the present.
 
-Bei der Reparatur beteiligte sich die ganze Straße.
+An der Reparatur beteiligte sich die ganze Straße.
 : The whole street took part in the repair.
 
 Ich erkundige mich nach dem Zug.
@@ -210,8 +210,8 @@ Das Kind weigerte sich, die Suppe zu essen.
 Ich überlege es mir bis morgen.
 : I'll think it over until tomorrow.
 
-Überlegst du dir einen Umzug?
-: Are you considering a move?
+Überlegst du dir das noch mal?
+: Will you think it over again?
 
 Arun überlegt sich ein neues Hobby.
 : Arun is thinking about a new hobby.
@@ -225,7 +225,7 @@ Habt ihr es euch überlegt?
 Ich habe mir die Sache gut überlegt.
 : I thought the matter over carefully.
 
-Ich überlegte mir lange, ob ich zusage.
+Ich überlegte mir lange, ob ich zusagen sollte.
 : I thought for a long time about whether to accept.
 
 Ich verlaufe mich in jeder neuen Stadt.
