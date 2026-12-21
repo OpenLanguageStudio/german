@@ -49,8 +49,8 @@ myst:
 
 | Adjective | Example |
 |---|---|
-| {stack}`aktuell \| current, up to date` | Eine Meldung ist nur {adj}`aktuell`, solange sie neu ist. |
-| {stack}`kostenlos \| free of charge` | Viele Zeitungen sind im Internet nicht {adj}`kostenlos`. |
+| {stack}`unabhängig \| independent` | Eine gute Zeitung ist {adj}`unabhängig` von der Politik. |
+| {stack}`öffentlich \| public` | Eine Pressekonferenz ist {adj}`öffentlich`. |
 
 :::{audio-examples}
 :track: b1/topics/media-and-internet-2
@@ -66,8 +66,8 @@ Ich arbeite als Journalistin bei einer Tageszeitung, auf den Kulturseiten.
 Jeden Morgen schaue ich zuerst die neuen Meldungen an.
 : Every morning I first look at the new news items.
 
-Eine Meldung ist kurz, sie steht oft nur in drei oder vier Sätzen.
-: A news item is short; it often takes up only three or four sentences.
+Eine Meldung ist kurz, sie hat oft nur drei oder vier Sätze.
+: A news item is short; it often has only three or four sentences.
 
 Sie informiert die Leser schnell über das Wichtigste.
 : It informs the readers quickly about the most important thing.
@@ -78,8 +78,8 @@ Eine Reportage ist länger und erzählt eine Geschichte von einem Ort oder von M
 Für eine Reportage fährt man hin, sieht sich alles an und spricht mit den Leuten.
 : For a feature you go there, look at everything and talk to the people.
 
-Mein Freund Roman macht die Fotos, und ich schreibe den Text.
-: My friend Roman takes the photos, and I write the text.
+Der Fotograf Roman macht die Fotos, und ich schreibe den Text.
+: The photographer Roman takes the photos, and I write the text.
 
 Neulich habe ich über einen Nachtzug nach Wien berichtet.
 : Recently I reported on a night train to Vienna.
@@ -201,8 +201,8 @@ Im Radio nervt mich die Werbung mehr als im Internet.
 Eine aktuelle Meldung kann in zehn Minuten schon veraltet sein.
 : A current news item can already be out of date in ten minutes.
 
-Viele Sender und Zeitungen informieren heute auch über das Handy.
-: Today many stations and newspapers also inform people by phone.
+Viele Sender und Zeitungen schicken ihre Meldungen heute direkt aufs Handy.
+: Today many stations and newspapers send their news items straight to your phone.
 
 Das ist praktisch, aber man liest dann oft nur die Überschrift.
 : That is practical, but you then often only read the headline.
