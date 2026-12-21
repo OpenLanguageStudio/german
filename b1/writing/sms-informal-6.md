@@ -5,7 +5,7 @@ skills: [b1-time-and-plans]
 myst:
   html_meta:
     description: "B1 writing: sharing out tasks in a work chat in German. Ich übernehme …, Bis wann brauchst du …?, Kannst du kurz drüberschauen? and Passt so!"
-    keywords: "german, b1, writing, sharing out tasks, project chat in german, ich übernehme, bis wann brauchst du, kannst du kurz drüberschauen"
+    keywords: "german, b1, writing, sharing out tasks, ich übernehme, bis wann brauchst du, kannst du kurz drüberschauen"
     "property=og:title": "Sharing out tasks"
     "property=og:description": "B1 writing: sharing out tasks in a work chat in German. Ich übernehme …, Bis wann brauchst du …?, Kannst du kurz drüberschauen? and Passt so!"
     "property=og:type": "article"
@@ -34,7 +34,7 @@ Colleagues in many German workplaces use *du*, and startups almost always do. Me
 Sam and Lukas work at Anpfiff, a startup with an app for booking football pitches. On Friday they show a new feature to three football clubs, so they share out the work in the chat.
 :::
 
-Sam and Lukas settle who does what in the first messages. Lukas asks *Bis wann* and takes the slides with *Ich übernehme*. A bug shows up, Sam fixes it and writes *sobald* it works. At the end Lukas puts the slides in the folder, and Sam checks them and answers *Passt so!*
+Sam and Lukas settle who does what in the first messages. Lukas takes the slides with *Ich übernehme* and asks *Bis wann*. Lukas finds a bug. Sam promises to get back to him *sobald* it works, then fixes it. At the end Lukas puts the slides in the folder, and Sam checks them and answers *Passt so!*
 
 :::{audio-examples}
 :track: b1/writing/sms-informal-6
