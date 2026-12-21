@@ -85,7 +85,7 @@ Der Maler hat sein Bild in einer Galerie in Kreuzberg ausgestellt.
 : The painter exhibited his picture in a gallery in Kreuzberg.
 
 Wann stellt die Galerie neue Bilder aus?
-: When is the gallery putting up new pictures?
+: When is the gallery exhibiting new pictures?
 
 Eine Freundin von mir schreibt über Kultur in der Zeitung.
 : A friend of mine writes about culture in the newspaper.
@@ -132,8 +132,8 @@ Das Ballett braucht keine Sprache.
 Beim Ballett erzählen die Tänzer mit dem Körper.
 : In ballet the dancers tell a story with their bodies.
 
-Ein Ballett ohne Orchester gibt es kaum.
-: There is hardly any ballet without an orchestra.
+Beim Ballett spielt oft ein Orchester.
+: At the ballet an orchestra often plays.
 
 Der Auftritt des Tänzers dauerte nur fünf Minuten, aber alle haben applaudiert.
 : The dancer's appearance lasted only five minutes, but everyone applauded.
