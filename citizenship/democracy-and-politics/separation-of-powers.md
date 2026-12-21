@@ -115,12 +115,6 @@ Ein Richter gehört nicht zur Exekutive und nicht zur Legislative.
 Ein Richter gehört auch nicht zur Presse.
 : A judge does not belong to the press either.
 
-Als Krankenschwester habe ich viele Regeln im Alltag. Für den Staat ist das genauso.
-: As a nurse I have many rules in my daily work. It is the same for the state.
-
-In der Praxis plane ich alles, damit nicht eine Person allein entscheidet. Das gefällt mir an der Gewaltenteilung.
-: In the practice I plan everything so that one person does not decide alone. I like that about the separation of powers.
-
 Wenn Menschen streiten, entscheidet das Gericht und nicht die Regierung.
 : When people disagree, the court decides, not the government.
 

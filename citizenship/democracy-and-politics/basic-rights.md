@@ -67,8 +67,8 @@ Die Grundrechte schützen jeden Menschen vor dem Staat.
 Die Meinungsfreiheit gehört zu den Grundrechten.
 : Freedom of opinion is one of the basic rights.
 
-Auch die Glaubens- und Gewissensfreiheit ist ein Grundrecht: Jeder darf glauben, was er will, und nach seinem Gewissen leben.
-: Freedom of belief and conscience is also a basic right: everyone may believe what they want and live by their conscience.
+Auch die Glaubens- und Gewissensfreiheit ist ein Grundrecht. Glaubensfreiheit heißt: Jeder darf glauben, was er will, und nach seinem Gewissen leben.
+: Freedom of belief and conscience is also a basic right. Freedom of belief means: everyone may believe what they want and live by their conscience.
 
 Waffenbesitz, Faustrecht und Selbstjustiz sind keine Grundrechte.
 : Owning weapons, the law of the jungle and taking the law into your own hands are not basic rights.
@@ -94,10 +94,10 @@ Nazi-, Hamas- oder „Islamischer Staat“-Symbole darf man nicht öffentlich tr
 Die Meinungsfreiheit hat eine Grenze: Falsche Behauptungen über einzelne Personen darf man nicht öffentlich verbreiten.
 : Freedom of opinion has a limit: you may not publicly spread false claims about individual people.
 
-Die Pressefreiheit ist ein Grundrecht. Keine Partei kann sie abschaffen, auch nicht mit der Mehrheit im Bundestag.
-: Freedom of the press is a basic right. No party can abolish it, not even with a majority in the Bundestag.
+Die Pressefreiheit ist ein Grundrecht: Die Presse ist frei. Keine Partei kann sie abschaffen, auch nicht mit der Mehrheit im Bundestag.
+: Freedom of the press is a basic right: the press is free. No party can abolish it, not even with a majority in the Bundestag.
 
-Eine Pressezensur gibt es in einer Demokratie nicht. Regelmäßige Wahlen, Meinungsfreiheit und verschiedene Parteien gehören dazu.
+Eine Zensur der Presse, also eine Pressezensur, gibt es in einer Demokratie nicht. Regelmäßige Wahlen, Meinungsfreiheit und verschiedene Parteien gehören dazu.
 : There is no press censorship in a democracy. Regular elections, freedom of opinion and different parties belong to it.
 
 Die Versammlungsfreiheit erlaubt Demonstrationen.
@@ -109,8 +109,8 @@ Wer auf der Straße demonstrieren will, muss die Demonstration vorher anmelden.
 Man darf nicht überall und jederzeit demonstrieren. Aber Demonstrationen sind nicht verboten, und man braucht dafür keinen Verein.
 : You may not demonstrate everywhere and at any time. But demonstrations are not forbidden, and you do not need an association for them.
 
-Wenn in Berlin eine Demonstration ist, schreibe ich darüber. Die Organisatoren melden sie vorher an.
-: When there is a demonstration in Berlin, I write about it. The organisers register it beforehand.
+Manchmal gehe ich selbst zu einer Demonstration in Berlin. Die Organisatoren melden sie vorher an.
+: Sometimes I go to a demonstration in Berlin myself. The organisers register it beforehand.
 
 Das Grundrecht auf Asyl gilt nur für Ausländer. Schutz der Familie, Menschenwürde und Meinungsfreiheit gelten für alle.
 : The basic right to asylum applies only to foreigners. Protection of the family, human dignity and freedom of opinion apply to everyone.

@@ -100,8 +100,8 @@ Auch das steht dort: Jeder darf seine Meinung sagen.
 Es steht nicht im Grundgesetz, dass alle gleich viel Geld haben sollen.
 : The Basic Law does not say that everyone should have the same amount of money.
 
-Eine Geldstrafe ist mit dem Grundgesetz vereinbar.
-: A fine is compatible with the Basic Law.
+Nicht jede Strafe ist erlaubt. Eine Geldstrafe ist mit dem Grundgesetz vereinbar.
+: Not every punishment is allowed. A fine is compatible with the Basic Law.
 
 Wer ein Gesetz bricht, muss manchmal eine Geldstrafe zahlen.
 : Anyone who breaks a law sometimes has to pay a fine.
