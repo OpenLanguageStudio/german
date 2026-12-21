@@ -99,8 +99,8 @@ Die Betten werden jeden Tag neu bezogen.
 Das Essen wird um zwölf Uhr gebracht.
 : The food is brought at twelve.
 
-Meine Schicht wird um sechs Uhr abgelöst.
-: My shift is taken over at six.
+Ich werde um sechs Uhr abgelöst.
+: I'm relieved at six.
 
 Wird der Termin bestätigt?
 : Is the appointment confirmed?
