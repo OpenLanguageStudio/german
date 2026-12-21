@@ -253,5 +253,4 @@ Der Regen unterbrach das Spiel für eine Stunde.
 :::{related-articles}
 a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben
 b1-grammar-praeteritum
-b1-how-to-leave-and-take-detailed-messages
 :::
