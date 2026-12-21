@@ -171,8 +171,8 @@ Der Backofen wird nicht mehr richtig heiß.
 Die neuen Backöfen sind viel sparsamer.
 : The new ovens are much more economical.
 
-Der Vermieter hat in der Küche einen neuen Backofen eingebaut.
-: The landlord has installed a new oven in the kitchen.
+Der Vermieter will in der Küche bald einen neuen Backofen einbauen.
+: The landlord wants to install a new oven in the kitchen soon.
 
 Wir wollen im Bad ein neues Regal einbauen.
 : We want to put a new shelf into the bathroom.
@@ -186,8 +186,8 @@ Unser Bad hat nur eine Dusche, aber ich träume von einer Badewanne.
 Am Sonntagabend liege ich gern in der Badewanne.
 : On Sunday evening I like to lie in the bathtub.
 
-Moderne Badewannen sind manchmal aus Kunststoff.
-: Modern bathtubs are sometimes made of plastic.
+Moderne Badewannen sind oft aus Kunststoff.
+: Modern bathtubs are often made of plastic.
 
 Im Sommer ist es in meinem Zimmer sehr heiß.
 : In summer it's very hot in my room.
@@ -210,8 +210,8 @@ Die Terrassen in unserer Straße sind alle voller Pflanzen.
 Ich möchte meine Wohnung später selbst gestalten.
 : Later I'd like to design my flat myself.
 
-Gestern gestaltete ich mein Zimmer um, und heute ist es schon wieder anders.
-: Yesterday I rearranged my room, and today it's already different.
+Letztes Jahr gestaltete ich die Küche in unserer WG neu.
+: Last year I redesigned the kitchen in our shared flat.
 
 Ein Freund hat meine Wand mit einem Bild gestaltet.
 : A friend decorated my wall with a picture.
