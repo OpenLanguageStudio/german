@@ -14,7 +14,7 @@ myst:
 (b1-how-to-make-a-complaint)=
 # Make a complaint
 
-A complaint in German is a second try. The first request did not fix the problem, so the next one says so, politely and firmly.
+To make a complaint in German, say that the first request did not fix the problem, and say it politely and firmly.
 
 [Point out a problem](#a2-how-to-point-out-a-problem) {level}`A2` covers the first request. Here the problem is still there, or it is bigger. A good complaint has three parts: what went wrong, how often and for how long, and what is expected now. The facts come first and the demand comes last. Hotels, shops and landlords all expect *Sie*, and a firm tone is no reason to drop the polite forms. A purchase that has to go back is covered in [Return a faulty item](#b1-how-to-return-a-faulty-item). A complaint to a company's phone line is covered in [Call a service hotline](#b1-how-to-call-a-service-hotline). A written one is covered in [Making a complaint](#b1-writing-email-formal-10).
 
@@ -94,8 +94,8 @@ Das Wasser ist weiter kalt, obwohl ich schon zweimal angerufen habe.
 Die Heizung läuft nicht, obwohl der Techniker schon da war.
 : The heating isn't running, although the technician has already been.
 
-Das Sofa ist zerkratzt, obwohl ich es sofort gemeldet habe.
-: The sofa is scratched, although I reported it straight away.
+Ich habe noch keinen Ersatz, obwohl ich den Schaden sofort gemeldet habe.
+: I still don't have a replacement, although I reported the damage straight away.
 
 Es war laut, sodass ich nicht schlafen konnte.
 : It was loud, so I couldn't sleep.
