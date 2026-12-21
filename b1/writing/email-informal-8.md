@@ -79,7 +79,7 @@ Arun
 :::{admonition} Common mistakes
 :class: caution
 
-- The plot in the {term}`Perfekt`: learners often switch to the past in German. A plot stays in the present, as in English: *Die Großmutter kommt 1947 in die Stadt.*
+- The plot in the {term}`Perfekt`: learners often switch to the past in German. A written plot summary uses the present, as in English: *Die Großmutter kommt 1947 in die Stadt.*
 - The verb in the wrong place in a relative clause: *eine Familie, die wohnt in einem Haus* is wrong. In the [relative clause](#b1-grammar-relativsaetze) the verb stands last: *eine Familie, die in einem Haus wohnt.*
 :::
 
