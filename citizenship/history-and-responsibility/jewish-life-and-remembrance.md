@@ -79,8 +79,8 @@ Das jüdische Gebetshaus heißt Synagoge.
 Als Journalistin besuche ich oft Veranstaltungen in einer Synagoge in Berlin.
 : As a journalist I often go to events in a synagogue in Berlin.
 
-Makkabi ist ein jüdischer Sportverein. Mitglied werden darf jeder: alle Menschen.
-: Makkabi is a Jewish sports club. Anyone may become a member: all people.
+Die Makkabi-Vereine sind jüdische Sportvereine. Dort dürfen alle Menschen Mitglied werden.
+: The Makkabi clubs are Jewish sports clubs. All people may become members there.
 
 Bei Makkabi trainieren Juden und Nichtjuden zusammen.
 : At Makkabi, Jews and non-Jews train together.
@@ -97,8 +97,8 @@ Am 27. Januar 1945 befreite die Rote Armee das Konzentrations- und Vernichtungsl
 Seit 1996 erinnert dieser Tag an die Opfer des Nationalsozialismus.
 : Since 1996 this day has commemorated the victims of National Socialism.
 
-Vor einem Haus in meiner Straße in Schöneberg liegen Stolpersteine.
-: In front of a house on my street in Schöneberg there are Stolpersteine.
+Vor einem Haus in der Straße meiner Mutter in Schöneberg liegen Stolpersteine.
+: In front of a house on my mother's street in Schöneberg there are Stolpersteine.
 
 Der Künstler Gunter Demnig legt sie als kleine Messingplatten in den Gehweg.
 : The artist Gunter Demnig lays them as small brass plates in the pavement.
@@ -142,8 +142,8 @@ Wer den Holocaust leugnet, verhält sich antisemitisch.
 Die Leugnung des Holocaust ist strafbar. Das Gesetz steht in Paragraf 130 des Strafgesetzbuchs.
 : Denying the Holocaust is punishable. The law is in Section 130 of the Criminal Code.
 
-Wer den Holocaust leugnet, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
-: Anyone who denies the Holocaust is punished with a prison sentence of up to five years or with a fine.
+Wer den Holocaust öffentlich leugnet, kann mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft werden.
+: Anyone who denies the Holocaust in public can be punished with a prison sentence of up to five years or with a fine.
 
 Verboten ist auch der öffentliche Aufruf zur Vernichtung Israels.
 : The public call for the destruction of Israel is also forbidden.
