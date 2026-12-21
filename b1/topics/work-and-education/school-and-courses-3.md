@@ -65,7 +65,7 @@ Eine Klassenarbeit dauert bei uns meistens neunzig Minuten.
 Ich bereite mich schon seit Montag darauf vor.
 : I've been preparing for it since Monday.
 
-Vor der Klassenarbeit habe ich mich nie so gut vorbereitet wie dieses Mal.
+Auf eine Klassenarbeit habe ich mich noch nie so gut vorbereitet wie dieses Mal.
 : I've never prepared for a class test as well as this time.
 
 In Mathe bin ich nicht gut, deshalb nehme ich Nachhilfe.
@@ -173,7 +173,7 @@ In einem Seminar sind meistens nur zehn bis zwanzig Teilnehmer.
 Alle Teilnehmer dürfen Fragen stellen und diskutieren.
 : All participants may ask questions and discuss.
 
-Heute bildet meine Mutter sich regelmäßig weiter.
+Heute bildet sich meine Mutter regelmäßig weiter.
 : Today my mother regularly continues her training.
 
 Letztes Jahr hat sie sich in einem Kurs über Erste Hilfe weitergebildet.
@@ -185,8 +185,8 @@ Eine Weiterbildung ist in ihrem Beruf wichtig, weil sich die Medizin ändert.
 Viele Weiterbildungen finden abends oder am Wochenende statt.
 : Many training courses take place in the evenings or at the weekend.
 
-Ein Freund von mir macht keine Schule, sondern eine Ausbildung.
-: A friend of mine isn't doing school but a vocational training.
+Ein Freund von mir geht nicht mehr zur Schule, er macht eine Ausbildung.
+: A friend of mine doesn't go to school any more, he's doing vocational training.
 
 Er ist Lehrling bei einem Elektriker und lernt dort den Beruf.
 : He's an apprentice at an electrician's and learns the trade there.
