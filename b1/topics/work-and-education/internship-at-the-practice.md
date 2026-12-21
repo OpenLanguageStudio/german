@@ -52,12 +52,12 @@ lina: Nein, die trägst du direkt in den Computer ein. Komm, ich zeige dir die T
 : No, you enter them straight into the computer. Come on, I'll show you the appointments.
 lina: Hier siehst du alle Patienten von heute. Jeder Termin hat eine Farbe.
 : Here you see all of today's patients. Each appointment has a colour.
-lana: Wie heißt das Feld, in dem man den Namen sucht? Ich meine das Fenster oben.
-: What's the box called where you search for the name? I mean the window at the top.
-lina: Du meinst die Suchleiste. Weißt du, was ich meine, wenn ich sage: Erst die Karte, dann die Suche?
-: You mean the search bar. Do you know what I mean when I say: first the card, then the search?
-lana: Ich glaube schon. Zuerst steckt man die Gesundheitskarte ein, und dann sucht man den Namen. Stimmt das so?
-: I think so. First you put in the health card, then you search for the name. Is that right?
+lana: Wie heißt das Feld, in dem man den Namen sucht? Das lange Fenster oben. Weißt du, was ich meine?
+: What's the box called where you search for the name? The long window at the top. Do you know what I mean?
+lina: Ja, das ist die Suchleiste. Zuerst steckst du die Gesundheitskarte ein, dann suchst du den Namen.
+: Yes, that's the search bar. First you put in the health card, then you search for the name.
+lana: Also zuerst die Karte einstecken und dann den Namen suchen. Stimmt das so?
+: So first put in the card and then search for the name. Is that right?
 lina: Genau, so geht es. Das hast du schnell verstanden. Ich bin sehr stolz auf dich.
 : Exactly, that's how it goes. You got that quickly. I'm very proud of you.
 :::
@@ -65,7 +65,7 @@ lina: Genau, so geht es. Das hast du schnell verstanden. Ich bin sehr stolz auf 
 ## What to listen for
 
 - *Zuerst … Dann …* gives the steps of the job in order.
-- *Achte darauf, dass …* says what to watch out for, and *Wenn es nicht funktioniert, …* says what to do when it goes wrong.
+- *Achte darauf, dass …* says what to watch out for. *Wenn es immer noch nicht klappt, …* says what to do when it goes wrong.
 - *Wie heißt das Ding, mit dem man …? So etwas wie …* describes a thing when the word is missing.
 - *Weißt du, was ich meine?* checks that the other person understood.
 
