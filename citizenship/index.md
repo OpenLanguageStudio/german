@@ -15,6 +15,8 @@ These pages teach the German behind the answers. Each page holds the words of on
 :hidden:
 
 democracy-and-politics/index
+history-and-responsibility/index
+people-and-society/index
 federal-states/index
 ```
 
@@ -26,6 +28,20 @@ federal-states/index
 :link-type: doc
 
 The Basic Law, basic rights, elections, parliament and government.
+:::
+
+:::{grid-item-card} History and responsibility
+:link: history-and-responsibility/index
+:link-type: doc
+
+From the Nazi dictatorship to German unity, Jewish life today and the European Union.
+:::
+
+:::{grid-item-card} People and society
+:link: people-and-society/index
+:link-type: doc
+
+Family, school, work, social security, religion and living together.
 :::
 
 :::{grid-item-card} Federal states

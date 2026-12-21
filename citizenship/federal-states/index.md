@@ -21,4 +21,9 @@ saxony
 saxony-anhalt
 thuringia
 bavaria
+baden-wuerttemberg
+rhineland-palatinate
+hesse
+saarland
+north-rhine-westphalia
 ```
