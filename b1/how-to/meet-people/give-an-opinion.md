@@ -114,7 +114,7 @@ Ich sehe das so: Eine Stadt gehört nicht den Autos.
 
 ## Giving the reasons
 
-An opinion is stronger with a reason. [*Weil*, *denn* and *deshalb*](#a2-how-to-explain-a-choice) {level}`A2` still work. B1 adds a way to mark a reason the listener already knows ([clauses of reason](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv-reason)) and a way to list several.
+An opinion is stronger with a reason. [*Weil*, *denn* and *deshalb*](#a2-how-to-explain-a-choice) {level}`A2` still work. B1 adds [clauses of reason](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv-reason) for a reason the listener already knows, and a way to list several reasons.
 
 | Phrase | Notes |
 |---|---|
@@ -169,10 +169,10 @@ Das liegt daran, dass ich den ganzen Tag am Computer arbeite.
 Ich fahre nicht mit dem Auto, ich habe nämlich keins.
 : I don't go by car, I haven't got one, you see.
 
-Ich gehe zu Fuß zur Arbeit, es ist nämlich nur ein Kilometer.
-: I walk to work, it's only a kilometre, you see.
+Ich gehe zu Fuß zum Bäcker, es ist nämlich nur ein Kilometer.
+: I walk to the bakery, it's only a kilometre, you see.
 
-Ich lese die Zeitung gern auf Papier, ich verstehe sie dort nämlich besser.
+Ich lese die Zeitung gern auf Papier, so verstehe ich sie nämlich besser.
 : I like reading the newspaper on paper, I understand it better that way, you see.
 
 Wir haben das Büro verkleinert, wir arbeiten nämlich oft von zu Hause.
@@ -228,8 +228,8 @@ Einerseits fahre ich gern Zug, andererseits dauert es sehr lang.
 Einerseits ist ein Nachtzug bequem, andererseits schläft man nicht immer gut.
 : On the one hand a night train is comfortable, on the other you don't always sleep well.
 
-Einerseits möchte ich mehr reisen, andererseits möchte ich weniger fliegen.
-: On the one hand I want to travel more, on the other I want to fly less.
+Einerseits möchte ich mehr reisen, andererseits fliege ich nicht gern.
+: On the one hand I want to travel more, on the other I don't like flying.
 
 Einerseits wird die Innenstadt ohne Autos ruhiger, andererseits haben manche Geschäfte dann weniger Kunden.
 : On the one hand the city centre gets quieter without cars, on the other some shops then have fewer customers.
