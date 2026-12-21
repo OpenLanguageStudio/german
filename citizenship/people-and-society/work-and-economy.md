@@ -66,8 +66,8 @@ myst:
 :display: inline
 :tags: work
 
-Die Wirtschaft in Deutschland nennt man soziale Marktwirtschaft.
-: The economy in Germany is called the social market economy.
+Die Wirtschaftsform in Deutschland heißt soziale Marktwirtschaft.
+: The economic system in Germany is called the social market economy.
 
 In der sozialen Marktwirtschaft bestimmen Angebot und Nachfrage die Wirtschaft.
 : In the social market economy, supply and demand determine the economy.

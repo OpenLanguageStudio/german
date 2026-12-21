@@ -87,8 +87,8 @@ Die Pflegeversicherung gehört zur Sozialversicherung.
 Wer fest angestellt ist, zahlt die Sozialversicherung automatisch.
 : Anyone who is permanently employed pays social insurance automatically.
 
-Ich bin fest angestellt, und ich musste mich um nichts kümmern.
-: I am permanently employed, and I did not have to worry about anything.
+Ich bin fest angestellt und muss mich um nichts kümmern.
+: I am permanently employed and do not have to worry about anything.
 
 Meine erste Gehaltsabrechnung in Deutschland habe ich lange gelesen.
 : I read my first payslip in Germany for a long time.

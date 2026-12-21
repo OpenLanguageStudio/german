@@ -85,8 +85,8 @@ Wer ein Gesetz nicht beachtet, bekommt Ärger mit der Polizei.
 Eine Behörde ist ein Amt, zum Beispiel das Finanzamt.
 : An authority is an office, for example the tax office.
 
-Manchmal behandelt ein Beamter oder eine Beamtin einen Menschen schlecht.
-: Sometimes an official treats a person badly.
+Manchmal behandelt ein Mitarbeiter oder eine Mitarbeiterin in einer Behörde einen Menschen schlecht.
+: Sometimes a member of staff at an authority treats a person badly.
 
 Dann kann man sich beim Behördenleiter oder bei der Behördenleiterin beschweren.
 : Then you can complain to the head of the authority.
