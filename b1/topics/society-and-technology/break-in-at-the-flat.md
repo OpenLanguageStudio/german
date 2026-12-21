@@ -8,7 +8,7 @@ tags: [emergencies, the past, formal]
 myst:
   html_meta:
     description: "B1 German situation: Roman reports a break-in at a police station, tells in order what he found, what was stolen and what a neighbour saw."
-    keywords: "break-in, einbruch, diebstahl melden, anzeige erstatten, polizei, bei mir wurde eingebrochen, aktenzeichen, versicherung"
+    keywords: "break-in, einbruch, anzeige erstatten, polizei, bei mir wurde eingebrochen, aktenzeichen, versicherung"
     "property=og:title": "Break-in at the flat"
     "property=og:description": "B1 German situation: Roman reports a break-in at a police station, tells in order what he found, what was stolen and what a neighbour saw."
     "property=og:type": "article"
@@ -58,8 +58,8 @@ deniz: Gab es Zeugen? Hat vielleicht ein Nachbar etwas gesehen?
 : Were there any witnesses? Did a neighbour perhaps see something?
 roman: Ja, meine Nachbarin hatte schon vorher einen Mann im Treppenhaus gesehen. Es war gegen acht Uhr.
 : Yes, my neighbour had already seen a man in the stairwell earlier. It was around eight o'clock.
-deniz: Kann sie den Täter beschreiben?
-: Can she describe the offender?
+deniz: Kann sie den Mann beschreiben?
+: Can she describe the man?
 roman: Sie sagt, er war groß und trug eine dunkle Jacke. Mehr hat sie nicht gesehen.
 : She says he was tall and wore a dark jacket. She didn't see more than that.
 
