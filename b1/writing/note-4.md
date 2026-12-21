@@ -5,7 +5,7 @@ skills: [b1-get-things-done]
 myst:
   html_meta:
     description: "B1 writing: a note with instructions in German. Der Schlüssel liegt …, Vergiss nicht, … zu …, Bitte achten Sie darauf, dass … and what still has to be done."
-    keywords: "german, b1, writing, note with instructions, zettel schreiben, vergiss nicht, bitte achten sie darauf, der schlüssel liegt"
+    keywords: "german, b1, writing, note with instructions, vergiss nicht, bitte achten sie darauf, der schlüssel liegt"
     "property=og:title": "Notes with instructions"
     "property=og:description": "B1 writing: a note with instructions in German. Der Schlüssel liegt …, Vergiss nicht, … zu …, Bitte achten Sie darauf, dass … and what still has to be done."
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (b1-writing-note-4)=
 # Notes with instructions
 
-A note with instructions is for someone who is in your flat while you are out. It says where things are, what to do and what to do if something goes wrong.
+A note with instructions is for someone who is in the writer's flat while the writer is out. It says where things are, what to do and what to do if something goes wrong.
 
-The note follows a fixed order: where things are, what to do, when, what if, and how to reach the writer. A friend or a family member gets *du*, a tradesperson gets *Sie*. To say what needs doing without saying who does it, German uses [the passive](#b1-grammar-passiv) with *müssen*: *Der Wasserhahn muss repariert werden*. For the case that something goes wrong, *falls* is taught in [Explain how something works](#b1-how-to-explain-how-something-works). Following such steps is [Follow instructions](#a2-how-to-follow-instructions), and the neighbours' side of notes is [Notes for the neighbours](#a2-writing-note-3).
+The note follows a fixed order: where things are, what to do, when, what if, and how to reach the writer. A friend or a family member gets *du*, a tradesperson gets *Sie*. To say what needs doing without saying who does it, German uses [the passive](#b1-grammar-passiv) with *müssen*. For the case that something goes wrong, *falls* is taught in [Explain how something works](#b1-how-to-explain-how-something-works). Following such steps is [Follow instructions](#a2-how-to-follow-instructions), and the neighbours' side of notes is [Notes for the neighbours](#a2-writing-note-3).
 
 ## Building blocks
 
@@ -73,7 +73,7 @@ Mama
 Sarah is at the practice all day. She leaves a note at home for the plumber who comes to repair the bathroom.
 :::
 
-Sarah says where the key is and what is broken, then adds a second job. *Muss … werden* says what needs doing without a long request. *Bitte achten Sie darauf, dass …* names two things the plumber must take care of.
+Sarah says where the key is and what is broken, then adds a second job. *Muss … werden* says what needs doing without a long request. *Bitte achten Sie darauf, dass …* names what the plumber must take care of.
 
 :::{audio-examples}
 :track: b1/writing/note-4-repair
