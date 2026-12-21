@@ -9,7 +9,7 @@ tags: [opinions, work, informal]
 myst:
   html_meta:
     description: "B1 German situation: Max tells Roman at the café about a firm's four-day week, they disagree, and Deniz joins in with his view and his reasons."
-    keywords: "four-day week, Vier-Tage-Woche, ich habe gelesen, dass, laut, darf ich kurz was sagen, wie siehst du das, meiner Meinung nach"
+    keywords: "four-day week, Vier-Tage-Woche, in der Zeitung gelesen, laut, darf ich mal kurz was dazu sagen, wie siehst du das, meiner Meinung nach"
     "property=og:title": "Four-day week"
     "property=og:description": "B1 German situation: Max tells Roman at the café about a firm's four-day week, they disagree, and Deniz joins in with his view and his reasons."
     "property=og:type": "article"
@@ -39,8 +39,8 @@ roman: Bei vollem Lohn? Das glaube ich erst, wenn ich es sehe.
 
 max: Laut dem Artikel läuft der Versuch schon seit einem halben Jahr, und die Firma ist sehr zufrieden.
 : According to the article the trial has been running for half a year and the firm is very pleased.
-roman: Natürlich sagt die Firma das. Ich arbeite als Freiberufler und habe sowieso nie einen freien Tag.
-: Of course the firm says that. I work as a freelancer and never have a day off anyway.
+roman: Natürlich sagt die Firma das. Als Freiberufler habe ich sowieso nie einen freien Tag.
+: Of course the firm says that. As a freelancer I never have a day off anyway.
 max: Aber gerade deshalb finde ich die Idee gut. Die Leute sind ausgeruhter und machen weniger Fehler.
 : But that's exactly why I like the idea. People are more rested and make fewer mistakes.
 roman: Das mag sein. Trotzdem glaube ich nicht, dass das in jedem Beruf geht. Ein Krankenhaus kann nicht einfach einen Tag zumachen.
@@ -69,8 +69,8 @@ max: Dann müssen wir wohl abwarten, wie der Versuch ausgeht.
 : Then we'll have to wait and see how the trial turns out.
 roman: Einverstanden. Aber ich bleibe skeptisch.
 : Agreed. But I'll stay sceptical.
-deniz: Wenn der Versuch klappt, gebe ich euch beiden einen Kaffee aus. Wenn nicht, zahlt ihr.
-: If the trial works, I'll buy you both a coffee. If not, you pay.
+deniz: Wenn der Versuch klappt, zahlt Roman die nächste Runde. Wenn nicht, geht sie auf mich.
+: If the trial works, Roman pays for the next round. If not, it's on me.
 :::
 
 ## What to listen for
@@ -78,7 +78,7 @@ deniz: Wenn der Versuch klappt, gebe ich euch beiden einen Kaffee aus. Wenn nich
 - *Ich habe heute Morgen in der Zeitung gelesen, dass …* passes on a news item and names the source in one sentence.
 - *Darf ich mal kurz was dazu sagen?* is how Deniz asks for a turn without cutting in.
 - *Da stimme ich dir teilweise zu. Aber …* agrees in part and adds a point.
-- *Wie siehst du das eigentlich selbst?* brings a quiet speaker into the discussion.
+- *Wie siehst du das eigentlich selbst?* asks one person directly for their own view.
 
 ## Related articles
 
