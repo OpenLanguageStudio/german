@@ -50,8 +50,8 @@ myst:
 :track: b1/topics/money-1
 :presenters: lukas
 :display: inline
-:title: Geld 1
-:title-en: Money 1
+:title: Geld
+:title-en: Money
 :tags: money
 
 Ich studiere noch, aber ich habe ein kleines Einkommen.
@@ -63,8 +63,8 @@ Mein Einkommen kommt von einem Nebenjob in Friedrichshain.
 Das Einkommen von Studenten ist meistens nicht hoch.
 : Students' incomes are mostly not high.
 
-Eine Einnahme im Monat reicht nicht, ich suche noch einen zweiten Job.
-: One source of income a month isn't enough, I'm still looking for a second job.
+Mein Lohn ist meine einzige Einnahme, deshalb suche ich noch einen zweiten Job.
+: My wage is my only income, so I'm still looking for a second job.
 
 Die Einnahmen sind jeden Monat ungefähr gleich.
 : The income is about the same every month.
@@ -147,8 +147,8 @@ Ich denke jetzt noch nicht an meine Rente.
 Eine Versicherung ist wichtig, wenn etwas passiert.
 : Insurance is important when something happens.
 
-Ich habe eine Haftpflichtversicherung für meine Wohnung.
-: I have liability insurance for my flat.
+Ich habe eine Hausratversicherung für meine Sachen in der Wohnung.
+: I have contents insurance for my things in the flat.
 
 Die Versicherungen sind in Deutschland ziemlich teuer.
 : Insurance is quite expensive in Germany.
@@ -207,10 +207,10 @@ Zum Glück habe ich keine Schulden bei Freunden.
 Mein Freund Deniz hat Schulden gemacht, weil er ein Skateboard gekauft hat.
 : My friend Deniz got into debt because he bought a skateboard.
 
-Als Student wollte ich nie Schulden machen.
-: As a student I never wanted to run up debts.
+Eigentlich wollte ich als Student nie Schulden machen.
+: Actually, as a student I never wanted to run up debts.
 
-Wer ständig Schulden macht, findet schwer wieder heraus.
+Wer ständig Schulden macht, kommt nur schwer wieder heraus.
 : Whoever keeps running up debts finds it hard to get out again.
 
 Vor drei Wochen habe ich eine Rechnung vergessen.
