@@ -1,245 +1,260 @@
 ---
+target-title: N-Deklination
+skills: [b1-nouns-and-adjectives]
+tags: [declension, gender]
 myst:
   html_meta:
-    description: "B1 German grammar: N-Deklination with weak masculine nouns, endings -(e)n outside nominative singular, core groups, and common exceptions."
-    keywords: "german, german learning, b1, grammar, n-deklination, schwache nomen, schwache maskulina, der junge, der mensch, der student, der polizist, genitiv"
-    "property=og:title": "N-Deklination - Weak Masculine Nouns"
-    "property=og:description": "B1 German grammar: learn N-Deklination patterns, noun groups, and common exceptions like Name, Herr, and Nachbar."
+    description: "The German n-declension at B1: masculine nouns that add -(e)n outside the nominative singular, how to spot them, and the special nouns Herr and Name."
+    keywords: "n-declension, n-deklination, weak masculine nouns, den kollegen, dem studenten, des namens, herrn"
+    "property=og:title": "N-Deklination: N-declension"
+    "property=og:description": "The German n-declension at B1: masculine nouns that add -(e)n outside the nominative singular, how to spot them, and the special nouns Herr and Name."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b1-grammar-n-deklination)=
-# N-Deklination
+# N-declension
 
-*N-Deklination* is a common noun pattern in German. A specific group of mostly masculine nouns adds **-(e)n** in all singular cases except nominative. If you learn the main groups, your case endings become much more reliable in everyday speaking and writing.
+The n-declension is a small group of masculine nouns, also called weak masculine nouns, that add *-(e)n* in most forms. Its nouns are everyday words.
 
-Declension overview (all four cases):
-
-| Kasus | Singular | Plural |
-|---|---|---|
-| Nominativ | der Student | die Studenten |
-| Akkusativ | den Studenten | die Studenten |
-| Dativ | dem Studenten | den Studenten |
-| Genitiv | des Studenten | der Studenten |
-
----
-
-## Mit Endung -e
-
-Many masculine nouns ending in **-e** follow *N-Deklination*. This is one of the easiest groups to recognize.
+In the {term}`nominative <nominative case>` {term}`singular`, these nouns look like any other. In the {term}`accusative <accusative case>`, the {term}`dative <dative case>` and the {term}`genitive <genitive case>`, they end in *-n* or *-en*. An English noun such as *colleague* never takes an ending like this, so it is easy to miss. For example,
 
 :::{ol-examples}
-:presenters: emilia
-**Der Junge** wartet schon vor der Schule.
-: The boy is already waiting in front of the school.
+:presenters: tobias
+Der Kollege ist heute krank.
+: The colleague is ill today.
 
-Ich sehe den Junge**n** jeden Morgen an der Haltestelle.
-: I see the boy at the bus stop every morning.
-
-Wir sprechen mit dem Kunde**n** über den Vertrag.
-: We're talking with the customer about the contract.
-
-Das ist die Tasche des Kollege**n** aus dem Büro.
-: That is the bag of the colleague from the office.
-
-Sie kennt den Zeuge**n** aus dem Nachbarhaus.
-: She knows the witness from the neighboring house.
-
-Das ist die Meinung des Gedanke**ns** hinter dem Projekt.
-: That is the idea behind the project.
+Ich kenne den Kolleg{noun}`en` gut.
+: I know the colleague well.
 :::
 
-| Nominativ | Akk./Dat. | Genitiv |
-|---|---|---|
-| der Name | den/dem Namen | des Name**ns** |
-| der Friede | den/dem Frieden | des Friede**ns** |
-| der Gedanke | den/dem Gedanken | des Gedanke**ns** |
-
-:::{tip}
-With this group, genitive is the common trap. Some nouns take **-ns** in genitive (for example: des Namens, des Gedankens), not just -n.
+:::{admonition} Prerequisites
+:class: note
+- [Genitive case](#b1-grammar-genitiv)
+- [Dative case](#a1-grammar-cases-dativ) {level}`A1`
 :::
 
----
+## Choosing the ending
 
-## Personen, Berufe und Tiere
+Only the singular changes, and the ending depends on how the noun ends. A noun that ends in *-e* adds *-n*, and a noun that ends in a consonant adds *-en*. In the genitive there is no extra *-s*. The {term}`plural` of these nouns already ends in *-n* or *-en*, so it never changes with the case.
 
-*N-Deklination* often appears with nouns for people, professions, and animals. This is why the pattern comes up so often in real conversations.
+| | *der Kollege* | *der Mensch* | *der Student* |
+|---|---|---|---|
+| Nominative | der Kollege | der Mensch | der Student |
+| Accusative | **den Kollegen** | **den Menschen** | **den Studenten** |
+| Dative | **dem Kollegen** | **dem Menschen** | **dem Studenten** |
+| Genitive | **des Kollegen** | **des Menschen** | **des Studenten** |
+
+*Der Zeuge* "the witness" and *der Polizist* "the police officer" are both n-nouns, and both come up when [reporting an incident](#b1-how-to-report-an-incident),
 
 :::{ol-examples}
-:presenters: emilia
-Jeder **Mensch** braucht Pausen im Alltag.
-: Every person needs breaks in daily life.
-
-Wir helfen dem Mensche**n** am Empfang sofort weiter.
-: We help the person at reception right away.
-
-Sie bewundert den Helde**n** aus dem Film.
-: She admires the hero from the movie.
-
-Ich habe den Löwe**n** im Zoo endlich gesehen.
-: I finally saw the lion at the zoo.
-
-Das Fahrrad gehört dem Nachbar**n** von oben.
-: The bike belongs to the neighbor upstairs.
-
-Ich habe Herrn Berger gestern im Flur getroffen.
-: I met Mr. Berger in the hallway yesterday.
-:::
-
-:::{note}
-Two frequent special forms are **der Herr** and **der Nachbar**. In singular non-nominative forms, both usually take **-n**: den Herrn, dem Herrn, des Herrn; den Nachbarn, dem Nachbarn, des Nachbarn.
-:::
-
----
-
-## Internationalismen mit -and, -ant, -at, -ent, -graf, -ist, -oge
-
-Many international masculine nouns also use *N-Deklination*. Recognizing these endings is a fast way to choose the right form.
-
-| Endung | Typische Beispiele |
-|---|---|
-| -and / -ant | der Doktorand, der Praktikant |
-| -at | der Kandidat, der Diplomat |
-| -ent | der Student, der Präsident |
-| -graf | der Fotograf, der Biograf |
-| -ist | der Polizist, der Journalist |
-| -oge | der Biologe, der Psychologe |
-
-:::{ol-examples}
-:presenters: emilia
-Ich kenne den Student**en** aus dem Sprachkurs.
-: I know the student from the language course.
-
-Wir sprechen mit dem Polizist**en** vor dem Bahnhof.
-: We're speaking with the police officer in front of the station.
-
-Das ist die Kamera des Fotograf**en**.
-: That is the photographer's camera.
-
-Sie hat den Kandidat**en** am Montag interviewt.
-: She interviewed the candidate on Monday.
-
-Die Assistentin hilft dem Präsident**en** beim Terminplan.
-: The assistant helps the president with the schedule.
-
-Er arbeitet mit einem Biolog**en** an der Studie.
-: He is working with a biologist on the study.
-:::
-
-:::{warning}
-Not every masculine profession noun is *N-Deklination*. For example, **der Autor** does not change this way in singular: mit dem Autor, des Autors.
+:presenters: tobias
+Der Polizist fragt den Zeug{noun}`en`.
+: The police officer asks the witness.
 :::
 
 :::{audio-examples}
 :track: b1/grammar/n-deklination
-:presenters: emilia
-:title: N-Deklination
-:title-en: N-Declension
-:tags: declension
+:presenters: tobias
+:title: Die N-Deklination
+:title-en: The n-declension
+:tags: declension, gender
 
-Siehst du den Studenten dort?
-: Do you see the student there?
+Der Kollege ist heute krank.
+: The colleague is ill today.
 
 Ich kenne den Kollegen gut.
 : I know the colleague well.
 
-Das ist das Auto des Nachbarn.
-: That's the neighbor's car.
+Ich spreche mit dem Kollegen.
+: I'm talking to the colleague.
 
-Wir helfen dem Patienten.
-: We're helping the patient.
+Das ist das Büro des Kollegen.
+: That is the colleague's office.
 
-Der Lehrer spricht mit dem Jungen.
-: The teacher speaks with the boy.
+Der Student wohnt in Berlin.
+: The student lives in Berlin.
 
-Ich sehe den Elefanten im Zoo.
-: I see the elephant at the zoo.
+Ich frage den Studenten.
+: I'm asking the student.
 
-Das Büro des Journalisten ist klein.
-: The journalist's office is small.
+Ich helfe dem Studenten.
+: I'm helping the student.
 
-Sie gibt dem Kunden die Rechnung.
-: She gives the customer the bill.
+Das ist die Tasche des Studenten.
+: That is the student's bag.
+
+Der Mensch braucht Wasser.
+: People need water.
+
+Ich sehe den Menschen nicht.
+: I can't see the person.
+
+Ich spreche mit dem Menschen.
+: I'm talking to the person.
+
+Das ist die Meinung des Menschen.
+: That is the person's opinion.
+
+Wir besuchen den Kunden.
+: We're visiting the customer.
+
+Ich gebe dem Kunden die Rechnung.
+: I'm giving the customer the bill.
+
+Die Adresse des Kunden steht hier.
+: The customer's address is here.
+
+Der Polizist fragt den Zeugen.
+: The police officer asks the witness.
+:::
+
+## Spotting n-nouns
+
+Three groups of nouns follow the pattern. The first group is {term}`masculine` nouns for people and animals that end in *-e*, such as *der Kollege*, *der Kunde*, *der Junge* and *der Löwe*. The second is a few short masculine nouns, such as *der Mensch*, *der Herr*, *der Nachbar* and *der Bauer*. The third is international nouns for people. They end in *-ant*, *-ent*, *-ist*, *-oge* or *-at*, such as *der Praktikant*, *der Student*, *der Tourist*, *der Biologe* and *der Kandidat*. Most of the third group are people's jobs and roles, and *der Fotograf* belongs to it as well.
+
+:::{tip}
+A dictionary shows an n-noun with *-en, -en* after it (or *-n, -n*): *der Student, -en, -en*. The first ending is the one for the accusative, the dative and the genitive, and the second is the plural.
+:::
+
+Most other masculine nouns for people, such as *der Lehrer* and *der Arzt*, take no ending.
+
+:::{audio-examples}
+:track: b1/grammar/n-deklination-gruppen
+:presenters: roman
+:title: Die Gruppen der N-Deklination
+:title-en: The groups of the n-declension
+:tags: declension, gender
+
+Ich kenne den Jungen.
+: I know the boy.
+
+Er hilft dem Jungen.
+: He helps the boy.
+
+Wir sehen einen Löwen im Zoo.
+: We see a lion at the zoo.
+
+Wir besuchen den Nachbarn.
+: We're visiting the neighbour.
+
+Das Auto des Nachbarn ist neu.
+: The neighbour's car is new.
+
+Er hilft jedem Menschen.
+: He helps every person.
+
+Wir kaufen Milch beim Bauern.
+: We buy milk from the farmer.
+
+Ich frage den Polizisten.
+: I'm asking the police officer.
 
 Der Polizist hilft dem Touristen.
 : The police officer helps the tourist.
 
-Das ist der Freund des Prinzen.
-: That's the prince's friend.
+Ich zeige dem Touristen den Weg.
+: I'm showing the tourist the way.
 
-Wir treffen den Experten morgen.
-: We're meeting the expert tomorrow.
+Ich kenne den Journalisten.
+: I know the journalist.
 
-Die Frau des Architekten ist Lehrerin.
-: The architect's wife is a teacher.
+Ich spreche mit dem Praktikanten.
+: I'm talking to the intern.
 
-Ich gratuliere dem Absolventen.
-: I congratulate the graduate.
+Der Chef fragt den Kandidaten.
+: The boss asks the candidate.
 
-Der Name des Löwen ist Simba.
-: The lion's name is Simba.
+Ich sehe den Fotografen nicht.
+: I can't see the photographer.
 
-Sie kennt den Dirigenten persönlich.
-: She knows the conductor personally.
-
-Das Auto gehört dem Herrn dort.
-: The car belongs to the gentleman there.
-
-Wir besuchen den Philosophen.
-: We're visiting the philosopher.
-
-Der Assistent des Professors ist intelligent.
-: The professor's assistant is intelligent.
-
-Sie spricht mit dem Soziologen über das Thema.
-: She speaks with the sociologist about the topic.
-
-Ich sehe den Affen im Baum.
-: I see the monkey in the tree.
-
-Das Haus des Bauern ist groß.
-: The farmer's house is big.
-
-Der Arzt untersucht den Patienten.
-: The doctor examines the patient.
-
-Das ist die Tochter des Präsidenten.
-: That's the president's daughter.
-
-Wir begegnen dem Touristen am Bahnhof.
-: We encounter the tourist at the station.
-
-Der Chef spricht mit dem Praktikanten.
-: The boss speaks with the intern.
+Das ist die Kamera des Fotografen.
+: That is the photographer's camera.
 :::
 
----
+## *Herr* & *Name*
+
+:::{subtitle} Mr & name
+:::
+
+*Herr* and *Name* are special because each one has a form of its own. *Herr* takes only *-n* in the singular, but its plural is *Herren*. *Name* takes *-n* in the accusative and the dative, and *-ns* in the genitive,
+
+:::{ol-examples}
+:presenters: roman
+Ich spreche mit Herr{noun}`n` Berger.
+: I'm talking to Mr Berger.
+
+Ich kenne die Bedeutung des Name{noun}`ns` nicht.
+: I don't know the meaning of the name.
+:::
+
+:::{audio-examples}
+:track: b1/grammar/n-deklination-herr-name
+:presenters: roman
+:title: Herr und Name
+:title-en: Mr & name
+:tags: declension
+
+Ich spreche mit Herrn Berger.
+: I'm talking to Mr Berger.
+
+Kennen Sie Herrn Berger?
+: Do you know Mr Berger?
+
+Ich schreibe Herrn Berger eine E-Mail.
+: I'm writing Mr Berger an email.
+
+Ich frage Herrn Berger.
+: I'll ask Mr Berger.
+
+Ich sehe Herrn Berger heute nicht.
+: I won't see Mr Berger today.
+
+Die Herren warten draußen.
+: The gentlemen are waiting outside.
+
+Ich kenne den Namen nicht.
+: I don't know the name.
+
+Ich habe den Namen vergessen.
+: I've forgotten the name.
+
+Wie schreibt man Ihren Namen?
+: How do you spell your name?
+
+Unter welchem Namen haben Sie reserviert?
+: Under which name did you book?
+
+Wir suchen einen Namen für das Baby.
+: We're looking for a name for the baby.
+
+Ich kenne die Bedeutung des Namens nicht.
+: I don't know the meaning of the name.
+:::
 
 ## Summary
 
+:::{important}
+A few masculine nouns end in *-(e)n* in every case except the nominative singular: *der Kollege*, *den Kollegen*.
+:::
+
 :::{admonition} Key points
 :class: note
-- Core rule: in singular, only **nominative** stays unchanged; accusative, dative, and genitive add **-(e)n**.
-- If the noun already ends in **-e**, you usually add **-n** (der Junge -> den Jungen).
-- For many other nouns, you add **-en** (der Student -> den Studenten).
-- Most nouns in this pattern describe **people or animals**.
-- Important exceptions to remember early: **der Herr**, **der Nachbar**, and genitive forms like **des Namens**.
+
+- The n-declension adds *-n* after *-e* and *-en* after a consonant, in the accusative, the dative and the genitive singular.
+- Three groups follow it: people in *-e*, short nouns (*Mensch*, *Herr*, *Nachbar*, *Bauer*) and international nouns in *-ant*, *-ent*, *-ist*, *-oge*, *-at*.
+- *Herr* takes *-n* (*Herrn*), and *Name* takes *-ns* in the genitive (*des Namens*).
+- A dictionary marks these nouns with *-en, -en*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
-- *Ich sehe den Student.* -> Ich sehe den **Studenten**. (*Akkusativ* singular needs -(e)n)
-- *Wir helfen dem Polizist.* -> Wir helfen dem **Polizisten**. (*Dativ* singular also needs -(e)n)
-- *Das ist die Nummer des Name.* -> Das ist die Nummer des **Namens**. (mixed form with genitive -ns)
-- *Der Studenten kommt später.* -> Der **Student** kommt später. (nominative singular has no extra ending)
-- *Ich spreche mit dem Autoren.* -> Ich spreche mit dem **Autor**. (*Autor* is not *N-Deklination*)
-:::
 
----
+- **Leaving the noun unchanged after *den* or *dem*.** The masculine accusative and dative of an n-noun take an ending. *\*Ich kenne den Kollege* → Ich kenne den Kolleg**en**.
+:::
 
 ## Related articles
 
 :::{related-articles}
-b1-grammar-genitiv
-b1-grammar-adjektive-als-nomen
+a1-grammar-other-nomen-genus-plural
 :::
