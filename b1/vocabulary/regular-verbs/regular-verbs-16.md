@@ -100,7 +100,7 @@ Ich habe früher eine Gruppe von Pflegekräften geleitet.
 Maria leitete damals den Abendkurs.
 : Maria ran the evening course back then.
 
-Ich verschwinde kurz in der Küche.
+Ich verschwinde kurz in die Küche.
 : I'm disappearing into the kitchen for a moment.
 
 Verschwindest du schon?
