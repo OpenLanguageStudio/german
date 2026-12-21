@@ -5,7 +5,7 @@ tags: [relative clause, subordinate clause]
 myst:
   html_meta:
     description: "German relative clauses at B1: was after alles, etwas and nichts, wo for places, worüber and womit, and dessen and deren for whose."
-    keywords: "german relative clauses, relative clause with was, relative clause with wo, dessen and deren, worüber"
+    keywords: "german relative clauses, relative pronoun, dessen and deren, worüber"
     "property=og:title": "Relativsätze: Relative clauses"
     "property=og:description": "German relative clauses at B1: was after alles, etwas and nichts, wo for places, worüber and womit, and dessen and deren for whose."
     "property=og:type": "article"
@@ -17,7 +17,7 @@ myst:
 
 German relative clauses can refer to more than a noun. At B1, they refer to *alles* and *etwas*, to a place, to a whole statement and to a noun's owner.
 
-A2 taught the {term}`relative clause` with *der*, *die* and *das*, which describes a noun ([relative clauses](#a2-grammar-sub-clauses-relativsaetze) {level}`A2`). The same rules apply here. The verb goes to the end, and commas set the {term}`clause` off. This page adds the relative words for a clause with no noun to point at: *was*, *wo*, *wo(r)-* and *dessen* and *deren*. For example,
+A2 taught the [relative clause](#a2-grammar-sub-clauses-relativsaetze) {level}`A2` with *der*, *die* and *das*, which describes a noun. The same rules apply here. The verb goes to the end, and commas set the {term}`clause` off. This page adds the relative words *was*, *wo*, *wo(r)-*, *dessen* and *deren*. For example,
 
 :::{ol-examples}
 :presenters: lana
@@ -35,7 +35,7 @@ Das ist alles, {pronoun}`was` ich {verb}`weiß`.
 :::{subtitle} what, that
 :::
 
-*Was* is the {term}`relative pronoun` when there is no noun with a {term}`gender` to refer to. It follows three kinds of word. First, it follows a pronoun such as *alles*, *etwas*, *nichts* and *vieles* ([*alles*, *etwas* & *nichts*](#a2-grammar-pronouns-pronomen-alles-etwas-nichts) {level}`A2`). Second, it follows *das* with a {term}`superlative`: *das Beste*, *das Schönste*. Third, it refers to a whole statement, and then it means "which". *Etwas, was man …* is also how people [explain a word they don't know](#b1-how-to-explain-a-word-you-dont-know). For example,
+*Was* is the {term}`relative pronoun` when there is no noun with a {term}`gender` to refer to. It follows three kinds of word. First, it follows a pronoun such as [*alles*, *etwas* & *nichts*](#a2-grammar-pronouns-pronomen-alles-etwas-nichts) {level}`A2` or *vieles*. After *etwas*, *das* is also correct, but *was* is more common in speech. Second, it follows *das* with a {term}`superlative`: *das Beste*, *das Schönste*. Third, it refers to a whole statement, and then it means "which". *Etwas, was man …* is also how people [explain a word they don't know](#b1-how-to-explain-a-word-you-dont-know). For example,
 
 :::{ol-examples}
 :presenters: lana
@@ -104,7 +104,7 @@ Mein Bruder kommt nicht mit, was ich schade finde.
 :::{subtitle} where
 :::
 
-*Wo* is a relative word for a place. It refers to a noun such as *die Stadt* or *das Café*. It takes the place of a {term}`preposition` with *der*, *die* or *das*. *Das Café, wo ich arbeite* means the same as *das Café, in dem ich arbeite*. The verb goes to the end. *Wo* is only for places, never for people. For example,
+*Wo* is a relative word for a place. It refers to a noun such as *die Stadt* or *das Café*. It takes the place of a {term}`preposition` with *der*, *die* or *das*, such as *in dem*. The verb goes to the end. *Wo* is only for places, never for people. For example,
 
 :::{ol-examples}
 :presenters: deniz
@@ -143,8 +143,8 @@ Kennst du ein Restaurant, wo es gutes Essen gibt?
 Wir suchen einen Laden, wo man Kaffee kaufen kann.
 : We're looking for a shop where you can buy coffee.
 
-Das ist die Schule, wo meine Schwester lernt.
-: That's the school where my sister studies.
+Das ist die Uni, wo meine Schwester studiert.
+: That's the university where my sister studies.
 
 Ich zeige dir den Ort, wo ich oft zeichne.
 : I'll show you the place where I often draw.
@@ -152,8 +152,8 @@ Ich zeige dir den Ort, wo ich oft zeichne.
 Sie wohnen in dem Haus, wo wir früher gewohnt haben.
 : They live in the house where we used to live.
 
-Das Land, wo meine Familie lebt, liegt weit weg.
-: The country where my family lives is far away.
+Das Dorf, wo meine Großeltern geboren sind, liegt weit weg.
+: The village where my grandparents were born is far away.
 
 Ihr habt ein Hotel, wo man gut schlafen kann.
 : You have a hotel where you can sleep well.
@@ -164,7 +164,10 @@ Wir haben einen Garten, wo wir alle sitzen können.
 
 ## *wo(r)-* with a preposition
 
-A relative clause can need a preposition. After *was*-words and after a whole statement, the preposition joins *wo-* into one word: *womit*, *wofür*, *wovon*. An *r* goes between them when the preposition starts with a vowel: *worüber*, *worauf*, *woran*. A2 taught the same forms for questions ([verbs with prepositions](#a2-grammar-prepositions-verben-mit-praeposition) {level}`A2`). The clause keeps the verb's own preposition. For example,
+:::{subtitle} „wo(r)-“ mit Präposition
+:::
+
+A relative clause can need a preposition. After *was*-words and after a whole statement, the preposition joins *wo-* into one word, with an *r* before a vowel. These are the same forms that A2 taught for questions with [verbs with prepositions](#a2-grammar-prepositions-verben-mit-praeposition) {level}`A2`, such as *womit* and *worüber*. The clause keeps the verb's own preposition. For example,
 
 :::{ol-examples}
 :presenters: emilia
@@ -221,8 +224,8 @@ Sie ist zu spät gekommen, worüber er sich geärgert hat.
 Der Zug fällt aus, womit niemand gerechnet hat.
 : The train is cancelled, which nobody expected.
 
-Ich lese viel, wofür ich im Zug Zeit habe.
-: I read a lot, which I have time for on the train.
+Ich habe den Job bekommen, worüber ich mich sehr freue.
+: I got the job, which I'm very happy about.
 
 Wir haben Verspätung, woran der Schnee schuld ist.
 : We're late, which is the snow's fault.
@@ -233,13 +236,13 @@ Wir haben Verspätung, woran der Schnee schuld ist.
 :::{subtitle} whose
 :::
 
-*Dessen* and *deren* mean "whose". They are the relative pronouns in the {term}`genitive case` and they show who or what owns the noun after them. Which of them to use depends on the noun they refer to, not on the noun that follows.
+*Dessen* and *deren* mean "whose". They are the relative pronouns in the [genitive case](#b1-grammar-genitiv) and they show who or what owns the noun after them. Which of them to use depends on the noun they refer to, not on the noun that follows.
 
 | | Masculine | Feminine | Neuter | Plural |
 |---|---|---|---|---|
 | Relative pronoun | dessen | deren | dessen | deren |
 
-The noun after *dessen* or *deren* has no article. It keeps its own case, which comes from its role in the clause, and a preposition goes in front of the whole group. The [genitive](#b1-grammar-genitiv) has its own article. For example,
+The noun after *dessen* or *deren* has no article. It keeps its own case, which comes from its role in the clause, and a preposition goes in front of the whole group. For example,
 
 :::{ol-examples}
 :presenters: arun
@@ -247,7 +250,7 @@ Das ist Tobias, {pronoun}`dessen` Frau Krankenschwester {verb}`ist`.
 : That's Tobias, whose wife is a nurse.
 :::
 
-*Dessen* and *deren* are also how people [retell a film or book](#b1-how-to-retell-a-film-or-book): *ein Film, dessen Hauptfigur …*.
+*Dessen* and *deren* are also useful to [retell a film or book](#b1-how-to-retell-a-film-or-book).
 
 :::{audio-examples}
 :track: b1/grammar/relativsaetze-dessen
@@ -268,8 +271,8 @@ Das ist das Kind, dessen Fahrrad kaputt ist.
 Maria, deren Buchclub ich mag, kommt heute.
 : Maria, whose book club I like, is coming today.
 
-Meera, deren Tochter in Mumbai wohnt, ruft jeden Sonntag an.
-: Meera, whose daughter lives in Mumbai, calls every Sunday.
+Meera, deren Schwester in Pune wohnt, telefoniert jeden Sonntag mit ihr.
+: Meera, whose sister lives in Pune, phones her every Sunday.
 
 Das ist die Firma, deren Chef ich kenne.
 : That's the company whose boss I know.
@@ -302,7 +305,7 @@ Das ist der Film, dessen Ende alle überrascht hat.
 ## Summary
 
 :::{important}
-After *alles*, *etwas*, *nichts*, *das Beste* and a whole statement, the relative word is *was*, never *das*.
+After *alles*, *nichts*, *das Beste* and a whole statement, the relative word is *was*, never *das*.
 :::
 
 :::{admonition} Key points
@@ -317,7 +320,7 @@ After *alles*, *etwas*, *nichts*, *das Beste* and a whole statement, the relativ
 :::{admonition} Common mistakes
 :class: caution
 
-- **Using *das* after *alles*, *etwas* or *nichts*.** These words have no gender to refer to. *\*Das ist alles, das ich weiß* → Das ist alles, **was** ich weiß.
+- **Using *das* after *alles* or *nichts*.** These words have no gender to refer to. *\*Das ist alles, das ich weiß* → Das ist alles, **was** ich weiß.
 - **Putting an article after *dessen* or *deren*.** The relative pronoun already stands for the article. *\*Der Mann, dessen der Hund bellt* → Der Mann, dessen Hund bellt.
 :::
 
