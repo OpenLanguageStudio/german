@@ -37,7 +37,7 @@ myst:
 :title-en: Irregular Verbs: 31 To 40
 :tags: irregular verb, Präteritum, Perfekt
 
-Bei meiner Familie gelte ich als der Kaffeeexperte.
+In meiner Familie gelte ich als Kaffeeexperte.
 : In my family I count as the coffee expert.
 
 Du giltst hier schon als Stammgast.
@@ -152,7 +152,7 @@ Du erfährst morgen, wer gewonnen hat.
 : You'll find out tomorrow who won.
 
 Mein Vater erfährt immer alles zuerst.
-: My father always hears everything first.
+: My father always finds out everything first.
 
 Wir erfahren die Ergebnisse nächste Woche.
 : We'll find out the results next week.
