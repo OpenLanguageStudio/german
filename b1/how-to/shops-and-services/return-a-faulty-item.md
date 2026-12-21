@@ -64,7 +64,7 @@ Der Akku hält nur noch eine Stunde.
 : The battery only lasts an hour now.
 
 Der linke Kopfhörer geht manchmal aus.
-: The left headphone cuts out sometimes.
+: The left headphone sometimes switches off.
 
 Ich möchte die Kopfhörer umtauschen.
 : I'd like to exchange the headphones.
@@ -82,7 +82,7 @@ Ich hätte lieber einen Ersatz.
 : I'd rather have a replacement.
 
 Ich hätte lieber eine Reparatur.
-: I'd rather have it repaired.
+: I'd rather have a repair.
 
 Ich hätte gern mein Geld zurück.
 : I'd like my money back.
@@ -177,10 +177,10 @@ Wir haben keine mehr.
 Ich kann Ihnen einen Gutschein geben.
 : I can give you a voucher.
 
-Einen Gutschein statt Geld, wenn das für Sie in Ordnung ist.
-: A voucher instead of money, if that's all right with you.
+Wir können Ihnen einen Gutschein statt Geld geben, wenn das für Sie in Ordnung ist.
+: We can give you a voucher instead of money, if that's all right with you.
 
-Das Geld bekommen Sie zurück auf Ihre Karte.
+Das Geld bekommen Sie auf Ihre Karte zurück.
 : You'll get the money back on your card.
 
 Umtausch nur mit Kassenbon.
@@ -198,7 +198,7 @@ Bitte füllen Sie dieses Formular aus.
 - Say what was bought, that it broke and after how long. The Perfekt tells the story and *kaputtgehen* takes *sein*.
 - *Umtauschen* gets another item, *zurückgeben* hands it back and *reklamieren* names a fault.
 - *Ich hätte lieber …* chooses between a replacement, a repair and the money. *Ich hätte gern mein Geld zurück* is the polite form.
-- Keep the receipt. Without one a shop may still help, but it is not obliged to.
+- Keep the receipt. Without it, another proof of purchase, such as a card statement, may do.
 :::
 
 ## Related articles
