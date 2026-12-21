@@ -2,8 +2,8 @@
 menu_hidden: true
 myst:
   html_meta:
-    description: "B1 German grammar: the Präteritum and the passive, the Konjunktiv II and infinitives, subordinate and relative clauses, participles as adjectives, the genitive and word formation."
-    keywords: "german, german grammar, b1, präteritum, passiv, konjunktiv ii, nebensätze, relativsätze, genitiv, partizip"
+    description: "B1 German grammar: the Präteritum and the passive, the Konjunktiv II, clauses and relative clauses, participles as adjectives and the genitive."
+    keywords: "b1, präteritum, plusquamperfekt, passive, konjunktiv ii, relative clauses, participles as adjectives, genitive, n-declension"
 html_theme.sidebar_secondary.remove:
 ---
 (b1-grammar-index)=
@@ -57,6 +57,6 @@ Comparatives before a noun, participles as adjectives and adjectives as nouns.
 :link: nouns/index
 :link-type: doc
 
-The genitive, the n-declension, article words as pronouns and word formation.
+The genitive and its prepositions, the n-declension, article words as pronouns and word formation.
 :::
 ::::
