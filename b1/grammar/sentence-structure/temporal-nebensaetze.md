@@ -17,7 +17,7 @@ myst:
 
 German time clauses say when something happens in relation to something else. Each one sends the verb to the end, and *nachdem* also changes the tense.
 
-A time clause is a {term}`subordinate clause`, so its {term}`conjugated <conjugation>` verb stands at the end, and a comma separates it from the {term}`main clause`. When the time clause comes first, the main clause starts with its verb. A2 taught *wenn* and *als* ([*wenn* & *als*](#a2-grammar-sub-clauses-nebensatz-wenn)). This page adds *bevor*, *bis*, *sobald*, *nachdem*, *seit*, *seitdem* and *während*. For example,
+A time clause is a {term}`subordinate clause`, so its {term}`conjugated <conjugation>` verb stands at the end, and a comma separates it from the {term}`main clause`. When the time clause comes first, the main clause starts with its verb. A2 taught [*wenn* & *als*](#a2-grammar-sub-clauses-nebensatz-wenn). This page adds *bevor*, *bis*, *sobald*, *nachdem*, *seit*, *seitdem* and *während*. For example,
 
 :::{ol-examples}
 :presenters: max
@@ -36,7 +36,13 @@ A time clause is a {term}`subordinate clause`, so its {term}`conjugated <conjuga
 :::{subtitle} before, until & as soon as
 :::
 
-*Bevor* means "before", *bis* means "until" and *sobald* means "as soon as". All three keep the tense of the main clause. When the time clause is about the future, German uses the {term}`present tense`, as in English: *Ich warte, bis du kommst*. With a noun instead of a clause, German uses a preposition, as in [temporal prepositions](#a2-grammar-prepositions-temporale-praepositionen) {level}`A2`. For example,
+*Bevor* means "before", *bis* means "until" and *sobald* means "as soon as". All three keep the tense of the main clause. When the time clause is about the future, German uses the {term}`present tense`, as in English. With a noun instead of a clause, German uses a preposition, as in [temporal prepositions](#a2-grammar-prepositions-temporale-praepositionen) {level}`A2`. For example,
+
+:::{ol-examples}
+:presenters: max
+Du musst anrufen, {conj}`bevor` du {verb}`losgehst`.
+: You have to call before you set off.
+:::
 
 :::{ol-examples}
 :presenters: max
@@ -184,12 +190,23 @@ Nachdem Sie mir geholfen hatten, ging es mir besser.
 :::{subtitle} since
 :::
 
-*Seit* and *seitdem* mean "since". They name the moment when something started that is still true now. Because the situation is still going on, both clauses are in the present tense. English uses a perfect form here: *Ich lerne Deutsch, seit ich in Berlin wohne* means "I've been learning German since I've lived in Berlin". *Seitdem* is a little stronger, "ever since". For example,
+*Seit* and *seitdem* mean "since". They name the moment when something started that is still true now. *Seitdem* means the same as *seit* and works the same way. Because the situation is still going on, the main clause is in the present tense, where English uses a perfect form. The *seit* clause is in the present tense too when it names something that is still going on. For example,
 
 :::{ol-examples}
 :presenters: sam
 Ich lerne Deutsch, {conj}`seit` ich in Berlin {verb}`wohne`.
 : I've been learning German since I've been living in Berlin.
+
+{conj}`Seitdem` ich in Berlin {verb}`lebe`, vermisse ich das Meer.
+: Since I've lived in Berlin, I've missed the sea.
+:::
+
+When the *seit* clause names a single moment, such as the end of a course, it is in the {term}`Perfekt`. For example,
+
+:::{ol-examples}
+:presenters: sam
+Sie arbeitet in Berlin, {conj}`seit` sie ihr Studium {verb}`beendet hat`.
+: She's been working in Berlin since she finished her studies.
 :::
 
 :::{audio-examples}
@@ -205,8 +222,8 @@ Ich lerne Deutsch, seit ich in Berlin wohne.
 Du hast gute Laune, seit du Urlaub hast.
 : You've been in a good mood since you've been on holiday.
 
-Er spielt Fußball, seit er ein Kind ist.
-: He's been playing football since he was a child.
+Er ist glücklicher, seit er einen Hund hat.
+: He's been happier since he's had a dog.
 
 Sie arbeitet in Berlin, seit sie ihr Studium beendet hat.
 : She's been working in Berlin since she finished her studies.
@@ -227,19 +244,19 @@ Seit ich Fahrrad fahre, bin ich fitter.
 : Since I started cycling, I've been fitter.
 
 Seitdem ich in Berlin lebe, vermisse ich das Meer.
-: Ever since I've lived in Berlin, I've missed the sea.
+: Since I've lived in Berlin, I've missed the sea.
 
 Seitdem du hier bist, ist es lustiger.
-: Ever since you've been here, it's been more fun.
+: Since you've been here, it's been more fun.
 
 Seitdem er nicht mehr raucht, schmeckt ihm das Essen besser.
-: Ever since he's stopped smoking, food tastes better to him.
+: Since he stopped smoking, food tastes better to him.
 
 Seitdem wir einen Garten haben, grillen wir jeden Sonntag.
-: Ever since we've had a garden, we've had a barbecue every Sunday.
+: Since we've had a garden, we've had a barbecue every Sunday.
 
 Seitdem sie Deutsch lernen, lesen sie jeden Tag Zeitung.
-: Ever since they've been learning German, they read the paper every day.
+: Since they've been learning German, they read the paper every day.
 :::
 
 ## *während*
@@ -247,7 +264,7 @@ Seitdem sie Deutsch lernen, lesen sie jeden Tag Zeitung.
 :::{subtitle} while
 :::
 
-*Während* means "while". It connects two things that happen at the same time, and both clauses are in the same tense. In this meaning it is a {term}`conjunction`, so the verb goes to the end. For example,
+*Während* means "while". It connects two things that happen at the same time, and both clauses are in the same tense. In this meaning it starts a {term}`subordinate clause`, so the verb goes to the end. For example,
 
 :::{ol-examples}
 :presenters: lina
@@ -293,8 +310,8 @@ Sie hören Radio, während sie essen.
 Ich habe geduscht, während du gekocht hast.
 : I had a shower while you were cooking.
 
-Während Lana klein war, arbeitete ich im Krankenhaus.
-: While Lana was small, I worked in a hospital.
+Während Lana in der Schule ist, arbeite ich in der Praxis.
+: While Lana is at school, I work at the practice.
 
 Er hat ferngesehen, während sie das Essen gemacht hat.
 : He watched television while she made dinner.
@@ -320,7 +337,7 @@ After *nachdem*, the tense goes one step back: the present tense becomes the Per
 
 - All time clauses are {term}`subordinate clauses <subordinate clause>`, so the verb goes to the end.
 - *Bevor*, *bis* and *sobald* keep the tense of the main clause, and they use the present tense for the future.
-- *Seit* and *seitdem* start with something that is still true, so both clauses are in the present tense.
+- *Seit* and *seitdem* name the start of something that is still true, so the main clause is in the present tense.
 - *Während* means "while" and connects two things that happen at the same time.
 :::
 
@@ -328,7 +345,6 @@ After *nachdem*, the tense goes one step back: the present tense becomes the Per
 :class: caution
 
 - **Using the same tense after *nachdem*.** The event in the *nachdem* clause happened first. *\*Nachdem ich esse, mache ich Sport* → Nachdem ich **gegessen habe**, mache ich Sport.
-- **Using the future after *bis*.** German uses the present tense for the future in a time clause. *\*Ich warte, bis er kommen wird* → Ich warte, bis er **kommt**.
 :::
 
 ## Related articles
