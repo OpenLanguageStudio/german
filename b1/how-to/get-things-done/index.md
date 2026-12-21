@@ -9,4 +9,6 @@ Offices, detailed messages, a short presentation, instructions, missing words an
 
 ```{toctree}
 :maxdepth: 1
+
+deal-with-an-office
 ```
