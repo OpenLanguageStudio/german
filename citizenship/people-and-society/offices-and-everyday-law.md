@@ -109,8 +109,8 @@ Dagegen muss man Einspruch einlegen.
 Beim Steuerbescheid heißt es also Einspruch, bei einer falschen Rechnung Widerspruch.
 : So for a tax notice it is called Einspruch, for a wrong bill Widerspruch.
 
-Man sollte schnell handeln, am besten innerhalb eines Monats.
-: You should act quickly, ideally within one month.
+Man muss schnell handeln: Meistens hat man nur einen Monat Zeit.
+: You have to act quickly: usually you only have one month.
 
 Nicht nur bei Ämtern kann etwas schiefgehen, auch im Laden.
 : Things can go wrong not only at offices, but also in a shop.
