@@ -30,6 +30,7 @@ myst:
 | {stack}`unsicher \| unsure` | Ich bin {adj}`unsicher`, ob der Plan klappt. |
 
 ¹ *Eventuell* means "possibly", not "eventually".
+
 :::{audio-examples}
 :track: b1/vocabulary/adjectives-12
 :display: inline
@@ -146,8 +147,8 @@ Das Handy ist offenbar kaputt.
 Offenbar gibt es ein Problem.
 : Apparently there's a problem.
 
-Kommt Sarah heute? Ich bin unsicher.
-: Is Sarah coming today? I'm not sure.
+Kommt Sarah heute? Da bin ich mir unsicher.
+: Is Sarah coming today? I'm unsure about that.
 
 Ich bin mir unsicher, ob sie kommt.
 : I'm unsure whether she's coming.
