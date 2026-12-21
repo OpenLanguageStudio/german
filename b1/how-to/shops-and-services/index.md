@@ -9,4 +9,10 @@ Complaints, returns, repairs, service hotlines and describing symptoms.
 
 ```{toctree}
 :maxdepth: 1
+
+call-a-service-hotline
+describe-symptoms
+get-something-repaired
+make-a-complaint
+return-a-faulty-item
 ```
