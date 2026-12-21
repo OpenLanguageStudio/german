@@ -5,7 +5,7 @@ skills: [b1-time-and-plans, b1-talk-about-life]
 myst:
   html_meta:
     description: "B1 writing: an email to a friend after a long silence. Entschuldige, dass ich …, Bei mir hat sich einiges getan, Lass bald von dir hören!"
-    keywords: "german, b1, writing, catching up with a friend, email after a long time, lange nichts gehört, bei mir hat sich einiges getan, lass bald von dir hören"
+    keywords: "german, b1, writing, catching up with a friend, lange nichts gehört, bei mir hat sich einiges getan, lass bald von dir hören"
     "property=og:title": "Catching up with a friend"
     "property=og:description": "B1 writing: an email to a friend after a long silence. Entschuldige, dass ich …, Bei mir hat sich einiges getan, Lass bald von dir hören!"
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (b1-writing-email-informal-9)=
 # Catching up with a friend
 
-Catching up with a friend by email after months of silence means saying sorry, sharing your news and plans, and asking how the friend is.
+Catching up with a friend in German after months of silence means saying sorry, sharing news and plans, and asking how the friend is.
 
-The email moves in four steps: the apology, the news, the plans and the questions back. The apology *Entschuldige, dass ich so lange nichts von mir habe hören lassen* ends in two infinitives, because [lassen](#b1-grammar-lassen-infinitiv) is a second verb. Learn it as a set phrase. For plans, *Ich habe vor, … zu …* is in [Talk about goals and purpose](#b1-how-to-talk-about-goals-and-purpose). After *hoffen*, *versuchen* and *Lust haben*, a clause with [zu + infinitive](#b1-grammar-infinitiv-mit-zu) follows. [Futur I](#b1-grammar-futur-i) fits a plan you are sure about or a promise: *Ich werde dich einladen*. The short version of this email is [Email to a friend](#a1-writing-email-informal-1).
+The email moves in four steps: the apology, the news, the plans and the questions back. The apology *Entschuldige, dass ich so lange nichts von mir habe hören lassen* ends in two infinitives, because [lassen](#b1-grammar-lassen-infinitiv) is a second verb. It is best learnt as a set phrase. For plans, *Ich habe vor, … zu …* is in [Talk about goals and hopes](#b1-how-to-talk-about-goals-and-purpose). After *hoffen*, *versuchen* and *Lust haben*, a clause with [zu + infinitive](#b1-grammar-infinitiv-mit-zu) follows. [Futur I](#b1-grammar-futur-i) fits a plan the writer is sure about or a promise: *Ich werde dich einladen*. The short version of this email is [Email to a friend](#a1-writing-email-informal-1).
 
 ## Building blocks
 
@@ -46,7 +46,7 @@ Deniz says sorry in the first line, then gives three pieces of news and a hope. 
 
 Lieber Jonas,
 
-entschuldige, dass ich so lange nichts von mir habe hören lassen! Bei mir hat sich einiges getan. Ich bin jetzt Chefbarista in dem Café am Landwehrkanal. Am Wochenende fahre ich wie immer Skateboard auf dem Tempelhofer Feld. Außerdem spare ich weiter für mein eigenes Café, und die Ecke in Kreuzberg habe ich schon gefunden!
+entschuldige, dass ich so lange nichts von mir habe hören lassen! Bei mir hat sich einiges getan. Ich bin jetzt Chefbarista in dem Café am Landwehrkanal. Am Wochenende fahre ich wie immer Skateboard auf dem Tempelhofer Feld. Außerdem spare ich weiter für mein eigenes Café und die Ecke in Kreuzberg habe ich schon gefunden!
 
 Ich habe vor, in zwei Jahren zu eröffnen. Dich werde ich natürlich zur Eröffnung einladen. Meine Schwester Elif hat diese E-Mail schon korrigiert. Wenn du trotzdem einen Fehler findest, ist es ihre Schuld.
 
