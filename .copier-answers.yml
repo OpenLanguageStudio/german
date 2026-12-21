@@ -1,0 +1,29 @@
+_commit: v0.1.0
+_src_path: gh:OpenLanguageStudio/coursebook-template
+coverage_detail: from the first words to formal and precise German
+custom_roles:
+- noun
+- verb
+- adj
+- adv
+- pronoun
+- prep
+- conj
+- article
+- te
+- ka
+- mo
+- lo
+- subj
+- dativ
+- akk
+engine_version: v0.36.0
+language: German
+language_code: de
+levels:
+- a1
+- a2
+- b1
+- b2
+prose_language: English
+slug: german
