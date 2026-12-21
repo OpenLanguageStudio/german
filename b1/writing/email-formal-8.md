@@ -16,7 +16,7 @@ myst:
 
 A follow-up email keeps a process moving: it confirms what was agreed, sends what was asked for or asks again. Each one is short and has a single purpose.
 
-These are the emails that come after a phone call or a visit. The *Betreff* line already says what the email is about, and the email itself says it once more in the first sentence. A2 [Asking for information](#a2-writing-email-formal-7) starts the exchange; a confirmation email or a reminder follows it. The visit to the office itself is in [Deal with an office](#b1-how-to-deal-with-an-office). *Anbei* means that something is attached to the email. The register is formal: *Sehr geehrte Damen und Herren* or the person's name, *Sie* and *Mit freundlichen Grüßen*.
+These are the emails that come after a phone call or a visit. The *Betreff* line already says what the email is about, and the email itself says it once more in the first sentence. A2 [Asking for information](#a2-writing-email-formal-7) starts the exchange; a confirmation email or a reminder follows it. The visit to the office itself is in [Deal with an office](#b1-how-to-deal-with-an-office). *Anbei* is the usual German word for "attached" in an email. The register is formal: *Sehr geehrte Damen und Herren* or the person's name, *Sie* and *Mit freundlichen Grüßen*.
 
 ## Building blocks
 
@@ -51,7 +51,7 @@ Sehr geehrter Herr Sommer,
 
 wie telefonisch besprochen, kommen Sie am Dienstag, den 12. Januar, in unsere Praxis, um das EKG-Gerät zu warten. Hiermit bestätige ich den Termin.
 
-Könnten Sie mir bitte mitteilen, wann Sie ungefähr ankommen? Wir haben an diesem Tag viele Patienten, und ich möchte die Zeiten so planen, dass das Gerät frei ist.
+Könnten Sie mir bitte mitteilen, wann Sie ungefähr ankommen? Wir haben an diesem Tag viele Patienten und ich möchte die Zeiten so planen, dass das Gerät frei ist.
 
 Vielen Dank und mit freundlichen Grüßen
 Lina Haddad
@@ -129,7 +129,7 @@ Betreff: Rechnung Nr. 17 für die Fotoserie
 
 Sehr geehrte Frau Albers,
 
-vor drei Wochen habe ich Ihnen die Rechnung für meine Fotoserie über die Berliner Seen geschickt. Leider habe ich bis heute keine Antwort erhalten, und die Rechnung wurde noch nicht bezahlt. Vielleicht ist sie im Büro liegen geblieben.
+vor drei Wochen habe ich Ihnen die Rechnung für meine Fotoserie über die Berliner Seen geschickt. Leider habe ich bis heute keine Antwort erhalten und die Rechnung wurde noch nicht bezahlt. Vielleicht ist sie im Büro liegen geblieben.
 
 Anbei sende ich Ihnen die Rechnung noch einmal. Könnten Sie mir bitte mitteilen, wann ich mit der Zahlung rechnen kann? Ich bitte um Ihre Antwort bis zum 20. Januar.
 
@@ -154,7 +154,7 @@ Roman Petrenko
 
 - One purpose per email, and the *Betreff* line says it.
 - *Hiermit*, *Anbei* and *Wie telefonisch besprochen* open the email in a formal way.
-- End with one clear question, so the answer can be short.
+- One clear question at the end keeps the answer short.
 :::
 
 :::{admonition} Common mistakes
