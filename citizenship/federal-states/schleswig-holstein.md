@@ -39,7 +39,7 @@ myst:
 | Infinitiv | Perfekt | Präteritum |
 |---|---|---|
 | {stack}`liegen \| to lie, to be situated` | hat gelegen | lag |
-| {stack}`grenzen an \| to border on` | hat angegrenzt | grenzte an |
+| {stack}`grenzen an \| to border on` | hat gegrenzt | grenzte |
 | {stack}`wählen \| to elect, to vote` | hat gewählt | wählte |
 | {stack}`fotografieren \| to photograph` | hat fotografiert | fotografierte |
 
