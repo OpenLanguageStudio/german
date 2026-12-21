@@ -37,7 +37,7 @@ myst:
 | Infinitiv | Perfekt | Präteritum |
 |---|---|---|
 | {stack}`reisen \| to travel` | ist gereist | reiste |
-| {stack}`grenzen an \| to border on` | hat angegrenzt | grenzte an |
+| {stack}`grenzen an \| to border on` | hat gegrenzt | grenzte |
 | {stack}`bezahlen \| to pay` | hat bezahlt | bezahlte |
 | {stack}`kontrollieren \| to check` | hat kontrolliert | kontrollierte |
 
@@ -72,8 +72,8 @@ Im Süden grenzt Deutschland an Österreich und an die Schweiz.
 Im Westen sind die Nachbarländer Frankreich, Luxemburg, Belgien und die Niederlande.
 : In the west, the neighbouring countries are France, Luxembourg, Belgium and the Netherlands.
 
-Ich komme aus Sydney. Dort ist das Nachbarland von Australien das Meer. Hier in Europa ist das anders.
-: I come from Sydney. There, Australia's neighbour is the sea. Here in Europe it is different.
+Ich komme aus Sydney. Australien hat kein Nachbarland an Land. Hier in Europa ist das anders.
+: I come from Sydney. Australia has no neighbouring country on land. Here in Europe it is different.
 
 Mit dem Zug fahre ich von Berlin nach Prag. An der Grenze gibt es normalerweise keine Passkontrolle.
 : I take the train from Berlin to Prague. At the border there is normally no passport check.
@@ -81,8 +81,8 @@ Mit dem Zug fahre ich von Berlin nach Prag. An der Grenze gibt es normalerweise 
 In Österreich gibt es eine große deutschsprachige Bevölkerung.
 : In Austria there is a large German-speaking population.
 
-Auch in der Schweiz, in Liechtenstein und in Luxemburg spricht man Deutsch.
-: German is also spoken in Switzerland, Liechtenstein and Luxembourg.
+Auch in der Schweiz, in Liechtenstein und in Luxemburg ist Deutsch eine offizielle Sprache.
+: German is also an official language in Switzerland, Liechtenstein and Luxembourg.
 
 Meine Kollegin aus Wien sagt: „In Österreich sprechen wir auch Deutsch, aber ein bisschen anders.“
 : My colleague from Vienna says: "In Austria we speak German too, but a bit differently."
@@ -96,8 +96,8 @@ Heute hat die EU 27 Mitgliedstaaten.
 2020 verließ Großbritannien die EU.
 : In 2020 Great Britain left the EU.
 
-Die Flagge der EU ist blau. Auf dem blauen Hintergrund sind zwölf goldene Sterne.
-: The flag of the EU is blue. On the blue background there are twelve golden stars.
+Die Europaflagge ist blau. Auf dem blauen Hintergrund sind zwölf goldene Sterne.
+: The European flag is blue. On the blue background there are twelve golden stars.
 
 Die zwölf Sterne bilden einen Kreis.
 : The twelve stars form a circle.
@@ -108,11 +108,11 @@ Deutschland gehört zum Schengener Abkommen. Das ist ein Abkommen von vielen Lä
 Deutsche können in viele Länder Europas ohne Passkontrolle reisen.
 : Germans can travel to many countries in Europe without a passport check.
 
-An manchen Grenzen kontrolliert die Polizei aber zeitweise wieder.
-: At some borders, however, the police temporarily check again.
+An den deutschen Grenzen kontrolliert die Polizei aber zeitweise wieder.
+: At Germany's borders, however, the police are checking again for a time.
 
-Vor der Reise nach Polen habe ich trotzdem meinen Ausweis eingesteckt.
-: Before the trip to Poland I still put my ID card in my pocket.
+Vor der Reise nach Polen habe ich trotzdem meinen Pass eingesteckt.
+: Before the trip to Poland I still put my passport in my pocket.
 
 In Deutschland bezahlt man mit dem Euro.
 : In Germany you pay with the euro.
@@ -135,8 +135,8 @@ Davor gab es in Deutschland die D-Mark.
 Als ich nach Berlin kam, habe ich zum ersten Mal mit Euro bezahlt.
 : When I came to Berlin, I paid with euros for the first time.
 
-Mein Bargeld reicht jetzt für viele Länder.
-: My cash now works in many countries.
+Mit meinem Bargeld kann ich jetzt in vielen Ländern bezahlen.
+: With my cash I can now pay in many countries.
 :::
 
 <!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
@@ -149,7 +149,7 @@ The sentences in the track above are based on the questions below. They come fro
 3. {stack}`Wie viele Mitgliedstaaten hat die EU heute? | How many member states does the EU have today?`
 4. {stack}`Welche ist die Flagge der Europäischen Union? | Which is the flag of the European Union?`
 5. {stack}`Deutschland ist Mitglied des Schengener Abkommens. Was bedeutet das? | Germany is a member of the Schengen Agreement. What does that mean?`
-6. {stack}`Seit wann bezahlt man in Deutschland mit dem Euro in bar? | Since when has the euro been used for cash payments in Germany?`
+6. {stack}`Seit wann bezahlt man in Deutschland mit dem Euro in bar? | Since when do people in Germany pay in cash with the euro?`
 
 ## Related articles
 
