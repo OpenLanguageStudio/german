@@ -11,7 +11,7 @@ myst:
 (b2-grammar-konnektor-waehrend)=
 # Konnektor während
 
-With {conj}`während`, you can connect two clauses in two different ways. Sometimes it means two actions happen at the same time; sometimes it introduces a contrast between two facts. At B2, the key is to read the full sentence context and choose the meaning that fits the communicative goal.
+With {conj}`während`, you can connect two clauses in two different ways. Sometimes it means two actions happen at the same time; sometimes it introduces a contrast between two facts. B1 teaches the first. At B2, the new step is the contrast, and reading the sentence to tell which meaning it has.
 
 *Examples:*
 
@@ -21,39 +21,9 @@ With {conj}`während`, you can connect two clauses in two different ways. Someti
 
 ---
 
-## Temporal während: two events happen at the same time
+## Recap: während for the same time
 
-In temporal use, {conj}`während` answers the question "when?" You use it when one event takes place during another event. In this use, the clauses usually describe overlapping time.
-
-> {conj}`Während` + subject + ... + {verb}`finite verb` (at the end), main clause.
->
-> Main clause, {conj}`während` + subject + ... + {verb}`finite verb` (at the end).
-
-:::{ol-examples}
-:presenters: emilia
-{conj}`Während` ich den Bericht {verb}`schrieb`, hat das Team schon mit der Auswertung begonnen.
-: While I was writing the report, the team had already started the analysis.
-
-Ich habe telefoniert, {conj}`während` ich auf den Zug {verb}`wartete`.
-: I was on the phone while I was waiting for the train.
-
-{conj}`Während` wir die Präsentation {verb}`überarbeiteten`, wurden neue Zahlen veröffentlicht.
-: While we were revising the presentation, new figures were published.
-
-Der Kunde stellte Rückfragen, {conj}`während` wir die Lösung live {verb}`testeten`.
-: The client asked follow-up questions while we were testing the solution live.
-
-{conj}`Während` sie in München {verb}`lebte`, hat sie ihr Netzwerk stark ausgebaut.
-: While she was living in Munich, she expanded her network a lot.
-:::
-
-:::{tip}
-Temporal {conj}`während` often appears with process-like actions (arbeiten, warten, diskutieren, testen) because these naturally overlap in time.
-:::
-
-### Practice: temporal während
-
-Use the following link to practice this section.
+At B1, {conj}`während` joins two things that happen at the same time: *Während ich koche, höre ich Radio.* That use is taught in [Time clauses](#b1-grammar-temporal-nebensaetze). This page adds the second meaning, a contrast, and how to tell the two apart.
 
 ---
 
