@@ -15,4 +15,5 @@ bremen
 hamburg
 schleswig-holstein
 lower-saxony
+mecklenburg-western-pomerania
 ```
