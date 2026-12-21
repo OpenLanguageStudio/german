@@ -5,7 +5,7 @@ tags: [declension, gender]
 myst:
   html_meta:
     description: "The German n-declension at B1: masculine nouns that add -(e)n outside the nominative singular, how to spot them, and the special nouns Herr and Name."
-    keywords: "n-declension, n-deklination, german n-declension, weak masculine nouns, den kollegen, dem studenten, des namens, herrn"
+    keywords: "n-declension, n-deklination, weak masculine nouns, den kollegen, dem studenten, des namens, herrn"
     "property=og:title": "N-Deklination: N-declension"
     "property=og:description": "The German n-declension at B1: masculine nouns that add -(e)n outside the nominative singular, how to spot them, and the special nouns Herr and Name."
     "property=og:type": "article"
@@ -15,14 +15,14 @@ myst:
 (b1-grammar-n-deklination)=
 # N-declension
 
-The n-declension is a small group of masculine nouns that add *-(e)n* in most forms. Its nouns are everyday words.
+The n-declension is a small group of masculine nouns, also called weak masculine nouns, that add *-(e)n* in most forms. Its nouns are everyday words.
 
-In the {term}`nominative <nominative case>` {term}`singular`, these nouns look like any other. In the {term}`accusative <accusative case>`, the {term}`dative <dative case>` and the {term}`genitive <genitive case>`, they end in *-n* or *-en*. English nouns never change with the case, so this ending is easy to miss. For example,
+In the {term}`nominative <nominative case>` {term}`singular`, these nouns look like any other. In the {term}`accusative <accusative case>`, the {term}`dative <dative case>` and the {term}`genitive <genitive case>`, they end in *-n* or *-en*. An English noun such as *colleague* never takes an ending like this, so it is easy to miss. For example,
 
 :::{ol-examples}
 :presenters: tobias
-Der Kollege kommt heute später.
-: The colleague is coming later today.
+Der Kollege ist heute krank.
+: The colleague is ill today.
 
 Ich kenne den Kolleg{noun}`en` gut.
 : I know the colleague well.
@@ -36,7 +36,7 @@ Ich kenne den Kolleg{noun}`en` gut.
 
 ## Choosing the ending
 
-Only the {term}`masculine` singular changes, so the ending depends on the case and on how the noun ends. A noun that ends in *-e* adds *-n*, and a noun that ends in a consonant adds *-en*. In the genitive there is no extra *-s*. The {term}`plural` of these nouns already ends in *-n* or *-en*, so it never changes with the case.
+Only the singular changes, and the ending depends on how the noun ends. A noun that ends in *-e* adds *-n*, and a noun that ends in a consonant adds *-en*. In the genitive there is no extra *-s*. The {term}`plural` of these nouns already ends in *-n* or *-en*, so it never changes with the case.
 
 | | *der Kollege* | *der Mensch* | *der Student* |
 |---|---|---|---|
@@ -45,7 +45,7 @@ Only the {term}`masculine` singular changes, so the ending depends on the case a
 | Dative | **dem Kollegen** | **dem Menschen** | **dem Studenten** |
 | Genitive | **des Kollegen** | **des Menschen** | **des Studenten** |
 
-*Der Zeuge* "the witness" and *der Polizist* "the police officer" are both n-nouns, and both come up when you [report an incident](#b1-how-to-report-an-incident),
+*Der Zeuge* "the witness" and *der Polizist* "the police officer" are both n-nouns, and both come up when [reporting an incident](#b1-how-to-report-an-incident),
 
 :::{ol-examples}
 :presenters: tobias
@@ -111,29 +111,13 @@ Der Polizist fragt den Zeugen.
 
 ## Spotting n-nouns
 
-Three groups of nouns follow the pattern, and each one can be recognised without a list. The first group is masculine nouns for people and animals that end in *-e*, such as *der Kollege*, *der Kunde*, *der Junge* and *der Löwe*. The second is a few short masculine nouns, such as *der Mensch*, *der Herr*, *der Nachbar* and *der Bauer*. The third is international nouns for people. They end in *-ant*, *-ent*, *-ist*, *-oge* or *-at*, such as *der Praktikant*, *der Student*, *der Tourist*, *der Biologe* and *der Kandidat*. Most of the third group are people's jobs and roles, and *der Fotograf* belongs to it as well.
+Three groups of nouns follow the pattern. The first group is {term}`masculine` nouns for people and animals that end in *-e*, such as *der Kollege*, *der Kunde*, *der Junge* and *der Löwe*. The second is a few short masculine nouns, such as *der Mensch*, *der Herr*, *der Nachbar* and *der Bauer*. The third is international nouns for people. They end in *-ant*, *-ent*, *-ist*, *-oge* or *-at*, such as *der Praktikant*, *der Student*, *der Tourist*, *der Biologe* and *der Kandidat*. Most of the third group are people's jobs and roles, and *der Fotograf* belongs to it as well.
 
 :::{tip}
 A dictionary shows an n-noun with *-en, -en* after it (or *-n, -n*): *der Student, -en, -en*. The first ending is the one for the accusative, the dative and the genitive, and the second is the plural.
 :::
 
-A masculine person noun without these endings is not an n-noun: *der Lehrer* is *den Lehrer*, and *der Arzt* is *den Arzt*.
-
-## *Herr* & *Name*
-
-:::{subtitle} Mr & name
-:::
-
-*Herr* and *Name* are special because each one has a form of its own. *Herr* takes only *-n* in the singular, but its plural is *Herren*. *Name* takes *-n* in the accusative and the dative, and *-ns* in the genitive. *Herrn* is the form written on a letter, *An Herrn Berger*,
-
-:::{ol-examples}
-:presenters: roman
-Ich sehe Herr{noun}`n` Berger heute nicht.
-: I don't see Mr Berger today.
-
-Das ist die Schreibweise des Name{noun}`ns`.
-: That is the spelling of the name.
-:::
+Most other masculine nouns for people, such as *der Lehrer* and *der Arzt*, take no ending.
 
 :::{audio-examples}
 :track: b1/grammar/n-deklination-gruppen
@@ -186,18 +170,66 @@ Ich sehe den Fotografen nicht.
 
 Das ist die Kamera des Fotografen.
 : That is the photographer's camera.
+:::
 
-Ich sehe Herrn Berger heute nicht.
-: I don't see Mr Berger today.
+## *Herr* & *Name*
+
+:::{subtitle} Mr & name
+:::
+
+*Herr* and *Name* are special because each one has a form of its own. *Herr* takes only *-n* in the singular, but its plural is *Herren*. *Name* takes *-n* in the accusative and the dative, and *-ns* in the genitive,
+
+:::{ol-examples}
+:presenters: roman
+Ich spreche mit Herr{noun}`n` Berger.
+: I'm talking to Mr Berger.
+
+Ich kenne die Bedeutung des Name{noun}`ns` nicht.
+: I don't know the meaning of the name.
+:::
+
+:::{audio-examples}
+:track: b1/grammar/n-deklination-herr-name
+:presenters: roman
+:title: Herr und Name
+:title-en: Mr & name
+:tags: declension
 
 Ich spreche mit Herrn Berger.
 : I'm talking to Mr Berger.
 
+Kennen Sie Herrn Berger?
+: Do you know Mr Berger?
+
+Ich schreibe Herrn Berger eine E-Mail.
+: I'm writing Mr Berger an email.
+
+Ich frage Herrn Berger.
+: I'll ask Mr Berger.
+
+Ich sehe Herrn Berger heute nicht.
+: I won't see Mr Berger today.
+
+Die Herren warten draußen.
+: The gentlemen are waiting outside.
+
 Ich kenne den Namen nicht.
 : I don't know the name.
 
-Das ist die Schreibweise des Namens.
-: That is the spelling of the name.
+Ich habe den Namen vergessen.
+: I've forgotten the name.
+
+Wie schreibt man Ihren Namen?
+: How do you spell your name?
+
+Unter welchem Namen haben Sie reserviert?
+: Under which name did you book?
+
+Wir suchen einen Namen für das Baby.
+: We're looking for a name for the baby.
+
+Ich kenne die Bedeutung des Namens nicht.
+: I don't know the meaning of the name.
 :::
 
 ## Summary
