@@ -1,231 +1,341 @@
 ---
+target-title: Temporalsätze
+skills: [b1-clauses, b1-talk-about-life]
+tags: [subordinate clause, word order, the past]
 myst:
   html_meta:
-    description: "B1 German grammar: temporal subordinate clauses with bevor, bis, nachdem, während, and seit/seitdem, including the essential tense shift rule for nachdem."
-    keywords: "german, german learning, b1, grammar, temporal clauses, Temporalsätze, Nebensätze, temporal Nebensätze, bevor, bis, nachdem, während, seit, seitdem, subordinate clauses, time clauses, tense shift, Zeitangaben"
-    "property=og:title": "Temporal Nebensätze – Temporal Subordinate Clauses"
-    "property=og:description": "B1 German grammar: temporal subordinate clauses with bevor, bis, nachdem, während, and seit/seitdem, including the tense shift rule for nachdem."
+    description: "German time clauses at B1: bevor, bis, sobald, nachdem with its tense sequence, seit and seitdem, and während for two things at the same time."
+    keywords: "german time clauses, bevor, nachdem, seitdem, während, sobald"
+    "property=og:title": "Temporalsätze: Time clauses"
+    "property=og:description": "German time clauses at B1: bevor, bis, sobald, nachdem with its tense sequence, seit and seitdem, and während for two things at the same time."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b1-grammar-temporal-nebensaetze)=
-# Temporal Nebensätze
+# Time clauses
 
-Temporal Nebensätze connect two events in time. Five key conjunctions cover the main relationships: *bevor* (before), *bis* (until), *nachdem* (after), *während* (while), and *seit/seitdem* (since). Together they carry stories, processes, and sequences in natural, connected German.
+German time clauses say when something happens in relation to something else. Each one sends the verb to the end, and *nachdem* also changes the tense.
 
-| Conjunction | Tense in the Nebensatz |
-|---|---|
-| {stack}`bevor \| before` | same tense as the Hauptsatz |
-| {stack}`bis \| until` | Präsens, even for future events |
-| {stack}`nachdem \| after` | one step further into the past |
-| {stack}`während \| while` | same tense as the Hauptsatz |
-| {stack}`seit / seitdem \| since` | Präsens for ongoing situations |
-
----
-
-## bevor, before
-
-Use *bevor* when one event is a preparation or precondition for another. The *Nebensatz* names what happens **immediately before** the main action.
-
-> Hauptsatz, {conj}`bevor` + subject + ... + {verb}`verb (at end)`.  
-> {conj}`Bevor` + subject + ... + {verb}`verb (at end)`, Hauptsatz.
-
-Both clauses use the same tense. No tense shift is needed.
-
-### Examples
+A time clause is a {term}`subordinate clause`, so its {term}`conjugated <conjugation>` verb stands at the end, and a comma separates it from the {term}`main clause`. When the time clause comes first, the main clause starts with its verb. A2 taught *wenn* and *als* ([*wenn* & *als*](#a2-grammar-sub-clauses-nebensatz-wenn)). This page adds *bevor*, *bis*, *sobald*, *nachdem*, *seit*, *seitdem* and *während*. For example,
 
 :::{ol-examples}
-:presenters: emilia
-Ich putze mir die Zähne, {conj}`bevor` ich ins Bett {verb}`gehe`.
-: I brush my teeth before I go to bed.
-
-{conj}`Bevor` wir {verb}`bestellen`, schauen wir uns die Speisekarte an.
-: Before we order, we look at the menu.
-
-Sie schreibt eine Liste, {conj}`bevor` sie {verb}`einkaufen geht`.
-: She writes a list before she goes shopping.
-
-{conj}`Bevor` du das Haus {verb}`verlässt`, vergiss nicht deinen Schlüssel!
-: Before you leave the house, don't forget your key!
-
-Ich lese die Bewertungen, {conj}`bevor` ich ein Hotel {verb}`buche`.
-: I read the reviews before I book a hotel.
+:presenters: max
+{conj}`Bevor` ich zur Arbeit {verb}`gehe`, trinke ich einen Kaffee.
+: Before I go to work, I have a coffee.
 :::
 
-:::{tip}
-*Bevor* is a conjunction and needs a full clause: *bevor ich gehe*. The preposition *vor* takes a noun in the dative: *vor meiner Abfahrt* (before my departure). They are not interchangeable.
+:::{admonition} Prerequisites
+:class: note
+- [*wenn* & *als*](#a2-grammar-sub-clauses-nebensatz-wenn) {level}`A2`
+- [*weil* clauses](#a2-grammar-sub-clauses-nebensatz-weil) {level}`A2`
 :::
 
----
+## *bevor*, *bis* & *sobald*
 
-## bis, until
+:::{subtitle} before, until & as soon as
+:::
 
-*Bis* describes how long a situation continues, the *Hauptsatz* action keeps going **up to the point** where the *Nebensatz* event occurs. When the endpoint is in the future, German uses *Präsens* in the *bis* clause, not *Futur I*.
-
-> Hauptsatz, {conj}`bis` + subject + ... + {verb}`verb (at end)`.
-
-### Examples
+*Bevor* means "before", *bis* means "until" and *sobald* means "as soon as". All three keep the tense of the main clause. When the time clause is about the future, German uses the {term}`present tense`, as in English: *Ich warte, bis du kommst*. With a noun instead of a clause, German uses a preposition, as in [temporal prepositions](#a2-grammar-prepositions-temporale-praepositionen) {level}`A2`. For example,
 
 :::{ol-examples}
-:presenters: emilia
+:presenters: max
 Ich warte hier, {conj}`bis` du {verb}`zurückkommst`.
-: I'll wait here until you come back.
-
-Wir bleiben bei der Party, {conj}`bis` die Musik {verb}`aufhört`.
-: We'll stay at the party until the music stops.
-
-Er hat gelesen, {conj}`bis` er {verb}`eingeschlafen ist`.
-: He read until he fell asleep.
-
-Übt jeden Tag, {conj}`bis` ihr die Aussprache {verb}`beherrscht`!
-: Practice every day until you master the pronunciation!
-
-Sie hat gearbeitet, {conj}`bis` es dunkel {verb}`wurde`.
-: She worked until it got dark.
+: I'm waiting here until you come back.
 :::
 
-:::{note}
-Even when the endpoint is in the future, use *Präsens* after *bis*: *Ich warte, bis er kommt*, not *bis er kommen wird*.
+:::{ol-examples}
+:presenters: max
+Ich rufe dich an, {conj}`sobald` ich zu Hause {verb}`bin`.
+: I'll call you as soon as I'm home.
 :::
 
----
+:::{audio-examples}
+:track: b1/grammar/temporal-nebensaetze
+:presenters: max
+:title: Sätze mit bevor, bis und sobald
+:title-en: Sentences with bevor, bis and sobald
+:tags: subordinate clause, time and dates
 
-## nachdem, after
+Bevor ich zur Arbeit gehe, trinke ich einen Kaffee.
+: Before I go to work, I have a coffee.
 
-*Nachdem* introduces a completed action that takes place **before** the main clause event. Because the *Nebensatz* event is fully finished first, German shifts the tense one step further into the past. This is the most important rule for *nachdem*.
+Du musst anrufen, bevor du losgehst.
+: You have to call before you set off.
 
-| Hauptsatz tense | nachdem Nebensatz tense |
+Er zeichnet noch schnell etwas, bevor er das Haus verlässt.
+: He quickly draws something before he leaves the house.
+
+Bevor wir nach Hause fahren, kaufen wir noch ein.
+: Before we go home, we're doing some shopping.
+
+Ich warte hier, bis du zurückkommst.
+: I'm waiting here until you come back.
+
+Wir bleiben im Café, bis es nicht mehr regnet.
+: We're staying in the café until it stops raining.
+
+Du schläfst, bis der Wecker klingelt.
+: You sleep until the alarm rings.
+
+Bis sie fertig ist, lese ich ein bisschen.
+: Until she's finished, I'll read a little.
+
+Ihr dürft nicht gehen, bis ich es sage.
+: You can't leave until I say so.
+
+Ich rufe dich an, sobald ich zu Hause bin.
+: I'll call you as soon as I'm home.
+
+Sobald es Essen gibt, sind alle da.
+: As soon as there's food, everyone's there.
+
+Ich schicke dir das Bild, sobald es fertig ist.
+: I'll send you the picture as soon as it's ready.
+
+Sobald wir einen Termin haben, sagen wir Bescheid.
+: As soon as we have an appointment, we'll let you know.
+
+Meine Eltern fragen, sobald ich anrufe, wann ich nach Hause komme.
+: As soon as I call, my parents ask when I'm coming home.
+:::
+
+(b1-grammar-temporal-nebensaetze-nachdem)=
+## *nachdem*
+
+:::{subtitle} after
+:::
+
+*Nachdem* means "after". It names the event that happened first, so its tense is one step further back than the tense of the main clause. The table shows the two pairs.
+
+| Main clause | *nachdem* clause |
 |---|---|
-| Präsens | Perfekt (habe/ist + Partizip II at end) |
-| Präteritum | Plusquamperfekt (hatte/war + Partizip II at end) |
-| Perfekt (spoken German) | Plusquamperfekt |
+| {term}`present tense` | {term}`Perfekt` |
+| {term}`Präteritum` | {term}`Plusquamperfekt` |
 
-In the *Nebensatz*, the auxiliary verb (*habe*, *hat*, *hatte*, *war*, etc.) goes to the very end, after the *Partizip II*.
-
-### Examples
+In the clause, the {term}`auxiliary verb` goes to the end behind the {term}`past participle`. Spoken German often tells a story in the {term}`Perfekt`. In that case, the *nachdem* clause is in the {term}`Plusquamperfekt`, as after the {term}`Präteritum`. For example,
 
 :::{ol-examples}
-:presenters: emilia
-{conj}`Nachdem` ich geduscht {verb}`habe`, frühstücke ich.
-: After I have showered, I have breakfast.
+:presenters: maria
+{conj}`Nachdem` ich {verb}`gegessen habe`, räume ich die Küche auf.
+: After I've eaten, I tidy the kitchen.
 :::
-  _(Nebensatz: Perfekt – Hauptsatz: Präsens)_
-:::{ol-examples}
-:presenters: emilia
-{conj}`Nachdem` sie die Nachricht gelesen {verb}`hatte`, rief sie sofort an.
-: After she had read the message, she called immediately.
-:::
-  _(Nebensatz: Plusquamperfekt – Hauptsatz: Präteritum)_
-:::{ol-examples}
-:presenters: emilia
-Er wartete auf dem Bahnsteig, {conj}`nachdem` sein Zug {verb}`abgefahren war`.
-: He waited on the platform after his train had left.
-
-{conj}`Nachdem` wir das Gespräch beendet {verb}`hatten`, verließen wir das Büro.
-: After we had finished the conversation, we left the office.
-
-{conj}`Nachdem` er das Studium abgeschlossen {verb}`hatte`, begann er zu arbeiten.
-: After he had completed his studies, he started working.
-:::
-
-:::{warning}
-Using the same tense in both clauses is the most frequent error with *nachdem*. You cannot say *"Nachdem ich esse, mache ich Sport."* The *Nebensatz* must shift: **"Nachdem ich gegessen habe, mache ich Sport."** (*Präsens* → *Perfekt* in the *Nebensatz*.)
-:::
-
----
-
-## während, while
-
-*Während* links two actions that are happening at the **same time**. Both events overlap in duration. Because it is a subordinating conjunction, the verb in the *während* clause still goes to the end.
-
-> {conj}`Während` + subject + ... + {verb}`verb (at end)`, Hauptsatz.  
-> Hauptsatz, {conj}`während` + subject + ... + {verb}`verb (at end)`.
-
-Both clauses use the same tense.
-
-### Examples
 
 :::{ol-examples}
-:presenters: emilia
-{conj}`Während` meine Mutter {verb}`kocht`, decke ich den Tisch.
-: While my mother cooks, I set the table.
-
-Er hörte Musik, {conj}`während` er {verb}`arbeitete`.
-: He listened to music while he worked.
-
-Ich trinke Kaffee, {conj}`während` ich die Zeitung {verb}`lese`.
-: I drink coffee while I read the newspaper.
-
-{conj}`Während` sie auf ihren Freund {verb}`wartete`, schrieb sie ein paar Nachrichten.
-: While she was waiting for her friend, she sent a few messages.
-
-{conj}`Während` ich das Abendessen {verb}`koche`, erkläre ich dir das Rezept.
-: While I cook dinner, I'll explain the recipe to you.
+:presenters: maria
+{conj}`Nachdem` er {verb}`angekommen war`, rief er seine Mutter an.
+: After he had arrived, he called his mother.
 :::
 
----
+The Plusquamperfekt is explained in the [Plusquamperfekt](#b1-grammar-plusquamperfekt) article, and it is how people [tell past events in order](#b1-how-to-tell-past-events-in-order).
 
-## seit und seitdem, since
+:::{audio-examples}
+:track: b1/grammar/temporal-nebensaetze-nachdem
+:presenters: maria
+:title: Sätze mit nachdem
+:title-en: Sentences with nachdem
+:tags: subordinate clause, Perfekt, Plusquamperfekt
 
-*Seit* and *seitdem* connect a starting point in the past with the present: the action or state **began then and is still continuing now**. Because the situation is still ongoing, both clauses use *Präsens*, unlike English, which uses a perfect form ("have been doing").
+Nachdem ich gegessen habe, räume ich die Küche auf.
+: After I've eaten, I tidy the kitchen.
 
-*Seitdem* is slightly more emphatic ("ever since") but is otherwise interchangeable with *seit* as a conjunction.
+Nachdem du das Buch gelesen hast, sprechen wir darüber.
+: After you've read the book, we'll talk about it.
 
-> Hauptsatz (Präsens), {conj}`seit/seitdem` + subject + ... + {verb}`verb (Präsens, at end)`.  
-> {conj}`Seit/Seitdem` + subject + ... + {verb}`verb (Präsens, at end)`, Hauptsatz (Präsens).
+Nachdem sie den Garten gegossen hat, trinkt sie einen Tee.
+: After she's watered the garden, she has a tea.
 
-### Examples
+Nachdem wir die Hausaufgaben gemacht haben, gehen wir nach draußen.
+: After we've done the homework, we're going outside.
+
+Nachdem ihr gebacken habt, esst ihr den Kuchen.
+: After you've baked, you eat the cake.
+
+Nachdem er angekommen war, rief er seine Mutter an.
+: After he had arrived, he called his mother.
+
+Nachdem ich die Prüfungen korrigiert hatte, ging ich spazieren.
+: After I had marked the exams, I went for a walk.
+
+Nachdem du eingeschlafen warst, kam ich nach Hause.
+: After you had fallen asleep, I came home.
+
+Nachdem sie den Kurs beendet hatte, reiste sie nach Polen.
+: After she had finished the course, she travelled to Poland.
+
+Nachdem wir lange gewartet hatten, kam endlich der Bus.
+: After we had waited for a long time, the bus finally came.
+
+Nachdem es aufgehört hatte zu regnen, gingen wir in den Garten.
+: After it had stopped raining, we went into the garden.
+
+Nachdem ihr den Film gesehen hattet, wart ihr müde.
+: After you had seen the film, you were tired.
+
+Nachdem sie das Haus verlassen hatten, schlossen sie die Tür ab.
+: After they had left the house, they locked the door.
+
+Nachdem Sie mir geholfen hatten, ging es mir besser.
+: After you had helped me, I felt better.
+:::
+
+## *seit* & *seitdem*
+
+:::{subtitle} since
+:::
+
+*Seit* and *seitdem* mean "since". They name the moment when something started that is still true now. Because the situation is still going on, both clauses are in the present tense. English uses a perfect form here: *Ich lerne Deutsch, seit ich in Berlin wohne* means "I've been learning German since I've lived in Berlin". *Seitdem* is a little stronger, "ever since". For example,
 
 :::{ol-examples}
-:presenters: emilia
-Ich lerne Deutsch, {conj}`seitdem` ich in Deutschland {verb}`wohne`.
-: I have been learning German since I've been living in Germany.
+:presenters: sam
+Ich lerne Deutsch, {conj}`seit` ich in Berlin {verb}`wohne`.
+: I've been learning German since I've been living in Berlin.
+:::
 
-{conj}`Seit` sie in der neuen Stadt {verb}`wohnt`, fährt sie mit dem Fahrrad zur Arbeit.
-: Since she moved to the new city, she has been cycling to work.
+:::{audio-examples}
+:track: b1/grammar/temporal-nebensaetze-seit
+:presenters: sam
+:title: Sätze mit seit und seitdem
+:title-en: Sentences with seit and seitdem
+:tags: subordinate clause, time and dates
 
-Er ist viel entspannter, {conj}`seitdem` er Sport {verb}`treibt`.
-: He has been much more relaxed since he started doing sport.
+Ich lerne Deutsch, seit ich in Berlin wohne.
+: I've been learning German since I've been living in Berlin.
 
-{conj}`Seit` sie Yoga {verb}`macht`, schläft sie deutlich besser.
-: Since she has been doing yoga, she sleeps much better.
+Du hast gute Laune, seit du Urlaub hast.
+: You've been in a good mood since you've been on holiday.
 
-Wir sehen uns seltener, {conj}`seitdem` er umgezogen {verb}`ist`.
-: We see each other less often since he moved away.
+Er spielt Fußball, seit er ein Kind ist.
+: He's been playing football since he was a child.
+
+Sie arbeitet in Berlin, seit sie ihr Studium beendet hat.
+: She's been working in Berlin since she finished her studies.
+
+Es regnet, seit wir hier sind.
+: It's been raining since we got here.
+
+Wir kennen uns, seit wir zusammen arbeiten.
+: We've known each other since we started working together.
+
+Ihr fahrt Rad, seit ihr in Berlin wohnt.
+: You've been cycling since you moved to Berlin.
+
+Sie haben einen Hund, seit ihre Tochter in die Schule geht.
+: They've had a dog since their daughter started school.
+
+Seit ich Fahrrad fahre, bin ich fitter.
+: Since I started cycling, I've been fitter.
+
+Seitdem ich in Berlin lebe, vermisse ich das Meer.
+: Ever since I've lived in Berlin, I've missed the sea.
+
+Seitdem du hier bist, ist es lustiger.
+: Ever since you've been here, it's been more fun.
+
+Seitdem er nicht mehr raucht, schmeckt ihm das Essen besser.
+: Ever since he's stopped smoking, food tastes better to him.
+
+Seitdem wir einen Garten haben, grillen wir jeden Sonntag.
+: Ever since we've had a garden, we've had a barbecue every Sunday.
+
+Seitdem sie Deutsch lernen, lesen sie jeden Tag Zeitung.
+: Ever since they've been learning German, they read the paper every day.
+:::
+
+## *während*
+
+:::{subtitle} while
+:::
+
+*Während* means "while". It connects two things that happen at the same time, and both clauses are in the same tense. In this meaning it is a {term}`conjunction`, so the verb goes to the end. For example,
+
+:::{ol-examples}
+:presenters: lina
+{conj}`Während` ich {verb}`koche`, macht Lana ihre Hausaufgaben.
+: While I cook, Lana does her homework.
 :::
 
 :::{note}
-*Seit* can also work as a preposition followed by a noun in the dative: *seit drei Jahren* (for/since three years). When *seit* introduces a full clause with a subject and verb, it is a subordinating conjunction: *seit ich hier wohne*.
+*Während* can also be a preposition with the genitive, as in [prepositions with the genitive](#b1-grammar-wegen-trotz). At B2, it also means "whereas".
 :::
 
----
+:::{audio-examples}
+:track: b1/grammar/temporal-nebensaetze-waehrend
+:presenters: lina
+:title: Sätze mit während
+:title-en: Sentences with während
+:tags: subordinate clause, time and dates
+
+Während ich koche, macht Lana ihre Hausaufgaben.
+: While I cook, Lana does her homework.
+
+Du hörst Musik, während du läufst.
+: You listen to music while you run.
+
+Während er arbeitet, singt er leise.
+: While he works, he sings quietly.
+
+Sie liest ein Buch, während sie auf den Bus wartet.
+: She reads a book while she waits for the bus.
+
+Während es regnet, bleiben wir drinnen.
+: While it's raining, we stay inside.
+
+Wir reden, während wir im Garten arbeiten.
+: We talk while we work in the garden.
+
+Während ihr schlaft, backe ich Brot.
+: While you sleep, I bake bread.
+
+Sie hören Radio, während sie essen.
+: They listen to the radio while they eat.
+
+Ich habe geduscht, während du gekocht hast.
+: I had a shower while you were cooking.
+
+Während Lana klein war, arbeitete ich im Krankenhaus.
+: While Lana was small, I worked in a hospital.
+
+Er hat ferngesehen, während sie das Essen gemacht hat.
+: He watched television while she made dinner.
+
+Während wir gewartet haben, hat Tobias ein Fahrrad repariert.
+: While we were waiting, Tobias repaired a bicycle.
+
+Meine Tochter lernt, während ich laufe.
+: My daughter studies while I run.
+
+Während Sie das Formular ausfüllen, hole ich einen Stift.
+: While you fill in the form, I'll get a pen.
+:::
 
 ## Summary
 
+:::{important}
+After *nachdem*, the tense goes one step back: the present tense becomes the Perfekt, and the Präteritum becomes the Plusquamperfekt.
+:::
+
 :::{admonition} Key points
 :class: note
-- All five temporal conjunctions are **subordinating conjunctions**, the finite verb goes to the **end** of the *Nebensatz*.
-- A **comma** always separates the two clauses.
-- When the *Nebensatz* comes **first**, the *Hauptsatz* begins with its conjugated verb: *Bevor er geht, ruft er an.*
-- *nachdem* requires a **tense shift**: the *Nebensatz* uses a tense one step further into the past than the *Hauptsatz*.
+
+- All time clauses are {term}`subordinate clauses <subordinate clause>`, so the verb goes to the end.
+- *Bevor*, *bis* and *sobald* keep the tense of the main clause, and they use the present tense for the future.
+- *Seit* and *seitdem* start with something that is still true, so both clauses are in the present tense.
+- *Während* means "while" and connects two things that happen at the same time.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
-- *Nachdem ich \*esse, mache ich Sport.* → **Nachdem ich gegessen habe**, mache ich Sport. (tense shift required: *Präsens* → *Perfekt* in the *Nebensatz*)
-- *Nachdem er das Buch \*las, rief er mich an.* → **Nachdem er das Buch gelesen hatte**, rief er mich an. (tense shift: *Präteritum* → *Plusquamperfekt*)
-- *Bevor \*dem Essen putze ich mir die Zähne.* → Use a full clause: **Bevor ich esse, putze ich mir die Zähne.** (*bevor* needs a clause; *vor* takes a noun: *vor dem Essen*)
-- *Ich warte, bis er \*kommen wird.* → Ich warte, **bis er kommt**. (no *Futur I* after *bis*, use *Präsens*)
-- *Er arbeitet, während \*isst er.* → Er arbeitet, **während er isst**. (verb must go to the end of the *während* clause)
-- *Ich spiele Tennis \*seitdem drei Jahren.* → Ich spiele Tennis **seit drei Jahren** (preposition + noun, no conjunction) or **seit ich Kind war** (conjunction + clause).
-:::
 
----
+- **Using the same tense after *nachdem*.** The event in the *nachdem* clause happened first. *\*Nachdem ich esse, mache ich Sport* → Nachdem ich **gegessen habe**, mache ich Sport.
+- **Using the future after *bis*.** German uses the present tense for the future in a time clause. *\*Ich warte, bis er kommen wird* → Ich warte, bis er **kommt**.
+:::
 
 ## Related articles
 
 :::{related-articles}
-b1-grammar-praeteritum
-b1-how-to-tell-past-events-in-order
-b1-grammar-zweiteilige-konnektoren
+a2-grammar-sub-clauses-nebensatz-wenn
+a2-grammar-prepositions-temporale-praepositionen
+b1-grammar-plusquamperfekt
+b1-grammar-sentence-structure-index
 :::
