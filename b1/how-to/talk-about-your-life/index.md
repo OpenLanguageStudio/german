@@ -10,6 +10,7 @@ Telling a story, retelling a film or book, imagined situations and the news.
 ```{toctree}
 :maxdepth: 1
 
+retell-a-film-or-book
 talk-about-imagined-situations
 tell-past-events-in-order
 ```
