@@ -5,7 +5,7 @@ skills: [b1-meet-people]
 myst:
   html_meta:
     description: "B1 writing: a condolence card in German. Herzliches Beileid zum Tod …, Wir sind in Gedanken bei Ihnen, du and Sie, and In stiller Anteilnahme."
-    keywords: "german, b1, writing, condolence card, beileidskarte schreiben, herzliches beileid, in stiller anteilnahme"
+    keywords: "german, b1, writing, condolence card, herzliches beileid, in stiller anteilnahme"
     "property=og:title": "Condolence card"
     "property=og:description": "B1 writing: a condolence card in German. Herzliches Beileid zum Tod …, Wir sind in Gedanken bei Ihnen, du and Sie, and In stiller Anteilnahme."
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (b1-writing-postcard-5)=
 # Condolence card
 
-A condolence card after a death is short. It names the loss, says that you share it and offers help. It gives no advice.
+A condolence card after a death is short. It names the loss, says that the writer shares it and offers help. It gives no advice.
 
-Many people in Germany write a *Beileidskarte* by hand. The fixed phrases matter more than original words, so a card does not need to be long. Leave out comfort such as "it was for the best", advice and stories about yourself. *Zum Tod* takes the [genitive](#b1-grammar-genitiv): *zum Tod deiner Großmutter*. A friend gets *du*. A colleague or a client gets *Sie*, and the formal sign-off is *In stiller Anteilnahme*. Spoken reactions to sad news are in [React to news](#a2-how-to-react-to-news), and talking about your feelings is in [Share your feelings](#b1-how-to-share-your-feelings).
+Many people in Germany write a condolence card by hand. The fixed phrases matter more than original words, so a card does not need to be long. It leaves out comfort such as "it was for the best", advice and stories about the writer. After *zum Tod*, the person who died is in the [genitive](#b1-grammar-genitiv). A friend gets *du*. A colleague or a client gets *Sie*, and the formal sign-off is *In stiller Anteilnahme*. Spoken reactions to sad news are in [React to news](#a2-how-to-react-to-news), and talking about your feelings is in [Share your feelings](#b1-how-to-share-your-feelings).
 
 ## Building blocks
 
@@ -80,7 +80,7 @@ The card uses *Sie* and *wir*, because Sarah writes for the team. It says what t
 
 Sehr geehrte Frau Lindner,
 
-wir haben mit großer Trauer erfahren, dass Ihr Mann gestorben ist. Unser herzliches Beileid. Herr Lindner war viele Jahre Patient in unserer Praxis, und wir haben ihn als freundlichen und geduldigen Menschen kennengelernt.
+wir haben mit großer Trauer erfahren, dass Ihr Mann gestorben ist. Unser herzliches Beileid. Herr Lindner war viele Jahre Patient in unserer Praxis und wir haben ihn als freundlichen und geduldigen Menschen kennengelernt.
 
 Wir sind in Gedanken bei Ihnen und Ihrer Familie. Wenn Sie etwas brauchen, sind wir für Sie da.
 
@@ -101,9 +101,9 @@ Dr. Sarah Neumann und das Praxisteam
 :::{admonition} Key points
 :class: note
 
-- Name the loss, say that you share it and offer help.
+- The card names the loss, shares it and offers help.
 - *Du* for a friend, *Sie* for a colleague or a client, and *In stiller Anteilnahme* for a formal card.
-- Keep it short, and give no advice.
+- It stays short and gives no advice.
 :::
 
 :::{admonition} Common mistakes
