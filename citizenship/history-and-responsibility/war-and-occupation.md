@@ -68,8 +68,8 @@ Mehr als 60 Millionen Menschen starben in diesem Krieg.
 Am 30. April 1945 tötete sich Adolf Hitler selbst. Der Krieg war damit nicht zu Ende.
 : On 30 April 1945 Adolf Hitler killed himself. The war was not over because of that.
 
-Deutschland kapitulierte bedingungslos. Die Kapitulation wurde in der Nacht zum 8. Mai 1945 in Berlin-Karlshorst unterschrieben.
-: Germany surrendered unconditionally. The surrender was signed in Berlin-Karlshorst in the night of 8 May 1945.
+Deutschland kapitulierte bedingungslos. Die Kapitulation wurde in der Nacht vom 8. auf den 9. Mai 1945 in Berlin-Karlshorst unterschrieben.
+: Germany surrendered unconditionally. The surrender was signed in Berlin-Karlshorst in the night of 8 to 9 May 1945.
 
 In Karlshorst steht heute ein Museum. Dort hat Deutschland kapituliert.
 : There is a museum in Karlshorst today. That is where Germany surrendered.
