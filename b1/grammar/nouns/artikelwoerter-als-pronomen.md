@@ -5,7 +5,7 @@ tags: [pronoun, possessive article]
 myst:
   html_meta:
     description: "German article words as pronouns at B1: meiner, meine and meins, einer and keiner, welche for some, and irgendein with irgendwelche."
-    keywords: "german possessive pronouns, meiner meine meins, einer eine eins, keiner, welche some, irgendein, irgendwelche"
+    keywords: "possessive pronouns, meins, keiner, irgendein, irgendwelche"
     "property=og:title": "Artikelwörter als Pronomen: Article words as pronouns"
     "property=og:description": "German article words as pronouns at B1: meiner, meine and meins, einer and keiner, welche for some, and irgendein with irgendwelche."
     "property=og:type": "article"
@@ -120,87 +120,86 @@ deniz: {pronoun}`Irgendeinen`, das ist mir egal.
 
 :::{audio-examples}
 :track: b1/grammar/artikelwoerter-als-pronomen
-:mode: pairs
+:mode: dialogue
 :presenters: lana, deniz
 :title: Artikelwörter als Pronomen
 :title-en: Article words as pronouns
 :tags: pronoun, possessive article
 
-Hast du einen Stift?
+lana: Hast du einen Stift?
 : Do you have a pen?
-Ja, ich habe einen.
+deniz: Ja, ich habe einen.
 : Yes, I have one.
 
-Ist das dein Schirm?
+lana: Ist das dein Schirm?
 : Is that your umbrella?
-Nein, das ist nicht meiner.
+deniz: Nein, das ist nicht meiner.
 : No, that isn't mine.
 
-Ist das dein Handy?
+lana: Ist das dein Handy?
 : Is that your phone?
-Ja, das ist meins.
+deniz: Ja, das ist meins.
 : Yes, that's mine.
 
-Wir haben ein neues Auto.
+lana: Wir haben ein neues Auto.
 : We have a new car.
-Unseres ist schon alt.
+deniz: Unseres ist schon alt.
 : Ours is already old.
 
-Ich habe meinen Schlüssel vergessen.
+lana: Ich habe meinen Schlüssel vergessen.
 : I've forgotten my key.
-Du kannst meinen nehmen.
+deniz: Du kannst meinen nehmen.
 : You can take mine.
 
-Brauchst du eine Tasche?
+lana: Brauchst du eine Tasche?
 : Do you need a bag?
-Nein, ich habe schon eine.
+deniz: Nein, ich habe schon eine.
 : No, I already have one.
 
-Hast du ein Wörterbuch?
+lana: Hast du ein Wörterbuch?
 : Do you have a dictionary?
-Nein, ich habe keins.
+deniz: Nein, ich habe keins.
 : No, I don't have one.
 
-Ist hier ein Stuhl frei?
+lana: Ist hier ein Stuhl frei?
 : Is a chair free here?
-Nein, hier ist keiner frei.
+deniz: Nein, hier ist keiner frei.
 : No, none is free here.
 
-Hast du Milch?
+lana: Hast du Milch?
 : Do you have milk?
-Ja, ich habe welche.
+deniz: Ja, ich habe welche.
 : Yes, I have some.
 
-Brauchst du Äpfel?
+lana: Brauchst du Äpfel?
 : Do you need apples?
-Nein, ich habe schon welche.
+deniz: Nein, ich habe schon welche.
 : No, I already have some.
 
-Haben wir noch Brot?
+lana: Haben wir noch Brot?
 : Do we still have bread?
-Ja, wir haben noch welches.
+deniz: Ja, wir haben noch welches.
 : Yes, we still have some.
 
-Hast du Käse?
+lana: Hast du Käse?
 : Do you have cheese?
-Ja, ich habe welchen.
+deniz: Ja, ich habe welchen.
 : Yes, I have some.
 
-Welches Buch soll ich nehmen?
+lana: Welches Buch soll ich nehmen?
 : Which book should I take?
-Irgendeins.
+deniz: Irgendeins.
 : Any one.
 
-Hast du irgendwelche Fragen?
+lana: Hast du irgendwelche Fragen?
 : Do you have any questions?
-Nein, ich habe keine.
+deniz: Nein, ich habe keine.
 : No, I don't have any.
 
-Welchen Film sehen wir?
+lana: Welchen Film sehen wir?
 : Which film are we watching?
-Irgendeinen, das ist mir egal.
+deniz: Irgendeinen, das ist mir egal.
 : Any one, I don't mind.
-
 :::
 
 ## Summary
@@ -214,7 +213,7 @@ An article word that stands alone shows the gender and the case itself: *Ist das
 
 - A possessive pronoun adds *-er* in the masculine nominative and *-s* in the neuter nominative and accusative: *meiner*, *meins*. Everywhere else it is the same as the article.
 - *Einer* and *keiner* follow the same pattern, and *eins* and *keins* are the neuter forms.
-- *Welche* means "some" for plural nouns and for things that cannot be counted. *Welches* and *welchen* are used for neuter and masculine ones.
+- *Welche* means "some" for plural nouns and for things that cannot be counted. After *haben*, it is *welches* for a neuter noun and *welchen* for a masculine one.
 - *Irgendein* means "some … or other". It stands alone as *irgendeiner*, and the plural is *irgendwelche*.
 :::
 
