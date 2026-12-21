@@ -39,7 +39,7 @@ The first phrase brings the news up, and the source says how far it can be trust
 Hast du mitbekommen, {conj}`dass` die Straßenbahn bald bis zum Hauptbahnhof {verb}`fährt`?
 : Did you hear that the tram will soon go as far as the main station?
 
-{conj}`Laut` Polizei {verb}`gab` es keine Verletzten.
+{prep}`Laut` Polizei {verb}`gab` es keine Verletzten.
 : According to the police there were no injuries.
 :::
 
