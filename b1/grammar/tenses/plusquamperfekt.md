@@ -5,7 +5,7 @@ tags: [Plusquamperfekt, the past]
 myst:
   html_meta:
     description: "The German Plusquamperfekt at B1: hatte or war with the Partizip II, and how it puts one past event before another in a story."
-    keywords: "plusquamperfekt, past perfect german, hatte gemacht, war gegangen, earlier past german"
+    keywords: "plusquamperfekt, past before the past, hatte gemacht, war gegangen, earlier past"
     "property=og:title": "Plusquamperfekt: past perfect"
     "property=og:description": "The German Plusquamperfekt at B1: hatte or war with the Partizip II, and how it puts one past event before another in a story."
     "property=og:type": "article"
@@ -137,8 +137,8 @@ Sie rief an. Ich hatte ihre Nachricht noch nicht gelesen.
 Wir kamen zu spät. Das Konzert hatte schon begonnen.
 : We were too late. The concert had already started.
 
-Wir fanden den Laden nicht. Er war schon vor einem Jahr umgezogen.
-: We couldn't find the shop. It had moved a year ago.
+Wir fanden den Laden nicht. Er war schon ein Jahr vorher umgezogen.
+: We couldn't find the shop. It had moved a year earlier.
 
 Er hatte die Kamera vergessen. Deshalb fuhr er zurück nach Hause.
 : He had forgotten the camera. So he went back home.
@@ -164,8 +164,8 @@ Ich hatte kaum geschlafen. Trotzdem stand ich früh auf.
 Meine Mutter kam im Herbst. Ich hatte vorher alles vorbereitet.
 : My mother came in autumn. I had prepared everything beforehand.
 
-Wir kamen ins Kino. Der Film war schon zu Ende.
-: We got to the cinema. The film was already over.
+Wir kamen ins Kino. Unsere Freunde waren schon gegangen.
+: We got to the cinema. Our friends had already left.
 :::
 
 ## Summary
