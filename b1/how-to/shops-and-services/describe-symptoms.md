@@ -77,10 +77,10 @@ Der Schmerz zieht bis in die Schulter.
 : The pain spreads as far as my shoulder.
 
 Es ist vor allem nachts schlimm.
-: It's worst at night.
+: It's bad mainly at night.
 
 Es ist vor allem nach dem Essen schlimm.
-: It's worst after eating.
+: It's bad mainly after eating.
 
 Es wird schlimmer, wenn ich mich bücke.
 : It gets worse when I bend down.
@@ -94,14 +94,14 @@ Das kommt und geht.
 Es ist mal besser, mal schlechter.
 : It's better sometimes, worse at other times.
 
-Es begann nach dem Cricket-Spiel.
-: It began after the cricket match.
+Es hat nach dem Cricketspiel angefangen.
+: It started after the cricket match.
 
 Ich kann nachts nicht auf der Seite liegen.
 : I can't lie on my side at night.
 
 Ich kann mich morgens kaum aufrichten.
-: I can hardly get up in the morning.
+: I can hardly straighten up in the morning.
 
 Ich habe schon eine Schmerztablette genommen.
 : I have already taken a painkiller.
@@ -183,7 +183,13 @@ Nehmen Sie Medikamente?
 
 ## Understanding the doctor
 
-The doctor sums up and gives instructions. A referral is *die Überweisung*: the doctor refers the patient *an* a specialist. The advice often uses *sollten* ("should"), and instructions for medicine use the [passive](#b1-grammar-passiv): *Die Tabletten werden vor dem Essen genommen*.
+The doctor sums up and gives instructions. A referral is *die Überweisung*: the doctor refers the patient *an* a specialist. The advice often uses *sollten* ("should"). Instructions for medicine use the [passive](#b1-grammar-passiv), *werden* with the participle at the end.
+
+:::{ol-examples}
+:presenters: sarah
+Die Tabletten {verb}`werden` vor dem Essen {verb}`genommen`.
+: The tablets are taken before eating.
+:::
 
 :::{culture-note}
 In Germany, the family doctor (*der Hausarzt*) often refers a patient to a specialist with an *Überweisung*. Outside practice hours, the number 116 117 usually reaches the medical on-call service. In an emergency the number is 112.
