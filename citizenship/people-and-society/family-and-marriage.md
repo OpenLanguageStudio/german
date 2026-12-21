@@ -27,7 +27,7 @@ myst:
 | {stack}`die Hochzeit \| the wedding` | {stack}`die Hochzeiten \| the weddings` |
 | {stack}`das Standesamt \| the registry office` | {stack}`die Standesämter \| the registry offices` |
 | {stack}`die Lebensform \| the way of living together` | {stack}`die Lebensformen \| the ways of living together` |
-| {stack}`die Alleinerziehende \| the single parent` | {stack}`die Alleinerziehenden \| the single parents` |
+| {stack}`die Alleinerziehende \| the single parent (female)` | {stack}`die Alleinerziehenden \| the single parents` |
 | {stack}`die Trennung \| the separation` | {stack}`die Trennungen \| the separations` |
 | {stack}`das Trennungsjahr \| the year of separation` |  |
 | {stack}`die Scheidung \| the divorce` | {stack}`die Scheidungen \| the divorces` |

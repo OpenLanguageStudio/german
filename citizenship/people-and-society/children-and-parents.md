@@ -27,13 +27,13 @@ myst:
 | {stack}`der Antrag \| the application` | {stack}`die Anträge \| the applications` |
 | {stack}`die Erziehung \| the upbringing` |  |
 | {stack}`die Eltern \| the parents` |  |
-| {stack}`die Erziehungsberechtigte \| the legal guardian` | {stack}`die Erziehungsberechtigten \| the legal guardians` |
+| {stack}`die Erziehungsberechtigte \| the legal guardian (female)` | {stack}`die Erziehungsberechtigten \| the legal guardians` |
 | {stack}`das Jugendamt \| the youth welfare office` | {stack}`die Jugendämter \| the youth welfare offices` |
 | {stack}`der Kindergarten \| the kindergarten` | {stack}`die Kindergärten \| the kindergartens` |
 | {stack}`die Kita \| the day care centre` | {stack}`die Kitas \| the day care centres` |
 | {stack}`der Kindergartenplatz \| the place in a kindergarten` | {stack}`die Kindergartenplätze \| the places in a kindergarten` |
 | {stack}`der Anspruch \| the right, the entitlement` | {stack}`die Ansprüche \| the entitlements` |
-| {stack}`die Jugendliche \| the young person` | {stack}`die Jugendlichen \| the young people` |
+| {stack}`die Jugendliche \| the young person (female)` | {stack}`die Jugendlichen \| the young people` |
 | {stack}`die Strafe \| the punishment` | {stack}`die Strafen \| the punishments` |
 
 ### Verbs
