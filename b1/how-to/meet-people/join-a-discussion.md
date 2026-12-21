@@ -30,10 +30,10 @@ A turn is asked for before it is taken. The question comes first, and the point 
 | Phrase | Notes |
 |---|---|
 | {stack}`Darf ich kurz etwas dazu sagen? \| May I say something about that?` | polite with *du* and *Sie*; the usual way to ask for a turn |
-| {stack}`Darf ich Sie kurz unterbrechen? \| May I interrupt you briefly?` | *Sie* only; with a friend, *Entschuldigung, wenn ich unterbreche, …* |
+| {stack}`Darf ich Sie kurz unterbrechen? \| May I interrupt you briefly?` | with *du*: *Darf ich dich kurz unterbrechen?* |
 | {stack}`Entschuldigung, wenn ich unterbreche, … \| Sorry to interrupt, …` | goes before the point; the verb of *wenn ich unterbreche* is at the end |
 | {stack}`Lass mich bitte ausreden. \| Let me finish, please.` | firm but polite; the *Sie* form is *Lassen Sie mich bitte ausreden* |
-| {stack}`Ich möchte noch etwas ergänzen: … \| I'd like to add something: …` | adds to one's own point; a colon, then a main clause |
+| {stack}`Ich möchte noch etwas ergänzen: … \| I'd like to add something: …` | adds a point to what has been said; a colon, then a main clause |
 
 :::{ol-examples}
 :presenters: lukas
@@ -106,7 +106,7 @@ Ich möchte dazu noch etwas ergänzen, wenn ich darf.
 
 ## Agreeing and disagreeing
 
-Agreeing and disagreeing run on a scale, from the softest phrase to the most direct. *Zustimmen* takes the [dative](#a1-grammar-cases-dativ): *Ich stimme dir zu*, *Ich stimme Ihnen zu*.
+Agreeing and disagreeing run on a scale, from full agreement to the most direct disagreement. *Zustimmen* takes the [dative](#a1-grammar-cases-dativ), so the person agreed with is *dir* or *Ihnen*, as the boxes below show.
 
 | Phrase | Notes |
 |---|---|
@@ -214,7 +214,7 @@ A discussion works when everyone is heard and the thread is not lost. These phra
 |---|---|
 | {stack}`Wie siehst du das? \| How do you see it?` | asks one person for a view |
 | {stack}`Was meinst du dazu? \| What do you think about that?` | with a group, *Was meint ihr dazu?* |
-| {stack}`Um noch mal auf … zurückzukommen, … \| To come back to …` | goes back to an earlier point; the main clause follows at once |
+| {stack}`Um noch mal auf … zurückzukommen, … \| To come back to …` | goes back to an earlier point; a colon, then the point as a main clause |
 | {stack}`So habe ich das nicht gemeint. \| That's not what I meant.` | corrects a misunderstanding; *Perfekt* with *gemeint* |
 | {stack}`Ich meinte eigentlich … \| What I meant was …` | says again what was meant |
 
@@ -250,11 +250,11 @@ Was meinst du, ist Social Media in der Schule ein Problem?
 Um noch mal auf die Frage von vorhin zurückzukommen: Wer entscheidet das?
 : To come back to the earlier question: who decides that?
 
-Um noch mal auf die Zeit am Handy zurückzukommen, ich habe jeden Tag drei Stunden auf dem Bildschirm.
-: To come back to time on the phone, I spend three hours a day on the screen.
+Um noch mal auf die Zeit am Handy zurückzukommen: Ich habe jeden Tag drei Stunden auf dem Bildschirm.
+: To come back to time on the phone: I spend three hours a day on the screen.
 
-Um noch mal auf das Thema Schule zurückzukommen, wir hatten da eine Regel.
-: To come back to the subject of school, we had a rule there.
+Um noch mal auf das Thema Schule zurückzukommen: Wir hatten da eine Regel.
+: To come back to the subject of school: we had a rule there.
 
 So habe ich das nicht gemeint.
 : That's not what I meant.
@@ -281,7 +281,7 @@ Wir sind ein bisschen vom Thema abgekommen.
 :class: note
 
 - Ask for a turn before taking it: *Darf ich kurz etwas dazu sagen?* With *Sie*, *Darf ich Sie kurz unterbrechen?* and *Lassen Sie mich bitte ausreden*.
-- *Da stimme ich dir / Ihnen zu* is the softest yes, and *Da bin ich anderer Meinung* is the most direct no.
+- *Da stimme ich dir / Ihnen zu* is the clearest yes, and *Da bin ich anderer Meinung* is the most direct no.
 - *Das stimmt zwar, aber …* grants a point before the limit. A direct *Das sehe ich anders* is normal in German.
 - *Wie siehst du das?* brings someone in. *Um noch mal auf … zurückzukommen* returns to an earlier point.
 :::
