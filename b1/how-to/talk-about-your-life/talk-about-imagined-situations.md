@@ -106,7 +106,7 @@ Das wäre wirklich ein Traum.
 
 ## Looking back
 
-A regret needs the past form of the Konjunktiv II ([more here](#b1-grammar-konjunktiv-ii-past)). It uses *hätte* or *wäre* and the {term}`past participle`. The helper verb is the same one the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1` uses: *wäre* with *gehen* and *bleiben*, *hätte* with most other verbs. A regret about one's own action can be as short as *Ich hätte anrufen sollen*.
+A regret needs the [past form of the Konjunktiv II](#b1-grammar-konjunktiv-ii-past). It uses *hätte* or *wäre* and the {term}`past participle`. The helper verb is the same one the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1` uses: *wäre* with *gehen* and *bleiben*, *hätte* with most other verbs. A regret about one's own action can be as short as *Ich hätte anrufen sollen*.
 
 | Phrase | Notes |
 |---|---|
