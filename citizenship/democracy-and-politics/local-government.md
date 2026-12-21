@@ -98,8 +98,8 @@ Er verkauft keine Lebensmittel und produziert keine Autos und Busse.
 Er zahlt Kindergeld, er unterstützt Museen, und er fördert Sportler.
 : It pays child benefit, it supports museums, and it funds athletes.
 
-Er bezahlt aber nicht für alle Staatsangehörigen die Urlaubsreisen.
-: But it does not pay for everyone's holiday trips.
+Er bezahlt aber keine Urlaubsreisen für die Staatsangehörigen.
+: But it does not pay for its citizens' holiday trips.
 
 Er versorgt die Einwohner auch nicht kostenlos mit Zeitungen.
 : It does not supply the inhabitants with free newspapers either.
