@@ -178,8 +178,8 @@ Bezahlt die Bahn das Taxi?
 Muss ich das Ticket neu kaufen?
 : Do I have to buy a new ticket?
 
-Kann ich mein Ticket für eine andere Zeit nutzen?
-: Can I use my ticket for another time?
+Kann ich mit meinem Ticket einen anderen Zug nehmen?
+: Can I take another train with my ticket?
 
 Wo bekomme ich ein Formular?
 : Where can I get a form?
@@ -240,11 +240,11 @@ Unter welcher Nummer erreichen wir Sie?
 Der Abschleppwagen ist in dreißig Minuten da.
 : The tow truck will be there in thirty minutes.
 
-Bleiben Sie bitte im Auto.
-: Please stay in the car.
+Ziehen Sie bitte eine Warnweste an.
+: Please put on a high-visibility vest.
 
 Bleiben Sie hinter der Leitplanke.
-: Please stay behind the guard rail.
+: Stay behind the guard rail.
 
 Wir schleppen Sie in die nächste Werkstatt.
 : We'll tow you to the nearest garage.
