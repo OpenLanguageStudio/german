@@ -17,7 +17,7 @@ myst:
 (b1-topics-damaged-delivery)=
 # Damaged delivery
 
-Sarah's new sofa arrived two weeks late and scratched. She calls the furniture shop's hotline, where Roman plays the menu voice and then the customer service agent.
+Sarah's new sofa arrived two weeks late and scratched. She wants a replacement and calls the furniture shop's hotline, where Roman plays the menu voice and then the customer service agent.
 
 :::{audio-examples}
 :track: b1/topics/damaged-delivery
