@@ -41,13 +41,13 @@ Wie oft kommst du her? Häufig.
 : How often do you come here? Often.
 
 Das ist ein häufiger Name.
-: That's a frequent name.
+: That's a common name.
 
 Im April regnet es häufig.
 : In April it rains often.
 
 Das ist ein häufiger Fehler.
-: That's a frequent mistake.
+: That's a common mistake.
 
 Wie oft trinkst du Tee? Selten.
 : How often do you drink tea? Rarely.
@@ -98,7 +98,7 @@ Es regnet dauernd.
 : It's raining all the time.
 
 Zehn Prozent Trinkgeld sind üblich.
-: Ten percent tip is usual.
+: A ten percent tip is usual.
 
 Wie üblich öffnet der Laden um acht.
 : As usual the shop opens at eight.
@@ -139,11 +139,11 @@ Kaffee trinken ist für mich alltäglich.
 Das sind alltägliche Dinge.
 : Those are everyday things.
 
-Wie geht's? ist ein alltäglicher Satz.
-: How are you? is an everyday sentence.
+Stau ist hier etwas ganz Alltägliches.
+: Traffic jams are a completely everyday thing here.
 
 Das ist für uns alltäglich.
-: That's everyday for us.
+: That's an everyday thing for us.
 
 Ich warte schon ewig.
 : I've been waiting for ages.
@@ -154,7 +154,7 @@ Das dauert ewig!
 Wir kennen uns schon ewig.
 : We've known each other for ages.
 
-Die ewige Warterei nervt.
+Das ewige Warten nervt.
 : The endless waiting is annoying.
 :::
 
