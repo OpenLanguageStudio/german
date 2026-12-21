@@ -117,8 +117,8 @@ In meiner Firma gibt es einen Betriebsrat.
 Der Betriebsrat hilft den Arbeitnehmern bei Problemen mit dem Arbeitgeber.
 : The works council helps the employees with problems with the employer.
 
-In unserer Firma gibt es auch einen Betriebsrat. Die Kollegen können jederzeit zu ihm gehen.
-: There is a works council in our company too. Colleagues can go to it at any time.
+Als Chef von einem Team spreche ich oft mit dem Betriebsrat.
+: As the head of a team, I often talk to the works council.
 
 Wer seinen Arbeitsvertrag beenden will, muss kündigen.
 : Anyone who wants to end an employment contract has to give notice.
