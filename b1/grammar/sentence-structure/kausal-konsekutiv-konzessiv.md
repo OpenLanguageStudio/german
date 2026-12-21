@@ -17,7 +17,7 @@ myst:
 
 German connectors give a reason, a result or a "despite". Some send the verb to the end of their clause, and others keep it in second place.
 
-At B1, speakers give a reason, name the result of it and say that something happens in spite of it. A2 taught *weil* for a reason ([*weil* clauses](#a2-grammar-sub-clauses-nebensatz-weil)) and *deshalb* and *trotzdem* for a result and "anyway" ([*deshalb* & *trotzdem*](#a2-grammar-sub-clauses-konnektoren)). This page adds the connectors that [give an opinion with reasons](#b1-how-to-give-an-opinion) more naturally. They are *da* and *nämlich* for reasons, *daher*, *also* and *sodass* for results, and *obwohl* for "although". For example,
+At B1, speakers give a reason, name the result of it and say that something happens in spite of it. A2 taught [*weil*](#a2-grammar-sub-clauses-nebensatz-weil) for a reason and [*deshalb* & *trotzdem*](#a2-grammar-sub-clauses-konnektoren) for a result and "anyway". This page adds the connectors that [give an opinion with reasons](#b1-how-to-give-an-opinion) more naturally. They are *da* and *nämlich* for reasons, *daher*, *also* and *sodass* for results, and *obwohl* for "although". For example,
 
 :::{ol-examples}
 :presenters: emilia
@@ -45,15 +45,15 @@ A reason connects to a statement in one of two ways. *Da* starts a {term}`subord
 
 :::{ol-examples}
 :presenters: emilia
-{conj}`Da` ich nicht gern {verb}`fliege`, fahre ich mit dem Zug.
-: Since I don't like flying, I go by train.
+{conj}`Da` es {verb}`regnet`, nehmen wir den Bus.
+: Since it's raining, we're taking the bus.
 :::
 
 :::{audio-examples}
 :track: b1/grammar/kausal-konsekutiv-konzessiv
 :presenters: emilia
-:title: Gründe mit da
-:title-en: Reasons with da
+:title: Gründe mit da und denn
+:title-en: Reasons with da and denn
 :tags: subordinate clause, reasons and consequences
 
 Da ich nicht gern fliege, fahre ich mit dem Zug.
@@ -77,7 +77,7 @@ Da wir keine Zeit haben, müssen wir ein Taxi nehmen.
 Da ihr schon so lange wartet, fange ich jetzt an.
 : Since you've been waiting for so long, I'm starting now.
 
-Da sie meine Mutter kennen, wissen Sie ja, wie sie ist.
+Da Sie meine Mutter kennen, wissen Sie ja, wie sie ist.
 : Since you know my mother, you know what she's like.
 
 Da der Zug Verspätung hat, kommt sie später.
@@ -97,6 +97,9 @@ Ich kaufe viele Bücher, da ich gern lese.
 
 Wir bleiben zu Hause, da es so kalt ist.
 : We're staying at home, since it's so cold.
+
+Ich bleibe zu Hause, denn ich bin krank.
+: I'm staying at home, because I'm ill.
 :::
 
 ### *nämlich*
@@ -156,10 +159,7 @@ Er spricht so gut Deutsch. Er hat nämlich in Wien gelebt.
 : He speaks German so well. You see, he lived in Vienna.
 :::
 
-### *weil*, *da* or *denn*
-
-:::{subtitle} telling them apart
-:::
+### Choosing *weil*, *da* or *denn*
 
 *Weil*, *da* and *denn* all give a reason, and the choice between them is about what the listener knows and where the verb goes. *Weil* answers *Warum?* and gives the new information, so the reason is the point of the sentence. *Da* gives a reason that is already clear. Both send the verb to the end, but *weil* clauses mostly come second and *da* clauses often come first.
 
@@ -185,7 +185,7 @@ A result is what follows from a reason. *Daher* and *also* connect two main clau
 :::{subtitle} that's why & so
 :::
 
-*Daher* means "that's why". It works exactly like [*deshalb*](#a2-grammar-sub-clauses-konnektoren), and it is just as common in speech. *Also* means "so" at the start of a result. Both stand in first place, so the verb comes straight after them and the {term}`subject` moves behind it. For example,
+*Daher* means "that's why". It works exactly like [*deshalb*](#a2-grammar-sub-clauses-konnektoren). *Also* means "so" at the start of a result. Both stand in first place, so the verb comes straight after them and the {term}`subject` moves behind it. For example,
 
 :::{ol-examples}
 :presenters: deniz
@@ -193,8 +193,14 @@ Der Bus kommt nicht, {conj}`daher` {verb}`gehe` ich zu Fuß.
 : The bus isn't coming, so I'm walking.
 :::
 
+:::{ol-examples}
+:presenters: deniz
+Ihr habt Hunger, {conj}`also` {verb}`koche` ich etwas.
+: You're hungry, so I'll cook something.
+:::
+
 :::{note}
-*Also* does not mean "also". The word for "also" is *auch*. *Also* means "so" or "in that case". *Du hast keine Zeit, also gehe ich allein* means "You have no time, so I'm going alone".
+*Also* does not mean "also". The word for "also" is *auch*. *Also* means "so" or "in that case".
 :::
 
 :::{audio-examples}
@@ -249,7 +255,7 @@ Er hat viel geübt, daher spielt er so gut.
 :::{subtitle} so that & so … that
 :::
 
-*Sodass* means "so that" in the sense of a result: the first clause happens, and the result follows from it. *Sodass* is one word, and the verb of its clause goes to the end. It always comes second. For example,
+*Sodass* means "so that" in the sense of a result: the first clause happens, and the result follows from it. *Sodass* is usually written as one word, and the verb of its clause goes to the end. It always comes second. For example,
 
 :::{ol-examples}
 :presenters: tobias
@@ -290,8 +296,8 @@ Er hat so viel gearbeitet, dass er krank geworden ist.
 Sie hat das Zimmer aufgeräumt, sodass alles wieder an seinem Platz ist.
 : She tidied the room, so everything is back in its place.
 
-Es ist so kalt, dass der See zugefroren ist.
-: It's so cold that the lake has frozen over.
+Es ist so kalt, dass ich heute nicht angeln gehe.
+: It's so cold that I'm not going fishing today.
 
 Wir haben so lange gewartet, dass der Film schon angefangen hatte.
 : We waited so long that the film had already started.
@@ -305,8 +311,8 @@ Sie sind so schnell gefahren, dass die Polizei sie angehalten hat.
 Das Holz war so nass, dass es nicht brennen wollte.
 : The wood was so wet that it wouldn't burn.
 
-Ich habe die Tür geölt, sodass sie nicht mehr quietscht.
-: I oiled the door, so it doesn't squeak any more.
+Ich habe die Lampe repariert, sodass wir wieder Licht haben.
+: I repaired the lamp, so we have light again.
 
 Der Tisch ist so schwer, dass wir ihn zu zweit tragen müssen.
 : The table is so heavy that we have to carry it together.
@@ -333,8 +339,8 @@ A concession says that something happens although the opposite was expected. *Ob
 :::{audio-examples}
 :track: b1/grammar/kausal-konsekutiv-konzessiv-obwohl
 :presenters: lana
-:title: Sätze mit obwohl
-:title-en: Sentences with obwohl
+:title: Sätze mit obwohl und trotzdem
+:title-en: Sentences with obwohl and trotzdem
 :tags: subordinate clause, word order
 
 Obwohl ich müde bin, mache ich meine Hausaufgaben.
@@ -358,8 +364,8 @@ Obwohl wir uns lange nicht gesehen haben, verstehen wir uns gut.
 Obwohl ihr schon so lange lernt, macht ihr noch Fehler.
 : Although you've been studying for so long, you still make mistakes.
 
-Obwohl sie mich oft anrufen, habe ich nie Zeit.
-: Although they call me often, I never have time.
+Obwohl sie weit weg wohnen, besuchen sie mich oft.
+: Although they live far away, they visit me often.
 
 Ich gehe in die Schule, obwohl ich Kopfschmerzen habe.
 : I'm going to school although I have a headache.
@@ -370,17 +376,17 @@ Wir gehen spazieren, obwohl es kalt ist.
 Sie liest den ganzen Abend, obwohl sie morgen früh aufstehen muss.
 : She's reading all evening although she has to get up early tomorrow.
 
-Ich habe das Handy erst gestern gekauft, obwohl es schon kaputt ist.
-: I only bought the phone yesterday although it's already broken.
+Das Handy ist schon kaputt, obwohl ich es erst gestern gekauft habe.
+: The phone is already broken although I only bought it yesterday.
 
 Er isst noch ein Stück Kuchen, obwohl er keinen Hunger hat.
 : He's having another piece of cake although he isn't hungry.
+
+Ich bin müde. Trotzdem mache ich meine Hausaufgaben.
+: I'm tired. Even so, I'm doing my homework.
 :::
 
-### *obwohl* or *trotzdem*
-
-:::{subtitle} telling them apart
-:::
+### Choosing *obwohl* or *trotzdem*
 
 *Obwohl* and *trotzdem* say the same thing, so the difference is in the word order. *Obwohl* sends the verb to the end of its clause. *Trotzdem* takes the first place of its clause, so the verb comes straight after it. The same two facts can be joined either way. For example,
 
@@ -418,7 +424,7 @@ After *obwohl* the verb goes to the end, and after *trotzdem*, *daher* and *also
 :class: caution
 
 - **Keeping the verb in second place after *obwohl*.** *Obwohl* starts a subordinate clause. *\*Obwohl ich bin müde* → Obwohl ich müde **bin**.
-- **Sending the verb to the end after *trotzdem*.** *Trotzdem* takes the first place of a main clause. *\*Trotzdem ich mache meine Hausaufgaben* → Trotzdem **mache ich** meine Hausaufgaben.
+- **Putting the subject before the verb after *trotzdem*.** *Trotzdem* takes the first place of a main clause, so the verb comes next. *\*Trotzdem ich mache meine Hausaufgaben* → Trotzdem **mache ich** meine Hausaufgaben.
 - **Starting a sentence with *nämlich*.** It stands after the verb. *\*Nämlich ich habe Gäste* → Ich habe **nämlich** Gäste.
 :::
 
