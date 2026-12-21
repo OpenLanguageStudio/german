@@ -69,11 +69,11 @@ Es legt das Grundgesetz aus. Es sagt, was im Grundgesetz genau gemeint ist.
 Das Amtsgericht, das Oberlandesgericht und das Verwaltungsgericht sind dafür nicht zuständig.
 : The local court, the higher regional court and the administrative court are not responsible for that.
 
-Ein Prozess vor Gericht beginnt, wenn jemand eine Straftat begangen hat.
-: A trial in court begins when someone has committed a crime.
+Zu einem Prozess vor Gericht kommt es, wenn jemand eine Straftat begangen hat und angeklagt wird.
+: A trial in court happens when someone has committed a crime and is charged.
 
-Der Staatsanwalt muss die Person anklagen. Das ist die Anklage.
-: The public prosecutor has to charge the person. That is the charge.
+Der Staatsanwalt klagt die Person an. Das ist die Anklage.
+: The public prosecutor charges the person. That is the charge.
 
 Ein anderer Glaube oder eine andere Meinung als die der Regierung ist keine Straftat.
 : A different religion or a different opinion from the government's is not a crime.
@@ -111,7 +111,7 @@ Ich bin seit zwei Jahren Schöffin am Amtsgericht. Ich habe nie Jura studiert.
 Ein Schöffe entscheidet mit den Richtern über Schuld und Strafe.
 : A Schöffe decides with the judges on guilt and punishment.
 
-Er gibt keinen Rechtsrat, er stellt keine Urkunden aus und er will den Angeklagten nicht verteidigen.
+Er gibt keinen rechtlichen Rat, er stellt keine Urkunden aus, und er verteidigt den Angeklagten nicht.
 : He gives no legal advice, he issues no certificates and he does not defend the accused.
 
 Bei der Entscheidung hat meine Stimme genauso viel Gewicht wie die Stimme der Richterin.
@@ -120,8 +120,8 @@ Bei der Entscheidung hat meine Stimme genauso viel Gewicht wie die Stimme der Ri
 Wer berät Menschen bei Rechtsfragen und vertritt sie vor Gericht? Das ist der Rechtsanwalt.
 : Who advises people on legal questions and represents them in court? That is the lawyer.
 
-Eine Rechtsanwältin ist keine Richterin und kein Schöffe und auch keine Staatsanwältin.
-: A lawyer is not a judge, not a Schöffe and not a public prosecutor either.
+Eine Rechtsanwältin ist keine Richterin, keine Schöffin und auch keine Staatsanwältin.
+: A lawyer is not a judge, not a lay judge and not a public prosecutor either.
 
 Der Staatsanwalt klagt an, der Rechtsanwalt hilft dem Angeklagten, und der Richter entscheidet.
 : The public prosecutor brings the charge, the lawyer helps the accused, and the judge decides.
