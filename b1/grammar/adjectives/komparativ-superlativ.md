@@ -5,7 +5,7 @@ tags: [comparative, superlative, declension]
 myst:
   html_meta:
     description: "German comparatives and superlatives before a noun at B1: ein schnellerer Zug, mein bester Freund, and mehr and weniger, which never take an ending."
-    keywords: "german comparative before a noun, comparative adjective endings, mein bester freund, ein schnellerer zug, superlative after mein, mehr and weniger"
+    keywords: "comparative before a noun, mein bester freund, ein schnellerer zug, superlative after mein, mehr and weniger"
     "property=og:title": "Komparativ vor Nomen: Comparatives before a noun"
     "property=og:description": "German comparatives and superlatives before a noun at B1: ein schnellerer Zug, mein bester Freund, and mehr and weniger, which never take an ending."
     "property=og:type": "article"
@@ -17,7 +17,7 @@ myst:
 
 A comparative before a noun takes the same ending as any other adjective, as in *ein schnellerer Zug*. The superlative after *mein* works the same way, and *mehr* and *weniger* are the two comparatives that never take an ending.
 
-The {term}`comparative` and the {term}`superlative` already stand before a noun at A2, where the superlative follows *der*. Here the comparative keeps its *-er* and the ending from the [adjective endings](#a2-grammar-adjectives-adjektivendungen) {level}`A2` comes on top. So *ein schnellerer Zug* "a faster train" has *-er* twice. Choosing between two options is where this form is needed most, for example when [organising an event together](#b1-how-to-organise-an-event-together),
+At A2 the {term}`superlative` already stands before a noun, after *der*. Here the {term}`comparative` stands before a noun too: it keeps its *-er* and the ending from the [adjective endings](#a2-grammar-adjectives-adjektivendungen) {level}`A2` comes on top. So *ein schnellerer Zug* "a faster train" has *-er* twice. Choosing between two options is where this form is needed most, for example when [organising an event together](#b1-how-to-organise-an-event-together),
 
 :::{ol-examples}
 :presenters: emilia
@@ -127,7 +127,7 @@ Das ist ein teureres Hotel.
 :::{subtitle} Superlativ nach Possessivartikeln
 :::
 
-At A2 the superlative before a noun follows *der*, *die* or *das*. It follows a {term}`possessive article` just as well, and then it takes the endings of [*ein*](#a2-grammar-adjectives-adjektivendungen) {level}`A2`. The superlative is the adjective with *-st*, or *-est* after *-t*, *-d*, *-s*, *-ß*, *-z* or *-sch*. For example,
+At A2 the superlative before a noun follows *der*, *die* or *das*. It follows a {term}`possessive article` just as well, and then it takes the endings of [*ein*](#a2-grammar-adjectives-adjektivendungen) {level}`A2`. For example,
 
 :::{ol-examples}
 :presenters: max
@@ -160,7 +160,7 @@ Meine beste Freundin kommt aus Stuttgart.
 : My best friend comes from Stuttgart.
 
 Das ist mein schönster Tag im Jahr.
-: That's my best day of the year.
+: That's my most beautiful day of the year.
 
 Das ist mein liebstes Café.
 : That's my favourite café.
@@ -195,8 +195,8 @@ Das sind unsere größten Kunden.
 Er wohnt in unserem ältesten Haus.
 : He lives in our oldest house.
 
-Ich kenne deine schönste Idee schon.
-: I already know your best idea.
+Das war deine beste Idee.
+: That was your best idea.
 :::
 
 ## *mehr* & *weniger*
@@ -216,8 +216,8 @@ An adjective after *mehr* or *weniger* takes the endings it would take with no a
 
 :::{ol-examples}
 :presenters: sarah
-Ich esse mehr frisch{adj}`es` Gemüse.
-: I eat more fresh vegetables.
+Er isst weniger süß{adj}`e` Sachen.
+: He eats fewer sweet things.
 :::
 
 :::{audio-examples}
@@ -254,8 +254,8 @@ Weniger Stress ist gut für das Herz.
 Ich esse mehr frisches Gemüse.
 : I eat more fresh vegetables.
 
-Wir brauchen weniger lange Termine.
-: We need shorter appointments.
+Ich trinke weniger schwarzen Kaffee.
+: I drink less black coffee.
 
 Sie trinkt mehr kaltes Wasser.
 : She drinks more cold water.
