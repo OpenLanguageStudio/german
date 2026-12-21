@@ -25,28 +25,36 @@ The A1 phrases *Ich möchte …* and *Ich will …* are in [Talk about your plan
 
 ## Naming a goal
 
-*Mein Ziel ist es, …* names a goal. *Ich habe vor, …* and *Ich habe mir vorgenommen, …* say what someone has decided to do. Each is followed by a comma and an infinitive with *zu*: *Ich habe vor, nach Wien zu ziehen.* The details of *zu* are in [zu + infinitive](#b1-grammar-infinitiv-mit-zu).
+*Mein Ziel ist es, …* names a goal. *Ich habe vor, …* and *Ich habe mir vorgenommen, …* say what someone has decided to do. The details of *zu* are in [zu + infinitive](#b1-grammar-infinitiv-mit-zu). Each phrase is followed by a comma and an infinitive with *zu*,
 
 :::{ol-examples}
 :presenters: tobias
-Ich habe mir vorgenommen, früher aufzustehen.
+Ich habe mir vorgenommen, früher {verb}`aufzustehen`.
 : I've resolved to get up earlier.
 
-Ich habe vor, nächstes Jahr weniger zu arbeiten.
+Ich habe vor, nächstes Jahr weniger {verb}`zu arbeiten`.
 : I intend to work less next year.
 :::
 
-*Ich werde …* with an infinitive is the future tense. It is the right choice for a firm intention or a promise: *Ich werde das schaffen.* For a plan, the present tense is enough. More is in [Futur I](#b1-grammar-futur-i).
+*Ich werde …* with an infinitive is the future tense. It is the right choice for a firm intention or a promise,
+
+:::{ol-examples}
+:presenters: tobias
+Ich {verb}`werde` das {verb}`schaffen`.
+: I'll manage it.
+:::
+
+For a plan, the present tense is enough. More is in [Futur I](#b1-grammar-futur-i).
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Mein Ziel ist es, … zu … \| My goal is to …` | the most direct way to name a goal |
-| {stack}`Ich habe vor, … zu … \| I intend to …` | *vorhaben* is separable, but *vor* stays in front of the comma: *Ich habe vor, …* |
+| {stack}`Ich habe vor, … zu … \| I intend to …` | *vorhaben* is separable: *vor* closes the main clause, before the comma |
 | {stack}`Ich habe mir vorgenommen, … zu … \| I've resolved to …` | a decision made with oneself, as in a New Year's resolution |
 | {stack}`Ich werde … \| I will …` | for a firm intention or a promise; *werden* plus the infinitive at the end |
 | {stack}`Ich werde das schaffen. \| I'll manage it.` | said with determination |
 | {stack}`Ich nehme mir fest vor, … zu … \| I'm firmly resolved to …` | stronger than *Ich habe mir vorgenommen* |
-| {stack}`Es ist mir wichtig, … zu … \| It matters to me to …` | gives the reason a goal matters |
+| {stack}`Es ist mir wichtig, … zu … \| It matters to me to …` | says that the goal matters to the speaker |
 
 :::{audio-examples}
 :track: b1/how-to/talk-about-goals-and-purpose
@@ -113,9 +121,23 @@ Ich werde nicht aufgeben.
 
 ## Hopes and dreams
 
-*Ich hoffe, … zu …* works when the hoping person is also the one who acts (one {term}`subject`): *Ich hoffe, bald umzuziehen.* When someone else acts, *dass* follows instead: *Ich hoffe, dass du kommst.* That one is in [React to news](#a2-how-to-react-to-news) {level}`A2`.
+*Ich hoffe, … zu …* works when the hoping person is also the one who acts (one {term}`subject`),
 
-*Ich träume davon, … zu …* is for a dream, and *davon* is always there. *Wenn alles klappt, …* adds a condition to the plan. The verb comes straight after the comma: *Wenn alles klappt, eröffne ich im Herbst mein Café.*
+:::{ol-examples}
+:presenters: deniz
+Ich hoffe, bald mein eigenes Café {verb}`zu eröffnen`.
+: I hope to open my own café soon.
+:::
+
+When someone else acts, *Ich hoffe, dass …* follows instead, as in [React to news](#a2-how-to-react-to-news) {level}`A2`.
+
+*Ich träume davon, … zu …* is for a dream, and *davon* is always there. *Wenn alles klappt, …* adds a condition to the plan. The verb comes straight after the comma,
+
+:::{ol-examples}
+:presenters: deniz
+Wenn alles klappt, {verb}`eröffne` ich im Herbst mein Café.
+: If everything works out, I'll open my café in the autumn.
+:::
 
 | Phrase | Notes |
 |---|---|
@@ -123,7 +145,6 @@ Ich werde nicht aufgeben.
 | {stack}`Ich träume davon, … zu … \| I dream of …-ing` | *davon* belongs to *träumen*; it is never left out |
 | {stack}`Wenn alles klappt, … \| If everything works out, …` | the main clause follows with the verb first |
 | {stack}`Hoffentlich klappt es. \| I hope it works out.` | short and common |
-| {stack}`Ich hoffe sehr, dass … \| I really hope that …` | for another person's action; recap from A2 |
 | {stack}`Ich würde gern … \| I'd like to …` | a wish, softer than a plan |
 | {stack}`Es wäre schön, wenn … \| It would be nice if …` | a wish about something not yet true |
 
@@ -244,7 +265,7 @@ Bis dahin arbeite ich am Wochenende in einem Café.
 : Until then I'll work in a café at the weekend.
 
 Bis dahin muss ich durchhalten.
-: Until then I have to hold on.
+: Until then I have to keep going.
 
 Zuerst muss ich das Abitur schaffen, dann kann ich mich bewerben.
 : First I have to pass my Abitur, then I can apply.
