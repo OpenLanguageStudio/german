@@ -32,9 +32,9 @@ max: Guten Tag! Meiner Meinung nach sollte die Innenstadt für Autos gesperrt we
 : Hello! In my opinion the city centre should be closed to cars.
 emilia: Warum denn?
 : Why is that?
-max: Die Luft ist schlecht, deshalb werden viele Menschen krank. Und die Straßen sind so voll, dass Radfahrer kaum Platz haben.
-: The air is bad, so many people get ill. And the streets are so full that cyclists hardly have any room.
-max: Außerdem wäre es leiser, und dadurch würden die Cafés draußen mehr Gäste bekommen.
+max: Die Luft ist schlecht, deshalb werden viele Menschen krank. Und die Straßen sind sehr voll, sodass Radfahrer kaum Platz haben.
+: The air is bad, so many people get ill. And the streets are very full, so that cyclists hardly have any room.
+max: Außerdem wäre es leiser und dadurch würden die Cafés draußen mehr Gäste bekommen.
 : Besides, it would be quieter, and as a result the cafés would get more customers outside.
 
 emilia: Aber die Geschäfte sagen, dass ihre Kunden dann wegbleiben. Und wie sollen ältere Leute ohne Auto in die Stadt kommen?
@@ -48,7 +48,7 @@ max: Lieferungen könnte man früh am Morgen erlauben. Dann bliebe die Stadt tag
 
 emilia: Sie glauben also, dass die Geschäfte nichts verlieren?
 : So you believe the shops would lose nothing?
-max: Am Anfang vielleicht schon. Aber wenn es weniger Autos gäbe, kämen mehr Fußgänger, und die kaufen auch ein.
+max: Am Anfang vielleicht schon. Aber wenn es weniger Autos gäbe, kämen mehr Fußgänger und die kaufen auch ein.
 : At the beginning perhaps they would. But if there were fewer cars, more pedestrians would come, and they shop too.
 emilia: Sie geben also zu, dass es am Anfang schwer wäre?
 : So you admit it would be hard at the beginning?
