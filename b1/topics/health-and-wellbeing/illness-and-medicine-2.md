@@ -49,7 +49,7 @@ myst:
 | Adjective | Example |
 |---|---|
 | {stack}`ansteckend \| contagious` | Eine Grippe ist {adj}`ansteckend`. |
-| {stack}`gebrochen \| broken` | Mit einem {adj}`gebrochenen` Knochen darf man nicht laufen. |
+| {stack}`gebrochen \| broken` | Mit einem {adj}`gebrochenen` Bein darf man nicht laufen. |
 | {stack}`chronisch \| chronic` | Eine {adj}`chronische` Krankheit dauert sehr lange. |
 
 :::{audio-examples}
@@ -99,8 +99,8 @@ Ein Kind bricht sich schnell einen Knochen, wenn es vom Baum fällt.
 Er ist vom Fahrrad gefallen und hat sich den Arm gebrochen.
 : He fell off his bike and broke his arm.
 
-Mit einem gebrochenen Knochen darf man nicht laufen.
-: With a broken bone you mustn't walk.
+Mit einem gebrochenen Bein darf man nicht laufen.
+: With a broken leg you mustn't walk.
 
 Ein Muskel wird stärker, wenn man ihn trainiert.
 : A muscle gets stronger when you train it.
@@ -208,7 +208,7 @@ Nach einer Verletzung sollte man den Muskel nicht zu früh trainieren.
 : After an injury you shouldn't train the muscle too early.
 
 Heute Nacht hat man einen Patienten in die Notaufnahme gebracht.
-: Tonight a patient was brought to the emergency room.
+: Last night someone brought a patient to the emergency room.
 
 Rufen Sie den Notarzt, wenn jemand stark blutet.
 : Call the emergency doctor if someone is bleeding heavily.
