@@ -77,7 +77,7 @@ Der Dieb hat zwei alte Filmkameras gestohlen.
 : The thief stole two old film cameras.
 
 Eine davon hat meinem Großvater gehört.
-: One of them had belonged to my grandfather.
+: One of them belonged to my grandfather.
 
 Meinen Laptop hat er auch mitgenommen.
 : He took my laptop as well.
@@ -104,7 +104,7 @@ Ein Beweis kann ein Fingerabdruck sein oder eine Kamera im Treppenhaus.
 : A piece of evidence can be a fingerprint or a camera in the stairwell.
 
 Eine Nachbarin hat einen Mann im Treppenhaus beobachtet.
-: A neighbour had watched a man in the stairwell.
+: A neighbour watched a man in the stairwell.
 
 Sie ist die wichtigste Zeugin in meinem Fall.
 : She is the most important witness in my case.
@@ -133,14 +133,14 @@ Ein Dieb stiehlt nicht immer teure Sachen, manchmal nimmt er nur ein Fahrrad.
 In Berlin werden jedes Jahr sehr viele Fahrräder gestohlen.
 : In Berlin a great many bikes are stolen every year.
 
-Meine Freundin Julia hat ihr Rad vor dem Bahnhof angeschlossen, und trotzdem war es weg.
-: My friend Julia locked her bike in front of the station, and it was gone all the same.
+Eine Freundin von mir hat ihr Rad vor dem Bahnhof angeschlossen, und trotzdem war es weg.
+: A friend of mine locked her bike in front of the station, and it was gone all the same.
 
-Ein Verbrecher ist jemand, der ein schweres Delikt begeht.
-: A criminal is someone who commits a serious offence.
+Ein Verbrecher ist jemand, der eine schwere Straftat begeht.
+: A criminal is someone who commits a serious crime.
 
-Ein Dieb ist nicht automatisch ein Verbrecher, so sagt man im Alltag.
-: A thief is not automatically a criminal, as people say in everyday speech.
+Nicht jeder Dieb ist ein gefährlicher Verbrecher.
+: Not every thief is a dangerous criminal.
 
 Ein Verdacht ist noch kein Beweis.
 : A suspicion is not yet proof.
@@ -157,8 +157,8 @@ Zwei Männer wurden gestern am Bahnhof festgenommen.
 Danach entscheidet ein Richter, wie es weitergeht.
 : After that a judge decides what happens next.
 
-Ein Richter ist unabhängig und darf nicht der Politik folgen.
-: A judge is independent and must not follow politics.
+Ein Richter ist unabhängig, auch von der Regierung.
+: A judge is independent, of the government too.
 
 Vor Gericht hat jeder das Recht auf einen Anwalt.
 : In court everyone has the right to a lawyer.
@@ -190,8 +190,8 @@ Ein Einbruch kann auch im Urlaub passieren, wenn die Wohnung leer ist.
 Deshalb bitten viele Leute einen Nachbarn, die Post zu holen.
 : That's why many people ask a neighbour to collect the post.
 
-Ich habe jetzt ein neues Schloss und eine zweite Tür.
-: I now have a new lock and a second door.
+Ich habe jetzt ein neues, sicheres Schloss an der Tür.
+: I now have a new, secure lock on the door.
 
 Meine Mutter wohnt zwei Straßen weiter und hat sich sehr erschrocken.
 : My mother lives two streets away and was very shocked.
