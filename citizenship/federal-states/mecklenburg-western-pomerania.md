@@ -22,7 +22,7 @@ myst:
 | {stack}`die Landeshauptstadt \| the state capital` | {stack}`die Landeshauptstädte \| the state capitals` |
 | {stack}`das Bundesland \| the federal state` | {stack}`die Bundesländer \| the federal states` |
 | {stack}`das Wappen \| the coat of arms` | {stack}`die Wappen \| the coats of arms` |
-| {stack}`der Stierkopf \| the bull's head` | {stack}`die Stierköpfe \| the bull's heads` |
+| {stack}`der Stierkopf \| the bull's head` | {stack}`die Stierköpfe \| the bulls' heads` |
 | {stack}`der Greif \| the griffin` | {stack}`die Greife \| the griffins` |
 | {stack}`die Krone \| the crown` | {stack}`die Kronen \| the crowns` |
 | {stack}`die Landesflagge \| the state flag` | {stack}`die Landesflaggen \| the state flags` |
@@ -40,7 +40,7 @@ myst:
 | Infinitiv | Perfekt | Präteritum |
 |---|---|---|
 | {stack}`liegen \| to lie, to be situated` | hat gelegen | lag |
-| {stack}`grenzen an \| to border on` | hat angegrenzt | grenzte an |
+| {stack}`grenzen an \| to border on` | hat gegrenzt | grenzte |
 | {stack}`wählen \| to elect, to vote` | hat gewählt | wählte |
 | {stack}`laufen \| to run, to walk` | ist gelaufen | lief |
 
@@ -67,20 +67,23 @@ Mecklenburg-Vorpommern gehörte früher zur DDR.
 Die Landeshauptstadt heißt Schwerin.
 : The state capital is called Schwerin.
 
-Das Wappen von Mecklenburg-Vorpommern hat zwei Tiere.
-: The coat of arms of Mecklenburg-Western Pomerania has two animals.
+Im Wappen von Mecklenburg-Vorpommern sind ein Stierkopf und ein Greif.
+: In the coat of arms of Mecklenburg-Western Pomerania there are a bull's head and a griffin.
 
-Da ist ein schwarzer Stierkopf mit einer Krone, für Mecklenburg.
-: There is a black bull's head with a crown, for Mecklenburg.
+Der schwarze Stierkopf mit einer Krone steht für Mecklenburg.
+: The black bull's head with a crown stands for Mecklenburg.
 
-Da ist auch ein roter Greif, für Vorpommern.
-: There is also a red griffin, for Western Pomerania.
+Der rote Greif steht für Vorpommern.
+: The red griffin stands for Western Pomerania.
+
+Das große Wappen hat vier Teile: zwei Stierköpfe, den Greif und einen roten Adler.
+: The large coat of arms has four parts: two bulls' heads, the griffin and a red eagle.
 
 Die Landesflagge ist blau, weiß, gelb und rot.
 : The state flag is blue, white, yellow and red.
 
-Das sind vier Streifen.
-: That makes four stripes.
+Die Flagge hat fünf Streifen, aber nur vier Farben.
+: The flag has five stripes but only four colours.
 
 Das Parlament heißt Landtag.
 : The parliament is called the Landtag.
