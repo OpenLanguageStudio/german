@@ -16,7 +16,7 @@ myst:
 
 To get something repaired in German, say what is broken, ask about the cost and the date, and follow what the repairer says.
 
-German does not say "I repair my phone" for work that someone else does. It says *Ich lasse mein Handy reparieren*: the speaker has it done. A repair shop, a caretaker who comes to the flat and a bike mechanic all work the same way. First a look at the fault, then a price, then a date. With a cheap item the repairer may say it is not worth it. Then [Return a faulty item](#b1-how-to-return-a-faulty-item) may be the better route. The register is *Sie*.
+For work that someone else does, German uses *lassen*, as English uses "have" or "get" ("I'm having my phone repaired"). A repair shop, a caretaker who comes to the flat and a bike mechanic all work the same way. First a look at the fault, then a price, then a date. With a cheap item the repairer may say it is not worth it. Then [Return a faulty item](#b1-how-to-return-a-faulty-item) may be the better route. The register is *Sie*.
 
 :::{admonition} When to use it
 :class: note
@@ -32,7 +32,7 @@ German does not say "I repair my phone" for work that someone else does. It says
 | {stack}`Ich möchte … reparieren lassen. \| I'd like to have … repaired.` | *lassen* is the main verb, *reparieren* goes to the end |
 | {stack}`Können Sie sich das mal ansehen? \| Could you take a look at this?` | *mal* makes the request lighter; *sich* belongs to *ansehen* |
 | {stack}`… geht seit … nicht mehr an. \| … hasn't turned on since …` | *seit* with the present tense: *seit gestern*, *seit einer Woche* |
-| {stack}`… ist heruntergefallen. \| … has been dropped.` | *herunterfallen* takes *sein* in the Perfekt, so it is *ist* and not *hat* |
+| {stack}`… ist heruntergefallen. \| … fell down.` | *herunterfallen* takes *sein* in the Perfekt, so it is *ist* and not *hat* |
 | {stack}`Ich habe … schon einmal reparieren lassen. \| I've already had … repaired once.` | in the Perfekt both verbs stand at the end |
 
 :::{ol-examples}
@@ -77,7 +77,7 @@ Der Filmtransport klemmt.
 : The film advance is stuck.
 
 Die Kamera ist heruntergefallen.
-: The camera was dropped.
+: The camera fell down.
 
 Das Objektiv ist seit dem Urlaub kaputt.
 : The lens has been broken since the holiday.
@@ -172,8 +172,8 @@ Kann ich es am Freitag abholen?
 Muss ich etwas anzahlen?
 : Do I have to pay anything in advance?
 
-Geben Sie mir Garantie auf die Reparatur?
-: Do you give me a guarantee on the repair?
+Gibt es auf die Reparatur Garantie?
+: Is there a guarantee on the repair?
 
 Rufen Sie mich bitte an, bevor Sie anfangen.
 : Please call me before you start.
@@ -184,7 +184,7 @@ Ich warte gern auf das Ersatzteil.
 
 ## Understanding the repairer
 
-A repairer says what has to be done, and says it with the [passive](#b1-grammar-passiv): the part is not the actor, the work is. *Muss ausgetauscht werden* is the passive with *müssen*. *Das Ersatzteil wird bestellt* is the plain passive. Both are common in a workshop. The repairer's verdict, whether it is worth it, is *Das lohnt sich nicht mehr*.
+A repairer says what has to be done, using the [passive](#b1-grammar-passiv). The sentence starts from the thing being worked on, and who does the work is left out. *Muss ausgetauscht werden* is the passive with *müssen*. *Das Ersatzteil wird bestellt* is the plain passive. Both are common in a workshop. The repairer's verdict, whether it is worth it, is *Das lohnt sich nicht mehr*.
 
 | Phrase | Notes |
 |---|---|
@@ -266,7 +266,7 @@ Auf die Reparatur gebe ich ein halbes Jahr Garantie.
 :class: note
 
 - *Ich möchte … reparieren lassen* is the way to say that someone else does the work. *Lassen* is the main verb and *reparieren* goes to the end.
-- Ask about the price in the Konjunktiv II: *Was würde das ungefähr kosten?* An *Kostenvoranschlag* is a written estimate.
+- Ask about the price in the Konjunktiv II: *Was würde das ungefähr kosten?* A *Kostenvoranschlag* is a written estimate.
 - *Lohnt sich die Reparatur noch?* is a fair question for an old or cheap item.
 - The repairer's *muss ausgetauscht werden* and *wird bestellt* are the passive.
 :::
