@@ -1,295 +1,356 @@
 ---
+target-title: Genitiv
+skills: [b1-nouns-and-adjectives]
+tags: [genitive case, declension]
 myst:
   html_meta:
-    description: "B1 German grammar: the genitive case - article forms, noun endings (-s/-es), adjective endings, and possession structures including proper names."
-    keywords: "german, german learning, b1, grammar, genitiv, genitive case, des der genitive, noun endings genitive, adjective endings genitive, possession german, annas buch"
-    "property=og:title": "Genitiv - The Genitive Case in German"
-    "property=og:description": "B1 German grammar: the genitive case - article forms, noun endings, adjective endings, and possession structures."
+    description: "The German genitive at B1: the articles des and der, the noun ending -s or -es, adjective endings, names with -s, and von with the dative in speech."
+    keywords: "german genitive, genitive case, genitiv, des der eines, genitive endings, annas wohnung, von dativ"
+    "property=og:title": "Genitiv: Genitive case"
+    "property=og:description": "The German genitive at B1: the articles des and der, the noun ending -s or -es, adjective endings, names with -s, and von with the dative in speech."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b1-grammar-genitiv)=
-# Genitiv
+# Genitive case
 
-The genitive case expresses that one thing belongs to, or is closely connected with, something else. In English you would say "the teacher's car" or "the end of the film" – German uses the genitive for both ideas. It turns up regularly in written German, news reports, and more formal speech.
+The genitive says whose something is or what it belongs to. It is the case of writing and of careful speech.
 
-Genitive prepositions such as *wegen*, *trotz*, *außerhalb*, and *während* follow the same article forms but are covered in separate articles.
-
----
-
-## Artikel im Genitiv
-
-The genitive has its own article forms. The most important change is for **masculine and neuter** nouns, which switch from their familiar nominative forms to *des* (definite) or *eines* (indefinite). Feminine and plural nouns both use *der* in the genitive.
-
-| | Maskulinum | Femininum | Neutrum | Plural |
-|---|---|---|---|---|
-| bestimmter Artikel | **des** | **der** | **des** | **der** |
-| unbestimmter Artikel | **eines** | **einer** | **eines** | – |
-| kein | **keines** | **keiner** | **keines** | **keiner** |
-| mein / dein / sein … | **meines** | **meiner** | **meines** | **meiner** |
-
-:::{note}
-*der* in the genitive (feminine/plural) looks the same as the masculine nominative *der*. Context and the noun's ending help you tell them apart.
-:::
+The genitive is the fourth case, after the nominative, the accusative and the [dative](#a1-grammar-cases-dativ) {level}`A1`. A noun in the genitive stands after the noun it belongs to, and its article changes. For example,
 
 :::{ol-examples}
-:presenters: emilia
+:presenters: arun
 Das ist das Auto {article}`des` Lehrers.
 : That is the teacher's car.
-
-Der Name {article}`der` Straße ist sehr alt.
-: The name of the street is very old.
-
-Das Ende {article}`eines` Buches bleibt oft im Gedächtnis.
-: The end of a book often stays in your memory.
-
-Das ist die Meinung {article}`meiner` Schwester.
-: That is my sister's opinion.
-
-Der Beginn {article}`des` Konzerts ist um 20 Uhr.
-: The start of the concert is at 8 pm.
-
-Die Ergebnisse {article}`der` Prüfungen werden morgen bekanntgegeben.
-: The results of the exams will be announced tomorrow.
 :::
 
----
+In everyday speech, *von* with the dative often takes the place of the genitive. In writing, the genitive stays.
 
-## Endungen der Nomen im Genitiv
-
-In the genitive case, **masculine and neuter nouns** receive a special ending, either **-s** or **-es**. Feminine and plural nouns do not change their form.
-
-**When to add -es:**
-
-- After monosyllabic nouns: *der Mann → des Mann**es***, *das Kind → des Kind**es***
-- After nouns ending in -s, -ß, -sch, -z, or -x: *der Fluss → des Fluss**es***, *das Gesetz → des Gesetz**es***
-
-**When to add -s:**
-
-- After polysyllabic nouns: *der Lehrer → des Lehrer**s***, *das Konzert → des Konzert**s***
-- After nouns ending in a vowel: *der Opa → des Opa**s***
-
-:::{ol-examples}
-:presenters: emilia
-Das Auto {article}`des` Lehrer**s** steht vor der Schule.
-: The teacher's car is parked in front of the school.
-
-Der Titel {article}`des` Buch**es** ist auf Englisch.
-: The title of the book is in English.
-
-Das Büro {article}`des` Chef**s** befindet sich im zweiten Stock.
-: The boss's office is on the second floor.
-
-Die Farbe {article}`des` Haus**es** gefällt mir nicht.
-: I don't like the color of the house.
-
-Das Thema {article}`des` Aufsatz**es** war sehr interessant.
-: The topic of the essay was very interesting.
-
-Der Geruch {article}`des` Kaffee**s** am Morgen ist wunderbar.
-: The smell of the coffee in the morning is wonderful.
+:::{admonition} Prerequisites
+:class: note
+- [Dative case](#a1-grammar-cases-dativ) {level}`A1`
+- [Adjective endings](#a2-grammar-adjectives-adjektivendungen) {level}`A2`
 :::
 
-:::{tip}
-If you are unsure whether to add -s or -es, say the word out loud. Adding -es to a long noun like *Konzert* would sound awkward (*des Konzert**es***), so -s is the better fit. With a short noun like *Haus*, the extra syllable -es makes it easier to pronounce.
+## Articles in the genitive
+
+:::{subtitle} Artikel im Genitiv
 :::
 
----
+In the genitive, the {term}`masculine` and the {term}`neuter` share one article, and the {term}`feminine` and the {term}`plural` share another. A masculine or neuter noun also takes an ending of its own. A feminine or plural noun does not change. Next to the {term}`nominative <nominative case>`, every column changes.
 
-## Adjektivendungen im Genitiv
+### *der*
 
-After **any article**, definite or indefinite, adjectives in the genitive always end in **-en**, regardless of gender or number. This makes the genitive adjective endings simpler to learn than in other cases.
-
-| | Maskulinum | Femininum | Neutrum | Plural |
+| Definite article | Masculine | Feminine | Neuter | Plural |
 |---|---|---|---|---|
-| nach dem bestimmten Artikel | des alt**en** Mannes | der alt**en** Frau | des alt**en** Kindes | der alt**en** Kinder |
-| nach einem unbestimmten / Possessivartikel | eines alt**en** Mannes | einer alt**en** Frau | eines alt**en** Kindes | meiner alt**en** Freunde |
-
-:::{note}
-The **-en** ending on genitive adjectives is completely consistent after all articles, no exceptions. Once you recognise a genitive article (*des*, *der*, *eines*, *meiner*…), you know the adjective that follows will end in **-en**.
-:::
+| Nominative | der | die | das | die |
+| Genitive | **des** | **der** | **des** | **der** |
 
 :::{ol-examples}
-:presenters: emilia
-Das ist die Meinung eines erfahren**en** Arztes.
-: That is the opinion of an experienced doctor.
-
-Die Adresse des neu**en** Mitarbeiters steht in der Liste.
-: The address of the new employee is on the list.
-
-Das Ergebnis meiner letzt**en** Prüfung war gut.
-: The result of my last exam was good.
-
-Die Geschichte eines klein**en** Kindes hat mich sehr berührt.
-: The story of a little child moved me deeply.
-
-Der Abschluss eines lang**en** Projekts ist immer erfreulich.
-: The completion of a long project is always satisfying.
-
-Das Ende des schön**en** Urlaubs kam viel zu schnell.
-: The end of the beautiful holiday came far too quickly.
+:presenters: arun
+Der Name {article}`der` Straße ist neu.
+: The name of the street is new.
 :::
 
----
+### *ein*
 
-## Besitz ausdrücken – Wortstellung und Eigennamen
+| Indefinite article | Masculine | Feminine | Neuter | Plural |
+|---|---|---|---|---|
+| Nominative | ein | eine | ein | – |
+| Genitive | **eines** | **einer** | **eines** | – |
 
-The standard way to express possession in German places the **owned noun first**, followed by the **genitive phrase** that shows who or what it belongs to.
-
-> Das Auto **des Lehrers** – The teacher's car  
-> Der Hund **meiner Nachbarin** – My neighbor's dog
-
-Putting the genitive phrase before the noun also works, but sounds more formal or literary:
-
-> **Des Lehrers** Auto – The teacher's car *(more formal)*
-
-For **proper names**, add **-s** directly to the name, no apostrophe:
-
-> **Annas** Buch – Anna's book  
-> **Tims** Fahrrad – Tim's bicycle
-
-If a name already ends in **-s, -ß, -x**, or **-z**, add an apostrophe instead of a second -s:
-
-> **Klaus'** Auto – Klaus's car  
-> **Max'** Idee – Max's idea
+*Kein* and the [possessive articles](#a1-grammar-articles-possessivartikel) {level}`A1` take the same endings as *ein*, and in the plural they take *-er*,
 
 :::{ol-examples}
-:presenters: emilia
-Das ist **Sarahs** neues Apartment.
-: That is Sarah's new apartment.
-
-**Peters** Vorschlag hat allen sehr gut gefallen.
-: Peter's suggestion was well received by everyone.
-
-Die Wohnung des neuen Mieters ist noch nicht renoviert.
-: The apartment of the new tenant has not been renovated yet.
-
-Das Fahrrad meines Bruders ist leider kaputt.
-: My brother's bike is unfortunately broken.
-
-Der Garten unserer Nachbarn ist sehr gepflegt.
-: Our neighbors' garden is very well-kept.
-
-**Max'** Präsentation war die beste im ganzen Kurs.
-: Max's presentation was the best in the whole course.
+:presenters: arun
+Das ist das Auto mein{article}`es` Vaters.
+: That is my father's car.
 :::
 
-:::{tip}
-In everyday spoken German, *von + Dativ* is widely used instead of the genitive: *das Auto von meinem Lehrer* instead of *das Auto des Lehrers*. Both are understood, but the genitive is preferred in writing and formal speech.
+### The noun ending
+
+A masculine or neuter noun in the genitive adds *-s*. It adds *-es* after one syllable or after a hissing sound (*-s, -ß, -sch, -z, -x*), because *-s* alone would be hard to say. A few masculine nouns take *-(e)n* instead, as the [n-declension](#b1-grammar-n-deklination) shows,
+
+:::{ol-examples}
+:presenters: arun
+Wo ist der Schlüssel des Haus{noun}`es`?
+: Where is the key to the house?
 :::
+
+and the genitive is also the case after a few prepositions, such as *wegen* "because of", which are on [Prepositions with the genitive](#b1-grammar-wegen-trotz).
 
 :::{audio-examples}
 :track: b1/grammar/genitiv
-:presenters: emilia
-:title: Genitiv
-:title-en: The Genitive Case
-:tags: genitive case
+:presenters: arun
+:title: Artikel im Genitiv
+:title-en: Articles in the genitive
+:tags: genitive case, definite article
+
+Das ist das Auto des Lehrers.
+: That is the teacher's car.
+
+Der Name der Straße ist neu.
+: The name of the street is new.
+
+Das Ende des Films war schön.
+: The end of the film was nice.
+
+Die Eltern der Kinder kommen heute.
+: The children's parents are coming today.
+
+Das ist das Büro des Chefs.
+: That is the boss's office.
+
+Wo ist der Schlüssel des Hauses?
+: Where is the key to the house?
+
+Die Farbe des Autos ist blau.
+: The colour of the car is blue.
+
+Der Anfang des Kurses ist um neun Uhr.
+: The start of the course is at nine o'clock.
+
+Die Mitte der Stadt ist schön.
+: The centre of the city is nice.
+
+Das ist die Wohnung eines Freundes.
+: That is a friend's flat.
+
+Das ist die Tasche einer Freundin.
+: That is a friend's bag.
+
+Der Preis eines Tickets ist hoch.
+: The price of a ticket is high.
+
+Das Ergebnis keines Tests war gut.
+: The result of no test was good.
 
 Das ist das Auto meines Vaters.
-: That's my father's car.
+: That is my father's car.
 
-Ist die Tür des Hauses nicht blau?
-: Isn't the door of the house blue?
+Die Wohnung meiner Schwester ist klein.
+: My sister's flat is small.
 
-Der Name der Straße ist Hauptstraße.
-: The name of the street is Hauptstraße.
+Das Zimmer meines Bruders ist groß.
+: My brother's room is big.
 
-Das Ende des Films war überraschend.
-: The end of the film was surprising.
+Das ist die Idee meiner Kollegin.
+: That is my colleague's idea.
 
-Die Farbe des Autos war rot.
-: The color of the car was red.
-
-Kennst du den Besitzer des Restaurants?
-: Do you know the owner of the restaurant?
-
-Die Mutter meines Freundes kommt aus Italien.
-: My friend's mother comes from Italy.
-
-Das Dach des Gebäudes wurde repariert.
-: The roof of the building was repaired.
-
-Wie ist die Qualität der Produkte?
-: How is the quality of the products?
-
-Der Preis des Tickets ist leider hoch.
-: The price of the ticket is unfortunately high.
-
-Berlin ist die Hauptstadt Deutschlands.
-: Berlin is the capital of Germany.
-
-Das Büro meines Chefs befindet sich im dritten Stock.
-: My boss's office is located on the third floor.
-
-Die Geschichte des Landes ist interessant.
-: The history of the country is interesting.
-
-Der Anfang des Jahres war kalt.
-: The beginning of the year was cold.
-
-Die Eltern der Kinder sind gerade im Urlaub.
-: The children's parents are currently on vacation.
-
-Die Kosten des Projekts sind stark gestiegen.
-: The costs of the project have increased significantly.
-
-Ist der Direktor der Schule wirklich so streng?
-: Is the director of the school really so strict?
-
-Die Bedeutung des Wortes war mir unklar.
-: The meaning of the word was unclear to me.
-
-Das Zimmer meiner Schwester ist groß.
-: My sister's room is big.
-
-Der Autor des Buches wurde weltbekannt.
-: The author of the book became world-famous.
-
-Die Länge des Kurses beträgt sechs Wochen.
-: The length of the course is six weeks.
-
-Die Meinung des Experten war wichtig.
-: The expert's opinion was important.
-
-Der Inhalt der Tasche ist wertvoll.
-: The contents of the bag are valuable.
-
-Die Freundin meines Sohnes hat Medizin studiert.
-: My son's girlfriend studied medicine.
+Der Anfang der Woche ist immer voll.
+: The start of the week is always busy.
 :::
 
----
+## Adjectives in the genitive
+
+:::{subtitle} Adjektive im Genitiv
+:::
+
+An adjective before a genitive noun takes *-en* after *der* and after *ein*, in every {term}`gender` and in the plural. The article already shows the genitive, so the adjective does not have to. The [A2 tables](#a2-grammar-adjectives-adjektivendungen) {level}`A2` stop at the dative, so the genitive is a new column with one ending in every cell.
+
+### After *der*
+
+| | Masculine | Feminine | Neuter | Plural |
+|---|---|---|---|---|
+| Nominative | der neue Arzt | die neue Praxis | das neue Auto | die neuen Schuhe |
+| Genitive | **des neuen** Arztes | **der neuen** Praxis | **des neuen** Autos | **der neuen** Schuhe |
+
+### After *ein*
+
+| | Masculine | Feminine | Neuter | Plural |
+|---|---|---|---|---|
+| Nominative | ein guter Arzt | eine gute Praxis | ein gutes Auto | keine guten Schuhe |
+| Genitive | **eines guten** Arztes | **einer guten** Praxis | **eines guten** Autos | **keiner guten** Schuhe |
+
+### With no article
+
+With no article, the genitive is rare and mostly written. A masculine or neuter noun shows the case with its *-s*, so the adjective takes *-en*. A feminine or plural noun has no ending of its own, so the adjective takes the *-er* of *der*,
+
+:::{ol-examples}
+:presenters: sarah
+Trotz schlecht{adj}`en` Wetters gehen wir spazieren.
+: Despite bad weather, we're going for a walk.
+
+Die Hilfe gut{adj}`er` Freunde ist wichtig.
+: The help of good friends is important.
+:::
+
+:::{audio-examples}
+:track: b1/grammar/genitiv-adjektive
+:presenters: sarah
+:title: Adjektive im Genitiv
+:title-en: Adjectives in the genitive
+:tags: genitive case, adjective
+
+Das ist die Meinung des neuen Arztes.
+: That is the new doctor's opinion.
+
+Die Adresse der neuen Praxis steht online.
+: The address of the new practice is online.
+
+Das ist die Farbe des alten Autos.
+: That is the colour of the old car.
+
+Die Namen der neuen Patienten stehen hier.
+: The names of the new patients are here.
+
+Die Tür des kleinen Zimmers ist offen.
+: The door of the small room is open.
+
+Der Preis der neuen Schuhe ist hoch.
+: The price of the new shoes is high.
+
+Das Ende des langen Tages war schön.
+: The end of the long day was nice.
+
+Das ist die Meinung eines guten Arztes.
+: That is the opinion of a good doctor.
+
+Das ist die Wohnung einer netten Frau.
+: That is the flat of a nice woman.
+
+Das Ergebnis meines letzten Tests war gut.
+: The result of my last test was good.
+
+Das ist die Idee meiner neuen Kollegin.
+: That is the idea of my new colleague.
+
+Die Nummer meiner alten Praxis steht hier.
+: The number of my old practice is here.
+
+Das Zimmer meiner kleinen Tochter ist oben.
+: My little daughter's room is upstairs.
+
+Trotz schlechten Wetters gehen wir spazieren.
+: Despite bad weather, we're going for a walk.
+
+Wegen schlechten Wetters bleiben wir zu Hause.
+: Because of bad weather, we're staying at home.
+
+Die Hilfe guter Freunde ist wichtig.
+: The help of good friends is important.
+
+Die Hilfe guter Nachbarn ist wichtig.
+: The help of good neighbours is important.
+:::
+
+## Names with *-s*
+
+:::{subtitle} Namen mit „-s“
+:::
+
+A name takes *-s* in the genitive and stands before the noun it belongs to, with no article and no apostrophe. After a name that already ends in *-s, -ß, -x* or *-z*, German writes an apostrophe and adds nothing. English writes *Anna's* with an apostrophe, and German does not,
+
+:::{ol-examples}
+:presenters: lukas
+{noun}`Annas` Wohnung ist klein.
+: Anna's flat is small.
+
+{noun}`Deniz'` Auto ist rot.
+: Deniz's car is red.
+:::
+
+## *von* + dative in speech
+
+:::{subtitle} „von“ + Dativ in der gesprochenen Sprache
+:::
+
+In speech, *von* with the dative says the same thing and is easier, because the noun does not need a genitive ending. The noun it belongs to comes first, as in the genitive,
+
+:::{ol-examples}
+:presenters: lukas
+Das ist das Auto {prep}`von` mein{dativ}`em` Bruder.
+: That is my brother's car.
+
+Das Handy {prep}`von` mein{dativ}`er` Mutter ist neu.
+: My mother's phone is new.
+:::
+
+and the same is true for names: *das Auto von Anna*. Writing and formal speech prefer the genitive.
+
+:::{audio-examples}
+:track: b1/grammar/genitiv-namen
+:presenters: lukas
+:title: Namen mit -s und von mit Dativ
+:title-en: Names with -s and von with the dative
+:tags: genitive case, dative case
+
+Das ist Annas Wohnung.
+: That is Anna's flat.
+
+Annas Wohnung ist klein.
+: Anna's flat is small.
+
+Deniz' Auto ist rot.
+: Deniz's car is red.
+
+Julias Fahrrad ist neu.
+: Julia's bike is new.
+
+Max' Idee ist gut.
+: Max's idea is good.
+
+Sarahs Praxis ist in Lichterfelde.
+: Sarah's practice is in Lichterfelde.
+
+Tobias' Büro ist in Adlershof.
+: Tobias's office is in Adlershof.
+
+Lanas Schule ist in Neukölln.
+: Lana's school is in Neukölln.
+
+Das ist das Auto von meinem Bruder.
+: That is my brother's car.
+
+Das ist die Wohnung von meiner Schwester.
+: That is my sister's flat.
+
+Das Handy von meiner Mutter ist neu.
+: My mother's phone is new.
+
+Der Hund von meinen Nachbarn ist laut.
+: My neighbours' dog is loud.
+
+Die Kinder von meiner Freundin sind nett.
+: My friend's children are nice.
+
+Ich habe die Nummer vom Lehrer.
+: I have the teacher's number.
+
+Der Anfang vom Film war lustig.
+: The start of the film was funny.
+
+Das Auto von Anna ist rot.
+: Anna's car is red.
+:::
 
 ## Summary
+
+:::{important}
+A genitive noun stands after the noun it belongs to, and its article shows the case: *das Auto **des** Lehrers*.
+:::
 
 :::{admonition} Key points
 :class: note
 
-- Masculine and neuter nouns use *des* (definite) or *eines*/*meines* (indefinite/possessive) in the genitive.
-- Feminine and plural nouns use *der* in the genitive.
-- **Masculine and neuter nouns** add **-s** or **-es** to their form in the genitive.
-- After any article, adjectives always end in **-en** in the genitive, for all genders.
-- Proper names form the genitive by adding **-s** directly – **no apostrophe**: *Annas Buch*, *Tims Auto*.
+- The {term}`genitive <genitive case>` articles are *des* for masculine and neuter, *der* for feminine and plural, and *eines*, *einer* for *ein*.
+- A masculine or neuter noun adds *-s*, or *-es* after one syllable or a hissing sound. Feminine and plural nouns do not change.
+- After *der* and *ein*, an adjective takes *-en* in every gender and in the plural.
+- A name takes *-s* with no apostrophe, and stands before the noun: *Annas Wohnung*.
+- In speech, *von* with the {term}`dative <dative case>` often replaces the genitive: *das Auto von meinem Bruder*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *Das Auto des Lehrer.* → Das Auto des Lehrer**s**. (Masculine nouns need -s or -es in the genitive)
-- *Das ist Annas' Buch.* → Das ist **Annas** Buch. (Proper names take -s with no apostrophe)
-- *Die Meinung **der** neuen Chefs.* → Die Meinung **des** neuen Chef**s**. (Masculine nouns use *des*, not *der*)
-- *Das Ende des Film.* → Das Ende des Film**s**. (The -s ending on the noun is required, don't drop it)
-- *Das Ergebnis einer gut**e** Arbeit.* → Das Ergebnis einer gut**en** Arbeit. (Adjectives always end in -en after a genitive article)
-- *Das Haus **von dem** Lehrer* passes in conversation, but in formal writing prefer *das Haus **des Lehrers***.
+- **Leaving the *-s* off a masculine or neuter noun.** The article *des* is not enough, because the noun ends in *-s* too. *\*das Auto des Lehrer* → das Auto des Lehrer**s**.
+- **Writing an apostrophe in a name.** German adds *-s* without one, unlike English. *\*Anna's Wohnung* → Anna**s** Wohnung.
 :::
-
----
 
 ## Related articles
 
 :::{related-articles}
 a1-grammar-articles-possessivartikel
-b1-grammar-wegen-trotz
-b1-grammar-zeitangaben-praepositionen
-b1-grammar-relativsaetze
+a2-grammar-adjectives-adjektivendungen
 :::
