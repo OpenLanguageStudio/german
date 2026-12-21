@@ -7,7 +7,7 @@ tags: [travel, phone calls, formal]
 myst:
   html_meta:
     description: "B1 German situation: Tobias phones the breakdown service from the motorway, says where he is and what happened, and asks about waiting time and towing."
-    keywords: "b1, car breakdown, breakdown service, Panne, Pannendienst, Autobahn, Seitenstreifen, abschleppen, Warndreieck, Motorhaube, Anspruch, Wartezeit"
+    keywords: "b1, car breakdown, breakdown service, Panne, Pannendienst, Autobahn, Seitenstreifen, abschleppen, Warndreieck, Motorhaube, Anspruch"
     "property=og:title": "Car breakdown"
     "property=og:description": "B1 German situation: Tobias phones the breakdown service from the motorway, says where he is and what happened, and asks about waiting time and towing."
     "property=og:type": "article"
