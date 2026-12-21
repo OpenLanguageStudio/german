@@ -1,4 +1,4 @@
-_commit: v0.1.0
+_commit: v0.2.1
 _src_path: gh:OpenLanguageStudio/coursebook-template
 coverage_detail: from the first words to formal and precise German
 custom_roles:
@@ -17,7 +17,6 @@ custom_roles:
 - subj
 - dativ
 - akk
-engine_version: v0.36.0
 language: German
 language_code: de
 levels:

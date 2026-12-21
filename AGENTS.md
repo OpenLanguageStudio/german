@@ -26,9 +26,9 @@ The German coursebook for Open Language. Content only: articles in the level dir
 
 ## Files shared by every coursebook
 
-Every Open Language coursebook is built from the [coursebook template](https://github.com/OpenLanguageStudio/coursebook-template), so the files below are the same in each one, apart from the language's name: this file, `README.md`, `LICENSE`, `conf.py`, `.gitignore`, `.vscode/tasks.json`, the issue forms and the workflows in `.github/`. Change them in the template, so that every coursebook gets the change. `.copier-answers.yml` records the template release this repository is on. Every Monday the Template update workflow opens a pull request when a newer release exists.
+Every Open Language coursebook is built from the [coursebook template](https://github.com/OpenLanguageStudio/coursebook-template), so the files below are the same in each one, apart from the language's name: this file, `README.md`, `LICENSE`, `conf.py`, `pyproject.toml`, `.gitignore`, `.vscode/tasks.json`, the issue forms and the workflows in `.github/`. `pyproject.toml` pins the `open-language` release, so every coursebook is checked and built with the same one; `uv.lock` follows it. Change them in the template, so that every coursebook gets the change. `.copier-answers.yml` records the template release this repository is on. Every Monday the Template update workflow opens a pull request when a newer release exists. When the new release needs pages changed, the checks fail on that pull request, and the page changes are pushed to its branch.
 
-Everything else belongs to this coursebook: the articles, `index.md`, `terminology.md`, `open-language.yml`, `glossary-terms.yml`, `track-tags.yml`, `standards/writing-de.md` and `pyproject.toml`, which pins the `open-language` release.
+Everything else belongs to this coursebook: the articles, `index.md`, `glossary.md`, `open-language.yml`, `glossary-terms.yml`, `track-tags.yml` and `standards/writing-de.md`.
 
 ## Review
 
