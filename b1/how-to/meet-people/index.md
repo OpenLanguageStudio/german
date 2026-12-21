@@ -12,4 +12,6 @@ Giving an opinion, joining a discussion, sharing feelings and making a guess.
 
 give-an-opinion
 join-a-discussion
+make-a-guess
+share-your-feelings
 ```
