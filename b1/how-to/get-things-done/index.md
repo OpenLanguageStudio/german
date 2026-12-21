@@ -11,5 +11,6 @@ Offices, detailed messages, a short presentation, instructions, missing words an
 :maxdepth: 1
 
 deal-with-an-office
+give-a-short-presentation
 leave-and-take-detailed-messages
 ```
