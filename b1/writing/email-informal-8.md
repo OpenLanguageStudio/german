@@ -1,11 +1,11 @@
 ---
 target-title: Ein Film- oder Buchtipp
-tags: [email, media, opinions]
+tags: [email, informal, media, opinions]
 skills: [b1-talk-about-life]
 myst:
   html_meta:
     description: "B1 writing: an email recommending a film or book in German. Ich habe gerade … gelesen und muss dir davon schreiben, Besonders beeindruckt hat mich …"
-    keywords: "german, b1, writing, recommending a book, recommend a film in german, besonders beeindruckt hat mich, das ist genau das richtige für dich"
+    keywords: "german, b1, writing, recommending a book, besonders beeindruckt hat mich, das ist genau das richtige für dich"
     "property=og:title": "Recommending a film or book"
     "property=og:description": "B1 writing: an email recommending a film or book in German. Ich habe gerade … gelesen und muss dir davon schreiben, Besonders beeindruckt hat mich …"
     "property=og:type": "article"
@@ -16,14 +16,14 @@ myst:
 
 Recommending a book or a film by email tells a friend what it is, what it is about and why they will like it.
 
-The email has four moves: what you have just seen or read, what it is about, what impressed you and why it suits your friend. The plot is told in the present tense. [Retell a film or book](#b1-how-to-retell-a-film-or-book) teaches how, with *Es geht um …* and *Ich kann dir … nur empfehlen*. A [relative clause](#b1-grammar-relativsaetze) describes a person: *eine Frau, die …*. The reason your friend will like it comes with *weil*, as in [reason](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv-reason). For opinion words, see [Give an opinion](#b1-how-to-give-an-opinion). Between good friends the email uses *du*.
+The email has four moves: what the writer has seen or read, what it is about, what impressed them and why it suits the friend. The plot is told in the present tense. [Retell a film or book](#b1-how-to-retell-a-film-or-book) teaches how, with *Es geht um …* and *Ich kann dir … nur empfehlen*. A [relative clause](#b1-grammar-relativsaetze) describes a person: *eine Frau, die …*. The reason the friend will like it comes with *weil*, as in [reason](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv-reason). For opinion words, see [Give an opinion](#b1-how-to-give-an-opinion). Between good friends the email uses *du*.
 
 ## Building blocks
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Ich habe gerade … gelesen und muss dir davon schreiben. \| I've just read … and have to write to you about it.` | the opening; *gesehen* for a film or a series |
-| {stack}`Besonders beeindruckt hat mich … \| What impressed me most was …` | the thing that impressed you is the subject and comes last: *…, wie die Autorin erzählt* |
+| {stack}`Besonders beeindruckt hat mich … \| What impressed me most was …` | the thing that impressed the writer is the subject and comes last: *…, wie die Autorin erzählt* |
 | {stack}`Das ist genau das Richtige für dich, weil … \| It's just right for you because …` | the reason is a *weil* clause with the verb at the end |
 | {stack}`Ich bin gespannt, was du sagst! \| I'm curious what you'll say!` | a friendly last line that asks for an answer |
 
@@ -42,7 +42,7 @@ Arun says what he has read and tells the plot in the present tense, with a relat
 :title-en: A film or book tip
 :mode: passage
 :display: inline
-:tags: email, media, informal
+:tags: email, informal, media, opinions
 
 Liebe Maria,
 
