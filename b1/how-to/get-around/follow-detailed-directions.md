@@ -251,7 +251,7 @@ Siehst du das Fahrrad vor der Tür?
 Dann bist du richtig.
 : Then you're in the right place.
 
-Da hängt ein Schild, aber der Name ist abgeblättert.
+Da hängt ein Schild, aber der Name ist kaum zu lesen.
 : There's a sign, but the name has peeled off.
 
 Du kannst es nicht verfehlen.
