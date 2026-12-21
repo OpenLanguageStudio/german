@@ -82,7 +82,7 @@ Sie sind bei einer Firma oder bei einer Behörde beschäftigt.
 : They work for a company or for an authority.
 
 Nur wenige Menschen sind selbstständig.
-: Only few people are self-employed.
+: Only a few people are self-employed.
 
 Ich bin angestellt, bei einer Firma in Adlershof.
 : I am employed, at a company in Adlershof.
@@ -94,7 +94,7 @@ Man hat die besten Chancen auf einen gut bezahlten Arbeitsplatz, wenn man gut au
 : You have the best chances of a well-paid job if you are well trained.
 
 Eine gute Ausbildung ist also wichtig.
-: A good training is therefore important.
+: Good training is therefore important.
 
 Junge Leute suchen eine Lehrstelle. Sie müssen sich bewerben.
 : Young people look for an apprenticeship place. They have to apply.
