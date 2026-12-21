@@ -5,7 +5,7 @@ skills: [b1-get-things-done]
 myst:
   html_meta:
     description: "B1 writing: a short job application email in German. Ich bewerbe mich um die Stelle als …, Seit … arbeite ich als … and Meinen Lebenslauf finden Sie im Anhang."
-    keywords: "german, b1, writing, job application email, bewerbung per e-mail, ich bewerbe mich um die stelle, bewerbung schreiben"
+    keywords: "german, b1, writing, job application email, ich bewerbe mich um die stelle"
     "property=og:title": "Applying for a job"
     "property=og:description": "B1 writing: a short job application email in German. Ich bewerbe mich um die Stelle als …, Seit … arbeite ich als … and Meinen Lebenslauf finden Sie im Anhang."
     "property=og:type": "article"
@@ -16,7 +16,7 @@ myst:
 
 A short job application email names the post, says who the writer is and why they fit, and ends with the wish for an interview. The CV goes in the attachment.
 
-The email makes five moves. It names the post and where you saw it. It says who you are now and gives one or two pieces of experience. It ends with why this job and the wish for an interview. A full German *Anschreiben* is longer and more formal. This page shows the short email that learners really need for a student job, a work placement or a part-time post. The verb is *sich bewerben um* with the accusative: you apply *um* the post (see [Verbs with prepositions](#b1-grammar-verben-mit-praepositionen)). The words for the field are in [Job applications](#a2-topics-job-applications-1), and the interview itself is in [Job interview](#a2-topics-job-interview).
+The email makes five moves. It names the post and where the writer saw it. It says who the writer is now and gives one or two pieces of experience. It ends with why this job and the wish for an interview. A full German *Anschreiben* is longer and more formal. This page shows the short email that learners really need for a student job, a work placement or a part-time post. The verb *sich bewerben* is one of the [verbs with prepositions](#b1-grammar-verben-mit-praepositionen) and takes *um* with the accusative. The words for the field are in [Job applications](#a2-topics-job-applications-1), and the interview itself is in [Job interview](#a2-topics-job-interview).
 
 ## Building blocks
 
@@ -83,7 +83,7 @@ Lukas mentions his working-student job, because it shows that he can explain cod
 :track: b1/writing/email-formal-9-tutor
 :presenters: lukas
 :title: Eine Stelle als Tutor
-:title-en: A student job
+:title-en: A post as a tutor
 :mode: passage
 :display: inline
 :tags: email, work, formal
@@ -126,7 +126,7 @@ Roman applies for something that fits his own work, so he can be short about his
 :track: b1/writing/email-formal-9-course
 :presenters: roman
 :title: Ein Abendkurs für Fotografie
-:title-en: A part-time post
+:title-en: An evening course in photography
 :mode: passage
 :display: inline
 :tags: email, work, formal
@@ -137,7 +137,7 @@ Sehr geehrte Frau Krämer,
 
 auf Ihrer Website habe ich gelesen, dass Sie einen Kursleiter für einen Abendkurs in analoger Fotografie suchen. Ihre Anzeige hat mich sehr angesprochen. Ich bewerbe mich um die Stelle als Kursleiter.
 
-Ich habe an der Universität der Künste Fotografie studiert. Seit mehreren Jahren arbeite ich als freiberuflicher Fotograf. Am liebsten fotografiere ich mit alten Filmkameras, und ich habe eine eigene Dunkelkammer. Ich möchte zeigen, wie man Filme entwickelt und Bilder selbst abzieht.
+Ich habe an der Universität der Künste Fotografie studiert. Seit mehreren Jahren arbeite ich als freiberuflicher Fotograf. Am liebsten fotografiere ich mit alten Filmkameras und ich habe eine eigene Dunkelkammer. Ich möchte zeigen, wie man Filme entwickelt und Bilder selbst abzieht.
 
 Meinen Lebenslauf finden Sie im Anhang. Über eine Einladung zu einem Vorstellungsgespräch würde ich mich sehr freuen.
 
@@ -162,8 +162,8 @@ Roman Petrenko
 :::{admonition} Key points
 :class: note
 
-- The moves in order: the post, who you are, your experience, why you, the wish for an interview.
-- Keep it short, and put the CV in the attachment.
+- The moves in order: the post, who the writer is, some experience, why this job, the wish for an interview.
+- The email stays short, and the CV goes in the attachment.
 - End with *Über eine Einladung … würde ich mich sehr freuen.*
 :::
 
