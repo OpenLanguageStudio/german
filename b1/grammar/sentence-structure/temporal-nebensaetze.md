@@ -310,8 +310,8 @@ Sie hören Radio, während sie essen.
 Ich habe geduscht, während du gekocht hast.
 : I had a shower while you were cooking.
 
-Während Lana in der Schule ist, arbeite ich in der Praxis.
-: While Lana is at school, I work at the practice.
+Während Lana klein war, arbeitete ich im Krankenhaus.
+: While Lana was small, I worked in a hospital.
 
 Er hat ferngesehen, während sie das Essen gemacht hat.
 : He watched television while she made dinner.
