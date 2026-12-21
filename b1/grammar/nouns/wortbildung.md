@@ -5,7 +5,7 @@ tags: [gender, declension]
 myst:
   html_meta:
     description: "German word formation at B1: nouns with -heit, -keit and -ung, verbs as nouns, -chen, and adjectives with -ig, -lich, -isch, -bar and -los."
-    keywords: "german word formation, wortbildung, heit keit, nouns with ung, das kochen, chen diminutive, adjective suffixes, bar los"
+    keywords: "german word formation, wortbildung, heit keit, nouns with ung, das kochen, diminutive, bar los"
     "property=og:title": "Wortbildung: Word formation"
     "property=og:description": "German word formation at B1: nouns with -heit, -keit and -ung, verbs as nouns, -chen, and adjectives with -ig, -lich, -isch, -bar and -los."
     "property=og:type": "article"
@@ -17,7 +17,7 @@ myst:
 
 German word formation builds new words from words a learner already knows. The ending tells the word class, and often the gender too.
 
-At B1, many new words are built from a word you know, such as *frei* "free" and *die Freiheit* "freedom". A1 gave the endings *-ung* and *-chen* only as clues to [gender](#a1-grammar-other-nomen-genus-plural) {level}`A1`. Here they also give the meaning. A noun with *-heit*, *-keit* or *-ung* is always {term}`feminine`, and a noun with *-chen* is always {term}`neuter`. For example,
+At B1, many new words are built from a known word, such as *frei* "free" and *die Freiheit* "freedom". A1 gave the endings *-ung* and *-chen* only as clues to [gender](#a1-grammar-other-nomen-genus-plural) {level}`A1`. Here they also give the meaning. A noun with *-heit*, *-keit* or *-ung* is always {term}`feminine`, and a noun with *-chen* is always {term}`neuter`. For example,
 
 :::{ol-examples}
 :presenters: sam
@@ -32,7 +32,7 @@ Die {noun}`Freiheit` ist mir wichtig.
 :::{subtitle} Nomen mit „-heit“ & „-keit“
 :::
 
-These two endings turn an adjective into a noun that names the quality. *Sicher* "safe" becomes *die Sicherheit* "safety". The ending *-keit* follows adjectives that end in *-ig*, *-lich* or *-bar*, as in *möglich* and *die Möglichkeit* "possibility". The ending *-heit* follows every other adjective. Both nouns are feminine, and the {term}`plural` ends in *-en*: *die Möglichkeiten*.
+These two endings turn an adjective into a noun that names the quality. *Sicher* "safe" becomes *die Sicherheit* "safety". The ending *-keit* follows adjectives that end in *-ig*, *-lich* or *-bar*, as in *möglich* and *die Möglichkeit* "possibility". The ending *-heit* follows most other adjectives, above all short ones. Both nouns are feminine, and the {term}`plural` ends in *-en*: *die Möglichkeiten*.
 
 :::{ol-examples}
 :presenters: sam
@@ -84,7 +84,7 @@ Wir sprechen über die Freiheit.
 : We're talking about freedom.
 
 Ich habe keine Möglichkeit.
-: I have no possibility.
+: I have no option.
 
 Die Dankbarkeit war groß.
 : The gratitude was great.
@@ -164,7 +164,7 @@ Wir haben eine neue Wohnung.
 :::{subtitle} Verben als Nomen
 :::
 
-Any {term}`infinitive` can become a noun with *das* and a capital letter: *kochen* "cook" becomes *das Kochen* "cooking". It is always neuter and has no plural. Two forms are very common. *Beim* is *bei dem* and means "while doing", and *zum* is *zu dem* and means "for doing",
+Any {term}`infinitive` can become a noun with *das* and a capital letter: *kochen* "cook" becomes *das Kochen* "cooking". It is always neuter and usually has no plural. Two forms are very common. *Beim* is *bei dem* and means "while doing", and *zum* is *zu dem* and means "for doing",
 
 :::{ol-examples}
 :presenters: lukas
@@ -230,7 +230,7 @@ Beim Essen spreche ich nicht.
 :::{subtitle} Kleine Dinge mit „-chen“
 :::
 
-The ending *-chen* makes a noun small or dear: *das Haus* becomes *das Häuschen* "little house". The vowel *a*, *o*, *u* or *au* of the stem takes an {term}`umlaut`, and a final *-e* drops: *die Katze* becomes *das Kätzchen*. The noun is always neuter, whatever the first noun was, and the plural has no ending: *die Kätzchen*.
+The ending *-chen* makes a diminutive, a noun for something small or dear: *das Haus* becomes *das Häuschen* "little house". The vowel *a*, *o*, *u* or *au* of the stem takes an {term}`umlaut`, and a final *-e* drops: *die Katze* becomes *das Kätzchen*. The noun is always neuter, whatever the first noun was, and the plural has no ending: *die Kätzchen*.
 
 :::{ol-examples}
 :presenters: maria
@@ -297,7 +297,7 @@ Five endings build adjectives. Each one adds a meaning to the word it is built f
 | *-bar* | verb | "can be done", so *trinken* gives *trinkbar* |
 | *-los* | noun | "without", so *die Arbeit* gives *arbeitslos* |
 
-Describing a thing by its features is one way to [explain a missing word](#b1-how-to-explain-a-word-you-dont-know): something that can be eaten is *essbar*,
+Describing a thing by its features is one way to [explain a missing word](#b1-how-to-explain-a-word-you-dont-know), and *-bar* and *-los* are useful for it,
 
 :::{ol-examples}
 :presenters: arun
