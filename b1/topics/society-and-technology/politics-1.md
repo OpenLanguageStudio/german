@@ -62,8 +62,8 @@ myst:
 Ich lese jeden Morgen die Zeitung, mit einem Wörterbuch und einer Tasse Tee.
 : I read the newspaper every morning, with a dictionary and a cup of tea.
 
-Am meisten Wörter lerne ich auf den Seiten über Politik.
-: I learn the most words on the pages about politics.
+Die meisten neuen Wörter lerne ich auf den Seiten über Politik.
+: I learn the most new words on the pages about politics.
 
 Dort stehen viele lange Wörter, die ich noch nicht kenne.
 : There are many long words there that I don't know yet.
@@ -110,8 +110,8 @@ Er hat mir die Hand gegeben, aber ich durfte ihn nicht wählen.
 Nach der Wahl muss man eine Regierung bilden.
 : After the election a government has to be formed.
 
-Eine Partei regiert nur, wenn sie die Mehrheit im Parlament hat.
-: A party only governs if it has the majority in parliament.
+Eine Partei kann allein regieren, wenn sie die Mehrheit im Parlament hat.
+: A party can govern alone if it has the majority in parliament.
 
 Oft haben zwei oder drei Parteien zusammen die Mehrheit.
 : Often two or three parties together have the majority.
@@ -158,8 +158,8 @@ Letzten Samstag haben tausend Menschen vor dem Rathaus demonstriert.
 Der Protest war friedlich, und die Polizei hat nur zugesehen.
 : The protest was peaceful, and the police just watched.
 
-In Deutschland darf man sich versammeln, wenn man die Versammlung anmeldet.
-: In Germany you may assemble if you register the assembly.
+Eine Versammlung auf der Straße muss man vorher bei der Polizei anmelden.
+: An assembly on the street has to be registered with the police beforehand.
 
 Eine Versammlung kann klein oder groß sein, im Saal oder auf der Straße.
 : An assembly can be small or big, in a hall or on the street.
@@ -185,8 +185,8 @@ Meine Kollegen sagen: Politik ist wie Cricket, man versteht sie erst nach Jahren
 Das stimmt, denn bei beiden gibt es viele Regeln und lange Pausen.
 : That's true, because in both there are many rules and long breaks.
 
-Mit meinem Freund Tobias diskutiere ich oft über Politik.
-: I often discuss politics with my friend Tobias.
+Mit meinem Kollegen Tobias diskutiere ich oft über Politik.
+: I often discuss politics with my colleague Tobias.
 
 Wir sind nicht immer einer Meinung, aber wir bleiben Freunde.
 : We don't always agree, but we stay friends.
