@@ -5,7 +5,7 @@ tags: [genitive case, declension]
 myst:
   html_meta:
     description: "The German genitive at B1: the articles des and der, the noun ending -s or -es, adjective endings, names with -s, and von with the dative in speech."
-    keywords: "german genitive, genitive case, genitiv, des der eines, genitive endings, annas wohnung, von dativ"
+    keywords: "genitive case, genitiv, annas wohnung, von dativ"
     "property=og:title": "Genitiv: Genitive case"
     "property=og:description": "The German genitive at B1: the articles des and der, the noun ending -s or -es, adjective endings, names with -s, and von with the dative in speech."
     "property=og:type": "article"
@@ -25,7 +25,7 @@ Das ist das Auto {article}`des` Lehrers.
 : That is the teacher's car.
 :::
 
-In everyday speech, *von* with the dative often takes the place of the genitive. In writing, the genitive stays.
+In everyday speech, *von* with the dative often takes the place of the genitive. In writing, the genitive stays. The genitive also follows a few {term}`prepositions <preposition>`, such as *wegen* "because of", which have their own page, [Prepositions with the genitive](#b1-grammar-wegen-trotz).
 
 :::{admonition} Prerequisites
 :class: note
@@ -70,7 +70,7 @@ Das ist das Auto mein{article}`es` Vaters.
 
 ### The noun ending
 
-A masculine or neuter noun in the genitive adds *-s*. It adds *-es* after one syllable or after a hissing sound (*-s, -ß, -sch, -z, -x*), because *-s* alone would be hard to say. A few masculine nouns take *-(e)n* instead, as the [n-declension](#b1-grammar-n-deklination) shows,
+A masculine or neuter noun in the genitive adds *-s*. It adds *-es* after one syllable or after a hissing sound (*-s, -ß, -sch, -z, -x*), because *-s* alone would be hard to say,
 
 :::{ol-examples}
 :presenters: arun
@@ -78,7 +78,7 @@ Wo ist der Schlüssel des Haus{noun}`es`?
 : Where is the key to the house?
 :::
 
-and the genitive is also the case after a few prepositions, such as *wegen* "because of", which are on [Prepositions with the genitive](#b1-grammar-wegen-trotz).
+A few masculine nouns take *-(e)n* instead, as the [n-declension](#b1-grammar-n-deklination) shows.
 
 :::{audio-examples}
 :track: b1/grammar/genitiv
@@ -123,8 +123,8 @@ Das ist die Tasche einer Freundin.
 Der Preis eines Tickets ist hoch.
 : The price of a ticket is high.
 
-Das Ergebnis keines Tests war gut.
-: The result of no test was good.
+Der Garten unserer Nachbarn ist schön.
+: Our neighbours' garden is nice.
 
 Das ist das Auto meines Vaters.
 : That is my father's car.
@@ -240,7 +240,7 @@ Die Hilfe guter Nachbarn ist wichtig.
 :::{subtitle} Namen mit „-s“
 :::
 
-A name takes *-s* in the genitive and stands before the noun it belongs to, with no article and no apostrophe. After a name that already ends in *-s, -ß, -x* or *-z*, German writes an apostrophe and adds nothing. English writes *Anna's* with an apostrophe, and German does not,
+A name takes *-s* in the genitive and stands before the noun it belongs to, with no article. The usual spelling has no apostrophe, unlike English *Anna's*. After a name that already ends in *-s, -ß, -x* or *-z*, German writes an apostrophe and adds nothing,
 
 :::{ol-examples}
 :presenters: lukas
@@ -256,18 +256,21 @@ A name takes *-s* in the genitive and stands before the noun it belongs to, with
 :::{subtitle} „von“ + Dativ in der gesprochenen Sprache
 :::
 
-In speech, *von* with the dative says the same thing and is easier, because the noun does not need a genitive ending. The noun it belongs to comes first, as in the genitive,
+In speech, *von* with the dative says the same thing and is easier, because the noun does not need a genitive ending. The noun it belongs to comes first, as in the genitive, and a name works the same way,
 
 :::{ol-examples}
 :presenters: lukas
-Das ist das Auto {prep}`von` mein{dativ}`em` Bruder.
-: That is my brother's car.
+Das ist das Auto {prep}`von` mein{dativ}`em` Onkel.
+: That is my uncle's car.
 
 Das Handy {prep}`von` mein{dativ}`er` Mutter ist neu.
 : My mother's phone is new.
+
+Das Auto {prep}`von` Anna ist rot.
+: Anna's car is red.
 :::
 
-and the same is true for names: *das Auto von Anna*. Writing and formal speech prefer the genitive.
+Writing and formal speech prefer the genitive.
 
 :::{audio-examples}
 :track: b1/grammar/genitiv-namen
@@ -291,8 +294,8 @@ Julias Fahrrad ist neu.
 Max' Idee ist gut.
 : Max's idea is good.
 
-Sarahs Praxis ist in Lichterfelde.
-: Sarah's practice is in Lichterfelde.
+Sarahs Praxis ist in Steglitz.
+: Sarah's practice is in Steglitz.
 
 Tobias' Büro ist in Adlershof.
 : Tobias's office is in Adlershof.
@@ -300,8 +303,8 @@ Tobias' Büro ist in Adlershof.
 Lanas Schule ist in Neukölln.
 : Lana's school is in Neukölln.
 
-Das ist das Auto von meinem Bruder.
-: That is my brother's car.
+Das ist das Auto von meinem Onkel.
+: That is my uncle's car.
 
 Das ist die Wohnung von meiner Schwester.
 : That is my sister's flat.
@@ -337,7 +340,7 @@ A genitive noun stands after the noun it belongs to, and its article shows the c
 - The {term}`genitive <genitive case>` articles are *des* for masculine and neuter, *der* for feminine and plural, and *eines*, *einer* for *ein*.
 - A masculine or neuter noun adds *-s*, or *-es* after one syllable or a hissing sound. Feminine and plural nouns do not change.
 - After *der* and *ein*, an adjective takes *-en* in every gender and in the plural.
-- A name takes *-s* with no apostrophe, and stands before the noun: *Annas Wohnung*.
+- A name takes *-s*, usually with no apostrophe, and stands before the noun: *Annas Wohnung*.
 - In speech, *von* with the {term}`dative <dative case>` often replaces the genitive: *das Auto von meinem Bruder*.
 :::
 
@@ -345,7 +348,6 @@ A genitive noun stands after the noun it belongs to, and its article shows the c
 :class: caution
 
 - **Leaving the *-s* off a masculine or neuter noun.** The article *des* is not enough, because the noun ends in *-s* too. *\*das Auto des Lehrer* → das Auto des Lehrer**s**.
-- **Writing an apostrophe in a name.** German adds *-s* without one, unlike English. *\*Anna's Wohnung* → Anna**s** Wohnung.
 :::
 
 ## Related articles
