@@ -115,9 +115,6 @@ Futur I is the better choice for a promise and for a prediction. *Werden* makes 
 :presenters: lukas
 Ich {verb}`werde` nie wieder zu spät {verb}`kommen`.
 : I'll never be late again.
-
-Es {verb}`wird` morgen bestimmt {verb}`regnen`.
-: It will definitely rain tomorrow.
 :::
 
 Futur I also fits a plan or a goal further ahead, so it helps to [talk about goals](#b1-how-to-talk-about-goals-and-purpose). For example,

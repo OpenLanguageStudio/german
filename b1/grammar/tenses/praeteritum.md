@@ -35,7 +35,7 @@ Sie {verb}`öffnete` leise die Tür.
 :::{subtitle} Regelmäßige Verben
 :::
 
-A {term}`regular verb` keeps its {term}`verb stem` and adds *-te* and the ending. The endings are the same as for the [modal verbs in the past](#a2-grammar-verbs-modalverben-praeteritum). After a stem that ends in *-t* or *-d*, and after most stems that end in a consonant and *-n*, such as *öffn-* and *regn-*, an *-e* comes first, so that the word can be said: *arbeitete*, not *arbeitte*.
+A {term}`regular verb` keeps its {term}`verb stem` and adds *-te* and the ending. The endings are the same as for the [modal verbs in the past](#a2-grammar-verbs-modalverben-praeteritum). After a stem that ends in *-t* or *-d*, an *-e* comes first, so that the word can be said: *arbeitete*, not *arbeitte*. Most stems that end in a consonant and *-n*, such as *öffn-* and *regn-*, take it too.
 
 | | spielen | kaufen | arbeiten |
 |---|---|---|---|
