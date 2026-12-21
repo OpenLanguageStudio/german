@@ -17,7 +17,7 @@ myst:
 
 German adjectives as nouns name people, as in *der Deutsche* and *die Bekannte*. They are written with a capital letter and keep their adjective endings.
 
-The noun *Deutsche* is the adjective *deutsch* "German" with a capital letter. It names a person, and it still changes its ending with the article, as an adjective does. *Der Deutsche* "the German man" becomes *ein Deutscher* "a German man", with *-r* where *ein* has no ending. The same holds for {term}`participles` used as nouns, such as *die Angestellte* "the employee". For example,
+The noun *Deutsche* is the adjective *deutsch* "German" with a capital letter. It names a person, and it still changes its ending with the article, as an adjective does. *Der Deutsche* "the German man" becomes *ein Deutscher* "a German man", with *-r* where *ein* has no ending. The same holds for {term}`participles <past participle>` used as nouns, such as *die Angestellte* "the employee". For example,
 
 :::{ol-examples}
 :presenters: deniz

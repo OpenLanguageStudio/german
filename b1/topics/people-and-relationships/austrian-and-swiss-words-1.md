@@ -18,7 +18,7 @@ myst:
 
 ### Nouns
 
-| Germany | Austria | Switzerland |
+| Germany | Austria¹ | Switzerland¹ |
 |---|---|---|
 | {stack}`der Januar \| January` | {stack}`der Jänner \| January` |  |
 | {stack}`die Tomate \| the tomato` | {stack}`der Paradeiser \| the tomato` |  |
@@ -36,7 +36,7 @@ myst:
 | {stack}`das Eis \| the ice cream` |  | {stack}`die Glace \| the ice cream` |
 | {stack}`der Geldautomat \| the cash machine` | {stack}`der Bankomat \| the cash machine` | {stack}`der Bancomat \| the cash machine` |
 
-An empty cell means the word is the same as in Germany.
+¹ An empty cell means the word is the same as in Germany.
 
 :::{audio-examples}
 :track: b1/topics/austrian-and-swiss-words-1
