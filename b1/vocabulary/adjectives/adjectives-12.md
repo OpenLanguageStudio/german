@@ -1,5 +1,5 @@
 ---
-target-title: "Adjektive: Wörter für Sicherheit"
+target-title: "Adjektive: Wörter für Gewissheit"
 tags: [adjective, opinions]
 skills: [b1-words, b1-nouns-and-adjectives]
 myst:
@@ -34,7 +34,7 @@ myst:
 :track: b1/vocabulary/adjectives-12
 :display: inline
 :presenters: lukas
-:title: Adjektive: Wörter für Sicherheit
+:title: Adjektive: Wörter für Gewissheit
 :title-en: Adjectives: Words for How Sure
 :tags: adjective, opinions
 
