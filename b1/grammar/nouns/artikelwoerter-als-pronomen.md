@@ -1,228 +1,231 @@
 ---
+target-title: Artikelwörter als Pronomen
+skills: [b1-nouns-and-adjectives]
+tags: [pronoun, possessive article]
 myst:
   html_meta:
-    description: "B1 grammar: how German articles and determiners, possessive, demonstrative, and indefinite, work as standalone pronouns without a noun."
-    keywords: "german, german learning, b1, grammar, artikelwörter als pronomen, possessive pronouns, meiner meine meins, keiner keine keins, dieser dieses, irgendein irgendwelche, indefinite pronouns, demonstrative pronouns"
-    "property=og:title": "Artikelwörter als Pronomen – Articles as Pronouns"
-    "property=og:description": "B1 grammar: how German articles and determiners work as standalone pronouns, possessive, demonstrative, and indefinite forms."
+    description: "German article words as pronouns at B1: meiner, meine and meins, einer and keiner, welche for some, and irgendein with irgendwelche."
+    keywords: "german possessive pronouns, meiner meine meins, einer eine eins, keiner, welche some, irgendein, irgendwelche"
+    "property=og:title": "Artikelwörter als Pronomen: Article words as pronouns"
+    "property=og:description": "German article words as pronouns at B1: meiner, meine and meins, einer and keiner, welche for some, and irgendein with irgendwelche."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b1-grammar-artikelwoerter-als-pronomen)=
-# Artikelwörter als Pronomen
+# Article words as pronouns
 
-Words like *mein*, *kein*, *dieser*, and *ein* normally sit in front of a noun. But German allows the noun to be dropped so the word stands alone, acting as a pronoun for the whole noun phrase. That avoids repetition and sounds far more natural in conversation: *"Ist das dein Stift?" – "Nein, das ist **meiner**."*
+An article word can stand alone when the noun is already clear. German then uses possessive pronouns such as *meiner*, and *einer*, *keiner*, *welche* and *irgendein* in the same way.
 
----
-
-## Possessivpronomen (meiner, meine, meins …)
-
-To say "mine", "yours", "his" etc. in German, drop the noun after the possessive and add the appropriate pronoun ending. The base stem (*mein-*, *dein-*, *sein-*, *ihr-*, *unser-*, *euer-*, *ihr-*) stays the same.
-
-The table below shows the **nominative forms** for all persons, these are the ones where the pronoun endings differ most clearly from the possessive article:
-
-| | masculine | feminine | neuter | plural |
-|---|---|---|---|---|
-| ich → | mein**er** | meine | mein**s** | meine |
-| du → | dein**er** | deine | dein**s** | deine |
-| er / es → | sein**er** | seine | sein**s** | seine |
-| sie (she) → | ihr**er** | ihre | ihr**s** | ihre |
-| wir → | unser**er** | unsere | unser**es** | unsere |
-| ihr → | eur**er** | eure | eur**es** | eure |
-| sie / Sie → | ihr**er** / Ihr**er** | ihre / Ihre | ihr**s** / Ihr**s** | ihre / Ihre |
-
-For the other cases, the endings match the familiar possessive article endings (since those cases already have endings):
-
-| Case | masculine | feminine | neuter | plural |
-|---|---|---|---|---|
-| Nominativ | mein**er** | meine | mein**s** | meine |
-| Akkusativ | mein**en** | meine | mein**s** | meine |
-| Dativ | mein**em** | mein**er** | mein**em** | mein**en** |
-
-All other possessives (deiner, seiner, etc.) follow the exact same ending pattern.
-
-### Examples
+Words like *mein*, *ein* and *kein* normally stand before a noun. When the noun has just been named, it can be left out, and the article word takes its place. Because the noun is no longer there to show its {term}`gender` and case, the word shows them itself. For example,
 
 :::{ol-examples}
-:presenters: emilia
-Ist das dein Regenschirm? – Nein, das ist {pronoun}`meiner`.
-: Is that your umbrella? – No, that's mine. (masc nom)
-
-Ich habe mein Handy vergessen. Darf ich {pronoun}`deins` benutzen?
-: I've forgotten my phone. Can I use yours? (neut acc)
-
-Ihr Auto ist neu, aber {pronoun}`unseres` ist schon zehn Jahre alt.
-: Their car is new, but ours is already ten years old. (neut nom)
-
-Das ist meine Tasche. Wo ist {pronoun}`deine`?
-: That's my bag. Where is yours? (fem nom)
-
-Ich trage mein Gepäck, kannst du mit {pronoun}`deinem` helfen?
-: I'll carry my luggage, can you manage with yours? (neut dat)
-
-Das sind unsere Kinder. Und das sind {pronoun}`Ihre`?
-: Those are our children. And those are yours? (pl nom, formal)
+:mode: dialogue
+:presenters: lana, deniz
+lana: Hast du einen Stift?
+: Do you have a pen?
+deniz: Ja, ich habe {pronoun}`einen`.
+: Yes, I have one.
 :::
 
-:::{tip}
-The short neuter forms *meins, deins, seins, ihrs* are standard in spoken German. You'll also hear *meines, deines* etc. in more careful or written language, both are correct.
+*Einen* stands for *einen Stift*. *Haben* takes the {term}`accusative <accusative case>` and *Stift* is {term}`masculine`, so the word ends in *-en*, as *einen* does before the noun. *Dieser* and *welcher* stand alone in the same way, with the endings they already have. They are on [*dieser* & *welcher*](#a1-grammar-articles-dieser-welcher) {level}`A1`.
+
+:::{admonition} Prerequisites
+:class: note
+- [Possessive articles](#a1-grammar-articles-possessivartikel) {level}`A1`
+- [Definite & indefinite articles](#a1-grammar-articles-artikel) {level}`A1`
 :::
 
----
+## Possessive pronouns
 
-## kein- und ein- als Pronomen
+:::{subtitle} Possessivpronomen
+:::
 
-The indefinite article *ein* and its negative *kein* follow exactly the same pronoun ending logic as the possessives. Whenever the article would normally have no ending (masculine nominative, neuter nominative/accusative), the pronoun adds **-er** or **-s** respectively.
+A possessive pronoun is the possessive article without its noun. It has the ending of *der*, *die*, *das* in the places where the article has none. These are the masculine {term}`nominative <nominative case>`, and the {term}`neuter` nominative and accusative. Everywhere else, it is the same as the article. Next to the possessive article *mein*, the changes are these:
 
-| Case | **ein-** | **kein-** |
-|---|---|---|
-| Nom masc | ein**er** | kein**er** |
-| Nom fem | eine | keine |
-| Nom neut | ein**s** | kein**s** |
-| Akk masc | einen | keinen |
-| Akk fem | eine | keine |
-| Akk neut | ein**s** | kein**s** |
-| Dat masc/neut | einem | keinem |
-| Dat fem | einer | keiner |
+| | Masculine | Feminine | Neuter | Plural |
+|---|---|---|---|---|
+| Nominative | mein → mein**er** | meine | mein → mein**s** | meine |
+| Accusative | meinen | meine | mein → mein**s** | meine |
+| Dative | meinem | meiner | meinem | meinen |
 
-### Examples
+Every possessive follows the same pattern: *deiner*, *seiner*, *ihrer*, *unserer*, *eurer*, *Ihrer*. The neuter form *meins* is the one people say. When something belongs to someone else, as in [returning a faulty item](#b1-how-to-return-a-faulty-item), the pronoun says whose it is,
 
 :::{ol-examples}
-:presenters: emilia
-Ich habe keinen Stift. Hast du {pronoun}`einen`?
-: I don't have a pen. Do you have one? (masc acc)
-
-Hier sind Äpfel, willst du {pronoun}`einen`?
-: Here are some apples, do you want one? (masc acc)
-
-Ist noch ein Stuhl frei? – {pronoun}`Keiner` hier, aber da hinten.
-: Is there a free chair? – None here, but there's one in the back. (masc nom)
-
-Hast du ein Wörterbuch? – Ich habe {pronoun}`keins`. Frag mal Lena.
-: Do you have a dictionary? – I don't have one. Ask Lena. (neut nom)
-
-Braucht ihr noch eine Taschenlampe? – Wir haben schon {pronoun}`eine`.
-: Do you need a torch? – We've already got one. (fem nom)
+:mode: dialogue
+:presenters: lana, deniz
+lana: Ist das dein Schirm?
+: Is that your umbrella?
+deniz: Nein, das ist nicht {pronoun}`meiner`.
+: No, that isn't mine.
 :::
 
-:::{note}
-In ordinary conversation, *einen / eine / eins* are the most natural short answers when someone offers or asks about something. "Willst du einen Kaffee?" – "Ja, ich nehme **einen**." No need to repeat *Kaffee*.
+## *einer, eine, eins* & *keiner*
+
+:::{subtitle} one & none
 :::
 
----
+*Ein* and *kein* standing alone take the same endings as a possessive pronoun, and they replace a noun that was named before. *Einer* "one" is for a single person or thing, and *keiner* "none" says there is not one. Next to the indefinite article, the changes are these:
 
-## dieser/diese/dieses und welcher als Pronomen
+| | Masculine | Feminine | Neuter |
+|---|---|---|---|
+| Nominative | ein → ein**er** | eine | ein → ein**s** |
+| Accusative | einen | eine | ein → ein**s** |
+| Dative | einem | einer | einem |
 
-The demonstrative *dieser* (this) and the question word *welcher* (which) can also stand in for a noun without repeating it. Their forms are identical to when they precede a noun, no special endings to learn here.
-
-**dieser/diese/dieses**, points to something specific:
-
-| Case | masculine | feminine | neuter | plural |
-|---|---|---|---|---|
-| Nominativ | dieser | diese | dieses | diese |
-| Akkusativ | diesen | diese | dieses | diese |
-| Dativ | diesem | dieser | diesem | diesen |
-
-**welcher/welche/welches**, asks "which one?":
-
-| Case | masculine | feminine | neuter | plural |
-|---|---|---|---|---|
-| Nominativ | welcher | welche | welches | welche |
-| Akkusativ | welchen | welche | welches | welche |
-
-### Examples
+*Keiner* has the same endings, and in the {term}`plural` it is *keine*,
 
 :::{ol-examples}
-:presenters: emilia
-Welches Buch meinst du? – {pronoun}`Dieses` da auf dem Regal.
-: Which book do you mean? – That one there on the shelf. (neut acc)
-
-Ich suche einen Pullover. – Wie findest du {pronoun}`diesen` hier?
-: I'm looking for a jumper. – What do you think of this one here? (masc acc)
-
-Welchen Zug nehmen wir? – Am besten {pronoun}`diesen` um 10 Uhr.
-: Which train shall we take? – Best to take this one at 10. (masc acc)
-
-Es gibt zwei Jacken. – Ich nehme {pronoun}`diese` hier.
-: There are two jackets. – I'll take this one. (fem acc)
-
-{pronoun}`Welche` Schuhe gefallen dir – {pronoun}`diese` oder jene?
-: Which shoes do you like, these or those? (pl nom)
+:mode: dialogue
+:presenters: lana, deniz
+lana: Hast du ein Wörterbuch?
+: Do you have a dictionary?
+deniz: Nein, ich habe {pronoun}`keins`.
+: No, I don't have one.
 :::
 
-:::{tip}
-In spoken German, people often replace *dieser/diese/dieses* with a stressed *der/die/das da* or *den/die/das hier*, it's just as natural. "Welches nimmst du?" – "Das hier." Both options are correct; *dieser* is slightly more deliberate or emphatic.
+## *welche*
+
+:::{subtitle} some
 :::
 
----
-
-## irgendein/-eine/-welche
-
-Use *irgendein/-eine* and *irgendwelche* when you refer to something or someone unspecified, when it doesn't matter which exact one. In English this often corresponds to "some kind of", "any", or "some".
-
-- *irgendein/-eine*, singular, for one unspecified countable person or thing
-- *irgendwelche*, plural or when referring to an unspecified amount of something
-
-*irgendein* is declined like *ein* (indefinite article). When used as a pronoun (standing alone), it adds the same "special" endings you've already seen:
-
-| Case | masculine | feminine | neuter | plural |
-|---|---|---|---|---|
-| Nominativ | irgendein / irgendeiner | irgendeine | irgendein / irgendeins | irgendwelche |
-| Akkusativ | irgendeinen | irgendeine | irgendein(s) | irgendwelche |
-| Dativ | irgendeinem | irgendeiner | irgendeinem | irgendwelchen |
-
-:::{note}
-*irgend-* also combines with *jemand → irgendjemand* (someone or other) and *etwas → irgendetwas* (something or other). These two forms don't change, use them as-is in any case. For a thing with a specific gender, use *irgendein* (singular) or *irgendwelche* (plural).
-:::
-
-### Examples
+*Welche* as a pronoun means "some". It stands for a {term}`plural` noun, or for a thing that cannot be counted, such as milk or bread, that was just named. The question word *welcher* "which" is a different word. A thing that cannot be counted takes the ending of its gender, as *welcher* does,
 
 :::{ol-examples}
-:presenters: emilia
-Hat jemand {pronoun}`irgendeinen` Stift? Mir ist egal welchen.
-: Does anyone have any pen? I don't mind which. (masc acc)
-
-Ich brauche {pronoun}`irgendeine` Lösung, perfekt muss sie nicht sein.
-: I need some kind of solution, it doesn't have to be perfect. (fem acc)
-
-Gibt es hier noch {pronoun}`irgendein` freies Zimmer?
-: Is there any free room here? (neut acc)
-
-Hast du {pronoun}`irgendwelche` Fragen?
-: Do you have any questions? (pl acc)
-
-{pronoun}`Irgendjemand` muss das getan haben.
-: Someone (or other) must have done that.
-
-{pronoun}`Irgendeiner` hat mein Buch mitgenommen, ich finde es nicht mehr.
-: Someone has taken my book – I can't find it anymore. (masc nom, pronoun)
+:mode: dialogue
+:presenters: lana, deniz
+lana: Hast du Milch?
+: Do you have milk?
+deniz: Ja, ich habe {pronoun}`welche`.
+: Yes, I have some.
 :::
 
----
+so milk, *die Milch*, is *welche*, bread, *das Brot*, is *welches*, and cheese, *der Käse*, is *welchen* after *haben*.
+
+## *irgendein*
+
+:::{subtitle} some … or other
+:::
+
+*Irgendein* means "some … or other" and says that it does not matter which one. It takes the endings of *ein*, and stands alone as *irgendeiner*, *irgendeine* and *irgendeins*. The plural is *irgendwelche*, as in *irgendwelche Fragen*.
+
+:::{ol-examples}
+:mode: dialogue
+:presenters: lana, deniz
+lana: Welchen Film sehen wir?
+: Which film are we watching?
+deniz: {pronoun}`Irgendeinen`, das ist mir egal.
+: Any one, I don't mind.
+:::
+
+:::{audio-examples}
+:track: b1/grammar/artikelwoerter-als-pronomen
+:mode: pairs
+:presenters: lana, deniz
+:title: Artikelwörter als Pronomen
+:title-en: Article words as pronouns
+:tags: pronoun, possessive article
+
+Hast du einen Stift?
+: Do you have a pen?
+Ja, ich habe einen.
+: Yes, I have one.
+
+Ist das dein Schirm?
+: Is that your umbrella?
+Nein, das ist nicht meiner.
+: No, that isn't mine.
+
+Ist das dein Handy?
+: Is that your phone?
+Ja, das ist meins.
+: Yes, that's mine.
+
+Wir haben ein neues Auto.
+: We have a new car.
+Unseres ist schon alt.
+: Ours is already old.
+
+Ich habe meinen Schlüssel vergessen.
+: I've forgotten my key.
+Du kannst meinen nehmen.
+: You can take mine.
+
+Brauchst du eine Tasche?
+: Do you need a bag?
+Nein, ich habe schon eine.
+: No, I already have one.
+
+Hast du ein Wörterbuch?
+: Do you have a dictionary?
+Nein, ich habe keins.
+: No, I don't have one.
+
+Ist hier ein Stuhl frei?
+: Is a chair free here?
+Nein, hier ist keiner frei.
+: No, none is free here.
+
+Hast du Milch?
+: Do you have milk?
+Ja, ich habe welche.
+: Yes, I have some.
+
+Brauchst du Äpfel?
+: Do you need apples?
+Nein, ich habe schon welche.
+: No, I already have some.
+
+Haben wir noch Brot?
+: Do we still have bread?
+Ja, wir haben noch welches.
+: Yes, we still have some.
+
+Hast du Käse?
+: Do you have cheese?
+Ja, ich habe welchen.
+: Yes, I have some.
+
+Welches Buch soll ich nehmen?
+: Which book should I take?
+Irgendeins.
+: Any one.
+
+Hast du irgendwelche Fragen?
+: Do you have any questions?
+Nein, ich habe keine.
+: No, I don't have any.
+
+Welchen Film sehen wir?
+: Which film are we watching?
+Irgendeinen, das ist mir egal.
+: Any one, I don't mind.
+
+:::
 
 ## Summary
 
+:::{important}
+An article word that stands alone shows the gender and the case itself: *Ist das dein Schirm? Nein, das ist nicht meiner.*
+:::
+
 :::{admonition} Key points
 :class: note
-- When an *Artikelwort* stands alone (no noun after it), it takes **pronoun endings**, mostly the same as the definite article *der/die/das*.
-- The only "new" endings are for **nominative masculine** (add **-er**) and **nominative/accusative neuter** (add **-s**), because those slots normally carry no ending on the article.
-- The pronoun form must agree with the **gender and case of the noun it replaces**, not with the rest of the sentence.
+
+- A possessive pronoun adds *-er* in the masculine nominative and *-s* in the neuter nominative and accusative: *meiner*, *meins*. Everywhere else it is the same as the article.
+- *Einer* and *keiner* follow the same pattern, and *eins* and *keins* are the neuter forms.
+- *Welche* means "some" for plural nouns and for things that cannot be counted. *Welches* and *welchen* are used for neuter and masculine ones.
+- *Irgendein* means "some … or other". It stands alone as *irgendeiner*, and the plural is *irgendwelche*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
-- *Das ist **meine**.* (referring to a neuter noun like *Handy*) → **Das ist meins.** (neuter needs -s, not -e)
-- *Das ist **mein**.* (standing alone for a masculine noun) → **Das ist meiner.** (masculine nominative needs -er)
-- *Welches Buch nimmst du? – **Dieser**.* → **Dieses.** (pronoun must match the gender of the noun – *Buch* is neuter)
-- *Hast du **irgendein** Ideen?* → **Hast du irgendwelche Ideen?** (use *irgendwelche* for plural nouns, not *irgendein*)
-- *Ich habe keinen Bleistift. Hast du **keinen**?* → **Hast du einen?** (respond with "one", not "none", you're asking if they have one, not zero)
-:::
 
----
+- **Using the article form for a masculine or neuter nominative.** A pronoun has no noun to show the gender, so it takes the ending. *\*Das ist mein* → Das ist mein**er**.
+:::
 
 ## Related articles
 
 :::{related-articles}
-b1-grammar-reflexivpronomen
-b1-grammar-pronominaladverbien
+a2-grammar-pronouns-pronomen-alles-etwas-nichts
 :::
