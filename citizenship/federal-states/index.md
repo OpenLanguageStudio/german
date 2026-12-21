@@ -11,4 +11,5 @@ The sixteen federal states, their capitals, parliaments and symbols.
 :maxdepth: 1
 
 berlin
+baden-wuerttemberg
 ```
