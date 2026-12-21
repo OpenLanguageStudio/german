@@ -209,7 +209,7 @@ Use the link below to practice the full topic interactively.
 :::{related-articles}
 b2-grammar-irreale-vergleichssaetze
 b2-grammar-wortstellung-im-satz
-b1-grammar-je-desto
+b1-grammar-zweiteilige-konnektoren
 a2-grammar-adjectives-komparativ-superlativ
 b2-grammar-konnektor-waehrend
 b2-grammar-modalsaetze

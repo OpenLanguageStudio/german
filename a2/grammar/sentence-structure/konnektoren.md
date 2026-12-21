@@ -218,5 +218,5 @@ Ich habe schlecht geschlafen, trotzdem bin ich pünktlich zur Arbeit gekommen.
 :::{related-articles}
 a1-grammar-sentence-structure-konjunktionen
 a1-grammar-sentence-structure-wortstellung
-b1-grammar-konzessiv-nebensaetze
+b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv
 :::

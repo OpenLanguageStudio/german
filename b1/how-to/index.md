@@ -1,21 +1,69 @@
 ---
 myst:
   html_meta:
-    description: "B1 German how-tos: giving reasons and opinions, stating consequences and goals, and telling past events in order."
-    keywords: "german, german learning, german language, b1, how to, reasons, consequences, opinions"
+    description: "B1 German how-tos: one everyday task per page, from making a complaint and describing symptoms to telling a story and giving a short presentation."
+    keywords: "german, b1, how to, make a complaint, give an opinion, tell a story, describe symptoms, give a short presentation"
+html_theme.sidebar_secondary.remove:
 ---
 (b1-how-to-index)=
 # How to
 
-Each page covers one way of connecting ideas, such as giving a reason, stating an opinion or describing a result. Any page can be read first.
+Each page covers one everyday task for when things get longer or don't go to plan, such as making a complaint or telling a story. The tasks are grouped by what they help with, and any page can be read first.
 
 ```{toctree}
-:maxdepth: 2
+:maxdepth: 1
+:hidden:
 
-express-consequences
-give-an-opinion
-give-reasons
-talk-about-goals-and-purpose
-tell-past-events-in-order
-talk-about-imagined-situations
+meet-people/index
+talk-about-your-life/index
+shops-and-services/index
+get-around/index
+time-and-plans/index
+get-things-done/index
 ```
+
+::::{grid} 1 1 2 2
+:gutter: 3
+
+:::{grid-item-card} Meet people
+:link: meet-people/index
+:link-type: doc
+
+Giving an opinion, joining a discussion, sharing feelings and making a guess.
+:::
+
+:::{grid-item-card} Talk about your life
+:link: talk-about-your-life/index
+:link-type: doc
+
+Telling a story, retelling a film or book, imagined situations and the news.
+:::
+
+:::{grid-item-card} Shops and services
+:link: shops-and-services/index
+:link-type: doc
+
+Complaints, returns, repairs, service hotlines and describing symptoms.
+:::
+
+:::{grid-item-card} Get around
+:link: get-around/index
+:link-type: doc
+
+Travel trouble, airport announcements and detailed directions.
+:::
+
+:::{grid-item-card} Time and plans
+:link: time-and-plans/index
+:link-type: doc
+
+Organising an event together, and goals and hopes.
+:::
+
+:::{grid-item-card} Get things done
+:link: get-things-done/index
+:link-type: doc
+
+Offices, detailed messages, a short presentation, instructions, missing words and reporting an incident.
+:::
+::::
