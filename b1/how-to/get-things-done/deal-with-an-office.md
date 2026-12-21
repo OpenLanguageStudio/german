@@ -25,13 +25,13 @@ An office (*die Behörde*) is any public body: the immigration office, the regis
 
 ## Asking what's needed
 
-The first question is usually about documents. *Unterlagen* means the papers to bring, and it is always {term}`plural`. An *Antrag* is an application. Someone applies for something with *einen Antrag auf … stellen*, and the thing applied for follows *auf* in the {term}`accusative case`: *einen Antrag auf Verlängerung stellen*.
+The first question is usually about documents. *Unterlagen* means the papers to bring. In this sense the word is used in the {term}`plural`. An *Antrag* is an application. Someone applies for something with *einen Antrag auf … stellen*, and the thing applied for follows *auf* in the {term}`accusative case`: *einen Antrag auf Verlängerung stellen*.
 
-A *Bescheinigung* is a certificate. It says something about the person: *eine Bescheinigung über das Einkommen*. If a document must be officially certified, the question is *Muss ich das beglaubigen lassen?*. *Lassen* means "have it done by someone else" here. The pattern is in [lassen + infinitive](#b1-grammar-lassen-infinitiv-kausativ).
+A *Bescheinigung* is a certificate. It says something about the person: *eine Bescheinigung über das Einkommen*. If a document must be officially certified, the question uses *beglaubigen lassen*. *Lassen* means "have it done by someone else" here. The pattern is in [lassen + infinitive](#b1-grammar-lassen-infinitiv-kausativ).
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Welche Unterlagen brauche ich? \| Which documents do I need?` | *Unterlagen* is always plural |
+| {stack}`Welche Unterlagen brauche ich? \| Which documents do I need?` | *Unterlagen*: plural in this sense |
 | {stack}`Ich möchte einen Antrag auf … stellen. \| I'd like to submit an application for …` | *auf* plus accusative: *auf Verlängerung* |
 | {stack}`Brauche ich einen Termin? \| Do I need an appointment?` | many offices see people by appointment only |
 | {stack}`eine Bescheinigung über … \| a certificate of …` | *über* plus accusative: *über das Einkommen* |
@@ -114,9 +114,17 @@ Kann ich das Formular heute schon ausfüllen?
 
 ## Understanding the official
 
-Official German is longer than the speech of learners and often uses the {term}`passive voice`. *Ihr Antrag wird bearbeitet* says that someone is working on the application, but not who. The [passive](#b1-grammar-passiv) with *werden* and a {term}`past participle` is the standard form in offices. It is enough to recognise it. The answers can stay short: *Bis wann?*, *Ist das möglich?*
+Official German is longer than the speech of learners and often uses the {term}`passive voice`. *Ihr Antrag wird bearbeitet* says that someone is working on the application, but not who. The [passive](#b1-grammar-passiv) with *werden* and a {term}`past participle` is the standard form in offices. It is enough to recognise it. The answers can stay short.
 
-*Die Frist* is a deadline. *Bis wann muss ich … einreichen?* asks for it, and *einreichen* means "hand in". An office also says what is missing (*Es fehlt noch …*) and how it will answer: *Sie bekommen einen Bescheid per Post.* A *Bescheid* is the official decision in writing.
+*Die Frist* is a deadline. *Bis wann muss ich … einreichen?* asks for it, and *einreichen* means "hand in". An office also says what is missing (*Es fehlt noch …*) and how it will answer,
+
+:::{ol-examples}
+:presenters: arun
+Sie {verb}`bekommen` einen Bescheid per Post.
+: You'll get a decision by post.
+:::
+
+A *Bescheid* is the official decision in writing.
 
 | Phrase | Notes |
 |---|---|
@@ -150,8 +158,8 @@ Bis wann muss ich den Antrag einreichen?
 Wie lange ist die Frist?
 : How long is the deadline?
 
-Die Frist endet am Ende des Monats.
-: The deadline ends at the end of the month.
+Die Frist läuft bis Ende des Monats.
+: The deadline is the end of the month.
 
 Ihr Antrag wird bearbeitet.
 : Your application is being processed.
@@ -280,7 +288,6 @@ Vielen Dank für Ihre Hilfe.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using the {term}`singular` *Unterlage* for the documents to bring: the word is always plural. It is *Welche **Unterlagen** brauche ich?*
 - Applying with *für*: an application is *auf* something, with the [accusative](#a1-grammar-cases-akkusativ). It is *einen Antrag **auf** Verlängerung stellen*.
 :::
 
