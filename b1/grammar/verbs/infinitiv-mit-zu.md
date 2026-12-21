@@ -316,13 +316,20 @@ Ihr braucht nicht zu kommen, wenn ihr müde seid.
 :::{subtitle} Infinitiv oder dass-Satz
 :::
 
-When both clauses have the same {term}`subject`, the *zu* group is the usual choice: *Ich hoffe, bald zu kommen*. When the subjects differ, only a *dass*-clause works: *Ich hoffe, dass du bald kommst*. A *dass*-clause is also possible with the same subject, but it sounds heavier. A new subject needs its own verb, and only a clause has one.
+When both clauses have the same {term}`subject`, the *zu* group is the usual choice. When the subjects differ, only a *dass*-clause works, because a new subject needs its own verb and only a clause has one. For example,
+
+:::{ol-examples}
+:presenters: max
+Ich hoffe, bald {verb}`zu` kommen.
+: I hope to come soon.
+
+Ich hoffe, {verb}`dass` du bald kommst.
+: I hope that you come soon.
+:::
+
+A *dass*-clause is also possible with the same subject, but it sounds heavier.
 
 ## Summary
-
-:::{important}
-After a modal verb, *zu* stays out: *Ich muss gehen*, not *\*Ich muss zu gehen*. The modal verb already completes the sentence with a bare infinitive.
-:::
 
 :::{admonition} Key points
 :class: note

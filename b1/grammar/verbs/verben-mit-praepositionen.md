@@ -243,7 +243,26 @@ Ich verstehe nicht, wofür das gut ist.
 :::{subtitle} „da(r)-“ weglassen
 :::
 
-With some verbs, *da(r)-* is optional before a *dass*-clause: *Ich freue mich (darüber), dass du da bist*, *Ich ärgere mich (darüber), dass es regnet*. This is the case with verbs of feeling, such as *sich freuen* and *sich ärgern*. With other verbs, it stays: *Es hängt davon ab, ob …*, *Ich warte darauf, dass …*, *Ich achte darauf, dass …*, *Ich verlasse mich darauf, dass …*. Keeping *da(r)-* is never wrong.
+With verbs of feeling, such as *sich freuen* and *sich ärgern*, *da(r)-* is optional before a *dass*-clause. The sentence works with *darüber* and without it,
+
+:::{ol-examples}
+:presenters: lina
+Ich freue mich {verb}`darüber`, dass du da bist.
+: I'm glad that you're here.
+:::
+
+With most other verbs it stays, as with *warten auf*, *achten auf* and *abhängen von*. For example,
+
+:::{ol-examples}
+:presenters: sam
+Ich warte {verb}`darauf`, dass du anrufst.
+: I'm waiting for you to call.
+
+Es hängt {verb}`davon` ab, ob wir Zeit haben.
+: It depends on whether we have time.
+:::
+
+Keeping *da(r)-* is never wrong.
 
 ## Summary
 
