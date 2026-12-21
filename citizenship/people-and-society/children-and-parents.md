@@ -115,8 +115,8 @@ Jedes Kind hat ab drei Jahren bis zur Schule einen Anspruch auf einen Kindergart
 Der Kindergarten oder die Kita ist für viele Familien wichtig.
 : The kindergarten or day care centre is important for many families.
 
-Die Eltern entscheiden, ob das Kind in den Kindergarten geht. Es gibt dafür keine Pflicht.
-: The parents decide whether the child goes to kindergarten. There is no obligation for it.
+Die Eltern entscheiden, ob das Kind in den Kindergarten geht.
+: The parents decide whether the child goes to kindergarten.
 
 Meine Tochter Lana war fünf, als wir nach Berlin kamen. Sie hat zuerst eine Kita in Neukölln besucht.
 : My daughter Lana was five when we came to Berlin. She first went to a day care centre in Neukölln.
@@ -130,8 +130,8 @@ Mit 14 Jahren sind Jugendliche in Deutschland strafmündig.
 Das bedeutet: Jugendliche ab 14, die gegen Strafgesetze verstoßen, werden bestraft.
 : That means: young people aged 14 and over who break criminal law are punished.
 
-Eine Strafe ist für Jugendliche anders als für Erwachsene, aber sie gibt es.
-: A punishment is different for young people than for adults, but it exists.
+Eine Strafe gibt es also auch für Jugendliche.
+: So there is punishment for young people too.
 :::
 
 <!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
