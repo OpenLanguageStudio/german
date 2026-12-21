@@ -111,7 +111,7 @@ Ich habe kein Benzin mehr.
 
 ## Asking what happens now
 
-After the facts comes the question about options. *Können Sie mich umbuchen?* is the first one. A traveller may also be entitled to something: *Habe ich Anspruch auf …?* asks without claiming. Where a reason is named, *wegen* takes the [genitive](#b1-grammar-wegen-trotz): *wegen der Verspätung*.
+After the facts comes the question about options. *Können Sie mich umbuchen?* is the first one. A traveller may also be entitled to something: *Habe ich Anspruch auf …?* asks without claiming. Where a reason is named, [*wegen*](#b1-grammar-wegen-trotz) takes the genitive: *wegen der Verspätung*.
 
 | Phrase | Notes |
 |---|---|
