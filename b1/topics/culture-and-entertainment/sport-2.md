@@ -105,8 +105,8 @@ Es gibt viele Sportarten: Fußball, Tennis, Schwimmen und Handball.
 Cricket ist eine Sportart, die Arun spielt.
 : Cricket is a sport that Arun plays.
 
-Ein Rekord ist eine Leistung, die noch niemand erreicht hat.
-: A record is an achievement that nobody has reached yet.
+Ein Rekord ist die beste Leistung, die es bis jetzt gibt.
+: A record is the best achievement there is so far.
 
 Der Sportler hat einen neuen Rekord aufgestellt.
 : The athlete set a new record.
