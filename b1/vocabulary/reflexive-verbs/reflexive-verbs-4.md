@@ -181,8 +181,8 @@ Warum trennt ihr euch schon?
 Meine Eltern haben sich vor Jahren getrennt.
 : My parents split up years ago.
 
-Der Weg trennte sich hinter der Brücke.
-: The path split behind the bridge.
+Hinter der Brücke trennten sich unsere Wege.
+: After the bridge our paths split.
 
 Ich bemühe mich, pünktlich zu sein.
 : I'm trying hard to be on time.
