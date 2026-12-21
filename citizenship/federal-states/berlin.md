@@ -117,15 +117,15 @@ Dort gibt es Bücher, Broschüren und Kurse, oft kostenlos.
 <!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
-| Question |
-|---|
-| {stack}`Welches Wappen gehört zum Bundesland Berlin? \| Which coat of arms belongs to the federal state of Berlin?` |
-| {stack}`Welches Bundesland ist Berlin? \| Which federal state is Berlin?` |
-| {stack}`Welches Bundesland ist ein Stadtstaat? \| Which federal state is a city state?` |
-| {stack}`Welches ist ein Bezirk von Berlin? \| Which of these is a district of Berlin?` |
-| {stack}`Für wie viele Jahre wird das Landesparlament in Berlin gewählt? \| For how many years is the state parliament in Berlin elected?` |
-| {stack}`Ab welchem Alter darf man in Berlin bei Kommunalwahlen (Wahl der Bezirksverordnetenversammlung) wählen? \| From what age can you vote in local elections in Berlin (the election of the district assembly)?` |
-| {stack}`Welche Farben hat die Landesflagge von Berlin? \| What colours does the state flag of Berlin have?` |
-| {stack}`Wo können Sie sich in Berlin über politische Themen informieren? \| Where can you find out about political topics in Berlin?` |
-| {stack}`Wie nennt man den Regierungschef / die Regierungschefin des Stadtstaates Berlin? \| What is the head of government of the city state of Berlin called?` |
-| {stack}`Welchen Senator / welche Senatorin hat Berlin nicht? \| Which senator does Berlin not have?` |
+The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.
+
+1. {stack}`Welches Wappen gehört zum Bundesland Berlin? | Which coat of arms belongs to the federal state of Berlin?`
+2. {stack}`Welches Bundesland ist Berlin? | Which federal state is Berlin?`
+3. {stack}`Welches Bundesland ist ein Stadtstaat? | Which federal state is a city state?`
+4. {stack}`Welches ist ein Bezirk von Berlin? | Which of these is a district of Berlin?`
+5. {stack}`Für wie viele Jahre wird das Landesparlament in Berlin gewählt? | For how many years is the state parliament in Berlin elected?`
+6. {stack}`Ab welchem Alter darf man in Berlin bei Kommunalwahlen (Wahl der Bezirksverordnetenversammlung) wählen? | From what age can you vote in local elections in Berlin (the election of the district assembly)?`
+7. {stack}`Welche Farben hat die Landesflagge von Berlin? | What colours does the state flag of Berlin have?`
+8. {stack}`Wo können Sie sich in Berlin über politische Themen informieren? | Where can you find out about political topics in Berlin?`
+9. {stack}`Wie nennt man den Regierungschef / die Regierungschefin des Stadtstaates Berlin? | What is the head of government of the city state of Berlin called?`
+10. {stack}`Welchen Senator / welche Senatorin hat Berlin nicht? | Which senator does Berlin not have?`

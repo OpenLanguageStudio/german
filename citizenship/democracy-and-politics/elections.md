@@ -143,35 +143,35 @@ Nach der Wahl zählen die Wahlhelfer die Stimmen. Sie arbeiten ehrenamtlich.
 <!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
-| Question |
-|---|
-| {stack}`Wie oft gibt es normalerweise Bundestagswahlen in Deutschland? \| How often are there normally federal elections in Germany?` |
-| {stack}`Für wie viele Jahre wird der Bundestag in Deutschland gewählt? \| For how many years is the Bundestag in Germany elected?` |
-| {stack}`Die Bundestagswahl in Deutschland ist die Wahl … \| The federal election in Germany is the election …` |
-| {stack}`Ab welchem Alter darf man in Deutschland an der Wahl zum Deutschen Bundestag teilnehmen? \| From what age can you take part in the election to the German Bundestag?` |
-| {stack}`Bei einer Bundestagswahl in Deutschland darf jeder wählen, der … \| In a federal election in Germany, everyone may vote who …` |
-| {stack}`An demokratischen Wahlen in Deutschland teilzunehmen ist … \| Taking part in democratic elections in Germany is …` |
-| {stack}`Was bedeutet „aktives Wahlrecht“ in Deutschland? \| What does "active right to vote" mean in Germany?` |
-| {stack}`Wenn Sie bei einer Bundestagswahl in Deutschland wählen dürfen, heißt das … \| If you are allowed to vote in a federal election in Germany, that is called …` |
-| {stack}`Welchem Grundsatz unterliegen Wahlen in Deutschland? Wahlen in Deutschland sind … \| Which principle do elections in Germany follow? Elections in Germany are …` |
-| {stack}`Die Wahlen in Deutschland sind … \| Elections in Germany are …` |
-| {stack}`Wahlen in Deutschland sind frei. Was bedeutet das? \| Elections in Germany are free. What does that mean?` |
-| {stack}`Was bekommen wahlberechtigte Bürger und Bürgerinnen in Deutschland vor einer Wahl? \| What do citizens who are entitled to vote get before an election in Germany?` |
-| {stack}`Was ist bei Bundestags- und Landtagswahlen in Deutschland erlaubt? \| What is allowed in federal and state elections in Germany?` |
-| {stack}`Je mehr „Zweitstimmen“ eine Partei bei einer Bundestagswahl bekommt, desto … \| The more "second votes" a party gets in a federal election, the …` |
-| {stack}`Wie viel Prozent der Zweitstimmen müssen Parteien mindestens bekommen, um in den Deutschen Bundestag gewählt zu werden? \| What percentage of the second votes must parties get at least to be elected to the German Bundestag?` |
-| {stack}`Eine Partei möchte in den Deutschen Bundestag. Sie muss aber einen Mindestanteil an Wählerstimmen haben. Das heißt … \| A party wants to get into the German Bundestag. But it must have a minimum share of the votes. This is called …` |
-| {stack}`Warum gibt es die 5 %-Hürde im Wahlgesetz der Bundesrepublik Deutschland? Es gibt sie, weil … \| Why is there a 5 % threshold in the electoral law of the Federal Republic of Germany? It exists because …` |
-| {stack}`Wahlen in Deutschland gewinnt die Partei, die … \| Elections in Germany are won by the party that …` |
-| {stack}`Parlamentsmitglieder, die von den Bürgern und Bürgerinnen gewählt werden, nennt man … \| Members of parliament who are elected by the citizens are called …` |
-| {stack}`Wer wählt in Deutschland die Abgeordneten zum Bundestag? \| Who elects the members of the Bundestag in Germany?` |
-| {stack}`Wie nennt man in Deutschland die Vereinigung von Abgeordneten einer Partei im Parlament? \| In Germany, what is the group of members of parliament from one party called?` |
-| {stack}`Die Zusammenarbeit von Parteien zur Bildung einer Regierung nennt man in Deutschland … \| In Germany, parties working together to form a government is called …` |
-| {stack}`Wer wählt den Bundeskanzler / die Bundeskanzlerin in Deutschland? \| Who elects the federal chancellor in Germany?` |
-| {stack}`Vom Volk gewählt wird in Deutschland … \| In Germany, the people elect …` |
-| {stack}`Wer wählt in Deutschland den Bundespräsidenten / die Bundespräsidentin? \| Who elects the federal president in Germany?` |
-| {stack}`Wen kann man als Bürger / Bürgerin in Deutschland nicht direkt wählen? \| Whom can you not elect directly as a citizen in Germany?` |
-| {stack}`Wenn das Parlament eines deutschen Bundeslandes gewählt wird, nennt man das … \| When the parliament of a German federal state is elected, that is called …` |
-| {stack}`Warum gibt es in einer Demokratie mehr als eine Partei? \| Why is there more than one party in a democracy?` |
-| {stack}`In einer Demokratie ist eine Funktion von regelmäßigen Wahlen, … \| In a democracy, one function of regular elections is …` |
-| {stack}`Was ist eine Aufgabe von Wahlhelfern / Wahlhelferinnen in Deutschland? \| What is one task of election volunteers in Germany?` |
+The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.
+
+1. {stack}`Wie oft gibt es normalerweise Bundestagswahlen in Deutschland? | How often are there normally federal elections in Germany?`
+2. {stack}`Für wie viele Jahre wird der Bundestag in Deutschland gewählt? | For how many years is the Bundestag in Germany elected?`
+3. {stack}`Die Bundestagswahl in Deutschland ist die Wahl … | The federal election in Germany is the election …`
+4. {stack}`Ab welchem Alter darf man in Deutschland an der Wahl zum Deutschen Bundestag teilnehmen? | From what age can you take part in the election to the German Bundestag?`
+5. {stack}`Bei einer Bundestagswahl in Deutschland darf jeder wählen, der … | In a federal election in Germany, everyone may vote who …`
+6. {stack}`An demokratischen Wahlen in Deutschland teilzunehmen ist … | Taking part in democratic elections in Germany is …`
+7. {stack}`Was bedeutet „aktives Wahlrecht“ in Deutschland? | What does "active right to vote" mean in Germany?`
+8. {stack}`Wenn Sie bei einer Bundestagswahl in Deutschland wählen dürfen, heißt das … | If you are allowed to vote in a federal election in Germany, that is called …`
+9. {stack}`Welchem Grundsatz unterliegen Wahlen in Deutschland? Wahlen in Deutschland sind … | Which principle do elections in Germany follow? Elections in Germany are …`
+10. {stack}`Die Wahlen in Deutschland sind … | Elections in Germany are …`
+11. {stack}`Wahlen in Deutschland sind frei. Was bedeutet das? | Elections in Germany are free. What does that mean?`
+12. {stack}`Was bekommen wahlberechtigte Bürger und Bürgerinnen in Deutschland vor einer Wahl? | What do citizens who are entitled to vote get before an election in Germany?`
+13. {stack}`Was ist bei Bundestags- und Landtagswahlen in Deutschland erlaubt? | What is allowed in federal and state elections in Germany?`
+14. {stack}`Je mehr „Zweitstimmen“ eine Partei bei einer Bundestagswahl bekommt, desto … | The more "second votes" a party gets in a federal election, the …`
+15. {stack}`Wie viel Prozent der Zweitstimmen müssen Parteien mindestens bekommen, um in den Deutschen Bundestag gewählt zu werden? | What percentage of the second votes must parties get at least to be elected to the German Bundestag?`
+16. {stack}`Eine Partei möchte in den Deutschen Bundestag. Sie muss aber einen Mindestanteil an Wählerstimmen haben. Das heißt … | A party wants to get into the German Bundestag. But it must have a minimum share of the votes. This is called …`
+17. {stack}`Warum gibt es die 5 %-Hürde im Wahlgesetz der Bundesrepublik Deutschland? Es gibt sie, weil … | Why is there a 5 % threshold in the electoral law of the Federal Republic of Germany? It exists because …`
+18. {stack}`Wahlen in Deutschland gewinnt die Partei, die … | Elections in Germany are won by the party that …`
+19. {stack}`Parlamentsmitglieder, die von den Bürgern und Bürgerinnen gewählt werden, nennt man … | Members of parliament who are elected by the citizens are called …`
+20. {stack}`Wer wählt in Deutschland die Abgeordneten zum Bundestag? | Who elects the members of the Bundestag in Germany?`
+21. {stack}`Wie nennt man in Deutschland die Vereinigung von Abgeordneten einer Partei im Parlament? | In Germany, what is the group of members of parliament from one party called?`
+22. {stack}`Die Zusammenarbeit von Parteien zur Bildung einer Regierung nennt man in Deutschland … | In Germany, parties working together to form a government is called …`
+23. {stack}`Wer wählt den Bundeskanzler / die Bundeskanzlerin in Deutschland? | Who elects the federal chancellor in Germany?`
+24. {stack}`Vom Volk gewählt wird in Deutschland … | In Germany, the people elect …`
+25. {stack}`Wer wählt in Deutschland den Bundespräsidenten / die Bundespräsidentin? | Who elects the federal president in Germany?`
+26. {stack}`Wen kann man als Bürger / Bürgerin in Deutschland nicht direkt wählen? | Whom can you not elect directly as a citizen in Germany?`
+27. {stack}`Wenn das Parlament eines deutschen Bundeslandes gewählt wird, nennt man das … | When the parliament of a German federal state is elected, that is called …`
+28. {stack}`Warum gibt es in einer Demokratie mehr als eine Partei? | Why is there more than one party in a democracy?`
+29. {stack}`In einer Demokratie ist eine Funktion von regelmäßigen Wahlen, … | In a democracy, one function of regular elections is …`
+30. {stack}`Was ist eine Aufgabe von Wahlhelfern / Wahlhelferinnen in Deutschland? | What is one task of election volunteers in Germany?`
