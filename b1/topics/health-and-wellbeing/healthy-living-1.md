@@ -46,7 +46,7 @@ myst:
 
 | Adjective | Example |
 |---|---|
-| {stack}`ausgewogen \| balanced` | Eine {adj}`ausgewogene` Ernährung hat Gemüse, Obst und Brot. |
+| {stack}`ausgewogen \| balanced` | Zu einer {adj}`ausgewogenen` Ernährung gehören Gemüse, Obst und Brot. |
 | {stack}`ungesund \| unhealthy` | Zu viel Zucker ist {adj}`ungesund`. |
 | {stack}`fit \| fit` | Wer jeden Tag läuft, bleibt {adj}`fit`. |
 
@@ -58,7 +58,7 @@ myst:
 :title-en: Healthy living
 :tags: health, daily routine
 
-Ich bin Krankenschwester, und gesundes Leben ist mir wichtig.
+Ich bin Krankenschwester und gesundes Leben ist mir wichtig.
 : I'm a nurse, and a healthy life is important to me.
 
 Gute Ernährung beginnt in der Küche.
@@ -73,8 +73,8 @@ Wie ernährst du dich eigentlich?
 Meine Familie ernährt sich gesund, aber Lana liebt Pommes.
 : My family eats healthily, but Lana loves chips.
 
-Eine ausgewogene Ernährung hat Gemüse, Obst und Brot.
-: A balanced diet has vegetables, fruit and bread.
+Zu einer ausgewogenen Ernährung gehören Gemüse, Obst und Brot.
+: Vegetables, fruit and bread are part of a balanced diet.
 
 Zu viel Zucker ist ungesund.
 : Too much sugar is unhealthy.
@@ -160,14 +160,14 @@ Ein Kollege hat jahrelang geraucht.
 Ein Raucher hat oft einen schlechten Husten.
 : A smoker often has a bad cough.
 
-In vielen Restaurants gibt es einen Bereich für Raucher.
-: In many restaurants there's an area for smokers.
+Am Bahnhof gibt es einen Bereich für Raucher.
+: At the station there's an area for smokers.
 
 Als Nichtraucher spart man viel Geld.
 : As a non-smoker you save a lot of money.
 
-Im Wartezimmer sitzen nur Nichtraucher.
-: In the waiting room there are only non-smokers.
+Viele Raucher möchten gern Nichtraucher werden.
+: Many smokers would like to become non-smokers.
 
 Er will mit dem Rauchen aufhören.
 : He wants to give up smoking.
@@ -187,8 +187,8 @@ Als Lana klein war, ernährte sie sich fast nur von Nudeln.
 Früher nahm ich im Winter immer zu, heute nehme ich nicht mehr zu.
 : I used to put on weight every winter; today I don't any more.
 
-Nach dem Marathon erholte ich mich eine ganze Woche.
-: After the marathon I rested for a whole week.
+Nach dem Halbmarathon erholte ich mich eine ganze Woche.
+: After the half marathon I rested for a whole week.
 
 Wer sich gesund ernährt und sich erholt, bleibt länger fit.
 : Whoever eats healthily and rests stays fit longer.
@@ -205,7 +205,7 @@ Ich habe mit der Diät aufgehört, weil sie keinen Spaß gemacht hat.
 Nach einer Mahlzeit sollte man kurz spazieren gehen.
 : After a meal you should go for a short walk.
 
-Gesund leben heißt für mich: gut essen, viel bewegen, genug schlafen.
+Gesund leben heißt für mich: gut essen, sich viel bewegen, genug schlafen.
 : For me living healthily means eating well, moving a lot and sleeping enough.
 :::
 
