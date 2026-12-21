@@ -5,7 +5,7 @@ html_theme.sidebar_secondary.remove:
 (b1-grammar-verbs-index)=
 # Verbs
 
-Placeholder from the structure commit; the lane writes this index.
+At B1, verbs say what is not real, take a second verb with *zu* or *lassen*, and point forward to a clause with *da(r)-*.
 
 ```{toctree}
 :maxdepth: 1

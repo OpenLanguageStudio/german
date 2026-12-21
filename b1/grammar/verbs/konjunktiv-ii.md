@@ -1,287 +1,424 @@
 ---
+target-title: unreal conditions & wishes
+skills: [b1-verbs-and-infinitives, b1-talk-about-life]
+tags: [Konjunktiv II, the past]
 myst:
   html_meta:
-    description: "B1 German grammar: Konjunktiv II with würde + Infinitiv, special forms (wäre, hätte, könnte), polite requests, wishes, and hypothetical statements."
-    keywords: "german, german learning, b1, grammar, konjunktiv ii, subjunctive, würde, hätte, wäre, könnte, sollte, müsste, polite requests, wishes, hypothetical, b1 german"
-    "property=og:title": "Konjunktiv II – Subjunctive II (B1 German Grammar)"
-    "property=og:description": "Learn Konjunktiv II at B1 level: würde + Infinitiv, special forms, polite requests, and how to express wishes in German."
+    description: "The German Konjunktiv II at B1: unreal conditions with wenn, wishes, the past with hätte and wäre, and guesses with könnte, dürfte and müsste."
+    keywords: "konjunktiv ii, unreal conditions, wenn ich nur, konjunktiv ii of the past, wüsste, müsste, dürfte"
+    "property=og:title": "Konjunktiv II: unreal conditions & wishes"
+    "property=og:description": "The German Konjunktiv II at B1: unreal conditions with wenn, wishes, the past with hätte and wäre, and guesses with könnte, dürfte and müsste."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b1-grammar-konjunktiv-ii)=
 # Konjunktiv II
 
-*Konjunktiv II* lets you step back from straightforward factual statements. You use it whenever you want to be polite, describe something you wish were true, or talk about an idea that isn't quite real, like how you'd love to have more free time, or asking a colleague if they *could* (not just *can*) help you out. At B1 level, you will mainly use two building blocks: the **würde + Infinitiv** construction for most verbs, and a short list of important special forms.
+At B1, the Konjunktiv II says what is not real: a condition, a wish or a past that did not happen. It also marks a guess and adds the forms *müsste*, *dürfte*, *wüsste*, *gäbe* and *käme*.
 
----
-
-## würde + Infinitiv
-
-For the vast majority of German verbs, you form Konjunktiv II by placing the conjugated form of **würde** in second position and moving the main verb (as an infinitive) to the end of the sentence, exactly like Futur I in structure.
-
-| Person | würde | Example |
-|---|---|---|
-| ich | **würde** | Ich **würde** gern reisen. |
-| du | **würdest** | Du **würdest** das gut machen. |
-| er/sie/es | **würde** | Er **würde** länger bleiben. |
-| wir | **würden** | Wir **würden** gern kommen. |
-| ihr | **würdet** | Ihr **würdet** das anders sehen. |
-| sie/Sie | **würden** | Sie **würden** das verstehen. |
+At A2, the {term}`Konjunktiv II` made requests and advice polite with *würde*, *hätte*, *wäre*, *könnte* and *sollte*. Those forms stay the same. What is new is their use for situations that do not exist, as in the following example,
 
 :::{ol-examples}
-:presenters: emilia
-Ich {verb}`würde` gern öfter ins Konzert gehen.
-: I would like to go to concerts more often.
-
-{verb}`Würdest` du mir kurz helfen?
-: Would you help me for a moment?
-
-Am liebsten {verb}`würde` ich eine längere Auszeit nehmen.
-: Ideally, I would take a longer break.
-
-Wir {verb}`würden` einen anderen Termin vorziehen.
-: We would prefer a different appointment.
-
-Das {verb}`würde` mir sehr helfen.
-: That would help me a lot.
-
-Er {verb}`würde` die Sache ganz anders angehen.
-: He would approach the matter quite differently.
+:presenters: tobias
+Wenn ich mehr Zeit {verb}`hätte`, {verb}`würde` ich öfter Fahrräder reparieren.
+: If I had more time, I would repair bicycles more often.
 :::
 
-:::{note}
-The reason most verbs use *würde + Infinitiv* is that the "real" Konjunktiv II form of regular verbs looks identical to the Präteritum, which creates confusion. Using *würde* makes the meaning clear. For the special forms below, this is not a problem, they look distinct enough.
+:::{admonition} Prerequisites
+:class: note
+- [Konjunktiv II: würde, hätte, wäre, könnte & sollte](#a2-grammar-verbs-konjunktiv-ii) {level}`A2`
+- [Subordinate clauses with wenn](#a2-grammar-sub-clauses-nebensatz-wenn) {level}`A2`
 :::
 
----
+## Unreal conditions
 
-## Special forms: wäre, hätte, könnte, sollte, müsste, dürfte
+:::{subtitle} Irreale Bedingungen
+:::
 
-**Sein**, **haben**, and the six modal verbs each have a dedicated Konjunktiv II form. These were formed historically from the *Präteritum* stem, usually with an umlaut added. Because they look clearly different from the *Präteritum*, you use them directly, no *würde* needed.
-
-| Verb | Präteritum (for reference) | Konjunktiv II (ich/er) |
-|---|---|---|
-| sein | war | **wäre** |
-| haben | hatte | **hätte** |
-| können | konnte | **könnte** |
-| sollen | sollte | **sollte** |
-| müssen | musste | **müsste** |
-| dürfen | durfte | **dürfte** |
+A *wenn*-{term}`clause` names a condition that is not true now. The {term}`main clause` says what would follow. Both use the Konjunktiv II. The *wenn*-clause usually has *hätte*, *wäre* or a {term}`modal verb`. The main clause has *würde* with an {term}`infinitive`, or a form such as *wäre*. Either clause can come first. This is how people [talk about imagined situations](#b1-how-to-talk-about-imagined-situations). The word order is that of any [*wenn*-clause](#a2-grammar-sub-clauses-nebensatz-wenn),
 
 :::{ol-examples}
-:presenters: emilia
-Das {verb}`wäre` wirklich eine gute Idee.
-: That would really be a good idea.
-
-Ich {verb}`hätte` gern mehr Zeit für meine Hobbys.
-: I would like more time for my hobbies.
-
-Das {verb}`könnte` ein Problem sein.
-: That could be a problem.
-
-Du {verb}`solltest` früher mit dem Lernen anfangen.
-: You should start studying earlier.
-
-Ich {verb}`müsste` eigentlich mehr schlafen.
-: I should really be sleeping more.
-
-{verb}`Dürfte` ich Sie kurz etwas fragen?
-: May I ask you something briefly?
-:::
-
-:::{tip}
-Notice that **sollte** looks the same as the *Präteritum* of *sollen*. Context usually makes it clear: when you mean "should" (advice/recommendation), it is *Konjunktiv II*. When you mean "was supposed to" (something that was arranged), it is *Präteritum*: *Er sollte um acht da sein.* (He was supposed to be there at eight.)
-:::
-
----
-
-## Making polite requests
-
-One of the most practical uses of *Konjunktiv II* is making requests sound softer and more considerate. Compare: *Kannst du mir helfen?* (Can you help me?) versus *Könntest du mir helfen?* (Could you help me?), the second is noticeably more polite. This shift matters especially in professional contexts.
-
-| Phrase | Notes |
-|---|---|
-| {stack}`Könntest du ...? / Könnten Sie ...? \| Could you...?` | informal / formal |
-| {stack}`Würdest du ...? / Würden Sie ...? \| Would you...?` | informal / formal |
-| {stack}`Ich hätte gern ... \| I would like...` | the same in both |
-| {stack}`Dürfte ich ...? \| May I...?` | the same in both |
-
-:::{ol-examples}
-:presenters: emilia
-{verb}`Könntest` du mir bitte das Salz reichen?
-: Could you please pass me the salt?
-
-{verb}`Würden` Sie mir Ihren Namen nennen?
-: Would you give me your name?
-
-Ich {verb}`hätte` gern einen Fensterplatz, bitte.
-: I would like a window seat, please.
-
-{verb}`Könnten` wir das Treffen auf nächste Woche verschieben?
-: Could we move the meeting to next week?
-
-{verb}`Dürfte` ich kurz Ihr Telefon benutzen?
-: May I use your phone for a moment?
-
-{verb}`Würdest` du mir beim Tragen helfen?
-: Would you help me carry (it)?
-:::
-
-:::{note}
-**Könnten Sie** is standard in formal and professional settings. **Könntest du** suits friends and close colleagues. **Dürfte ich** feels more formal and respectful, useful in shops, offices, or when addressing someone you do not know well.
-:::
-
----
-
-## Expressing wishes and hypothetical ideas
-
-Beyond requests, *Konjunktiv II* is ideal for talking about wishes, things you would like to have, be, or do, and for floating hypothetical ideas without committing to them as facts. You do not need a full *wenn*-clause for this; a single main clause already does the job.
-
-Common patterns:
-
-| Pattern | Notes |
-|---|---|
-| {stack}`Ich hätte gern ... \| I would like to have ...` | |
-| {stack}`Ich wäre gern ... \| I would like to be ...` | |
-| {stack}`Es wäre schön, ... \| It would be nice ...` | |
-| {stack}`Das wäre / könnte ... \| That would / could be ...` | |
-| {stack}`An deiner Stelle würde ich ... \| In your place, I would ...` | |
-| {stack}`Ich wünschte, ich ... \| I wish I ...` | |
-
-:::{ol-examples}
-:presenters: emilia
-Ich {verb}`hätte` gern mehr Zeit für Sport.
-: I would like more time for sport.
-
-Es {verb}`wäre` schön, öfter ins Ausland zu reisen.
-: It would be nice to travel abroad more often.
-
-Ich {verb}`wäre` gern selbstständig.
-: I would like to be self-employed.
-
-An deiner Stelle {verb}`würde` ich einen Arzt aufsuchen.
-: In your place, I would see a doctor.
-
-Das {verb}`könnte` eine interessante Lösung sein.
-: That could be an interesting solution.
-
-Ich wünschte, ich {verb}`hätte` mehr Urlaub.
-: I wish I had more holiday.
-:::
-
-:::{tip}
-**Ich wünschte, ich ...** is a great phrase for expressing regrets or longings: *Ich wünschte, ich könnte besser singen.* (I wish I could sing better.) The verb after *ich wünschte* is always Konjunktiv II, placed at the end.
+:presenters: tobias
+Ich würde mehr Sport machen, wenn ich weniger {verb}`arbeiten` {verb}`müsste`.
+: I would do more sport if I didn't have to work so much.
 :::
 
 :::{audio-examples}
-:track: b1/grammar/konjunktiv-ii-review
-:presenters: emilia
-:title: Konjunktiv II - Review
-:title-en: Konjunktiv II: Review
+:track: b1/grammar/konjunktiv-ii
+:presenters: tobias
+:title: Irreale Bedingungen
+:title-en: Unreal conditions
 :tags: Konjunktiv II
 
-Du solltest früher schlafen gehen.
-: You should go to bed earlier.
+Wenn ich mehr Zeit hätte, würde ich öfter Fahrräder reparieren.
+: If I had more time, I would repair bicycles more often.
 
-An deiner Stelle würde ich eine Pause machen.
-: In your place, I would take a break.
+Wenn du hier wärst, würden wir zusammen angeln gehen.
+: If you were here, we would go fishing together.
 
-Könntest du mir das Rezept heute noch schicken?
-: Could you send me the recipe today?
+Wenn er genug Geld hätte, würde er ein Boot kaufen.
+: If he had enough money, he would buy a boat.
 
-Ich hätte gern mehr Zeit für meine Hobbys.
-: I would like more time for my hobbies.
+Wenn sie mehr Urlaub hätte, würde sie nach Italien fahren.
+: If she had more holiday, she would go to Italy.
 
-Es wäre schön, wieder regelmäßig zu joggen.
-: It would be nice to jog regularly again.
+Wenn das Wetter besser wäre, würde es hier viel mehr Spaß machen.
+: If the weather were better, it would be much more fun here.
 
-Ich wünschte, ich hätte früher damit angefangen.
-: I wish I had started earlier.
+Wenn wir ein Auto hätten, würden wir öfter aufs Land fahren.
+: If we had a car, we would go to the country more often.
 
-Ihr solltet mehr sprechen üben.
-: You should practice speaking more.
+Wenn ihr Zeit hättet, würdet ihr uns besuchen.
+: If you had time, you would visit us.
 
-Könntest du bitte einen Blick auf den Entwurf werfen?
-: Could you take a look at the draft, please?
+Wenn sie einen Garten hätten, würden sie Gemüse anbauen.
+: If they had a garden, they would grow vegetables.
 
-Ich hätte gern mehr Zeit für Reisen.
-: I would like more time for travel.
+Was würden Sie machen, wenn Sie mehr Zeit hätten?
+: What would you do if you had more time?
 
-Ich wäre gern unabhängiger vom Auto.
-: I would like to be less dependent on the car.
+Ich würde mehr Sport machen, wenn ich weniger arbeiten müsste.
+: I would do more sport if I didn't have to work so much.
 
-Man sollte täglich wiederholen.
-: One should review daily.
+Wir würden gern umziehen, wenn die Wohnung größer wäre.
+: We would like to move if the flat were bigger.
 
-Könnten wir das Treffen um eine Woche verschieben?
-: Could we postpone the meet-up by a week?
+Er würde sofort anrufen, wenn er die Nummer hätte.
+: He would call straight away if he had the number.
 
-Am liebsten würde ich eine längere Auszeit nehmen.
-: Ideally, I would take a longer break.
+Wenn es keinen Stau gäbe, wären wir schon da.
+: If there were no traffic jam, we would already be there.
 
-Ich wünschte, wir könnten uns öfter sehen.
-: I wish we could see each other more often.
+Wenn ich du wäre, würde ich das nicht machen.
+: If I were you, I would not do that.
 
-Sie sollten mehr Wasser trinken.
-: You should drink more water.
+Du könntest schneller fertig sein, wenn du mehr Hilfe hättest.
+: You could be finished sooner if you had more help.
 
-Könnten Sie mir die Datei in einem offenen Format schicken?
-: Could you send me the file in an open format?
-
-Das wäre mir recht.
-: That would be fine with me.
-
-Du solltest heute pünktlich kommen.
-: You should come on time today.
-
-Könntest du mir Bescheid geben, falls sich etwas ändert?
-: Could you let me know if anything changes?
-
-Mehr Unterstützung zu Hause wäre hilfreich.
-: More support at home would be helpful.
-
-Ihr solltet das jetzt notieren.
-: You should write that down now.
-
-Könntest du mir kurz sagen, wann du losgehst?
-: Could you briefly tell me when you're heading out?
-
-Eine kurze Rückmeldung würde helfen.
-: A short response would help.
+Wenn es morgen schön wäre, könnten wir grillen.
+: If it were nice tomorrow, we could have a barbecue.
 :::
 
----
+## Unreal wishes
+
+:::{subtitle} Irreale Wünsche
+:::
+
+A wish for something that is not true can be a *wenn*-clause on its own. *Nur* or *doch* makes the wish stronger, and the verb stands at the end. The clause ends with an exclamation mark. A wish can also begin with *Ich wünschte*, followed by a main clause,
+
+:::{ol-examples}
+:presenters: lana
+Wenn es {adv}`nur` nicht so kalt {verb}`wäre`!
+: If only it weren't so cold!
+:::
+
+:::{audio-examples}
+:track: b1/grammar/konjunktiv-ii-wuensche
+:presenters: lana
+:title: Irreale Wünsche
+:title-en: Unreal wishes
+:tags: Konjunktiv II, feelings
+
+Wenn ich nur schon Ferien hätte!
+: If only I had holidays already!
+
+Wenn du nur hier wärst!
+: If only you were here!
+
+Wenn er nur nicht so laut wäre!
+: If only he weren't so loud!
+
+Wenn sie nur schneller laufen könnte!
+: If only she could run faster!
+
+Wenn es nur nicht so kalt wäre!
+: If only it weren't so cold!
+
+Wenn wir nur schon da wären!
+: If only we were there already!
+
+Wenn ihr nur mitkommen könntet!
+: If only you could come along!
+
+Wenn sie nur öfter anrufen würden!
+: If only they would call more often!
+
+Wenn Sie doch nur Zeit hätten!
+: If only you had time!
+
+Wenn ich doch nur ein Handy hätte!
+: If only I had a phone!
+
+Wenn doch nur Samstag wäre!
+: If only it were Saturday!
+
+Wenn wir doch nur gewinnen würden!
+: If only we would win!
+
+Ich wünschte, ich wäre schon achtzehn.
+: I wish I were eighteen already.
+
+Ich wünschte, wir hätten mehr Zeit zum Fotografieren.
+: I wish we had more time for taking photos.
+
+Ich wünschte, du würdest öfter mitspielen.
+: I wish you would play along more often.
+
+Ich wünschte, es gäbe mehr Sportplätze.
+: I wish there were more sports fields.
+:::
+
+## More forms: *müsste, dürfte, wüsste, gäbe* & *käme*
+
+:::{subtitle} would have to, would be allowed to, would know, there would be & would come
+:::
+
+These forms are built like *könnte* at A2: the {term}`Präteritum` with an {term}`umlaut`. *Musste* becomes *müsste*, *durfte* becomes *dürfte*, *wusste* becomes *wüsste* and *kam* becomes *käme*. The endings are the same as in the [A2 forms](#a2-grammar-verbs-modalverben-praeteritum), so *ich* and *er*, *sie*, *es* share one form. *Gäbe* comes from *geben* and is mostly heard as *es gäbe*, "there would be". *Müsste* and *dürfte* take an infinitive at the end like any modal verb, and *wüsste* takes a clause, as *wissen* does.
+
+| | müsste | dürfte | wüsste | käme |
+|---|---|---|---|---|
+| ich | müsste | dürfte | wüsste | käme |
+| du | müsstest | dürftest | wüsstest | kämst |
+| er, sie, es | müsste | dürfte | wüsste | käme |
+| wir | müssten | dürften | wüssten | kämen |
+| ihr | müsstet | dürftet | wüsstet | kämt |
+| sie, Sie | müssten | dürften | wüssten | kämen |
+
+:::{ol-examples}
+:presenters: sam
+Wenn sie morgen {verb}`käme`, {verb}`wäre` das perfekt.
+: If she came tomorrow, that would be perfect.
+:::
+
+:::{audio-examples}
+:track: b1/grammar/konjunktiv-ii-formen
+:presenters: sam
+:title: müsste, dürfte, wüsste, gäbe & käme
+:title-en: müsste, dürfte, wüsste, gäbe & käme
+:tags: Konjunktiv II, modal verb
+
+Ich müsste mal wieder zum Zahnarzt gehen.
+: I should really go to the dentist again.
+
+Du müsstest eigentlich mehr schlafen.
+: You should really sleep more.
+
+Er müsste längst hier sein.
+: He should have been here long ago.
+
+Sie müsste heute früher gehen.
+: She would have to leave earlier today.
+
+Es müsste bald regnen.
+: It should rain soon.
+
+Wir müssten bald losgehen.
+: We would have to leave soon.
+
+Ihr müsstet mehr Pausen machen.
+: You would have to take more breaks.
+
+Sie müssten das Formular noch ausfüllen.
+: They would still have to fill in the form.
+
+Dürfte ich kurz stören?
+: Might I disturb you for a moment?
+
+Wüsstest du, wo der Bahnhof ist?
+: Would you know where the station is?
+
+Ich wüsste nicht, was ich anders machen sollte.
+: I wouldn't know what I should do differently.
+
+Er wüsste bestimmt eine Lösung.
+: He would surely know a solution.
+
+Es gäbe eine Lösung.
+: There would be a solution.
+
+Wenn es hier ein Café gäbe, würde ich jeden Tag kommen.
+: If there were a café here, I would come every day.
+
+Ich käme gern mit, aber ich habe keine Zeit.
+: I would like to come along, but I have no time.
+
+Wenn sie morgen käme, wäre das perfekt.
+: If she came tomorrow, that would be perfect.
+:::
+
+(b1-grammar-konjunktiv-ii-past)=
+## Konjunktiv II of the past
+
+:::{subtitle} Konjunktiv II der Vergangenheit
+:::
+
+The past of the Konjunktiv II says what would have happened, and it is often a regret. It is built from *hätte* or *wäre* and the {term}`past participle`, in the same way as the [Plusquamperfekt](#b1-grammar-plusquamperfekt) is built from *hatte* or *war*. As in the {term}`Perfekt`, verbs of movement and change take *wäre* and most other verbs take *hätte*. In a *wenn*-clause the helper stands last, after the participle,
+
+:::{ol-examples}
+:presenters: maria
+Wenn ich das {verb}`gewusst` {verb}`hätte`, {verb}`wäre` ich {verb}`gekommen`.
+: If I had known that, I would have come.
+:::
+
+:::{audio-examples}
+:track: b1/grammar/konjunktiv-ii-vergangenheit
+:presenters: maria
+:title: Konjunktiv II der Vergangenheit
+:title-en: Konjunktiv II of the past
+:tags: Konjunktiv II, the past
+
+Ich wäre länger geblieben, wenn der Zug später gefahren wäre.
+: I would have stayed longer if the train had left later.
+
+Wenn du angerufen hättest, wäre ich sofort gekommen.
+: If you had called, I would have come straight away.
+
+Er hätte den Bus verpasst, wenn er nicht gerannt wäre.
+: He would have missed the bus if he hadn't run.
+
+Sie hätte die Prüfung bestanden, wenn sie mehr gelernt hätte.
+: She would have passed the exam if she had studied more.
+
+Es wäre schön gewesen, wenn wir mehr Zeit gehabt hätten.
+: It would have been nice if we had had more time.
+
+Wir wären früher losgefahren, wenn wir das gewusst hätten.
+: We would have set off earlier if we had known that.
+
+Ihr wärt nass geworden, wenn ihr keinen Schirm mitgenommen hättet.
+: You would have got wet if you hadn't taken an umbrella.
+
+Sie hätten das Haus gekauft, wenn es billiger gewesen wäre.
+: They would have bought the house if it had been cheaper.
+
+Wenn ich das gewusst hätte, wäre ich gekommen.
+: If I had known that, I would have come.
+
+Ohne dich hätte ich es nicht geschafft.
+: Without you I would not have managed it.
+
+Wenn ich früher aufgestanden wäre, hätte ich den Zug erreicht.
+: If I had got up earlier, I would have caught the train.
+
+Was hätten Sie gemacht, wenn Sie ihn getroffen hätten?
+: What would you have done if you had met him?
+
+Wenn es nicht geregnet hätte, wären wir spazieren gegangen.
+: If it hadn't rained, we would have gone for a walk.
+
+Das hätte ich nie gedacht.
+: I would never have thought that.
+
+Wenn wir geahnt hätten, wie schön es hier ist, wären wir früher gekommen.
+: If we had guessed how beautiful it is here, we would have come earlier.
+
+Wenn ich nur besser aufgepasst hätte!
+: If only I had paid more attention!
+:::
+
+(b1-grammar-konjunktiv-ii-guesses)=
+## Guessing with *könnte, dürfte* & *müsste*
+
+:::{subtitle} Vermutungen mit „könnte“, „dürfte“ & „müsste“
+:::
+
+These three forms say how sure the speaker is about something that is happening now. Each step is closer to certain. *Könnte* is the form from A2 for what is possible, and *dürfte* and *müsste* are the B1 layer. This is how people [make a guess](#b1-how-to-make-a-guess),
+
+| Form | How sure |
+|---|---|
+| *könnte* | possible, but it could also be otherwise |
+| *dürfte* | probable, the speaker expects it |
+| *müsste* | almost certain, because everything points to it |
+
+:::{ol-examples}
+:presenters: sarah
+Das {verb}`dürfte` eine Erkältung {verb}`sein`.
+: That is probably a cold.
+:::
+
+:::{audio-examples}
+:track: b1/grammar/konjunktiv-ii-vermutungen
+:presenters: sarah
+:title: Vermutungen mit könnte, dürfte & müsste
+:title-en: Guesses with könnte, dürfte & müsste
+:tags: Konjunktiv II, opinions
+
+Ich dürfte gleich fertig sein.
+: I will probably be finished soon.
+
+Du dürftest müde sein.
+: You are probably tired.
+
+Er dürfte schon zu Hause sein.
+: He is probably at home already.
+
+Sie dürfte im Büro sein.
+: She is probably in the office.
+
+Es dürfte bald regnen.
+: It will probably rain soon.
+
+Wir dürften um acht da sein.
+: We will probably be there at eight.
+
+Ihr dürftet die Ergebnisse morgen haben.
+: You will probably have the results tomorrow.
+
+Sie dürften schon unterwegs sein.
+: They are probably on their way already.
+
+Das könnte eine Erkältung sein.
+: That could be a cold.
+
+Das dürfte eine Erkältung sein.
+: That is probably a cold.
+
+Das müsste eine Erkältung sein.
+: That should be a cold.
+
+Er könnte krank sein.
+: He could be ill.
+
+Er dürfte krank sein.
+: He is probably ill.
+
+Er müsste krank sein, sonst wäre er hier.
+: He must be ill, otherwise he would be here.
+
+Die Praxis dürfte schon offen sein.
+: The practice is probably open already.
+
+Das Ergebnis müsste morgen da sein.
+: The result should be here tomorrow.
+:::
 
 ## Summary
+
+:::{important}
+Use the Konjunktiv II for what is not real, and the Indikativ for what is. *Wenn ich Zeit habe, komme ich* is a real possibility. *Wenn ich Zeit hätte, würde ich kommen* says that there is no time.
+:::
 
 :::{admonition} Key points
 :class: note
 
-- For most verbs, use **würde + Infinitiv**: *Ich würde gern reisen.* (I would like to travel.)
-- A few common verbs have their **own Konjunktiv II forms**, use these directly:
-  - **sein** → **wäre**, **haben** → **hätte**
-  - **können** → **könnte**, **sollen** → **sollte**, **müssen** → **müsste**, **dürfen** → **dürfte**
-- Never combine these special verbs with *würde*: say **wäre**, not ~~würde sein~~.
-- Word order is the same as in normal statements and questions.
+- Unreal condition: *wenn* + *hätte*, *wäre* or a modal form, then *würde* + infinitive in the main clause.
+- Unreal wish: *Wenn … nur / doch …!* with the verb at the end, or *Ich wünschte, …*.
+- *müsste*, *dürfte*, *wüsste*, *käme* are the {term}`Präteritum` with an {term}`umlaut`. *Gäbe* is mostly *es gäbe*.
+- Past: *hätte* or *wäre* + {term}`past participle`, *wäre* for movement and change.
+- Guess: *könnte* (possible), *dürfte* (probable), *müsste* (almost certain).
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *Ich würde sein müde.* → Ich **wäre** müde. (Use **wäre** directly for *sein* in Konjunktiv II, never *würde + sein*)
-- *Du würdest haben mehr Energie.* → Du **hättest** mehr Energie. (**hätte** is the Konjunktiv II of *haben*, never *würde + haben*)
-- *Konnte* er mir helfen? → **Könnte** er mir helfen? (Remember the umlaut – *konnte* is *Präteritum*, *könnte* is *Konjunktiv II*)
-- *Er würde müssen früher kommen.* → Er **müsste** früher kommen. (Use **müsste** directly, not *würde + müssen*)
-- *Ich wurde gern einen Kaffee.* → Ich **würde** gern einen Kaffee (trinken). (*wurde* is *Präteritum* of *werden*; *würde* is *Konjunktiv II*)
+- **Using the Indikativ for an unreal condition.** The mood shows whether a situation is real. *\*Wenn ich Zeit habe, würde ich kommen* → Wenn ich Zeit **hätte**, würde ich kommen.
+- **Building the past with *würde*.** English "would have" does not translate word for word. The everyday past form uses *hätte* or *wäre*. *Ich würde gekommen sein* is correct but stiff and rare → Ich **wäre** gekommen.
 :::
-
----
 
 ## Related articles
 
 :::{related-articles}
 a2-grammar-verbs-konjunktiv-ii
-a2-how-to-give-advice
-b1-how-to-talk-about-imagined-situations
-b1-grammar-irreale-bedingungssaetze
+b1-grammar-plusquamperfekt
 :::

@@ -1,281 +1,278 @@
 ---
+target-title: lassen + Infinitiv
+skills: [b1-verbs-and-infinitives, b1-shops-and-services]
+tags: [infinitive, modal verb]
 myst:
   html_meta:
-    description: "B1 grammar: lassen + Infinitiv in German, causative, permissive, and reflexive uses with conjugation, Perfekt, examples and practice."
-    keywords: "german, german learning, b1, grammar, lassen, lassen infinitiv, causative lassen, sich lassen, lassen perfekt, haben lassen, double infinitive"
-    "property=og:title": "lassen + Infinitiv – Causative, Permission, and Possibility"
-    "property=og:description": "B1 grammar: lassen + Infinitiv in German, causative, permissive, and reflexive uses with conjugation, Perfekt, examples and practice."
+    description: "The German lassen + infinitive at B1: having something done, letting someone do something, and the Perfekt with two infinitives at the end."
+    keywords: "lassen + infinitive, having something done, lass mich, reparieren lassen, lassen in the perfekt"
+    "property=og:title": "lassen + infinitive: lassen + Infinitiv"
+    "property=og:description": "The German lassen + infinitive at B1: having something done, letting someone do something, and the Perfekt with two infinitives at the end."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b1-grammar-lassen-infinitiv)=
-# lassen + Infinitiv
+# lassen + infinitive
 
-*lassen* combined with a bare infinitive is one of the most flexible structures in German. With a single verb, you can say that you are having something done by someone else, that you are letting someone do something, or that something is (im)possible. All three uses share one important rule: the infinitive that follows **never** takes *zu*.
+The *lassen* + infinitive pattern says that someone has something done or lets someone do something. The second verb goes to the end without *zu*, as after a modal verb.
 
-| | Präsens | Präteritum |
-|---|---|---|
-| ich | **lasse** | ließ |
-| du | **lässt** | ließt |
-| er / sie / es | **lässt** | ließ |
-| wir | **lassen** | ließen |
-| ihr | **lasst** | ließt |
-| sie / Sie | **lassen** | ließen |
-
----
-
-## Causative: having something done
-
-You use the causative when you are not doing an action yourself but arranging for someone else to do it. Think of it as outsourcing, to a repair shop, a professional, or anyone else.
-
-> {verb}`lassen` (conjugated) + object + infinitive
+*Lassen* works like a [modal verb](#a1-grammar-verbs-modalverben): it stands in second position, and the other verb goes to the end as a bare {term}`infinitive`. It has two meanings, "have something done" and "let someone do something". Which one is meant shows in the sentence, as in the following example,
 
 :::{ol-examples}
-:presenters: emilia
-Ich **lasse** das Auto {verb}`reparieren`.
-: I'm having the car repaired.
-
-Sie **lässt** ihre Wohnung {verb}`renovieren`.
-: She's having her flat renovated.
-
-Wir **lassen** die Fenster {verb}`putzen`.
-: We're having the windows cleaned.
-
-Er **lässt** ein Paket {verb}`liefern`.
-: He's having a package delivered.
-
-Ich **lasse** mir den Arm {verb}`untersuchen`.
-: I'm having my arm examined.
+:presenters: deniz
+Ich {verb}`lasse` mein Fahrrad {verb}`reparieren`.
+: I'm having my bike repaired.
 :::
 
-:::{tip}
-Notice the last example: *Ich lasse **mir** den Arm untersuchen.* The dative *mir* shows that the action is done **to me** (by a doctor). This is a common pattern when referring to parts of the body or personal services.
+:::{admonition} Prerequisites
+:class: note
+- [Modal verbs](#a1-grammar-verbs-modalverben) {level}`A1`
 :::
 
----
+## How to conjugate
 
-## Permissive: letting someone do something
+*Lassen* has an {term}`umlaut` in the *du* and *er*, *sie*, *es* forms. *Du* takes no extra *s* because the {term}`verb stem` already ends in *s*.
 
-When you allow or permit someone else to do something, the structure looks exactly the same, but the focus shifts to the **person** you are giving permission to.
-
-> {verb}`lassen` (conjugated) + person + infinitive
-
-:::{ol-examples}
-:presenters: emilia
-Die Lehrerin **lässt** die Kinder früher {verb}`gehen`.
-: The teacher lets the children leave early.
-
-Meine Eltern **lassen** mich allein {verb}`reisen`.
-: My parents let me travel alone.
-
-Der Vermieter **lässt** keine Haustiere {verb}`rein`.
-: The landlord doesn't allow pets inside.
-
-Er **lässt** seinen jüngeren Bruder das Auto {verb}`fahren`.
-: He lets his younger brother drive the car.
-
-**Lasst** uns nach Hause {verb}`gehen`!
-: Let's go home!
-:::
-
-:::{note}
-The causative and permissive uses share the same structure. Context always makes the meaning clear. *Sie lässt die Kinder malen* could theoretically mean "she's having the children paint (something)" or "she lets the children paint", in practice, you would understand from the situation which meaning applies.
-
-Also notice the last example: *lass uns / lasst uns* + infinitive is the standard German equivalent of "let's …". *Lass uns essen!* (Let's eat!), very common in everyday speech.
-:::
-
----
-
-## Possibility: sich lassen + Infinitiv
-
-*Sich lassen + Infinitiv* is a neat alternative to the passive voice. It expresses whether something **can** or **cannot** be done, without naming who does it. It often carries a practical, evaluative tone.
-
-> subject + {verb}`lässt` + {pronoun}`sich` + infinitive
-
-This is equivalent to *kann + Partizip II werden* (can be done):
-
-| sich lassen | Passive equivalent |
+| | lassen |
 |---|---|
-| Das lässt sich machen. | Das kann gemacht werden. |
-| Das lässt sich nicht ändern. | Das kann nicht geändert werden. |
+| ich | lasse |
+| du | lässt |
+| er, sie, es | lässt |
+| wir | lassen |
+| ihr | lasst |
+| sie, Sie | lassen |
+
+(b1-grammar-lassen-infinitiv-kausativ)=
+## Having something done
+
+:::{subtitle} etwas machen lassen
+:::
+
+A person who does not do the work themselves, but pays or asks someone else to do it, uses *lassen*. The one who does the work is usually not named. This is how people [get something repaired](#b1-how-to-get-something-repaired). When the work is done to a person's own body, a {term}`dative case` {term}`pronoun` names that person,
 
 :::{ol-examples}
-:presenters: emilia
-Das **lässt sich** leicht {verb}`erklären`.
-: That can easily be explained.
-
-Die Tür **lässt sich** nicht {verb}`öffnen`.
-: The door can't be opened.
-
-Das **lässt sich** nicht so einfach {verb}`lösen`.
-: That can't be solved so easily.
-
-Dieser Wein **lässt sich** gut {verb}`trinken`.
-: This wine drinks well. / This wine is easy to drink.
-
-Das **lässt sich** {verb}`machen`!
-: That can be done! / That's doable!
-:::
-
-:::{tip}
-*Das lässt sich machen* is a very natural, everyday phrase meaning "That's doable" or "We can sort that out". It sounds more fluent and confident than *Das kann gemacht werden*, and you will hear it frequently in conversation and at work.
-:::
-
----
-
-## Perfekt with lassen
-
-In the Perfekt, *lassen* behaves exactly like a modal verb. When it is combined with a following infinitive, it forms a **double infinitive** at the end of the sentence. The other verb's infinitive comes first, and *lassen* follows it in last position.
-
-> **haben** (conjugated) + ... + infinitive + **lassen**
-
-:::{ol-examples}
-:presenters: emilia
-Ich habe das Auto reparieren **lassen**.
-: I had the car repaired.
-
-Sie hat die Kinder draußen spielen **lassen**.
-: She let the children play outside.
-
-Wir haben die Wohnung streichen **lassen**.
-: We had the flat painted.
-
-Das hat sich leider nicht ändern **lassen**.
-: Unfortunately, that couldn't be changed.
-
-Hast du dich endlich beim Arzt untersuchen **lassen**?
-: Did you finally get yourself checked out by a doctor?
-:::
-
-:::{warning}
-The most common mistake is using *gelassen* instead of *lassen* in the double infinitive:
-
-- Incorrect: Ich habe das Auto reparieren ~~gelassen~~.
-- Correct: Ich habe das Auto reparieren **lassen**.
-
-Use *gelassen* only when *lassen* is the main verb with no following infinitive and it means "to leave (something behind)":
-
-- Ich habe den Schlüssel zu Hause **gelassen**. _(I left the key at home.)_
+:presenters: deniz
+Du {verb}`lässt` dir die Haare {verb}`schneiden`.
+: You are getting your hair cut.
 :::
 
 :::{audio-examples}
-:track: b1/grammar/das-verb-lassen
-:presenters: emilia
-:title: Das verb Lassen
-:title-en: The Verb lassen
-:tags: infinitive
+:track: b1/grammar/lassen-infinitiv
+:presenters: deniz
+:title: etwas machen lassen
+:title-en: having something done
+:tags: infinitive, modal verb
 
-Ich lasse mein Auto reparieren.
-: I'm having my car repaired.
+Ich lasse mein Fahrrad reparieren.
+: I'm having my bike repaired.
 
-Sie lässt ihre Haare schneiden.
-: She's having her hair cut.
+Du lässt dir die Haare schneiden.
+: You are getting your hair cut.
 
-Lass mich in Ruhe!
-: Leave me alone!
+Er lässt seine Uhr reparieren.
+: He is having his watch repaired.
 
-Er lässt das Kind spielen.
-: He lets the child play.
+Sie lässt ihre Wohnung renovieren.
+: She is having her flat renovated.
 
-Wir lassen das Haus renovieren.
-: We're having the house renovated.
+Das Café lässt neue Tische liefern.
+: The café is having new tables delivered.
 
-Ihr lasst euer Auto reparieren.
-: You're having your car repaired.
+Wir lassen die Fenster putzen.
+: We are having the windows cleaned.
 
-Sie lässt die Kinder fernsehen.
-: She lets the children watch TV.
+Ihr lasst den Schrank liefern.
+: You are having the cupboard delivered.
 
-Lass uns zusammen essen gehen!
-: Let's go eat together!
+Sie lassen das Dach reparieren.
+: They are having the roof repaired.
 
-Ich lasse mir Zeit.
-: I'm taking my time.
+Lassen Sie den Schlüssel nachmachen?
+: Are you having the key copied?
 
-Lasst euch Zeit!
-: Take your time!
+Ich lasse meine Jacke reinigen.
+: I'm having my jacket cleaned.
 
-Er lässt seine Tasche im Auto.
-: He leaves his bag in the car.
+Lässt du das Auto jedes Jahr prüfen?
+: Do you have the car checked every year?
 
-Sie lässt den Hund im Garten spielen.
-: She lets the dog play in the garden.
+Wir lassen morgen den Wagen waschen.
+: We are having the car washed tomorrow.
 
-Lass die Tür offen!
-: Leave the door open!
+Ich lasse mir ein Foto machen.
+: I'm having a photo taken.
 
-Ich lasse meine Wohnung putzen.
-: I'm having my apartment cleaned.
+Er lässt den Schrank nach Hause liefern.
+: He is having the cupboard delivered to his home.
 
-Sie lässt sich die Nägel machen.
-: She's having her nails done.
+Sie lässt den Computer von einem Fachmann reparieren.
+: She has a specialist repair the computer.
 
-Er lässt das Licht an.
-: He leaves the light on.
-
-Lass mich das erklären!
-: Let me explain that!
-
-Wir lassen uns Pizza liefern.
-: We're having pizza delivered.
-
-Lasst ihr euch Pizza liefern?
-: Are you having pizza delivered?
-
-Sie lässt das Fenster zu.
-: She leaves the window closed.
-
-Ich lasse dich nicht allein.
-: I won't leave you alone.
-
-Er lässt sein Fahrrad reparieren.
-: He's having his bicycle repaired.
-
-Lass uns nach Hause gehen!
-: Let's go home!
-
-Sie lässt sich die Haare färben.
-: She's having her hair dyed.
-
-Ich lasse meinen Koffer im Hotel.
-: I'm leaving my suitcase in the hotel.
-
-Er lässt mich nicht ausreden.
-: He doesn't let me finish speaking.
-
-Wir lassen das alte Sofa abholen.
-: We're having the old sofa picked up.
-
-Lasst ihr das alte Sofa abholen?
-: Are you having the old sofa picked up?
+Wo lässt du deine Fahrradkette wechseln?
+: Where do you have your bike chain changed?
 :::
 
----
+## Letting someone do something
+
+:::{subtitle} jemanden etwas tun lassen
+:::
+
+*Lassen* can also mean "let" or "allow". Here the person who acts is named, in the {term}`accusative case`, before the infinitive. In the {term}`imperative`, *lass* is the *du* form without *t*, and *lasst* is the *ihr* form. *Lass uns* with an infinitive is the everyday way to say "let's",
+
+:::{ol-examples}
+:presenters: maria
+{verb}`Lass` mich das {verb}`machen`.
+: Let me do that.
+:::
+
+:::{audio-examples}
+:track: b1/grammar/lassen-infinitiv-erlauben
+:presenters: maria
+:title: jemanden etwas tun lassen
+:title-en: letting someone do something
+:tags: infinitive, modal verb
+
+Ich lasse die Kinder draußen spielen.
+: I let the children play outside.
+
+Du lässt mich nie ausreden.
+: You never let me finish speaking.
+
+Er lässt uns heute früher gehen.
+: He is letting us go earlier today.
+
+Sie lässt den Hund im Garten laufen.
+: She lets the dog run in the garden.
+
+Das Kind lässt mich nachts nicht schlafen.
+: The child doesn't let me sleep at night.
+
+Wir lassen die Schüler heute zu Hause lernen.
+: We are letting the pupils study at home today.
+
+Ihr lasst mich nie mitspielen.
+: You never let me play along.
+
+Sie lassen ihn einfach reden.
+: They simply let him talk.
+
+Lass mich das machen.
+: Let me do that.
+
+Lass mich helfen.
+: Let me help.
+
+Lass mich bitte mitkommen.
+: Please let me come along.
+
+Lass uns zusammen kochen.
+: Let's cook together.
+
+Lasst die Kinder bitte spielen.
+: Please let the children play.
+
+Lassen Sie mich bitte kurz überlegen.
+: Please let me think for a moment.
+
+Ich lasse dich nicht alleine gehen.
+: I won't let you go alone.
+
+Sie lassen mich nie bis zum Ende erzählen.
+: They never let me tell the story to the end.
+:::
+
+## *lassen* in the Perfekt
+
+:::{subtitle} „lassen“ im Perfekt
+:::
+
+In the {term}`Perfekt`, *lassen* with another verb behaves like a modal verb. Both verbs stand at the end as infinitives, and *lassen* comes last. Some speakers say *gelassen* here too, but *lassen* is the standard form. When *lassen* has no second verb, the {term}`past participle` *gelassen* is the only form. For example,
+
+:::{ol-examples}
+:presenters: arun
+Ich {verb}`habe` das Auto {verb}`reparieren` {verb}`lassen`.
+: I had the car repaired.
+:::
+
+:::{audio-examples}
+:track: b1/grammar/lassen-infinitiv-perfekt
+:presenters: arun
+:title: lassen im Perfekt
+:title-en: lassen in the Perfekt
+:tags: infinitive, Perfekt
+
+Ich habe das Auto reparieren lassen.
+: I had the car repaired.
+
+Du hast das Dach neu decken lassen.
+: You had the roof re-covered.
+
+Er hat die Heizung prüfen lassen.
+: He had the heating checked.
+
+Sie hat die Kinder draußen spielen lassen.
+: She let the children play outside.
+
+Das Büro hat die Fenster putzen lassen.
+: The office had the windows cleaned.
+
+Wir haben die Wohnung streichen lassen.
+: We had the flat painted.
+
+Ihr habt das Paket liefern lassen.
+: You had the parcel delivered.
+
+Sie haben den Plan prüfen lassen.
+: They had the plan checked.
+
+Hast du die Reifen wechseln lassen?
+: Did you have the tyres changed?
+
+Haben Sie den Schlüssel nachmachen lassen?
+: Did you have the key copied?
+
+Ich habe mein Fahrrad gestern reparieren lassen.
+: I had my bike repaired yesterday.
+
+Wir haben die Kinder lange schlafen lassen.
+: We let the children sleep for a long time.
+
+Er hat mich nie ausreden lassen.
+: He never let me finish speaking.
+
+Sie hat uns warten lassen.
+: She kept us waiting.
+
+Warum hast du das nicht früher machen lassen?
+: Why didn't you have that done earlier?
+
+Ich habe das Handy zu Hause gelassen.
+: I left the phone at home.
+:::
 
 ## Summary
 
+:::{important}
+After *lassen*, the infinitive has no *zu*. In the Perfekt, *lassen* also stays an infinitive: *Ich habe das Auto reparieren **lassen***.
+:::
+
 :::{admonition} Key points
 :class: note
-- *lassen* takes a **bare infinitive**, never use *zu* after it
-- Three main uses: **causative** (having something done), **permissive** (letting someone do something), *sich lassen* (expressing possibility)
-- **Conjugation note:** the verb has an umlaut change in the second and third person singular – *du **lässt***, *er/sie/es **lässt***
-- **Perfekt:** like modal verbs, lassen uses a **double infinitive** – *hat ... lassen*, **not** *hat ... gelassen*
+
+- *lassen* + infinitive means "have something done" (*Ich lasse das Auto reparieren*) or "let someone do something" (*Lass mich helfen*).
+- {term}`Conjugation`: *ich lasse, du lässt, er lässt, wir lassen, ihr lasst, sie lassen*.
+- Perfekt: *haben* + infinitive + *lassen*, with both verbs at the end. *Gelassen* is the standard form only for *lassen* on its own.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
-- *Ich lasse das Auto ~~zu reparieren~~.* → Ich lasse das Auto **reparieren**. (bare infinitive, never use *zu* with lassen)
-- *Sie hat die Kinder spielen ~~gelassen~~.* → Sie hat die Kinder spielen **lassen**. (double infinitive in Perfekt, use *lassen*, not *gelassen*)
-- *Das ~~lässt sich erklären werden~~.* → Das **lässt sich erklären**. (*sich lassen* already replaces the *kann … werden* passive, do not add *werden*)
-- *Er ~~lässt~~ sein Buch hier.* → Er **lässt** sein Buch hier. ✓ But Perfekt: Er hat sein Buch hier **gelassen**. (*gelassen* is correct here because there is no following infinitive and the meaning is "to leave behind")
-:::
 
----
+- **Putting *zu* before the second verb.** *Lassen* takes the bare infinitive. *\*Ich lasse das Auto zu reparieren* → Ich lasse das Auto **reparieren**.
+:::
 
 ## Related articles
 
 :::{related-articles}
-a2-grammar-verbs-konjunktiv-ii
-b1-how-to-talk-about-goals-and-purpose
-b1-grammar-infinitiv-mit-zu
+a1-grammar-verbs-modalverben
 :::
