@@ -16,7 +16,7 @@ myst:
 (b1-topics-faulty-headphones)=
 # Faulty headphones
 
-Lukas bought headphones a week ago, and now the faulty headphones cut out on one side. He takes them back to an electronics shop, where Deniz plays the sales assistant.
+Lukas bought headphones a week ago, and now they cut out on one side. He wants to return the faulty headphones to the electronics shop, where Deniz plays the sales assistant.
 
 :::{audio-examples}
 :track: b1/topics/faulty-headphones
@@ -32,13 +32,13 @@ lukas: Guten Tag. Ich habe diese Kopfhörer vor einer Woche bei Ihnen gekauft, u
 : Hello. I bought these headphones from you a week ago, and they've already broken.
 deniz: Das tut mir leid. Was genau ist das Problem?
 : I'm sorry to hear that. What exactly is the problem?
-lukas: Der Ton setzt links immer wieder aus, obwohl ich sie kaum benutze. Seit drei Tagen wird es schlimmer.
-: The sound keeps cutting out on the left, although I hardly use them. It's been getting worse for three days.
+lukas: Der Ton setzt links immer wieder aus, obwohl ich vorsichtig damit bin. Seit drei Tagen wird es schlimmer.
+: The sound keeps cutting out on the left, although I'm careful with them. It's been getting worse for three days.
 
 deniz: Haben Sie den Kassenbon dabei?
 : Do you have the receipt with you?
-lukas: Leider nicht, ich habe keinen Zettel bekommen. Aber ich habe mit Karte bezahlt, und die Bestätigung steht in meiner E-Mail.
-: Unfortunately not, I didn't get a slip. But I paid by card, and the confirmation is in my email.
+lukas: Leider nicht, den Zettel habe ich nicht mitgenommen. Aber ich habe mit Karte bezahlt, und die Bestätigung steht in meiner E-Mail.
+: Unfortunately not, I didn't take the slip. But I paid by card, and the confirmation is in my email.
 deniz: Das reicht normalerweise aus. Einen Moment, ich suche den Kauf im System.
 : That's normally enough. One moment, I'll look for the purchase in the system.
 deniz: Da ist er, vom vierzehnten Dezember. Dann ist das noch auf Garantie.
@@ -46,8 +46,8 @@ deniz: Da ist er, vom vierzehnten Dezember. Dann ist das noch auf Garantie.
 
 lukas: Was kann ich jetzt machen? Ich hätte gern mein Geld zurück.
 : What can I do now? I'd like my money back.
-deniz: Sie können die Kopfhörer umtauschen, oder wir schicken sie zum Hersteller. Dann müssen wir das einschicken, und das dauert normalerweise drei bis vier Wochen.
-: You can exchange the headphones, or we send them to the manufacturer. Then we have to send them in, and that normally takes three to four weeks.
+deniz: Sie können die Kopfhörer umtauschen, oder wir lassen sie reparieren. Dann schicken wir sie zum Hersteller, und das dauert normalerweise drei bis vier Wochen.
+: You can exchange the headphones, or we have them repaired. Then we send them to the manufacturer, and that normally takes three to four weeks.
 deniz: Das Geld bekommen Sie normalerweise nur zurück, wenn die Reparatur nicht klappt.
 : You normally only get the money back if the repair doesn't work.
 lukas: Drei Wochen ohne Kopfhörer sind zu lang. Ich mache abends Musik damit.
