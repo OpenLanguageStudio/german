@@ -181,8 +181,8 @@ Habt ihr etwas Besonderes vor?
 Ich habe eigentlich etwas anderes vorgehabt.
 : I actually had something else planned.
 
-Eigentlich hatte ich einen Tag im Park vor.
-: Actually I had planned a day in the park.
+Eigentlich hatte ich vor, einen Tag im Park zu verbringen.
+: Actually I had planned to spend a day in the park.
 
 Ich fordere die Leser auf, mir zu schreiben.
 : I'm asking the readers to write to me.
