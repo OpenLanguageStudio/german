@@ -72,20 +72,20 @@ Zuerst waren wir im Reisebüro in Steglitz.
 Die Frau dort hat uns viele Fragen gestellt.
 : The woman there asked us a lot of questions.
 
-Für Australien braucht man ein Visum.
-: You need a visa for Australia.
+Für Australien brauche ich ein Visum.
+: I need a visa for Australia.
 
-Sam hat die Visa für uns beide online beantragt.
-: Sam applied online for both our visas.
+Sam hat mein Visum online beantragt.
+: Sam applied for my visa online.
 
-Ich habe es vorher nicht gewusst, aber es ging schnell.
-: I hadn't known before, but it was quick.
+Das ging schneller, als ich gedacht hatte.
+: That was quicker than I had thought.
 
 Der Flug startet um zwanzig Uhr in Frankfurt.
 : The flight takes off at eight in the evening in Frankfurt.
 
-Wir müssen den Anschlusszug nach Frankfurt erreichen.
-: We have to catch the connecting train to Frankfurt.
+Wir müssen den Zug nach Frankfurt erreichen.
+: We have to catch the train to Frankfurt.
 
 Wenn wir ihn verpassen, kommen wir nicht rechtzeitig an.
 : If we miss it, we won't arrive in time.
@@ -96,7 +96,7 @@ Dann würde der Flug ohne uns starten.
 Bei der Eisenbahn gibt es manchmal Probleme.
 : There are sometimes problems with the railway.
 
-Wenn ein Zug sich verspätet, sagt die Bahn es durch.
+Wenn sich ein Zug verspätet, sagt die Bahn es durch.
 : If a train runs late, the railway announces it.
 
 Für den Zug nach Frankfurt zahlen wir keinen Zuschlag.
@@ -105,8 +105,8 @@ Für den Zug nach Frankfurt zahlen wir keinen Zuschlag.
 Im Speisewagen gibt es Kaffee und belegte Brötchen.
 : In the dining car there are coffee and filled rolls.
 
-Nach fast zwanzig Stunden landen wir in Sydney.
-: After almost twenty hours we land in Sydney.
+Nach mehr als zwanzig Stunden landen wir in Sydney.
+: After more than twenty hours we land in Sydney.
 
 Die Landung ist am frühen Morgen.
 : The landing is early in the morning.
@@ -114,17 +114,11 @@ Die Landung ist am frühen Morgen.
 Dann kommt die Grenzkontrolle, und der Zoll schaut in unsere Koffer.
 : Then comes the border control, and customs looks in our suitcases.
 
-Wegen der Grenze dürfen wir kein Obst mitnehmen.
-: Because of the border we aren't allowed to bring fruit.
+Über die Grenze darf man kein frisches Obst mitbringen.
+: You aren't allowed to bring fresh fruit across the border.
 
 Sams Eltern holen uns am Flughafen ab.
 : Sam's parents pick us up at the airport.
-
-Die Rückfahrt buchen wir erst später.
-: We'll book the return journey later.
-
-Die Rückfahrt mit der Fähre ist am Sonntag besonders voll.
-: The return journey by ferry is especially full on Sunday.
 
 Sam will mir den Hafen von Sydney zeigen.
 : Sam wants to show me Sydney harbour.
@@ -134,6 +128,9 @@ Dort fahren viele Fähren zwischen den Stränden.
 
 Er sagt, die Fähre ist das schönste Verkehrsmittel der Stadt.
 : He says the ferry is the nicest means of transport in the city.
+
+Die Rückfahrt mit der Fähre ist am Sonntag besonders voll.
+: The return journey by ferry is especially full on Sunday.
 
 Auch eine Rundfahrt mit dem Boot machen wir bestimmt.
 : We'll certainly take a boat tour as well.
@@ -150,8 +147,8 @@ Im Hafen von Rostock warten viele Autos auf die Fähre.
 Die Fähre legt um neun Uhr ab.
 : The ferry leaves at nine o'clock.
 
-Wenn wir sie verpassen, fährt die nächste erst am Abend.
-: If we miss it, the next one doesn't go until the evening.
+Wenn wir sie verpassen, fährt die nächste erst zwei Stunden später.
+: If we miss it, the next one doesn't go until two hours later.
 
 Am Wochenende ist die Fähre oft ausgebucht.
 : At the weekend the ferry is often fully booked.
@@ -165,14 +162,14 @@ Die Fähre hat sich letztes Jahr eine Stunde verspätet.
 Wir haben die Zeit im Café auf dem Schiff verbracht.
 : We spent the time in the café on the ship.
 
-Eine Karte für die Kabine kostet einen Zuschlag.
-: A ticket for a cabin costs a supplement.
+Für einen Platz in der Lounge zahlt man einen Zuschlag.
+: For a seat in the lounge you pay a supplement.
 
 In Dänemark kaufe ich ein Souvenir für meine Mutter.
 : In Denmark I'll buy a souvenir for my mother.
 
-Meine Eltern mögen Souvenirs mit einer Geschichte.
-: My parents like souvenirs with a story.
+Meine Mutter mag Souvenirs mit einer Geschichte.
+: My mother likes souvenirs with a story.
 
 Letztes Jahr habe ich ihr einen kleinen Holzfisch mitgebracht.
 : Last year I brought her a little wooden fish.
@@ -198,11 +195,11 @@ Heute essen wir meistens im Abteil.
 Bei einer Rundfahrt in Hamburg haben wir den ganzen Hafen gesehen.
 : On a tour in Hamburg we saw the whole harbour.
 
-Die Fahrt ging vom Hafen bis zu den großen Schiffen.
-: The trip went from the harbour to the big ships.
+Das Boot ist an den großen Schiffen vorbeigefahren.
+: The boat went past the big ships.
 
-Zum Schluss erreichen wir den Flughafen immer eine Stunde vor dem Abflug.
-: In the end we always reach the airport an hour before departure.
+Den Flughafen erreichen wir immer zwei Stunden vor dem Abflug.
+: We always reach the airport two hours before departure.
 
 Wenn das Flugzeug landet, klatschen manche Leute.
 : When the plane lands, some people clap.
