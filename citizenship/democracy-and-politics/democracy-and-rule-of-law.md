@@ -64,8 +64,8 @@ Die Staatsform von Deutschland ist die Republik.
 In einer Republik herrscht kein König und keine Königin. Auch ein Fürstentum ist Deutschland nicht.
 : In a republic no king and no queen rules. Germany is not a principality either.
 
-Deutschland ist keine Monarchie und keine Diktatur.
-: Germany is not a monarchy and not a dictatorship.
+Deutschland ist eine Demokratie, keine Monarchie und keine Diktatur.
+: Germany is a democracy, not a monarchy and not a dictatorship.
 
 In einer Diktatur herrscht eine Person oder eine kleine Gruppe, und das Volk darf nicht entscheiden.
 : In a dictatorship one person or a small group rules, and the people may not decide.
