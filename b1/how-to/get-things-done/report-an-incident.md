@@ -25,20 +25,34 @@ This page is the report afterwards, when the danger is over. Calling for help in
 
 ## Saying what happened
 
-*Ich möchte einen Diebstahl melden* names the kind of incident: *einen Diebstahl*, *einen Unfall*, *einen Schaden*. The thing that was stolen is the subject of the [passive in the past](#b1-grammar-passiv-praeteritum): *Mein Fahrrad wurde gestohlen.* The passive fits because the thief is unknown. *Bei mir wurde eingebrochen* works the same way, with no subject at all.
+*Ich möchte einen Diebstahl melden* names the kind of incident: *einen Diebstahl*, *einen Unfall*, *einen Schaden*. The thing that was stolen is the subject of the [passive in the past](#b1-grammar-passiv-praeteritum), which fits because the thief is unknown,
 
-*Es ist gegen … Uhr passiert* gives the time, and *gegen* means "around". What was done before the incident goes in the [Plusquamperfekt](#b1-grammar-plusquamperfekt): *Ich hatte die Tür abgeschlossen.* It sets that moment before the incident.
+:::{ol-examples}
+:presenters: emilia
+Mein Fahrrad {verb}`wurde` {verb}`gestohlen`.
+: My bike was stolen.
+:::
+
+*Bei mir wurde eingebrochen* works the same way, with no subject at all.
+
+*Es ist gegen … Uhr passiert* gives the time, and *gegen* means "around". What was done before the incident goes in the [Plusquamperfekt](#b1-grammar-plusquamperfekt), which sets that moment before the incident,
+
+:::{ol-examples}
+:presenters: emilia
+Ich {verb}`hatte` die Tür {verb}`abgeschlossen`.
+: I had locked the door.
+:::
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Ich möchte einen Diebstahl melden. \| I'd like to report a theft.` | also *einen Unfall*, *einen Schaden* |
 | {stack}`Mein … wurde gestohlen. \| My … was stolen.` | *wurde* plus participle; plural: *Meine Taschen wurden gestohlen.* |
 | {stack}`Bei mir wurde eingebrochen. \| My place was broken into.` | no subject: *es* is not needed |
-| {stack}`Ich bin überfallen worden. \| I was attacked.` | passive in the Perfekt |
+| {stack}`Ich bin überfallen worden. \| I was mugged.` | passive in the Perfekt |
 | {stack}`Es ist gegen … Uhr passiert. \| It happened around … o'clock.` | *gegen* means "around" |
 | {stack}`Ich hatte die Tür abgeschlossen. \| I had locked the door.` | *hatte* plus participle: what was done before |
 | {stack}`Als ich nach Hause kam, … \| When I got home, …` | what was found |
-| {stack}`Es fehlen … \| … is missing.` | the list of stolen things |
+| {stack}`Es fehlen … \| … are missing.` | the list of stolen things |
 
 :::{audio-examples}
 :track: b1/how-to/report-an-incident
@@ -151,7 +165,7 @@ Können Sie den Täter beschreiben?
 : Can you describe the culprit?
 
 Er war etwa eins achtzig groß und trug eine dunkle Jacke.
-: He was about one eighty tall and wore a dark jacket.
+: He was about one metre eighty tall and wore a dark jacket.
 
 Ich habe den Jungen nur von hinten gesehen.
 : I only saw the boy from behind.
