@@ -62,7 +62,7 @@ Es geht um zwei Schwestern, die ein Café erben.
 : It's about two sisters who inherit a café.
 
 Es geht um einen Mann, der jeden Tag dasselbe erlebt.
-: It's about a man who lives through the same day again and again.
+: It's about a man who experiences the same thing every day.
 
 Es geht um die Liebe, aber auch um Freundschaft.
 : It's about love, but also about friendship.
@@ -182,7 +182,7 @@ The retelling ends with what the speaker thought. [Give an opinion](#b1-how-to-g
 | Phrase | Notes |
 |---|---|
 | {stack}`Mir hat (nicht) gefallen, dass … \| I (didn't) like that …` | *gefallen* takes the [dative](#a1-grammar-cases-dativ): *mir*; a *dass* part follows |
-| {stack}`Am besten hat mir … gefallen. \| I liked … best.` | the thing named sits in the first place or at the end |
+| {stack}`Am besten hat mir … gefallen. \| I liked … best.` | the thing liked goes just before *gefallen*; a *wie* or *dass* part goes after it |
 | {stack}`Ich kann … nur empfehlen. \| I can only recommend …` | strong praise; *nur* adds emphasis |
 
 :::{audio-examples}
