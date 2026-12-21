@@ -13,4 +13,5 @@ The sixteen federal states, their capitals, parliaments and symbols.
 berlin
 bremen
 hamburg
+schleswig-holstein
 ```
