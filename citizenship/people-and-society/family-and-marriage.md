@@ -153,6 +153,5 @@ The sentences in the track above are based on the questions below. They come fro
 ## Related articles
 
 :::{related-articles}
-citizenship-children-and-parents
 citizenship-offices-and-everyday-law
 :::
