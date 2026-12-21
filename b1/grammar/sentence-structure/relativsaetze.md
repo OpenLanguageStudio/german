@@ -1,219 +1,331 @@
 ---
+target-title: Relativsätze
+skills: [b1-clauses, b1-talk-about-life]
+tags: [relative clause, subordinate clause]
 myst:
   html_meta:
-    description: "B1 German grammar: Relativsätze with der, die, das and prepositions in nominative, accusative, and dative, plus a full pronoun table."
-    keywords: "german, german learning, b1, grammar, Relativsätze, relative clauses, relativpronomen, nominativ, akkusativ, dativ, genitiv, prepositions"
-    "property=og:title": "Relativsätze - Relative Clauses in German (B1)"
-    "property=og:description": "B1 German grammar: Relativsätze with der, die, das and prepositions in nominative, accusative, and dative, plus a full pronoun table."
+    description: "German relative clauses at B1: was after alles, etwas and nichts, wo for places, worüber and womit, and dessen and deren for whose."
+    keywords: "german relative clauses, relative clause with was, relative clause with wo, dessen and deren, worüber"
+    "property=og:title": "Relativsätze: Relative clauses"
+    "property=og:description": "German relative clauses at B1: was after alles, etwas and nichts, wo for places, worüber and womit, and dessen and deren for whose."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b1-grammar-relativsaetze)=
-# Relativsätze
+# Relative clauses
 
-*Relativsätze* help you add extra information about a noun without starting a new sentence. You use a relative pronoun that refers back to the noun and starts a subordinate clause. At B1, this means choosing the correct form of *der*, *die*, *das* by case and keeping the verb at the end.
+German relative clauses can refer to more than a noun. At B1, they refer to *alles* and *etwas*, to a place, to a whole statement and to a noun's owner.
 
-This page covers relative clauses with *der*, *die*, *das* and prepositions. The separate topic with *was* and *wo* is in its own article.
+A2 taught the {term}`relative clause` with *der*, *die* and *das*, which describes a noun ([relative clauses](#a2-grammar-sub-clauses-relativsaetze) {level}`A2`). The same rules apply here. The verb goes to the end, and commas set the {term}`clause` off. This page adds the relative words for a clause with no noun to point at: *was*, *wo*, *wo(r)-* and *dessen* and *deren*. For example,
 
----
+:::{ol-examples}
+:presenters: lana
+Das ist alles, {pronoun}`was` ich {verb}`weiß`.
+: That's everything I know.
+:::
 
-## Nominativ
+:::{admonition} Prerequisites
+:class: note
+- [Relative clauses](#a2-grammar-sub-clauses-relativsaetze) {level}`A2`
+:::
 
-Use nominative relative pronouns when the relative pronoun is the subject of the relative clause.
+## *was*
 
-> noun + comma + {pronoun}`der/die/das/die` + ... + verb at the end
+:::{subtitle} what, that
+:::
+
+*Was* is the {term}`relative pronoun` when there is no noun with a {term}`gender` to refer to. It follows three kinds of word. First, it follows a pronoun such as *alles*, *etwas*, *nichts* and *vieles* ([*alles*, *etwas* & *nichts*](#a2-grammar-pronouns-pronomen-alles-etwas-nichts) {level}`A2`). Second, it follows *das* with a {term}`superlative`: *das Beste*, *das Schönste*. Third, it refers to a whole statement, and then it means "which". *Etwas, was man …* is also how people [explain a word they don't know](#b1-how-to-explain-a-word-you-dont-know). For example,
+
+:::{ol-examples}
+:presenters: lana
+Das ist das Beste, {pronoun}`was` ich je {verb}`gehört habe`.
+: That's the best thing I've ever heard.
+:::
+
+:::{ol-examples}
+:presenters: lana
+Er hat mich nicht angerufen, {pronoun}`was` mich {verb}`ärgert`.
+: He didn't call me, which annoys me.
+:::
+
+:::{audio-examples}
+:track: b1/grammar/relativsaetze
+:presenters: lana
+:title: Relativsätze mit was
+:title-en: Relative clauses with was
+:tags: relative clause, subordinate clause
+
+Das ist alles, was ich weiß.
+: That's everything I know.
+
+Ich habe etwas, was du sicher magst.
+: I have something that you'll surely like.
+
+Du sagst nichts, was ich nicht schon weiß.
+: You say nothing that I don't already know.
+
+Sie hat vieles gesehen, was mich interessiert.
+: She has seen many things that interest me.
+
+Wir haben alles, was wir brauchen.
+: We have everything we need.
+
+Hast du etwas, was ich lesen kann?
+: Do you have something I can read?
+
+Das ist das Beste, was ich je gehört habe.
+: That's the best thing I've ever heard.
+
+Das Schönste, was ich kenne, ist ein Konzert im Sommer.
+: The most beautiful thing I know is a concert in summer.
+
+Das ist das Wichtigste, was wir heute lernen.
+: That's the most important thing we're learning today.
+
+Er hat mich nicht angerufen, was mich ärgert.
+: He didn't call me, which annoys me.
+
+Sie hat die Prüfung bestanden, was uns alle freut.
+: She passed the exam, which makes all of us happy.
+
+Das Konzert war ausverkauft, was ich nicht erwartet hatte.
+: The concert was sold out, which I hadn't expected.
+
+Es hat den ganzen Tag geregnet, was mir gar nicht gefallen hat.
+: It rained all day, which I didn't like at all.
+
+Mein Bruder kommt nicht mit, was ich schade finde.
+: My brother isn't coming along, which I think is a pity.
+:::
+
+## *wo*
+
+:::{subtitle} where
+:::
+
+*Wo* is a relative word for a place. It refers to a noun such as *die Stadt* or *das Café*. It takes the place of a {term}`preposition` with *der*, *die* or *das*. *Das Café, wo ich arbeite* means the same as *das Café, in dem ich arbeite*. The verb goes to the end. *Wo* is only for places, never for people. For example,
+
+:::{ol-examples}
+:presenters: deniz
+Das ist das Café, {pronoun}`wo` ich {verb}`arbeite`.
+: That's the café where I work.
+:::
+
+:::{audio-examples}
+:track: b1/grammar/relativsaetze-wo
+:presenters: deniz
+:title: Relativsätze mit wo
+:title-en: Relative clauses with wo
+:tags: relative clause, subordinate clause
+
+Das ist das Café, wo ich arbeite.
+: That's the café where I work.
+
+Kreuzberg ist das Viertel, wo ich wohne.
+: Kreuzberg is the neighbourhood where I live.
+
+Das ist die Straße, wo mein Vater sein Geschäft hat.
+: That's the street where my father has his shop.
+
+Ich kenne einen Park, wo man gut Skateboard fahren kann.
+: I know a park where you can skateboard well.
+
+Das ist die Stadt, wo meine Großeltern gearbeitet haben.
+: That's the city where my grandparents worked.
+
+Hier ist der Platz, wo wir uns immer treffen.
+: This is the place where we always meet.
+
+Kennst du ein Restaurant, wo es gutes Essen gibt?
+: Do you know a restaurant where there's good food?
+
+Wir suchen einen Laden, wo man Kaffee kaufen kann.
+: We're looking for a shop where you can buy coffee.
+
+Das ist die Schule, wo meine Schwester lernt.
+: That's the school where my sister studies.
+
+Ich zeige dir den Ort, wo ich oft zeichne.
+: I'll show you the place where I often draw.
+
+Sie wohnen in dem Haus, wo wir früher gewohnt haben.
+: They live in the house where we used to live.
+
+Das Land, wo meine Familie lebt, liegt weit weg.
+: The country where my family lives is far away.
+
+Ihr habt ein Hotel, wo man gut schlafen kann.
+: You have a hotel where you can sleep well.
+
+Wir haben einen Garten, wo wir alle sitzen können.
+: We have a garden where we can all sit.
+:::
+
+## *wo(r)-* with a preposition
+
+A relative clause can need a preposition. After *was*-words and after a whole statement, the preposition joins *wo-* into one word: *womit*, *wofür*, *wovon*. An *r* goes between them when the preposition starts with a vowel: *worüber*, *worauf*, *woran*. A2 taught the same forms for questions ([verbs with prepositions](#a2-grammar-prepositions-verben-mit-praeposition) {level}`A2`). The clause keeps the verb's own preposition. For example,
 
 :::{ol-examples}
 :presenters: emilia
-Der Nachbar, {pronoun}`der` über uns wohnt, spielt oft Klavier.
-: The neighbor who lives above us often plays piano.
-
-Die Kollegin, {pronoun}`die` heute im Homeoffice arbeitet, kommt später dazu.
-: The colleague who is working from home today will join later.
-
-Das Gerät, {pronoun}`das` dort auf dem Regal steht, ist ganz neu.
-: The device that is standing on the shelf there is brand new.
-
-Die Kinder, {pronoun}`die` im Hof spielen, sind meine Nichten und Neffen.
-: The children who are playing in the courtyard are my nieces and nephews.
+Das ist alles, {pronoun}`worüber` wir {verb}`gesprochen haben`.
+: That's everything we talked about.
 :::
-
-:::{tip}
-To check nominative, ask: Who is doing the action inside the relative clause? That role is the relative pronoun.
-:::
-
----
-
-## Akkusativ
-
-Use accusative relative pronouns when the relative pronoun is the **direct object** of the relative clause.
-
-> Noun + , + {pronoun}`den / die / das / die` + subject + … + **verb at end**
 
 :::{ol-examples}
 :presenters: emilia
-Der Roman, {pronoun}`den` ich auf der Reise gelesen habe, war unglaublich spannend.
-: The novel I read on the trip was incredibly gripping.
-
-Die Wohnung, {pronoun}`die` sie gemietet haben, liegt direkt am Park.
-: The flat they rented is right next to the park.
-
-Das Formular, {pronoun}`das` du ausfüllen musst, liegt auf dem Schreibtisch.
-: The form you need to fill in is on the desk.
-
-Die Aufgaben, {pronoun}`die` wir bis Freitag erledigen müssen, sind ziemlich umfangreich.
-: The tasks we need to complete by Friday are quite extensive.
-
-Den Kuchen, {pronoun}`den` meine Großmutter gebacken hat, haben wir sofort aufgegessen.
-: The cake my grandmother baked, we ate immediately.
-
-Die Tasche, {pronoun}`die` er im Café vergessen hat, wurde zum Fundbüro gebracht.
-: The bag he left in the café was taken to the lost property office.
+Er hat gewonnen, {pronoun}`worüber` sich alle {verb}`freuen`.
+: He won, which everyone's happy about.
 :::
 
-:::{note}
-To avoid confusing *Nominativ* and *Akkusativ*: find the **subject** of the relative clause (who is doing the action), and ask whether the relative pronoun is that subject or the object receiving the action. In "Der Film, **den** ich empfehle", *ich* is the subject doing the recommending, so **den** must be the object (*Akkusativ*).
+:::{audio-examples}
+:track: b1/grammar/relativsaetze-wor
+:presenters: emilia
+:title: Relativsätze mit wo(r)- und Präposition
+:title-en: Relative clauses with wo(r)- and a preposition
+:tags: relative clause, subordinate clause
+
+Das ist alles, worüber wir gesprochen haben.
+: That's everything we talked about.
+
+Ich habe etwas, womit du schreiben kannst.
+: I have something you can write with.
+
+Du suchst etwas, wofür du kein Geld hast.
+: You're looking for something you don't have money for.
+
+Er hat nichts, wovon er leben kann.
+: He has nothing he can live on.
+
+Sie sagt vieles, worauf ich nicht antworten kann.
+: She says many things I can't answer.
+
+Das ist das Schönste, wovon ich je geträumt habe.
+: That's the most beautiful thing I've ever dreamed of.
+
+Wir haben alles, woran wir gedacht haben.
+: We have everything we thought of.
+
+Es gibt etwas, worauf ich mich sehr freue.
+: There's something I'm really looking forward to.
+
+Das ist nichts, worüber man lachen sollte.
+: That's nothing to laugh about.
+
+Er hat gewonnen, worüber sich alle freuen.
+: He won, which everyone's happy about.
+
+Sie ist zu spät gekommen, worüber er sich geärgert hat.
+: She came too late, which he was annoyed about.
+
+Der Zug fällt aus, womit niemand gerechnet hat.
+: The train is cancelled, which nobody expected.
+
+Ich lese viel, wofür ich im Zug Zeit habe.
+: I read a lot, which I have time for on the train.
+
+Wir haben Verspätung, woran der Schnee schuld ist.
+: We're late, which is the snow's fault.
 :::
 
----
+## *dessen* & *deren*
 
-## Dativ
+:::{subtitle} whose
+:::
 
-Use a Dativ relative pronoun when the pronoun is the **indirect object** of the relative clause, or when the verb inside the clause takes a dative object (e.g., *helfen*, *gehören*, *gefallen*, *zuhören*, *danken*).
+*Dessen* and *deren* mean "whose". They are the relative pronouns in the {term}`genitive case` and they show who or what owns the noun after them. Which of them to use depends on the noun they refer to, not on the noun that follows.
 
-Forms: *dem* (masc.), *der* (fem.), *dem* (neut.), **denen** (pl.)
+| | Masculine | Feminine | Neuter | Plural |
+|---|---|---|---|---|
+| Relative pronoun | dessen | deren | dessen | deren |
 
-The dative plural **denen** is the most important form to memorise, it looks different from the definite article *den* or the *Akkusativ* pronoun *die*.
-
-> Noun + , + {dativ}`dem / der / dem / denen` + subject + … + **verb at end**
+The noun after *dessen* or *deren* has no article. It keeps its own case, which comes from its role in the clause, and a preposition goes in front of the whole group. The [genitive](#b1-grammar-genitiv) has its own article. For example,
 
 :::{ol-examples}
-:presenters: emilia
-Die Ärztin, {dativ}`der` ich am meisten vertraue, hat mir einen neuen Therapeuten empfohlen.
-: The doctor I trust the most recommended a new therapist to me.
-
-Der Freund, {dativ}`dem` ich gestern geholfen habe, hat sich sehr bedankt.
-: The friend I helped yesterday thanked me a lot.
-
-Das Kind, {dativ}`dem` wir zugehört haben, erzählt die lustigsten Geschichten.
-: The child we listened to tells the funniest stories.
-
-Die Nachbarn, {dativ}`denen` das Haus gehört, sind seit Jahren in den USA.
-: The neighbours who own the house have been in the US for years.
-
-Der Kollege, {dativ}`dem` das Projekt gefällt, meldet sich gleich.
-: The colleague who likes the project will get in touch shortly.
-
-Die Freundin, {dativ}`der` ich die Neuigkeit erzählt habe, konnte es kaum glauben.
-: The friend I told the news to could barely believe it.
+:presenters: arun
+Das ist Tobias, {pronoun}`dessen` Frau Krankenschwester {verb}`ist`.
+: That's Tobias, whose wife is a nurse.
 :::
 
-:::{warning}
-**Dative plural is denen, not den.** Write "Die Leute, **denen** ich geholfen habe" – *not* ~~die Leute, **den** ich geholfen habe~~. This is the single biggest error at this level.
+*Dessen* and *deren* are also how people [retell a film or book](#b1-how-to-retell-a-film-or-book): *ein Film, dessen Hauptfigur …*.
+
+:::{audio-examples}
+:track: b1/grammar/relativsaetze-dessen
+:presenters: arun
+:title: Relativsätze mit dessen und deren
+:title-en: Relative clauses with dessen and deren
+:tags: relative clause, genitive case
+
+Das ist Tobias, dessen Frau Krankenschwester ist.
+: That's Tobias, whose wife is a nurse.
+
+Ich kenne einen Mann, dessen Hund sehr groß ist.
+: I know a man whose dog is very big.
+
+Das ist das Kind, dessen Fahrrad kaputt ist.
+: That's the child whose bike is broken.
+
+Maria, deren Buchclub ich mag, kommt heute.
+: Maria, whose book club I like, is coming today.
+
+Meera, deren Tochter in Mumbai wohnt, ruft jeden Sonntag an.
+: Meera, whose daughter lives in Mumbai, calls every Sunday.
+
+Das ist die Firma, deren Chef ich kenne.
+: That's the company whose boss I know.
+
+Das sind die Nachbarn, deren Kinder so laut sind.
+: Those are the neighbours whose children are so loud.
+
+Ich lese ein Buch, dessen Autor aus Indien kommt.
+: I'm reading a book whose author comes from India.
+
+Wir haben einen Kollegen, dessen Deutsch sehr gut ist.
+: We have a colleague whose German is very good.
+
+Das ist die Frau, deren Auto draußen steht.
+: That's the woman whose car is parked outside.
+
+Die Stadt, deren Name ich nicht weiß, liegt am Meer.
+: The city whose name I don't know is by the sea.
+
+Er hat einen Freund, mit dessen Bruder ich arbeite.
+: He has a friend whose brother I work with.
+
+Sie kennt eine Frau, mit deren Sohn ich Cricket spiele.
+: She knows a woman whose son I play cricket with.
+
+Das ist der Film, dessen Ende alle überrascht hat.
+: That's the film whose ending surprised everyone.
 :::
-
----
-
-## Präpositionen + Akkusativ
-
-When the relative clause contains a **preposition that takes the accusative case** (e.g., *für*, *durch*, *gegen*, *ohne*, *um*), the preposition goes **directly before the relative pronoun**. The pronoun takes the accusative form.
-
-> Noun + , + {prep}`für / durch / gegen / etc.` + {pronoun}`den / die / das / die` + subject + … + **verb at end**
-
-:::{ol-examples}
-:presenters: emilia
-Das Projekt, {prep}`für` {pronoun}`das` wir monatelang gearbeitet haben, wurde endlich genehmigt.
-: The project we worked on for months was finally approved.
-
-Der Kurs, {prep}`für` {pronoun}`den` ich mich angemeldet habe, beginnt erst im März.
-: The course I signed up for doesn't start until March.
-
-Die Stelle, {prep}`um` {pronoun}`die` er sich beworben hat, ist in München.
-: The position he applied for is in Munich.
-
-Der Weg, {prep}`durch` {pronoun}`den` wir abgekürzt haben, war etwas schlammig.
-: The path we took as a shortcut was a bit muddy.
-
-Das Angebot, {prep}`gegen` {pronoun}`das` niemand Einwände hatte, wird jetzt umgesetzt.
-: The proposal nobody had any objections to will now be implemented.
-
-Die Argumente, {prep}`für` {pronoun}`die` er eintritt, überzeugen mich nicht wirklich.
-: The arguments he stands up for don't fully convince me.
-:::
-
-:::{tip}
-In English, the preposition often comes at the end: "the person I work **for**". In German, it always moves to the front, right before the pronoun: "die Person, **für die** ich arbeite". Think of the preposition and the relative pronoun as a fixed pair.
-:::
-
----
-
-## Präpositionen + Dativ
-
-When the relative clause contains a **preposition that takes the dative case** (e.g., *mit*, *bei*, *von*, *aus*, *nach*, *seit*, *zu*, *gegenüber*), the preposition again goes directly before the relative pronoun, and the pronoun takes the **dative form**.
-
-Two-way prepositions (*in*, *an*, *auf*, *über*, *unter*, *neben*, *zwischen*, *vor*, *hinter*) take dative when expressing a fixed location, and in relative clauses you are nearly always describing where something is located, so dative is the usual choice with these prepositions.
-
-> Noun + , + {prep}`mit / bei / in / etc.` + {dativ}`dem / der / dem / denen` + subject + … + **verb at end**
-
-:::{ol-examples}
-:presenters: emilia
-Die Stadt, {prep}`in` {dativ}`der` ich zur Schule gegangen bin, liegt im Norden.
-: The city I went to school in is in the north.
-
-Der Kollege, {prep}`mit` {dativ}`dem` ich das Angebot vorbereitet habe, ist diese Woche krank.
-: The colleague I prepared the offer with is ill this week.
-
-Das Haus, {prep}`neben` {dativ}`dem` ein kleiner Laden steht, gehört meiner Tante.
-: The house next to which there is a small shop belongs to my aunt.
-
-Die Freunde, {prep}`bei` {dativ}`denen` wir am Wochenende waren, wohnen auf dem Land.
-: The friends we visited at the weekend live in the countryside.
-
-Das Café, {prep}`von` {dativ}`dem` du mir erzählt hast, hat leider schon zugemacht.
-: The café you told me about has unfortunately already closed.
-
-Die Abteilung, {prep}`in` {dativ}`der` er arbeitet, wurde gerade neu organisiert.
-: The department he works in has just been reorganised.
-:::
-
-:::{note}
-With two-way prepositions, ask yourself: is the relative clause describing a **location** (where something is) or **movement towards** a place? Location → Dativ. Movement → Akkusativ. Nearly all relative clauses describe a location, so dative is the expected choice: "die Stadt, in **der** ich wohne" (location), not "in **die**" (direction).
-:::
-
-- **Relativsätze – Nominativ** – [Spotify](https://open.spotify.com/track/6HAp8wwg4eEm6dF1BtkMRr) · [YouTube Music](https://music.youtube.com/watch?v=nvq8dHeSpEA)
-- **Relativsätze – Akkusativ** – [Spotify](https://open.spotify.com/track/0zkBhqV17o0xRBnXEmkA3L) · [YouTube Music](https://music.youtube.com/watch?v=BOq-euZ65T0)
-- **Relativsätze – Dativ** – [Spotify](https://open.spotify.com/track/2H6bwVO3l0NpdXoQpGEz8h) · [YouTube Music](https://music.youtube.com/watch?v=7U6rODaPNDs)
-- **Relativsätze mit Präpositionen** – [Spotify](https://open.spotify.com/track/0Tk4BbcC9B50eN6d3RzdsV) · [YouTube Music](https://music.youtube.com/watch?v=mXQdfEos-cs)
-
----
 
 ## Summary
 
+:::{important}
+After *alles*, *etwas*, *nichts*, *das Beste* and a whole statement, the relative word is *was*, never *das*.
+:::
+
 :::{admonition} Key points
 :class: note
-- The relative pronoun matches the noun in gender and number.
-- The case of the relative pronoun is decided inside the relative clause, not by the main clause.
-- Prepositions stand directly before the relative pronoun and decide its case.
-- The finite verb goes to the end of the relative clause.
-- Relative clauses are separated by commas.
+
+- *Was* refers to *alles*, *etwas*, *nichts*, *vieles*, to *das* with a superlative and to a whole statement.
+- *Wo* refers to a place and replaces a preposition with *der*, *die* or *das*.
+- After *was*-words, a relative clause with a preposition uses *wo(r)-*: *worüber*, *womit*.
+- *Dessen* and *deren* mean "whose", and the noun after them has no article.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
-- *Der Mann, \*der ich kenne, ...* → Der Mann, **den** ich kenne, ... (the relative pronoun is the direct object inside the clause → Akkusativ, not Nominativ)
-- *Die Leute, \*den ich geholfen habe, ...* → Die Leute, **denen** ich geholfen habe, ... (Dativ plural = **denen**, not den)
-- *Das Buch, \*ich gelesen habe, ...* → Das Buch, **das** ich gelesen habe, ... (the relative pronoun cannot be omitted, unlike in English)
-- *Der Film, den ich \*warte auf, ...* → Der Film, auf **den** ich warte, ... (the preposition goes directly before the pronoun, not at the end)
-- *Die Stadt, in \*die ich wohne, ...* → Die Stadt, in **der** ich wohne, ... (living somewhere is a location → Dativ, not Akkusativ)
-- *Eine Freundin, \*der ich kenne, ...* → Eine Freundin, **die** ich kenne, ... (gender must match the noun: *Freundin* is feminine → **die** in Akkusativ, not *der*)
-:::
 
----
+- **Using *das* after *alles*, *etwas* or *nichts*.** These words have no gender to refer to. *\*Das ist alles, das ich weiß* → Das ist alles, **was** ich weiß.
+- **Putting an article after *dessen* or *deren*.** The relative pronoun already stands for the article. *\*Der Mann, dessen der Hund bellt* → Der Mann, dessen Hund bellt.
+:::
 
 ## Related articles
 
 :::{related-articles}
-b1-grammar-relativsaetze-was-wo
+a2-grammar-sub-clauses-relativsaetze
+a2-grammar-pronouns-pronomen-alles-etwas-nichts
 b1-grammar-genitiv
-b1-grammar-verben-mit-praepositionen
+b1-grammar-sentence-structure-index
 :::
