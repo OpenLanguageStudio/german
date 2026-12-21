@@ -1,201 +1,267 @@
 ---
+target-title: Verben mit Präpositionen
+skills: [b1-verbs-and-infinitives]
+tags: [preposition, subordinate clause]
 myst:
   html_meta:
-    description: "B1 German grammar: how verbs with fixed prepositions connect to subordinate clauses using da(r)+Präposition and how to ask questions with wo(r)+Präposition."
-    keywords: "german, german learning, b1, grammar, verben mit präposition, da-compounds, darauf dass, pronominaladverbien, nebensatz, subordinate clause, worauf, womit, daran, damit, wofür"
-    "property=og:title": "Verben mit Präpositionen und Nebensatz – Verbs with prepositions and subordinate clauses"
-    "property=og:description": "B1 German grammar: how verbs with fixed prepositions connect to subordinate clauses using da(r)+Präposition and questions with wo(r)+Präposition."
+    description: "Verbs with prepositions at B1: da(r)- before a dass-clause or zu + infinitive, wo(r)- in indirect questions, and when da(r)- can be left out."
+    keywords: "verbs with prepositions, darauf dass, darüber dass, worüber indirect question, da(r) before dass"
+    "property=og:title": "Verbs with prepositions: Verben mit Präpositionen"
+    "property=og:description": "Verbs with prepositions at B1: da(r)- before a dass-clause or zu + infinitive, wo(r)- in indirect questions, and when da(r)- can be left out."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b1-grammar-verben-mit-praepositionen)=
-# Verben mit Präpositionen und Nebensatz
+# Verbs with prepositions
 
-Many German verbs come with a fixed preposition, such as warten auf, denken an, or sich freuen über. When that preposition is followed by a whole clause instead of a noun, German usually adds a linking form like darauf, daran, or damit. That linking form is what connects such verbs to dass-clauses, questions, and zu-infinitive clauses in natural B1 German.
+Verbs with prepositions can point forward to a whole clause. *Da(r)-* then stands in the main clause, and the clause follows.
 
----
-
-## From noun to clause: da(r) + Präposition
-
-When the prepositional object is a noun, you use the noun directly. When the object is a full clause, German usually inserts a da(r)-compound in the main clause and then adds the subordinate clause.
-
-> main clause + da(r)+Präposition, dass + subject + ... + verb
-
-| Preposition | Da-compound | Question form |
-| --- | --- | --- |
-| auf | darauf | worauf |
-| an | daran | woran |
-| über | darüber | worüber |
-| mit | damit | womit |
-| für | dafür | wofür |
-| von | davon | wovon |
-| nach | danach | wonach |
-| um | darum | worum |
+At A2, a verb with a preposition takes a noun or a {term}`pronoun`: *Ich warte auf den Bus*, *Ich warte darauf*. At B1, the thing waited for can be a whole {term}`clause`, as in the following example. The A2 rules stay the same: the preposition, its case, *wo(r)-* questions and *auf wen* for a person,
 
 :::{ol-examples}
-:presenters: emilia
-Er wartet auf eine Antwort.
-: He is waiting for an answer.
+:presenters: lina
+Ich freue mich {verb}`darauf`, {verb}`dass` meine Tochter bald Ferien hat.
+: I am looking forward to my daughter having holidays soon.
+:::
 
-Er wartet {prep}`darauf`, {conj}`dass` er eine Antwort bekommt.
-: He is waiting for the fact that he gets an answer.
+:::{admonition} Prerequisites
+:class: note
+- [Verbs with prepositions](#a2-grammar-prepositions-verben-mit-praeposition) {level}`A2`
+- [Subordinate clauses with weil](#a2-grammar-sub-clauses-nebensatz-weil) {level}`A2`
+:::
 
-Sie ärgert sich über den Lärm.
-: She is annoyed by the noise.
+## *da(r)-* before a *dass*-clause
 
-Sie ärgert sich {prep}`darüber`, {conj}`dass` es hier so laut ist.
+:::{subtitle} darauf, dass …
+:::
+
+The *da(r)-* compound belongs to the {term}`main clause` and points forward. The *dass*-clause says what it points to. The preposition is the one the verb always takes, so *sich freuen auf* gives *darauf* and *sich ärgern über* gives *darüber*. The verbs themselves are in the [Prepositional verbs](#a2-vocabulary-prepositional-verbs-index) packs. A comma stands before *dass*. This is how people [share their feelings](#b1-how-to-share-your-feelings): *Ich freue mich darüber, dass …*,
+
+:::{ol-examples}
+:presenters: lina
+Sie {verb}`ärgert` sich {verb}`darüber`, {verb}`dass` es hier so laut ist.
+: She is annoyed that it is so loud here.
+:::
+
+:::{audio-examples}
+:track: b1/grammar/verben-mit-praepositionen
+:presenters: lina
+:title: da(r)- vor einem dass-Satz
+:title-en: da(r)- before a dass-clause
+:tags: preposition, subordinate clause
+
+Ich freue mich darauf, dass meine Tochter bald Ferien hat.
+: I am looking forward to my daughter having holidays soon.
+
+Du achtest darauf, dass die Patienten genug trinken.
+: You make sure that the patients drink enough.
+
+Er wartet darauf, dass der Arzt kommt.
+: He is waiting for the doctor to come.
+
+Sie ärgert sich darüber, dass es hier so laut ist.
 : She is annoyed that it is so loud here.
 
-Wir denken an den Urlaub.
-: We are thinking about the holiday.
+Es kommt darauf an, dass wir pünktlich sind.
+: It is important that we are on time.
 
-Wir denken {prep}`daran`, {conj}`dass` wir noch nichts gebucht haben.
-: We are thinking about the fact that we have not booked anything yet.
+Wir freuen uns darüber, dass Lana gut in der Schule ist.
+: We are pleased that Lana is doing well at school.
 
-Er interessiert sich für neue Technologien.
-: He is interested in new technologies.
+Ihr denkt daran, dass morgen ein Feiertag ist.
+: You remember that tomorrow is a holiday.
 
-Er interessiert sich {prep}`dafür`, {conj}`dass` nachhaltige Lösungen entwickelt werden.
-: He is interested in sustainable solutions being developed.
+Sie bestehen darauf, dass wir bleiben.
+: They insist that we stay.
 
-Sie kümmert sich um das Projekt.
-: She is taking care of the project.
+Sie sprechen darüber, dass die Preise steigen.
+: They talk about prices rising.
 
-Sie kümmert sich {prep}`darum`, {conj}`dass` alles pünktlich fertig wird.
-: She makes sure that everything is finished on time.
+Ich verlasse mich darauf, dass du kommst.
+: I am relying on you to come.
+
+Wir freuen uns darauf, dass ihr im Sommer kommt.
+: We are looking forward to you coming in the summer.
+
+Sie träumt davon, dass sie ein eigenes Haus hat.
+: She dreams of having her own house.
+
+Ich bin stolz darauf, dass du die Prüfung bestanden hast.
+: I am proud that you passed the exam.
+
+Er hat sich darum gekümmert, dass alles bereit ist.
+: He took care that everything is ready.
+
+Ich habe nicht damit gerechnet, dass es so lange dauert.
+: I didn't expect it to take so long.
+
+Er ist enttäuscht darüber, dass niemand angerufen hat.
+: He is disappointed that nobody called.
 :::
 
-:::{note}
-The da-compound can also come first for emphasis.
+## *da(r)-* before *zu* + infinitive
 
-- Darauf wartet er, dass er eine Antwort bekommt.
-- Er wartet darauf, dass er eine Antwort bekommt.
-
-The second sentence is the more neutral default.
+:::{subtitle} darauf, … zu
 :::
 
----
-
-## Asking questions: wo(r) + Präposition
-
-When you ask about things or events, replace the da-compound with the matching wo(r)-compound.
-
-| Preposition | Question form | Example |
-| --- | --- | --- |
-| auf | worauf | Worauf wartest du? |
-| an | woran | Woran denkst du? |
-| über | worüber | Worüber sprecht ihr? |
-| mit | womit | Womit hast du angefangen? |
-| um | worum | Worum bittet er? |
+When the subject of the main clause is also the subject of the second part, a [*zu* + infinitive](#b1-grammar-infinitiv-mit-zu) group replaces the *dass*-clause. *Da(r)-* stays: *Ich freue mich darauf, dich zu sehen*. With a different subject, *dass* is needed: *Ich freue mich darauf, dass du kommst*,
 
 :::{ol-examples}
-:presenters: emilia
-{prep}`Worauf` wartest du? - Ich warte {prep}`darauf`, dass der Zug ankommt.
-: What are you waiting for? - I am waiting for the train to arrive.
-
-{prep}`Worüber` sprechen sie? - Sie sprechen {prep}`darüber`, wie das Projekt läuft.
-: What are they talking about? - They are talking about how the project is going.
-
-{prep}`Woran` denkst du? - Ich denke {prep}`daran`, dass ich morgen einen Termin habe.
-: What are you thinking about? - I am thinking about the fact that I have an appointment tomorrow.
-
-{prep}`Worum` bittet er? - Er bittet {prep}`darum`, dass die Frist verlängert wird.
-: What is he asking for? - He is asking for the deadline to be extended.
-
-{prep}`Womit` hast du angefangen? - Ich habe {prep}`damit` angefangen, das Zimmer aufzuräumen.
-: What did you start with? - I started by tidying the room.
+:presenters: sam
+Ich freue mich {verb}`darauf`, dich {verb}`zu` {verb}`sehen`.
+: I am looking forward to seeing you.
 :::
 
-For people, do not use wo-compounds. Use the preposition with wen or wem instead.
+:::{audio-examples}
+:track: b1/grammar/verben-mit-praepositionen-zu
+:presenters: sam
+:title: da(r)- vor zu + Infinitiv
+:title-en: da(r)- before zu + infinitive
+:tags: preposition, infinitive
+
+Ich freue mich darauf, dich zu sehen.
+: I am looking forward to seeing you.
+
+Du denkst daran, Brot zu kaufen.
+: You remember to buy bread.
+
+Er träumt davon, ein eigenes Café zu eröffnen.
+: He dreams of opening his own café.
+
+Sie bereitet sich darauf vor, bald umzuziehen.
+: She is getting ready to move soon.
+
+Das Team arbeitet daran, den Fehler zu finden.
+: The team is working on finding the mistake.
+
+Wir freuen uns darauf, im Sommer zu wandern.
+: We are looking forward to hiking in the summer.
+
+Ihr fangt damit an, das Zimmer aufzuräumen.
+: You start by tidying the room.
+
+Sie denken darüber nach, ein Haus zu kaufen.
+: They are thinking about buying a house.
+
+Ich habe nicht damit gerechnet, so früh anzukommen.
+: I didn't expect to arrive so early.
+
+Ich bin stolz darauf, in Berlin zu leben.
+: I am proud to live in Berlin.
+
+Sie hat sich darum bemüht, einen Termin zu bekommen.
+: She made an effort to get an appointment.
+
+Wir sind daran interessiert, mehr zu lernen.
+: We are interested in learning more.
+
+Er hat davon geträumt, einmal nach Japan zu reisen.
+: He dreamed of travelling to Japan one day.
+
+Ich habe mich darauf gefreut, euch zu besuchen.
+: I was looking forward to visiting you.
+
+Sie hat sich dafür entschieden, früher anzufangen.
+: She decided to start earlier.
+
+Ich freue mich darauf, mit dir zu reden.
+: I am looking forward to talking to you.
+:::
+
+## *wo(r)-* in indirect questions
+
+:::{subtitle} Ich weiß nicht, worauf …
+:::
+
+An indirect question inside a sentence uses the same *wo(r)-* word as a direct question, but the verb goes to the end. For a person, the preposition and *wen* or *wem* stay separate: *auf wen*, *mit wem*,
 
 :::{ol-examples}
-:presenters: emilia
-Auf wen wartest du? - Ich warte auf meinen Freund.
-: Who are you waiting for? - I am waiting for my friend.
+:presenters: lana
+Ich weiß nicht, {verb}`worauf` er {verb}`wartet`.
+: I don't know what he is waiting for.
 :::
 
-:::{tip}
-Use wo(r)-compounds only for things, events, and abstract ideas. For people, always use the normal preposition plus question word or pronoun.
+:::{audio-examples}
+:track: b1/grammar/verben-mit-praepositionen-wo
+:presenters: lana
+:title: wo(r)- in indirekten Fragen
+:title-en: wo(r)- in indirect questions
+:tags: preposition, question word
+
+Ich weiß nicht, worauf er wartet.
+: I don't know what he is waiting for.
+
+Du fragst, worüber wir reden.
+: You ask what we are talking about.
+
+Er fragt, wofür sie spart.
+: He asks what she is saving for.
+
+Sie weiß nicht, wovon er träumt.
+: She doesn't know what he dreams of.
+
+Es ist unklar, worum es geht.
+: It is unclear what it is about.
+
+Wir wissen nicht, womit sie sich beschäftigt.
+: We don't know what she is busy with.
+
+Ihr fragt, woran ich denke.
+: You ask what I am thinking about.
+
+Sie fragen, worauf ich mich freue.
+: They ask what I am looking forward to.
+
+Ich weiß nicht, worüber der Lehrer spricht.
+: I don't know what the teacher is talking about.
+
+Sag mir bitte, wofür du das Geld brauchst.
+: Please tell me what you need the money for.
+
+Ich weiß nicht, auf wen er wartet.
+: I don't know who he is waiting for.
+
+Sie fragt, mit wem ich telefoniere.
+: She asks who I am talking to on the phone.
+
+Ich möchte wissen, an wen du denkst.
+: I would like to know who you are thinking of.
+
+Weißt du, worüber sie sich ärgert?
+: Do you know what she is annoyed about?
+
+Er hat mich gefragt, wovor ich Angst habe.
+: He asked me what I am afraid of.
+
+Ich verstehe nicht, wofür das gut ist.
+: I don't understand what that is good for.
 :::
 
----
+## Leaving out *da(r)-*
 
-## Same subject: shortening with zu + Infinitiv
-
-When the subject of both clauses is the same, you can often shorten the dass-clause to a zu-infinitive. This makes the sentence more compact and natural.
-
-> da(r)+Präposition + zu + infinitive
-
-:::{ol-examples}
-:presenters: emilia
-Ich freue mich {prep}`darauf`, zu reisen.
-: I am looking forward to travelling.
+:::{subtitle} darauf, dass oder nur dass
 :::
 
-  (= Ich freue mich darauf, dass ich reise.)
-
-:::{ol-examples}
-:presenters: emilia
-Ich habe {prep}`damit` angefangen, Deutsch zu lernen.
-: I started learning German.
-:::
-
-  (= Ich habe damit angefangen, dass ich Deutsch lerne.)
-
-:::{ol-examples}
-:presenters: emilia
-Sie hat sich {prep}`daran` gewöhnt, früh aufzustehen.
-: She has got used to getting up early.
-:::
-
-  (= Sie hat sich daran gewöhnt, dass sie früh aufsteht.)
-
-If the subjects are different, keep the dass-clause.
-
-:::{ol-examples}
-:presenters: emilia
-Ich warte darauf, dass er anruft.
-: I am waiting for him to call.
-
-Ich warte darauf, anzurufen.
-: Wrong here, because it changes the meaning to "I am the one calling."
-:::
-
-:::{warning}
-Only shorten to a zu-infinitive when the same person or thing is responsible for both actions.
-:::
-
----
+With some verbs, *da(r)-* is optional before a *dass*-clause: *Ich freue mich (darüber), dass du da bist*, *Ich ärgere mich (darüber), dass es regnet*. This is the case with verbs of feeling about something that has already happened. With other verbs, it stays: *Es hängt davon ab, ob …*, *Ich warte darauf, dass …*, *Ich achte darauf, dass …*, *Ich verlasse mich darauf, dass …*. Keeping *da(r)-* is never wrong.
 
 ## Summary
+
+:::{important}
+When in doubt, keep *da(r)-*. It is correct before a *dass*-clause, and some verbs, such as *warten auf* and *achten auf*, need it.
+:::
 
 :::{admonition} Key points
 :class: note
 
-- Verbs with fixed prepositions often need a da(r)-compound when the object is a clause.
-- Use dar- before vowels and da- before consonants.
-- Use wo(r)-compounds to ask about things and events, but use preposition + wen/wem for people.
-- If both clauses share the same subject, a zu-infinitive is often more natural than a dass-clause.
-- In all dass-clauses, the finite verb goes to the end.
+- *da(r)-* + *dass*-clause: *Ich freue mich darauf, dass …*. The preposition is the one the verb takes.
+- Same subject: *da(r)-* + *zu* + infinitive: *Ich freue mich darauf, dich zu sehen*.
+- Indirect question: *wo(r)-* with the verb at the end: *Ich weiß nicht, worauf er wartet*. For a person: *auf wen*.
+- *da(r)-* is optional with verbs of feeling (*sich freuen über*, *sich ärgern über*) and stays with *warten auf*, *achten auf* and *abhängen von*.
 :::
-
-:::{admonition} Common mistakes
-:class: caution
-
-- Ich warte, dass der Bus kommt. -> Ich warte **darauf**, dass der Bus kommt. (the da-compound is required)
-- Ich freue mich auf es, dass du kommst. -> Ich freue mich **darauf**, dass du kommst. (do not use auf es here)
-- Woauf wartest du? -> **Worauf** wartest du? (insert -r- before a vowel)
-- Worauf wartest du? when asking about a person -> **Auf wen** wartest du? (wo-compounds are not used for people)
-- Er anfängt damit, das Zimmer aufzuräumen. -> Er **fängt** damit **an**, das Zimmer aufzuräumen. (anfangen is separable)
-- Ich freue mich darauf, dass ich reise. -> Ich freue mich darauf, **zu reisen**. (same subject: the zu-infinitive is more natural)
-:::
-
----
 
 ## Related articles
 
 :::{related-articles}
-b1-grammar-pronominaladverbien
 a2-grammar-prepositions-verben-mit-praeposition
-a2-grammar-sentence-structure-index
 :::
