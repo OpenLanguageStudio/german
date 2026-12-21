@@ -7,7 +7,7 @@ tags: [work, opinions]
 myst:
   html_meta:
     description: "B1 German situation: in a team meeting Tobias presents a solar project for a school roof, and his boss Arun asks about costs, timing and the pupils."
-    keywords: "presenting a project, ich möchte euch vorstellen, zuerst, dann, zum Schluss, Vorteile, Nachteile, vielen Dank fürs Zuhören, gute Frage"
+    keywords: "presenting a project, ich möchte euch heute, zuerst, dann, zum Schluss, Vorteil, Nachteil, vielen Dank fürs Zuhören, gute Frage"
     "property=og:title": "Presenting a project"
     "property=og:description": "B1 German situation: in a team meeting Tobias presents a solar project for a school roof, and his boss Arun asks about costs, timing and the pupils."
     "property=og:type": "article"
@@ -46,15 +46,15 @@ tobias: Ich habe so etwas schon einmal gemacht, vor drei Jahren an einer Schule 
 : I've done something like this before, three years ago at a school in Spandau.
 tobias: Damals haben wir das Dach zu spät geprüft, und deshalb mussten wir den Plan ändern.
 : Back then we checked the roof too late, and so we had to change the plan.
-tobias: Diesmal war das Dach schon im Herbst geprüft worden, und es gab keine Probleme.
-: This time the roof had already been checked in the autumn and there were no problems.
+tobias: Diesmal haben wir das Dach schon im Herbst geprüft, und es gab keine Probleme.
+: This time we already checked the roof in the autumn, and there were no problems.
 
 tobias: Jetzt zu den Vor- und Nachteilen. Ein Vorteil ist, dass die Schule viel Geld bei der Stromrechnung spart.
 : Now to the pros and cons. One advantage is that the school saves a lot of money on its electricity bill.
 tobias: Ein weiterer Vorteil ist, dass die Schüler lernen, wie Sonnenenergie funktioniert.
 : Another advantage is that the pupils learn how solar energy works.
-tobias: Ein Nachteil ist allerdings, dass die Bauarbeiten im Sommer sechs Wochen dauern.
-: One disadvantage, however, is that the building work takes six weeks in the summer.
+tobias: Ein Nachteil ist allerdings, dass die Bauarbeiten im Frühling sechs Wochen dauern.
+: One disadvantage, however, is that the building work takes six weeks in the spring.
 tobias: Das war es von meiner Seite. Vielen Dank fürs Zuhören.
 : That's it from my side. Thank you for listening.
 
