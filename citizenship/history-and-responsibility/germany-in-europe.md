@@ -75,8 +75,8 @@ Im Westen sind die Nachbarländer Frankreich, Luxemburg, Belgien und die Niederl
 Ich komme aus Sydney. Australien hat kein Nachbarland an Land. Hier in Europa ist das anders.
 : I come from Sydney. Australia has no neighbouring country on land. Here in Europe it is different.
 
-Mit dem Zug fahre ich von Berlin nach Prag. An der Grenze gibt es normalerweise keine Passkontrolle.
-: I take the train from Berlin to Prague. At the border there is normally no passport check.
+Mit dem Zug fahre ich oft von Berlin nach Prag. Tschechien ist auch in der EU.
+: I often take the train from Berlin to Prague. The Czech Republic is also in the EU.
 
 In Österreich gibt es eine große deutschsprachige Bevölkerung.
 : In Austria there is a large German-speaking population.
