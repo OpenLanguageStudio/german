@@ -63,8 +63,8 @@ Es grenzt an die Niederlande und an Belgien.
 Hier fließt der Rhein, und hier liegt das Ruhrgebiet.
 : The Rhine flows here, and the Ruhr area is here.
 
-In Nordrhein-Westfalen wohnen die meisten Einwohner von allen Bundesländern.
-: More inhabitants live in North Rhine-Westphalia than in any other federal state.
+Nordrhein-Westfalen hat die meisten Einwohner von allen Bundesländern.
+: North Rhine-Westphalia has the most inhabitants of all the federal states.
 
 Die Landeshauptstadt von Nordrhein-Westfalen ist Düsseldorf.
 : The state capital of North Rhine-Westphalia is Düsseldorf.
@@ -72,8 +72,8 @@ Die Landeshauptstadt von Nordrhein-Westfalen ist Düsseldorf.
 Nicht Köln, Bonn oder Dortmund, sondern Düsseldorf ist die Landeshauptstadt.
 : The state capital is not Cologne, Bonn or Dortmund, but Düsseldorf.
 
-Ich studiere in Köln, aber das Parlament ist in Düsseldorf.
-: I study in Cologne, but the parliament is in Düsseldorf.
+Meine Freunde in Köln sagen, Köln ist die schönste Stadt, aber die Landeshauptstadt ist Düsseldorf.
+: My friends in Cologne say Cologne is the most beautiful city, but the state capital is Düsseldorf.
 
 Das Wappen von Nordrhein-Westfalen hat drei Teile.
 : The coat of arms of North Rhine-Westphalia has three parts.
