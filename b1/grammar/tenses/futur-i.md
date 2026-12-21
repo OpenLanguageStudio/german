@@ -5,7 +5,7 @@ tags: [future tense, plans and invitations]
 myst:
   html_meta:
     description: "The German Futur I at B1: werden with an infinitive for promises, predictions and plans, and werden with wohl for a guess about now."
-    keywords: "futur i, german future tense, werden infinitive, wird wohl, guess about now german"
+    keywords: "futur i, werden with an infinitive, wird wohl, promises, predictions, guess about now"
     "property=og:title": "Futur I: future tense"
     "property=og:description": "The German Futur I at B1: werden with an infinitive for promises, predictions and plans, and werden with wohl for a guess about now."
     "property=og:type": "article"
@@ -101,7 +101,7 @@ Ich werde das Spiel niemals verpassen.
 
 ## Futur I or the present
 
-German often uses the present for the future when a time word makes the time clear. *Morgen fahre ich nach Hamburg* needs no *werde*. For example,
+German often uses the present for the future when a time word makes the time clear. Then no *werden* is needed. For example,
 
 :::{ol-examples}
 :presenters: lukas
@@ -109,7 +109,18 @@ Morgen {verb}`fahre` ich nach Hamburg.
 : Tomorrow I'm going to Hamburg.
 :::
 
-Futur I is the better choice in three cases. A promise or a decision, a prediction and a plan without a time word all use it, and it adds emphasis. A promise sounds firmer with *werden*: *Ich werde dir helfen*. A prediction about the future says what the speaker expects: *Es wird regnen*. The same forms help to [talk about goals](#b1-how-to-talk-about-goals-and-purpose), where a time word is often missing,
+Futur I is the better choice for a promise and for a prediction. *Werden* makes a promise sound firmer, and in a prediction it says what the speaker expects. For example,
+
+:::{ol-examples}
+:presenters: lukas
+Ich {verb}`werde` nie wieder zu spät {verb}`kommen`.
+: I'll never be late again.
+
+Es {verb}`wird` morgen bestimmt {verb}`regnen`.
+: It will definitely rain tomorrow.
+:::
+
+Futur I also fits a plan or a goal further ahead, so it helps to [talk about goals](#b1-how-to-talk-about-goals-and-purpose). For example,
 
 :::{ol-examples}
 :presenters: lukas
@@ -123,7 +134,7 @@ Ich {verb}`werde` nach dem Studium bei einer großen Firma {verb}`arbeiten`.
 :::{subtitle} Vermutungen mit „wohl“
 :::
 
-Futur I with *wohl* is a guess about now, not about the future. *Er wird wohl im Stau stehen* means "He's probably stuck in traffic". *Wohl* stands after the verb and softens the sentence, as in English "probably" or "I suppose". The sentence is a good way to [make a guess](#b1-how-to-make-a-guess),
+Futur I with *wohl* is often a guess about now, not about the future. *Wohl* stands after the verb and softens the sentence, as in English "probably" or "I suppose". This form is a good way to [make a guess](#b1-how-to-make-a-guess). For example,
 
 :::{ol-examples}
 :presenters: sarah
@@ -150,11 +161,11 @@ Er wird wohl im Stau stehen.
 Sie wird wohl schon im Kino sein.
 : She's probably at the cinema already.
 
-Es wird wohl bald regnen.
-: It will probably rain soon.
+Es wird wohl draußen kalt sein.
+: It's probably cold outside.
 
-Wir werden wohl zu spät kommen.
-: We'll probably be late.
+Wir werden wohl im falschen Zug sitzen.
+: We're probably on the wrong train.
 
 Ihr werdet wohl schon Hunger haben.
 : You're probably hungry already.
@@ -190,7 +201,7 @@ Sein Handy ist aus. Er wird wohl im Flugzeug sitzen.
 ## Summary
 
 :::{important}
-*Werden* with an infinitive and *wohl* is a guess about now. Without *wohl*, Futur I looks ahead.
+Futur I is not only about the future. With *wohl*, it is often a guess about now.
 :::
 
 :::{admonition} Key points
@@ -198,7 +209,7 @@ Sein Handy ist aus. Er wird wohl im Flugzeug sitzen.
 
 - Futur I is a form of *werden* and an infinitive at the end: *Ich werde kommen*.
 - With a time word, the present is enough: *Morgen fahre ich nach Hamburg*.
-- Futur I fits promises, predictions and plans without a time word.
+- Futur I fits promises, predictions and plans further ahead.
 - *Wird wohl* guesses about the present: *Er wird wohl zu Hause sein*.
 :::
 
