@@ -7,7 +7,7 @@ tags: [directions, travel, formal]
 myst:
   html_meta:
     description: "B1 German situation: at a trade fair desk, a visitor gets long directions through halls and floors, reads them back and is corrected once."
-    keywords: "b1, trade fair, Messe, Wegbeschreibung, Halle, Rolltreppe, erster Stock, am Café vorbei, ganz hinten, Habe ich das richtig verstanden"
+    keywords: "b1, trade fair, Messe, Halle, Rolltreppe, erster Stock, am Café vorbei, Habe ich das richtig verstanden"
     "property=og:title": "At the trade fair"
     "property=og:description": "B1 German situation: at a trade fair desk, a visitor gets long directions through halls and floors, reads them back and is corrected once."
     "property=og:type": "article"
