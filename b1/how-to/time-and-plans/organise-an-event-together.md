@@ -5,7 +5,7 @@ skills: [b1-time-and-plans, b1-clauses]
 myst:
   html_meta:
     description: "How to organise an event together in German: Wir müssen noch klären, …, entweder … oder …, Lass uns einen Kompromiss finden and Dann sind wir uns also einig."
-    keywords: "organise an event in german, plan something together in german, wir müssen noch klären, entweder oder, einen kompromiss finden, was spricht dagegen"
+    keywords: "organise an event in german, wir müssen noch klären, entweder oder, einen kompromiss finden, was spricht dagegen"
     "property=og:title": "Organise an event together"
     "property=og:description": "How to organise an event together in German: Wir müssen noch klären, …, entweder … oder …, Lass uns einen Kompromiss finden and Dann sind wir uns also einig."
     "property=og:type": "article"

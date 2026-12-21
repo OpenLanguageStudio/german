@@ -5,7 +5,7 @@ skills: [b1-get-things-done]
 myst:
   html_meta:
     description: "How to leave and take detailed messages in German: Ich rufe aus zwei Gründen an, Noch eine Sache, Ich wiederhole kurz and Habe ich das richtig notiert?"
-    keywords: "leave a voicemail in german, take a phone message in german, ich rufe aus zwei gründen an, noch eine sache, sie erreichen mich am besten, habe ich das richtig notiert"
+    keywords: "leave a voicemail in german, ich rufe aus zwei gründen an, noch eine sache, sie erreichen mich am besten, habe ich das richtig notiert"
     "property=og:title": "Leave and take detailed messages"
     "property=og:description": "How to leave and take detailed messages in German: Ich rufe aus zwei Gründen an, Noch eine Sache, Ich wiederhole kurz and Habe ich das richtig notiert?"
     "property=og:type": "article"

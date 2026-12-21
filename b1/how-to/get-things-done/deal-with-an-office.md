@@ -5,7 +5,7 @@ skills: [b1-get-things-done, b1-words]
 myst:
   html_meta:
     description: "How to deal with an office in German: Welche Unterlagen brauche ich?, einen Antrag stellen, Bis wann muss ich … einreichen? and Ich wollte nachfragen."
-    keywords: "deal with an office in german, welche unterlagen brauche ich, einen antrag stellen, ich wollte nachfragen, bescheinigung, frist"
+    keywords: "deal with an office in german, welche unterlagen brauche ich, ich wollte nachfragen, bescheinigung, frist"
     "property=og:title": "Deal with an office"
     "property=og:description": "How to deal with an office in German: Welche Unterlagen brauche ich?, einen Antrag stellen, Bis wann muss ich … einreichen? and Ich wollte nachfragen."
     "property=og:type": "article"
@@ -42,8 +42,8 @@ A *Bescheinigung* is a certificate. It says something about the person: *eine Be
 
 :::{ol-examples}
 :presenters: sam
-Welche Unterlagen brauche ich?
-: Which documents do I need?
+Ich brauche eine Bescheinigung über mein Einkommen.
+: I need a certificate of my income.
 
 Muss ich das beglaubigen lassen?
 : Do I have to have that certified?
