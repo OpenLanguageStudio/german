@@ -1,19 +1,19 @@
 ---
-target-title: passive voice
+target-title: Passiv
 skills: [b1-tenses-and-passive, b1-get-things-done]
 tags: [past participle, the past]
 myst:
   html_meta:
     description: "The German passive at B1: wird, wurde and ist worden with the Partizip II, the passive with modal verbs, von for the doer, and the three jobs of werden."
-    keywords: "german passive, passiv, wird gemacht, wurde gemacht, ist gemacht worden, passive with modal verbs, werden three jobs"
-    "property=og:title": "Passiv: passive voice"
+    keywords: "passive, passiv, wird gefragt, wurde gefragt, ist gefragt worden, passive with modal verbs, worden"
+    "property=og:title": "Passiv: Passive"
     "property=og:description": "The German passive at B1: wird, wurde and ist worden with the Partizip II, the passive with modal verbs, von for the doer, and the three jobs of werden."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 
 (b1-grammar-passiv)=
-# Passiv
+# Passive
 
 The passive puts the action first. It says what happens to something, and the person who does it often stays unnamed.
 
@@ -36,7 +36,7 @@ Der Patient {verb}`wird` heute {verb}`untersucht`.
 :::{subtitle} Passiv Präsens
 :::
 
-The present passive is the present of *werden* and the past participle at the end. The forms of *werden* are the ones from the [*werden* table](#a2-grammar-verbs-verb-werden) {level}`A2`,
+The present passive is the present of *werden* and the past participle at the end. The forms of *werden* are the ones from the [*werden* table](#a2-grammar-verbs-verb-werden) {level}`A2`.
 
 | | Passiv Präsens |
 |---|---|
@@ -81,6 +81,9 @@ Sie werden alle gut versorgt.
 Sie werden in zehn Minuten abgeholt.
 : You'll be picked up in ten minutes.
 
+Der Patient wird heute untersucht.
+: The patient is being examined today.
+
 Das Blut wird im Labor untersucht.
 : The blood is examined in the lab.
 
@@ -109,7 +112,7 @@ Wird der Termin bestätigt?
 :::{subtitle} Passiv Präteritum
 :::
 
-The past passive is *wurde* and the past participle. It is the usual form in news and reports, so it fits the way people [talk about the news](#b1-how-to-talk-about-the-news) and [report an incident](#b1-how-to-report-an-incident). The endings of *wurde* are those of the [Präteritum](#b1-grammar-praeteritum),
+The past passive is *wurde* and the past participle. It is the usual form in news and reports, so it fits the way people [talk about the news](#b1-how-to-talk-about-the-news) and [report an incident](#b1-how-to-report-an-incident). The endings of *wurde* are those of the [Präteritum](#b1-grammar-praeteritum).
 
 | | Passiv Präteritum |
 |---|---|
@@ -184,7 +187,7 @@ Das Fest wurde wegen des Wetters abgesagt.
 :::{subtitle} Passiv Perfekt
 :::
 
-The {term}`Perfekt` passive is *sein*, the past participle and *worden*. *Worden* is the participle of *werden* in the passive. *Geworden* belongs to *werden* as a full verb, as in *Er ist müde geworden*,
+The {term}`Perfekt` passive is *sein*, the past participle and *worden*. *Worden* is the participle of *werden* in the passive. *Geworden* belongs to *werden* as a full verb, as in *Er ist müde geworden*.
 
 | | Passiv Perfekt |
 |---|---|
@@ -322,18 +325,18 @@ Die Daten sollen nicht gelöscht werden.
 
 ## Naming who does it
 
-Most passive sentences leave out the doer. When the doer matters, *von* and the {term}`dative case` name it: *von einem Architekten*, *von der Polizei*. For example,
+Most passive sentences leave out the doer. When the doer matters, *von* and the {term}`dative case` name it. For example,
 
 :::{ol-examples}
 :presenters: max
-Das Haus {verb}`wurde` 1990 {verb}`von einem Architekten` {verb}`gebaut`.
+Das Haus wurde 1990 {prep}`von` {dativ}`einem` Architekten gebaut.
 : The house was built in 1990 by an architect.
 
-Der Täter {verb}`wurde` {verb}`von der Polizei` schnell {verb}`gefunden`.
+Der Täter wurde {prep}`von` {dativ}`der` Polizei schnell gefunden.
 : The offender was found quickly by the police.
 :::
 
-## *werden*: three jobs
+## *werden:* three jobs
 
 :::{subtitle} Drei Aufgaben von „werden“
 :::
