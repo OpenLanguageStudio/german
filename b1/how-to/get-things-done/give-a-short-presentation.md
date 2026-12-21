@@ -25,7 +25,7 @@ Giving an opinion on a point is in [Give an opinion](#b1-how-to-give-an-opinion)
 
 ## Opening and outline
 
-A short talk opens with the topic, then says how many parts it has. *Mein Thema ist …* is the standard opening. *Meine Präsentation hat drei Teile* tells the audience what to expect. *Die Folie* (the slide) is the word for each page of the talk. *Auf dieser Folie sehen Sie …* points to it, and *Jetzt komme ich zu …* moves to the next point.
+A short talk opens with the topic, then says how many parts it has. *Mein Thema ist …* is the standard opening. *Meine Präsentation hat drei Teile* tells the audience what to expect. The parts are then named with *Zuerst*, *Dann* and *Zum Schluss*, the step words from [Follow instructions](#a2-how-to-follow-instructions) {level}`A2`. *Die Folie* (the slide) is the word for each page of the talk. *Auf dieser Folie sehen Sie …* points to it, and *Jetzt komme ich zu …* moves to the next point.
 
 An audience gets *Sie*. In a team of colleagues who say *du*, the talk can use *ihr* and *euch* instead: *Auf dieser Folie seht ihr …*.
 
@@ -34,7 +34,6 @@ An audience gets *Sie*. In a team of colleagues who say *du*, the talk can use *
 | {stack}`Mein Thema ist … \| My topic is …` | the standard opening |
 | {stack}`Heute möchte ich Ihnen … vorstellen. \| Today I'd like to present … to you.` | *vorstellen* goes to the end |
 | {stack}`Meine Präsentation hat drei Teile. \| My presentation has three parts.` | the number can change |
-| {stack}`Zuerst … Dann … Zum Schluss … \| First … Then … Finally …` | the order of the parts; steps as in [Follow instructions](#a2-how-to-follow-instructions) {level}`A2` |
 | {stack}`Auf dieser Folie sehen Sie … \| On this slide you can see …` | *die Folie*, plural *die Folien* |
 | {stack}`Jetzt komme ich zu … \| Now I come to …` | moves on; *zu* plus the dative: *zum zweiten Punkt* |
 | {stack}`Das bringt mich zu … \| That brings me to …` | links two points |
@@ -127,7 +126,6 @@ The second speaking part of the Goethe B1 exam, at the time of the research, ask
 | {stack}`Ein Vorteil ist, dass … \| One advantage is that …` | the verb of the *dass* clause is last |
 | {stack}`Ein Nachteil ist, dass … \| One disadvantage is that …` | the counter-point |
 | {stack}`Auf der einen Seite … auf der anderen Seite … \| On the one hand … on the other hand …` | a longer comparison |
-| {stack}`Meiner Meinung nach … \| In my opinion …` | closes the point; see Give an opinion |
 
 :::{audio-examples}
 :track: b1/how-to/give-a-short-presentation-content
@@ -188,7 +186,7 @@ Das ist ein wichtiger Punkt.
 
 ## Closing and questions
 
-A talk ends with a short thanks and an offer of questions. *Vielen Dank für Ihre Aufmerksamkeit* is the standard close. *Haben Sie noch Fragen?* opens the round of questions. *Das ist eine gute Frage* gives time to think. If an answer is not known, saying so is normal: *Das weiß ich leider nicht genau.*
+A talk ends with a short thanks and an offer of questions. *Vielen Dank für Ihre Aufmerksamkeit* is the standard close. *Haben Sie noch Fragen?* opens the round of questions. *Das ist eine gute Frage* gives time to think. If an answer is not known, saying so is normal.
 
 | Phrase | Notes |
 |---|---|
@@ -244,8 +242,8 @@ Das weiß ich leider nicht genau.
 Das kann ich Ihnen im Moment nicht sagen.
 : I can't tell you that at the moment.
 
-Dazu schaue ich nach und schicke Ihnen die Antwort.
-: I'll look into that and send you the answer.
+Das schaue ich nach und schicke Ihnen die Antwort.
+: I'll look that up and send you the answer.
 
 Habe ich Ihre Frage beantwortet?
 : Have I answered your question?
@@ -302,7 +300,7 @@ Ich habe eine Frage zu Ihrem zweiten Punkt.
 Ich habe eine Frage zu den Kosten.
 : I have a question about the costs.
 
-Ich habe eine Frage zu der Folie mit den Zahlen.
+Ich habe eine Frage zur Folie mit den Zahlen.
 : I have a question about the slide with the figures.
 
 Könnten Sie das noch einmal erklären?
@@ -342,7 +340,7 @@ Das war sehr hilfreich, danke.
 :::{admonition} Common mistakes
 :class: caution
 
-- Saying *Ich möchte Ihnen vorstellen mein Thema*: the second part of a {term}`separable verb` goes to the end. It is *Heute möchte ich Ihnen mein Thema **vorstellen***.
+- Putting the {term}`infinitive` too early: after a {term}`modal verb` such as *möchte*, it goes to the end. It is *Heute möchte ich Ihnen mein Thema **vorstellen***, never *Ich möchte Ihnen vorstellen mein Thema*.
 :::
 
 ## Related articles
