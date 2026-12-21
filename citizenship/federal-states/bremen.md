@@ -80,8 +80,8 @@ Sie hat viele rote und weiße Streifen.
 Das Parlament von Bremen heißt Bürgerschaft.
 : Bremen's parliament is called the Bürgerschaft.
 
-Die Bremer wählen die Bürgerschaft alle vier Jahre.
-: The people of Bremen elect the Bürgerschaft every four years.
+Die Menschen im Land Bremen wählen die Bürgerschaft alle vier Jahre.
+: The people of the state of Bremen elect the Bürgerschaft every four years.
 
 Ich bin sechzehn. In Bremen dürfte ich schon die Bürgerschaft wählen.
 : I am sixteen. In Bremen I would already be allowed to vote for the Bürgerschaft.
