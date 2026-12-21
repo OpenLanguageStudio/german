@@ -17,7 +17,7 @@ myst:
 
 The *zu* infinitive is a second verb at the end of a clause with *zu* in front of it. It finishes the thought of a verb, an adjective or a noun.
 
-The {term}`infinitive` with *zu* completes a sentence that is not complete without it: *Ich habe vergessen, …* needs to say what was forgotten. The sentence is *Ich habe vergessen, dich anzurufen*. A comma stands before the *zu* group, and *zu* stands right before the infinitive, as in the following example. At A2, *um … zu* says what something is for, and a {term}`separable verb` puts *zu* inside the verb (*anzurufen*). Both stay at A2. This page covers *zu* after other words,
+The {term}`infinitive` with *zu* completes a sentence that is not complete without it. *Ich habe vergessen, …* needs to say what was forgotten. *Zu* stands right before the infinitive, and a comma usually separates a *zu* group of more than one word. At A2, *zu* came with [*um … zu*](#a2-grammar-sub-clauses-finalsaetze), where a {term}`separable verb` takes *zu* inside it, as in *anzurufen*. Here *zu* follows a verb, an adjective or a noun. For example,
 
 :::{ol-examples}
 :presenters: lukas
@@ -36,7 +36,7 @@ Ich habe versucht, dich {verb}`anzurufen`.
 :::{subtitle} Nach Verben
 :::
 
-Many verbs are followed by *zu* and an infinitive, for example *versuchen*, *anfangen*, *aufhören*, *vergessen*, *hoffen* and *planen*. The first verb keeps its normal endings, and the *zu* group goes to the end. This is how people [talk about goals and purpose](#b1-how-to-talk-about-goals-and-purpose). With a separable verb, *zu* goes between the {term}`prefix` and the verb: *aufzuräumen*,
+Many verbs are followed by *zu* and an infinitive, for example *versuchen*, *anfangen*, *aufhören*, *vergessen*, *hoffen* and *planen*. They are among the verbs people use to [talk about goals and purpose](#b1-how-to-talk-about-goals-and-purpose). The first verb keeps its normal endings, and the *zu* group goes to the end,
 
 :::{ol-examples}
 :presenters: lukas
@@ -105,7 +105,7 @@ Sie versprechen, nächste Woche zu schreiben.
 :::{subtitle} Nach Adjektiven
 :::
 
-A *zu* group can complete an adjective with *sein*: *Es ist wichtig, …*, *Es ist schwer, …*, *Es ist schön, …*. *Es* stands for the whole group. The group often says how someone feels about an action, so it fits when people [share their feelings](#b1-how-to-share-your-feelings): *Es freut mich, dich zu sehen*,
+A *zu* group can complete an adjective with *sein*: *Es ist wichtig, …*, *Es ist schwer, …*, *Es ist schön, …*. *Es* stands for the whole group. The group often says how someone feels about an action, so it fits when people [share their feelings](#b1-how-to-share-your-feelings),
 
 :::{ol-examples}
 :presenters: emilia
@@ -222,8 +222,8 @@ Ich habe Glück, einen guten Platz zu haben.
 Ich habe heute keine Gelegenheit, ihn anzurufen.
 : I have no chance to call him today.
 
-Wir haben vor, im Herbst zu fotografieren.
-: We plan to take photos in the autumn.
+Wir haben im Herbst endlich Zeit, viel zu fotografieren.
+: In the autumn we finally have time to take a lot of photos.
 
 Hast du Lust, mit mir spazieren zu gehen?
 : Do you feel like going for a walk with me?
@@ -240,7 +240,7 @@ Sie hat Lust, ein Foto von uns zu machen.
 
 ## *brauchen … zu*
 
-:::{subtitle} nicht müssen
+:::{subtitle} need to
 :::
 
 *Brauchen* takes *zu* and an infinitive when the sentence has *nicht*, *kein* or *nur*. *Nicht brauchen … zu* means the same as *nicht müssen*: it is not necessary. *Nur brauchen … zu* means that one thing is enough,
@@ -327,7 +327,7 @@ After a modal verb, *zu* stays out: *Ich muss gehen*, not *\*Ich muss zu gehen*.
 :::{admonition} Key points
 :class: note
 
-- *zu* stands directly before the infinitive, and a comma separates the *zu* group. With a separable verb, *zu* goes inside: *aufzuräumen*.
+- *zu* stands directly before the infinitive, and a comma usually separates a longer *zu* group.
 - *zu* + infinitive follows verbs (*versuchen*, *anfangen*, *vergessen*), adjectives with *sein* (*Es ist wichtig, …*) and nouns (*Lust*, *Zeit*, *Angst*).
 - *Nicht brauchen … zu* = *nicht müssen*. *Nur brauchen … zu* = one thing is enough.
 - Same subject: *zu* + infinitive. Different subject: a *dass*-clause.
