@@ -117,8 +117,8 @@ Die Volkshochschule ist eine Einrichtung für Weiterbildung, für Menschen jeden
 Dort gibt es Kurse für Sprachen, Computer oder Kochen.
 : There are courses there for languages, computers or cooking.
 
-Meine Mutter hat abends Deutsch gelernt. Sie ist nach der Arbeit in einen Kurs gegangen.
-: My mother learned German in the evenings. She went to a course after work.
+Meine Mutter hat abends Deutsch gelernt, in einem Kurs für neue Leute in Berlin.
+: My mother learned German in the evenings, in a course for people new to Berlin.
 
 Heute arbeitet sie als Krankenschwester und erklärt mir manchmal Wörter, die ich nicht kenne.
 : Today she works as a nurse and sometimes explains words to me that I do not know.
