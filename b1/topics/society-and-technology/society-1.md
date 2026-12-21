@@ -49,7 +49,7 @@ myst:
 
 | Adjective | Example |
 |---|---|
-| {stack}`gemeinsam \| shared, common` | Eine Gemeinschaft braucht Regeln, die für alle {adj}`gemeinsam` gelten. |
+| {stack}`gemeinsam \| shared, common` | Die Nachbarn im Haus haben einen {adj}`gemeinsam`en Garten. |
 | {stack}`vielfältig \| diverse, varied` | Berlin ist eine Stadt, die sehr {adj}`vielfältig` ist. |
 
 :::{audio-examples}
@@ -66,8 +66,8 @@ Ich unterrichte seit 2015 einen Abendkurs für Menschen, die neu in Berlin sind.
 In meinem Kurs sitzen Leute aus zehn oder zwölf Ländern.
 : In my course there are people from ten or twelve countries.
 
-Berlin hat etwa dreieinhalb Millionen Einwohner.
-: Berlin has about three and a half million inhabitants.
+Berlin hat fast vier Millionen Einwohner.
+: Berlin has almost four million inhabitants.
 
 Die Bevölkerung dieser Stadt ist sehr gemischt.
 : The population of this city is very mixed.
@@ -111,7 +111,7 @@ Das Zusammenleben funktioniert nur, wenn alle Regeln einhalten.
 In meinem Haus wohnen Familien aus der Türkei, aus Polen, aus Syrien und aus Bayern.
 : In my building there are families from Turkey, from Poland, from Syria and from Bavaria.
 
-Wir haben schon viele Jahre zusammengelebt, und wir kennen uns gut.
+Wir leben schon viele Jahre zusammen, und wir kennen uns gut.
 : We have lived together for many years, and we know each other well.
 
 Die Bewohner im Haus treffen sich im Sommer im Hof.
@@ -159,8 +159,8 @@ Ein Bürger ist jemand, der zu einem Staat gehört.
 Viele Einwohner haben keinen deutschen Pass, aber sie leben und arbeiten hier.
 : Many inhabitants have no German passport, but they live and work here.
 
-Die Staatsbürgerschaft bekommt man nicht sofort, sondern nach vielen Jahren.
-: You don't get citizenship at once, but after many years.
+Die Staatsbürgerschaft bekommt man nicht sofort, sondern erst nach einigen Jahren.
+: You don't get citizenship at once, but only after some years.
 
 Es gibt Regeln für die Staatsbürgerschaft, und sie ändern sich manchmal.
 : There are rules for citizenship, and they sometimes change.
@@ -201,8 +201,8 @@ Jeder darf seine Religion frei wählen, und niemand muss eine haben.
 Viele Religionen haben Feste mit gutem Essen, und das verbindet.
 : Many religions have festivals with good food, and that brings people together.
 
-Mit meinen Schülern sprechen wir in der Pause über unsere Länder.
-: With my students we talk about our countries during the break.
+Meine Schüler und ich sprechen in der Pause über unsere Länder.
+: My students and I talk about our countries during the break.
 
 Dabei lernen wir, was in den anderen Ländern üblich ist.
 : In doing so we learn what is usual in the other countries.
