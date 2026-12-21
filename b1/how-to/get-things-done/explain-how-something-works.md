@@ -25,14 +25,22 @@ Following instructions is in [Follow instructions](#a2-how-to-follow-instruction
 
 ## Giving the steps
 
-*Das macht man so: …* opens an explanation, and *man* keeps it general. *Man kann …* with an infinitive says what is possible: *Man kann die Datei hier öffnen.* For a process that runs by itself, the [passive](#b1-grammar-passiv) is the natural form: *Dann wird alles automatisch gespeichert.* The passive says what happens and does not name who does it.
+*Das macht man so: …* opens an explanation, and *man* keeps it general. *Man kann …* with an {term}`infinitive` says what is possible. For a process that runs by itself, the [passive](#b1-grammar-passiv) is the natural form, because it says what happens and does not name who does it,
+
+:::{ol-examples}
+:presenters: roman
+Man {verb}`kann` das Bild hier {verb}`auswählen`.
+: You can select the picture here.
+
+Dann {verb}`wird` alles automatisch {verb}`gespeichert`.
+: Then everything is saved automatically.
+:::
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Das macht man so: … \| You do it like this: …` | *man* is general, so the explanation sounds natural |
 | {stack}`Man kann … \| You can …` | infinitive at the end: *Man kann hier klicken.* |
 | {stack}`Man muss … \| You have to …` | a required step |
-| {stack}`Zuerst … Dann … Danach … \| First … Then … After that …` | the order; recap from A2 |
 | {stack}`Dann wird alles automatisch gespeichert. \| Then everything is saved automatically.` | process passive: *werden* plus a participle at the end |
 | {stack}`Das Bild wird zuerst gescannt. \| The picture is scanned first.` | the thing that is processed is the subject |
 | {stack}`Wenn … leuchtet, ist … fertig. \| When … lights up, … is ready.` | a sign that a step is done |
@@ -82,8 +90,8 @@ Dann wird das Bild automatisch gescannt.
 Dann wird alles automatisch gespeichert.
 : Then everything is saved automatically.
 
-Das Foto wird in dem Ordner abgelegt.
-: The photo is put in the folder.
+Das Foto wird in diesem Ordner abgelegt.
+: The photo is put in this folder.
 
 Die Datei wird später gelöscht.
 : The file is deleted later.
@@ -100,13 +108,13 @@ Das ist alles.
 
 ## Warnings and what-ifs
 
-Good instructions warn about the typical problem. *Du musst darauf achten, dass …* introduces a warning, and the *dass* clause has its verb at the end. *Es ist wichtig, … zu …* does the same with an infinitive: *Es ist wichtig, die Datei zu speichern.* The details of *zu* are in [zu + infinitive](#b1-grammar-infinitiv-mit-zu).
+Good instructions warn about the typical problem. *Du musst darauf achten, dass …* introduces a warning, and the *dass* clause has its verb at the end. *Es ist wichtig, … zu …* does the same with an infinitive. *Auf keinen Fall* and *Passen Sie auf, dass …* are in [Follow instructions](#a2-how-to-follow-instructions) {level}`A2`. The details of *zu* are in [zu + infinitive](#b1-grammar-infinitiv-mit-zu).
 
-*Falls …, …* covers the case that something goes wrong. *Falls* means "in case" and works like *wenn*. The verb of the *falls* part goes to the end. The {term}`main clause` then starts with its verb: *Falls es nicht klappt, ruf mich an.*
+*Falls …, …* covers the case that something goes wrong. *Falls* means "in case" and works like *wenn*. The verb of the *falls* part goes to the end. The {term}`main clause` then starts with its verb,
 
 :::{ol-examples}
 :presenters: tobias
-Falls das nicht klappt, ruf mich einfach an.
+Falls das nicht {verb}`klappt`, {verb}`ruf` mich einfach an.
 : If that doesn't work, just call me.
 
 Du musst darauf achten, dass du die Datei speicherst.
@@ -117,10 +125,8 @@ Du musst darauf achten, dass du die Datei speicherst.
 |---|---|
 | {stack}`Du musst darauf achten, dass … \| You have to make sure that …` | *darauf* belongs to *achten auf*; it stays |
 | {stack}`Es ist wichtig, … zu … \| It's important to …` | *zu* plus infinitive |
-| {stack}`Pass auf, dass … \| Be careful that …` | shorter and more direct |
 | {stack}`Falls …, … \| In case …, …` | the main clause starts with the verb |
 | {stack}`Falls das nicht klappt, … \| If that doesn't work, …` | the usual "what if" |
-| {stack}`Auf keinen Fall … \| Never …` | a strong warning; recap from A2 |
 | {stack}`Das kann passieren, wenn … \| That can happen when …` | explains a problem |
 
 :::{audio-examples}
@@ -171,7 +177,7 @@ Falls nichts passiert, drück den Knopf noch einmal.
 : If nothing happens, press the button again.
 
 Auf keinen Fall darfst du den Stecker ziehen.
-: Never pull the plug.
+: You must never pull the plug.
 
 Das kann passieren, wenn das Wasser zu kalt ist.
 : That can happen when the water is too cold.
@@ -182,7 +188,7 @@ Das ist normal.
 
 ## Checking they've got it
 
-An explanation is not finished until the other person can do it. Three short questions or requests check that: *Hast du das so weit verstanden?*, *Probier es mal selbst.* and *Zeig mal, wie du es machst.* The *mal* makes each of them friendlier.
+An explanation is not finished until the other person can do it. A short question checks the understanding, and a request lets the other person try. *Mal* makes a request friendlier.
 
 | Phrase | Notes |
 |---|---|
