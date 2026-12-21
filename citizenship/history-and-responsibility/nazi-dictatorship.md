@@ -31,6 +31,7 @@ myst:
 | {stack}`die Verfolgung \| the persecution` | {stack}`die Verfolgungen \| the persecutions` |
 | {stack}`das Pogrom \| the pogrom` | {stack}`die Pogrome \| the pogroms` |
 | {stack}`der Holocaust \| the Holocaust` |  |
+| {stack}`die Shoah \| the Shoah` |  |
 | {stack}`der Widerstand \| the resistance` |  |
 | {stack}`das Attentat \| the assassination attempt` | {stack}`die Attentate \| the assassination attempts` |
 
@@ -73,8 +74,11 @@ Der Nationalsozialismus war eine Diktatur. Das „Dritte Reich“ war keine Demo
 Es gab keine freien Wahlen mehr.
 : There were no longer any free elections.
 
-Bis Juli 1933 verbot die Regierung alle Parteien außer der NSDAP. Das Parteiverbot machte Wahlen bedeutungslos.
-: By July 1933 the government banned all parties except the NSDAP. The ban on parties made elections meaningless.
+Im Juni 1933 verbot die Regierung die SPD. Die anderen Parteien lösten sich unter Druck auf.
+: In June 1933 the government banned the SPD. The other parties dissolved themselves under pressure.
+
+Ab Juli 1933 war die NSDAP die einzige erlaubte Partei. Das Parteiverbot machte Wahlen bedeutungslos.
+: From July 1933 the NSDAP was the only legal party. The ban on parties made elections meaningless.
 
 Es gab Pressezensur: Die Zeitungen durften nicht frei berichten.
 : There was press censorship: the newspapers were not allowed to report freely.
@@ -82,8 +86,8 @@ Es gab Pressezensur: Die Zeitungen durften nicht frei berichten.
 Es gab willkürliche Verhaftungen. Die Polizei verhaftete Menschen ohne ein faires Verfahren.
 : There were arbitrary arrests. The police arrested people without a fair trial.
 
-Schon im März 1933 entstand bei Dachau das erste Konzentrationslager.
-: As early as March 1933 the first concentration camp was set up near Dachau.
+Schon im März 1933 entstanden die ersten Konzentrationslager, zum Beispiel in Dachau.
+: As early as March 1933 the first concentration camps were set up, for example in Dachau.
 
 Die ersten Häftlinge waren politische Gegner der Nationalsozialisten.
 : The first prisoners were political opponents of the National Socialists.
@@ -115,8 +119,8 @@ Hunderte Menschen wurden ermordet oder starben an den Folgen der Gewalt.
 Etwa 30 000 jüdische Männer wurden in Konzentrationslager gebracht.
 : About 30,000 Jewish men were taken to concentration camps.
 
-Die Nationalsozialisten nannten das „Reichskristallnacht“. Das ist ein Wort der Täter, und wir benutzen es nicht.
-: The National Socialists called it "Reichskristallnacht". That is the perpetrators' word, and we do not use it.
+Früher nannte man diese Nacht oft „Reichskristallnacht“. Das Wort klingt harmlos, deshalb benutzen wir es heute nicht.
+: People used to call this night "Reichskristallnacht". The word sounds harmless, so today we do not use it.
 
 Am 1. September 1939 begann Deutschland den Zweiten Weltkrieg.
 : On 1 September 1939 Germany began the Second World War.
