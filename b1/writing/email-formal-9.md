@@ -170,7 +170,7 @@ Roman Petrenko
 :::{admonition} Common mistakes
 :class: caution
 
-- *Sich bewerben für* the post: English says "apply for", but German uses *um*: *Ich bewerbe mich um die Stelle*, not *für die Stelle*. The firm takes *bei*: *Ich bewerbe mich bei Ihnen um die Stelle*.
+- *Sich bewerben für* the post: English says "apply for". *Für* is heard in speech, but a written application uses *um*: *Ich bewerbe mich um die Stelle*. The firm takes *bei*: *Ich bewerbe mich bei Ihnen um die Stelle*.
 - *ich* before the verb after *Zurzeit* or *Seit zwei Jahren*: *Zurzeit ich studiere …*. The time phrase takes the first place, so the verb is second: *Zurzeit studiere ich …*.
 :::
 
