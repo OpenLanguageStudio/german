@@ -7,7 +7,7 @@ tags: [travel, signs and announcements, formal]
 myst:
   html_meta:
     description: "B1 German situation: after a late-train announcement, a traveller misses her night train and gets a new booking, a hotel voucher and a compensation form."
-    keywords: "b1, missed connection, service desk, Nachtzug, Anschluss verpasst, Verspätung, Hotelgutschein, Entschädigung, umbuchen, Servicepoint, Durchsage"
+    keywords: "b1, missed connection, service desk, Nachtzug, Verspätung, Hotelgutschein, Entschädigung, Durchsage"
     "property=og:title": "Missed connection"
     "property=og:description": "B1 German situation: after a late-train announcement, a traveller misses her night train and gets a new booking, a hotel voucher and a compensation form."
     "property=og:type": "article"
@@ -26,8 +26,8 @@ A late train at Berlin Hauptbahnhof: first comes the announcement, then Julia st
 :presenters: emilia, deniz
 :tags: travel, signs and announcements, formal
 
-deniz: Achtung, eine Durchsage zum Regionalexpress aus Hamburg: Der Zug hat voraussichtlich vierzig Minuten Verspätung. Anschlusszüge können leider nicht garantiert werden.
-: Attention, an announcement about the express from Hamburg: the train is expected to be forty minutes late. We're sorry, connecting trains cannot be guaranteed.
+deniz: Achtung, eine Durchsage zum ICE aus Hamburg: Der Zug hat voraussichtlich vierzig Minuten Verspätung. Anschlusszüge können leider nicht garantiert werden.
+: Attention, an announcement about the ICE from Hamburg: the train is expected to be forty minutes late. We're sorry, connecting trains cannot be guaranteed.
 
 emilia: Guten Abend. Mein Zug aus Hamburg war zu spät, und deshalb habe ich meinen Nachtzug nach Wien verpasst.
 : Good evening. My train from Hamburg was late, and so I missed my night train to Vienna.
@@ -66,7 +66,7 @@ emilia: Danke. Ich hoffe nur, dass der Zug morgen pünktlich ist.
 
 - *Anschlusszüge können leider nicht garantiert werden.* is the announcement's polite way of saying the connection may be lost.
 - *Was kann ich jetzt tun, und was steht mir zu?* asks for the options and the entitlement in one breath.
-- *Sie können eine Entschädigung beantragen.* is how staff hedge: it is possible, but not a promise.
+- *Außerdem können Sie eine Entschädigung beantragen.* is how staff hedge: it is possible, but not a promise.
 - *Dann fasse ich zusammen: …* checks the new booking back before leaving the desk.
 
 ## Related articles
