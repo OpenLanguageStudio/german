@@ -16,4 +16,9 @@ hamburg
 schleswig-holstein
 lower-saxony
 mecklenburg-western-pomerania
+brandenburg
+saxony
+saxony-anhalt
+thuringia
+bavaria
 ```
