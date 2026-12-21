@@ -32,7 +32,6 @@ myst:
 | {stack}`die Überzeugung \| the conviction, the belief` | {stack}`die Überzeugungen \| the convictions, the beliefs` |
 | {stack}`die Begründung \| the reason given, the justification` | {stack}`die Begründungen \| the reasons given, the justifications` |
 | {stack}`der Gegensatz \| the contrast, the opposite` | {stack}`die Gegensätze \| the contrasts, the opposites` |
-| {stack}`die Mehrheit \| the majority` | {stack}`die Mehrheiten \| the majorities` |
 | {stack}`der Vorschlag \| the suggestion, the proposal` | {stack}`die Vorschläge \| the suggestions, the proposals` |
 | {stack}`die Lösung \| the solution` | {stack}`die Lösungen \| the solutions` |
 
@@ -154,8 +153,8 @@ Ich lasse mich nicht so leicht beeinflussen, aber manchmal überzeugt mich ein g
 Dann ändere ich meine Meinung ohne Probleme.
 : Then I change my mind without any problem.
 
-Das ist keine Schwäche, sondern eine Überzeugung: Man darf dazulernen.
-: That isn't a weakness but a conviction: you're allowed to keep learning.
+Das ist keine Schwäche. Meine Überzeugung ist: Man darf immer dazulernen.
+: That isn't a weakness. My conviction is: you're always allowed to keep learning.
 
 Meine Überzeugungen haben sich in den letzten Jahren verändert.
 : My convictions have changed over the last few years.
@@ -175,8 +174,8 @@ Wenn ich nicht zustimme, widerspreche ich ruhig und höflich.
 Ein Zweifel ist nicht schlimm, er zeigt, dass man nachdenkt.
 : A doubt isn't bad, it shows that you're thinking.
 
-Ich hatte Zweifel, ob ein zweiter Standort sich lohnt.
-: I had doubts about whether a second location would be worth it.
+Ich hatte lange Zweifel, ob ich schon genug Erfahrung für ein eigenes Café habe.
+: For a long time I had doubts about whether I already had enough experience for a café of my own.
 
 Meine Begründung für ein eigenes Café ist einfach: Ich will Gäste so empfangen, wie ich es mag.
 : My reason for a café of my own is simple: I want to welcome guests the way I like it.
