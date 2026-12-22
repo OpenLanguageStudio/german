@@ -4,6 +4,11 @@ title: "Open Language - German"
 description: "Learn German with Open Language. Free, open-source, and community-driven language learning resources for all levels."
 author: "Open Language Team"
 
+# Sections beside the levels (engine ADR 7), shown in the sidebar below B2.
+sections:
+  citizenship:
+    title: Citizenship test
+
 # The tab labels of the two registers, formal first (DE-W1).
 register_tabs: ["Formal (Sie)", "Informal (du)"]
 

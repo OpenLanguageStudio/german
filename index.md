@@ -140,6 +140,7 @@ a1/index
 a2/index
 b1/index
 b2/index
+citizenship/index
 glossary
 ```
 
