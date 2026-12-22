@@ -22,7 +22,7 @@ myst:
 | {stack}`das Bundesland \| the federal state` | {stack}`die Bundesländer \| the federal states` |
 | {stack}`der Freistaat \| the free state` | {stack}`die Freistaaten \| the free states` |
 | {stack}`die Landeshauptstadt \| the state capital` | {stack}`die Landeshauptstädte \| the state capitals` |
-| {stack}`die Raute \| the diamond` | {stack}`die Rauten \| the diamonds` |
+| {stack}`die Raute \| the diamond`¹ | {stack}`die Rauten \| the diamonds` |
 | {stack}`die Krone \| the crown` | {stack}`die Kronen \| the crowns` |
 | {stack}`der Löwe \| the lion` | {stack}`die Löwen \| the lions` |
 | {stack}`das Wappen \| the coat of arms` | {stack}`die Wappen \| the coats of arms` |
@@ -34,6 +34,8 @@ myst:
 | {stack}`die Kommunalwahl \| the local election` | {stack}`die Kommunalwahlen \| the local elections` |
 | {stack}`das Stadion \| the stadium` | {stack}`die Stadien \| the stadiums` |
 | {stack}`die Landeszentrale für politische Bildungsarbeit \| the state centre for civic education` |  |
+
+¹ *Die Raute* is the shape ◇, a square standing on one corner, as in the blue and white pattern of the Bavarian flag. The stone is *der Diamant*.
 
 ### Verbs
 
