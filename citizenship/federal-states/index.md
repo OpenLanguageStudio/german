@@ -10,20 +10,20 @@ The sixteen federal states, their capitals, parliaments and symbols.
 ```{toctree}
 :maxdepth: 1
 
+baden-wuerttemberg
+bavaria
 berlin
+brandenburg
 bremen
 hamburg
-schleswig-holstein
+hesse
 lower-saxony
 mecklenburg-western-pomerania
-brandenburg
+north-rhine-westphalia
+rhineland-palatinate
+saarland
 saxony
 saxony-anhalt
+schleswig-holstein
 thuringia
-bavaria
-baden-wuerttemberg
-rhineland-palatinate
-hesse
-saarland
-north-rhine-westphalia
 ```

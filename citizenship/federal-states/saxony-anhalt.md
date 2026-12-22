@@ -136,7 +136,6 @@ The sentences in the track above are based on the questions below. They come fro
 
 :::{related-articles}
 citizenship-federal-states-index
-citizenship-saxony
 citizenship-reunification
 citizenship-federalism
 :::
