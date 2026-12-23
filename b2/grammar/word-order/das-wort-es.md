@@ -5,7 +5,7 @@ tags: [pronoun, word order]
 myst:
   html_meta:
     description: "German es at B2: es as a placeholder in position 1, es pointing to a dass-clause or zu-infinitive, when it drops, and fixed es in es handelt sich um."
-    keywords: "german es, es as a placeholder, es in position 1, es handelt sich um, es kommt auf an, es freut mich dass, platzhalter es"
+    keywords: "es as a placeholder, es handelt sich um, es gibt, es freut mich"
     "property=og:title": "Das Wort „es“: es as a placeholder"
     "property=og:description": "German es at B2: es as a placeholder in position 1, es pointing to a dass-clause or zu-infinitive, when it drops, and fixed es in es handelt sich um."
     "property=og:type": "article"
