@@ -42,7 +42,7 @@ Da muss ich kurz überlegen.
 :mode: examples
 :presenters: max
 :title: Zeit gewinnen
-:title-en: Buying a moment
+:title-en: Gaining time
 :tags: opinions, informal
 
 Wie soll ich sagen, das hängt von vielen Dingen ab.
@@ -84,8 +84,8 @@ Das ist gar nicht so leicht zu sagen.
 Gute Frage, darüber habe ich noch nicht nachgedacht.
 : Good question, I haven't thought about that yet.
 
-Also, ich würde sagen, …
-: Well, I would say …
+Also, ich würde sagen, es kommt darauf an.
+: Well, I would say it depends.
 :::
 
 ## Picking up what someone said
@@ -102,14 +102,14 @@ A discussion holds together when each speaker builds on the last. *Um an das anz
 :mode: examples
 :presenters: lina
 :title: An Gesagtes anknüpfen
-:title-en: Building on a point
+:title-en: Picking up on what was said
 :tags: opinions, work
 
 Um an das anzuknüpfen, was Herr Weber gesagt hat: Die Dienstpläne sind das Problem.
 : To pick up on what Mr Weber said: The duty rosters are the problem.
 
 Um an das anzuknüpfen, was Frau Neumann gesagt hat: Wir brauchen mehr Zeit für die Patienten.
-: To pick up on what Dr Neumann said: We need more time for the patients.
+: To pick up on what Ms Neumann said: We need more time for the patients.
 
 Um an das anzuknüpfen, was Maria gesagt hat: Die Kurse sind zu voll.
 : To pick up on what Maria said: The courses are too full.
@@ -163,7 +163,7 @@ A speaker who isn't sure checks first and reacts second. *Wenn ich Sie richtig v
 :mode: examples
 :presenters: arun
 :title: Nachfragen, was gemeint ist
-:title-en: Checking the point
+:title-en: Asking what is meant
 :tags: opinions, formal
 
 Wenn ich Sie richtig verstanden habe, meinen Sie, dass die Regel zu streng ist.
@@ -211,7 +211,15 @@ Was genau meinen Sie damit?
 
 ## Bringing others in
 
-A good discussion makes room for quiet voices. *Mich würde interessieren, wie Frau … das sieht* asks a third person for a view without putting them on the spot. The same frame works with *du* for a friend: *Mich würde interessieren, wie du das siehst.* A direct name and a real question show that the opinion is wanted.
+A good discussion makes room for quiet voices. *Mich würde interessieren, wie Frau … das sieht* asks a third person for a view without putting them on the spot. The same frame works with *du* for a friend,
+
+:::{ol-examples}
+:presenters: emilia
+Mich würde interessieren, wie {pronoun}`du` das {verb}`siehst`.
+: I'd be interested to hear how you see it.
+:::
+
+A direct name and a real question show that the opinion is wanted.
 
 | Phrase | Notes |
 |---|---|
@@ -222,7 +230,7 @@ A good discussion makes room for quiet voices. *Mich würde interessieren, wie F
 :mode: examples
 :presenters: emilia
 :title: Andere einbeziehen
-:title-en: Inviting a quiet voice
+:title-en: Bringing others in
 :tags: opinions, politeness
 
 Mich würde interessieren, wie Herr Mehta das sieht.
@@ -237,8 +245,8 @@ Mich würde interessieren, wie du das siehst.
 Mich würde interessieren, wie das in anderen Ländern ist.
 : I'd be interested to know what it's like in other countries.
 
-Mich würde interessieren, wie Frau Berger das sieht.
-: I'd be interested to hear how Ms Berger sees it.
+Mich würde interessieren, wie Frau Krüger das sieht.
+: I'd be interested to hear how Ms Krüger sees it.
 
 Mich würde interessieren, wie ihr das seht.
 : I'd be interested to hear how you all see it.
@@ -279,7 +287,7 @@ Discussions drift. *Wir kommen vom Thema ab* says so without blame, and *Zurück
 :mode: examples
 :presenters: tobias
 :title: Zum Thema zurückkehren
-:title-en: Getting back on track
+:title-en: Returning to the topic
 :tags: opinions, work
 
 Wir kommen vom Thema ab.
@@ -339,7 +347,7 @@ A discussion ends better with a short summary. *Fassen wir kurz zusammen: …* l
 :mode: examples
 :presenters: sarah
 :title: Das Ergebnis festhalten
-:title-en: Wrapping up
+:title-en: Recording the result
 :tags: opinions, work
 
 Fassen wir kurz zusammen: Wir brauchen mehr Zeit und mehr Personal.
