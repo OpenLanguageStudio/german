@@ -27,9 +27,9 @@ A buyer who answered Roman's online ad comes to his flat to look at his used dig
 :tags: money
 
 roman: Guten Tag, Sie sind wegen der Kamera hier? Kommen Sie rein, ich habe sie schon auf den Tisch gelegt.
-: Good afternoon, you're here about the camera? Come in, I've already put it on the table.
+: Hello, you're here about the camera? Come in, I've already put it on the table.
 maria: Guten Tag, ja, wir haben vorhin telefoniert. Das ist sie also. In der Anzeige steht, sie ist gut erhalten.
-: Good afternoon, yes, we spoke on the phone earlier. So that's it. The ad says it is in good condition.
+: Hello, yes, we spoke on the phone earlier. So that's it. The ad says it is in good condition.
 roman: Das ist sie auch. Für meine eigene Arbeit fotografiere ich am liebsten analog, deshalb verkaufe ich sie.
 : It is. For my own work I prefer to shoot on film, which is why I'm selling it.
 maria: Darf ich sie kurz ausprobieren?
@@ -47,7 +47,7 @@ roman: Genau, VB. Was ist denn Ihre Preisvorstellung?
 : Exactly, VB. So what is your idea of a price?
 maria: Ich würde Ihnen hundertfünfzig Euro bieten. Bei dem Kratzer und dem Akku ist das fair.
 : I would offer you a hundred and fifty euros. With the scratch and the battery that is fair.
-roman: Hundertfünfzig? Die Kamera ist erst vier Jahre alt, und sie hat noch nie Probleme gemacht. Ich dachte an zweihundertdreißig.
+roman: Hundertfünfzig? Die Kamera ist erst vier Jahre alt und sie hat noch nie Probleme gemacht. Ich dachte an zweihundertdreißig.
 : A hundred and fifty? The camera is only four years old, and it has never given any trouble. I was thinking of two hundred and thirty.
 maria: Das ist mir bei einem Gerät mit Kratzer zu viel. Ein neuer Akku kostet auch noch dreißig Euro, da müssen Sie mir schon etwas entgegenkommen.
 : That's too much for me with a device that has a scratch. A new battery also costs another thirty euros, so you'll have to meet me halfway.
@@ -58,8 +58,8 @@ maria: Treffen wir uns doch in der Mitte, bei hundertneunzig?
 
 roman: Das ist mir etwas zu wenig. Mein letztes Angebot ist zweihundert.
 : That is a little too little for me. My last offer is two hundred.
-maria: Weiter als hundertneunzig komme ich nicht. Mehr habe ich für dieses Gerät nicht eingeplant.
-: I can't go beyond a hundred and ninety. I haven't budgeted more than that for this device.
+maria: Höher als hundertneunzig gehe ich nicht. Mehr habe ich für dieses Gerät nicht eingeplant.
+: I won't go higher than a hundred and ninety. I haven't budgeted more than that for this device.
 roman: Weiter runter als zweihundert kann ich nicht gehen, das ist meine Grenze.
 : I can't go lower than two hundred, that is my limit.
 maria: Dann kommen wir so nicht zusammen, außer Sie kommen mir noch ein Stück entgegen.
@@ -90,4 +90,4 @@ roman: Ich auch. Die Kamera hat lange genug im Regal gestanden, sie soll wieder 
 - *Ist der Preis noch verhandelbar?* opens the haggling politely, after the buyer has found a fault.
 - *Da müssen Sie mir schon etwas entgegenkommen.* asks for a lower price and gives a reason.
 - *Treffen wir uns doch in der Mitte?* proposes the midpoint between two offers.
-- *Weiter runter als zweihundert kann ich nicht gehen.* names a limit, which the spare battery then moves around.
+- *Weiter runter als zweihundert kann ich nicht gehen.* names a limit. The spare battery then closes the gap.
