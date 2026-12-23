@@ -126,7 +126,7 @@ Julia Berger
 ## Example: Teaching photography
 
 :::{scene}
-Roman, a freelance photographer, applies to a Volkshochschule for a part-time post as a photography course leader. He keeps his freelance work alongside.
+Roman, a freelance photographer, applies to a Volkshochschule to teach photography as a course leader. Like most course leaders there, he would teach on a fee basis, alongside his freelance work.
 :::
 
 Roman says what he has done and why he wants to teach, in a few plain sentences. The {term}`relative clause` about the workshop gives evidence, and *neben* shows that the two jobs fit together.
@@ -144,7 +144,7 @@ Betreff: Bewerbung als Kursleiter für Fotografie
 
 Sehr geehrte Damen und Herren,
 
-mit großem Interesse habe ich Ihre Stellenausschreibung für einen Kursleiter für Fotografie gelesen. Neben meiner freiberuflichen Tätigkeit möchte ich gern in Teilzeit an Ihrer Volkshochschule unterrichten.
+mit großem Interesse habe ich Ihre Stellenausschreibung für einen Kursleiter für Fotografie gelesen. Neben meiner freiberuflichen Tätigkeit möchte ich gern auf Honorarbasis an Ihrer Volkshochschule unterrichten.
 
 Seit mehr als zehn Jahren arbeite ich als selbstständiger Fotograf in Berlin. Dabei konnte ich Erfahrungen in der Porträt- und Landschaftsfotografie sammeln. Besonders die Landschaftsarbeit, die ich bei Sonnenaufgang an Seen und in Wäldern mache, ist mir wichtig. Im vergangenen Jahr habe ich außerdem einen Workshop zur analogen Fotografie gegeben, in dem die Teilnehmer ihre ersten Filme selbst entwickelt haben. Dabei habe ich gelernt, komplizierte Dinge einfach zu erklären. Mein Ziel ist, dass jeder Teilnehmer am Ende des Kurses selbstständig fotografiert.
 
@@ -158,7 +158,7 @@ Roman Petrenko
 
 : Dear Sir or Madam,
 
-: I read your job advert for a course leader for photography with great interest. Alongside my freelance work I would like to teach part-time at your adult education centre.
+: I read your job advert for a course leader for photography with great interest. Alongside my freelance work I would like to teach at your adult education centre on a fee basis.
 
 : For more than ten years I have been working as a self-employed photographer in Berlin. In doing so I was able to gain experience in portrait and landscape photography. The landscape work that I do at sunrise at lakes and in forests is especially important to me. Last year I also gave a workshop on analogue photography in which the participants developed their first films themselves. In doing so I learned to explain complicated things simply. My aim is that every participant photographs independently by the end of the course.
 

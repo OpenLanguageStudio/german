@@ -128,7 +128,7 @@ Lina starts with numbers, so the reason is a fact and not a complaint. *Aufgrund
 :title-en: Online appointments for the practice
 :mode: passage
 :display: inline
-:tags: email, work, formal
+:tags: email, work, formal, health
 
 Betreff: Online-Terminbuchung für Routinetermine
 
