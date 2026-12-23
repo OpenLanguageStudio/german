@@ -352,7 +352,6 @@ Unterm Strich bin ich eher dagegen.
 :::{related-articles}
 b1-how-to-give-an-opinion
 b1-how-to-join-a-discussion
-b2-how-to-disagree-politely
 b2-how-to-give-a-talk
 b2-writing-post-4
 :::
