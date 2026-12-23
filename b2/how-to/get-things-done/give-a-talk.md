@@ -402,7 +402,6 @@ Hat das Ihre Frage beantwortet?
 :::{related-articles}
 b1-how-to-give-a-short-presentation
 b2-how-to-argue-for-and-against
-b2-how-to-follow-a-lecture
 b2-grammar-nominalisierung
 b2-grammar-passiv-und-passiversatzformen
 :::
