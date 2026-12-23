@@ -158,7 +158,7 @@ Der Patient war schon versorgt, als ich kam.
 :::{subtitle} Zustandspassiv mit Modalverben
 :::
 
-A {term}`modal verb` takes *sein* at the end, after the participle: *Der Bericht muss bis Montag erledigt sein*. The sentence says what has to be the case by a deadline, or what is wanted. With *müssen*, *dürfte* and *können*, the same pattern can also be a guess, as in [guesses & claims](#b2-grammar-verbs-subjektive-modalverben-assumptions). Context shows which meaning is meant,
+A {term}`modal verb` takes *sein* at the end, after the participle: *Der Bericht muss bis Montag erledigt sein*. The sentence says what has to be the case by a deadline, or what is wanted. With *müssen* and *können*, the same pattern can also be a guess, as in [guesses & claims](#b2-grammar-verbs-subjektive-modalverben-assumptions), and so can *dürfte* from the [Konjunktiv II](#b1-grammar-konjunktiv-ii-guesses). Context shows which meaning is meant,
 
 :::{ol-examples}
 :presenters: lina
