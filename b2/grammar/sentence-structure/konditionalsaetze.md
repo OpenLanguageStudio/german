@@ -33,10 +33,10 @@ Ich übernehme die Spätschicht, {conj}`sofern` ich am Montag frei {verb}`habe`.
 
 ## *falls* or *wenn*
 
-:::{subtitle} falls oder wenn
+:::{subtitle} in case or if
 :::
 
-*Falls* means "in case". It names something that may happen and that you plan for, so the {term}`main clause` often says what to do then. *Wenn* can mean "whenever" or "if", and *falls* never means "when" or "whenever". If the event is certain to happen, or happens again and again, use *wenn*. Compare,
+*Falls* means "in case". It names something that may happen and that someone plans for, so the {term}`main clause` often says what to do then. *Wenn* can mean "whenever" or "if", and *falls* never means "when" or "whenever". If the event is certain to happen, or happens again and again, the connector is *wenn*. Compare,
 
 :::{ol-examples}
 :presenters: sam
@@ -181,7 +181,7 @@ Ich bin morgen in der Schule, es sei denn, dass die Heizung ausfällt.
 (b2-grammar-sentence-structure-konditionalsaetze-verb-first)=
 ## Conditions without *wenn*
 
-:::{subtitle} Verb first
+:::{subtitle} Bedingungen ohne „wenn“
 :::
 
 A condition can drop *wenn* and put the finite verb first instead. The main clause then follows with its verb straight after the comma, or after *dann* or *so*. The *sollte* form is the formula of formal letters: *Sollten Sie Fragen haben, …* is a polite "if you have any questions". Its main clause often has an {term}`imperative` or a request. This is the form for [disputing a decision](#b2-writing-email-formal-12) in writing,
