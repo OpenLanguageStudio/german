@@ -24,8 +24,8 @@ Guesses about now, *Das wird wohl so sein* and *Das könnte … sein*, are in [M
 
 | Phrase | Notes |
 |---|---|
-| {stack}`… muss … haben / sein. \| … must have …` | a sure guess: *Sie muss den Zug verpasst haben.* |
-| {stack}`… kann nicht … haben. \| … can't have …` | a sure guess that something did not happen: *Das kann er nicht gewusst haben.* |
+| {stack}`… muss … haben / sein. \| … must have …` | a sure guess; *sein* with verbs of movement and change |
+| {stack}`… kann nicht … haben. \| … can't have …` | a sure guess that something did not happen; *nicht* comes before the participle |
 
 :::{ol-examples}
 :presenters: lukas
@@ -41,7 +41,7 @@ Das kann er nicht gewusst haben.
 :mode: examples
 :presenters: lukas
 :title: Sichere Vermutungen
-:title-en: Nearly certain guesses
+:title-en: Sure guesses
 :tags: reasons and consequences, informal
 
 Sie muss den Zug verpasst haben.
@@ -62,8 +62,8 @@ Er muss schon gegangen sein.
 Er muss den ganzen Abend gelernt haben.
 : He must have studied all evening.
 
-Sie muss die Nachricht gar nicht gelesen haben.
-: She must not have read the message at all.
+Sie muss die Nachricht übersehen haben.
+: She must have overlooked the message.
 
 Du musst sehr müde gewesen sein.
 : You must have been very tired.
@@ -89,7 +89,7 @@ Das kann nicht lange her sein.
 
 ## Likely and possible
 
-When the clue is weaker, the verb changes. *Dürfte … haben* says "probably", *könnte … haben* says "possibly", and *wird … haben* is a calm "I suppose". *Dürfte* is the more formal and careful of the three. A possible cause is easy to say and hard to prove, so *könnte* is the verb for a first idea.
+When the clue is weaker, the verb changes. *Dürfte … haben* says "probably", *könnte … haben* says "possibly", and *wird … haben* is a calm "I suppose". *Dürfte* is the most formal and careful of the three. A possible cause is easy to say and hard to prove, so *könnte* is the verb for a first idea.
 
 | Phrase | Notes |
 |---|---|
@@ -98,7 +98,7 @@ When the clue is weaker, the verb changes. *Dürfte … haben* says "probably", 
 | {stack}`… wird … haben. \| … will have …` | a calm guess; *wohl* often comes with it |
 
 :::{note}
-*Er muss gekommen sein* is a guess: "he must have come". *Er hätte kommen müssen* is a different idea: "he should have come, but didn't". The second belongs to imagined situations, see [Talk about imagined situations](#b1-how-to-talk-about-imagined-situations) {level}`B1`.
+*Er muss gekommen sein* is a guess: "he must have come". *Er hätte kommen müssen* is a different idea: "he should have come, but didn't". The second is taught in [Talk about imagined situations](#b1-how-to-talk-about-imagined-situations) {level}`B1`.
 :::
 
 :::{audio-examples}
@@ -205,7 +205,7 @@ Es sieht ganz so aus, als wäre niemand im Büro gewesen.
 : It looks very much as if nobody had been in the office.
 
 Es sieht ganz so aus, als wäre sie schon weg.
-: It looks very much as if she had already left.
+: It looks very much as if she were already gone.
 
 Ausgeschlossen ist das nicht.
 : That can't be ruled out.
@@ -227,7 +227,7 @@ A guess about the past often points forward. *Das hätte zur Folge, dass …* sa
 :mode: examples
 :presenters: arun
 :title: Mögliche Folgen
-:title-en: What might follow
+:title-en: Possible consequences
 :tags: reasons and consequences, formal
 
 Das hätte zur Folge, dass wir den Termin verschieben müssten.
@@ -239,7 +239,7 @@ Das hätte zur Folge, dass die Lieferung später kommt.
 Das hätte zur Folge, dass wir die Kosten neu rechnen müssten.
 : That would result in us having to recalculate the costs.
 
-Das hätte zur Folge, dass die Anlage still stehen würde.
+Das hätte zur Folge, dass die Anlage stillstehen würde.
 : That would result in the plant standing still.
 
 Das hätte zur Folge, dass viele Kunden warten müssten.
