@@ -17,7 +17,7 @@ myst:
 
 Infinitive connectors join a clause to a *zu* + infinitive group. *Ohne* means "without", and *(an)statt* means "instead of".
 
-You know *um … zu* from [purpose clauses](#a2-grammar-sub-clauses-finalsaetze) {level}`A2` and *zu* + infinitive from [infinitive with zu](#b1-grammar-infinitiv-mit-zu) {level}`B1`. At B2, *ohne* and *(an)statt* take *zu* in the same way. Each also has a partner with *dass* for a clause with a different {term}`subject`. For example,
+*Um … zu* is taught in [purpose clauses](#a2-grammar-sub-clauses-finalsaetze) {level}`A2`, and *zu* + infinitive in [infinitive with zu](#b1-grammar-infinitiv-mit-zu) {level}`B1`. At B2, *ohne* and *(an)statt* take *zu* in the same way. Each also has a partner with *dass* for a clause with a different {term}`subject`. For example,
 
 :::{ol-examples}
 :presenters: lana
@@ -36,7 +36,7 @@ Ich gehe aus dem Haus, {conj}`ohne` zu {verb}`frühstücken`.
 :::{subtitle} without doing
 :::
 
-*Ohne … zu* says that something happens without a second action. Both actions have the same subject. The {term}`infinitive` comes at the end of its group, and a comma separates the group from the {term}`main clause`. With a {term}`separable verb`, *zu* stands inside the verb: *ohne aufzuräumen*. If the second clause has a different subject, use *ohne dass*, which starts a {term}`subordinate clause` with the verb at the end. To say how something is done *with* a step, see [clauses of manner](#b2-grammar-modalsaetze),
+*Ohne … zu* says that something happens without a second action. Both actions have the same subject. The {term}`infinitive` comes at the end of its group, and a comma separates the group from the {term}`main clause`. With a {term}`separable verb`, *zu* stands inside the verb: *ohne aufzuräumen*. If the second clause has a different subject, *ohne dass* takes its place. It starts a {term}`subordinate clause` with the verb at the end. To say how something is done *with* a step, see [clauses of manner](#b2-grammar-modalsaetze),
 
 :::{ol-examples}
 :presenters: lana
@@ -87,8 +87,8 @@ Meine Mutter kocht, ohne dass ich ihr helfen muss.
 Man kann nicht Fahrrad fahren, ohne es zu üben.
 : You can't ride a bike without practising it.
 
-Du hast gewonnen, ohne dass du es wolltest.
-: You won without wanting to.
+Du hast mir geholfen, ohne dass ich fragen musste.
+: You helped me without my having to ask.
 :::
 
 ## *(an)statt … zu* & *(an)statt dass*
@@ -96,15 +96,15 @@ Du hast gewonnen, ohne dass du es wolltest.
 :::{subtitle} instead of doing
 :::
 
-*Statt* and *anstatt* mean the same, and *statt* is shorter. *(An)statt … zu* names what someone does instead of another action, with the same subject. The infinitive group comes first or second. If the subjects differ, use *(an)statt dass*, with the verb at the end,
+*Statt* and *anstatt* mean the same, and *statt* is shorter. *(An)statt … zu* names what someone does instead of another action, with the same subject. The infinitive group comes first or second. If the subjects differ, *(an)statt dass* takes its place, with the verb at the end,
 
 :::{ol-examples}
 :presenters: deniz
 Du sitzt am Handy, {conj}`anstatt` zu {verb}`arbeiten`.
 : You sit on your phone instead of working.
 
-{conj}`Statt dass` der Chef {verb}`kommt`, schickt er seine Assistentin.
-: Instead of the boss coming, he sends his assistant.
+{conj}`Statt dass` der Chef selbst {verb}`anruft`, schreibt uns seine Assistentin.
+: Instead of the boss calling himself, his assistant writes to us.
 :::
 
 :::{audio-examples}
@@ -138,17 +138,17 @@ Ihr kauft Brot, statt es selbst zu backen.
 Sie fahren mit dem Rad, statt ein Auto zu nehmen.
 : They go by bike instead of taking a car.
 
-Statt dass der Chef kommt, schickt er seine Assistentin.
-: Instead of the boss coming, he sends his assistant.
+Statt dass der Chef selbst anruft, schreibt uns seine Assistentin.
+: Instead of the boss calling himself, his assistant writes to us.
 
-Anstatt dass ich helfe, sitzt mein Bruder auf dem Sofa.
-: Instead of my helping, my brother sits on the sofa.
+Anstatt dass mein Bruder hilft, muss ich alles allein machen.
+: Instead of my brother helping, I have to do everything myself.
 
 Statt zu klagen, sollten wir etwas ändern.
 : Instead of complaining, we should change something.
 
-Anstatt dass die Gäste warten, bringe ich schon den Kaffee.
-: Instead of the guests waiting, I'll bring the coffee already.
+Anstatt dass ihr kocht, lade ich euch zum Essen ein.
+: Instead of you cooking, I'll take you out for a meal.
 :::
 
 ## *zu* with the past infinitive
