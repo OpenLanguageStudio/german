@@ -16,7 +16,7 @@ myst:
 
 An email with questions about a contract quotes a paragraph and asks one thing about it. The writer asks before signing, or after, and wants the answer in writing.
 
-The email names the contract, quotes a paragraph by its number and asks what it means. Each question gets its own number, so the answer can follow the same numbers. Contracts are worded with *sein + zu* and *sich lassen*, as in *Die Miete ist im Voraus zu zahlen*. The email quotes that wording and asks about it, as in [the passive and its alternatives](#b2-grammar-passiv-und-passiversatzformen). The spoken side is [Ask about a contract](#b2-how-to-ask-about-a-contract). The A2 version is a shorter [enquiry email](#a2-writing-email-formal-7), and the B1 [email to a provider](#b1-writing-email-formal-8) is the step between.
+The email names the contract, quotes a paragraph by its number and asks what it means. Each question gets its own number, so the answer can follow the same numbers. Contracts are worded with *sein + zu* and *sich lassen*, as in *Die Miete ist im Voraus zu zahlen*. The email quotes that wording and asks about it, as in [the passive and its alternatives](#b2-grammar-passiv-und-passiversatzformen). The spoken side is [Ask about a contract](#b2-how-to-ask-about-a-contract). The A2 version is a shorter [enquiry email](#a2-writing-email-formal-7), and B1 [Confirming and following up](#b1-writing-email-formal-8) is the step between.
 
 ## Building blocks
 
@@ -34,7 +34,7 @@ The email names the contract, quotes a paragraph by its number and asks what it 
 Roman, a freelance photographer, wants to rent a small studio in Lichtenberg, near his flat. Before he signs, he writes to the landlord's agent.
 :::
 
-Roman numbers his three points, and each one quotes the contract first: the stepped rent, the service charges, the sign and the windows. *Ist … zu zahlen* is the contract's own wording, and he asks about what it leaves open with *ob*. *Hinsichtlich* introduces the third point, and *Dürfte ich …* keeps the request polite.
+Roman numbers his three points: the stepped rent, the service charges, the sign and the windows. The first two quote the contract first. *Ist … zu zahlen* is the contract's own wording, and he asks about what it leaves open with *ob*. *Hinsichtlich* introduces the third point, and *Dürfte ich …* keeps the request polite.
 
 :::{audio-examples}
 :track: b2/writing/email-formal-14
@@ -66,7 +66,7 @@ Roman Petrenko
 : Thank you for the draft contract. Before I sign the contract, I would like to clear up a few points:
 
 : 1. Paragraph 4 says that the rent rises in three steps. Does that mean that it is higher after only one year, and by how much?
-: 2. Paragraph 6 says that the service charges are to be paid monthly in advance. It is not quite clear to me whether electricity is included and when the service-charge statement arrives.
+: 2. Paragraph 6 says that the service charges are to be paid monthly in advance. It is not quite clear to me whether they also include electricity and when the service-charge statement arrives.
 : 3. Regarding the entrance: May I put up a small sign there and darken the windows?
 
 : I would be grateful for a short reply. I would like to have the answers in writing.
@@ -81,7 +81,7 @@ Roman Petrenko
 Sam cycles to work every day and wants to insure his new bike. Before he signs, he asks the insurer about three points in the policy.
 :::
 
-Sam asks where the policy is silent: a bike locked outside overnight, a trip abroad and the excess. *Die Selbstbeteiligung* is the share the customer pays in a claim. The email quotes the policy with *heißt es, dass* and puts the last question in the [Konjunktiv II](#b1-grammar-konjunktiv-ii), *Wäre … versichert?*.
+Sam asks where the policy is silent: a bike locked outside overnight, a trip abroad and the excess. *Die Selbstbeteiligung* is the share the customer pays in a claim. The email quotes the policy with *heißt es, dass* and puts the question about Australia in the [Konjunktiv II](#b1-grammar-konjunktiv-ii), *Wäre … versichert?*.
 
 :::{audio-examples}
 :track: b2/writing/email-formal-14-insurance
@@ -165,7 +165,7 @@ Arun Mehta
 
 : Could you please confirm that to me in writing? Then I can book the course straight away. Thank you in advance.
 
-: Yours sincerely,
+: Yours faithfully,
 : Arun Mehta
 :::
 
