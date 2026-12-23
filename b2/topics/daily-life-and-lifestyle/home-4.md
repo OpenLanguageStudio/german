@@ -96,7 +96,7 @@ Meine Mutter wohnt zwei Straßen weiter und sagt, in ihrem Haus gäbe es nie sol
 Sie hat vergessen, dass sie im letzten Jahr auch einen Mieter über sich hatte, der laut war.
 : She has forgotten that last year she also had a tenant above her who was loud.
 
-In jedem Haus gilt eine Hausordnung, und darin stehen auch die Ruhezeiten.
+In jedem Haus gilt eine Hausordnung und darin stehen auch die Ruhezeiten.
 : In every building there are house rules, and the quiet hours are in them as well.
 
 Während der Ruhezeit sollte man weder bohren noch laut Musik hören.
@@ -117,13 +117,13 @@ Ich habe damals alle Unterlagen geprüft und mir dafür einen Nachmittag freigen
 Am Ende war die Erhöhung berechtigt, aber ich wusste wenigstens, warum ich zahle.
 : In the end the rise was justified, but at least I knew why I was paying.
 
-Im Frühjahr kommt jedes Jahr die Nebenkostenabrechnung, und ich schaue mir immer jede Zeile an.
+Im Frühjahr kommt jedes Jahr die Nebenkostenabrechnung und ich schaue mir immer jede Zeile an.
 : Every spring the service-charge statement arrives, and I always look at every line.
 
 Wenn die Nebenkostenabrechnung eine Nachzahlung verlangt, frage ich nach den Belegen.
 : If the service-charge statement demands an additional payment, I ask for the receipts.
 
-Ich bin Freiberufler, und mein Einkommen schwankt, deshalb rechne ich bei Nachzahlungen immer vorsichtig.
+Ich bin Freiberufler und mein Einkommen schwankt, deshalb rechne ich bei Nachzahlungen immer vorsichtig.
 : I am a freelancer and my income fluctuates, so I always calculate carefully when there are additional payments.
 
 Letztes Jahr habe ich die Wände im Flur selbst gestrichen, weil der Vermieter es nicht übernehmen wollte.
@@ -138,19 +138,19 @@ Wer eine unrenovierte Wohnung übernimmt, muss nicht immer renovieren, wenn er a
 Ich habe die Wohnung beim Einzug nicht renoviert, aber ich habe alles fotografiert.
 : I didn't renovate the flat when I moved in, but I photographed everything.
 
-Als Fotograf dokumentiere ich gern, und ein Foto mit Datum ist ein gutes Beweismittel.
+Als Fotograf dokumentiere ich gern und ein Foto mit Datum ist ein gutes Beweismittel.
 : As a photographer I like to document things, and a photo with a date is good evidence.
 
 Vor der Renovierung sollte man mit dem Eigentümer klären, welche Farben erlaubt sind.
 : Before the renovation you should clarify with the owner which colours are allowed.
 
-Für meinen Flur habe ich ein helles Grau gewählt, und die Hausverwaltung hatte nichts dagegen.
+Für meinen Flur habe ich ein helles Grau gewählt und die Hausverwaltung hatte nichts dagegen.
 : For my hallway I chose a light grey, and the property management had nothing against it.
 
-Im Sommer war ich zwei Monate unterwegs und habe mein Zimmer untervermietet.
-: In the summer I was away for two months and sublet my room.
+Im Sommer war ich zwei Monate unterwegs und habe meine Wohnung untervermietet.
+: In the summer I was away for two months and sublet my flat.
 
-Einen Untermieter darf man nur mit Erlaubnis aufnehmen, und die muss man vorher einholen.
+Einen Untermieter darf man nur mit Erlaubnis aufnehmen und die muss man vorher einholen.
 : You may only take in a subtenant with permission, and you have to get it beforehand.
 
 Mein Untermieter war ein Freund, der nur Bücher und einen Wecker mitgebracht hat.
@@ -168,7 +168,7 @@ Die Kündigungsfrist für Mieter beträgt in der Regel drei Monate.
 Eine Kündigung muss schriftlich erfolgen und unterschrieben sein, am besten schickt man sie per Einschreiben.
 : A notice has to be in writing and signed, and it is best sent by registered post.
 
-Beim Auszug gibt es die Wohnungsübergabe, und dabei wird ein Protokoll geschrieben.
+Beim Auszug gibt es die Wohnungsübergabe und dabei wird ein Protokoll geschrieben.
 : When you move out there is the handover of the flat, and a record is written up.
 
 In das Protokoll gehören alle Mängel, die schon vorher da waren.
@@ -177,7 +177,7 @@ In das Protokoll gehören alle Mängel, die schon vorher da waren.
 Wenn bei der Wohnungsübergabe Schäden auffallen, muss man klären, wer dafür aufkommt.
 : If damage is noticed at the handover of the flat, you have to clarify who is liable for it.
 
-Normale Abnutzung gehört zum Wohnen, und dafür muss kein Mieter etwas bezahlen.
+Normale Abnutzung gehört zum Wohnen und dafür muss kein Mieter etwas bezahlen.
 : Normal wear and tear is part of living somewhere, and no tenant has to pay for it.
 
 Beschädigt hat man etwas erst dann, wenn es über die normale Nutzung hinausgeht.
@@ -204,7 +204,7 @@ Ruhig bleiben hilft mehr als Streit, das habe ich beim Entwickeln gelernt.
 Wenn die Hausverwaltung den Schimmel beseitigt hat, streiche ich den Schrank noch einmal neu.
 : Once the property management has removed the mould, I'll paint the cupboard again.
 
-Dann ist wieder alles in Ordnung, und die Dunkelkammer darf bleiben, wo sie ist.
+Dann ist wieder alles in Ordnung und die Dunkelkammer darf bleiben, wo sie ist.
 : Then everything is fine again, and the darkroom can stay where it is.
 :::
 
