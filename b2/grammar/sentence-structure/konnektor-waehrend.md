@@ -5,7 +5,7 @@ tags: [conjunction, subordinate clause]
 myst:
   html_meta:
     description: "German contrast connectors at B2: während as whereas, wohingegen, dagegen and hingegen, jedoch, and how to tell contrast from time."
-    keywords: "contrast connectors, während whereas, wohingegen, dagegen, hingegen, jedoch, während time or contrast"
+    keywords: "contrast connectors, whereas, wohingegen, dagegen, hingegen, jedoch, time or contrast"
     "property=og:title": "Konnektoren für Gegensätze: Contrast connectors"
     "property=og:description": "German contrast connectors at B2: während as whereas, wohingegen, dagegen and hingegen, jedoch, and how to tell contrast from time."
     "property=og:type": "article"
@@ -125,6 +125,12 @@ Die erste Version war zu bunt, wohingegen die neue ruhig wirkt.
 
 Die Kunden mögen das Logo, wohingegen der Chef es zu klein findet.
 : The customers like the logo, whereas the boss finds it too small.
+
+Während ich koche, deckt sie den Tisch.
+: While I cook, she sets the table.
+
+Während ich lieber koche, deckt sie lieber den Tisch.
+: Whereas I prefer to cook, she prefers to set the table.
 :::
 
 ## *dagegen* & *hingegen*
