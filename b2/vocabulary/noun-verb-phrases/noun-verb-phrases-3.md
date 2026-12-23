@@ -238,7 +238,7 @@ Sie ergreift die Initiative.
 : She takes the initiative.
 
 Sie wird aktiv.
-: She gets active.
+: She takes action.
 
 Er hat die Initiative ergriffen und ein Treffen organisiert.
 : He took the initiative and organised a meeting.
@@ -252,4 +252,5 @@ Die Nachbarn ergriffen die Initiative.
 :::{related-articles}
 b2-grammar-nomen-verb-verbindungen
 b2-grammar-nominalisierung
+b2-vocabulary-noun-verb-phrases-noun-verb-phrases-2
 :::
