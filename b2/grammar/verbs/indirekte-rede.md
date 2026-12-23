@@ -28,7 +28,7 @@ Der Sprecher sagt, die Lage {verb}`sei` ruhig.
 :::{admonition} Prerequisites
 :class: note
 - [Konjunktiv II: unreal conditions & wishes](#b1-grammar-konjunktiv-ii) {level}`B1`
-- [Subordinate clauses with weil](#a2-grammar-sub-clauses-nebensatz-weil) {level}`A2`
+- [Subordinate clauses](#a2-grammar-sub-clauses-nebensatz-weil) {level}`A2`
 :::
 
 ## Konjunktiv I forms
@@ -63,8 +63,8 @@ Die Ministerin sagt, sie {verb}`komme` morgen.
 Die Chefin sagt, ich sei zu spät.
 : The boss says I am late.
 
-Sie meint, du seiest zu schnell gefahren.
-: She thinks you drove too fast.
+Sie meint, du seiest zu streng.
+: She thinks you are too strict.
 
 Der Sprecher sagt, er sei krank.
 : The spokesman says he is ill.
@@ -72,8 +72,8 @@ Der Sprecher sagt, er sei krank.
 Die Ministerin sagt, sie komme morgen.
 : The minister says she is coming tomorrow.
 
-Der Zeuge sagt, es sei schon dunkel gewesen.
-: The witness says it was already dark.
+Der Wetterbericht sagt, es sei draußen sehr kalt.
+: The weather report says it is very cold outside.
 
 Der Trainer sagt, wir seien müde.
 : The coach says we are tired.
@@ -264,8 +264,8 @@ Die Gäste sagen, sie würden später kommen.
 Die Nachbarn sagen, wir würden bald Besuch bekommen.
 : The neighbours say we will soon have visitors.
 
-Die Direktorin sagt, die Schule werde im Sommer renoviert.
-: The head says the school will be renovated in the summer.
+Die Direktorin sagt, der Unterricht werde um acht beginnen.
+: The head says lessons will start at eight.
 
 Der Veranstalter sagt, das Fest werde nicht ausfallen.
 : The organiser says the party will not be cancelled.
@@ -276,7 +276,7 @@ Die Eltern sagen, sie würden uns im Herbst besuchen.
 
 ## Reported questions & requests
 
-:::{subtitle} Indirekte Fragen und Aufforderungen
+:::{subtitle} Indirekte Fragen & Aufforderungen
 :::
 
 Reported questions start with *ob* or a question word, and the verb stands at the end of the {term}`subordinate clause` in the Konjunktiv I. A reported request uses *solle* (a command or a piece of advice) or *möge* (a polite, formal request). The same rule applies as before: if the Konjunktiv I matches the indicative, use the Konjunktiv II (*sollten*, *hätte*),
@@ -337,13 +337,23 @@ Der Moderator bat, man möge die Handys ausschalten.
 :::{subtitle} Berichten im Alltag
 :::
 
-In conversation, the Konjunktiv I sounds stiff, so everyday speech reports in the indicative. After *dass* the indicative is normal, and *dass* itself can be dropped (*Er hat gesagt, er hat keine Zeit*). The Konjunktiv II and *würde* are also common, because they sound softer and mark that the speaker is not sure. This is how people [report what others said](#b2-how-to-report-what-others-said). The Konjunktiv I comes back when you [follow the news](#b2-how-to-follow-the-news), as on the radio or in the paper. The {term}`modal verb` *sollen* also passes on a claim. *Er soll sehr reich sein* needs no Konjunktiv I, and it is covered under [claims](#b2-grammar-verbs-subjektive-modalverben-claims),
+In conversation, the Konjunktiv I sounds stiff, so everyday speech reports in the indicative. After *dass* the indicative is normal, and *dass* itself can be dropped,
+
+:::{ol-examples}
+:presenters: maria
+Er hat gesagt, er {verb}`hat` keine Zeit.
+: He said he has no time.
+:::
+
+The Konjunktiv II and *würde* are also common, because they sound softer and mark that the speaker is not sure. This is how people [report what others said](#b2-how-to-report-what-others-said),
 
 :::{ol-examples}
 :presenters: maria
 Meine Schwester hat erzählt, sie {verb}`würde` Ostern {verb}`kommen`.
 : My sister said she would come at Easter.
 :::
+
+The Konjunktiv I comes back on the radio and in the paper, so it matters most to [follow the news](#b2-how-to-follow-the-news). The {term}`modal verb` *sollen* also passes on a claim. *Er soll sehr reich sein* needs no Konjunktiv I, and it is covered under [claims](#b2-grammar-verbs-subjektive-modalverben-claims).
 
 :::{audio-examples}
 :track: b2/grammar/indirekte-rede-alltag
@@ -392,7 +402,7 @@ Mein Kollege hat gesagt, dass er morgen nicht kommen kann.
 ## Summary
 
 :::{important}
-The Konjunktiv I only reports. It is not the speaker's opinion: the reporter neither agrees nor disagrees.
+The Konjunktiv I only reports. It is not the speaker's opinion. The reporter neither agrees nor disagrees.
 :::
 
 :::{admonition} Key points
