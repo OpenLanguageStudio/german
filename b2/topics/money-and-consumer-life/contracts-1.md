@@ -57,10 +57,10 @@ myst:
 Jeden Januar lege ich alle Verträge der Familie auf den Esstisch und gehe sie nacheinander durch.
 : Every January I lay all the family's contracts out on the dining table and go through them one by one.
 
-Beim Handyvertrag fange ich an, denn der hat die längste Laufzeit von uns allen.
-: I start with the phone contract, because it has the longest term of all of ours.
+Beim Handyvertrag fange ich an, denn der hat die längste Laufzeit von allen.
+: I start with the phone contract, because it has the longest term of all.
 
-Die Laufzeit beträgt vierundzwanzig Monate, und das ist zugleich die Mindestlaufzeit.
+Die Laufzeit beträgt vierundzwanzig Monate und das ist zugleich die Mindestlaufzeit.
 : The term is twenty-four months, and that is also the minimum term.
 
 Wir haben den Vertrag vor zwei Jahren abgeschlossen, weil der Tarif damals sehr günstig war.
@@ -75,7 +75,7 @@ Das liegt an der Preiserhöhung vom letzten Herbst, die uns per E-Mail mitgeteil
 Je nach Vertrag gibt uns eine solche Preiserhöhung ein Sonderkündigungsrecht.
 : Depending on the contract, a price rise like that gives us a special right to cancel.
 
-Ob das hier zutrifft, steht in den Bedingungen, und die lese ich jetzt zum ersten Mal richtig.
+Ob das hier zutrifft, steht in den Bedingungen und die lese ich jetzt zum ersten Mal richtig.
 : Whether that applies here is in the conditions, and I am now reading them properly for the first time.
 
 Mein Mann Tobias hat den Vertrag damals unterschrieben, ohne das Kleingedruckte zu lesen.
@@ -90,10 +90,10 @@ Auf Seite vier steht eine Klausel, nach der sich der Vertrag automatisch verlän
 Je nach Vertrag bedeutet die Vertragsverlängerung ein weiteres Jahr oder nur einen weiteren Monat.
 : Depending on the contract, the extension means another year or only another month.
 
-Bei neueren Verträgen lässt sich die Kündigung nach der Mindestlaufzeit oft monatlich einreichen.
-: With newer contracts you can often hand in your cancellation monthly after the minimum term.
+Bei neueren Verträgen lässt sich der Vertrag nach der Mindestlaufzeit oft monatlich kündigen.
+: With newer contracts, the contract can often be cancelled monthly after the minimum term.
 
-Das gehört zum Verbraucherschutz, und als Verbraucherin bin ich ziemlich dankbar dafür.
+Das gehört zum Verbraucherschutz und als Verbraucherin bin ich ziemlich dankbar dafür.
 : That is part of consumer protection, and as a consumer I am quite grateful for it.
 
 Letztes Jahr habe ich den alten Stromvertrag gekündigt und einen neuen abgeschlossen.
@@ -120,7 +120,7 @@ Wer einen Vertrag im Internet oder an der Haustür abschließt, hat in der Regel
 Mit einem Widerruf kann man einen solchen Vertrag ohne Begründung rückgängig machen.
 : With a withdrawal you can undo a contract like that without giving a reason.
 
-Ich habe einmal einen Vertrag im Internet widerrufen, und das Geld kam nach zwei Wochen zurück.
+Ich habe einmal einen Vertrag im Internet widerrufen und das Geld kam nach zwei Wochen zurück.
 : I once withdrew from a contract I made online, and the money came back after two weeks.
 
 Ein Widerruf muss nicht lang sein, ein kurzer Satz mit Datum und Unterschrift genügt meistens.
@@ -132,7 +132,7 @@ Anders ist es mit der Gewährleistung, denn die gilt, wenn ein gekauftes Gerät 
 Bei neuen Geräten beträgt die Gewährleistung in der Regel zwei Jahre.
 : For new devices the statutory warranty is generally two years.
 
-Unser Handy hatte nach einem Jahr einen Defekt, und wir konnten uns auf die Gewährleistung berufen.
+Unser Handy hatte nach einem Jahr einen Defekt und wir konnten uns auf die Gewährleistung berufen.
 : Our phone had a fault after a year, and we were able to rely on the statutory warranty.
 
 Die Verbraucherzentrale hilft, wenn ein Vertragspartner so tut, als gäbe es keinen Anspruch.
@@ -144,7 +144,7 @@ Als Krankenschwester bin ich Papier gewöhnt, aber Verträge sind eine eigene Sp
 Ich frage immer, was genau mit einer Klausel gemeint ist, bevor ich etwas unterschreibe.
 : I always ask what exactly a clause means before I sign anything.
 
-Mein Mann sagt, ich lese Verträge wie Patientenakten, und ganz unrecht hat er nicht.
+Mein Mann sagt, ich lese Verträge wie Patientenakten und ganz unrecht hat er nicht.
 : My husband says I read contracts like patient files, and he is not entirely wrong.
 
 Wenn mir eine Bedingung nicht gefällt, rede ich mit dem Anbieter, bevor ich unterschreibe.
@@ -174,7 +174,7 @@ Zwar wirkt ein günstiger Tarif attraktiv, aber ein teurer Tarif ohne Bindung ka
 Deshalb vergleiche ich zuerst den Gesamtpreis über die ganze Laufzeit.
 : That is why I first compare the total price over the whole term.
 
-Preiserhöhungen müssen in der Regel rechtzeitig angekündigt werden, und das steht meist in den Bedingungen.
+Preiserhöhungen müssen in der Regel rechtzeitig angekündigt werden und das steht meist in den Bedingungen.
 : Price rises generally have to be announced in good time, and that is usually in the conditions.
 
 Wer eine Preiserhöhung bekommt, sollte nachsehen, ob er ein Sonderkündigungsrecht hat.
