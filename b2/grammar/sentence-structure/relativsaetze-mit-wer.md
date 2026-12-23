@@ -5,7 +5,7 @@ tags: [relative clause, subordinate clause]
 myst:
   html_meta:
     description: "German relative clauses without a noun at B2: wer …, der …, wer and der in different cases, was …, das …, and derjenige, der in formal German."
-    keywords: "relative clauses with wer, wer der, whoever in german, was das, derjenige der, wer wagt gewinnt"
+    keywords: "relative clauses with wer, wer der, whoever, was das, derjenige der, wer wagt gewinnt"
     "property=og:title": "Relativsätze mit wer und was: Relative clauses without a noun"
     "property=og:description": "German relative clauses without a noun at B2: wer …, der …, wer and der in different cases, was …, das …, and derjenige, der in formal German."
     "property=og:type": "article"
