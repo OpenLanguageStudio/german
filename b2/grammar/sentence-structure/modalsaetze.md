@@ -17,7 +17,7 @@ myst:
 
 Clauses of manner say how something is done or how it comes about. *Indem* and *dadurch, dass* answer the question "how?".
 
-A clause of manner turns a method into a clause: not only what happened, but how. The sentence below names an action and the way it is done,
+A clause of manner turns a method into a clause. The sentence below names an action and the way it is done,
 
 :::{ol-examples}
 :presenters: arun
@@ -35,7 +35,7 @@ Ich spare Strom, {conj}`indem` ich nachts die Anlage {verb}`abschalte`.
 :::{subtitle} by doing
 :::
 
-*Indem* starts a {term}`subordinate clause`, so the verb goes to the end. It names the method someone uses: a person does the first thing by doing the second. Both clauses usually share the same {term}`subject`, and the *indem*-clause can come first or second. Lecturers use it all the time to explain how things work, which helps when you [follow a lecture](#b2-how-to-follow-a-lecture),
+*Indem* starts a {term}`subordinate clause`, so the verb goes to the end. It names the method someone uses: a person does the first thing by doing the second. Both clauses usually share the same {term}`subject`, and the *indem*-clause can come first or second. Lecturers use it all the time to explain how things work, so it is a word to listen for when [following a lecture](#b2-how-to-follow-a-lecture),
 
 :::{ol-examples}
 :presenters: arun
@@ -102,8 +102,8 @@ Das ist das Büro, in dem ich arbeite.
 
 :::{ol-examples}
 :presenters: tobias
-Die Preise sinken {conj}`dadurch, dass` sie mehr Konkurrenz {verb}`haben`.
-: Prices fall because they have more competition.
+{conj}`Dadurch, dass` die Anlage auf dem Dach {verb}`steht`, braucht die Schule weniger Strom.
+: Because the system is on the roof, the school needs less electricity.
 
 {conj}`Dadurch, dass` wir früher {verb}`anfangen`, werden wir pünktlich fertig.
 : Because we start earlier, we'll finish on time.
@@ -137,8 +137,8 @@ Wir sparen Strom dadurch, dass wir die Lichter ausschalten.
 Ihr senkt die Kosten dadurch, dass ihr gemeinsam einkauft.
 : You cut costs by buying together.
 
-Die Preise sinken dadurch, dass sie mehr Konkurrenz haben.
-: Prices fall because they have more competition.
+Sie gewinnen neue Kunden dadurch, dass sie die Preise senken.
+: They win new customers by lowering their prices.
 
 Dadurch, dass die Anlage auf dem Dach steht, braucht die Schule weniger Strom.
 : Because the system is on the roof, the school needs less electricity.
@@ -155,10 +155,7 @@ Dadurch, dass wir früher anfangen, werden wir pünktlich fertig.
 
 ## *indem* or *dadurch, dass*
 
-:::{subtitle} Choosing
-:::
-
-*Indem* fits when a person acts on purpose, as a method: *Ich spare Strom, indem ich das Licht ausschalte.* *Dadurch, dass* fits a cause or a means. It is the only choice when no one acts, or when the subjects differ. Things and events can be the subject in a *dadurch, dass* sentence: *Der Fluss steigt dadurch, dass es regnet.* If you can ask "wodurch?", use *dadurch, dass*,
+*Indem* fits a method, usually a person acting on purpose. *Dadurch, dass* fits a cause or a means. It is the usual choice when the two clauses have different subjects, and it suits sentences about things and events. Compare,
 
 :::{ol-examples}
 :presenters: tobias
@@ -176,10 +173,7 @@ When a person acts, both forms are correct, and *indem* is shorter and more comm
 
 ## *indem* or *in dem*
 
-:::{subtitle} One word or two
-:::
-
-*Indem* is one word. *In dem* is two words, a {term}`preposition` and an article. It often opens a {term}`relative clause` that names a place or a thing: *das Büro, in dem ich arbeite*. Test it by replacing the word. If *dadurch, dass* fits, write *indem*. If *in welchem* fits, write *in dem*. The relative clause is taught in [relative clauses](#a2-grammar-sub-clauses-relativsaetze) {level}`A2`,
+*Indem* is one word. *In dem* is two words, a {term}`preposition` and an article. It often opens a {term}`relative clause` that names a place or a thing: *das Büro, in dem ich arbeite*. A replacement test tells them apart. If *dadurch, dass* fits, the word is *indem*. If *in welchem* fits, it is *in dem*. The relative clause is taught in [relative clauses](#a2-grammar-sub-clauses-relativsaetze) {level}`A2`,
 
 :::{ol-examples}
 :presenters: arun
