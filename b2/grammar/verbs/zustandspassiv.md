@@ -5,7 +5,7 @@ tags: [past participle, health, the past]
 myst:
   html_meta:
     description: "The German Zustandspassiv at B2: sein + past participle for a result, in the present, the past and with modal verbs, and how it differs from the Perfekt."
-    keywords: "zustandspassiv, state passive in german, sein + partizip ii, die tür ist geschlossen, zustandspassiv or perfekt, vorgangspassiv or zustandspassiv"
+    keywords: "zustandspassiv, state passive, die tür ist geschlossen, war geschlossen"
     "property=og:title": "Zustandspassiv: State passive"
     "property=og:description": "The German Zustandspassiv at B2: sein + past participle for a result, in the present, the past and with modal verbs, and how it differs from the Perfekt."
     "property=og:type": "article"
@@ -17,13 +17,10 @@ myst:
 
 The state passive says what is the case after an action is finished. It is built with *sein* and the past participle: *Die Tür ist geschlossen*.
 
-The {term}`state passive` looks at the result, not at the action. *Die Tür wird geschlossen* says that someone is closing the door now. *Die Tür ist geschlossen* says that the door is shut, whoever shut it and whenever it happened. The *werden*-{term}`passive` is B1, and this page is about the *sein*-form, as in the following example,
+The {term}`state passive` looks at the result, not at the action. *Die Tür wird geschlossen* says that someone is closing the door now. *Die Tür ist geschlossen* (the state passive) says that the door is shut, whoever shut it and whenever it happened. The *werden*-{term}`passive` is B1, and this page is about the *sein*-form, as in the following example,
 
 :::{ol-examples}
 :presenters: lina
-Die Tür {verb}`wird` {verb}`geschlossen`.
-: The door is being closed.
-
 Die Tür {verb}`ist` {verb}`geschlossen`.
 : The door is closed.
 :::
@@ -159,7 +156,7 @@ Der Patient war schon versorgt, als ich kam.
 :::{subtitle} Zustandspassiv mit Modalverben
 :::
 
-A {term}`modal verb` takes *sein* at the end, after the participle: *Der Bericht muss bis Montag erledigt sein*. The sentence says what has to be the case by a deadline, or what is wanted. With *müssen*, *dürfte* and *können*, the same pattern can also be a guess, as in [guesses & claims](#b2-grammar-verbs-subjektive-modalverben-assumptions). Context shows which meaning is meant,
+A {term}`modal verb` takes *sein* at the end, after the participle: *Der Bericht muss bis Montag erledigt sein*.  The sentence says what has to be the case by a deadline, or what is wanted. With *müssen*, *dürfte* and *können*, the same pattern can also be a guess, as in [guesses & claims](#b2-grammar-verbs-subjektive-modalverben-assumptions). Context shows which meaning is meant,
 
 :::{ol-examples}
 :presenters: lina
