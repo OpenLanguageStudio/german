@@ -27,13 +27,13 @@ The property manager inspects stains and a swollen floor in the bathroom cupboar
 :tags: home, money
 
 roman: Guten Tag, kommen Sie rein. Der Schrank ist hinten im Bad, ich habe ihn als Dunkelkammer eingerichtet.
-: Good afternoon, come in. The cupboard is at the back in the bathroom, I have set it up as a darkroom.
+: Hello, come in. The cupboard is at the back in the bathroom, I have set it up as a darkroom.
 sam: Guten Tag, Herr Petrenko. Ich komme von der Hausverwaltung und sehe mir den Schaden an. Oh, der Boden ist ja richtig aufgequollen.
-: Good afternoon, Mr Petrenko. I'm from the property management and I'm looking at the damage. Oh, the floor has really swollen up.
+: Hello, Mr Petrenko. I'm from the property management and I'm looking at the damage. Oh, the floor has really swollen up.
 roman: Ja, und die Flecken an der Wand. Das habe ich Ihnen im Frühjahr schon gemeldet.
 : Yes, and the stains on the wall. I already reported that to you in spring.
-sam: Die Meldung habe ich gesehen. Aber die Verfärbungen sehen nach Chemikalien aus, und der Boden nach Wasser aus Ihrer Entwicklerwanne.
-: I saw the report. But the discolouration looks like chemicals, and the floor looks like water from your developing tray.
+sam: Die Meldung habe ich gesehen. Aber die Verfärbungen sehen nach Chemikalien aus. Und der Boden ist wohl durch Wasser aus Ihrer Entwicklerwanne aufgequollen.
+: I saw the report. But the discolouration looks like chemicals. And the floor has probably swollen from water from your developing tray.
 roman: Ich stelle alles in eine Wanne, damit nichts auf den Boden kommt. Die Ursache ist ein alter Wasserschaden in der Wohnung über mir.
 : I put everything in a tray so that nothing gets onto the floor. The cause is an old water damage in the flat above me.
 
@@ -45,14 +45,14 @@ sam: Zeigen Sie mir die Fotos bitte.
 : Please show me the photos.
 roman: Hier, das erste ist vom März, da ist der Fleck noch klein. Und das ist meine E-Mail an Sie, mit den Bildern im Anhang.
 : Here, the first one is from March, the stain is still small there. And this is my email to you, with the pictures attached.
-sam: Die E-Mail sehe ich. Trotzdem quillt ein Boden nicht von allein auf, und Sie arbeiten mit Wasser.
+sam: Die E-Mail sehe ich. Trotzdem quillt ein Boden nicht von allein auf und Sie arbeiten mit Wasser.
 : I see the email. Even so, a floor doesn't swell up by itself, and you work with water.
-roman: Ich arbeite mit Wasser in einer Wanne, nicht auf dem Boden. Außerdem zahlt kein Mieter für normale Abnutzung, und ein Boden, der seit Jahren liegt, nutzt sich ab.
-: I work with water in a tray, not on the floor. Besides, no tenant pays for normal wear and tear, and a floor that has been down for years wears out.
-sam: Er ist nicht so alt, wie Sie sagen. Er wurde vor sieben Jahren erneuert.
-: It isn't as old as you say. It was renewed seven years ago.
-roman: Sieben Jahre sind für Feuchtigkeit lang genug. Mir steht außerdem eine Mietminderung zu, solange der Mangel besteht. Ich habe bisher trotzdem die volle Miete gezahlt, weil ich keinen Streit wollte.
-: Seven years is long enough for damp. I am also entitled to a rent reduction as long as the defect exists. I have still paid the full rent so far, because I didn't want a dispute.
+roman: Ich arbeite mit Wasser in einer Wanne, nicht auf dem Boden. Außerdem zahlt kein Mieter für normale Abnutzung und dieser Boden ist schon ziemlich alt.
+: I work with water in a tray, not on the floor. Besides, no tenant pays for normal wear and tear, and this floor is already quite old.
+sam: Er ist nicht so alt, wie Sie denken. Er wurde vor sieben Jahren erneuert.
+: It isn't as old as you think. It was renewed seven years ago.
+roman: Auch in sieben Jahren nutzt sich ein Boden ab, erst recht bei Feuchtigkeit. Mir steht außerdem eine Mietminderung zu, solange der Mangel besteht. Ich habe bisher trotzdem die volle Miete gezahlt, weil ich keinen Streit wollte.
+: A floor wears in seven years too, all the more so with damp. I am also entitled to a rent reduction as long as the defect exists. I have still paid the full rent so far, because I didn't want a dispute.
 
 sam: Das ist fair. Aber Sie verstehen, dass ich mich nicht allein auf Ihre Fotos verlassen kann.
 : That is fair. But you understand that I can't rely on your photos alone.
@@ -69,16 +69,16 @@ roman: Können Sie mir aus Kulanz entgegenkommen? Wir teilen die Kosten: Ich bin
 : Could you meet me halfway as a goodwill gesture? We share the costs: I am willing to take on half of the new floor, but no more.
 sam: Warum gerade die Hälfte?
 : Why exactly half?
-roman: Weil ich zugebe, dass die Chemikalien dem Boden nicht gutgetan haben. Der Hauptgrund ist aber das Wasser von oben, und dafür bin ich nicht verantwortlich. Über die Hälfte gehe ich nicht hinaus.
+roman: Weil ich zugebe, dass die Chemikalien dem Boden nicht gutgetan haben. Der Hauptgrund ist aber das Wasser von oben und dafür bin ich nicht verantwortlich. Über die Hälfte gehe ich nicht hinaus.
 : Because I admit that the chemicals haven't done the floor any good. But the main reason is the water from above, and I am not responsible for that. I won't go beyond half.
 sam: Das klingt ehrlich. Ich entscheide das nicht allein: Wir prüfen Ihren Fall und auch den alten Bericht zum Rohr in der Wohnung über Ihnen. Ich melde mich bis nächsten Freitag.
 : That sounds honest. I don't decide this alone: we'll look into your case and also the old report on the pipe in the flat above you. I'll get back to you by next Friday.
-roman: Gut. Und wenn der Bericht meine Fotos bestätigt, übernehme ich nichts.
-: Good. And if the report confirms my photos, I'll take on nothing.
-sam: Dann übernehmen wir den Boden, und wir bieten Ihnen für die feuchten Wochen eine Mietminderung als Kulanzleistung an.
-: Then we'll take on the floor, and for the damp weeks we'll offer you a rent reduction as a goodwill payment.
-roman: Dann sind wir uns einig. Schicken Sie mir das bitte schriftlich.
-: Then we're agreed. Please send me that in writing.
+roman: Gut. Und falls der Bericht zeigt, dass das Rohr schuld ist, sprechen wir noch einmal über die Mietminderung.
+: Good. And if the report shows that the pipe is to blame, we'll talk about the rent reduction again.
+sam: Einverstanden. In dem Fall bieten wir Ihnen für die feuchten Wochen eine Mietminderung als Kulanzleistung an.
+: Agreed. In that case we'll offer you a rent reduction for the damp weeks as a goodwill payment.
+roman: Das klingt fair. Schicken Sie mir das bitte schriftlich.
+: That sounds fair. Please send me that in writing.
 sam: Natürlich. Und danke für die Fotos, sie machen es mir leichter.
 : Of course. And thank you for the photos, they make it easier for me.
 roman: Gern. Fotos sind mein Beruf.
