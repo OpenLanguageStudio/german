@@ -5,7 +5,7 @@ tags: [subordinate clause, conjunction]
 myst:
   html_meta:
     description: "German conditional clauses at B2: falls or wenn, sofern, vorausgesetzt, dass, es sei denn, and the verb-first condition Sollten Sie Fragen haben."
-    keywords: "conditional clauses, falls or wenn, sofern, vorausgesetzt dass, es sei denn, sollten sie fragen haben, konditionalsätze"
+    keywords: "conditional clauses, falls or wenn, sofern, vorausgesetzt dass, es sei denn, sollten sie fragen haben"
     "property=og:title": "Konditionalsätze: Conditional clauses"
     "property=og:description": "German conditional clauses at B2: falls or wenn, sofern, vorausgesetzt, dass, es sei denn, and the verb-first condition Sollten Sie Fragen haben."
     "property=og:type": "article"
@@ -39,7 +39,7 @@ Ich übernehme die Spätschicht, {conj}`sofern` ich am Montag frei {verb}`habe`.
 *Falls* means "in case". It names something that may happen and that you plan for, so the {term}`main clause` often says what to do then. *Wenn* can mean "whenever" or "if", and *falls* never means "when" or "whenever". If the event is certain to happen, or happens again and again, use *wenn*. Compare,
 
 :::{ol-examples}
-:presenters: maria
+:presenters: sam
 {conj}`Falls` es morgen {verb}`regnet`, bleiben wir zu Hause.
 : If it rains tomorrow, we'll stay at home.
 
@@ -68,9 +68,15 @@ Wir spielen am Sonntag, {conj}`vorausgesetzt, dass` sie uns den Platz {verb}`geb
 :::{audio-examples}
 :track: b2/grammar/konditionalsaetze
 :presenters: sam
-:title: sofern und vorausgesetzt, dass
-:title-en: provided that
+:title: falls, sofern und vorausgesetzt, dass
+:title-en: in case & provided that
 :tags: subordinate clause, plans and invitations
+
+Falls es morgen regnet, bleiben wir zu Hause.
+: If it rains tomorrow, we'll stay at home.
+
+Wenn ich nach Hause komme, koche ich zuerst Tee.
+: When I get home, I always make tea first.
 
 Ich übernehme die Spätschicht, sofern ich am Montag frei habe.
 : I'll take the late shift, provided I have Monday off.
