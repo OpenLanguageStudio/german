@@ -5,7 +5,7 @@ skills: [b2-talk-about-your-life]
 myst:
   html_meta:
     description: "How to say what an experience meant in German: Das hat mich geprägt, Seitdem sehe ich … anders, Mir ist klar geworden, dass … and Rückblickend …"
-    keywords: "say what an experience meant in german, das hat mich geprägt, das war ein wendepunkt, seitdem sehe ich anders, ich bin daran gewachsen, rückblickend würde ich sagen, im nachhinein bin ich froh"
+    keywords: "say what an experience meant in german, das war ein wendepunkt, seitdem sehe ich anders, ich bin daran gewachsen, rückblickend würde ich sagen, im nachhinein bin ich froh"
     "property=og:title": "Say what an experience meant"
     "property=og:description": "How to say what an experience meant in German: Das hat mich geprägt, Seitdem sehe ich … anders, Mir ist klar geworden, dass … and Rückblickend …"
     "property=og:type": "article"

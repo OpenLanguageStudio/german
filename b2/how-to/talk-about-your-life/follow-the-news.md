@@ -5,7 +5,7 @@ skills: [b2-talk-about-your-life, b2-formal-style]
 myst:
   html_meta:
     description: "How to follow the news in German: Nach Angaben der Polizei …, … zufolge, Wie … mitteilte, Der Vorfall ereignete sich gegen … and the weather and traffic news."
-    keywords: "follow the news in german, understand german radio news, nach angaben der polizei, einem bericht zufolge, wie erst jetzt bekannt wurde, der vorfall ereignete sich, und nun das wetter, falschfahrer warnung"
+    keywords: "follow the news in german, nach angaben der polizei, einem bericht zufolge, wie erst jetzt bekannt wurde, der vorfall ereignete sich, und nun das wetter"
     "property=og:title": "Follow the news"
     "property=og:description": "How to follow the news in German: Nach Angaben der Polizei …, … zufolge, Wie … mitteilte, Der Vorfall ereignete sich gegen … and the weather and traffic news."
     "property=og:type": "article"

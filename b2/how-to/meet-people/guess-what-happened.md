@@ -5,7 +5,7 @@ skills: [b2-meet-people, b2-verbs-and-mood]
 myst:
   html_meta:
     description: "How to guess what happened in German: Sie muss den Zug verpasst haben, Er dürfte … haben, Das würde erklären, warum … and Das hätte zur Folge, dass …"
-    keywords: "guess what happened in german, muss verpasst haben, dürfte vergessen haben, das würde erklären warum, es sieht ganz so aus als hätte, ausgeschlossen ist das nicht, das hätte zur folge dass"
+    keywords: "guess what happened in german, das würde erklären warum, es sieht ganz so aus als hätte, ausgeschlossen ist das nicht, das hätte zur folge dass"
     "property=og:title": "Guess what happened"
     "property=og:description": "How to guess what happened in German: Sie muss den Zug verpasst haben, Er dürfte … haben, Das würde erklären, warum … and Das hätte zur Folge, dass …"
     "property=og:type": "article"

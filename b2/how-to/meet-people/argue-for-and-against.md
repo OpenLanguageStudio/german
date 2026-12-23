@@ -5,7 +5,7 @@ skills: [b2-meet-people, b2-clauses-and-connectors]
 myst:
   html_meta:
     description: "How to argue for and against in German: Ich vertrete die Ansicht, dass …, Dafür spricht, dass …, Hinzu kommt, dass … and Alles in allem …"
-    keywords: "argue in german, ich vertrete die ansicht, dafür spricht dass, dagegen spricht dass, hinzu kommt dass, ich gebe zu dass, alles in allem überwiegen die vorteile, pro und contra auf deutsch"
+    keywords: "argue in german, ich vertrete die ansicht, dafür spricht dass, dagegen spricht dass, hinzu kommt dass, ich gebe zu dass, alles in allem überwiegen die vorteile"
     "property=og:title": "Argue for and against"
     "property=og:description": "How to argue for and against in German: Ich vertrete die Ansicht, dass …, Dafür spricht, dass …, Hinzu kommt, dass … and Alles in allem …"
     "property=og:type": "article"

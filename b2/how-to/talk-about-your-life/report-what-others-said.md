@@ -5,7 +5,7 @@ skills: [b2-talk-about-your-life, b2-verbs-and-mood]
 myst:
   html_meta:
     description: "How to report what others said in German: Er sagt, er sei krank, Sie fragte, ob ich Zeit hätte, Er soll gekündigt haben and Sie meinte, sie kommt später."
-    keywords: "report what others said in german, indirect speech in german, er sagt er sei krank, er soll gekündigt haben, er will das allein geschafft haben, sie meinte sie kommt später, ich gebe nur wieder was"
+    keywords: "report what others said in german, er sagt er sei krank, er soll gekündigt haben, er will das allein geschafft haben, sie meinte sie kommt später, ich gebe nur wieder was"
     "property=og:title": "Report what others said"
     "property=og:description": "How to report what others said in German: Er sagt, er sei krank, Sie fragte, ob ich Zeit hätte, Er soll gekündigt haben and Sie meinte, sie kommt später."
     "property=og:type": "article"
