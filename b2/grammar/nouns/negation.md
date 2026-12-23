@@ -1,244 +1,345 @@
 ---
+target-title: Verneinung mit Präfixen und Suffixen
+skills: [b2-sentence-and-words]
+tags: [negation, adjective]
 myst:
   html_meta:
-    description: "B2 grammar: Negation in German with word formation patterns and the position of nicht for precise meaning and focus."
-    keywords: "german, german learning, b2, grammar, negation, verneinung, nicht, wortbildung, praefixe, suffixe, nicht-komposita"
-    "property=og:title": "Negation – Word Formation and nicht Position"
-    "property=og:description": "B2 grammar: Negation in German with word formation patterns and the position of nicht for precise meaning and focus."
+    description: "German negative prefixes and suffixes at B2: un-, miss-, il-, ir-, des-, dis-, non-, -los, -frei and -leer, and Nicht- in compounds like Nichtraucher."
+    keywords: "negative prefixes, german negation, un and miss, il and ir, los frei leer, nichtraucher, nicht in compounds"
+    "property=og:title": "Verneinung mit Präfixen und Suffixen: Negative prefixes & suffixes"
+    "property=og:description": "German negative prefixes and suffixes at B2: un-, miss-, il-, ir-, des-, dis-, non-, -los, -frei and -leer, and Nicht- in compounds like Nichtraucher."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b2-grammar-negation)=
-# Negation
+# Negative prefixes & suffixes
 
-At B2, negation is not only about saying no. It also covers how German builds negative meaning inside words, and how the exact position of **nicht** shifts focus. That precision is what discussions, reports, and nuanced everyday communication depend on.
+German can negate inside a word. The negative prefixes and suffixes, such as *un-*, *miss-* and *-los*, build adjectives, nouns and verbs with a negative meaning.
 
-*Examples:*
+At A1 the [negation](#a1-grammar-sentence-structure-negation) of a sentence used *nicht* and *kein*. At B2 the negation sits inside the word. The {term}`prefix` or {term}`suffix` decides the meaning: *un-* means "not", *miss-* "wrongly", *-los* "without", *-frei* "free of" and *-leer* "empty of". B1 introduced *-los*. Each beginning or ending gives a good guess, but most words are learned one by one. For example,
 
-- *The proposal is not impossible, but it is unrealistic right now.*
-- *I am not saying that the plan is wrong, only that it is incomplete.*
-- *This is a non-issue for us, but a major issue for the client.*
+:::{ol-examples}
+:presenters: lina
+Ich bin ganz {adj}`unsicher`, ob das stimmt.
+: I'm not at all sure that's right.
+:::
 
----
+:::{admonition} Prerequisites
+:class: note
+- [Negation: *nicht* & *kein*](#a1-grammar-sentence-structure-negation) {level}`A1`
+- [Word formation](#b1-grammar-nouns-wortbildung) {level}`B1`
+:::
 
-## Lexical negation with des-, dis-, miss-
+## *un-*
 
-These prefixes often appear in formal or academic vocabulary. They can express absence, reversal, or a wrong/undesirable version of an action or state.
+:::{subtitle} Nicht, das Gegenteil
+:::
 
-| Prefix | Typical effect | Examples |
-| --- | --- | --- |
-| **des-** | lack/removal of orientation or interest | desorientiert, desinteressiert |
-| **dis-** | separation, mismatch, loss of validity | disqualifizieren, diskontinuierlich |
-| **miss-** | wrong execution or harmful use | missverstehen, missbrauchen |
+*Un-* is the most common negative prefix. It stands before adjectives (*unklar*, *unmöglich*) and before nouns (*die Unruhe*, *das Unglück*) and is stressed. The meaning is "not", often the opposite. A few words are only used with *un-*, such as *unbekannt* in the sense "not known to me". Not every adjective takes *un-*: *nicht schlecht* is the usual form, not *\*unschlecht*,
+
+:::{audio-examples}
+:track: b2/grammar/negation
+:presenters: lina
+:title: „un-“
+:title-en: "un-"
+:tags: negation, adjective
+
+Ich bin ganz unsicher, ob das stimmt.
+: I'm not at all sure that's right.
+
+Du bist heute so unruhig.
+: You're so restless today.
+
+Er ist manchmal unpünktlich.
+: He's sometimes late.
+
+Sie findet den Plan unklar.
+: She finds the plan unclear.
+
+Es ist unmöglich, alles zu schaffen.
+: It's impossible to get everything done.
+
+Wir sind sehr unzufrieden mit dem Dienstplan.
+: We're very dissatisfied with the duty roster.
+
+Ihr seid manchmal ungeduldig.
+: You are sometimes impatient.
+
+Sie sind uns noch unbekannt.
+: We don't know them yet.
+
+Die Unruhe auf der Station ist groß.
+: There's a lot of unrest on the ward.
+
+Das war ein großes Unglück.
+: That was a great misfortune.
+
+Das ist ungewöhnlich.
+: That's unusual.
+
+Die Antwort ist unvollständig.
+: The answer is incomplete.
+:::
+
+## *miss-*
+
+:::{subtitle} Falsch oder schlecht
+:::
+
+*Miss-* means "wrongly" or "badly" and is stressed. It makes verbs (*missverstehen*, *misstrauen*), nouns (*das Missverständnis*, *der Misserfolg*) and some adjectives. A verb with *miss-* is inseparable, so the {term}`past participle` has no *ge-*: *missverstanden*, *misstraut*,
+
+:::{ol-examples}
+:presenters: tobias
+Ich habe das leider {verb}`missverstanden`.
+: I'm afraid I misunderstood that.
+
+Es war nur ein {noun}`Missverständnis`.
+: It was only a misunderstanding.
+:::
+
+:::{audio-examples}
+:track: b2/grammar/negation-miss
+:presenters: tobias
+:title: „miss-“
+:title-en: "miss-"
+:tags: negation
+
+Ich habe das leider missverstanden.
+: I'm afraid I misunderstood that.
+
+Du misstraust dem Programm.
+: You don't trust the program.
+
+Er hat meine Frage missverstanden.
+: He misunderstood my question.
+
+Sie misstraut dem Wetterbericht.
+: She doesn't trust the weather forecast.
+
+Es war nur ein Missverständnis.
+: It was only a misunderstanding.
+
+Wir hatten ein Missverständnis.
+: We had a misunderstanding.
+
+Ihr habt die Regeln missachtet.
+: You ignored the rules.
+
+Sie misstrauen der Werbung.
+: They distrust advertising.
+
+Der Versuch ist leider missglückt.
+: The attempt unfortunately failed.
+
+Das war ein Misserfolg.
+: That was a failure.
+
+Der Witz missfällt mir.
+: I don't like the joke.
+
+Misstrauen ist keine gute Basis.
+: Distrust is not a good basis.
+:::
+
+## Prefixes in foreign words
+
+:::{subtitle} in-, il-, ir-, a-, des-, dis- & non-
+:::
+
+Words from Latin and Greek have their own negative prefixes. *In-* is the usual one (*inaktiv*, *inkorrekt*, *intolerant*), but it becomes *il-* before *l* and *ir-* before *r*: *illegal*, *irreal*. *A-* gives *atypisch* and *asozial*, and *des-*, *dis-* and *non-* give *desinteressiert*, *Disharmonie* and *nonverbal*. These words are mostly formal and common in news and reports,
 
 :::{ol-examples}
 :presenters: emilia
-Nach dem Nachtflug war ich völlig **des**orientiert.
-: After the night flight, I was completely disoriented.
+Ich halte diese Entscheidung für {adj}`illegal`.
+: I think this decision is illegal.
 
-Er wirkte bei dem Thema auffällig **des**interessiert.
-: He seemed noticeably disinterested in the topic.
-
-Das Team wurde wegen eines Regelverstoßes **dis**qualifiziert.
-: The team was disqualified due to a rule violation.
-
-Die Entwicklung war in den letzten Monaten **dis**kontinuierlich.
-: Development was discontinuous over the last months.
-
-Ich habe deine Nachricht völlig **miss**verstanden.
-: I completely misunderstood your message.
-
-Der **Miss**brauch persönlicher Daten bleibt ein großes Problem.
-: The misuse of personal data remains a major problem.
+Das ist ein {adj}`atypischer` Fall.
+: That's an atypical case.
 :::
 
-:::{warning}
-Not every word with these letter sequences is a transparent negation pattern. Learn frequent full words as chunks, especially in formal registers.
+:::{audio-examples}
+:track: b2/grammar/negation-fremdwoerter
+:presenters: emilia
+:title: Präfixe in Fremdwörtern
+:title-en: Prefixes in foreign words
+:tags: negation, adjective
+
+Ich halte diese Entscheidung für illegal.
+: I think this decision is illegal.
+
+Du bist in der Diskussion völlig inaktiv.
+: You're completely inactive in the discussion.
+
+Er reagiert oft irrational.
+: He often reacts irrationally.
+
+Sie findet seine Antwort inkorrekt.
+: She finds his answer incorrect.
+
+Es ist ein atypischer Fall.
+: It's an atypical case.
+
+Wir kämpfen gegen Desinformation.
+: We're fighting disinformation.
+
+Ihr wirkt heute desinteressiert.
+: You seem uninterested today.
+
+Sie sind in dieser Frage intolerant.
+: They are intolerant on this question.
+
+Zwischen den beiden herrscht Disharmonie.
+: There's disharmony between the two.
+
+Das ist eine nonverbale Reaktion.
+: That's a non-verbal reaction.
+
+Die Idee ist irreal.
+: The idea is unreal.
+
+Die Zahlen sind inkonsistent.
+: The figures are inconsistent.
 :::
 
-### Practice: des-, dis-, miss-
+## *-los*, *-frei* & *-leer*
 
-Use the following link to practice this section.
+:::{subtitle} Ohne, frei von und leer von
+:::
 
----
-
-## Lexical negation with un-, in-, il-, ir-, a-, non-
-
-These forms are very common at B2 because they appear in abstract adjectives and nouns. Some are native German patterns (**un-**), while others are mostly used with international/Latinate vocabulary (**in-, il-, ir-, a-, non-**).
-
-| Prefix | Typical use | Examples |
-| --- | --- | --- |
-| **un-** | very productive with everyday adjectives/nouns | unfair, unklar, Unsicherheit |
-| **in- / il- / ir-** | mainly with international adjectives | inaktiv, illegal, irrelevant |
-| **a-** | mostly in learned/technical words | asymmetrisch, atypisch |
-| **non-** | explicit classificatory negation | nonverbal, Nonstopflug |
+All three suffixes say that something is missing, with a different feeling. The suffix *-los* means "without" and is neutral or negative: *arbeitslos*, *hilflos*. The suffix *-frei* means "free of" and often says that something unwanted is gone: *alkoholfrei*, *fehlerfrei*. The suffix *-leer* means "empty of" and fits places and content: *menschenleer*, *inhaltsleer*. Sometimes both *-los* and *-frei* exist. Then *schmerzlos* is "painless" and *schmerzfrei* is "free of pain",
 
 :::{ol-examples}
-:presenters: emilia
-Die neue Regel ist für viele Mitarbeitende **un**klar.
-: The new rule is unclear for many employees.
+:presenters: sarah
+Der Patient ist {adj}`schmerzfrei`.
+: The patient is free of pain.
 
-Seine Reaktion war überraschend **un**emotional.
-: His reaction was surprisingly unemotional.
-
-Das alte System ist inzwischen **in**effizient.
-: The old system is inefficient by now.
-
-Eine solche Klausel wäre wahrscheinlich **il**legal.
-: Such a clause would probably be illegal.
-
-Dieser Einwand ist für die aktuelle Frage **ir**relevant.
-: This objection is irrelevant to the current question.
-
-Der Bericht beschreibt ein **a**symmetrisches Machtverhältnis.
-: The report describes an asymmetric power relationship.
-
-Ihre Antwort blieb bewusst **non**verbal.
-: Her response remained deliberately nonverbal.
+Der Test war {adj}`schmerzlos`.
+: The test was painless.
 :::
 
-:::{tip}
-When several prefixes seem possible, choose the form that is actually established in usage. For example, German normally uses **illegal**, not *unlegal*.
+:::{audio-examples}
+:track: b2/grammar/negation-los-frei-leer
+:presenters: sarah
+:title: „-los“, „-frei“ und „-leer“
+:title-en: "-los", "-frei" & "-leer"
+:tags: negation, adjective
+
+Der Mann ist seit Monaten arbeitslos.
+: The man has been out of work for months.
+
+Das Kind war hilflos.
+: The child was helpless.
+
+Dieses Getränk ist alkoholfrei.
+: This drink is alcohol-free.
+
+Ich nehme eine zuckerfreie Limonade.
+: I'll have a sugar-free lemonade.
+
+Die Straße war nachts menschenleer.
+: The street was deserted at night.
+
+Der Text ist leider inhaltsleer.
+: The text is unfortunately empty of content.
+
+Das Gerät arbeitet fehlerfrei.
+: The device works without errors.
+
+Der Patient ist schmerzfrei.
+: The patient is free of pain.
+
+Das Wartezimmer war fast menschenleer.
+: The waiting room was almost empty.
+
+Die Creme ist parfümfrei.
+: The cream is fragrance-free.
+
+Die Operation verlief komplikationslos.
+: The operation went without complications.
+
+Der Test war schmerzlos.
+: The test was painless.
 :::
 
-### Practice: un-, in-, il-, ir-, a-, non-
+## *Nicht-* in compounds
 
-Use the following link to practice this section.
+:::{subtitle} Nichtraucher & Nichtschwimmer
+:::
 
----
-
-## Suffixes and compounds: -los, -frei, -leer, Nicht-
-
-German also creates negative meaning through suffixes and compounds. This is very useful for compact, precise expression.
-
-| Pattern | Examples |
-|---|---|
-| {stack}`-los \| without, lacking` | arbeitslos, sprachlos |
-| {stack}`-frei \| free from, without (often neutral/positive)` | zuckerfrei, alkoholfrei |
-| {stack}`-leer \| empty of, lacking content/substance` | sinnleer, inhaltsleer |
-| {stack}`Nicht- + Nomen \| explicit category negation` | Nichtmitglied, Nichtzahlung |
+The prefix *Nicht-* makes a {term}`compound noun` for a person or thing that lacks something: *der Nichtraucher*, *der Nichtschwimmer*, *die Nichtbeachtung*. The compound is written as one word. Before a name it takes a hyphen: *Nicht-EU-Bürger*. *Nichtamtlich* shows the same pattern with an adjective. These compounds are common on signs and in rules,
 
 :::{ol-examples}
-:presenters: emilia
-Nach der Kündigung war er mehrere Monate arbeits**los**.
-: After the dismissal, he was unemployed for several months.
+:presenters: roman
+Ich bin {noun}`Nichtraucher`.
+: I don't smoke.
 
-Bei der Nachricht war sie kurz sprach**los**.
-: She was briefly speechless at the news.
-
-Ich trinke heute nur alkoholfrei**e** Getränke.
-: I am only drinking alcohol-free beverages today.
-
-Die Firma bietet jetzt auch zucker**frei**e Produkte an.
-: The company now also offers sugar-free products.
-
-Viele fanden die Debatte am Ende sinn**leer**.
-: Many found the debate empty of meaning in the end.
-
-Der Bericht blieb leider inhalts**leer** und vage.
-: The report remained empty of content and vague.
-
-Für **Nicht**mitglieder ist die Teilnahme teurer.
-: Participation is more expensive for non-members.
-
-Die lange **Nicht**zahlung führte zu einer Mahnung.
-: The prolonged non-payment led to a reminder notice.
+Die {noun}`Nichtbeachtung` der Regeln kostet Geld.
+: Ignoring the rules costs money.
 :::
 
-:::{note}
-You may see older outline notes that write **-ller**. In current standard usage, the common productive pattern here is **-leer** (for example, *sinnleer*, *inhaltsleer*).
+:::{audio-examples}
+:track: b2/grammar/negation-nicht
+:presenters: roman
+:title: „Nicht-“ in Zusammensetzungen
+:title-en: "Nicht-" in compounds
+:tags: negation, word order
+
+Ich bin Nichtraucher.
+: I don't smoke.
+
+Du bist doch Nichtschwimmer.
+: You're a non-swimmer, aren't you?
+
+Er ist Nichtwähler.
+: He is a non-voter.
+
+Sie sitzt im Nichtraucherbereich.
+: She is sitting in the non-smoking area.
+
+Es gibt hier ein Becken für Nichtschwimmer.
+: There is a pool here for non-swimmers.
+
+Wir reservieren ein Nichtraucherabteil.
+: We're reserving a non-smoking compartment.
+
+Ihr seid doch Nichtraucher, oder?
+: You don't smoke, do you?
+
+Die meisten Gäste sind Nichtraucher.
+: Most of the guests are non-smokers.
+
+Die Nichtbeachtung der Regeln kostet Geld.
+: Ignoring the rules costs money.
+
+Das ist eine nichtamtliche Mitteilung.
+: That is an unofficial notice.
+
+Viele Nichtwähler waren unzufrieden.
+: Many non-voters were dissatisfied.
+
+Die Nichteinhaltung der Frist ist ein Problem.
+: Missing the deadline is a problem.
 :::
-
-### Practice: -los, -frei, -leer, Nicht-
-
-Use the following link to practice this section.
-
----
-
-## Position of nicht in the sentence
-
-At B2, you need to control what exactly is negated. A practical core rule is: **nicht** usually comes directly before the element you want to negate. In neutral sentence negation, it often appears late in the clause, before the verbal end-field.
-
-| Negation target | Typical placement | Example |
-| --- | --- | --- |
-| Whole statement (neutral) | late in the clause | Ich habe den Bericht heute **nicht** gelesen. |
-| Specific element (focus) | right before the element | Ich habe **nicht** den Bericht gelesen, sondern die E-Mail. |
-| Adjective/adverb | before adjective/adverb | Das ist **nicht** sinnvoll. |
-| Prepositional phrase | before the phrase | Wir treffen uns **nicht** im Büro. |
-
-:::{ol-examples}
-:presenters: emilia
-Ich kann heute leider **nicht** kommen.
-: Unfortunately, I cannot come today.
-
-Ich komme **nicht** heute, sondern erst morgen.
-: I am not coming today, but only tomorrow.
-
-Sie hat den Vertrag **nicht** unterschrieben.
-: She did not sign the contract.
-
-Wir haben **nicht** über das Budget gesprochen, sondern über Personalfragen.
-: We did not talk about the budget, but about personnel issues.
-
-Das ist **nicht** meine endgültige Entscheidung.
-: That is not my final decision.
-
-Er reagierte **nicht** ruhig, sondern sehr nervös.
-: He did not react calmly, but very nervously.
-
-Die Gäste sind **nicht** mit dem Zug angereist.
-: The guests did not arrive by train.
-:::
-
-:::{tip}
-If you are unsure, test the sentence as a subordinate clause with **dass**. The position of **nicht** and the scope often become easier to see.
-:::
-
-### Practice: Position of nicht
-
-Use the following link to practice this section.
-
----
 
 ## Summary
+
+:::{important}
+The beginning or ending of a word can carry the negation: *unklar*, *das Missverständnis*, *arbeitslos*, *alkoholfrei*, *der Nichtraucher*.
+:::
 
 :::{admonition} Key points
 :class: note
 
-- B2 negation includes both **word-level negation** (prefixes/suffixes/compounds) and **sentence-level negation** with **nicht**.
-- Common lexical patterns are **des-/dis-/miss-**, **un-/in-/il-/ir-/a-/non-**, as well as **-los**, **-frei**, **-leer**, and **Nicht- + Nomen**.
-- The position of **nicht** controls scope: it usually stands before the element being negated.
-- In neutral sentence negation, **nicht** is often placed late in the clause before the verbal end-field.
-- At B2, choosing between near-synonymous forms (for example **-los** vs **-frei**) is often a register and nuance decision.
-
+- *Un-* means "not" and is stressed: *unklar*, *die Unruhe*.
+- *Miss-* means "wrongly" or "badly". A verb with it has no *ge-* in the participle: *missverstanden*.
+- Foreign words use *in-*, *il-* (before *l*), *ir-* (before *r*), *a-*, *des-*, *dis-* and *non-*.
+- *-los* is "without", *-frei* "free of" and *-leer* "empty of".
+- *Nicht-* + noun names someone who does not do something: *der Nichtraucher*.
 :::
-
-:::{admonition} Common mistakes
-:class: caution
-
-- *Die Klausel ist \*unlegal.* -> Die Klausel ist **illegal**. (Use established lexical forms, not invented combinations.)
-- *Ich habe den Bericht gelesen \*nicht.* -> Ich habe den Bericht **nicht** gelesen. (nicht does not go after the final verbal element in standard usage.)
-- *Sie kommt \*nicht morgen, sie kommt heute.* -> Sie kommt **nicht heute, sondern morgen**. (Place nicht directly before the focused element you contrast.)
-- *Das ist ein \*Nicht Mitglied.* -> Das ist ein **Nichtmitglied**. (Nicht- compounds are written as one word.)
-- *Die Debatte war \*inhaltsfrei.* -> Die Debatte war **inhaltsleer**. (Use lexicalized forms that match meaning and register.)
-
-:::
-
----
-
-## Practice: Full review
-
-Click the link below to practice everything from this page with an interactive tutor.
-
----
 
 ## Related articles
 
 :::{related-articles}
-b2-grammar-wortstellung-im-satz
-b1-grammar-infinitiv-mit-zu
-a2-grammar-pronouns-doch-negative-fragen
-b2-grammar-indefinitpronomen
-b2-grammar-zweiteilige-konnektoren
-b2-grammar-nomen-verb-verbindungen
+b1-grammar-nouns-wortbildung
 :::
