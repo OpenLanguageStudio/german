@@ -35,20 +35,22 @@ Er {verb}`muss` krank {verb}`sein`, er hat nicht angerufen.
 (b2-grammar-verbs-subjektive-modalverben-assumptions)=
 ## Guesses
 
-At B1, *könnte, dürfte* and *müsste* already made a softer guess about the present, and *wird wohl* did the same in the {term}`future tense`. This page adds the four modal verbs in their full form, the past, and a second tense for guesses about the past. When a speaker draws a conclusion from what they can see, hear or know, *müssen* and *können* work like "must" and "can" in English. The verb that follows is mostly *sein*, *haben* or another verb for a state, because a guess is about how things are.
+At B1, *könnte, dürfte* and *müsste* already made a softer guess about the present, and *wird wohl* did the same in the {term}`future tense`. *Müssen* and *können* draw a conclusion from what the speaker can see, hear or know. *Müssen* works like "must" in English, and *können* like "may" or, with *nicht*, "can't". The verb that follows is mostly *sein*, *haben* or another verb for a state, because a guess is about how things are.
 
 ### *müssen*
 
 :::{subtitle} a confident conclusion
 :::
 
-*Müssen* says that everything points to one answer. The speaker is nearly certain, but has not seen it. *Er muss krank sein* means that he has not come, he looks pale, and there is no other explanation. The {term}`infinitive` stands at the end, as with any {term}`modal verb`. *Er muss nicht krank sein* says only that it is not necessary. The opposite of *Er muss krank sein* is *Er kann nicht krank sein*,
+*Müssen* says that everything points to one answer. The speaker is nearly certain, but has not seen it. *Er muss krank sein* means that he has not come, he looks pale, and there is no other explanation. The {term}`infinitive` stands at the end, as with any {term}`modal verb`,
 
 :::{ol-examples}
 :presenters: sarah
-Er {verb}`muss` krank {verb}`sein`, er hat nicht angerufen.
-: He must be ill, he did not call.
+Sie {verb}`muss` zu Hause {verb}`sein`, das Licht brennt.
+: She must be at home, the light is on.
 :::
+
+*Er muss nicht krank sein* says only that he is not necessarily ill. The opposite of a confident guess is *nicht können*, in the next section.
 
 :::{audio-examples}
 :track: b2/grammar/subjektive-modalverben
@@ -90,8 +92,8 @@ Das muss ein Irrtum sein.
 Er muss Fieber haben, seine Stirn ist ganz heiß.
 : He must have a temperature, his forehead is very hot.
 
-Hier muss es eine Apotheke geben, da vorne ist ein grünes Kreuz.
-: There must be a pharmacy here, there is a green cross ahead.
+Hier muss es eine Apotheke geben, da vorne ist ein rotes A.
+: There must be a pharmacy here, there is a red A ahead.
 :::
 
 ### *können* & *nicht können*
@@ -99,7 +101,7 @@ Hier muss es eine Apotheke geben, da vorne ist ein grünes Kreuz.
 :::{subtitle} possible, impossible
 :::
 
-*Können* says that something is possible, and *nicht können* says that it is impossible, because the speaker knows a reason. *Das kann nicht stimmen* is stronger than "I don't think so": it means that the speaker has a reason to rule it out. *Es kann sein, dass …* is a fixed way to say "perhaps",
+*Können* says that something is possible, and *nicht können* says that it is impossible, because the speaker knows a reason. *Es kann sein, dass …* is a fixed way to say "perhaps". *Das kann nicht stimmen* is stronger than "I don't think so". It means that the speaker has a reason to rule it out,
 
 :::{ol-examples}
 :presenters: tobias
@@ -161,7 +163,7 @@ Der Fehler kann auch an mir liegen.
 :::{subtitle} what others say
 :::
 
-*Sollen* in this meaning is "is said to": the claim comes from other people, from the news or from a rumour. *Er soll sehr reich sein* means that people say he is rich. It does not mean "he should be rich". The sentence passes on a claim without the Konjunktiv I, so it is the everyday form of [indirect speech](#b2-grammar-indirekte-rede). It is also how people [report what others said](#b2-how-to-report-what-others-said) in a few words,
+*Sollen* in this meaning is "is said to": the claim comes from other people, from the news or from a rumour. *Er soll sehr reich sein* means that people say he is rich. It does not mean "he should be rich". The sentence passes on a claim without the Konjunktiv I of [indirect speech](#b2-grammar-indirekte-rede). It is also how people [report what others said](#b2-how-to-report-what-others-said) in a few words,
 
 :::{ol-examples}
 :presenters: sarah
@@ -189,7 +191,7 @@ Sie soll in Hamburg wohnen.
 : She is said to live in Hamburg.
 
 Es soll morgen schneien.
-: It is said to snow tomorrow.
+: It is supposed to snow tomorrow.
 
 Wir sollen die besten Nachbarn der Straße sein.
 : We are said to be the best neighbours in the street.
@@ -242,8 +244,8 @@ Sie will den Minister persönlich kennen.
 Er will perfekt Chinesisch sprechen.
 : He claims to speak perfect Chinese.
 
-Sie will immer pünktlich sein.
-: She claims to always be on time.
+Sie will immer pünktlich sein, aber sie kommt jeden Tag zu spät.
+: She claims to always be on time, but she is late every day.
 
 Er will kein Geld haben, sagt er, aber er fährt einen Porsche.
 : He claims to have no money, but he drives a Porsche.
@@ -272,13 +274,23 @@ Der Verkäufer will der Besitzer des Hauses sein.
 
 ## Guesses & claims about the past
 
-For the past, the modal verb stays in the present, and the main verb becomes a past infinitive: the {term}`past participle` + *haben* or *sein*. *Er muss krank gewesen sein* means "he must have been ill". The modal verb carries the meaning and the person, and the three-part verb stands at the end of a {term}`main clause`. In a {term}`subordinate clause` the order is the same and the modal verb comes last: *… dass er krank gewesen sein muss*. This is the form for *müssen, können, sollen* and *wollen* alike. People use it to [guess what happened](#b2-how-to-guess-what-happened),
+For the past, the modal verb stays in the present, and the main verb becomes a past infinitive: the {term}`past participle` + *haben* or *sein*. *Er muss krank gewesen sein* means "he must have been ill". The modal verb carries the meaning and the person, and the past infinitive stands at the end of a {term}`main clause`,
 
 :::{ol-examples}
 :presenters: sarah
 Er {verb}`muss` krank {verb}`gewesen sein`.
 : He must have been ill.
 :::
+
+In a {term}`subordinate clause` all three parts stand at the end, and the modal verb comes last,
+
+:::{ol-examples}
+:presenters: sarah
+Ich glaube, dass er krank {verb}`gewesen sein muss`.
+: I think he must have been ill.
+:::
+
+This is the form for *müssen, können, sollen* and *wollen* alike. People use it to [guess what happened](#b2-how-to-guess-what-happened).
 
 :::{audio-examples}
 :track: b2/grammar/subjektive-modalverben-vergangenheit
@@ -295,6 +307,9 @@ Du musst den Zug verpasst haben.
 
 Er muss krank gewesen sein.
 : He must have been ill.
+
+Ich glaube, dass er krank gewesen sein muss.
+: I think he must have been ill.
 
 Sie muss das Fenster offen gelassen haben.
 : She must have left the window open.
@@ -335,7 +350,7 @@ Das kann nicht passiert sein.
 :::{subtitle} future perfect
 :::
 
-The {term}`Futur II` is *werden* + a past infinitive. At B2 it is mostly a guess about the past, not a future tense. *Er wird den Zug verpasst haben* means that he has probably missed the train. *Wohl* and *sicher* usually go with it. It rarely means "will have done" (*Bis morgen werde ich den Bericht geschrieben haben*). For that, people prefer the {term}`Perfekt` with a time word. The guess is weaker than *muss … gewesen sein*,
+The {term}`Futur II` is *werden* + a past infinitive. At B2 it is mostly a guess about the past, not a future tense. *Er wird den Zug verpasst haben* means that he has probably missed the train. *Wohl* and *sicher* often go with it. It rarely means "will have done" (*Bis morgen werde ich den Bericht geschrieben haben*). For that, people prefer the {term}`Perfekt` with a time word. The guess is weaker than *muss … gewesen sein*,
 
 :::{ol-examples}
 :presenters: tobias
@@ -389,7 +404,7 @@ Er wird den Termin wohl vergessen haben.
 
 ## Objective or subjective: telling them apart
 
-Context decides. A modal verb with a present infinitive and a reason in the sentence (*Er muss heute arbeiten, weil …*) is the A1 meaning. A past infinitive after the modal verb is always the second meaning. The past of the A1 meaning is *musste* or *hat gearbeitet*, never *muss gearbeitet haben*. The negative helps too: *nicht müssen* means "need not" (A1), and *nicht können* is the negative of the guess. A stress on the modal verb and words such as *wohl*, *bestimmt* and *anscheinend* point the same way.
+Context decides. *Er muss heute arbeiten* talks about a duty, and *Er muss krank sein* draws a conclusion. A past infinitive after the modal verb almost always means the second meaning. The past of the A1 meaning is *musste arbeiten* or *hat arbeiten müssen*, not *muss gearbeitet haben*. The negative helps too: *nicht müssen* means "need not" (A1), and *nicht können* is the negative of the guess. Words such as *wohl*, *bestimmt* and *anscheinend* also point to the second meaning.
 
 ## Summary
 
@@ -404,7 +419,7 @@ Context decides. A modal verb with a present infinitive and a reason in the sent
 - Claim: *sollen* (what others say), *wollen* (what someone says about themselves).
 - Past: modal verb + past participle + *haben* or *sein*, at the end of the sentence (*muss … gewesen sein*).
 - *Futur II* (*werden* + past infinitive) is a guess about the past, often with *wohl* or *sicher*.
-- A past infinitive after a modal verb always means the second meaning.
+- A past infinitive after a modal verb almost always means the second meaning.
 :::
 
 :::{admonition} Common mistakes
