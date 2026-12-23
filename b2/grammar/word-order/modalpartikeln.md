@@ -62,7 +62,7 @@ A stressed *doch* answers a negative question: *Kommst du nicht? Doch!* An unstr
 :track: b2/grammar/modalpartikeln
 :presenters: lukas
 :title: „ja“ und „aber“
-:title-en: "ja" & "aber"
+:title-en: ‘ja’ & ‘aber’
 :tags: word order, feelings
 
 Ich bin ja nicht von hier.
@@ -122,7 +122,7 @@ Komm {adv}`doch` mit!
 :track: b2/grammar/modalpartikeln-doch
 :presenters: deniz
 :title: „doch“
-:title-en: "doch"
+:title-en: ‘doch’
 :tags: word order, feelings
 
 Ich habe doch gestern schon gesagt, dass ich frei habe.
@@ -179,7 +179,7 @@ Kannst du mir {adv}`mal` helfen?
 :track: b2/grammar/modalpartikeln-mal
 :presenters: lana
 :title: „mal“
-:title-en: "mal"
+:title-en: ‘mal’
 :tags: word order, politeness
 
 Ich schaue mal kurz in meine Tasche.
@@ -243,7 +243,7 @@ Wo ist {adv}`denn` mein Ausweis?
 :track: b2/grammar/modalpartikeln-denn
 :presenters: roman
 :title: „denn“
-:title-en: "denn"
+:title-en: ‘denn’
 :tags: word order, feelings
 
 Was soll ich denn jetzt machen?
@@ -303,7 +303,7 @@ So ist das {adv}`eben`.
 :track: b2/grammar/modalpartikeln-eben-halt
 :presenters: max
 :title: „eben“ und „halt“
-:title-en: "eben" & "halt"
+:title-en: ‘eben’ & ‘halt’
 :tags: word order, feelings
 
 Ich bin eben ein Morgenmuffel.
@@ -363,7 +363,7 @@ Wo wohnst du {adv}`eigentlich`?
 :track: b2/grammar/modalpartikeln-eigentlich
 :presenters: emilia
 :title: „eigentlich“
-:title-en: "eigentlich"
+:title-en: ‘eigentlich’
 :tags: word order, feelings
 
 Ich wollte eigentlich früher da sein.
@@ -423,7 +423,7 @@ Du schaffst das {adv}`schon`.
 :track: b2/grammar/modalpartikeln-schon
 :presenters: lina
 :title: „schon“
-:title-en: "schon"
+:title-en: ‘schon’
 :tags: word order, feelings
 
 Ich schaffe das schon.

@@ -45,7 +45,7 @@ German needs something before the verb in a statement. When the {term}`subject` 
 :track: b2/grammar/das-wort-es
 :presenters: sarah
 :title: „es“ im Vorfeld
-:title-en: "es" in first position
+:title-en: ‘es’ in first position
 :tags: pronoun, word order
 
 Es kamen gestern viele Patienten in die Praxis.
@@ -105,7 +105,7 @@ Ich finde {pronoun}`es` wichtig, früh anzufangen.
 :track: b2/grammar/das-wort-es-nebensatz
 :presenters: emilia
 :title: „es“ als Hinweis auf einen Nebensatz
-:title-en: "es" pointing to a clause
+:title-en: ‘es’ pointing to a clause
 :tags: pronoun, subordinate clause
 
 Es freut mich, dass du kommst.

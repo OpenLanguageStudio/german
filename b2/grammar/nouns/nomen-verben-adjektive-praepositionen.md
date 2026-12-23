@@ -274,7 +274,7 @@ Ich bin stolz {adv}`darauf`, dass wir das geschafft haben.
 :track: b2/grammar/nomen-verben-adjektive-praepositionen-darauf
 :presenters: max
 :title: „da(r)-“ nach Adjektiv und Nomen
-:title-en: "da(r)-" after adjectives & nouns
+:title-en: ‘da(r)-’ after adjectives & nouns
 :tags: preposition, subordinate clause
 
 Ich bin stolz darauf, dass wir das geschafft haben.

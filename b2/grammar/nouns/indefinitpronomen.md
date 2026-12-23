@@ -42,7 +42,7 @@ The *irgend-* words are indefinite pronouns and adverbs for a person, a thing, a
 :track: b2/grammar/indefinitpronomen
 :presenters: roman
 :title: „irgendwer“ und „irgendjemand“
-:title-en: "irgendwer" & "irgendjemand"
+:title-en: ‘irgendwer’ & ‘irgendjemand’
 :tags: pronoun
 
 Irgendwer hat meine Kamera genommen.
@@ -99,7 +99,7 @@ Ich suche {pronoun}`irgendetwas` Schönes für meine Mutter.
 :track: b2/grammar/indefinitpronomen-irgendetwas
 :presenters: deniz
 :title: „irgendetwas“
-:title-en: "irgendetwas"
+:title-en: ‘irgendetwas’
 :tags: pronoun
 
 Ich suche irgendetwas Schönes für meine Mutter.
@@ -159,7 +159,7 @@ Ich habe meinen Schlüssel {adv}`irgendwo` verloren.
 :track: b2/grammar/indefinitpronomen-irgendwo
 :presenters: roman
 :title: „irgendwo“, „irgendwohin“ und „irgendwoher“
-:title-en: "irgendwo", "irgendwohin" & "irgendwoher"
+:title-en: ‘irgendwo’, ‘irgendwohin’ & ‘irgendwoher’
 :tags: pronoun
 
 Ich habe meinen Schlüssel irgendwo verloren.
@@ -219,7 +219,7 @@ Ich schaffe das {adv}`irgendwie`.
 :track: b2/grammar/indefinitpronomen-irgendwann
 :presenters: sam
 :title: „irgendwann“ und „irgendwie“
-:title-en: "irgendwann" & "irgendwie"
+:title-en: ‘irgendwann’ & ‘irgendwie’
 :tags: pronoun, time and dates
 
 Irgendwann möchte ich eine eigene App bauen.
@@ -279,7 +279,7 @@ Ich finde mein Skizzenbuch {adv}`nirgends`.
 :track: b2/grammar/indefinitpronomen-nirgends
 :presenters: max
 :title: „nirgends“ und „nirgendwo“
-:title-en: "nirgends" & "nirgendwo"
+:title-en: ‘nirgends’ & ‘nirgendwo’
 :tags: pronoun
 
 Ich finde mein Skizzenbuch nirgends.
@@ -339,7 +339,7 @@ So etwas kann {pronoun}`einem` passieren.
 :track: b2/grammar/indefinitpronomen-man
 :presenters: maria
 :title: „man“ im Akkusativ und Dativ
-:title-en: "man" in the accusative & dative
+:title-en: ‘man’ in the accusative & dative
 :tags: pronoun, accusative case
 
 Das freut einen.

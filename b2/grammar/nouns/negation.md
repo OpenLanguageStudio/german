@@ -42,7 +42,7 @@ Ich bin ganz {adj}`unsicher`, ob das stimmt.
 :track: b2/grammar/negation
 :presenters: lina
 :title: „un-“
-:title-en: "un-"
+:title-en: ‘un-’
 :tags: negation, adjective
 
 Ich bin ganz unsicher, ob das stimmt.
@@ -102,7 +102,7 @@ Es war nur ein {noun}`Missverständnis`.
 :track: b2/grammar/negation-miss
 :presenters: tobias
 :title: „miss-“
-:title-en: "miss-"
+:title-en: ‘miss-’
 :tags: negation
 
 Ich habe das leider missverstanden.
@@ -222,7 +222,7 @@ Der Test war {adj}`schmerzlos`.
 :track: b2/grammar/negation-los-frei-leer
 :presenters: sarah
 :title: „-los“, „-frei“ und „-leer“
-:title-en: "-los", "-frei" & "-leer"
+:title-en: ‘-los’, ‘-frei’ & ‘-leer’
 :tags: negation, adjective
 
 Der Mann ist seit Monaten arbeitslos.
@@ -282,7 +282,7 @@ Die {noun}`Nichtbeachtung` der Regeln kostet Geld.
 :track: b2/grammar/negation-nicht
 :presenters: roman
 :title: „Nicht-“ in Zusammensetzungen
-:title-en: "Nicht-" in compounds
+:title-en: ‘Nicht-’ in compounds
 :tags: negation, word order
 
 Ich bin Nichtraucher.
