@@ -16,7 +16,7 @@ myst:
 
 Cancelling a contract by email is short and factual. The email names the contract and the date, and it asks for a written confirmation.
 
-The email says which contract is meant, with the customer number, and from when it ends. It asks for a confirmation in writing, and where a direct debit exists, it withdraws that too. An ordinary cancellation on time needs no reason. Words such as *Gebrauch machen von* and *Widerruf* belong to formal German, and they are [noun-verb phrases](#b2-grammar-nomen-verb-verbindungen). The spoken side is [Cancel a contract](#b2-how-to-cancel-a-contract), and the same goal at the counter is [Cancelling the gym](#b2-topics-cancelling-the-gym). Asking before signing is [Questions about a contract](#b2-writing-email-formal-14). The shorter step below is a B1 [email to a provider](#b1-writing-email-formal-8).
+The email says which contract is meant, with the customer number, and from when it ends. It asks for a confirmation in writing, and where a direct debit exists, it withdraws that too. An ordinary cancellation on time needs no reason. *Gebrauch machen von* is a [noun-verb phrase](#b2-grammar-nomen-verb-verbindungen), and *widerrufen* ("withdraw") belongs to formal German. The spoken side is [Cancel a contract](#b2-how-to-cancel-a-contract), and the same goal at the counter is [Cancelling the gym](#b2-topics-cancelling-the-gym). Asking before signing is [Questions about a contract](#b2-writing-email-formal-14). The shorter B1 follow-up emails are in [Confirming and following up](#b1-writing-email-formal-8).
 
 ## Building blocks
 
@@ -110,7 +110,7 @@ Arun Mehta
 
 : Thank you for the friendly service in the last few years.
 
-: Yours sincerely,
+: Yours faithfully,
 : Arun Mehta
 :::
 
@@ -120,7 +120,7 @@ Arun Mehta
 Maria cancels her printed newspaper. She reads it online now, and she withdraws the direct debit on the same date.
 :::
 
-Maria quotes the contract, *Die Kündigung ist bis zum … einzureichen*, and says that she has kept the date. That is a [passive alternative](#b2-grammar-passiv-und-passiversatzformen) with *sein + zu*. The direct debit is withdrawn in a separate sentence, with the date in it.
+Maria quotes the deadline from the contract, *Die Kündigung ist bis zum … einzureichen*. That is a [passive alternative](#b2-grammar-passiv-und-passiversatzformen) with *sein + zu*. The direct debit is withdrawn in a separate sentence, with the date in it.
 
 :::{audio-examples}
 :track: b2/writing/email-formal-16-newspaper
