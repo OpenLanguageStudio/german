@@ -5,7 +5,7 @@ tags: [subordinate clause, conjunction]
 myst:
   html_meta:
     description: "German clauses of manner at B2: indem and dadurch, dass for how something is done, how to choose between them, and indem or in dem."
-    keywords: "clauses of manner, modalsätze, indem, dadurch dass, indem or in dem, by doing something in german"
+    keywords: "clauses of manner, how something is done, indem, dadurch dass, indem or in dem, by doing"
     "property=og:title": "Modalsätze: Clauses of manner"
     "property=og:description": "German clauses of manner at B2: indem and dadurch, dass for how something is done, how to choose between them, and indem or in dem."
     "property=og:type": "article"
@@ -21,8 +21,8 @@ A clause of manner turns a method into a clause: not only what happened, but how
 
 :::{ol-examples}
 :presenters: arun
-Wir sparen Strom, {conj}`indem` wir die Anlage nachts {verb}`abschalten`.
-: We save electricity by switching off the system at night.
+Ich spare Strom, {conj}`indem` ich nachts die Anlage {verb}`abschalte`.
+: I save electricity by switching off the system at night.
 :::
 
 :::{admonition} Prerequisites
@@ -77,17 +77,20 @@ Ihr lernt am schnellsten, indem ihr selbst Anlagen baut.
 Sie sparen Zeit, indem sie die Arbeit gut planen.
 : They save time by planning the work well.
 
-Man lernt Deutsch, indem man viel spricht.
-: You learn German by speaking a lot.
-
 Indem wir die Fenster abdichten, sparen wir Heizkosten.
 : By sealing the windows, we save heating costs.
 
 Indem ich zuhöre, verstehe ich die Menschen besser.
 : By listening, I understand people better.
 
-Er hat mich überzeugt, indem er die Zahlen gezeigt hat.
-: He convinced me by showing the figures.
+Wir sparen Strom, indem wir die Lichter ausschalten.
+: We save electricity by switching off the lights.
+
+Ich lerne Deutsch, indem ich viel lese.
+: I learn German by reading a lot.
+
+Das ist das Büro, in dem ich arbeite.
+: This is the office where I work.
 :::
 
 ## *dadurch, dass*
@@ -159,11 +162,14 @@ Dadurch, dass wir früher anfangen, werden wir pünktlich fertig.
 
 :::{ol-examples}
 :presenters: tobias
-Wir sparen Strom, {conj}`indem` wir die Lichter {verb}`ausschalten`.
-: We save electricity by switching off the lights.
-
 Wir sparen Strom {conj}`dadurch, dass` wir die Lichter {verb}`ausschalten`.
 : We save electricity because we switch off the lights.
+:::
+
+:::{ol-examples}
+:presenters: arun
+Wir sparen Strom, {conj}`indem` wir die Lichter {verb}`ausschalten`.
+: We save electricity by switching off the lights.
 :::
 
 When a person acts, both forms are correct, and *indem* is shorter and more common. To say what someone does *without* a step, use the [infinitive connectors](#b2-grammar-infinitivkonnektoren).
