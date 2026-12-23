@@ -29,7 +29,7 @@ myst:
 | {stack}`angewiesen auf + Akk. \| reliant on`¹ | Ohne Auto bin ich {prep}`auf` den Bus angewiesen. |
 | {stack}`einverstanden mit + Dat. \| okay with, in agreement with` | Ich bin {prep}`mit` dem Termin einverstanden. |
 
-¹ Both mean "dependent". *Angewiesen auf* means you need it and can't do without: *Ich bin auf das Auto angewiesen.*
+¹ Both mean "dependent". *Angewiesen auf* means you need it and can't do without.
 
 :::{audio-examples}
 :track: b2/vocabulary/prepositional-adjectives-1
@@ -105,8 +105,8 @@ Dieses Wetter ist typisch für Berlin.
 Wofür ist die Currywurst typisch?
 : What is the Currywurst typical of?
 
-Dafür ist sie typisch: schnell, günstig und satt.
-: It's typical of that: quick, cheap and filling.
+Sie ist vor allem für Berlin typisch.
+: It's typical of Berlin above all.
 
 Das ist typisch für ihn.
 : That's typical of him.
@@ -115,7 +115,7 @@ Eine für Berlin typische Spezialität ist die Currywurst.
 : A speciality typical of Berlin is the Currywurst.
 
 Ich bin mit der Arbeit zufrieden.
-: I'm satisfied with my work.
+: I'm satisfied with the work.
 
 Womit bist du zufrieden?
 : What are you satisfied with?
@@ -130,7 +130,7 @@ Er ist ein mit seinem Leben zufriedener Mann.
 : He's a man satisfied with his life.
 
 Ich bin von dem neuen Rezept überzeugt.
-: I'm convinced of the new recipe.
+: I'm convinced by the new recipe.
 
 Wovon bist du überzeugt?
 : What are you convinced of?
@@ -141,8 +141,8 @@ Davon bin ich nicht überzeugt.
 Sie ist davon überzeugt, dass es klappt.
 : She's convinced it will work.
 
-Er ist ein von seinem Kaffee überzeugter Barista.
-: He's a barista who's convinced of his coffee.
+Er ist ein Barista, der von seinem Kaffee überzeugt ist.
+: He's a barista who's convinced by his coffee.
 
 Das ist von der Jahreszeit abhängig.
 : That depends on the season.
