@@ -115,6 +115,8 @@ Ein Hotel darf eine Baustelle nebenan nicht einfach verschweigen.
 : A hotel may not simply conceal a building site next door.
 Wer einen Mangel bemerkt, sollte ihn sofort der Reiseleitung melden.
 : Anyone who notices a defect should report it to the tour guide straight away.
+Eine Familie aus unserem Haus hat letztes Jahr erlebt, dass der Lärm die Erholung stark gemindert hat.
+: A family from our building experienced last year that the noise greatly reduced the rest they were after.
 Die Reiseleitung vor Ort schreibt die Beschwerde meistens auf.
 : The tour guide on site usually writes the complaint down.
 Ohne diese Meldung kann der Veranstalter später sagen, er habe nichts gewusst.
@@ -125,6 +127,8 @@ Nach der Reise schreibt man dem Reiseveranstalter und nennt eine Frist für die 
 : After the trip you write to the tour operator and set a deadline for the answer.
 Ein Anspruch auf Minderung verjährt nicht sofort, aber man sollte nicht zu lange warten.
 : A claim to a reduction doesn't lapse at once, but you shouldn't wait too long.
+Der Familie hat nach dem Urlaub ein Teil des Preises zugestanden, und der Veranstalter hat das anerkannt.
+: After the holiday the family was entitled to part of the price, and the operator acknowledged that.
 Häufig zahlt der Veranstalter einen Teil des Preises als Rückerstattung zurück.
 : The operator often pays part of the price back as a refund.
 Die Rückerstattung kommt meistens auf das Konto, von dem man bezahlt hat.
@@ -155,6 +159,8 @@ Wenn der Prospekt Ruhe und Meerblick verspricht, will man genau das auch bekomme
 : If the brochure promises peace and a sea view, you want to get exactly that.
 Hat der Veranstalter das nicht gehalten, entspricht die Reise nicht dem Vertrag.
 : If the operator hasn't kept that, the trip doesn't correspond to the contract.
+Ein Zimmer hat der Beschreibung im Prospekt einmal nicht entsprochen, und ich habe es sofort gemeldet.
+: Once a room didn't match the description in the brochure, and I reported it immediately.
 Ein Urlauber, dem ein Zimmer ohne Meerblick zugewiesen wurde, hat das Recht auf Minderung.
 : A holidaymaker who was assigned a room without a sea view has the right to a reduction.
 Bei Halbpension wiederum dürfen Getränke extra kosten, wenn der Vertrag nichts anderes sagt.

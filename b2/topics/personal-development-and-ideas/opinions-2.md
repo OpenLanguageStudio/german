@@ -61,6 +61,8 @@ Am Anfang steht fast immer eine Behauptung, die jemand einfach in den Raum stell
 : At the start there is almost always a claim that someone simply puts out there.
 Eine Behauptung wird erst dann stark, wenn man sie begründet.
 : A claim only becomes strong once you give reasons for it.
+Eine Schülerin hat ihre Meinung neulich so gut begründet, dass die ganze Klasse still wurde.
+: One pupil recently gave her opinion such good reasons that the whole class went quiet.
 In einem guten Aufsatz steht die These ganz am Anfang, am besten in einem einzigen Satz.
 : In a good essay the thesis stands right at the start, ideally in a single sentence.
 Eine These wie diese muss man dann im Verlauf des Textes beweisen.
