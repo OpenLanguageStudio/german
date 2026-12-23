@@ -26,7 +26,7 @@ Full agreement is short and warm. *Da bin ich ganz Ihrer Meinung* is the formal 
 |---|---|
 | {stack}`Da bin ich ganz Ihrer Meinung. \| I'm entirely of your opinion.` | with *du*: *Da bin ich ganz deiner Meinung.* |
 | {stack}`Das sehe ich genauso. \| I see it exactly the same way.` | the same for *Sie* and *du* |
-| {stack}`Da muss ich Ihnen recht geben. \| I have to agree with you there.` | with *du*: *Da muss ich dir recht geben.*; *recht* is written small |
+| {stack}`Da muss ich Ihnen recht geben. \| I have to agree with you there.` | with *du*: *Da muss ich dir recht geben.*; *recht* is usually written small |
 
 :::{ol-examples}
 :presenters: emilia
@@ -102,7 +102,7 @@ Most real answers are partly yes. *Da ist schon was dran, aber …* admits that 
 :mode: examples
 :presenters: sam
 :title: Teilweise zustimmen
-:title-en: Saying yes with a but
+:title-en: Agreeing in part
 :tags: opinions, informal
 
 Da ist was dran, aber das gilt nicht für alle.
@@ -132,8 +132,8 @@ Im Prinzip ja, aber ich würde es anders machen.
 Im Prinzip ja, aber nicht sofort.
 : In principle yes, but not right away.
 
-Im Prinzip stimme ich dir zu, aber nur zur Hälfte.
-: In principle I agree with you, but only half.
+Im Prinzip stimme ich dir zu, aber nicht in allen Punkten.
+: In principle I agree with you, but not on every point.
 
 Im Prinzip ja, aber das lässt sich nicht überall umsetzen.
 : In principle yes, but that can't be put into practice everywhere.
@@ -225,7 +225,7 @@ Contradiction needs a frame that keeps the tone even. *Da muss ich Ihnen widersp
 :mode: examples
 :presenters: maria
 :title: Höflich widersprechen
-:title-en: Contradicting with care
+:title-en: Contradicting politely
 :tags: opinions, formal
 
 Da muss ich Ihnen widersprechen.
@@ -273,7 +273,7 @@ Ich sehe das etwas anders, wenn ich ehrlich bin.
 
 ## Taking the edge off
 
-Small words do much of the work. *Schon*, *eigentlich* and *doch* can soften a disagreement, and *würde* turns a statement into a suggestion. *Das stimmt schon, aber …* grants the claim before the *aber* corrects it. *Das ist eigentlich nicht ganz richtig* makes a correction sound like an observation. *Doch* in *Das ist doch nicht so einfach* appeals to common ground. How these words work is in [Modal particles](#b2-grammar-modalpartikeln).
+Small words do much of the work. *Schon*, *eigentlich* and *doch* can soften a disagreement, and *würde* turns a statement into a suggestion. *Das stimmt schon, aber …* grants the claim before the *aber* corrects it. *Das ist eigentlich nicht ganz richtig* makes a correction sound like an observation. *Doch* in *Das ist doch nicht so einfach* appeals to common ground. Next to a blunt word, *doch* sharpens instead, which is why *Das ist doch Unsinn* sounds rude. How these words work is in [Modal particles](#b2-grammar-modalpartikeln).
 
 | Phrase | Notes |
 |---|---|
@@ -287,7 +287,7 @@ Small words do much of the work. *Schon*, *eigentlich* and *doch* can soften a d
 :mode: examples
 :presenters: roman
 :title: Den Widerspruch abmildern
-:title-en: Taking the edge off
+:title-en: Softening the disagreement
 :tags: opinions, politeness
 
 Das stimmt schon, aber es gibt Ausnahmen.
@@ -317,8 +317,8 @@ Das ist doch nicht so einfach.
 Das ist doch eine Frage des Geschmacks.
 : That's a question of taste, though.
 
-Das kann man doch so nicht sagen.
-: You can't say that, though.
+Es gibt doch auch andere Möglichkeiten.
+: There are other options too, after all.
 
 Ich würde das anders sehen.
 : I would see that differently.
@@ -348,7 +348,7 @@ A good disagreement also knows when to give way. *Das ist ein berechtigter Einwa
 :mode: examples
 :presenters: sarah
 :title: Einen guten Punkt anerkennen
-:title-en: Giving credit where it's due
+:title-en: Acknowledging a good point
 :tags: opinions, politeness
 
 Das ist ein berechtigter Einwand.
