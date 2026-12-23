@@ -31,7 +31,7 @@ A story needs an invitation. *Hab ich dir schon mal erzählt, wie …?* is the s
 :::{ol-examples}
 :presenters: emilia
 Hab ich dir schon mal erzählt, wie ich im Nachtzug den falschen Wagen erwischt habe?
-: Did I ever tell you how I got on the wrong carriage in the night train?
+: Did I ever tell you how I got on the wrong carriage on the night train?
 
 Du wirst es nicht glauben, aber der Schaffner war mein alter Lehrer.
 : You won't believe it, but the conductor was my old teacher.
@@ -46,7 +46,7 @@ Du wirst es nicht glauben, aber der Schaffner war mein alter Lehrer.
 :tags: the past, informal
 
 Hab ich dir schon mal erzählt, wie ich im Nachtzug den falschen Wagen erwischt habe?
-: Did I ever tell you how I got on the wrong carriage in the night train?
+: Did I ever tell you how I got on the wrong carriage on the night train?
 
 Hab ich dir schon mal erzählt, wie ich in Wien meinen Rucksack verloren habe?
 : Did I ever tell you how I lost my backpack in Vienna?
@@ -102,7 +102,7 @@ At the high point, a story switches to the present tense. *Ich stehe also da, un
 :mode: examples
 :presenters: deniz
 :title: Der Höhepunkt im Präsens
-:title-en: Telling the big moment now
+:title-en: The high point in the present tense
 :tags: the past, informal
 
 Ich stehe also da, und der Kaffee läuft über.
@@ -133,10 +133,10 @@ Ich öffne also die Tür, und da steht meine Oma.
 : So I open the door, and there stands my grandma.
 
 Ich drehe mich um, und er ist weg.
-: So I turn round, and he's gone.
+: I turn round, and he's gone.
 
 Und da kommt auf einmal die Polizei.
-: And then suddenly along comes the police.
+: And then suddenly along come the police.
 
 Und da kommt mein Chef um die Ecke.
 : And then my boss comes round the corner.
@@ -150,21 +150,21 @@ Und ich denke nur: Das darf doch nicht wahr sein.
 
 ## Quoting people
 
-Stories are lively when people speak. *Da meinte sie: „…“* and *Und er sagt: „…“* both quote in the present or the past. *Und er so: „…“* is the colloquial shortcut among friends, and it is not for writing. *Tat so, als ob …* describes how somebody acted, with a Konjunktiv II clause, as in [Comparison clauses](#b2-grammar-vergleichssaetze-als-ob). Quoting in a news report is different and covered in [Report what others said](#b2-how-to-report-what-others-said).
+Stories are lively when people speak. *Da meinte sie: „…“* quotes in the past, and *Und er sagt: „…“* quotes in the present. *Und er so: „…“* is the colloquial shortcut among friends, and it is not for writing. *Tat so, als ob …* describes how somebody acted, with a Konjunktiv II clause, as in [Comparison clauses](#b2-grammar-vergleichssaetze-als-ob). Passing on what someone said without quoting is covered in [Report what others said](#b2-how-to-report-what-others-said).
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Da meinte sie: „…“ \| Then she said: "…"` | *meinte* is the everyday verb of saying in stories |
 | {stack}`Und er sagt: „…“ \| And he says: "…"` | present tense quoting inside a past story |
 | {stack}`Und er so: „…“ \| And he's like: "…"` | {bdg-light}`colloquial`; no verb of saying |
-| {stack}`… tat so, als ob … \| … pretended that …` | *als ob* plus Konjunktiv II: *Er tat so, als ob er schliefe.* |
+| {stack}`… tat so, als ob … \| … pretended that …` | *als ob* plus Konjunktiv II, with the verb last |
 
 :::{audio-examples}
 :track: b2/how-to/tell-an-anecdote-quoting
 :mode: examples
 :presenters: roman
 :title: Menschen zitieren
-:title-en: Bringing the voices in
+:title-en: Quoting people
 :tags: the past, informal
 
 Da meinte sie: „Das ist mein Platz.“
@@ -206,7 +206,7 @@ Er tat so, als ob er nichts gehört hätte.
 Sie tat so, als ob sie schliefe.
 : She pretended to be asleep.
 
-Wir taten so, als ob wir uns nicht kannten.
+Wir taten so, als ob wir uns nicht kennen würden.
 : We pretended we didn't know each other.
 :::
 
@@ -216,7 +216,7 @@ The point deserves a drum roll. *Und jetzt kommt's: …* announces the twist, an
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Und jetzt kommt's: … \| And now comes the best bit: …` | *kommt's* for *kommt es*; a pause follows |
+| {stack}`Und jetzt kommt's: … \| And here it comes: …` | *kommt's* for *kommt es*; a pause follows |
 | {stack}`Das Beste war, … \| The best thing was …` | *war* is the past; *dass* is optional |
 
 :::{audio-examples}
@@ -224,32 +224,32 @@ The point deserves a drum roll. *Und jetzt kommt's: …* announces the twist, an
 :mode: examples
 :presenters: max
 :title: Auf die Pointe zusteuern
-:title-en: Setting up the punchline
+:title-en: Heading for the punchline
 :tags: the past, informal
 
 Und jetzt kommt's: Die Botschaft hatte an dem Tag geschlossen.
-: And now comes the best bit: The embassy was closed that day.
+: And here it comes: The embassy was closed that day.
 
 Und jetzt kommt's: Ich hatte nicht einmal Geld für ein Taxi.
-: And now comes the best bit: I didn't even have money for a taxi.
+: And here it comes: I didn't even have money for a taxi.
 
 Und jetzt kommt's: Der Kellner hat den ganzen Abend nichts gemerkt.
-: And now comes the best bit: The waiter didn't notice anything all evening.
+: And here it comes: The waiter didn't notice anything all evening.
 
 Und jetzt kommt's: Die Rechnung war falsch, und zwar zu unseren Gunsten.
-: And now comes the best bit: The bill was wrong, and in our favour.
+: And here it comes: The bill was wrong, and in our favour.
 
 Und jetzt kommt's: Es war gar nicht mein Koffer.
-: And now comes the best bit: It wasn't my suitcase at all.
+: And here it comes: It wasn't my suitcase at all.
 
 Und jetzt kommt's: Der Beamte sprach besser Deutsch als ich.
-: And now comes the best bit: The official spoke better German than I did.
+: And here it comes: The official spoke better German than I did.
 
 Und jetzt kommt's: Wir hatten dasselbe Hemd an.
-: And now comes the best bit: We were wearing the same shirt.
+: And here it comes: We were wearing the same shirt.
 
 Und jetzt kommt's: Zwei Tage später stand dasselbe in der Zeitung.
-: And now comes the best bit: Two days later the same thing was in the newspaper.
+: And here it comes: Two days later the same thing was in the newspaper.
 
 Das Beste war, dass er sich auch noch bedankt hat.
 : The best thing was that he even thanked us.
@@ -276,7 +276,7 @@ Even good storytellers lose the thread. *Wo war ich stehen geblieben?* asks for 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Wo war ich stehen geblieben? \| Where was I?` | literally "Where had I stopped?"; *stehen bleiben* in the Perfekt |
+| {stack}`Wo war ich stehen geblieben? \| Where was I?` | literally "Where had I stopped?"; *stehen bleiben* in the Plusquamperfekt |
 | {stack}`Lange Rede, kurzer Sinn: … \| To cut a long story short: …` | a fixed phrase; the result follows after the colon |
 
 :::{audio-examples}
@@ -284,7 +284,7 @@ Even good storytellers lose the thread. *Wo war ich stehen geblieben?* asks for 
 :mode: examples
 :presenters: lukas
 :title: Den Faden verlieren und wiederfinden
-:title-en: Back on the thread
+:title-en: Losing and finding the thread
 :tags: the past, informal
 
 Wo war ich stehen geblieben?
