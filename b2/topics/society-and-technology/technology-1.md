@@ -53,7 +53,7 @@ myst:
 :title-en: Technology
 :tags: science
 
-Ich arbeite als Softwareentwickler bei Anpfiff in Friedrichshain, und Technik begeistert mich nach Feierabend genauso wie im Büro.
+Ich arbeite als Softwareentwickler bei Anpfiff in Friedrichshain und Technik begeistert mich nach Feierabend genauso wie im Büro.
 : I work as a software developer at Anpfiff in Friedrichshain, and technology excites me after work just as much as in the office.
 
 Wir haben eine App entwickelt, mit der man Fußballplätze buchen kann.
@@ -74,7 +74,7 @@ Ein Algorithmus ist eigentlich nur eine genaue Anleitung, wie man ein Problem Sc
 Man kann ihn mit einem Kochrezept vergleichen, nur dass der Computer sich genau daran hält.
 : You can compare it with a recipe, except that the computer sticks to it exactly.
 
-Die erste Version habe ich an einem Wochenende programmiert, und sie war noch ziemlich schlecht.
+Die erste Version habe ich an einem Wochenende programmiert und sie war noch ziemlich schlecht.
 : I programmed the first version over a weekend, and it was still pretty bad.
 
 Die Digitalisierung hat in den letzten Jahren fast jeden Beruf verändert.
@@ -95,7 +95,7 @@ Zum Glück haben wir das System so aufgebaut, dass es bei einem Fehler weiterlä
 Fortschritt in der Technik bedeutet nicht immer, dass alles einfacher wird.
 : Progress in technology does not always mean that everything gets easier.
 
-Oft ersetzt eine neue Lösung die alte, und man muss alles neu lernen.
+Oft ersetzt eine neue Lösung die alte und man muss alles neu lernen.
 : Often a new solution replaces the old one, and you have to learn everything again.
 
 Roboter haben in Fabriken viele schwere Arbeiten ersetzt.
@@ -137,7 +137,7 @@ Ein Erfinder hat selten nur eine Idee, meistens baut er auf den Ideen anderer au
 Manche Erfindung wird erst Jahre später richtig nützlich.
 : Some inventions only become really useful years later.
 
-Das Internet war zuerst ein Netzwerk für Forscher, und heute benutzt es fast jeder.
+Das Internet war zuerst ein Netzwerk für Forscher und heute benutzt es fast jeder.
 : The internet was at first a network for researchers, and today almost everybody uses it.
 
 Technologie ist nie gut oder schlecht: Es kommt darauf an, was man damit macht.
@@ -149,10 +149,10 @@ In den letzten Jahren hat sich die Technologie hinter automatischen Übersetzung
 Beim Deutschlernen helfe ich mir damit, aber ich traue ihr nicht blind.
 : When learning German I use it as a help, but I don't trust it blindly.
 
-Bei uns zu Hause saugt ein Roboter den Boden, und Sarah findet das genauso praktisch wie unheimlich.
+Bei uns zu Hause saugt ein Roboter den Boden und Sarah findet das genauso praktisch wie unheimlich.
 : At our place a robot vacuums the floor, and Sarah finds that just as practical as it is eerie.
 
-In der Medizin wird Technik schon lange eingesetzt, und das finde ich gut.
+In der Medizin wird Technik schon lange eingesetzt und das finde ich gut.
 : In medicine technology has been used for a long time, and I think that's good.
 
 Als Entwickler weiß ich aber auch: Jede Software hat Fehler, egal wie gut sie getestet wurde.
@@ -167,7 +167,7 @@ Mein Kollege Lukas lernt gerade, wie man ein Netzwerk gegen Angriffe schützt.
 In Australien sind die Entfernungen riesig, deshalb ist dort die Technik für Telefon und Internet auf dem Land besonders wichtig.
 : In Australia the distances are huge, which is why the technology for phone and internet in the countryside is especially important there.
 
-Meine Eltern in Sydney rufen mich zum Frühstück an, und die Verbindung ist fast so gut, als säßen sie im Nebenzimmer.
+Meine Eltern in Sydney rufen mich zum Frühstück an und die Verbindung ist fast so gut, als säßen sie im Nebenzimmer.
 : My parents in Sydney call me at breakfast, and the connection is almost as good as if they were sitting in the next room.
 
 Vor zwanzig Jahren wäre das eine kleine Sensation gewesen.
@@ -200,10 +200,10 @@ Das erkläre ich auch Lukas, der am liebsten alles sofort ausprobiert.
 Er lacht und sagt, am Ende brauche jeder Algorithmus trotzdem einen Menschen, der den Kaffee kocht.
 : He laughs and says that in the end every algorithm still needs a person who makes the coffee.
 
-Das ist leider wahr, und meistens koche ich ihn.
+Das ist leider wahr und meistens koche ich ihn.
 : Unfortunately that's true, and most of the time I make it.
 
-Am Sonntag spielen wir Fußball, und dann bleibt das Handy in der Tasche.
+Am Sonntag spielen wir Fußball und dann bleibt das Handy in der Tasche.
 : On Sunday we play football, and then the phone stays in the bag.
 
 :::
