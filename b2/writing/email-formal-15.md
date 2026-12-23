@@ -190,6 +190,7 @@ Hausarztpraxis Steglitz
 :::{related-articles}
 a2-writing-email-informal-4
 b1-how-to-organise-an-event-together
+b2-grammar-infinitivkonnektoren
 :::
 
 <!-- OL-S44 bent: the B2 Formal Writing album needs three formal emails per theme, as on A1, A2 and B1 (Lex, 2026-12-23, b2-decisions.md) -->

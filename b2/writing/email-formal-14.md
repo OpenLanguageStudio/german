@@ -191,6 +191,7 @@ Arun Mehta
 :::{related-articles}
 a2-writing-email-formal-7
 b1-writing-email-formal-8
+b2-grammar-passiv-und-passiversatzformen
 :::
 
 <!-- OL-S44 bent: the B2 Formal Writing album needs three formal emails per theme, as on A1, A2 and B1 (Lex, 2026-12-23, b2-decisions.md) -->
