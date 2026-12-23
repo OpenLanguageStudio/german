@@ -23,7 +23,7 @@ myst:
 | {stack}`damalig- \| of that time, then` | Der {adj}`damalige` Chef war streng. |
 | {stack}`endgültig \| final` | Das ist meine {adj}`endgültige` Entscheidung. |
 | {stack}`langfristig \| long-term` | Das ist ein {adj}`langfristiger` Plan. |
-| {stack}`dauerhaft \| lasting, permanent` | Die Stelle ist {adj}`dauerhaft`. |
+| {stack}`dauerhaft \| lasting, permanent` | Die neue Stelle ist {adj}`dauerhaft`, nicht befristet. |
 | {stack}`zukünftig \| future` | Unsere {adj}`zukünftigen` Nachbarn sind nett. |
 | {stack}`kurzfristig \| short-term, at short notice` | Der Termin wurde {adj}`kurzfristig` abgesagt. |
 | {stack}`gegenwärtig \| current, present` | Die {adj}`gegenwärtige` Lage ist schwierig. |
