@@ -54,7 +54,7 @@ myst:
 :title-en: Media and internet 3
 :tags: media
 
-Ich bin Grafiker bei einer kleinen Agentur, und wir denken jeden Tag über Plattformen nach.
+Ich bin Grafiker bei einer kleinen Agentur und wir denken jeden Tag über Plattformen nach.
 : I am a graphic designer at a small agency, and every day we think about platforms.
 
 Für jede Plattform braucht ein Kunde einen anderen Beitrag.
@@ -69,19 +69,19 @@ Die Nutzer scrollen schnell, deshalb muss ein Beitrag in zwei Sekunden auffallen
 Viele Leute haben den Beitrag geteilt, aber nur wenige haben ihn wirklich gelesen.
 : Many people shared the post, but only a few really read it.
 
-Unter jedem Beitrag stehen Kommentare, und manche sind freundlich, andere sehr unhöflich.
+Unter jedem Beitrag stehen Kommentare und manche sind freundlich, andere sehr unhöflich.
 : Under every post there are comments, and some are friendly, others very rude.
 
 Ich habe gelernt, dass man nicht auf jeden Kommentar antworten muss.
 : I have learned that you don't have to answer every comment.
 
-Ein Kunde hat einmal jeden einzelnen Kommentar kommentiert, und das hat nur noch mehr Streit gebracht.
+Ein Kunde hat einmal jeden einzelnen Kommentar kommentiert und das hat nur noch mehr Streit gebracht.
 : A client once commented on every single comment, and that only brought more arguments.
 
 Heute arbeiten viele Firmen mit Influencern zusammen.
 : Today many companies work together with influencers.
 
-Ein Influencer hat oft viele tausend Follower, und seine Meinung zählt für sie.
+Ein Influencer hat oft viele tausend Follower und seine Meinung zählt für sie.
 : An influencer often has many thousands of followers, and his opinion matters to them.
 
 Ob ein Influencer glaubwürdig ist, merkt man daran, ob er Werbung auch als Werbung kennzeichnet.
@@ -96,7 +96,7 @@ Wenn man sie einmal verloren hat, bekommt man sie nur schwer zurück.
 Dazu gehört auch der Datenschutz: Kunden wollen wissen, was mit ihren Daten passiert.
 : Data protection is part of that too: customers want to know what happens to their data.
 
-In der EU gelten dafür strenge Regeln, und jede Plattform muss sie beachten.
+In der EU gelten dafür strenge Regeln und jede Plattform muss sie beachten.
 : In the EU strict rules apply to this, and every platform has to observe them.
 
 Als Nutzer sollte man wissen, welche Informationen man freiwillig preisgibt.
@@ -105,14 +105,14 @@ Als Nutzer sollte man wissen, welche Informationen man freiwillig preisgibt.
 Privat lese ich Nachrichten lieber auf einer Nachrichtenseite als auf einer Plattform.
 : In my private life I prefer to read the news on a news site than on a platform.
 
-Die erste Meldung kommt oft von einer Nachrichtenagentur, und viele Zeitungen drucken sie fast gleich ab.
+Die erste Meldung kommt oft von einer Nachrichtenagentur und viele Zeitungen drucken sie fast gleich ab.
 : The first report often comes from a news agency, and many newspapers print it almost unchanged.
 
-Guter Journalismus erkennt man daran, dass er seine Quellen nennt.
+Guten Journalismus erkennt man daran, dass er seine Quellen nennt.
 : You recognise good journalism by the fact that it names its sources.
 
-Eine Quelle ist eine Person oder ein Dokument, von der eine Information stammt.
-: A source is a person or a document that a piece of information comes from.
+Eine Quelle ist die Stelle, von der eine Information stammt, zum Beispiel eine Person oder ein Dokument.
+: A source is the place that a piece of information comes from, for example a person or a document.
 
 Wenn keine Quelle genannt wird, werde ich misstrauisch.
 : When no source is named, I become suspicious.
@@ -120,7 +120,7 @@ Wenn keine Quelle genannt wird, werde ich misstrauisch.
 Letzte Woche hat in einer Gruppe jemand eine Falschmeldung verbreitet.
 : Last week somebody in a group spread a false report.
 
-Es ging um eine angebliche Sperrung der Brücke, und binnen einer Stunde haben es Hunderte geteilt.
+Es ging um eine angebliche Sperrung der Brücke und binnen einer Stunde haben es Hunderte geteilt.
 : It was about an alleged closure of the bridge, and within an hour hundreds had shared it.
 
 Eine Falschmeldung ist oft so geschrieben, dass sie Angst oder Wut auslöst.
@@ -192,10 +192,10 @@ Man kann neue Leute treffen, Ideen teilen und seine Arbeit zeigen.
 Ich habe selbst nur wenige Follower, aber meine Zeichnungen gefallen ihnen.
 : I only have a few followers myself, but they like my drawings.
 
-Samstags zeichne ich mit Deniz im Café, und die besten Skizzen zeige ich abends online.
+Samstags zeichne ich mit Deniz im Café und die besten Skizzen zeige ich abends online.
 : On Saturdays I draw with Deniz in the café, and in the evening I show the best sketches online.
 
-Manche Nutzer schreiben dann freundliche Kommentare, und das freut mich mehr als jede Zahl.
+Manche Nutzer schreiben dann freundliche Kommentare und das freut mich mehr als jede Zahl.
 : Some users then write friendly comments, and that pleases me more than any number.
 
 Ich versuche, mich nicht zu sehr von Zahlen leiten zu lassen.
