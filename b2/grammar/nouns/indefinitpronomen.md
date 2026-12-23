@@ -5,7 +5,7 @@ tags: [pronoun, word order]
 myst:
   html_meta:
     description: "German indefinite pronouns and adverbs at B2: irgendwer, irgendetwas, irgendwo, irgendwann, irgendwie, nirgends, and man as einen and einem."
-    keywords: "indefinite pronouns, irgendwer, irgendjemand, irgendetwas, irgendwo, irgendwann, irgendwie, nirgends, nirgendwo, man einen einem"
+    keywords: "indefinite pronouns, irgendwer, irgendjemand, irgendetwas, irgendwo, irgendwann, irgendwie, nirgends"
     "property=og:title": "Indefinitpronomen: Indefinite pronouns & adverbs"
     "property=og:description": "German indefinite pronouns and adverbs at B2: irgendwer, irgendetwas, irgendwo, irgendwann, irgendwie, nirgends, and man as einen and einem."
     "property=og:type": "article"
