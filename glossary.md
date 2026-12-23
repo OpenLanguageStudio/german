@@ -48,6 +48,9 @@ Two-way preposition : Wechselpräposition
 Conjunction : Konjunktion
   A word that joins words, phrases or clauses, such as and, but or because. *Example: Ich trinke Tee und du trinkst Kaffee.*
 
+Modal particle : Modalpartikel
+  A short unstressed word such as ja, doch or mal that adds the speaker's tone, and it has no direct English translation. *Example: Komm doch mit! (Come on, come with us!)*
+
 Question word : Fragewort
   A word that opens a question asking for information, such as who, what or where. *Example: Wo wohnst du? (Where do you live?)*
 
@@ -136,6 +139,9 @@ Verb stem : Verbstamm
 Prefix : Präfix
   A short piece at the front of a word that changes its meaning. *Example: an- in ankommen, to arrive.*
 
+Suffix : Suffix
+  A short piece at the end of a word that makes a new word from it, often of another word class. *Example: -ung in die Lösung, from lösen.*
+
 Regular verb : regelmäßiges Verb
   A verb that keeps its stem and follows the usual pattern in every form. *Example: machen, ich mache, ich habe gemacht.*
 
@@ -168,6 +174,9 @@ Imperative : Imperativ
 
 Passive voice : Passiv
   A sentence form that puts the thing affected first and says what happens to it, not who does it. *Example: Das Haus wird gebaut. (The house is being built.)*
+
+State passive : Zustandspassiv
+  A passive built with sein and a past participle, which describes the result of an action, not the action. *Example: Die Tür ist geschlossen. (The door is closed.)*
 ```
 
 ## Tenses and moods
@@ -199,6 +208,12 @@ Konjunktiv I : reported speech form
 
 Konjunktiv II : conditional form
   The verb form for polite requests, wishes and things that are not real. *Example: Ich hätte gern einen Kaffee. (I would like a coffee.)*
+
+Futur II : future perfect
+  The verb form built with werden and a past infinitive, used in German mostly to guess what has already happened. *Example: Er wird den Zug verpasst haben. (He has probably missed the train.)*
+
+Indirect speech : indirekte Rede
+  Passing on what someone else said without quoting their exact words, in formal German often with the Konjunktiv I. *Example: Sie sagt, sie habe keine Zeit. (She says she has no time.)*
 ```
 
 ## Comparing
@@ -243,6 +258,18 @@ Word order : Wortstellung
 
 Sentence bracket : Satzklammer
   The pattern where two parts of a German verb sit around the rest of the sentence, one in second place and one at the end. *Example: Ich habe gestern Pizza gegessen.*
+
+Middle field : Mittelfeld
+  The part of a sentence between the two parts of the sentence bracket, where objects, times and places go. *Example: Ich habe gestern meiner Schwester ein Buch gegeben.*
+
+Nominal style : Nominalstil
+  A formal way of writing that puts actions into nouns instead of verbs. *Example: nach dem Abschluss des Studiums (after finishing the degree).*
+
+Noun-verb phrase : Nomen-Verb-Verbindung
+  A fixed pair of a noun and a verb where the noun carries the meaning. *Example: eine Entscheidung treffen (to make a decision).*
+
+Extended participle phrase : erweitertes Partizipialattribut
+  A participle before a noun with words of its own between the article and the participle, common in formal writing. *Example: die seit Jahren steigenden Preise (the prices that have been rising for years).*
 
 Negation : Negation
   The way of saying that something is not the case, in German mostly with nicht or kein. *Example: Ich komme nicht. (I am not coming.)*
