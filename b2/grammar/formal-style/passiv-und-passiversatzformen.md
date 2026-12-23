@@ -5,7 +5,7 @@ tags: [auxiliary verb, past participle, formal]
 myst:
   html_meta:
     description: "Passive alternatives at B2: the passive with no subject, the Plusquamperfekt passive, sein + zu, sich lassen and -bar, and how to choose between them."
-    keywords: "passiversatzformen, passive alternatives, sein + zu + infinitive, sich lassen, passive with no subject, adjectives with -bar, passiv plusquamperfekt"
+    keywords: "passiversatzformen, passive alternatives, sein + zu + infinitive, sich lassen, passive with no subject, adjectives with -bar"
     "property=og:title": "Passiv und Passiversatzformen: Passive & its alternatives"
     "property=og:description": "Passive alternatives at B2: the passive with no subject, the Plusquamperfekt passive, sein + zu, sich lassen and -bar, and how to choose between them."
     "property=og:type": "article"
