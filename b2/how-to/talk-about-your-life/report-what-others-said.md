@@ -20,7 +20,7 @@ Passing on a simple message, *Er hat gesagt, dass …* and *Du sollst … zurüc
 
 ## Reporting verbs
 
-*Sagen* says nothing about how the speaker sees the claim. A better verb does. *Behaupten* hints at doubt, *zugeben* admits something unwelcome, and *versprechen* looks ahead. *Erwähnen* and *betonen* weigh how much space the point took. After these verbs, a statement follows with a comma, as in *Er behauptet, er habe nichts gewusst.*
+*Sagen* says nothing about how the speaker sees the claim. A better verb does. *Behaupten* hints at doubt, *zugeben* admits something unwelcome, and *versprechen* looks ahead. *Erwähnen* and *betonen* weigh how much space the point took. After these verbs, the statement follows after a comma, with or without *dass*.
 
 | Phrase | Notes |
 |---|---|
@@ -44,7 +44,7 @@ Sie gab zu, sie habe sich geirrt.
 :mode: examples
 :presenters: maria
 :title: Verben des Berichtens
-:title-en: Verbs for passing it on
+:title-en: Verbs of reporting
 :tags: media, formal
 
 Er behauptet, er habe nichts gewusst.
@@ -96,9 +96,9 @@ The Konjunktiv I marks a statement as someone else's. The forms are mostly *-e* 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Er sagt, er sei krank. \| He says he is ill.` | *sei* from *sein*; no *dass*, so the verb is second |
-| {stack}`Sie sagt, sie habe keine Zeit. \| She says she has no time.` | *habe* from *haben* |
-| {stack}`Er sagte, er komme später. \| He said he would come later.` | *komme* for *kommt*; the tense of the verb of saying doesn't matter |
+| {stack}`Er sagt, er sei … \| He says he is …` | *sei* from *sein*; no *dass*, so the verb is second |
+| {stack}`Sie sagt, sie habe … \| She says she has …` | *habe* from *haben* |
+| {stack}`Er sagte, er komme … \| He said he would come …` | *komme* for *kommt*; the tense of the verb of saying doesn't matter |
 
 :::{audio-examples}
 :track: b2/how-to/report-what-others-said-statements
@@ -153,13 +153,13 @@ Der Arzt sagte, ich solle viel trinken.
 
 ## Passing on questions and requests
 
-A question becomes an *ob* {term}`clause` or a clause with a question word: *Sie fragte, ob ich Zeit hätte*. The verb goes last. A request uses *solle*: *Er bat, man solle ihn zurückrufen*. The verbs of asking are *fragen*, *wissen wollen*, *bitten* and *auffordern*.
+A yes/no question becomes an *ob* {term}`clause`, and a question with a question word keeps that word. The verb goes last. A request uses *solle*. The verbs of asking are *fragen*, *wissen wollen*, *bitten* and *auffordern*.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Sie fragte, ob ich Zeit hätte. \| She asked whether I had time.` | *ob* clause; *hätte* because *habe* equals the indicative |
-| {stack}`Er wollte wissen, wann der Zug fahre. \| He wanted to know when the train was leaving.` | question word plus Konjunktiv I |
-| {stack}`Er bat, man solle ihn zurückrufen. \| He asked them to call him back.` | *solle* for a request; *man* stands for the person who is asked |
+| {stack}`Sie fragte, ob ich … hätte. \| She asked whether I had …` | *ob* clause; *hätte* because *habe* equals the indicative |
+| {stack}`Er wollte wissen, wann … \| He wanted to know when …` | question word plus Konjunktiv I |
+| {stack}`Er bat, man solle … \| He asked them to …` | *solle* for a request; *man* stands for the person who is asked |
 
 :::{audio-examples}
 :track: b2/how-to/report-what-others-said-questions
@@ -214,16 +214,16 @@ Der Lehrer bat, wir sollten leiser sein.
 
 ## Hearsay and doubtful claims
 
-*Soll … haben* reports what others say without saying whether it is true: *Er soll gekündigt haben* means that people say he quit. *Will … haben* reports what the {term}`subject` claims about themselves, and the speaker has doubts: *Er will das allein geschafft haben*. Both take the perfect {term}`infinitive` for something in the past and the plain infinitive for the present: *Sie soll sehr streng sein*. The forms are in [Guesses & claims](#b2-grammar-verbs-subjektive-modalverben-claims).
+*Soll … haben* reports what others say without saying whether it is true. *Will … haben* reports what the {term}`subject` claims about themselves, and the speaker has doubts. Both take the perfect {term}`infinitive` for something in the past and the plain infinitive for the present. The forms are in [Guesses & claims](#b2-grammar-verbs-subjektive-modalverben-claims).
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Er soll … haben. \| He is said to have …` | hearsay: *Er soll gekündigt haben.* |
-| {stack}`Sie soll … sein. \| She is said to be …` | hearsay about now: *Sie soll sehr streng sein.* |
-| {stack}`Er will … haben. \| He claims to have …` | a claim the speaker doubts: *Er will das allein geschafft haben.* |
+| {stack}`Er soll … haben. \| He is said to have …` | hearsay about the past |
+| {stack}`Sie soll … sein. \| She is said to be …` | hearsay about now |
+| {stack}`Er will … haben. \| He claims to have …` | a claim about oneself that the speaker doubts |
 
 :::{important}
-*Er soll gekündigt haben* means "he is said to have quit", not "he should have quit". The first one is hearsay and the second one is advice. Only the context, or *hätte kündigen sollen*, tells them apart.
+*Er soll gekündigt haben* means "he is said to have quit", not "he should have quit". "He should have quit" is *Er hätte kündigen sollen*.
 :::
 
 :::{audio-examples}
@@ -231,7 +231,7 @@ Der Lehrer bat, wir sollten leiser sein.
 :mode: examples
 :presenters: lina
 :title: Gerüchte und fragliche Behauptungen
-:title-en: Hearsay and doubtful claims
+:title-en: Rumours and doubtful claims
 :tags: media, informal
 
 Er soll gekündigt haben.
@@ -279,12 +279,12 @@ Sie will nie davon gewusst haben, aber das glaubt ihr keiner.
 
 ## Everyday speech
 
-In conversation, most people skip the Konjunktiv I and use the indicative: *Sie meinte, sie kommt später*. It is natural in speech, and *meinen* is the usual verb. The Konjunktiv I belongs to news reports, minutes and written accounts. The register is explained in [Indirect speech](#b2-grammar-indirekte-rede-spoken). When the speaker wants to make clear that the words are not their own, *Ich gebe nur wieder, was Frau Meier gesagt hat* does that.
+In conversation, most people skip the Konjunktiv I and use the indicative. It is natural in speech, and *meinen* is the usual verb. The Konjunktiv I belongs to news reports, minutes and written accounts. The register is explained in [Indirect speech](#b2-grammar-indirekte-rede-spoken). When the speaker wants to make clear that the words are not their own, *Ich gebe nur wieder, was … gesagt hat* does that.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Sie meinte, sie kommt später. \| She said she'd be later.` | spoken, indicative; *meinte* is the everyday verb for *sagte* |
-| {stack}`Er sagte, er hat keine Zeit. \| He said he has no time.` | spoken; the written form is *er habe keine Zeit* |
+| {stack}`Sie meinte, sie … \| She said she …` | spoken, indicative; *meinte* is the everyday verb for *sagte* |
+| {stack}`Er sagte, er hat … \| He said he has …` | spoken; the written form is *er habe …* |
 | {stack}`Ich gebe nur wieder, was … gesagt hat. \| I'm only repeating what … said.` | marks the words as someone else's |
 
 :::{audio-examples}
@@ -292,11 +292,11 @@ In conversation, most people skip the Konjunktiv I and use the indicative: *Sie 
 :mode: examples
 :presenters: sam
 :title: Im Alltag berichten
-:title-en: Passing it on in everyday speech
+:title-en: Reporting in everyday life
 :tags: media, informal
 
 Sie meinte, sie kommt später.
-: She said she'd be later.
+: She said she's coming later.
 
 Er meinte, er hat keine Zeit.
 : He said he has no time.
