@@ -41,7 +41,7 @@ Der zunehmende Verkehr nervt.
 : The increasing traffic is annoying.
 
 Es wird zunehmend kälter.
-: It is getting increasingly colder.
+: It is getting increasingly cold.
 
 Die zunehmende Hitze macht den Pflanzen zu schaffen.
 : The increasing heat is affecting the plants.
