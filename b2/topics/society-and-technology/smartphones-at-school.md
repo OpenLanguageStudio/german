@@ -34,16 +34,16 @@ lina: Danke, und hier sind meine Weinblätter, noch warm. Und auf welcher Seite 
 : Thanks, and here are my vine leaves, still warm. And which side were you on? Let me guess: you were for it.
 maria: Ganz klar. Ich vertrete die Ansicht, dass Handys im Unterricht nichts zu suchen haben, und in den Pausen am besten auch nicht. Ich bin fest davon überzeugt, dass sie die Konzentration zerstören.
 : Absolutely. I take the view that phones have no business in lessons, and preferably not in the breaks either. I am firmly convinced that they destroy concentration.
-lana: Das ist doch nicht dein Ernst, Maria! Ich benutze mein Handy in der Schule ständig, und nicht nur zum Spielen.
+lana: Das ist doch nicht dein Ernst, Maria! Ich benutze mein Handy in der Schule ständig und nicht nur zum Spielen.
 : You can't be serious, Maria! I use my phone at school all the time, and not just for playing.
 maria: Wofür denn zum Beispiel? Ich bin gespannt.
 : What for, for example? I'm curious.
 
-lana: Für ein Fotoprojekt in Kunst etwa. Wir sollen den Kiez fotografieren, und dafür brauche ich keine große Kamera. Außerdem kann ich meiner Mutter schreiben, wenn der Unterricht ausfällt und ich später komme.
-: For a photo project in art, for instance. We're supposed to photograph the neighbourhood, and I don't need a big camera for that. Besides, I can text my mother if a lesson is cancelled and I'll be late.
+lana: Für ein Fotoprojekt in Kunst etwa. Wir sollen unser Viertel fotografieren und dafür brauche ich keine große Kamera. Außerdem kann ich meiner Mutter schreiben, wenn der Unterricht ausfällt und ich früher nach Hause komme.
+: For a photo project in art, for instance. We're supposed to photograph our neighbourhood, and I don't need a big camera for that. Besides, I can text my mother if a lesson is cancelled and I'll be home early.
 maria: Das ist ein berechtigter Einwand, das gebe ich zu. Aber dagegen spricht, dass in der Praxis niemand beim Fotografieren bleibt. Nach zwei Minuten schaut die Hälfte der Klasse auf Nachrichten.
 : That is a justified objection, I admit that. But against it speaks the fact that in practice nobody sticks to taking photos. After two minutes half the class is looking at messages.
-lana: Kann man das so verallgemeinern? Bei uns in der Elf benutzen viele ihr Handy in der Mittagspause, und danach sind sie wieder konzentriert.
+lana: Kann man das so verallgemeinern? Bei uns in der Elften benutzen viele ihr Handy in der Mittagspause und danach sind sie wieder konzentriert.
 : Can you generalise that like that? In our year eleven many people use their phone in the lunch break, and afterwards they are focused again.
 lina: Moment, darf ich kurz einhaken? Um an das anzuknüpfen, was Lana gerade gesagt hat: Ihr redet gerade über zwei verschiedene Dinge, nämlich über den Unterricht und über die Pause.
 : Wait, may I jump in briefly? To pick up on what Lana just said: you are talking about two different things at the moment, namely lessons and the break.
@@ -63,7 +63,7 @@ lana: Das klingt schön, aber das stärkste Argument ist für mich ein anderes: 
 
 maria: Zugegeben, damit hast du einen Punkt. Aber wer sagt, dass die Schule das beibringen muss und nicht die Eltern?
 : Admittedly, you have a point there. But who says that the school has to teach it and not the parents?
-lina: Mich würde interessieren, wie du dir das vorstellst, Lana. Soll die Schule dann Regeln machen, oder soll jeder selbst entscheiden?
+lina: Mich würde interessieren, wie du dir das vorstellst, Lana. Soll die Schule dann Regeln machen oder soll jeder selbst entscheiden?
 : I would be interested to know how you imagine that, Lana. Should the school make rules then, or should everyone decide for themselves?
 lana: Regeln ja, aber keine Verbote. Im Unterricht bleibt das Handy in der Tasche, außer die Lehrerin sagt, dass wir es brauchen. Und wer sich nicht daran hält, gibt es für den Tag ab.
 : Rules yes, but no bans. In lessons the phone stays in the bag unless the teacher says we need it. And whoever doesn't keep to it hands it in for the day.
@@ -82,7 +82,7 @@ lana: Ich würde eher sagen, dass der Nutzen größer ist als die Ablenkung. Unt
 : I'd rather say that the benefit is greater than the distraction. Bottom line, the disadvantages of a ban outweigh the advantages for me.
 lina: Fassen wir kurz zusammen: Im Großen und Ganzen seid ihr euch einig, dass das Handy im Unterricht stört. Nur bei der Pause und beim Verbot seid ihr es nicht.
 : Let's sum up briefly: by and large you agree that the phone is a distraction in lessons. Only on the break and on the ban do you not agree.
-maria: Das stimmt, und ich gebe zu, dass ich meine Meinung nach diesem Gespräch ein Stück weit überdenke.
+maria: Das stimmt und ich gebe zu, dass ich meine Meinung nach diesem Gespräch ein Stück weit überdenke.
 : That's right, and I admit that after this conversation I am reconsidering my opinion a little.
 lana: Heißt das, ich habe gewonnen?
 : Does that mean I've won?
