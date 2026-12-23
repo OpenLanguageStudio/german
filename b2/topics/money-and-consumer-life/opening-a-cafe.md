@@ -27,7 +27,7 @@ On a Saturday morning at the café on the Landwehrkanal, Deniz tells Max over th
 :presenters: deniz, max
 :tags: money, work
 
-deniz: Du, ich muss dir etwas erzählen. Ich habe diese Woche einen kleinen Laden in Kreuzberg gesehen, und seitdem komme ich nicht mehr davon los.
+deniz: Du, ich muss dir etwas erzählen. Ich habe diese Woche einen kleinen Laden in Kreuzberg gesehen und seitdem komme ich nicht mehr davon los.
 : Listen, I have to tell you something. This week I saw a small shop in Kreuzberg, and I haven't been able to let go of it since.
 max: Echt? Zeig mal! Ist das die Ecke, von der du seit Jahren redest?
 : Really? Show me! Is that the corner you've been talking about for years?
@@ -44,7 +44,7 @@ deniz: Zweitens spare ich noch zwei Jahre weiter. Und drittens fange ich klein a
 : Second, I keep saving for two more years. And third, I start small, with a coffee bike.
 max: Ein Kaffeefahrrad! Das passt zu dir. Aber fangen wir mit dem Laden an: Was spricht dafür?
 : A coffee bike! That suits you. But let's start with the shop: what speaks for it?
-deniz: Wenn ich den Laden jetzt nehme, hätte ich sofort einen festen Ort, und die Stammgäste könnten gleich zu mir kommen. Dafür müsste ich jahrelang Raten zahlen.
+deniz: Wenn ich den Laden jetzt nehme, hätte ich sofort einen festen Ort und die Stammgäste könnten gleich zu mir kommen. Dafür müsste ich jahrelang Raten zahlen.
 : If I take the shop now, I would have a fixed place straight away, and the regulars could come to me right away. In return I would have to pay instalments for years.
 max: Während du sparst, schnappt dir vielleicht jemand anderes den Laden weg. Ich würde ihn nehmen. Worauf wartest du?
 : While you save, someone else might snatch the shop from under you. I would take it. What are you waiting for?
@@ -68,13 +68,13 @@ deniz: Ich sage dir, unter welchen Bedingungen ich unterschreiben würde. Sofern
 : I'll tell you under which conditions I would sign. Provided the bank gives the loan and the instalment stays below a third of my income, I'm in.
 max: Und wenn die Bank mehr Sicherheiten will?
 : And if the bank wants more collateral?
-deniz: Dann überlege ich es mir noch einmal. Meine Eltern in eine Bürgschaft zu ziehen, ist für mich nicht verhandelbar.
-: Then I'll think it over again. Pulling my parents into a guarantee is not negotiable for me.
+deniz: Dann überlege ich es mir noch einmal. Eine Bürgschaft von meinen Eltern kommt nicht infrage. Das ist für mich nicht verhandelbar.
+: Then I'll think it over again. A guarantee from my parents is out of the question. That is not negotiable for me.
 max: Damit könnte ich leben. Und wenn es nicht klappt, fängst du eben mit dem Fahrrad an.
 : I could live with that. And if it doesn't work out, you simply start with the bike.
 deniz: Vorausgesetzt, die Rücklage reicht dafür. Den Ausschlag gibt für mich am Ende die Rate.
 : Provided the reserve is enough for that. In the end what tips the balance for me is the instalment.
-max: Dann teilen wir es so auf: Du rechnest, ich skizziere, und nächsten Samstag reden wir weiter.
+max: Dann teilen wir es so auf: Du rechnest, ich skizziere und nächsten Samstag reden wir weiter.
 : Then we'll split it like this: you do the sums, I sketch, and next Saturday we'll carry on talking.
 deniz: Gut. Ich muss noch eine Nacht darüber schlafen, vielleicht auch zwei.
 : Good. I have to sleep on it for one more night, maybe two.
