@@ -17,6 +17,7 @@ myst:
 
 Modal verbs for assumptions and claims: *müssen, können, sollen* and *wollen* have a second meaning. It says how sure the speaker is, or whose claim a sentence is.
 
+<!-- OL-W7 bent: the body names the target-title term subjektive Modalverben once, so the keyword a learner searches for is on the page (OL-W29; Lex's decision in b2-decisions.md) -->
 The first meaning is the one from A1: *Er muss heute arbeiten* says that he has to work. The second meaning is a conclusion: *Er muss krank sein* says that the speaker is almost sure he is ill. The verb is the same, and only the context shows which meaning is meant. German calls this use *subjektive Modalverben*, as in the following example,
 
 :::{ol-examples}
