@@ -79,7 +79,7 @@ Verbs that always take the same preposition, with the case after it.
 :link: noun-verb-phrases/index
 :link-type: doc
 
-Fixed phrases of a noun and a verb, such as *Rücksicht nehmen*.
+Fixed phrases of a noun and a verb, such as *Stellung nehmen*.
 :::
 
 :::{grid-item-card} Adjectives
