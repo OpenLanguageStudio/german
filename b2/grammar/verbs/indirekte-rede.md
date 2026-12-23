@@ -1,195 +1,419 @@
 ---
+target-title: Indirekte Rede
+skills: [b2-verbs-and-mood, b2-talk-about-your-life]
+tags: [Konjunktiv II, media, the past]
 myst:
   html_meta:
-    description: "B2 German grammar: Indirekte Rede with Konjunktiv I, style choices in journalism and science, and spoken alternatives with Indikativ."
-    keywords: "german, german learning, b2, grammar, indirekte rede, konjunktiv i, berichtete rede, zeitungsstil, wissenschaftssprache, nachrichten, indikativ"
-    "property=og:title": "Indirekte Rede - Reported Speech in German"
-    "property=og:description": "Learn B2 Indirekte Rede with Konjunktiv I, when to switch to Konjunktiv II, and when spoken German uses Indikativ."
+    description: "Indirect speech in German at B2: Konjunktiv I, Konjunktiv II when the forms match, the past, questions, requests, and what people say in everyday speech."
+    keywords: "indirekte rede, konjunktiv i, reported speech in german, er habe, er sei, konjunktiv i or konjunktiv ii, indirect speech in everyday german"
+    "property=og:title": "Indirekte Rede: Indirect speech"
+    "property=og:description": "Indirect speech in German at B2: Konjunktiv I, Konjunktiv II when the forms match, the past, questions, requests, and what people say in everyday speech."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b2-grammar-indirekte-rede)=
-# Indirekte Rede
+# Indirect speech
 
-With *indirekte Rede*, you can report what other people say without presenting it as your own claim. At B2, this is especially important in formal contexts like scientific writing, newspaper articles, and news broadcasts. The usual signal is *Konjunktiv I*, but in everyday conversation you will also hear many *Indikativ* forms.
+Indirect speech passes on what someone said, without saying that it is true. News, reports and formal writing mark it with the Konjunktiv I.
 
-*Examples:*
-
-- *The spokesperson says the plan is realistic.*
-- *The article reports that experts expect slower growth.*
-- *In daily conversation, people often report this in the normal indicative form.*
-
----
-
-## Why German uses Konjunktiv I in reported speech
-
-In formal German, *Konjunktiv I* marks distance from the content: you show that you are repeating someone else's words. This is why it appears so often in journalism, news language, and academic reporting.
-
-| Context | Typical choice | Effect |
-| --- | --- | --- |
-| News report | Konjunktiv I | neutral reporting tone |
-| Scientific text | Konjunktiv I | clear source distance |
-| Everyday conversation | often Indikativ | more direct, less formal |
+The {term}`Konjunktiv I` tells the reader that the words belong to someone else. A journalist who writes *Der Minister sagt, er sei krank* reports a claim and does not vouch for it. In speech, people mostly use the indicative instead. This page covers both, starting with the written forms, as in the following example,
 
 :::{ol-examples}
 :presenters: emilia
-Die Ministerin erklärt, die Lage {verb}`sei` stabil.
-: The minister explains that the situation is stable.
-
-Die Zeitung berichtet, der Konzern {verb}`plane` weitere Investitionen.
-: The newspaper reports that the corporation plans further investments.
-
-Im Interview sagt der Forscher, die Daten {verb}`zeigten` einen klaren Trend.
-: In the interview, the researcher says the data show a clear trend.
-
-Der Nachrichtensprecher meldet, mehrere Flüge {verb}`fielen` aus.
-: The news anchor reports that several flights were canceled.
+Der Sprecher sagt, die Lage {verb}`sei` ruhig.
+: The spokesman says the situation is calm.
 :::
 
-:::{tip}
-If you want a neutral, professional tone, choose *Konjunktiv I* first. It signals: "I am reporting, not confirming."
+:::{admonition} Prerequisites
+:class: note
+- [Konjunktiv II: unreal conditions & wishes](#b1-grammar-konjunktiv-ii) {level}`B1`
+- [Subordinate clauses with weil](#a2-grammar-sub-clauses-nebensatz-weil) {level}`A2`
 :::
 
-### Practice: Register and purpose
+## Konjunktiv I forms
 
-Use the following link to practice this section:
+:::{subtitle} Die Formen des Konjunktiv I
+:::
 
----
+The Konjunktiv I is built from the {term}`verb stem` of the {term}`infinitive` plus the endings *-e, -est, -e, -en, -et, -en*. The one exception is *sein*, which has no ending in the *ich* and *er, sie, es* forms. In practice the *er, sie, es* form is the one in daily use (*er habe, sie komme*), because it differs from the indicative. The *ich*, *wir* and *sie* forms of most verbs look like the indicative, and the next section deals with that. *Werden* follows the same pattern (*er werde*),
 
-## Building indirect speech: forms and sentence patterns
-
-You can report statements with *dass* clauses or without *dass*. Without *dass*, the reported clause often stays in main-clause word order, but the verb appears in *Konjunktiv I*.
-
-| Type | Pattern | Example |
-| --- | --- | --- |
-| with *dass* | reporting verb + dass + ... + Konjunktiv I at the end | Er sagt, dass er morgen komme. |
-| without *dass* | reporting verb + comma + Konjunktiv I clause | Er sagt, er komme morgen. |
-| yes/no question | reporting verb + ob + ... + Verb (usually Konjunktiv) at the end | Sie fragt, ob er schon angekommen sei. |
+| | sein | haben | kommen | können |
+|---|---|---|---|---|
+| ich | sei | habe | komme | könne |
+| du | seiest | habest | kommest | könnest |
+| er, sie, es | sei | habe | komme | könne |
+| wir | seien | haben | kommen | können |
+| ihr | seiet | habet | kommet | könnet |
+| sie, Sie | seien | haben | kommen | können |
 
 :::{ol-examples}
 :presenters: emilia
-Der Sprecher sagt, dass die Verhandlungen morgen {verb}`beginnen`.
-: The spokesperson says that the negotiations begin tomorrow.
-
-Der Sprecher sagt, die Verhandlungen {verb}`beginnen` morgen.
-: The spokesperson says the negotiations begin tomorrow.
-
-Sie fragte, ob die Lieferung schon angekommen {verb}`sei`.
-: She asked whether the delivery had already arrived.
-
-Er wollte wissen, warum der Termin verschoben {verb}`worden sei`.
-: He wanted to know why the appointment had been postponed.
+Die Ministerin sagt, sie {verb}`komme` morgen.
+: The minister says she is coming tomorrow.
 :::
 
-:::{note}
-At B2, both patterns (with and without *dass*) are useful. The version without *dass* is common in dense written reporting, especially when several reported clauses follow each other.
+:::{audio-examples}
+:track: b2/grammar/indirekte-rede
+:presenters: emilia
+:title: Konjunktiv I: sein, haben, kommen & können
+:title-en: Konjunktiv I: sein, haben, kommen & können
+:tags: media, opinions
+
+Die Chefin sagt, ich sei zu spät.
+: The boss says I am late.
+
+Sie meint, du seiest zu schnell gefahren.
+: She thinks you drove too fast.
+
+Der Sprecher sagt, er sei krank.
+: The spokesman says he is ill.
+
+Die Ministerin sagt, sie komme morgen.
+: The minister says she is coming tomorrow.
+
+Der Zeuge sagt, es sei schon dunkel gewesen.
+: The witness says it was already dark.
+
+Der Trainer sagt, wir seien müde.
+: The coach says we are tired.
+
+Sie sagt, ihr seiet zu laut.
+: She says you are too loud.
+
+Die Nachbarn sagen, sie seien verreist.
+: The neighbours say they are away.
+
+Der Chef sagt, Sie seien zu spät.
+: The boss says you are late.
+
+Er sagt, er habe keine Zeit.
+: He says he has no time.
+
+Die Zeitung schreibt, der Zug komme später.
+: The paper writes that the train is coming later.
+
+Der Arzt sagt, sie könne bald nach Hause.
+: The doctor says she can go home soon.
+
+Der Sprecher sagt, die Lage sei ruhig.
+: The spokesman says the situation is calm.
 :::
 
-### Practice: Sentence patterns
+## When Konjunktiv I looks like the indicative
 
-Use the following link to practice this section:
+:::{subtitle} Ersatz durch den Konjunktiv II
+:::
 
----
-
-## When Konjunktiv I and Indikativ look identical
-
-Some *Konjunktiv I* forms are identical to *Indikativ* (especially with *ich*, *wir*, and often *sie* plural). In those cases, German often switches to *Konjunktiv II* (or a *würde*-form) so the reported-speech signal stays clear.
-
-| Situation | Preferred strategy | Example |
-| --- | --- | --- |
-| K I = Indikativ | use Konjunktiv II | Er sagt, sie hätten keine Zeit. |
-| K II also unclear/stiff | use würde + Infinitiv | Er sagt, sie würden später kommen. |
+If a Konjunktiv I form is the same as the indicative, it no longer shows that the words are reported. *Sie haben keine Zeit* could be a fact or a report. In that case the {term}`Konjunktiv II` takes over: *sie hätten*, *wir kämen*, *Sie könnten*. For verbs where the Konjunktiv II is also the same as the {term}`Präteritum` (*sie arbeiteten*) or sounds odd, people use *würde* + infinitive. The rule is to use the first form that differs from the indicative. The *ich*, *wir*, *sie* and *Sie* forms are the ones affected, so the first lines of the track use those,
 
 :::{ol-examples}
 :presenters: emilia
-Die Zeugin sagte, sie {verb}`hätten` den Fahrer nicht erkannt.
-: The witness said they had not recognized the driver.
-
-Der Analyst schrieb, die Märkte {verb}`würden` kurzfristig nervös bleiben.
-: The analyst wrote that the markets would remain volatile in the short term.
-
-Er sagt, wir {verb}`wären` bereit für den nächsten Schritt.
-: He says we would be ready for the next step.
-
-Die Redaktion meldet, die Verhandlungen {verb}`würden` heute fortgesetzt.
-: The editorial team reports that the negotiations would continue today.
+Der Chef sagt, Sie {verb}`hätten` recht.
+: The boss says you are right.
 :::
 
-:::{warning}
-Do not force Konjunktiv I if it sounds identical to Indikativ and creates ambiguity. At B2, clarity is more important than mechanical form choice.
+:::{audio-examples}
+:track: b2/grammar/indirekte-rede-konjunktiv-ii
+:presenters: emilia
+:title: Ersatz durch den Konjunktiv II
+:title-en: Konjunktiv II as a replacement
+:tags: Konjunktiv II, media
+
+Er sagt, ich hätte zu viel Arbeit.
+: He says I have too much work.
+
+Sie sagt, ich käme zu spät.
+: She says I will be late.
+
+Der Trainer sagt, wir hätten keine Chance.
+: The coach says we have no chance.
+
+Die Nachbarin sagt, wir kämen oft zu spät.
+: The neighbour says we often arrive late.
+
+Der Sprecher sagt, sie hätten alles verkauft.
+: The spokesman says they have sold everything.
+
+Die Zeitung schreibt, die Gäste kämen aus Polen.
+: The paper writes that the guests come from Poland.
+
+Der Chef sagt, Sie hätten recht.
+: The boss says you are right.
+
+Er meint, Sie könnten morgen anfangen.
+: He thinks you can start tomorrow.
+
+Die Eltern sagen, sie würden im Sommer umziehen.
+: The parents say they are moving in the summer.
+
+Sie sagt, wir würden zu langsam arbeiten.
+: She says we are working too slowly.
+
+Die Kollegen sagen, sie würden Überstunden machen.
+: The colleagues say they are doing overtime.
+
+Die Kinder sagen, sie hätten Hunger.
+: The children say they are hungry.
 :::
 
-### Practice: Fallback forms
+## Reporting the past
 
-Use the following link to practice this section:
+:::{subtitle} Berichten über Vergangenes
+:::
 
----
-
-## Spoken German: when Indikativ is natural
-
-In everyday spoken German, many speakers report statements in *Indikativ*, especially with *dass*. This is normal in conversation and informal settings. At B2, you should understand both systems and choose according to register.
-
-| Register | Typical form | Example |
-| --- | --- | --- |
-| formal written (news/science) | mostly Konjunktiv I | Er sagte, die Methode sei zuverlässig. |
-| informal spoken | often Indikativ | Er hat gesagt, dass die Methode zuverlässig ist. |
+Reported speech has one past form, whatever tense the speaker used. The Konjunktiv I of *haben* or *sein* is combined with the {term}`past participle`. *Er hat gearbeitet*, *er arbeitete* and *er hatte gearbeitet* all become *er habe gearbeitet*. Verbs of movement and change take *sei*, as in the {term}`Perfekt`. If *habe* or *sei* would match the indicative (*sie haben*), the Konjunktiv II of the helper is used: *sie hätten gearbeitet*,
 
 :::{ol-examples}
 :presenters: emilia
-Formal: Der Autor schreibt, das Ergebnis {verb}`sei` reproduzierbar.
-: Formal: The author writes that the result is reproducible.
-
-Informal: Er hat gesagt, dass das Ergebnis reproduzierbar {verb}`ist`.
-: Informal: He said that the result is reproducible.
-
-Formal: Die Sprecherin erklärt, die Situation {verb}`habe` sich verbessert.
-: Formal: The spokesperson explains that the situation has improved.
-
-Informal: Sie meint, die Situation {verb}`hat` sich verbessert.
-: Informal: She thinks the situation has improved.
+Die Ministerin sagt, sie {verb}`habe` nichts {verb}`gewusst`.
+: The minister says she knew nothing.
 :::
 
-:::{tip}
-In exams and formal writing, prefer Konjunktiv-based indirect speech. In real conversation, an Indikativ report with *dass* is often the most natural choice.
+:::{audio-examples}
+:track: b2/grammar/indirekte-rede-vergangenheit
+:presenters: emilia
+:title: Berichten über Vergangenes
+:title-en: Reporting the past
+:tags: the past, media
+
+Er sagt, ich sei gestern krank gewesen.
+: He says I was ill yesterday.
+
+Sie meint, du seiest gestern zu Hause gewesen.
+: She thinks you were at home yesterday.
+
+Der Zeuge sagt, er sei gestern im Büro gewesen.
+: The witness says he was in the office yesterday.
+
+Die Ministerin sagt, sie habe nichts gewusst.
+: The minister says she knew nothing.
+
+Die Nachbarin sagt, es sei schon dunkel gewesen.
+: The neighbour says it was already dark.
+
+Der Trainer sagt, wir seien lange gelaufen.
+: The coach says we ran for a long time.
+
+Sie sagt, ihr seiet zu spät gekommen.
+: She says you came too late.
+
+Die Nachbarn sagen, sie seien den ganzen Tag weg gewesen.
+: The neighbours say they were away all day.
+
+Er sagt, er habe das Auto gestern verkauft.
+: He says he sold the car yesterday.
+
+Die Polizei berichtet, der Fahrer sei zu schnell gefahren.
+: The police report that the driver drove too fast.
+
+Sie sagt, sie habe ihn gestern angerufen.
+: She says she called him yesterday.
+
+Der Sprecher erklärt, man habe den Fehler schnell gefunden.
+: The spokesman explains that the error was found quickly.
+
+Der Minister sagt, die Preise seien gestiegen.
+: The minister says prices have risen.
 :::
 
-### Practice: Spoken vs formal style
+## Reporting the future
 
-Use the following link to practice this section:
+:::{subtitle} Berichten über Künftiges
+:::
 
----
+For a plan or a prediction, the Konjunktiv I of *werden* is combined with an infinitive: *er werde kommen*. Where *werde* equals the indicative (*ich werde*, *wir werden*, *sie werden*), the Konjunktiv II *würde* takes over. This form is common in announcements and forecasts,
+
+:::{ol-examples}
+:presenters: emilia
+Der Wetterdienst meldet, es {verb}`werde` morgen {verb}`schneien`.
+: The weather service reports that it will snow tomorrow.
+:::
+
+:::{audio-examples}
+:track: b2/grammar/indirekte-rede-zukunft
+:presenters: emilia
+:title: Berichten über Künftiges
+:title-en: Reporting the future
+:tags: media
+
+Der Minister sagt, er werde die Reform verteidigen.
+: The minister says he will defend the reform.
+
+Die Sprecherin sagt, sie werde morgen mehr sagen.
+: The spokeswoman says she will say more tomorrow.
+
+Der Trainer sagt, die Mannschaft werde gewinnen.
+: The coach says the team will win.
+
+Der Chef kündigt an, es werde bald eine Lösung geben.
+: The boss announces that there will soon be a solution.
+
+Die Firma teilt mit, sie werde zweihundert Stellen streichen.
+: The company announces that it will cut two hundred jobs.
+
+Der Wetterdienst meldet, es werde morgen schneien.
+: The weather service reports that it will snow tomorrow.
+
+Die Zeitung schreibt, der Bürgermeister werde zurücktreten.
+: The paper writes that the mayor will resign.
+
+Die Gäste sagen, sie würden später kommen.
+: The guests say they will come later.
+
+Die Nachbarn sagen, wir würden bald Besuch bekommen.
+: The neighbours say we will soon have visitors.
+
+Die Direktorin sagt, die Schule werde im Sommer renoviert.
+: The head says the school will be renovated in the summer.
+
+Der Veranstalter sagt, das Fest werde nicht ausfallen.
+: The organiser says the party will not be cancelled.
+
+Die Eltern sagen, sie würden uns im Herbst besuchen.
+: The parents say they will visit us in the autumn.
+:::
+
+## Reported questions & requests
+
+:::{subtitle} Indirekte Fragen und Aufforderungen
+:::
+
+A reported question starts with *ob* or a question word, and the verb stands at the end of the {term}`subordinate clause` in the Konjunktiv I. A reported request uses *solle* (a command or a piece of advice) or *möge* (a polite, formal request). The same rule applies as before: if the Konjunktiv I matches the indicative, use the Konjunktiv II (*sollten*, *hätte*),
+
+:::{ol-examples}
+:presenters: emilia
+Der Arzt sagt, sie {verb}`solle` viel {verb}`trinken`.
+: The doctor says she should drink a lot.
+:::
+
+:::{audio-examples}
+:track: b2/grammar/indirekte-rede-fragen
+:presenters: emilia
+:title: Indirekte Fragen und Aufforderungen
+:title-en: Reported questions & requests
+:tags: media, opinions
+
+Die Reporterin fragte, ob er zurücktreten werde.
+: The reporter asked whether he would resign.
+
+Der Richter wollte wissen, wann sie die Wohnung verlassen habe.
+: The judge wanted to know when she had left the flat.
+
+Sie fragte, wo ich gewesen sei.
+: She asked where I had been.
+
+Er fragte mich, warum ich nicht angerufen hätte.
+: He asked me why I had not called.
+
+Die Kollegin fragte, ob wir Zeit hätten.
+: The colleague asked whether we had time.
+
+Der Arzt fragte, seit wann sie Schmerzen habe.
+: The doctor asked since when she had been in pain.
+
+Die Journalistin wollte wissen, was der Minister plane.
+: The journalist wanted to know what the minister was planning.
+
+Die Chefin sagt, ich solle morgen früher kommen.
+: The boss says I should come earlier tomorrow.
+
+Der Arzt sagt, sie solle viel trinken.
+: The doctor says she should drink a lot.
+
+Der Lehrer sagt, wir sollten die Hausaufgaben abgeben.
+: The teacher says we should hand in the homework.
+
+Die Direktorin bittet, man möge die Tür schließen.
+: The head asks that the door be closed.
+
+Der Moderator bat, man möge die Handys ausschalten.
+: The host asked that mobile phones be switched off.
+:::
+
+(b2-grammar-indirekte-rede-spoken)=
+## Reporting in everyday speech
+
+:::{subtitle} Berichten im Alltag
+:::
+
+In conversation, the Konjunktiv I sounds stiff, so people report in the indicative. After *dass* the indicative is normal, and *dass* itself can be dropped (*Er hat gesagt, er hat keine Zeit*). The Konjunktiv II and *würde* are also common, because they sound softer and mark that the speaker is not sure. This is how people [report what others said](#b2-how-to-report-what-others-said). The Konjunktiv I comes back when you [follow the news](#b2-how-to-follow-the-news), as on the radio or in the paper. The {term}`modal verb` *sollen* also passes on a claim. *Er soll sehr reich sein* needs no Konjunktiv I, and it is covered under [claims](#b2-grammar-verbs-subjektive-modalverben-claims),
+
+:::{ol-examples}
+:presenters: maria
+Meine Schwester hat erzählt, sie {verb}`würde` Ostern {verb}`kommen`.
+: My sister said she would come at Easter.
+:::
+
+:::{audio-examples}
+:track: b2/grammar/indirekte-rede-alltag
+:presenters: maria
+:title: Berichten im Alltag
+:title-en: Reporting in everyday speech
+:tags: informal, opinions
+
+Anna sagt, dass sie später kommt.
+: Anna says she is coming later.
+
+Er hat gesagt, er hat keine Zeit.
+: He said he has no time.
+
+Der Direktor hat gesagt, wir sollen die Fenster schließen.
+: The head said we should close the windows.
+
+Der Arzt meint, ich brauche mehr Ruhe.
+: The doctor thinks I need more rest.
+
+Meine Schwester hat erzählt, sie würde Ostern kommen.
+: My sister said she would come at Easter.
+
+Er hat gesagt, er hätte keine Zeit gehabt.
+: He said he had not had time.
+
+Die Schüler behaupten, sie hätten die Aufgabe nicht verstanden.
+: The pupils claim they did not understand the task.
+
+Mein Sohn sagt, er würde gern vorbeikommen.
+: My son says he would like to drop by.
+
+Julia hat erzählt, dass die Zeitung den Artikel gedruckt hat.
+: Julia said that the paper printed the article.
+
+Man hat mir gesagt, dass der Kurs ausfällt.
+: I was told that the course is cancelled.
+
+Die Nachbarin hat gesagt, sie wüsste nichts davon.
+: The neighbour said she knew nothing about it.
+
+Mein Kollege hat gesagt, dass er morgen nicht kommen kann.
+: My colleague said that he cannot come tomorrow.
+:::
 
 ## Summary
+
+:::{important}
+The Konjunktiv I only reports. It is not the speaker's opinion: the reporter neither agrees nor disagrees.
+:::
 
 :::{admonition} Key points
 :class: note
 
-- In *indirekte Rede*, German typically uses **Konjunktiv I** to show you are reporting someone else's words.
-- This is especially common in **scientific writing**, **newspaper articles**, and **news broadcasts**.
-- You can report with **dass** clauses or without **dass**; both are standard.
-- If Konjunktiv I is identical to Indikativ, use **Konjunktiv II** or a **würde + Infinitiv** form.
-- In spoken everyday German, **Indikativ** is very common and usually not considered wrong in informal contexts.
-
+- Form: verb stem + *-e, -est, -e, -en, -et, -en*. *Sein* is *sei, seiest, sei, seien, seiet, seien*. In practice the *er, sie, es* form is the one in daily use.
+- If the Konjunktiv I looks like the indicative (*sie haben*), use the Konjunktiv II (*sie hätten*) or *würde* + infinitive.
+- Past: *habe* or *sei* + past participle, for every past tense.
+- Future: *werde* + infinitive.
+- Questions: *ob* or a question word, then the Konjunktiv I. Requests: *solle*, *möge*.
+- Everyday speech: indicative after *dass*, the Konjunktiv II, *würde*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *Er sagt, er ist krank.* (formal report style) -> Er sagt, er **sei** krank. (In formal reporting, Konjunktiv marks indirect speech.)
-- *Sie fragte, ob er kommt.* (formal report style) -> Sie fragte, ob er **komme**. (In formal style, questions in indirect speech are usually in Konjunktiv.)
-- *Die Redaktion schreibt, wir kommen später.* -> Die Redaktion schreibt, wir **kämen** später / wir **würden** später kommen. (Use a fallback when Konjunktiv I and Indikativ are identical.)
-- *Er sagte, dass die Daten sei korrekt.* -> Er sagte, dass die Daten **korrekt seien**. (Subject-verb agreement still applies in indirect speech.)
-
+- **Using the Konjunktiv I where it equals the indicative.** The form then no longer shows that the words are reported. In a news report, *\*Sie sagen, sie haben keine Zeit* → Sie sagen, sie **hätten** keine Zeit.
 :::
-
----
 
 ## Related articles
 
 :::{related-articles}
-b2-grammar-wortstellung-im-satz
-b2-grammar-negation
 b1-grammar-konjunktiv-ii
-b1-grammar-passiv
-b2-grammar-irreale-vergleichssaetze
 :::
