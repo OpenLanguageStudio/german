@@ -5,7 +5,7 @@ html_theme.sidebar_secondary.remove:
 (b2-grammar-sentence-structure-index)=
 # Sentence building
 
-B2 sentences join clauses with connectors for conditions, contrasts, comparisons and the way something is done. Every connector sends the verb to a place you can predict.
+B2 sentences join clauses with connectors for conditions, contrasts, comparisons and the way something is done. Every connector sends the verb to a predictable place.
 
 This section holds the B2 connectors and the relative clauses with *wer* and *was*, and this page shows the connectors by what they say and where the verb goes.
 
