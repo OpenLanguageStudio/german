@@ -34,7 +34,7 @@ Die Prüfung war besser, {conj}`als` ich {verb}`dachte`.
 
 ## Clauses after a comparative
 
-:::{subtitle} besser, als ich dachte
+:::{subtitle} Nebensätze nach dem Komparativ
 :::
 
 After a {term}`comparative`, *als* can start a {term}`subordinate clause`, so the verb goes to the end. The clause often says what someone expected, thought or feared, with verbs such as *denken*, *erwarten*, *hoffen*, *befürchten* and *sagen*. A comma comes before *als*. A comparison with *mehr* works the same way,
@@ -94,7 +94,7 @@ Das Semester wurde stressiger, als es am Anfang aussah.
 
 ## Clauses after *so* & *genauso*
 
-:::{subtitle} so schnell, wie ich konnte
+:::{subtitle} Nebensätze nach „so“ & „genauso“
 :::
 
 For equality, *so* or *genauso* stands before the adjective or {term}`adverb`, and *wie* starts the clause. The verb goes to the end again. The clause often means "as much as" or "as long as". A negative {term}`main clause` says that the amount is less: *nicht so teuer, wie …*,
@@ -153,6 +153,9 @@ Der Film war genauso gut, wie alle gesagt haben.
 :::
 
 ## *anders als* & *nichts anderes als*
+
+:::{subtitle} different from & nothing but
+:::
 
 *Anders als* says that something differs from what was expected, and a clause can follow it with the verb at the end. *Nichts anderes als* means "nothing but" and sums up what something really is. *Anders als* can also start the sentence,
 
@@ -215,13 +218,16 @@ Die Antwort ist nichts anderes als ein Missverständnis.
 :::{subtitle} Irreale Vergleichssätze
 :::
 
-An unreal comparison says how something seems, not how it is. The clause uses the {term}`Konjunktiv II`, because the situation is imagined. It follows verbs of appearance and behaviour such as *tun*, *aussehen*, *sich fühlen* and *klingen*, and *es scheint*. The unreal clause stands second, after the main clause. These are the comparisons that make a [story](#b2-how-to-tell-an-anecdote) vivid, and they let you [guess what happened](#b2-how-to-guess-what-happened) without saying it as a fact.
+An unreal comparison says how something seems, not how it is. The clause uses the {term}`Konjunktiv II`, because the situation is imagined. It follows verbs of appearance and behaviour such as *tun*, *aussehen*, *sich fühlen* and *klingen*, and *es scheint*. The unreal clause stands second, after the main clause. These are the comparisons that make a [story](#b2-how-to-tell-an-anecdote) vivid, and they help to [guess what happened](#b2-how-to-guess-what-happened) without saying it as a fact.
 
 :::{note}
 In speech the indicative after *als ob* is common: *Er tut so, als ob er alles weiß.* Written German and careful speech keep the Konjunktiv II.
 :::
 
 ### *als ob* & *als wenn*
+
+:::{subtitle} as if
+:::
 
 *Als ob* and *als wenn* mean the same. Both start a subordinate clause, so the verb goes to the end, and the verb is in the Konjunktiv II. *Als ob* is the usual form, and *als wenn* is more spoken. The Konjunktiv II of *wissen* or *können* is as it is in B1, and *würde* + {term}`infinitive` is the everyday form of other verbs,
 
@@ -277,7 +283,7 @@ Sie tut so, als wenn sie müde wäre.
 
 ### *als* + verb second
 
-:::{subtitle} als wäre er der Chef
+:::{subtitle} „als“ + Verb an zweiter Stelle
 :::
 
 *Ob* and *wenn* can drop out. Then *als* is followed by the verb, and the verb stays in second place, as in a main clause. The {term}`subject` comes after the verb. This short form is common and it sounds a little more elegant,
@@ -334,10 +340,7 @@ Sie lächelt, als hätte sie die Lösung längst gefunden.
 
 ### About the past
 
-:::{subtitle} als ob sie … gesehen hätte
-:::
-
-To say how the past seemed, use *hätte* or *wäre* with the {term}`past participle`. The verb *haben* or *sein* is in the Konjunktiv II, and the participle stands at the end of the clause. The same works with *als ob*, with the auxiliary last, and with *als* alone, with the auxiliary second,
+For how the past seemed, the clause takes *hätte* or *wäre* with the {term}`past participle`. The verb *haben* or *sein* is in the Konjunktiv II, and the participle stands at the end of the clause. The same works with *als ob*, with the auxiliary last, and with *als* alone, with the auxiliary second,
 
 :::{ol-examples}
 :presenters: roman
@@ -379,7 +382,7 @@ Sie redeten, als hätten sie sich schon immer gekannt.
 Er reagierte, als wäre nichts passiert.
 : He reacted as if nothing had happened.
 
-Das Zimmer sah aus, als hätte jemand es durchsucht.
+Das Zimmer sah aus, als hätte es jemand durchsucht.
 : The room looked as if someone had searched it.
 
 Es klingt, als hätte sie viel erlebt.
