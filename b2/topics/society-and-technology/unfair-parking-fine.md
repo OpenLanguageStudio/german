@@ -28,7 +28,7 @@ Tobias phones the public order office about a parking fine for a no-parking zone
 
 sarah: Ordnungsamt, guten Tag. Was kann ich für Sie tun?
 : Public order office, good day. What can I do for you?
-tobias: Guten Tag, mein Name ist Schmitt. Ich rufe wegen eines Bußgeldbescheids an. Ich habe gestern einen Brief bekommen, und ich verstehe nicht, wofür ich zahlen soll.
+tobias: Guten Tag, mein Name ist Schmitt. Ich rufe wegen eines Bußgeldbescheids an. Ich habe gestern einen Brief bekommen und ich verstehe nicht, wofür ich zahlen soll.
 : Good day, my name is Schmitt. I'm calling about a notice of a fine. I got a letter yesterday, and I don't understand what I'm supposed to pay for.
 sarah: Dann nennen Sie mir bitte zuerst das Aktenzeichen und Ihr Kennzeichen. Ihre Personalien bitte auch: Name und Anschrift.
 : Then please first give me the file number and your registration number. Your personal details too, please: name and address.
@@ -37,18 +37,18 @@ tobias: Das Aktenzeichen steht oben rechts: vier, sieben, zwei, null, drei. Mein
 
 sarah: Danke, ich sehe den Vorgang. Ihnen wird vorgeworfen, dass Sie am Dienstag in der Weserstraße im Halteverbot geparkt haben. Das Bußgeld beträgt fünfundfünfzig Euro.
 : Thank you, I can see the case. You are accused of having parked in a no-parking zone in Weserstraße on Tuesday. The fine is fifty-five euros.
-tobias: Das verstehe ich nicht. Ich hatte am Automaten einen gültigen Parkschein gelöst, und der Platz sah aus wie ein ganz normaler Parkplatz. Das Halteverbotsschild stand hinter einem Baugerüst, und das Schild war nicht zu sehen.
-: I don't understand that. I had bought a valid parking ticket at the machine, and the space looked like a perfectly normal parking space. The no-parking sign stood behind scaffolding, and the sign could not be seen.
+tobias: Das verstehe ich nicht. Ich hatte am Automaten einen gültigen Parkschein gelöst und der Platz sah aus wie ein ganz normaler Parkplatz. Das Halteverbotsschild stand hinter einem Baugerüst. Das Schild war nicht zu sehen.
+: I don't understand that. I had bought a valid parking ticket at the machine, and the space looked like a perfectly normal parking space. The no-parking sign stood behind scaffolding. The sign could not be seen.
 sarah: Ein Halteverbot wird oft kurzfristig für Bauarbeiten eingerichtet. Haben Sie sich vor dem Parken umgesehen, ob irgendwo ein Schild steht?
 : A no-parking zone is often set up at short notice for building work. Did you look around before parking to see whether a sign was somewhere?
-tobias: Ich habe mich genau umgesehen, das mache ich immer. Das Schild hing an einem Pfosten direkt hinter dem Gerüst, und von der Straße aus sah man nur die Plane.
+tobias: Ich habe mich genau umgesehen, das mache ich immer. Das Schild hing an einem Pfosten direkt hinter dem Gerüst und von der Straße aus sah man nur die Plane.
 : I looked around carefully, I always do. The sign hung on a post directly behind the scaffolding, and from the street you could only see the tarpaulin.
 
 sarah: Das kann ich nachvollziehen, aber am Telefon kann ich den Bescheid nicht aufheben. Ich kann Ihnen nur das Verfahren erklären.
 : I can understand that, but on the phone I can't cancel the notice. I can only explain the procedure to you.
 tobias: Gern. Ich habe Fotos von der Stelle gemacht, vom Auto und vom Gerüst. Den Parkschein habe ich auch noch, ich reiche ihn mit den Fotos nach. Reicht das als Nachweis?
 : Gladly. I took photos of the spot, of the car and of the scaffolding. I still have the parking ticket too, I'll send it in with the photos. Is that enough as evidence?
-sarah: Fotos mit Datum und Uhrzeit helfen, und der Parkschein ebenfalls. Sie haben zwei Wochen Zeit. Der Einspruch ist schriftlich einzulegen, und zwar innerhalb von zwei Wochen nach Zustellung des Bescheids.
+sarah: Fotos mit Datum und Uhrzeit helfen und der Parkschein ebenfalls. Sie haben zwei Wochen Zeit. Der Einspruch ist schriftlich einzulegen, und zwar innerhalb von zwei Wochen nach Zustellung des Bescheids.
 : Photos with date and time help, and the parking ticket too. You have two weeks. The objection is to be lodged in writing, within two weeks of the notice being delivered.
 tobias: Zwei Wochen ab dem Datum auf dem Brief oder ab dem Tag, an dem ich ihn bekommen habe?
 : Two weeks from the date on the letter or from the day I received it?
@@ -89,7 +89,7 @@ tobias: Auf Wiederhören.
 - *Das Schild war nicht zu sehen.* gives Tobias's evidence in one short sentence, with no accusation.
 - *Der Einspruch ist schriftlich einzulegen.* is how an office states a rule: *sein* + *zu* for what must be done.
 - *Ich lege Einspruch ein.* names the formal step.
-- *Ich bitte Sie, den Fall noch einmal zu prüfen.* is a polite and firm close.
+- *Ich bitte Sie trotzdem, den Fall noch einmal zu prüfen.* is a polite and firm close.
 
 ## Related articles
 
