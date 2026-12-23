@@ -1,203 +1,238 @@
 ---
+target-title: Infinitivkonnektoren
+skills: [b2-clauses-and-connectors]
+tags: [infinitive, conjunction]
 myst:
   html_meta:
-    description: "B2 grammar: Infinitivkonnektoren with um, ohne, anstatt, and statt plus zu for goals, limits, and alternatives in natural German."
-    keywords: "german, german learning, b2, grammar, infinitivkonnektoren, um zu, ohne zu, anstatt zu, statt zu, infinitivsatz, nebensatz, satzbau"
-    "property=og:title": "Infinitivkonnektoren - um/ohne/anstatt/statt ... zu"
-    "property=og:description": "B2 grammar: use um, ohne, anstatt, and statt with zu-infinitive clauses for purpose, limitation, and alternatives."
+    description: "German infinitive connectors at B2: ohne … zu, ohne dass, (an)statt … zu, (an)statt dass, and zu with the past infinitive, as in gesehen zu haben."
+    keywords: "infinitive connectors, ohne zu, ohne dass, anstatt zu, statt dass, past infinitive with zu, gesehen zu haben"
+    "property=og:title": "Infinitivkonnektoren: Infinitive connectors"
+    "property=og:description": "German infinitive connectors at B2: ohne … zu, ohne dass, (an)statt … zu, (an)statt dass, and zu with the past infinitive, as in gesehen zu haben."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b2-grammar-infinitivkonnektoren)=
-# Infinitivkonnektoren
+# Infinitive connectors
 
-At B2, you often need to connect actions efficiently without adding a full subordinate clause every time. *Infinitivkonnektoren* help you do that: you can state a goal, describe something that did not happen alongside another action, or present an alternative path. Once you control these patterns, your German sounds tighter and more idiomatic in both speech and writing.
+Infinitive connectors join a clause to a *zu* + infinitive group. *Ohne* means "without", and *(an)statt* means "instead of".
 
-*Examples:*
-
-- *She left early to avoid traffic.*
-- *He signed the contract without reading all details.*
-- *Instead of complaining, we looked for a solution.*
-
----
-
-## Core pattern and sentence mechanics
-
-All four connectors in this article use the same base structure: connector + infinitive clause with *zu*. In standard usage, the infinitive clause is separated by a comma. In separable verbs, *zu* appears between prefix and stem.
-
-| Pattern | Function | Example fragment |
-| --- | --- | --- |
-| **um ... zu** + Infinitiv | purpose/goal | um das Problem schnell **zu lösen** |
-| **ohne ... zu** + Infinitiv | missing parallel action / limitation | ohne lange **nachzudenken** |
-| **anstatt ... zu** + Infinitiv | alternative (more formal) | anstatt nur **zu kritisieren** |
-| **statt ... zu** + Infinitiv | alternative (neutral/shorter) | statt passiv **zu warten** |
+You know *um … zu* from [purpose clauses](#a2-grammar-sub-clauses-finalsaetze) {level}`A2` and *zu* + infinitive from [infinitive with zu](#b1-grammar-infinitiv-mit-zu) {level}`B1`. At B2, *ohne* and *(an)statt* take *zu* in the same way. Each also has a partner with *dass* for a clause with a different {term}`subject`. For example,
 
 :::{ol-examples}
-:presenters: emilia
-Sie öffnete die Datei, **um** die Zahlen sofort **zu prüfen**.
-: She opened the file to check the numbers immediately.
-
-Er ging aus dem Meeting, **ohne** etwas **zu sagen**.
-: He left the meeting without saying anything.
-
-**Anstatt** über das Problem **zu reden**, schrieb sie direkt einen Lösungsvorschlag.
-: Instead of talking about the problem, she wrote a concrete solution proposal.
-
-**Statt** länger **zu diskutieren**, haben wir einen Testlauf gestartet.
-: Instead of discussing longer, we started a trial run.
+:presenters: lana
+Ich gehe aus dem Haus, {conj}`ohne` zu {verb}`frühstücken`.
+: I leave the house without having breakfast.
 :::
 
-:::{tip}
-With separable verbs, keep this visual pattern in mind: **an** + **zu** + fangen -> anzufangen, **vor** + **zu** + bereiten -> vorzubereiten.
+:::{admonition} Prerequisites
+:class: note
+- [Purpose clauses with um … zu](#a2-grammar-sub-clauses-finalsaetze) {level}`A2`
+- [Infinitive with zu](#b1-grammar-infinitiv-mit-zu) {level}`B1`
 :::
 
-### Practice: core pattern
+## *ohne … zu* & *ohne dass*
 
-Use the following link to practice this section.
+:::{subtitle} without doing
+:::
 
----
-
-## um ... zu for Absicht, Zweck, Ziel
-
-Use **um ... zu** when you want to show intention or purpose. The action in the main clause is done with a clear goal in mind.
-
-> **um** + (optional objects/adverbials) + **zu + Infinitiv**
+*Ohne … zu* says that something happens without a second action. Both actions have the same subject. The {term}`infinitive` comes at the end of its group, and a comma separates the group from the {term}`main clause`. With a {term}`separable verb`, *zu* stands inside the verb: *ohne aufzuräumen*. If the second clause has a different subject, use *ohne dass*, which starts a {term}`subordinate clause` with the verb at the end. To say how something is done *with* a step, see [clauses of manner](#b2-grammar-modalsaetze),
 
 :::{ol-examples}
-:presenters: emilia
-Wir haben die Sitzung vorgezogen, **um** schneller eine Entscheidung **zu treffen**.
-: We moved the meeting earlier to make a decision faster.
+:presenters: lana
+Du schreibst die Antwort, {conj}`ohne` {verb}`nachzudenken`.
+: You write the answer without thinking.
 
-Ich habe ihm eine Sprachnachricht geschickt, **um** Missverständnisse **zu vermeiden**.
-: I sent him a voice message to avoid misunderstandings.
-
-Das Team hat ein Pilotprojekt gestartet, **um** die Risiken besser **einschätzen zu können**.
-: The team launched a pilot project to assess the risks better.
-
-**Um** pünktlich am Flughafen **anzukommen**, sind wir deutlich früher losgefahren.
-: To arrive at the airport on time, we left much earlier.
+Sie sind weggegangen, {conj}`ohne dass` ich es {verb}`gemerkt habe`.
+: They left without my noticing.
 :::
 
-:::{warning}
-Do not use **um ... zu** if the subject changes. If the doer is different, you usually need a finite clause (often with *damit*).
+:::{audio-examples}
+:track: b2/grammar/infinitivkonnektoren
+:presenters: lana
+:title: ohne … zu und ohne dass
+:title-en: without doing
+:tags: infinitive, conjunction
+
+Ich gehe aus dem Haus, ohne zu frühstücken.
+: I leave the house without having breakfast.
+
+Du schreibst die Antwort, ohne nachzudenken.
+: You write the answer without thinking.
+
+Er hat den Test abgegeben, ohne den Namen aufzuschreiben.
+: He handed in the test without writing his name.
+
+Sie liest den Text, ohne ein Wort zu verstehen.
+: She reads the text without understanding a word.
+
+Es vergeht kein Tag, ohne dass mein Handy klingelt.
+: Not a day passes without my phone ringing.
+
+Wir sind lange gelaufen, ohne eine Pause zu machen.
+: We walked for a long time without taking a break.
+
+Ihr geht nach Hause, ohne mich anzurufen.
+: You go home without calling me.
+
+Sie sind weggegangen, ohne dass ich es gemerkt habe.
+: They left without my noticing.
+
+Er geht aus dem Raum, ohne dass jemand etwas sagt.
+: He leaves the room without anyone saying anything.
+
+Meine Mutter kocht, ohne dass ich ihr helfen muss.
+: My mother cooks without my having to help her.
+
+Man kann nicht Fahrrad fahren, ohne es zu üben.
+: You can't ride a bike without practising it.
+
+Du hast gewonnen, ohne dass du es wolltest.
+: You won without wanting to.
 :::
 
-### Practice: um ... zu
+## *(an)statt … zu* & *(an)statt dass*
 
-Use the following link to practice this section.
+:::{subtitle} instead of doing
+:::
 
----
-
-## ohne ... zu for Einschränkung
-
-Use **ohne ... zu** to show that a second action did not happen while the first action did. It often adds a limiting or critical nuance: something happened, but an expected accompanying action was missing.
-
-| Meaning effect | Typical English equivalent |
-| --- | --- |
-| missing parallel action | without doing ... |
-| implicit criticism/limitation | without even ... |
+*Statt* and *anstatt* mean the same, and *statt* is shorter. *(An)statt … zu* names what someone does instead of another action, with the same subject. The infinitive group comes first or second. If the subjects differ, use *(an)statt dass*, with the verb at the end,
 
 :::{ol-examples}
-:presenters: emilia
-Er hat den Bericht veröffentlicht, **ohne** ihn vorher gründlich **zu prüfen**.
-: He published the report without checking it thoroughly first.
+:presenters: deniz
+Du sitzt am Handy, {conj}`anstatt` zu {verb}`arbeiten`.
+: You sit on your phone instead of working.
 
-Sie verließ die Firma, **ohne** sich von ihrem Team **zu verabschieden**.
-: She left the company without saying goodbye to her team.
-
-Wir können das nicht umsetzen, **ohne** zusätzliche Mittel **zu beantragen**.
-: We cannot implement this without applying for additional funds.
-
-Die Gruppe diskutierte weiter, **ohne** zu einem Ergebnis **zu kommen**.
-: The group kept discussing without reaching a result.
+{conj}`Statt dass` der Chef {verb}`kommt`, schickt er seine Assistentin.
+: Instead of the boss coming, he sends his assistant.
 :::
 
-:::{note}
-At B2, **ohne ... zu** is useful in evaluations and reports because it sounds compact and precise.
+:::{audio-examples}
+:track: b2/grammar/infinitivkonnektoren-statt
+:presenters: deniz
+:title: (an)statt … zu und (an)statt dass
+:title-en: instead of doing
+:tags: infinitive, conjunction
+
+Ich mache einen Tee, statt Kaffee zu kochen.
+: I make a tea instead of brewing coffee.
+
+Du sitzt am Handy, anstatt zu arbeiten.
+: You sit on your phone instead of working.
+
+Er nimmt den Bus, statt zu Fuß zu gehen.
+: He takes the bus instead of walking.
+
+Sie bleibt zu Hause, anstatt zur Party zu gehen.
+: She stays at home instead of going to the party.
+
+Es ist besser, anzurufen, statt eine Nachricht zu schreiben.
+: It's better to call instead of writing a message.
+
+Wir gehen spazieren, anstatt fernzusehen.
+: We go for a walk instead of watching TV.
+
+Ihr kauft Brot, statt es selbst zu backen.
+: You buy bread instead of baking it yourselves.
+
+Sie fahren mit dem Rad, statt ein Auto zu nehmen.
+: They go by bike instead of taking a car.
+
+Statt dass der Chef kommt, schickt er seine Assistentin.
+: Instead of the boss coming, he sends his assistant.
+
+Anstatt dass ich helfe, sitzt mein Bruder auf dem Sofa.
+: Instead of my helping, my brother sits on the sofa.
+
+Statt zu klagen, sollten wir etwas ändern.
+: Instead of complaining, we should change something.
+
+Anstatt dass die Gäste warten, bringe ich schon den Kaffee.
+: Instead of the guests waiting, I'll bring the coffee already.
 :::
 
-### Practice: ohne ... zu
+## *zu* with the past infinitive
 
-Use the following link to practice this section.
+:::{subtitle} … gesehen zu haben
+:::
 
----
-
-## anstatt ... zu and statt ... zu for alternatives and contrast
-
-Both **anstatt ... zu** and **statt ... zu** introduce an alternative: one path is selected, another is rejected. In many contexts, they are interchangeable.
-
-| Connector | Typical style impression |
-|---|---|
-| {stack}`anstatt ... zu \| instead of doing ...` | slightly more formal/explicit |
-| {stack}`statt ... zu \| instead of doing ...` | shorter, very common in speech |
+The past infinitive says that an action came before the main verb. It is the {term}`past participle` + *haben* or *sein*, and *zu* stands before the auxiliary: *gesehen zu haben*, *gegangen zu sein*. It works after *ohne* and *(an)statt*, and after verbs and adjectives such as *behaupten*, *glauben*, *froh sein* and *stolz sein*,
 
 :::{ol-examples}
-:presenters: emilia
-**Anstatt** neue Schuldige **zu suchen**, sollten wir den Prozess verbessern.
-: Instead of looking for new people to blame, we should improve the process.
+:presenters: lana
+Er behauptet, die Hausaufgaben gemacht {conj}`zu` {verb}`haben`.
+: He claims to have done the homework.
 
-**Anstatt** nur auf Probleme **hinzuweisen**, hat sie konkrete Vorschläge gemacht.
-: Instead of only pointing out problems, she made concrete proposals.
-
-**Statt** den Termin abzusagen, haben wir ihn auf nächste Woche verschoben.
-: Instead of canceling the appointment, we moved it to next week.
-
-**Statt** sich zu beschweren, könnten Sie direkt Feedback im System hinterlassen.
-: Instead of complaining, you could leave feedback directly in the system.
-
-Wir haben **statt** lange **zu verhandeln** eine Testphase vereinbart.
-: Instead of negotiating for a long time, we agreed on a trial phase.
+Er ist gegangen, {conj}`ohne` sich verabschiedet {conj}`zu` {verb}`haben`.
+: He left without having said goodbye.
 :::
 
-:::{tip}
-If your text is formal (reports, academic writing), **anstatt ... zu** can sound slightly more explicit. In everyday conversation, **statt ... zu** is often the default.
+:::{audio-examples}
+:track: b2/grammar/infinitivkonnektoren-vergangenheit
+:presenters: lana
+:title: zu mit Infinitiv Perfekt
+:title-en: zu with the past infinitive
+:tags: infinitive, the past
+
+Ich bin froh, dich getroffen zu haben.
+: I'm glad to have met you.
+
+Du behauptest, den Brief nie bekommen zu haben.
+: You claim never to have received the letter.
+
+Er behauptet, die Hausaufgaben gemacht zu haben.
+: He claims to have done the homework.
+
+Sie ist stolz, die Prüfung bestanden zu haben.
+: She is proud to have passed the exam.
+
+Es tut mir leid, zu spät gekommen zu sein.
+: I'm sorry to have come too late.
+
+Wir freuen uns, dich kennengelernt zu haben.
+: We're happy to have got to know you.
+
+Ihr glaubt, alles verstanden zu haben.
+: You think you've understood everything.
+
+Sie sind sicher, ihn gesehen zu haben.
+: They're sure they've seen him.
+
+Er ist gegangen, ohne sich verabschiedet zu haben.
+: He left without having said goodbye.
+
+Sie hat geantwortet, ohne die Frage gelesen zu haben.
+: She answered without having read the question.
+
+Statt gelernt zu haben, hat er Serien geschaut.
+: Instead of having studied, he watched series.
+
+Ich bin müde, ohne viel gearbeitet zu haben.
+: I'm tired without having worked much.
 :::
-
-### Practice: anstatt/statt ... zu
-
-Use the following link to practice this section.
-
----
 
 ## Summary
+
+:::{important}
+*Ohne … zu* and *(an)statt … zu* need the same subject in both clauses. With a different subject, use *ohne dass* or *(an)statt dass*.
+:::
 
 :::{admonition} Key points
 :class: note
 
-- **um ... zu** expresses goal and intention.
-- **ohne ... zu** expresses that an expected parallel action does not happen.
-- **anstatt ... zu** and **statt ... zu** express alternatives and contrast; meaning is usually equivalent.
-- These infinitive groups are typically separated by a comma in standard writing.
-- Keep an eye on infinitive form building, especially with separable verbs (e.g., *vorzubereiten*, *anzufangen*).
-
+- *Ohne … zu* means "without doing", *(an)statt … zu* means "instead of doing". The *zu* group stands at the end, set off by a comma.
+- *Ohne dass* and *(an)statt dass* start subordinate clauses with the verb at the end, for a different subject.
+- The past infinitive is the participle + *haben* or *sein* + *zu*: *gesehen zu haben*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *Wir riefen an um den Termin zu klären.* -> Wir riefen an**, um** den Termin zu klären. (Comma before the infinitive connector group.)
-- *Er ging, ohne etwas gesagt zu haben* used for present/future planning where no completed action is meant -> choose the simpler infinitive when appropriate: **ohne etwas zu sagen**.
-- *Anstatt dass wir warten, statt zu handeln* mixed structures -> keep one clear construction: **Anstatt zu warten, handeln wir.**
-- *Statt es zu erklären er schickte nur einen Link.* -> **Statt es zu erklären, schickte er nur einen Link.** (Main clause word order remains finite verb in position 2.)
-- *Sie schrieb ihm, um dass er es versteht.* -> use one pattern: **..., damit er es versteht** or **..., um es verständlich zu machen**.
-
+- **Using *ohne … zu* when the subjects differ.** The *zu* group needs the subject of the main clause. *Es vergeht kein Tag, ohne zu klingeln* → Es vergeht kein Tag, **ohne dass** mein Handy klingelt.
 :::
-
----
-
-## Full practice
-
-Click the link below to practice everything from this page with an interactive tutor.
-
----
 
 ## Related articles
 
 :::{related-articles}
-b2-grammar-wortstellung-im-satz
-b2-grammar-zweiteilige-konnektoren
-b2-grammar-negation
-b1-grammar-infinitiv-mit-zu
-a2-how-to-explain-a-choice
-b2-grammar-das-wort-es
+a2-grammar-sub-clauses-finalsaetze
 :::
