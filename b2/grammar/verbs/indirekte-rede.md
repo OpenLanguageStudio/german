@@ -5,7 +5,7 @@ tags: [Konjunktiv II, media, the past]
 myst:
   html_meta:
     description: "Indirect speech in German at B2: Konjunktiv I, Konjunktiv II when the forms match, the past, questions, requests, and what people say in everyday speech."
-    keywords: "indirekte rede, konjunktiv i, reported speech in german, er habe, er sei, konjunktiv i or konjunktiv ii, indirect speech in everyday german"
+    keywords: "indirekte rede, konjunktiv i, indirect speech, er habe, er sei, reported questions, everyday speech"
     "property=og:title": "Indirekte Rede: Indirect speech"
     "property=og:description": "Indirect speech in German at B2: Konjunktiv I, Konjunktiv II when the forms match, the past, questions, requests, and what people say in everyday speech."
     "property=og:type": "article"
@@ -15,7 +15,7 @@ myst:
 (b2-grammar-indirekte-rede)=
 # Indirect speech
 
-Indirect speech passes on what someone said, without saying that it is true. News, reports and formal writing mark it with the Konjunktiv I.
+Indirect speech (*Indirekte Rede*) passes on what someone said, without saying that it is true. News, reports and formal writing mark it with the Konjunktiv I.
 
 The {term}`Konjunktiv I` tells the reader that the words belong to someone else. A journalist who writes *Der Minister sagt, er sei krank* reports a claim and does not vouch for it. In speech, people mostly use the indicative instead. This page covers both, starting with the written forms, as in the following example,
 
@@ -36,7 +36,7 @@ Der Sprecher sagt, die Lage {verb}`sei` ruhig.
 :::{subtitle} Die Formen des Konjunktiv I
 :::
 
-The Konjunktiv I is built from the {term}`verb stem` of the {term}`infinitive` plus the endings *-e, -est, -e, -en, -et, -en*. The one exception is *sein*, which has no ending in the *ich* and *er, sie, es* forms. In practice the *er, sie, es* form is the one in daily use (*er habe, sie komme*), because it differs from the indicative. The *ich*, *wir* and *sie* forms of most verbs look like the indicative, and the next section deals with that. *Werden* follows the same pattern (*er werde*),
+The Konjunktiv I is built from the {term}`verb stem` of the {term}`infinitive` plus the endings *-e, -est, -e, -en, -et, -en*. The one exception is *sein*, which has no ending in the *ich* and *er, sie, es* forms. In practice the *er, sie, es* form is the one in daily use (*er habe*, *er sei*, *sie komme*), because it differs from the indicative. The *ich*, *wir* and *sie* forms of most verbs look like the indicative, and the next section deals with that. *Werden* follows the same pattern (*er werde*),
 
 | | sein | haben | kommen | können |
 |---|---|---|---|---|
@@ -279,7 +279,7 @@ Die Eltern sagen, sie würden uns im Herbst besuchen.
 :::{subtitle} Indirekte Fragen und Aufforderungen
 :::
 
-A reported question starts with *ob* or a question word, and the verb stands at the end of the {term}`subordinate clause` in the Konjunktiv I. A reported request uses *solle* (a command or a piece of advice) or *möge* (a polite, formal request). The same rule applies as before: if the Konjunktiv I matches the indicative, use the Konjunktiv II (*sollten*, *hätte*),
+Reported questions start with *ob* or a question word, and the verb stands at the end of the {term}`subordinate clause` in the Konjunktiv I. A reported request uses *solle* (a command or a piece of advice) or *möge* (a polite, formal request). The same rule applies as before: if the Konjunktiv I matches the indicative, use the Konjunktiv II (*sollten*, *hätte*),
 
 :::{ol-examples}
 :presenters: emilia
@@ -337,7 +337,7 @@ Der Moderator bat, man möge die Handys ausschalten.
 :::{subtitle} Berichten im Alltag
 :::
 
-In conversation, the Konjunktiv I sounds stiff, so people report in the indicative. After *dass* the indicative is normal, and *dass* itself can be dropped (*Er hat gesagt, er hat keine Zeit*). The Konjunktiv II and *würde* are also common, because they sound softer and mark that the speaker is not sure. This is how people [report what others said](#b2-how-to-report-what-others-said). The Konjunktiv I comes back when you [follow the news](#b2-how-to-follow-the-news), as on the radio or in the paper. The {term}`modal verb` *sollen* also passes on a claim. *Er soll sehr reich sein* needs no Konjunktiv I, and it is covered under [claims](#b2-grammar-verbs-subjektive-modalverben-claims),
+In conversation, the Konjunktiv I sounds stiff, so everyday speech reports in the indicative. After *dass* the indicative is normal, and *dass* itself can be dropped (*Er hat gesagt, er hat keine Zeit*). The Konjunktiv II and *würde* are also common, because they sound softer and mark that the speaker is not sure. This is how people [report what others said](#b2-how-to-report-what-others-said). The Konjunktiv I comes back when you [follow the news](#b2-how-to-follow-the-news), as on the radio or in the paper. The {term}`modal verb` *sollen* also passes on a claim. *Er soll sehr reich sein* needs no Konjunktiv I, and it is covered under [claims](#b2-grammar-verbs-subjektive-modalverben-claims),
 
 :::{ol-examples}
 :presenters: maria
