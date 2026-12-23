@@ -15,7 +15,7 @@ myst:
 (b2-grammar-zustandspassiv)=
 # State passive
 
-The state passive says what is the case after an action is finished. It is built with *sein* and the past participle: *Die Tür ist geschlossen*.
+The state passive says what is the case after an action is finished. It is built with *sein* and the past participle.
 
 The {term}`state passive` looks at the result, not at the action. *Die Tür wird geschlossen* says that someone is closing the door now. *Die Tür ist geschlossen* (the state passive) says that the door is shut, whoever shut it and whenever it happened. The *werden*-{term}`passive` is B1, and this page is about the *sein*-form, as in the following example,
 
@@ -36,13 +36,15 @@ Die Tür {verb}`ist` {verb}`geschlossen`.
 :::{subtitle} Zustandspassiv im Präsens
 :::
 
-The state passive is *sein* + {term}`past participle`, with the participle at the end of the sentence. Only verbs that can have an {term}`object` form it, because only those have a passive: *schließen*, *operieren*, *einladen*, *informieren*. A verb such as *kommen* has none. The person who did the action is mostly not named, and a phrase with *von* is rare. The state passive is common in reports of facts. It is how people [deal with an accident](#b2-how-to-deal-with-an-accident), for example: *Das Auto ist beschädigt*, *Der Fahrer ist verletzt*,
+The state passive is *sein* + {term}`past participle`, with the participle at the end of the sentence. Only verbs that can have an {term}`object` form it, because only those have a passive: *schließen*, *operieren*, *einladen*, *informieren*. A verb such as *kommen* has none. The person who did the action is mostly not named, and a phrase with *von* is rare. The state passive is common in reports of facts, such as a report after an accident,
 
 :::{ol-examples}
 :presenters: lina
-Er {verb}`ist` am Knie {verb}`operiert`.
-: He has had an operation on his knee.
+Der Fahrer {verb}`ist` {verb}`verletzt`.
+: The driver is injured.
 :::
+
+Sentences like this are how people [deal with an accident](#b2-how-to-deal-with-an-accident).
 
 :::{audio-examples}
 :track: b2/grammar/zustandspassiv
@@ -51,8 +53,8 @@ Er {verb}`ist` am Knie {verb}`operiert`.
 :title-en: The result of an action
 :tags: past participle, health
 
-Ich bin für die Nachtschicht eingeteilt.
-: I am scheduled for the night shift.
+Ich bin heute für den Empfang eingeteilt.
+: I am on reception today.
 
 Du bist für morgen angemeldet.
 : You are registered for tomorrow.
@@ -120,8 +122,8 @@ Du warst nicht informiert.
 Er war schwer verletzt.
 : He was seriously injured.
 
-Sie war sofort operiert.
-: She had been operated on at once.
+Sie war schon operiert.
+: She had already been operated on.
 
 Es war alles organisiert.
 : Everything was organised.
@@ -156,7 +158,7 @@ Der Patient war schon versorgt, als ich kam.
 :::{subtitle} Zustandspassiv mit Modalverben
 :::
 
-A {term}`modal verb` takes *sein* at the end, after the participle: *Der Bericht muss bis Montag erledigt sein*.  The sentence says what has to be the case by a deadline, or what is wanted. With *müssen*, *dürfte* and *können*, the same pattern can also be a guess, as in [guesses & claims](#b2-grammar-verbs-subjektive-modalverben-assumptions). Context shows which meaning is meant,
+A {term}`modal verb` takes *sein* at the end, after the participle: *Der Bericht muss bis Montag erledigt sein*. The sentence says what has to be the case by a deadline, or what is wanted. With *müssen*, *dürfte* and *können*, the same pattern can also be a guess, as in [guesses & claims](#b2-grammar-verbs-subjektive-modalverben-assumptions). Context shows which meaning is meant,
 
 :::{ol-examples}
 :presenters: lina
@@ -210,7 +212,7 @@ Der Antrag dürfte längst bearbeitet sein.
 
 ## Action or result: telling them apart
 
-The *werden*-passive describes the action, and the state passive describes the result. The test is the question: is something happening, or is something finished? *Das Zimmer wird gereinigt* means that someone is cleaning it now, so you cannot go in. *Das Zimmer ist gereinigt* means that you can. The past of the action is *wurde gereinigt*, and the past of the result is *war gereinigt*. A time word that points to the process (*gerade*, *jetzt*, *noch*) goes with *werden*, and a word such as *schon* or *bereits* goes with *sein*. The {term}`Perfekt` of the *werden*-passive is *ist gereinigt worden*, which names the action again. It is covered with the [passive and its alternatives](#b2-grammar-passiv-und-passiversatzformen).
+The *werden*-passive describes the action, and the state passive describes the result. The test is the question: is something happening, or is something finished? *Das Zimmer wird gereinigt* means that someone is cleaning it now, so nobody can go in yet. *Das Zimmer ist gereinigt* means that the room is ready. The past of the action is *wurde gereinigt*, and the past of the result is *war gereinigt*. A time word that points to the process (*gerade*, *jetzt*, *noch*) goes with *werden*, and a word such as *schon* or *bereits* goes with *sein*. The {term}`Perfekt` of the *werden*-passive is *ist gereinigt worden*, which names the action again. It is covered with the [passive](#b1-grammar-passiv) at B1.
 
 ## State passive or Perfekt
 
