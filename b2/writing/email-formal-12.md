@@ -16,7 +16,7 @@ myst:
 
 Disputing a decision is the second round after a first complaint failed or a charge seems unfair. The letter is firm and polite: facts, proof, a claim and a date.
 
-A first complaint, as in [Making a complaint](#b1-writing-email-formal-10), says what went wrong. This letter does more. It names the earlier contact and the answer by date. It sets out the facts with proof, says exactly what the writer wants and by when, and says what happens next. The writer can *Widerspruch einlegen*, and *Ihre Ablehnung kann ich nicht nachvollziehen* says no without an insult. Firm in a German letter means no capitals and no anger. Formal letters use the genitive after *trotz*, *wegen* and *aufgrund* ([*wegen* and *trotz*](#b1-grammar-wegen-trotz), [prepositions with the genitive](#b2-grammar-praepositionen-mit-genitiv)). A condition can start with the verb: [*Sollte ich … keine Antwort erhalten*](#b2-grammar-sentence-structure-konditionalsaetze-verb-first). The nouns behind these letters are in [nominalisation](#b2-grammar-nominalisierung).
+A first complaint, as in [Making a complaint](#b1-writing-email-formal-10), says what went wrong. This letter does more. It names the earlier contact and the answer by date. It sets out the facts with proof, says exactly what the writer wants and by when, and says what happens next. The writer can *Widerspruch einlegen*, and *Ihre Ablehnung kann ich nicht nachvollziehen* says no without an insult. The phrases for claiming money back are in [Claim compensation](#b2-how-to-claim-compensation), and those for a fare surcharge are in [Contest a fine](#b2-how-to-contest-a-fine). Firm in a German letter means no capitals and no anger. Formal letters use the genitive after *trotz*, *wegen* and *aufgrund* ([*wegen* and *trotz*](#b1-grammar-wegen-trotz), [prepositions with the genitive](#b2-grammar-praepositionen-mit-genitiv)). A condition can start with the verb: [*Sollte ich … keine Antwort erhalten*](#b2-grammar-sentence-structure-konditionalsaetze-verb-first). The nouns behind these letters are in [nominalisation](#b2-grammar-nominalisierung).
 
 ## Building blocks
 
@@ -113,7 +113,7 @@ Lukas Berger
 On the train Deniz's phone ticket would not open, because there was no signal. The inspector charged a surcharge, and Deniz writes to customer service.
 :::
 
-Deniz states the fact that matters: he bought the ticket before the journey. The screenshot is his proof, and his request is exact. *Fahrpreisnacherhebung* is the word on the notice, and other companies say *erhöhtes Beförderungsentgelt*.
+Deniz states the fact that matters: he bought the ticket before the journey. The screenshot is his proof, and his request is exact. *Fahrpreisnacherhebung* is the Deutsche Bahn word for the charge, and local transport companies say *erhöhtes Beförderungsentgelt*.
 
 :::{audio-examples}
 :track: b2/writing/email-formal-12-ticket
@@ -130,7 +130,7 @@ Sehr geehrte Damen und Herren,
 
 hiermit lege ich Widerspruch gegen die Fahrpreisnacherhebung vom 14. November ein. Ich war mit einem gültigen Ticket unterwegs, das ich schon am Morgen gekauft hatte. Aufgrund fehlenden Netzempfangs ließ sich das Ticket im Zug nicht öffnen. Wie aus dem Screenshot der Buchungsbestätigung hervorgeht, wurde die Fahrkarte um 8.12 Uhr bezahlt. Die Bestätigung habe ich außerdem per E-Mail erhalten. Der Kontrolleur wollte das trotzdem nicht akzeptieren.
 
-Als Nachweis füge ich den Screenshot bei. Nach Prüfung der Unterlagen bitte ich Sie, die Nachforderung zurückzunehmen. Sollte ich bis zum 5. Dezember keine Antwort erhalten, werde ich mich an die Schlichtungsstelle wenden.
+Als Nachweis füge ich den Screenshot bei. Ich bitte Sie, nach Prüfung der Unterlagen die Nachforderung zurückzunehmen. Sollte ich bis zum 5. Dezember keine Antwort erhalten, werde ich mich an die Schlichtungsstelle wenden.
 
 Mit freundlichen Grüßen
 Deniz Kaya
@@ -140,7 +140,7 @@ Deniz Kaya
 
 : I hereby object to the fare surcharge of 14 November. I was travelling with a valid ticket, which I had already bought in the morning. Because of missing network reception the ticket could not be opened on the train. As can be seen from the screenshot of the booking confirmation, the ticket was paid for at 8.12. I also received the confirmation by email. The inspector still did not want to accept that.
 
-: As proof I enclose the screenshot. After examination of the documents I ask you to withdraw the demand. If I have received no answer by 5 December, I will turn to the arbitration board.
+: As proof I enclose the screenshot. I ask you to withdraw the demand after examination of the documents. If I have received no answer by 5 December, I will turn to the arbitration board.
 
 : Yours faithfully,
 : Deniz Kaya
