@@ -64,8 +64,8 @@ Es gibt zahlreiche Gründe dafür.
 Das Risiko ist gering.
 : The risk is low.
 
-Wir haben nur ein geringes Einkommen.
-: We only have a low income.
+Er hat nur ein geringes Einkommen.
+: He only has a low income.
 
 Die Kosten sind gering.
 : The costs are low.
