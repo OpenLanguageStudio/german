@@ -16,14 +16,14 @@ myst:
 
 An email about a turning point answers a friend's news first, then tells what an event meant to the writer. It ends with a wish to hear more.
 
-The email has three parts. First it comments on the friend's news and asks sympathetic questions, so the friend can see that the news was read. Then it tells what happened and, above all, what it meant. Last, it asks the friend to write again. At B1, [Telling a friend what happened](#b1-writing-email-informal-7) says what happened, and this email says what it meant. The feelings come with *als ob* and the {term}`Konjunktiv II`, as in [clauses with *als ob*](#b2-grammar-vergleichssaetze-als-ob). The phrases for a friend's good or bad news are in [an email about a problem](#b1-writing-email-informal-9) and [Share your feelings](#b1-how-to-share-your-feelings). The spoken side of the second part is [Say what an experience meant](#b2-how-to-say-what-an-experience-meant).
+The email has three parts. First it comments on the friend's news and asks sympathetic questions, so the friend can see that the news was read. Then it tells what happened and, above all, what it meant. Last, it asks the friend to write again. At B1, [Telling a friend what happened](#b1-writing-email-informal-7) says what happened, and this email says what it meant. The feelings come with *als ob* and the {term}`Konjunktiv II`, as in [clauses with *als ob*](#b2-grammar-vergleichssaetze-als-ob). The catching-up phrases are in [Catching up with a friend](#b1-writing-email-informal-9), and the phrases for a friend's feelings are in [Share your feelings](#b1-how-to-share-your-feelings). The spoken side of the second part is [Say what an experience meant](#b2-how-to-say-what-an-experience-meant).
 
 ## Building blocks
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Was du über … schreibst, … \| What you write about …, …` | the first words of the answer; *schreibst* stands at the end of the *was* clause, and the main clause follows with the verb first |
-| {stack}`Das hat mir mehr bedeutet, als ich gedacht hätte. \| It meant more to me than I had thought.` | says how much an event mattered; after a comparative the clause begins with *als*, and *hätte* is the Konjunktiv II of *haben* |
+| {stack}`Das hat mir mehr bedeutet, als ich gedacht hätte. \| It meant more to me than I would have thought.` | says how much an event mattered; after a comparative the clause begins with *als*, and *hätte* is the Konjunktiv II of *haben* |
 | {stack}`Erst jetzt wird mir klar, wie … \| Only now do I realise how …` | a late insight; *erst jetzt* is in first place, so the verb *wird* follows it |
 | {stack}`Rückblickend war … die beste Entscheidung. \| Looking back, … was the best decision.` | a verdict on the past; *rückblickend* is an adverb and takes first place |
 | {stack}`Halt mich auf dem Laufenden, wie es mit … weitergeht! \| Keep me posted on how … goes on!` | the closing request; *halt* is the *du* imperative of *halten* |
@@ -49,7 +49,7 @@ Liebe Oksana,
 
 danke für deine Nachricht! Was du über deinen Neuanfang in Wien schreibst, kann ich gut verstehen. Dass du deine Familie vermisst, ist ganz normal. Wie waren deine ersten Wochen in der neuen Firma? Und hast du schon Leute gefunden, mit denen du die Wochenenden verbringen kannst?
 
-Bei mir ist gerade viel passiert. Am Freitag war die Eröffnung meiner ersten Einzelausstellung in einer kleinen Galerie in Berlin. Die ausgestellten Fotos zeigen die Seen und Wälder rund um die Stadt. Als ich den Raum betrat, war es, als ob ich träumte. Ich war erleichtert, gerührt und ein bisschen überwältigt, als so viele Freunde gekommen sind. Das hat mir mehr bedeutet, als ich gedacht hätte. Erst jetzt wird mir klar, wie lange ich darauf hingearbeitet habe. Zehn Jahre, nachdem ich zum Studium nach Berlin gekommen war, hängen meine Bilder an der Wand. Rückblickend war es die beste Entscheidung, hier zu bleiben.
+Bei mir ist gerade viel passiert. Am Freitag war die Eröffnung meiner ersten Einzelausstellung in einer kleinen Galerie in Berlin. Die ausgestellten Fotos zeigen die Seen und Wälder rund um die Stadt. Als ich den Raum betrat, war es, als ob ich träumte. Ich war erleichtert, gerührt und ein bisschen überwältigt, als so viele Freunde kamen. Das hat mir mehr bedeutet, als ich gedacht hätte. Erst jetzt wird mir klar, wie lange ich darauf hingearbeitet habe. Mehr als zehn Jahre, nachdem ich zum Studium nach Berlin gekommen war, hängen meine Bilder an der Wand. Rückblickend war es die beste Entscheidung, hier zu bleiben.
 
 Halt mich auf dem Laufenden, wie es mit Wien weitergeht!
 
@@ -59,7 +59,7 @@ Roman
 
 : Thank you for your message! What you write about your fresh start in Vienna, I can understand well. That you miss your family is quite normal. How were your first weeks at the new company? And have you already found people to spend the weekends with?
 
-: A lot has happened with me. The opening of my first solo exhibition at a small gallery in Berlin was on Friday. The exhibited photos show the lakes and forests around the city. When I entered the room, it was as if I were dreaming. I was relieved, moved and a little overwhelmed when so many friends came. It meant more to me than I had thought. Only now do I realise how long I have been working towards it. Ten years after I came to Berlin to study, my pictures hang on the wall. Looking back, staying here was the best decision.
+: A lot has happened with me. The opening of my first solo exhibition at a small gallery in Berlin was on Friday. The exhibited photos show the lakes and forests around the city. When I entered the room, it was as if I were dreaming. I was relieved, moved and a little overwhelmed when so many friends came. It meant more to me than I would have thought. Only now do I realise how long I have been working towards it. More than ten years after I came to Berlin to study, my pictures hang on the wall. Looking back, staying here was the best decision.
 
 : Keep me posted on how things go in Vienna!
 
