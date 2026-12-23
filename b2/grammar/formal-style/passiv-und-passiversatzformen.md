@@ -36,7 +36,7 @@ Hier {verb}`wird` nicht {verb}`geraucht`.
 :::{subtitle} Passiv ohne Subjekt
 :::
 
-A passive sentence needs no subject. When a verb has no {term}`accusative case` {term}`object`, the passive has nothing to make a subject. The verb stays in the third person {term}`singular`: *Am Samstag wird gefeiert*. The sentence says that something is done and that the doer does not matter. This is common for rules (*Hier wird nicht geraucht*) and for general statements (*Im Büro wird viel gearbeitet*). A {term}`dative case` object stays in the dative: *Dem Gast wird geholfen*. If nothing else stands first, *es* takes position 1 (*Es wird getanzt*) and drops out when another word comes first. It is a placeholder and not a subject, and [*es* as a placeholder](#b2-grammar-das-wort-es) explains it. The track uses a different subject or none in each line, because the structure has no {term}`pronoun`,
+A German passive sentence can have no subject. When a verb has no {term}`accusative case` {term}`object`, the passive has nothing to make a subject. The verb stays in the third person {term}`singular`: *Am Samstag wird gefeiert*. The sentence says that something is done and that the doer does not matter. This is common for rules (*Hier wird nicht geraucht*) and for general statements (*Im Büro wird viel gearbeitet*). A {term}`dative case` object stays in the dative: *Dem Gast wird geholfen*. If nothing else stands first, *es* takes position 1 (*Es wird getanzt*) and drops out when another word comes first. It is a placeholder and not a subject, and [*es* as a placeholder](#b2-grammar-das-wort-es) explains it. A time or place word often fills position 1 instead,
 
 :::{ol-examples}
 :presenters: tobias
@@ -96,12 +96,20 @@ Es wird viel gelacht.
 :::{subtitle} Passiv im Plusquamperfekt
 :::
 
-The {term}`Plusquamperfekt` passive says that something had been done before another point in the past. It has three parts: *war* or *waren*, the {term}`past participle` and *worden*. The {term}`Perfekt` works in the same way with *ist … worden*. In a {term}`subordinate clause`, *worden* stands before *war*: *nachdem der Antrag geprüft worden war*. The doer is not named,
+The {term}`Plusquamperfekt` passive says that something had been done before another point in the past. It has three parts: *war* or *waren*, the {term}`past participle` and *worden*,
 
 :::{ol-examples}
 :presenters: arun
 Wir {verb}`waren` rechtzeitig {verb}`benachrichtigt` {verb}`worden`.
 : We had been informed in time.
+:::
+
+The {term}`Perfekt` works in the same way with *ist … worden*. In a {term}`subordinate clause`, *worden* stands before *war*,
+
+:::{ol-examples}
+:presenters: arun
+Nachdem der Antrag {verb}`geprüft worden war`, kam die Antwort.
+: After the application had been checked, the answer came.
 :::
 
 :::{audio-examples}
@@ -211,13 +219,15 @@ Die Wohnung ist ab sofort zu vermieten.
 :::{subtitle} „sich lassen“ + Infinitiv
 :::
 
-*Sich lassen* + infinitive says that something can be done. The subject is the thing that is done, and *sich* refers back to it: *Das lässt sich reparieren* means "that can be repaired". It is the {term}`reflexive verb` form of the *lassen* you know from B1. With *nicht*, it says that something cannot be done: *Die Tür lässt sich nicht öffnen*. It is neutral in style, so people say it in speech as well as in writing. It never means "must",
+*Sich lassen* + infinitive says that something can be done. The subject is the thing that is done, and *sich* refers back to it,
 
 :::{ol-examples}
 :presenters: arun
 Das {verb}`lässt` sich {verb}`reparieren`.
 : That can be repaired.
 :::
+
+It is the {term}`reflexive verb` form of *lassen* + infinitive from B1. With *nicht*, it says that something cannot be done. It is neutral in style, so people say it in speech as well as in writing. It never means "must".
 
 :::{audio-examples}
 :track: b2/grammar/passiv-und-passiversatzformen-sich-lassen
@@ -265,16 +275,18 @@ Das ließ sich nicht ändern.
 
 ## Adjectives with *-bar* & *-lich*
 
-:::{subtitle} Adjektive auf „-bar“ und „-lich“
+:::{subtitle} Adjektive auf „-bar“ & „-lich“
 :::
 
-An adjective with the {term}`suffix` *-bar* or *-lich* can say that something can be done. *Lösbar* means "can be solved", and *erklärlich* means "can be explained". The suffix *-bar* attaches to the {term}`verb stem` of a verb with an object: *lösen, lösbar*. The ending *-lich* is rarer in this meaning, and many of its adjectives are set words (*verständlich*, *unvermeidlich*). *Un-* gives the opposite: *unlösbar*, *unerklärlich*. The adjective is short and states a property, so it fits reports and technical texts. B1 introduces [*-bar* in word formation](#b1-grammar-nouns-wortbildung),
+An adjective with the {term}`suffix` *-bar* or *-lich* can say that something can be done. *Lösbar* means "can be solved", and *erklärlich* means "can be explained". B1 introduces [*-bar* in word formation](#b1-grammar-nouns-wortbildung). It attaches to the {term}`verb stem` of a verb with an object, so *lösen* gives *lösbar*,
 
 :::{ol-examples}
 :presenters: arun
-Das Problem {verb}`ist` {adv}`lösbar`.
+Das Problem {verb}`ist` {adj}`lösbar`.
 : The problem can be solved.
 :::
+
+The ending *-lich* is rarer in this meaning, and many of its adjectives are set words (*verständlich*, *unvermeidlich*). *Un-* gives the opposite: *unlösbar*, *unerklärlich*. The adjective is short and states a property, so it fits reports and technical texts.
 
 :::{audio-examples}
 :track: b2/grammar/passiv-und-passiversatzformen-bar
