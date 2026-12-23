@@ -63,13 +63,13 @@ Die Ecke in Kreuzberg kenne ich schon, nur muss die Geschäftsidee noch zum Geld
 Meine Geschäftsidee ist einfach: guter Kaffee, ein paar Kuchen und genug Platz zum Zeichnen.
 : My business idea is simple: good coffee, a few cakes and enough space to draw.
 
-Für die Gründung brauche ich vor allem Geld, und das habe ich noch nicht komplett.
+Für die Gründung brauche ich vor allem Geld und das habe ich noch nicht komplett.
 : For the founding I mainly need money, and I don't have all of it yet.
 
 Meine Ersparnisse reichen für die Kaffeemaschine, aber nicht für den Umbau.
 : My savings are enough for the coffee machine, but not for the conversion.
 
-Ein Teil davon ist mein Eigenkapital, und je mehr ich davon habe, desto besser sind meine Chancen bei der Bank.
+Ein Teil davon ist mein Eigenkapital und je mehr ich davon habe, desto besser sind meine Chancen bei der Bank.
 : Part of it is my own capital, and the more of it I have, the better my chances at the bank.
 
 Ein Darlehen bekommt man meist nur, wenn man selbst auch etwas einbringt.
@@ -93,7 +93,7 @@ Für unerwartete Ausgaben, zum Beispiel eine kaputte Spülmaschine, braucht man 
 Ohne Rücklage müsste ich mich verschulden, sobald etwas Unerwartetes passiert.
 : Without a reserve I would have to get into debt as soon as something unexpected happens.
 
-Ich habe mich noch nie richtig verschuldet, und ich will auch nicht damit anfangen.
+Ich habe mich noch nie richtig verschuldet und ich will auch nicht damit anfangen.
 : I have never really got into debt, and I don't want to start now.
 
 Wer sich einmal hoch verschuldet hat, braucht viele Jahre, um wieder ruhig zu schlafen.
@@ -126,7 +126,7 @@ Für eine Förderung muss man einen Plan vorlegen, in dem Kosten, Einnahmen und 
 Mein Budget für die ersten Monate besteht aus Miete, Kaffeebohnen, Strom und einem kleinen Lohn für mich.
 : My budget for the first months consists of rent, coffee beans, electricity and a small wage for me.
 
-Das Budget ist knapp, und wenn der Umsatz ausbleibt, wird es schnell eng.
+Das Budget ist knapp und wenn der Umsatz ausbleibt, wird es schnell eng.
 : The budget is tight, and if the turnover fails to appear, things get tight quickly.
 
 Die Selbstständigkeit klingt nach Freiheit, bringt aber auch viel Verantwortung mit sich.
@@ -153,7 +153,7 @@ Er sagt, die Bürokratie war weniger schlimm als die ersten Wochen ohne Einnahme
 Er hat sein Darlehen früher als geplant zurückgezahlt, weil es gut lief.
 : He paid back his loan earlier than planned, because things were going well.
 
-Ein Bekannter von ihm hat seinen Umbau komplett über ein Darlehen finanziert, und es hat sich leider nicht gelohnt.
+Ein Bekannter von ihm hat seinen Umbau komplett über ein Darlehen finanziert und es hat sich leider nicht gelohnt.
 : An acquaintance of his financed his whole conversion with a loan, and unfortunately it did not pay off.
 
 Ob sich die Selbstständigkeit lohnt, hängt davon ab, wie viele Gäste jeden Tag kommen.
@@ -162,8 +162,8 @@ Ob sich die Selbstständigkeit lohnt, hängt davon ab, wie viele Gäste jeden Ta
 Ich rechne jeden Sonntag nach: Wie viele Tassen muss ich verkaufen, damit sich eine Rate finanzieren lässt?
 : I recalculate every Sunday: how many cups do I have to sell so that an instalment can be financed?
 
-Die meisten Umbauten werden heute zumindest teilweise über ein Darlehen finanziert.
-: Most conversions are at least partly financed with a loan these days.
+Viele Umbauten werden heute zumindest teilweise über ein Darlehen finanziert.
+: Many conversions are at least partly financed with a loan these days.
 
 Ich habe eine Tabelle angelegt, in der jede Rate, jede Rücklage und jede Förderung steht.
 : I have set up a spreadsheet that lists every instalment, every reserve and every bit of funding.
