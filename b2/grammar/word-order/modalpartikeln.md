@@ -5,7 +5,7 @@ tags: [word order, opinions]
 myst:
   html_meta:
     description: "German modal particles at B2: where they go, and what ja, doch, mal, denn, eben, halt, eigentlich, schon and aber add to the tone of a sentence."
-    keywords: "modal particles, modalpartikeln, german modal particles, ja and aber, eben and halt, denn in questions, Das wird schon"
+    keywords: "modal particles, modalpartikeln, german modal particles, eben and halt, Das wird schon"
     "property=og:title": "Modalpartikeln: Modal particles"
     "property=og:description": "German modal particles at B2: where they go, and what ja, doch, mal, denn, eben, halt, eigentlich, schon and aber add to the tone of a sentence."
     "property=og:type": "article"
