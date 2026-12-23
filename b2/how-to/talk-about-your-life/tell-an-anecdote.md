@@ -14,7 +14,7 @@ myst:
 (b2-how-to-tell-an-anecdote)=
 # Tell an anecdote
 
-To tell an anecdote in German so that it lands, a speaker needs a hook, a present-tense key moment, voices and a pause before the point. A story among friends is told with timing.
+To tell an anecdote in German, a speaker needs a hook, a key moment in the present, voices and a pause before the point. A story among friends is told with timing.
 
 The narrative tenses and the order of events, *Plötzlich*, *Zum Glück* and the Präteritum, are in [Tell past events in order](#b1-how-to-tell-past-events-in-order) {level}`B1`. This page is for the part that makes people laugh. Everything here is *du*, because anecdotes happen among friends.
 
