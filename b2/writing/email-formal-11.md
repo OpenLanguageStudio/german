@@ -26,7 +26,6 @@ The message makes four moves: the reason, an apology where it is due, a proposal
 | {stack}`Ich bitte um Ihr Verständnis. \| I ask for your understanding.` | the apology in one sentence; *bitten um* + accusative |
 | {stack}`Wären Sie damit einverstanden, wenn …? \| Would you be happy with it if …?` | the proposal as a question; [Konjunktiv II](#b1-grammar-konjunktiv-ii) is polite, and the verb of *wenn* goes to the end |
 | {stack}`Für Rückfragen stehe ich Ihnen gern zur Verfügung. \| I am glad to answer any questions.` | the offer at the end; [*zur Verfügung stehen*](#b1-vocabulary-noun-verb-phrases-noun-verb-phrases-1) is a noun-verb phrase |
-| {stack}`Sehr geehrte Frau … / Liebe Frau … \| Dear Ms … / Dear Ms …` | the first for a formal message, the second where you know each other well; both stay *Sie* |
 
 ## Example: Declining a client dinner
 
@@ -34,7 +33,7 @@ The message makes four moves: the reason, an apology where it is due, a proposal
 Max, a designer at Studio Brandt, cannot come to the client dinner on Friday. He writes to the agency's owner, Frau Brandt.
 :::
 
-Max gives the reason in one {term}`clause`, *aus familiären Gründen*, and does not explain more. The apology is one sentence. Then comes the part the owner needs: the slides will be ready and a colleague can present.
+Max gives the reason in a short phrase, *aus familiären Gründen*, and one sentence about the celebration, no more. The apology is one sentence. Then comes the part the owner needs: the slides will be ready and a colleague can present.
 
 :::{audio-examples}
 :track: b2/writing/email-formal-11
@@ -94,7 +93,7 @@ Liebe Frau Krüger,
 
 leider muss ich Ihnen mitteilen, dass die neue Buchungsfunktion am Freitag nicht online gehen kann. Unser Partner hat seine Schnittstelle geändert, und wir müssen mehrere Teile neu programmieren. Ich bitte um Ihr Verständnis.
 
-Mein Vorschlag wäre, am Mittwoch eine kleinere Version zu veröffentlichen, ohne die Zahlung einzubauen, damit die Nutzer schon früher buchen können. Wären Sie damit einverstanden, wenn wir die Zahlung erst bis zum 15. Januar nachliefern?
+Mein Vorschlag wäre, am Mittwoch eine kleinere Version zu veröffentlichen, ohne die Bezahlfunktion einzubauen, damit die Nutzer schon früher buchen können. Wären Sie damit einverstanden, wenn wir die Bezahlfunktion dann bis zum 15. Januar nachliefern?
 
 Für Rückfragen stehe ich Ihnen gern zur Verfügung.
 
@@ -106,7 +105,7 @@ Sam Hall
 
 : Unfortunately I have to inform you that the new booking feature cannot go online on Friday. Our partner has changed its interface, and we have to reprogram several parts. I ask for your understanding.
 
-: My proposal would be to publish a smaller version on Wednesday, without building in the payment, so that the users can book earlier. Would you be happy with it if we delivered the payment only by 15 January?
+: My proposal would be to publish a smaller version on Wednesday, without building in the payment function, so that the users can book earlier. Would you be happy with it if we then deliver the payment function by 15 January?
 
 : I am glad to answer any questions.
 
@@ -135,7 +134,7 @@ Betreff: Online-Terminbuchung für Routinetermine
 
 Liebe Frau Dr. Neumann,
 
-in den letzten Wochen haben wir morgens zwischen acht und zehn Uhr etwa 60 Anrufe pro Tag, und die Leitung ist ständig besetzt. Aufgrund der vielen Anrufe kommen wir kaum noch dazu, uns um die Patienten in der Praxis zu kümmern.
+in den letzten Wochen hatten wir morgens zwischen acht und zehn Uhr etwa 60 Anrufe pro Tag, und die Leitung ist ständig besetzt. Aufgrund der vielen Anrufe kommen wir kaum noch dazu, uns um die Patienten in der Praxis zu kümmern.
 
 Mein Vorschlag wäre, Routinetermine künftig auch online buchen zu lassen, damit die Leitung für dringende Fälle frei bleibt. Wären Sie damit einverstanden, wenn wir das einen Monat lang testen? Ich würde die Zahl der Anrufe jede Woche zählen und Ihnen danach berichten.
 
@@ -149,7 +148,7 @@ Lina Haddad
 
 : In recent weeks we have had about 60 calls a day in the morning between eight and ten o'clock, and the line is constantly busy. Because of the many calls we hardly get round to looking after the patients in the practice.
 
-: My proposal would be to let routine appointments be booked online as well from now on, so that the line stays free for urgent cases. Would you be happy with it if we tested that for a month? I would count the number of calls every week and report to you afterwards.
+: My proposal would be to let routine appointments be booked online as well from now on, so that the line stays free for urgent cases. Would you be happy with it if we test that for a month? I would count the number of calls every week and report to you afterwards.
 
 : I am glad to answer any questions.
 
@@ -171,7 +170,7 @@ Lina Haddad
 :class: caution
 
 - An apology with no proposal: *Leider kann ich nicht kommen. Ich bitte um Ihr Verständnis.* The manager still has to ask what happens now. Add the next step: who does what instead, and by when.
-- The verb in second place after *wenn*: *Wären Sie damit einverstanden, wenn ich rufe den Kunden am Montag an?* is wrong. In a *wenn* clause the verb goes to the end: *wenn ich den Kunden am Montag anrufe*.
+- The verb in second place after *wenn*: *Wären Sie damit einverstanden, wenn ich rufe den Kunden am Montag an?* is wrong. In a *wenn* {term}`clause` the verb goes to the end: *wenn ich den Kunden am Montag anrufe*.
 :::
 
 ## Related articles
