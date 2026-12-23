@@ -16,7 +16,7 @@ myst:
 
 To say what an experience meant in German, a speaker explains how much it mattered, what changed, what it taught and how it looks now. This is the step beyond telling what happened. A move, a job, an illness or a year abroad gets a meaning.
 
-Feelings about an event, *Ich bin stolz auf …* and *Ich bin enttäuscht von …*, are in [Share your feelings](#b1-how-to-share-your-feelings) {level}`B1`. The funny version of a story is in [Tell an anecdote](#b2-how-to-tell-an-anecdote). The same words help in a job interview, see [Have a job interview](#b2-how-to-have-a-job-interview).
+Feelings about an event, *Ich bin stolz auf …* and *Ich bin enttäuscht von …*, are in [Share your feelings](#b1-how-to-share-your-feelings) {level}`B1`. The funny version of a story is in [Tell an anecdote](#b2-how-to-tell-an-anecdote). The same words help in a job interview, which is covered in [Have a job interview](#b2-how-to-have-a-job-interview).
 
 ## How much it mattered
 
@@ -26,7 +26,7 @@ A big experience is named before it is explained. *Das hat mich (sehr) geprägt*
 |---|---|
 | {stack}`Das hat mich (sehr) geprägt. \| That shaped me (a great deal).` | *prägen*; the Perfekt with *haben* |
 | {stack}`Das war ein Wendepunkt in meinem Leben. \| That was a turning point in my life.` | *der Wendepunkt*; *in meinem Leben* places it |
-| {stack}`Das werde ich nie vergessen. \| I'll never forget that.` | the future with *werden* stresses "never" |
+| {stack}`Das werde ich nie vergessen. \| I'll never forget that.` | the future with *werden*; *das* comes first for weight |
 
 :::{ol-examples}
 :presenters: lina
@@ -42,7 +42,7 @@ Das werde ich nie vergessen.
 :mode: examples
 :presenters: lina
 :title: Wie wichtig eine Erfahrung war
-:title-en: How much it counted
+:title-en: How important an experience was
 :tags: feelings, the past
 
 Der Umzug nach Berlin hat mich sehr geprägt.
@@ -90,7 +90,7 @@ Dieses Gefühl werde ich nie vergessen.
 
 ## What changed
 
-After the impact comes the change. *Seitdem sehe ich … anders* shows that the view has shifted since then. *Ich bin daran gewachsen* says the experience made the speaker stronger. *Seitdem* looks forward from a point in the past to now, and the verb is in the present: *Seitdem sehe ich Deutschland anders.*
+After the impact comes the change. *Seitdem sehe ich … anders* shows that the view has shifted since then. *Ich bin daran gewachsen* says the experience made the speaker stronger. *Seitdem* looks forward from a point in the past to now, so the verb is in the present.
 
 | Phrase | Notes |
 |---|---|
@@ -102,7 +102,7 @@ After the impact comes the change. *Seitdem sehe ich … anders* shows that the 
 :mode: examples
 :presenters: arun
 :title: Was sich verändert hat
-:title-en: What was different afterwards
+:title-en: What has changed
 :tags: feelings, the past
 
 Seitdem sehe ich Deutschland anders.
@@ -163,7 +163,7 @@ An experience often teaches something. *Mir ist dabei klar geworden, dass …* s
 :mode: examples
 :presenters: maria
 :title: Was man daraus gelernt hat
-:title-en: Lessons from it
+:title-en: What one learned from it
 :tags: feelings, advice
 
 Mir ist dabei klar geworden, dass ich mehr Geduld haben muss.
@@ -211,7 +211,7 @@ Das hat mir gezeigt, wie wichtig es ist, nicht aufzugeben.
 
 ## Looking back
 
-Time changes how an experience looks. *Im Nachhinein bin ich froh, dass …* weighs it with hindsight. *Rückblickend würde ich sagen, …* sums up the whole experience. *Damals war mir nicht bewusst, dass …* shows what was not seen at the time. Imagining another course of events uses the Konjunktiv II, see [Talk about imagined situations](#b1-how-to-talk-about-imagined-situations) {level}`B1`.
+Time changes how an experience looks. *Im Nachhinein bin ich froh, dass …* weighs it with hindsight. *Rückblickend würde ich sagen, …* sums up the whole experience. *Damals war mir nicht bewusst, dass …* shows what was not seen at the time. Imagining another course of events is covered in [Talk about imagined situations](#b1-how-to-talk-about-imagined-situations) {level}`B1`.
 
 | Phrase | Notes |
 |---|---|
@@ -224,7 +224,7 @@ Time changes how an experience looks. *Im Nachhinein bin ich froh, dass …* wei
 :mode: examples
 :presenters: roman
 :title: Im Rückblick
-:title-en: With hindsight
+:title-en: Looking back
 :tags: feelings, the past
 
 Im Nachhinein bin ich froh, dass ich geblieben bin.
@@ -251,7 +251,7 @@ Rückblickend würde ich sagen, dass die ersten Jahre am schwersten waren.
 Rückblickend würde ich sagen, ich habe viel gelernt.
 : Looking back, I'd say I learned a lot.
 
-Rückblickend würde ich vieles gleich noch einmal machen.
+Rückblickend würde ich vieles genauso wieder machen.
 : Looking back, I'd do many things the same way again.
 
 Damals war mir nicht bewusst, dass ich so lange bleiben würde.
