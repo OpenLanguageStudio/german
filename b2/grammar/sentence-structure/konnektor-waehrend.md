@@ -17,7 +17,7 @@ myst:
 
 Contrast connectors set two facts against each other. Each side stays true, and the connector shows the difference.
 
-*Obwohl* ("despite") is not a contrast but a concession, and it is taught in [reason, result & concession](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv) {level}`B1`. The temporal *während* ("while") is taught in [time clauses](#b1-grammar-temporal-nebensaetze) {level}`B1`. At B2, *während* gets a second meaning, "whereas", and three more connectors join it. For example,
+*Obwohl* ("although") is not a contrast but a concession, and it is taught in [reason, result & concession](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv) {level}`B1`. The temporal *während* ("while") is taught in [time clauses](#b1-grammar-temporal-nebensaetze) {level}`B1`. At B2, *während* gets a second meaning, "whereas", and three more connectors join it. For example,
 
 :::{ol-examples}
 :presenters: max
@@ -36,7 +36,7 @@ Viele Kollegen wollen Homeoffice, {conj}`während` andere lieber ins Büro {verb
 :::{subtitle} whereas
 :::
 
-In a contrast, *während* joins two {term}`clauses <clause>` that describe different people, things or places, and the sentence sets one against the other. It starts a {term}`subordinate clause`, so the verb goes to the end. The clause can come first or second, and a comma separates the two. When you weigh up options, as in [deciding between options](#b2-how-to-decide-between-options), the two sides often come as such a pair,
+In a contrast, *während* joins two {term}`clauses <clause>` that describe different people, things or places, and the sentence sets one against the other. It starts a {term}`subordinate clause`, so the verb goes to the end. The clause can come first or second, and a comma separates the two. When someone weighs up options, as in [deciding between options](#b2-how-to-decide-between-options), the two sides often come as such a pair,
 
 :::{ol-examples}
 :presenters: max
@@ -51,10 +51,7 @@ The two halves are usually built in parallel: a different {term}`subject` and a 
 
 ## Time or contrast
 
-:::{subtitle} Telling them apart
-:::
-
-The word is the same in both meanings, so the sentence decides. Ask whether the two things happen at one time, or whether they are only compared. If *gleichzeitig* ("at the same time") fits, the meaning is temporal. If *im Gegensatz dazu* ("in contrast") fits, it is a contrast,
+The word is the same in both meanings, so the sentence decides. The question is whether the two things happen at one time, or whether they are only compared. If *gleichzeitig* ("at the same time") fits, the meaning is temporal. If *im Gegensatz dazu* ("in contrast") fits, it is a contrast,
 
 :::{ol-examples}
 :presenters: max
@@ -65,9 +62,12 @@ The word is the same in both meanings, so the sentence decides. Ask whether the 
 : Whereas I prefer to cook, she prefers to set the table.
 :::
 
-In the first sentence two actions run side by side. The second sentence compares two preferences and has no time at all. A sentence can also mean both, and then the reader may take either meaning. For a clear contrast, choose *wohingegen* or one of the {term}`adverbs <adverb>` below.
+In the first sentence two actions run side by side. The second sentence compares two preferences and has no time at all. A sentence can also mean both, and then the reader may take either meaning. For a clear contrast, *wohingegen* or one of the {term}`adverbs <adverb>` below is safer.
 
 ## *wohingegen*
+
+:::{subtitle} whereas
+:::
 
 *Wohingegen* is a formal connector that always means contrast and never time. It starts a subordinate clause, so the verb goes to the end, and the clause usually follows the {term}`main clause` after a comma. Because it cannot mean time, it removes any doubt. *Während* and *wohingegen* work the same way, so one track covers both,
 
@@ -135,6 +135,9 @@ Während ich lieber koche, deckt sie lieber den Tisch.
 
 ## *dagegen* & *hingegen*
 
+:::{subtitle} by contrast
+:::
+
 *Dagegen* and *hingegen* are adverbs that mean "by contrast". They start no clause, so the verb stays in second place. The word can stand first, with the verb straight after it. It can also stand in the {term}`middle field`, after the verb. A third place is right after the first phrase, which puts a spotlight on the contrasting person or thing: *Er dagegen …*. *Hingegen* is a little more formal and rarely stands first. The [position overview](#b1-grammar-sentence-structure-index) {level}`B1` shows the same positions for *deshalb* and *trotzdem*,
 
 :::{ol-examples}
@@ -194,6 +197,9 @@ Mein Chef will schnelle Ergebnisse. Ich dagegen brauche Zeit zum Denken.
 :::
 
 ## *jedoch*
+
+:::{subtitle} however
+:::
 
 *Jedoch* means "however" and adds a limit or a surprise to what was just said. It is freer than the other connectors. At the start of a clause, after a comma or a full stop, the verb comes straight after it. In the middle field it needs no comma, and it often follows the subject. The word is common in reports and articles, and in speech *aber* is more usual,
 
