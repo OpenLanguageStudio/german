@@ -1,298 +1,368 @@
 ---
+target-title: Passiv und Passiversatzformen
+skills: [b2-formal-style]
+tags: [auxiliary verb, past participle, formal]
 myst:
   html_meta:
-    description: "B2 German grammar: Passiv und Passiversatzformen - master passive tenses and natural alternatives like sein + zu and sich lassen."
-    keywords: "german, german learning, b2, grammar, passiv, passiversatzformen, vorgangspassiv, modalpassiv, sein zu infinitiv, sich lassen, -bar, -lich"
-    "property=og:title": "Passiv und Passiversatzformen - Passive Voice and Alternatives"
-    "property=og:description": "B2 German grammar: Passiv und Passiversatzformen - passive formation across tenses and high-frequency alternatives in formal and everyday German."
+    description: "Passive alternatives at B2: the passive with no subject, the Plusquamperfekt passive, sein + zu, sich lassen and -bar, and how to choose between them."
+    keywords: "passiversatzformen, passive alternatives, sein + zu + infinitive, sich lassen, passive with no subject, adjectives with -bar"
+    "property=og:title": "Passiv und Passiversatzformen: Passive & its alternatives"
+    "property=og:description": "Passive alternatives at B2: the passive with no subject, the Plusquamperfekt passive, sein + zu, sich lassen and -bar, and how to choose between them."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b2-grammar-passiv-und-passiversatzformen)=
-# Passiv und Passiversatzformen
+# Passive & its alternatives
 
-At B2, forming the passive correctly is only half the job. The other half is choosing the most natural structure for the context and register. This page shows how to build the main passive tenses and when to switch to common *Passiversatzformen* like *sein + zu + Infinitiv*, *sich lassen + Infinitiv*, and adjectives ending in *-bar* or *-lich*.
+Passive alternatives: formal German says what is done, must be done or can be done without naming who does it. *Werden* is only the first way.
 
-*Examples:*
-- *The report is being reviewed at the moment.*
-- *The issue had already been clarified before the meeting started.*
-- *This can be solved quickly.*
-
----
-
-## Passive baseline: what the passive does
-
-The passive puts the process or result in focus, not the person doing it. At B2, this is especially useful in formal writing, reports, and process descriptions where the agent is unknown, obvious, or less important.
-
-| Focus | Typical form | Typical effect |
-|---|---|---|
-| Process | **werden** + Partizip II | action in progress or action as event |
-| Agent optional | von + Dativ | add who did it only when relevant |
-| Formal style | passive common | objective, impersonal tone |
+The *werden*-{term}`passive` is B1, and this page starts from it. It adds the passive with no {term}`subject` and the form for the earlier past. Then it turns to the forms that avoid *werden*: *sein* + *zu*, *sich lassen* and adjectives with *-bar*. They are the passive alternatives, or *Passiversatzformen*, and they are common in rules, forms, contracts and reports, as in the following example,
 
 :::{ol-examples}
-:presenters: emilia
-Der Vertrag **wird** aktuell **geprüft**.
-: The contract is currently being reviewed.
-
-Die Ergebnisse **wurden** gestern **veröffentlicht**.
-: The results were published yesterday.
-
-Die Entscheidung **wurde von** der Kommission **getroffen**.
-: The decision was made by the commission.
-
-In der Abteilung **wird** zurzeit viel **diskutiert**.
-: There is a lot of discussion in the department at the moment.
+:presenters: tobias
+Hier {verb}`wird` nicht {verb}`geraucht`.
+: Smoking is not allowed here.
 :::
 
-:::{note}
-At B2, you should actively choose between active and passive for text flow. Passive is helpful when the topic is the process or affected object, but overusing it can make a text heavy.
+:::{admonition} Prerequisites
+:class: note
+- [Passive](#b1-grammar-passiv) {level}`B1`
+- [lassen + infinitive](#b1-grammar-lassen-infinitiv) {level}`B1`
 :::
 
----
+## Passive with no subject
 
-## Bildung: Präsens und Präteritum
+:::{subtitle} Passiv ohne Subjekt
+:::
 
-These two forms are the foundation of the *Vorgangspassiv*. Use *Präsens* for current or general processes and *Präteritum* mainly for written past narration.
-
-| Tense | Pattern | Example |
-|---|---|---|
-| Präsens | **werden** (present) + Partizip II | Die Daten **werden analysiert**. |
-| Präteritum | **wurden/wurde** + Partizip II | Die Daten **wurden analysiert**. |
+A German passive sentence can have no subject. When a verb has no {term}`accusative case` {term}`object`, the passive has nothing to make a subject. The verb stays in the third person {term}`singular`: *Am Samstag wird gefeiert*. The sentence says that something is done and that the doer does not matter. This is common for rules (*Hier wird nicht geraucht*) and for general statements (*Im Büro wird viel gearbeitet*). A {term}`dative case` object stays in the dative: *Dem Gast wird geholfen*. If nothing else stands first, *es* takes position 1 (*Es wird getanzt*) and drops out when another word comes first. It is a placeholder and not a subject, and [*es* as a placeholder](#b2-grammar-das-wort-es) explains it. A time or place word often fills position 1 instead,
 
 :::{ol-examples}
-:presenters: emilia
-Die Unterlagen **werden** heute noch **gescannt**.
-: The documents are still being scanned today.
-
-Neue Mitarbeitende **werden** im ersten Monat intensiv **eingearbeitet**.
-: New employees are trained intensively in the first month.
-
-Das Produkt **wurde** im letzten Jahr komplett **überarbeitet**.
-: The product was completely revised last year.
-
-Die Bewerbungen **wurden** nach klaren Kriterien **bewertet**.
-: The applications were evaluated according to clear criteria.
+:presenters: tobias
+{adv}`Heute` {verb}`wird` nicht {verb}`gearbeitet`.
+: There is no work today.
 :::
 
-:::{tip}
-In everyday spoken German, many people prefer *Perfekt* for past events. In formal reports and written summaries, *Präteritum* passive remains very common.
+:::{audio-examples}
+:track: b2/grammar/passiv-und-passiversatzformen
+:presenters: tobias
+:title: Das Passiv ohne Subjekt
+:title-en: The passive with no subject
+:tags: auxiliary verb, formal
+
+Hier wird nicht geraucht.
+: Smoking is not allowed here.
+
+Am Samstag wird gefeiert.
+: There will be a party on Saturday.
+
+Es wird getanzt.
+: There is dancing.
+
+Gestern wurde lange diskutiert.
+: There was a long discussion yesterday.
+
+Im Büro wird viel gearbeitet.
+: A lot of work gets done in the office.
+
+Dem Gast wird geholfen.
+: The guest is being helped.
+
+Ihnen wird sofort geholfen.
+: You will be helped right away.
+
+Hier darf nicht geparkt werden.
+: Parking is not allowed here.
+
+Auf der Baustelle wird früh angefangen.
+: Work starts early on the building site.
+
+Heute wird nicht gearbeitet.
+: There is no work today.
+
+Über das Thema wird noch gesprochen.
+: The subject is still being discussed.
+
+Bei uns wird jeden Sonntag gekocht.
+: At our house there is cooking every Sunday.
+
+Es wird viel gelacht.
+: There is a lot of laughter.
 :::
 
----
+## Passive in the *Plusquamperfekt*
 
-## Bildung: Perfekt und Plusquamperfekt
+:::{subtitle} Passiv im Plusquamperfekt
+:::
 
-For compound passive tenses, German uses *sein* as the auxiliary. The typical B2 challenge is placing *worden* correctly and avoiding confusion with *geworden*.
-
-| Tense | Pattern | Example |
-|---|---|---|
-| Perfekt | **sein** (present) + Partizip II + **worden** | Der Plan **ist angepasst worden**. |
-| Plusquamperfekt | **sein** (präteritum) + Partizip II + **worden** | Der Plan **war angepasst worden**. |
+The {term}`Plusquamperfekt` passive says that something had been done before another point in the past. It has three parts: *war* or *waren*, the {term}`past participle` and *worden*,
 
 :::{ol-examples}
-:presenters: emilia
-Die Rechnung **ist** bereits **bezahlt worden**.
-: The invoice has already been paid.
-
-Mehrere Fehler **sind** rechtzeitig **entdeckt worden**.
-: Several errors were discovered in time.
-
-Der Vertrag **war** vor dem Termin **unterschrieben worden**.
-: The contract had been signed before the appointment.
-
-Das Problem **war** intern schon mehrfach **angesprochen worden**.
-: The problem had already been raised internally several times.
+:presenters: arun
+Wir {verb}`waren` rechtzeitig {verb}`benachrichtigt` {verb}`worden`.
+: We had been informed in time.
 :::
 
-:::{warning}
-In passive perfect forms, use **worden**, not *geworden*.
-- Correct: Das Paket ist geliefert **worden**.
-- Wrong: Das Paket ist geliefert *geworden*.
-:::
-
----
-
-## Bildung: Passiv mit Modalverben
-
-With modal verbs, passive meaning and modality combine in one clause. At B2, the key is handling the verb-final cluster accurately in longer sentences.
-
-> Modalverb (conjugated) + Partizip II + **werden**
-
-| Meaning | Typical modal passive | Example |
-|---|---|---|
-| necessity | muss ... werden | Der Bericht **muss abgeschlossen werden**. |
-| possibility | kann ... werden | Die Datei **kann geteilt werden**. |
-| recommendation/expectation | sollte ... werden | Der Fehler **sollte dokumentiert werden**. |
+The {term}`Perfekt` works in the same way with *ist … worden*. In a {term}`subordinate clause`, *worden* stands before *war*,
 
 :::{ol-examples}
-:presenters: emilia
-Die Ergebnisse **müssen** bis Freitag **ausgewertet werden**.
-: The results must be evaluated by Friday.
-
-Der Antrag **kann** online **eingereicht werden**.
-: The application can be submitted online.
-
-In sensiblen Fällen **sollte** zuerst intern **geklärt werden**.
-: In sensitive cases, things should first be clarified internally.
-
-Der Termin **musste** kurzfristig **verschoben werden**.
-: The appointment had to be postponed at short notice.
+:presenters: arun
+Nachdem der Antrag {verb}`geprüft worden war`, kam die Antwort.
+: After the application had been checked, the answer came.
 :::
 
-:::{tip}
-Long modal-passive clauses are common in formal German. Keep the final block intact: Partizip II + werden.
+:::{audio-examples}
+:track: b2/grammar/passiv-und-passiversatzformen-plusquamperfekt
+:presenters: arun
+:title: Das Passiv im Plusquamperfekt
+:title-en: The passive in the Plusquamperfekt
+:tags: auxiliary verb, the past
+
+Ich war nicht informiert worden.
+: I had not been informed.
+
+Du warst zum Gespräch eingeladen worden.
+: You had been invited to the interview.
+
+Er war schon operiert worden.
+: He had already been operated on.
+
+Sie war zur Leiterin befördert worden.
+: She had been promoted to manager.
+
+Es war alles vorbereitet worden.
+: Everything had been prepared.
+
+Wir waren rechtzeitig benachrichtigt worden.
+: We had been informed in time.
+
+Ihr wart gewarnt worden.
+: You had been warned.
+
+Sie waren schon entlassen worden.
+: They had already been discharged.
+
+Sie waren leider nicht eingeladen worden.
+: Unfortunately you had not been invited.
+
+Als wir kamen, war das Fenster schon repariert worden.
+: When we arrived, the window had already been repaired.
+
+Nachdem der Antrag geprüft worden war, kam die Antwort.
+: After the application had been checked, the answer came.
+
+Er sagte, dass der Vertrag schon unterschrieben worden war.
+: He said that the contract had already been signed.
 :::
 
----
+(b2-grammar-passiv-und-passiversatzformen-sein-zu)=
+## *sein* + *zu* + infinitive
 
-## Passiversatzformen: overview and contrast
+:::{subtitle} „sein“ + „zu“ + Infinitiv
+:::
 
-German often avoids full passive forms when a shorter active-looking structure sounds more idiomatic. At B2, you should recognize the nuance: all options can be "passive-like", but their tone is not identical.
-
-| Structure | Core meaning | Typical tone |
-|---|---|---|
-| werden-Passiv | process/event focus | neutral to formal |
-| sein + zu + Infinitiv | necessity/possibility | formal, written |
-| sich lassen + Infinitiv | practical possibility | neutral, frequent |
-| sein + -bar/-lich adjective | inherent quality | compact, evaluative |
+*Sein* + *zu* + {term}`infinitive` says that something must be done or can be done. Context decides which. *Der Antrag ist bis Freitag einzureichen* means "must", and *Das Problem ist leicht zu lösen* means "can". With *nicht*, the meaning is usually "cannot": *Das ist nicht zu schaffen*. In a {term}`separable verb`, *zu* stands between the {term}`prefix` and the verb, written as one word: *einzureichen*. The form is typical of rules, forms and contracts, the kind of text people read when they [ask about a contract](#b2-how-to-ask-about-a-contract) or [contest a fine](#b2-how-to-contest-a-fine),
 
 :::{ol-examples}
-:presenters: emilia
-Der Bericht **wird morgen erstellt**.
-: The report is being prepared tomorrow.
-
-Der Bericht **ist morgen zu erstellen**.
-: The report has to be prepared tomorrow.
-
-Der Bericht **lässt sich morgen erstellen**.
-: The report can be prepared tomorrow.
-
-Der Bericht ist in einem Tag **machbar**.
-: The report is feasible in one day.
+:presenters: tobias
+Der Antrag {verb}`ist` bis Freitag {verb}`einzureichen`.
+: The application must be submitted by Friday.
 :::
 
-:::{note}
-These forms are close in meaning but not fully interchangeable in every context. Choose based on tone: formal instruction, practical possibility, or concise quality judgment.
+:::{audio-examples}
+:track: b2/grammar/passiv-und-passiversatzformen-sein-zu
+:presenters: tobias
+:title: „sein“ + „zu“ + Infinitiv
+:title-en: sein + zu + infinitive
+:tags: formal, auxiliary verb
+
+Der Antrag ist bis Freitag einzureichen.
+: The application must be submitted by Friday.
+
+Die Kündigung ist schriftlich einzureichen.
+: Notice must be given in writing.
+
+Das Formular ist vollständig auszufüllen.
+: The form must be filled in completely.
+
+Die Rechnung ist innerhalb von vierzehn Tagen zu bezahlen.
+: The invoice must be paid within fourteen days.
+
+Der Vertrag ist von beiden Seiten zu unterschreiben.
+: The contract must be signed by both sides.
+
+Die Gebühr ist nicht zu erstatten.
+: The fee cannot be refunded.
+
+Das Problem ist leicht zu lösen.
+: The problem is easy to solve.
+
+Der Fehler ist nicht zu übersehen.
+: The mistake cannot be overlooked.
+
+Dieser Text ist nur schwer zu verstehen.
+: This text is hard to understand.
+
+Die Schrift ist kaum zu lesen.
+: The handwriting is hardly legible.
+
+Das ist nicht zu schaffen.
+: That cannot be done.
+
+Die Rechnung ist innerhalb von 14 Tagen zu bezahlen.
+: The invoice must be paid within 14 days.
 :::
 
----
+## *sich lassen* + infinitive
 
-## sein + zu + Infinitiv
+:::{subtitle} „sich lassen“ + Infinitiv
+:::
 
-This structure often appears in instructions, regulations, and formal writing. It usually means that something must or can be done, and it sounds more formal than many everyday alternatives.
-
-> **sein** (conjugated) + zu + Infinitiv
+*Sich lassen* + infinitive says that something can be done. The subject is the thing that is done, and *sich* refers back to it,
 
 :::{ol-examples}
-:presenters: emilia
-Der Antrag **ist bis Ende Mai einzureichen**.
-: The application must be submitted by the end of May.
-
-Die Daten **sind vertraulich zu behandeln**.
-: The data must be treated confidentially.
-
-Diese Frage **ist leicht zu beantworten**.
-: This question can be answered easily.
-
-Alle Unterlagen **waren erneut zu prüfen**.
-: All documents had to be checked again.
+:presenters: arun
+Das {verb}`lässt` sich {verb}`reparieren`.
+: That can be repaired.
 :::
 
-:::{warning}
-Do not confuse this with a regular adjective + infinitive pattern. In *sein + zu + Infinitiv*, the whole structure carries modal-passive meaning.
+It is the {term}`reflexive verb` form of *lassen* + infinitive from B1. With *nicht*, it says that something cannot be done. It is neutral in style, so people say it in speech as well as in writing. It never means "must".
+
+:::{audio-examples}
+:track: b2/grammar/passiv-und-passiversatzformen-sich-lassen
+:presenters: arun
+:title: „sich lassen“ + Infinitiv
+:title-en: sich lassen + infinitive
+:tags: auxiliary verb
+
+Das lässt sich reparieren.
+: That can be repaired.
+
+Die Tür lässt sich nicht öffnen.
+: The door can't be opened.
+
+Das Problem lässt sich leicht lösen.
+: The problem can be solved easily.
+
+Der Fehler lässt sich nicht mehr korrigieren.
+: The mistake can't be corrected any more.
+
+Das Fenster lässt sich kippen.
+: The window can be tilted.
+
+Die Frage lässt sich nicht einfach beantworten.
+: The question can't be answered simply.
+
+Das lässt sich nicht beweisen.
+: That can't be proved.
+
+Die Ergebnisse lassen sich gut vergleichen.
+: The results can be compared well.
+
+Solche Fehler lassen sich vermeiden.
+: Mistakes like that can be avoided.
+
+Der Termin lässt sich verschieben.
+: The appointment can be moved.
+
+Die Anlage lässt sich einfach warten.
+: The plant is easy to maintain.
+
+Das ließ sich nicht ändern.
+: That could not be changed.
 :::
 
----
+## Adjectives with *-bar* & *-lich*
 
-## sich lassen + Infinitiv
+:::{subtitle} Adjektive auf „-bar“ & „-lich“
+:::
 
-This form highlights whether something is practically possible and often feels natural in spoken and written everyday German. It is a productive alternative to *kann ... werden* passive patterns.
-
-> **sich lassen** (conjugated) + Infinitiv
+An adjective with the {term}`suffix` *-bar* or *-lich* can say that something can be done. *Lösbar* means "can be solved", and *erklärlich* means "can be explained". B1 introduces [*-bar* in word formation](#b1-grammar-nouns-wortbildung). It attaches to the {term}`verb stem` of a verb with an object, so *lösen* gives *lösbar*,
 
 :::{ol-examples}
-:presenters: emilia
-Das Problem **lässt sich** schnell **lösen**.
-: The problem can be solved quickly.
-
-Der Fehler **ließ sich** im Test sofort **reproduzieren**.
-: The error could be reproduced immediately in the test.
-
-Solche Prozesse **lassen sich** gut **automatisieren**.
-: Such processes can be automated well.
-
-Die neue Software **lässt sich** ohne großen Aufwand **installieren**.
-: The new software can be installed without much effort.
+:presenters: arun
+Das Problem {verb}`ist` {adj}`lösbar`.
+: The problem can be solved.
 :::
 
-:::{tip}
-A practical rewrite pattern is often: *kann ... werden* -> *lässt sich ...*.
+The ending *-lich* is rarer in this meaning, and many of its adjectives are set words (*verständlich*, *unvermeidlich*). *Un-* gives the opposite: *unlösbar*, *unerklärlich*. The adjective is short and states a property, so it fits reports and technical texts.
+
+:::{audio-examples}
+:track: b2/grammar/passiv-und-passiversatzformen-bar
+:presenters: arun
+:title: Adjektive auf „-bar“ und „-lich“
+:title-en: Adjectives with -bar & -lich
+:tags: formal
+
+Das Problem ist lösbar.
+: The problem can be solved.
+
+Der Fehler ist vermeidbar.
+: The mistake can be avoided.
+
+Die Wohnung ist bezahlbar.
+: The flat is affordable.
+
+Das Ziel ist erreichbar.
+: The goal is attainable.
+
+Der Plan ist machbar.
+: The plan is feasible.
+
+Das Verhalten ist unerklärlich.
+: The behaviour cannot be explained.
+
+Seine Reaktion ist verständlich.
+: His reaction can be understood.
+
+Der Schaden ist nicht reparierbar.
+: The damage cannot be repaired.
+
+Das Paket ist online verfolgbar.
+: The parcel can be tracked online.
+
+Der Fehler war unvermeidlich.
+: The mistake could not be avoided.
+
+Die Schrift ist gut lesbar.
+: The handwriting is easy to read.
+
+Die Anlage ist leicht wartbar.
+: The plant is easy to maintain.
 :::
 
----
+## Choosing a form
 
-## sein + Adjektiv auf -bar/-lich
+All four forms can say "can be done", so the choice is about style. The *werden*-passive with a {term}`modal verb` is the neutral form. *Sein* + *zu* sounds official and can also mean "must", like the *werden*-passive with *müssen*. *Sich lassen* sounds natural in speech. The *-bar* adjective is the shortest and fits a description. The same sentence in all four forms,
 
-Adjectives like *machbar*, *lesbar*, *verständlich* or *nutzbar* package passive-like meaning into a compact quality statement. At B2, this is valuable for concise evaluations in professional and academic contexts.
-
-| Adjective | Typical equivalent |
+| Form | Sentence |
 |---|---|
-| machbar | kann gemacht werden |
-| lesbar | kann gelesen werden |
-| verständlich | kann verstanden werden |
-| umsetzbar | kann umgesetzt werden |
+| *können* + *werden* | Das Problem kann gelöst werden. |
+| *sein* + *zu* | Das Problem ist zu lösen. |
+| *sich lassen* | Das Problem lässt sich lösen. |
+| *-bar* | Das Problem ist lösbar. |
 
-:::{ol-examples}
-:presenters: emilia
-Der Zeitplan ist unter diesen Bedingungen **machbar**.
-: The timeline is feasible under these conditions.
-
-Die Handschrift ist kaum **lesbar**.
-: The handwriting is hardly readable.
-
-Die Argumentation war für alle **verständlich**.
-: The argumentation was understandable for everyone.
-
-Das Konzept ist im aktuellen Budget **umsetzbar**.
-: The concept is implementable within the current budget.
-:::
-
-:::{note}
-Not every verb forms a natural *-bar* adjective. Choose lexicalized, established forms and check whether the adjective sounds idiomatic in context.
-:::
-
----
+For a state after an action, use the [state passive](#b2-grammar-zustandspassiv) and not one of these forms.
 
 ## Summary
 
+:::{important}
+*Sein* + *zu* can mean "must" or "can", and the context decides. *Sich lassen* and *-bar* only mean "can".
+:::
+
 :::{admonition} Key points
 :class: note
-- Core passive across tenses: **werden** + Partizip II, with tense shown mainly through **werden**.
-- Passive perfect forms use **sein** + Partizip II + **worden**.
-- Modal passive: modal verb + Partizip II + **werden**.
-- Passive alternatives are central at B2: *sein + zu + Infinitiv*, *sich lassen + Infinitiv*, and adjective forms in *-bar/-lich*.
-- Choose structure by register and communicative goal, not only by grammar equivalence.
-:::
 
-:::{admonition} Common mistakes
-:class: caution
-- *Der Bericht ist geprüft geworden.* -> Der Bericht ist geprüft **worden**. (Use **worden** in passive Perfekt.)
-- *Die Daten müssen analysiert.* -> Die Daten müssen analysiert **werden**. (Do not omit final **werden** in modal passive.)
-- *Das Formular ist zu ausfüllen werden.* -> Das Formular ist **auszufüllen**. (Do not combine *sein + zu* with *werden*.)
-- *Die Aufgabe lässt sich gelöst.* -> Die Aufgabe lässt sich **lösen**. (Use infinitive after *sich lassen*.)
-- *Der Plan ist organisierbarlich.* -> Der Plan ist **organisierbar**. (Use established adjective forms only.)
+- Passive with no subject: *Hier wird nicht geraucht*. The verb stays in the third person singular, and *es* is a placeholder in position 1.
+- Plusquamperfekt: *war* + past participle + *worden*.
+- *Sein* + *zu* + infinitive: must or can, in rules, forms and contracts.
+- *Sich lassen* + infinitive: can be done, neutral in style.
+- *-bar* and *-lich*: can be done, short and descriptive.
 :::
-
----
 
 ## Related articles
 
 :::{related-articles}
-b1-grammar-passiv
-b1-grammar-lassen-infinitiv
-b1-grammar-partizip-als-adjektiv
-b2-grammar-wortstellung-im-satz
-b2-grammar-partizipien-als-adjektive
-b2-grammar-nominalisierung
+b2-grammar-zustandspassiv
 :::

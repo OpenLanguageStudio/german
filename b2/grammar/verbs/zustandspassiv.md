@@ -1,195 +1,248 @@
 ---
+target-title: Zustandspassiv
+skills: [b2-verbs-and-mood]
+tags: [past participle, health, the past]
 myst:
   html_meta:
-    description: "B2 grammar: Zustandspassiv, understand the difference between process passive with werden and state passive with sein in present and past."
-    keywords: "german, german learning, b2, grammar, zustandspassiv, vorgangspassiv, passiv mit sein, passiv mit werden, partizip ii, praesens, praeteritum"
-    "property=og:title": "Zustandspassiv – Passiv mit sein"
-    "property=og:description": "B2 grammar: Zustandspassiv, understand the difference between process passive with werden and state passive with sein in present and past."
+    description: "The German Zustandspassiv at B2: sein + past participle for a result, in the present, the past and with modal verbs, and how it differs from the Perfekt."
+    keywords: "zustandspassiv, state passive, die tür ist geschlossen, war geschlossen"
+    "property=og:title": "Zustandspassiv: State passive"
+    "property=og:description": "The German Zustandspassiv at B2: sein + past participle for a result, in the present, the past and with modal verbs, and how it differs from the Perfekt."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b2-grammar-zustandspassiv)=
-# Zustandspassiv
+# State passive
 
-At B2, forming passive sentences correctly is only part of the job. The other part is choosing the right meaning: German uses *werden* for a process in progress and *sein* for a resulting state. That distinction is what makes reports, workplace communication, and formal writing sound precise.
+The state passive says what is the case after an action is finished. It is built with *sein* and the past participle.
 
-*Examples:*
-
-- *The report is being written right now.*
-- *The report is finished and ready to send.*
-- *The room was being cleaned, then it was clean.*
-
----
-
-## Vorgangspassiv mit *werden* (Präsens)
-
-Use this form when you focus on what is currently happening or what regularly happens as a process. The action is still ongoing or viewed as an event.
-
-| Focus | Pattern | Example |
-| --- | --- | --- |
-| Action in progress | *werden* (Präsens) + Partizip II | Der Vertrag **wird unterschrieben**. |
+The {term}`state passive` looks at the result, not at the action. *Die Tür wird geschlossen* says that someone is closing the door now. *Die Tür ist geschlossen* (the state passive) says that the door is shut, whoever shut it and whenever it happened. The *werden*-{term}`passive` is B1, and this page is about the *sein*-form, as in the following example,
 
 :::{ol-examples}
-:presenters: emilia
-Die E-Mails **werden** heute Nachmittag **beantwortet**.
-: The emails are being answered this afternoon.
-
-Das Formular **wird** am Empfang **ausgefüllt**.
-: The form is being filled in at reception.
-
-Neue Mitarbeitende **werden** in den ersten Wochen intensiv **eingearbeitet**.
-: New employees are being trained intensively in the first weeks.
-
-Die Software **wird von** der IT-Abteilung **aktualisiert**.
-: The software is being updated by the IT department.
+:presenters: lina
+Die Tür {verb}`ist` {verb}`geschlossen`.
+: The door is closed.
 :::
 
-:::{tip}
-If you can naturally ask *Was passiert gerade?* and answer with your sentence, you probably need *Vorgangspassiv* with *werden*.
+:::{admonition} Prerequisites
+:class: note
+- [Passive](#b1-grammar-passiv) {level}`B1`
+- [Participles as adjectives](#b1-grammar-partizip-als-adjektiv) {level}`B1`
 :::
 
-### Practice: Vorgangspassiv im Präsens
+## State passive in the present
 
-Use the following link to practice this section.
+:::{subtitle} Zustandspassiv im Präsens
+:::
 
----
-
-## Vorgangspassiv mit *werden* (Präteritum)
-
-Use this form when you describe a process in the past, especially in reports, news, and written narratives. You are still describing the event itself, not the result.
-
-| Focus | Pattern | Example |
-| --- | --- | --- |
-| Past process | *wurde/wurden* + Partizip II | Der Antrag **wurde geprüft**. |
+The state passive is *sein* + {term}`past participle`, with the participle at the end of the sentence. Only verbs that can have an {term}`object` form it, because only those have a passive: *schließen*, *operieren*, *einladen*, *informieren*. A verb such as *kommen* has none. The person who did the action is mostly not named, and a phrase with *von* is rare. The state passive is common in reports of facts, such as a report after an accident,
 
 :::{ol-examples}
-:presenters: emilia
-Der Antrag **wurde** gestern endgültig **genehmigt**.
-: The application was approved yesterday.
-
-Das Gebäude **wurde** im letzten Jahr komplett **renoviert**.
-: The building was completely renovated last year.
-
-Mehrere Vorschläge **wurden** im Meeting kritisch **diskutiert**.
-: Several proposals were discussed critically in the meeting.
-
-Die Ergebnisse **wurden von** zwei Teams unabhängig **ausgewertet**.
-: The results were evaluated independently by two teams.
+:presenters: lina
+Der Fahrer {verb}`ist` {verb}`verletzt`.
+: The driver is injured.
 :::
 
-:::{note}
-In many spoken contexts, German prefers Perfekt forms for past events. In formal written language, *wurde + Partizip II* remains very common.
+Sentences like this are how people [deal with an accident](#b2-how-to-deal-with-an-accident).
+
+:::{audio-examples}
+:track: b2/grammar/zustandspassiv
+:presenters: lina
+:title: Das Ergebnis einer Handlung
+:title-en: The result of an action
+:tags: past participle, health
+
+Ich bin heute für den Empfang eingeteilt.
+: I am on reception today.
+
+Du bist für morgen angemeldet.
+: You are registered for tomorrow.
+
+Er ist am Knie operiert.
+: He has had an operation on his knee.
+
+Sie ist schon entlassen.
+: She has already been discharged.
+
+Es ist alles vorbereitet.
+: Everything is prepared.
+
+Wir sind gut versichert.
+: We are well insured.
+
+Ihr seid zum Gespräch eingeladen.
+: You are invited to the interview.
+
+Sie sind schon untersucht.
+: They have already been examined.
+
+Sie sind für Dienstag angemeldet.
+: You are registered for Tuesday.
+
+Die Tür ist geschlossen.
+: The door is closed.
+
+Das Zimmer ist gereinigt.
+: The room has been cleaned.
+
+Der Termin ist bestätigt.
+: The appointment is confirmed.
+
+Der Fahrer ist verletzt.
+: The driver is injured.
 :::
 
-### Practice: Vorgangspassiv im Präteritum
+## State passive in the past
 
-Use the following link to practice this section.
+:::{subtitle} Zustandspassiv in der Vergangenheit
+:::
 
----
-
-## Zustandspassiv mit *sein* (Präsens)
-
-Use this form when you describe the current condition after an action has already happened. The process is over; you describe the state now.
-
-| Focus | Pattern | Example |
-| --- | --- | --- |
-| Present state/result | *sein* (Präsens) + Partizip II | Die Tür **ist geschlossen**. |
+For a result in the past, *sein* is in the {term}`Präteritum`: *war geschlossen*, *waren angemeldet*. The sentence says what was the case at a point in the past, often at the moment when something else happened. *Die Tür war schon geschlossen, als wir kamen* means that nobody had to close it any more,
 
 :::{ol-examples}
-:presenters: emilia
-Der Konferenzraum **ist bereits reserviert**.
-: The conference room is already reserved.
-
-Die Aufgabe **ist vollständig erledigt**.
-: The task is fully completed.
-
-Alle Dokumente **sind digital unterschrieben**.
-: All documents are digitally signed.
-
-Das Fenster **ist wegen des Lärms geschlossen**.
-: The window is closed because of the noise.
+:presenters: sarah
+Die Tür {verb}`war` schon {verb}`geschlossen`, als wir kamen.
+: The door was already closed when we arrived.
 :::
 
-:::{warning}
-Do not confuse this with adjective-only descriptions. In many sentences, the Partizip II behaves similarly to an adjective, but in this lesson you should focus on the result of a prior action.
+:::{audio-examples}
+:track: b2/grammar/zustandspassiv-vergangenheit
+:presenters: sarah
+:title: Das Ergebnis in der Vergangenheit
+:title-en: The result in the past
+:tags: the past, health
+
+Ich war für den Notdienst eingeteilt.
+: I was scheduled for the emergency service.
+
+Du warst nicht informiert.
+: You were not informed.
+
+Er war schwer verletzt.
+: He was seriously injured.
+
+Sie war schon operiert.
+: She had already been operated on.
+
+Es war alles organisiert.
+: Everything was organised.
+
+Wir waren rechtzeitig benachrichtigt.
+: We had been told in time.
+
+Ihr wart nicht angemeldet.
+: You were not registered.
+
+Sie waren schon entlassen.
+: They had already been discharged.
+
+Sie waren leider nicht angemeldet.
+: Unfortunately you were not registered.
+
+Die Tür war schon geschlossen, als wir kamen.
+: The door was already closed when we arrived.
+
+Die Praxis war am Montag geschlossen.
+: The practice was closed on Monday.
+
+Das Zimmer war gereinigt.
+: The room had been cleaned.
+
+Der Patient war schon versorgt, als ich kam.
+: The patient had already been treated when I arrived.
 :::
 
-### Practice: Zustandspassiv im Präsens
+## State passive with modal verbs
 
-Use the following link to practice this section.
+:::{subtitle} Zustandspassiv mit Modalverben
+:::
 
----
-
-## Zustandspassiv mit *sein* (Präteritum)
-
-Use this form for a state that existed at a point in the past. You are not narrating the action itself, but the condition that held then.
-
-| Focus | Pattern | Example |
-| --- | --- | --- |
-| Past state/result | *war/waren* + Partizip II | Die Tür **war geschlossen**. |
+A {term}`modal verb` takes *sein* at the end, after the participle: *Der Bericht muss bis Montag erledigt sein*. The sentence says what has to be the case by a deadline, or what is wanted. With *müssen* and *können*, the same pattern can also be a guess, as in [guesses & claims](#b2-grammar-verbs-subjektive-modalverben-assumptions), and so can *dürfte* from the [Konjunktiv II](#b1-grammar-konjunktiv-ii-guesses). Context shows which meaning is meant,
 
 :::{ol-examples}
-:presenters: emilia
-Als wir ankamen, **war** der Saal schon **vorbereitet**.
-: When we arrived, the hall was already prepared.
-
-Nach dem Sturm **waren** mehrere Straßen für Stunden **gesperrt**.
-: After the storm, several roads were closed for hours.
-
-Vor der Präsentation **war** die Technik endlich **eingerichtet**.
-: Before the presentation, the equipment was finally set up.
-
-Im Protokoll stand, dass alle Punkte **dokumentiert waren**.
-: The minutes said that all points were documented.
+:presenters: lina
+Ich {verb}`muss` bis Freitag angemeldet {verb}`sein`.
+: I have to be registered by Friday.
 :::
 
-:::{tip}
-A useful check is: can you paraphrase with "in diesem Moment war der Zustand so"? If yes, *war/waren + Partizip II* is often the right choice.
+:::{audio-examples}
+:track: b2/grammar/zustandspassiv-modalverben
+:presenters: lina
+:title: Das Ergebnis mit Modalverben
+:title-en: The result with modal verbs
+:tags: modal verb, work
+
+Ich muss bis Freitag angemeldet sein.
+: I have to be registered by Friday.
+
+Du musst gut versichert sein.
+: You have to be well insured.
+
+Er muss bis Freitag entlassen sein.
+: He has to be discharged by Friday.
+
+Sie muss bis Montag untersucht sein.
+: She has to be examined by Monday.
+
+Es muss alles vorbereitet sein.
+: Everything has to be prepared.
+
+Wir müssen bis Mittag informiert sein.
+: We have to be informed by noon.
+
+Ihr müsst bis Freitag angemeldet sein.
+: You have to be registered by Friday.
+
+Sie müssen bis morgen geimpft sein.
+: They have to be vaccinated by tomorrow.
+
+Sie müssen versichert sein.
+: You have to be insured.
+
+Der Bericht muss bis Montag erledigt sein.
+: The report has to be finished by Monday.
+
+Das Zimmer soll bis zehn gereinigt sein.
+: The room is supposed to be cleaned by ten.
+
+Der Antrag dürfte längst bearbeitet sein.
+: The application has probably been processed long ago.
 :::
 
-### Practice: Zustandspassiv im Präteritum
+## Action or result: telling them apart
 
-Use the following link to practice this section.
+The *werden*-passive describes the action, and the state passive describes the result. The test is the question: is something happening, or is something finished? *Das Zimmer wird gereinigt* means that someone is cleaning it now, so nobody can go in yet. *Das Zimmer ist gereinigt* means that the room is ready. The past of the action is *wurde gereinigt*, and the past of the result is *war gereinigt*. A time word that points to the process (*gerade*, *jetzt*, *noch*) goes with *werden*, and a word such as *schon* or *bereits* goes with *sein*. The {term}`Perfekt` of the *werden*-passive is *ist gereinigt worden*, which names the action again. It is covered with the [passive](#b1-grammar-passiv) at B1.
 
----
+## State passive or Perfekt
+
+*Ist* + participle is also the Perfekt of verbs that take *sein*: *Er ist gekommen*. The two look the same, and the verb tells them apart. *Ist gekommen* is an active sentence, because *kommen* has no passive: the person came. *Ist geöffnet* is a state, because *öffnen* has a passive: someone opened the shop, and it is open now. A test is to ask whether the {term}`subject` did the action (*Er ist gekommen*) or the action was done to it (*Das Geschäft ist geöffnet*).
 
 ## Summary
+
+:::{important}
+The *werden*-passive names the action, and the state passive names the result. *Die Tür wird geschlossen* is happening now, and *Die Tür ist geschlossen* is the state afterwards.
+:::
 
 :::{admonition} Key points
 :class: note
 
-- *Vorgangspassiv* with **werden** describes an action or process.
-- *Zustandspassiv* with **sein** describes the result state after an action.
-- Present contrast: **wird repariert** (is being repaired) vs **ist repariert** (is repaired).
-- Past contrast: **wurde repariert** (was being/was repaired as event) vs **war repariert** (was in a repaired state).
-- Choosing between these forms is mostly a meaning decision, not only a form decision.
-
+- Form: *sein* + past participle, only with verbs that can have an object.
+- Past: *war* + past participle. Modal verb: modal verb + participle + *sein*.
+- The person who did the action is mostly not named.
+- Action: *werden*. Result: *sein*. *Schon* and *bereits* point to the result.
+- *Ist* + participle is the state passive when the verb has a passive (*öffnen*), and the Perfekt when it does not (*kommen*).
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *Die Tür wird geschlossen, seit zwei Stunden.* → Die Tür **ist** seit zwei Stunden **geschlossen**. (state over time, not ongoing process)
-- *Als wir ankamen, wurde der Raum schon vorbereitet.* → Als wir ankamen, **war** der Raum schon **vorbereitet**. (focus on existing state at that moment)
-- *Die Daten sind gestern analysiert.* → Die Daten **wurden** gestern **analysiert**. (specific past event, not state)
-- *Der Bericht war unterschreiben.* → Der Bericht war **unterschrieben**. (use correct Partizip II)
-
+- **Using *werden* for a result.** *Die Praxis wird geschlossen* says that someone is closing it now. For a practice that is shut, say *Die Praxis **ist** geschlossen*.
 :::
-
----
-
-## Practice: Full review
-
-Click the link below to practice everything from this page with an interactive tutor.
-
----
 
 ## Related articles
 
 :::{related-articles}
-b2-grammar-wortstellung-im-satz
+b2-grammar-passiv-und-passiversatzformen
 b1-grammar-passiv
-b1-grammar-partizip-als-adjektiv
-a2-grammar-verbs-verb-werden
-b2-grammar-partizipien-als-adjektive
 :::
