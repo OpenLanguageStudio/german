@@ -54,10 +54,10 @@ myst:
 :title-en: Politics 2
 :tags: politics
 
-Ich unterrichte seit fast dreißig Jahren Geschichte, und die Frage, wie ein Land regiert wird, kommt in jedem Kurs vor.
+Ich unterrichte seit fast dreißig Jahren Geschichte und die Frage, wie ein Land regiert wird, kommt in jedem Kurs vor.
 : I have been teaching history for almost thirty years, and the question of how a country is governed comes up in every course.
 
-Der Bundestag sitzt in Berlin, und seine Abgeordneten werden vom Volk gewählt.
+Der Bundestag sitzt in Berlin und seine Abgeordneten werden vom Volk gewählt.
 : The Bundestag sits in Berlin, and its members are elected by the people.
 
 Viele Abgeordnete vertreten einen Wahlkreis, aber im Bundestag sind sie nur ihrem Gewissen verpflichtet.
@@ -69,7 +69,7 @@ Die Wähler haben bei der Bundestagswahl zwei Stimmen.
 Mit der ersten wählen sie eine Person, mit der zweiten eine Partei.
 : With the first they choose a person, with the second a party.
 
-Vor einer Wahl beginnt der Wahlkampf, und überall hängen Plakate.
+Vor einer Wahl beginnt der Wahlkampf und überall hängen Plakate.
 : Before an election the election campaign begins, and posters hang everywhere.
 
 Im Wahlkampf versprechen die Parteien oft mehr, als sie später halten können.
@@ -87,22 +87,22 @@ Die Opposition kontrolliert die Regierung und macht eigene Vorschläge.
 Der Bundeskanzler wird vom Bundestag gewählt, nicht direkt vom Volk.
 : The federal chancellor is elected by the Bundestag, not directly by the people.
 
-Er schlägt die Minister vor, und der Bundespräsident ernennt sie.
+Er schlägt die Minister vor und der Bundespräsident ernennt sie.
 : He proposes the ministers, and the federal president appoints them.
 
 Jeder Minister leitet einen eigenen Bereich, zum Beispiel Verkehr oder Bildung.
 : Every minister heads an area of their own, for example transport or education.
 
-Ein Gesetz braucht im Bundestag eine Mehrheit, und oft muss auch der Bundesrat zustimmen.
+Ein Gesetz braucht im Bundestag eine Mehrheit und oft muss auch der Bundesrat zustimmen.
 : A law needs a majority in the Bundestag, and often the Bundesrat also has to agree.
 
-Deutschland hat sechzehn Bundesländer, und jedes hat eigene Zuständigkeiten, zum Beispiel für die Schulen.
+Deutschland hat sechzehn Bundesländer und jedes hat eigene Zuständigkeiten, zum Beispiel für die Schulen.
 : Germany has sixteen federal states, and each has responsibilities of its own, for example for schools.
 
 Als Lehrerin muss ich das oft erklären, denn jedes Bundesland hat eigene Schulgesetze.
 : As a teacher I often have to explain that, because every federal state has its own school laws.
 
-Noch näher am Alltag ist die Gemeinde, und sie entscheidet zum Beispiel über Kindergärten und Straßen.
+Noch näher am Alltag ist die Gemeinde und sie entscheidet zum Beispiel über Kindergärten und Straßen.
 : Even closer to everyday life is the municipality, and it decides, for example, about kindergartens and streets.
 
 Dort gibt es einen Stadtrat oder Gemeinderat, den die Einwohner alle paar Jahre wählen.
@@ -153,7 +153,7 @@ Ein Bezirk verwaltet nicht nur Straßen, sondern auch Schulen und Parks.
 Das Bezirksamt hat den Park jahrelang verwaltet, bis ein Verein ihn übernommen hat.
 : The district office managed the park for years until an association took it over.
 
-Der Stadtrat hat den Antrag der Bürgerinitiative abgelehnt, und die Bürger haben protestiert.
+Der Stadtrat hat den Antrag der Bürgerinitiative abgelehnt und die Bürger haben protestiert.
 : The city council rejected the application of the citizens' initiative, and the citizens protested.
 
 Zum Glück hat die Mehrheit später doch zugestimmt.
@@ -186,8 +186,8 @@ Wer nicht wählt, überlässt die Entscheidung den anderen.
 In meinem Geschichtskurs vergleichen wir das mit früher, als nicht jeder wählen durfte.
 : In my history course we compare that with earlier times, when not everybody was allowed to vote.
 
-Frauen dürfen in Deutschland erst seit mehr als hundert Jahren wählen.
-: Women have only been allowed to vote in Germany for more than a hundred years.
+Frauen dürfen in Deutschland erst seit 1918 wählen.
+: Women have only been allowed to vote in Germany since 1918.
 
 Das vergessen junge Leute leicht, weil sie das Wahlrecht für selbstverständlich halten.
 : Young people easily forget that, because they take the right to vote for granted.
@@ -201,10 +201,10 @@ Mein Sohn Lukas hat damals gesagt, eine einzelne Stimme zähle nicht, und ich ha
 Gerade bei Kommunalwahlen können wenige Stimmen entscheiden.
 : Especially in local elections a few votes can decide.
 
-Im Buchclub fragt mich Arun oft nach politischen Fachwörtern, und ich erkläre sie ihm gern.
+Im Buchclub fragt mich Arun oft nach politischen Fachwörtern und ich erkläre sie ihm gern.
 : In the book club Arun often asks me about political technical terms, and I'm glad to explain them to him.
 
-Denn wer die Wörter kennt, kann mitreden, und das ist der Anfang jeder Beteiligung.
+Denn wer die Wörter kennt, kann mitreden und das ist der Anfang jeder Beteiligung.
 : Because whoever knows the words can join the conversation, and that is the start of any participation.
 
 :::
