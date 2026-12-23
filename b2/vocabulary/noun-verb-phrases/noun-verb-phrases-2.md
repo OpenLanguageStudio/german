@@ -130,7 +130,7 @@ Wer nimmt Einfluss auf die Entscheidung?
 : Who is influencing the decision?
 
 Auf den Preis nehmen wir keinen Einfluss.
-: We have no influence on the price.
+: We don't influence the price.
 
 Sie nimmt Einfluss auf die Entscheidung.
 : She influences the decision.
@@ -159,7 +159,7 @@ Er bringt das Thema zur Sprache.
 Er spricht das Thema an.
 : He broaches the topic.
 
-Er hat die Missstände zur Sprache gebracht.
+Er hat die Probleme zur Sprache gebracht.
 : He raised the problems.
 
 Die Reporterin brachte die Vorwürfe zur Sprache.
@@ -237,8 +237,8 @@ Stellst du uns dein Auto zur Verfügung?
 Die Firma stellt jedem Mitarbeiter einen Laptop zur Verfügung.
 : The company provides every employee with a laptop.
 
-Der Saal steht uns zur Verfügung, die Stadt stellt ihn uns zur Verfügung.
-: The hall is available to us, the city makes it available to us.
+Die Stadt stellt uns den Saal zur Verfügung, also steht er uns ab Montag zur Verfügung.
+: The city is making the hall available to us, so it's available to us from Monday.
 
 Sie hat uns ihre Notizen zur Verfügung gestellt.
 : She made her notes available to us.
