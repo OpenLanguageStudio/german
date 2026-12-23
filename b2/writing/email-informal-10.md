@@ -53,7 +53,7 @@ ab Montag bin ich zwei Wochen weg. Hier kurz der aktuelle Stand bei meinen drei 
 
 Bei der Schule in Pankow warten wir noch auf das Gutachten zur Statik. Am dringendsten ist, dass es rechtzeitig kommt, denn ohne das Gutachten lässt sich die Anlage nicht fertig planen. Der Statiker hat gesagt, er schicke es bis Mittwoch. Bitte schau am Donnerstag nach, ob es da ist.
 
-Beim Bürogebäude ist das Angebot raus. Noch offen ist die Antwort des Kunden, sie ist frühestens in zwei Wochen zu erwarten. Herr Weber meinte am Telefon, er melde sich am Montag, die Pläne seien noch nicht fertig. Während die Schule also dringend ist, kann das Bürogebäude warten. Die Kita in Weißensee läuft ohne dich weiter, da ist nichts zu tun.
+Beim Bürogebäude ist das Angebot raus. Noch offen ist die Antwort des Kunden, sie ist frühestens in zwei Wochen zu erwarten. Herr Weber meinte am Telefon, er melde sich in zwei Wochen, die Pläne seien noch nicht fertig. Während die Schule also dringend ist, kann das Bürogebäude warten. Die Kita in Weißensee läuft ohne dich weiter, da ist nichts zu tun.
 
 Bei Fragen zur Statik wende dich bitte an Arun. Er kennt die Pläne.
 
@@ -69,7 +69,7 @@ Tobias
 
 : For the school in Pankow we are still waiting for the structural report. Most urgent is that it comes on time, because without the report the system cannot be fully planned. The structural engineer said he would send it by Wednesday. Please check on Thursday whether it's there.
 
-: For the office building the offer is out. Still open is the client's answer, which is to be expected in two weeks at the earliest. Herr Weber said on the phone that he would get in touch on Monday, the plans were not finished yet. Whereas the school is urgent, the office building can wait. The nursery in Weißensee carries on without you, there is nothing to do there.
+: For the office building the offer is out. Still open is the client's answer, which is to be expected in two weeks at the earliest. Mr Weber said on the phone that he would get in touch in two weeks, the plans were not finished yet. Whereas the school is urgent, the office building can wait. The nursery in Weißensee carries on without you, there is nothing to do there.
 
 : For questions about the structural report, please turn to Arun. He knows the plans.
 
@@ -106,7 +106,7 @@ Die Bootsfahrt kostet 45 Euro pro Person, dauert drei Stunden und enthält Getr�
 
 Die Kletterhalle kostet 28 Euro pro Person, mit Ausrüstung und Trainer. Nicht jeder mag Höhe. Die Halle sagte, sie habe am 12. Juli noch Plätze für 15 Personen.
 
-Der Kochkurs kostet 55 Euro pro Person und enthält das Essen. Während die anderen beiden günstiger sind, ist er am teuersten. Außerdem gebe es nur zwölf Plätze, sagte die Kochschule.
+Der Kochkurs kostet 55 Euro pro Person und enthält das Essen. Während die Kletterhalle nur 28 Euro kostet, ist er fast doppelt so teuer. Außerdem gebe es nur zwölf Plätze, sagte die Kochschule.
 
 Meine Empfehlung ist die Kletterhalle. Dort kommen sowohl Anfänger als auch Geübte auf ihre Kosten. Bitte stimmt bis Freitag ab, damit ich buchen kann. Bei Fragen zu den Angeboten wendet euch bitte an mich.
 
@@ -122,7 +122,7 @@ Max
 
 : The climbing hall costs 28 euros per person, with equipment and trainer. Not everyone likes heights. The hall said it still had places for 15 people on 12 July.
 
-: The cooking class costs 55 euros per person and includes the food. Whereas the other two are cheaper, it is the most expensive. Also there were only twelve places, the cooking school said.
+: The cooking class costs 55 euros per person and includes the food. Whereas the climbing hall only costs 28 euros, it is almost twice as expensive. Also there were only twelve places, the cooking school said.
 
 : My recommendation is the climbing hall. There both beginners and experienced climbers get their money's worth. Please vote by Friday so that I can book. For questions about the offers, please turn to me.
 
