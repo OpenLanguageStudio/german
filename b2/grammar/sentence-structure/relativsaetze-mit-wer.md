@@ -15,7 +15,7 @@ myst:
 (b2-grammar-relativsaetze-mit-wer)=
 # Relative clauses without a noun
 
-Relative clauses with wer or was have no noun before them. They mean "whoever" or "whatever".
+Relative clauses with *wer* or *was* have no noun before them. They mean "whoever" or "whatever".
 
 The relative clauses of [A2](#a2-grammar-sub-clauses-relativsaetze) {level}`A2` and [B1](#b1-grammar-relativsaetze) {level}`B1` describe a noun or *alles* and *etwas*. At B2, the {term}`relative clause` comes first and stands for the person or thing itself. Proverbs and rules are often built this way. For example,
 
@@ -96,18 +96,18 @@ Wer A sagt, muss auch B sagen.
 
 ## *wer* & *der* in different cases
 
-:::{subtitle} Wem …, der …
+:::{subtitle} „wer“ & „der“ in verschiedenen Fällen
 :::
 
 Each part has its own verb, so each part has its own case. *Wer* changes to *wen* or *wem* when its verb needs the {term}`accusative case` or the {term}`dative case`. The {term}`pronoun` that opens the main clause changes in the same way, and it does not have to match *wer*. The pronoun is never dropped when the cases differ,
 
-| Pattern | Example | Cases |
-|---|---|---|
-| *wer …, der …* | Wer lernt, der kommt weiter. | nominative, nominative |
-| *wen …, den …* | Wen man liebt, den lässt man nicht allein. | accusative, accusative |
-| *wem …, dem …* | Wem das nicht gefällt, dem kann ich nicht helfen. | dative, dative |
-| *wer …, den …* | Wer zu spät kommt, den bestraft das Leben. | nominative, accusative |
-| *wem …, der …* | Wem das Wetter zu kalt ist, der kann drinnen bleiben. | dative, nominative |
+| Pattern | Cases |
+|---|---|
+| *wer …, der …* | nominative, nominative |
+| *wen …, den …* | accusative, accusative |
+| *wem …, dem …* | dative, dative |
+| *wer …, den …* | nominative, accusative |
+| *wem …, der …* | dative, nominative |
 
 :::{ol-examples}
 :presenters: maria
@@ -167,7 +167,7 @@ Wen ich nicht kenne, dem öffne ich nicht die Tür.
 :::{subtitle} whatever
 :::
 
-*Was* works in the same way for things and ideas. The {term}`clause` with *was* comes first with the verb at the end, and the main clause often starts with *das*, which can drop. After *das* the verb stays in second place. When the main clause has the verb *sein* or another verb that sums up the idea, *das* is often left out. A *was*-clause is a handy way to put the thing you are talking about at the start of the sentence,
+*Was* works in the same way for things and ideas. The {term}`clause` with *was* comes first with the verb at the end, and the main clause often starts with *das*, which can drop. After *das* the verb stays in second place. When the main clause has the verb *sein* or another verb that sums up the idea, *das* is often left out. A *was*-clause is a handy way to put the thing being talked about at the start of the sentence,
 
 :::{ol-examples}
 :presenters: maria
@@ -224,10 +224,10 @@ Was man nicht im Kopf hat, hat man in den Beinen.
 
 ## *derjenige, der*
 
-:::{subtitle} formal
+:::{subtitle} the one who
 :::
 
-*Derjenige, der* means "the one who" and sounds formal. It belongs to writing, notices and speeches, where *wer* would be too general. *Derjenige* has two parts: the first declines like *der*, and the second ends like an adjective, so it is *denjenigen*, *demjenigen* and *diejenigen*. The {term}`relative pronoun` that follows matches the noun in {term}`gender` and number. Its case comes from its own verb,
+*Derjenige, der* means "the one who" and sounds formal. It belongs to writing, notices and speeches, where *wer* would be too general. *Derjenige* has two parts: the first declines like *der*, and the second ends like an adjective, so it is *denjenigen*, *demjenigen* and *diejenigen*. The {term}`relative pronoun` that follows matches *derjenige* in {term}`gender` and number. Its case comes from its own verb,
 
 :::{ol-examples}
 :presenters: sarah
@@ -260,7 +260,7 @@ Demjenigen, der mir den Weg zeigt, danke ich sehr.
 Denjenigen, die Hilfe brauchen, helfen wir gern.
 : We gladly help those who need help.
 
-Es ist nur derjenige erfolgreich, der gut vorbereitet ist.
+Nur derjenige ist erfolgreich, der gut vorbereitet ist.
 : Only the one who is well prepared is successful.
 
 Diejenigen Patienten, die Schmerzen haben, kommen zuerst dran.
