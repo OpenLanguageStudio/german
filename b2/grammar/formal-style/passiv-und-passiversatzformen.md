@@ -69,8 +69,8 @@ Im Büro wird viel gearbeitet.
 Dem Gast wird geholfen.
 : The guest is being helped.
 
-Dir wird geholfen.
-: You will be helped.
+Ihnen wird sofort geholfen.
+: You will be helped right away.
 
 Hier darf nicht geparkt werden.
 : Parking is not allowed here.
@@ -210,8 +210,8 @@ Die Schrift ist kaum zu lesen.
 Das ist nicht zu schaffen.
 : That cannot be done.
 
-Die Wohnung ist ab sofort zu vermieten.
-: The flat is available to rent from now on.
+Die Rechnung ist innerhalb von 14 Tagen zu bezahlen.
+: The invoice must be paid within 14 days.
 :::
 
 ## *sich lassen* + infinitive
@@ -334,9 +334,9 @@ Die Anlage ist leicht wartbar.
 
 ## Choosing a form
 
-All four forms can say "can be done", so the choice is about style. The *werden*-passive with a {term}`modal verb` is the neutral form. *Sein* + *zu* sounds official and is the only one that also means "must". *Sich lassen* sounds natural in speech. The *-bar* adjective is the shortest and fits a description. The same sentence in all four forms,
+All four forms can say "can be done", so the choice is about style. The *werden*-passive with a {term}`modal verb` is the neutral form. *Sein* + *zu* sounds official and can also mean "must", like the *werden*-passive with *müssen*. *Sich lassen* sounds natural in speech. The *-bar* adjective is the shortest and fits a description. The same sentence in all four forms,
 
-| Form | Satz |
+| Form | Sentence |
 |---|---|
 | *können* + *werden* | Das Problem kann gelöst werden. |
 | *sein* + *zu* | Das Problem ist zu lösen. |
