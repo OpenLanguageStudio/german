@@ -1,210 +1,351 @@
 ---
+target-title: Präpositionen mit Genitiv
+skills: [b2-formal-style]
+tags: [preposition, genitive case]
 myst:
   html_meta:
-    description: "B2 German grammar: genitive prepositions for time, place, cause, and contrast, including formal register and spoken dative variants."
-    keywords: "german, german learning, b2, grammar, praepositionen mit genitiv, präpositionen mit genitiv, wegen, trotz, dank, infolge, aufgrund, waehrend, innerhalb, ausserhalb"
-    "property=og:title": "Präpositionen mit Genitiv – Time, Place, Cause, and Contrast"
-    "property=og:description": "Learn B2 genitive prepositions such as während, innerhalb, außerhalb, wegen, dank, infolge, aufgrund, and trotz with natural usage notes."
+    description: "Formal German genitive prepositions at B2: aufgrund, infolge, dank, angesichts, bezüglich, statt, anstelle, außerhalb, mithilfe, anhand and von + dative."
+    keywords: "genitive prepositions, aufgrund, infolge, bezüglich, anstelle, anhand, aufgrund von"
+    "property=og:title": "Präpositionen mit Genitiv: Formal genitive prepositions"
+    "property=og:description": "Formal German genitive prepositions at B2: aufgrund, infolge, dank, angesichts, bezüglich, statt, anstelle, außerhalb, mithilfe, anhand and von + dative."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b2-grammar-praepositionen-mit-genitiv)=
-# Präpositionen mit Genitiv
+# Formal genitive prepositions
 
-At B2, genitive prepositions help you sound more precise and more formal, especially in reports, academic writing, and professional communication. You can use them to locate events in time, describe boundaries in space, explain causes, and express contrast. In everyday speech, several of these prepositions are often used with dative, but written standard German usually prefers genitive.
+Formal written German uses many more genitive prepositions than speech does. They give reasons, name topics and say what replaces what.
 
-*Examples:*
-
-- *Within two weeks, we will have a decision.*
-- *Despite the criticism, the team continued the project.*
-- *Due to technical problems, the event started late.*
-
----
-
-## Form patterns and register
-
-Most prepositions in this lesson are followed by a genitive noun phrase in standard written German. This means the article and often the noun form show genitive marking.
-
-| Gender/number | Typical article in genitive | Example phrase |
-| --- | --- | --- |
-| Masculine | des + noun + -(e)s | {prep}`wegen` **des** Zugausfall**s** |
-| Neuter | des + noun + -(e)s | {prep}`während` **des** Meeting**s** |
-| Feminine | der | {prep}`trotz` **der** Kritik |
-| Plural | der | {prep}`innerhalb` **der** Fristen |
+B1 taught *wegen*, *trotz*, *während* and *innerhalb*, and the dative that speakers use instead ([prepositions with the genitive](#b1-grammar-wegen-trotz) {level}`B1`). Letters, reports and news use more, and every one of them takes the genitive. For example,
 
 :::{ol-examples}
 :presenters: emilia
-{prep}`Wegen` **des** Streik**s** kam es zu Verspätungen.
-: Because of the strike, there were delays.
-
-{prep}`Trotz` **der** Unsicherheit investiert die Firma weiter.
-: Despite the uncertainty, the company continues to invest.
-
-{prep}`Innerhalb` **der** nächsten Woche klären wir die offenen Punkte.
-: Within the next week, we will clarify the open points.
-
-{prep}`Während` **des** Gespräch**s** wurden neue Prioritäten festgelegt.
-: During the discussion, new priorities were set.
+{prep}`Aufgrund` {article}`der` Bauarbeiten ist die Straße gesperrt.
+: Because of the roadworks, the street is closed.
 :::
 
-:::{note}
-In spoken German, {prep}`wegen`, {prep}`trotz`, {prep}`während`, and {prep}`dank` are often used with dative, for example: *wegen dem schlechten Wetter*. At B2, keep genitive as your default in formal writing.
+:::{admonition} Prerequisites
+:class: note
+- [Genitive case](#b1-grammar-genitiv) {level}`B1`
+- [Prepositions with the genitive](#b1-grammar-wegen-trotz) {level}`B1`
 :::
 
-### Practice: form and register
+## *aufgrund*, *infolge* & *dank*
 
-Use the following link to practice this section.
+:::{subtitle} because of, as a result of & thanks to
+:::
 
----
-
-## Zeit und Ort: während, innerhalb, außerhalb
-
-These prepositions let you define temporal windows and spatial limits very clearly. {prep}`Während` focuses on simultaneity in a time span, while {prep}`innerhalb` and {prep}`außerhalb` set boundaries in time or space.
-
-| Preposition | Typical use |
-|---|---|
-| {stack}`während \| during` | time period in progress |
-| {stack}`innerhalb \| within` | inside a time limit or area |
-| {stack}`außerhalb \| outside of` | outside a time frame or area |
+These three give a reason, like *wegen*. *Aufgrund* is neutral. *Infolge* names the result of an event, such as an accident or a strike. *Dank* gives a good reason: *dank guter Vorbereitung* means the preparation helped. In a text that [claims compensation](#b2-how-to-claim-compensation), *aufgrund* and *infolge* state what went wrong. *Dank* takes the genitive in formal writing, and the dative is also correct. These prepositions are what *weil* turns into in [nominal style](#b2-grammar-nominalisierung),
 
 :::{ol-examples}
 :presenters: emilia
-{prep}`Während` **des** Umzug**s** arbeitete das Team im Homeoffice.
-: During the move, the team worked from home.
+{prep}`Infolge` {article}`des` Streiks muss ich umsteigen.
+: As a result of the strike, I have to change trains.
 
-{prep}`Innerhalb` **der** Probezeit erhielt sie bereits mehr Verantwortung.
-: Within the probation period, she already received more responsibility.
-
-{prep}`Außerhalb` **der** Geschäftszeiten antwortet nur der Notdienst.
-: Outside business hours, only the emergency service responds.
-
-{prep}`Innerhalb` **des** Stadtzentrum**s** gilt Tempo 30.
-: Within the city center, a 30 km/h speed limit applies.
-
-{prep}`Außerhalb` **der** EU gelten andere Zollregeln.
-: Outside the EU, different customs rules apply.
+{prep}`Dank` {article}`der` neuen Linie fahren wir schneller zur Arbeit.
+: Thanks to the new line, we get to work faster.
 :::
 
-:::{warning}
-Do not confuse prepositional {prep}`während` + noun phrase with conjunction {conj}`während` + clause.
+:::{audio-examples}
+:track: b2/grammar/praepositionen-mit-genitiv
+:presenters: emilia
+:title: Aufgrund, infolge und dank
+:title-en: Because of, as a result of & thanks to
+:tags: preposition, reasons and consequences
 
-- Preposition: {prep}`Während` **des** Vortrags blieb es ruhig.
-- Conjunction: {conj}`Während` der Vortrag lief, machten sich viele Notizen.
+Ich verspäte mich aufgrund eines Staus.
+: I'm late because of a traffic jam.
+
+Du verlierst infolge des Streiks viel Zeit.
+: You lose a lot of time because of the strike.
+
+Er schafft die Prüfung dank guter Vorbereitung.
+: He passes the exam thanks to good preparation.
+
+Sie bleibt aufgrund ihrer Krankheit zu Hause.
+: She stays at home because of her illness.
+
+Es dauert aufgrund der Bauarbeiten länger.
+: It takes longer because of the roadworks.
+
+Wir kommen infolge der Verspätung zu spät an.
+: We arrive late as a result of the delay.
+
+Ihr gewinnt dank eurer Erfahrung den Auftrag.
+: You win the contract thanks to your experience.
+
+Sie schließen aufgrund der Hitze früher.
+: They close earlier because of the heat.
+
+Aufgrund der Bauarbeiten ist die Straße gesperrt.
+: Because of the roadworks, the street is closed.
+
+Dank der neuen Linie fahren wir schneller zur Arbeit.
+: Thanks to the new line, we get to work faster.
+
+Infolge des Streiks muss ich umsteigen.
+: As a result of the strike, I have to change trains.
+
+Dank der Hilfe der Nachbarn war der Umzug leicht.
+: Thanks to the neighbours' help, the move was easy.
 :::
 
-### Practice: time and place boundaries
+## *angesichts*, *bezüglich* & *hinsichtlich*
 
-Use the following link to practice this section.
+:::{subtitle} in view of & regarding
+:::
 
----
+*Angesichts* means "in view of" and names a situation that explains what follows: *angesichts der Lage*. *Bezüglich* and *hinsichtlich* both mean "regarding" and name the topic. *Bezüglich* is common in letters and emails, where it names what the message is about: *bezüglich Ihrer Anfrage*. *Hinsichtlich* is common in reports and points to one aspect,
 
-## Grund und Folge: wegen, dank, infolge, aufgrund
+:::{ol-examples}
+:presenters: sarah
+{prep}`Angesichts` {article}`der` Lage verschieben wir den Termin.
+: In view of the situation, we're postponing the appointment.
 
-These prepositions are useful when you want compact, noun-based cause statements. At B2, this style appears frequently in written communication because it sounds concise and structured.
+{prep}`Bezüglich` {article}`des` Befunds rufe ich Sie morgen an.
+: Regarding the test results, I'll call you tomorrow.
+:::
 
-| Preposition | Register tendency |
-|---|---|
-| {stack}`wegen \| because of` | neutral, frequent in speech and writing |
-| {stack}`dank \| thanks to` | often positive, but can be neutral/ironic in context |
-| {stack}`infolge \| as a result of` | formal, written |
-| {stack}`aufgrund \| due to / on the basis of` | formal, written |
+:::{audio-examples}
+:track: b2/grammar/praepositionen-mit-genitiv-regarding
+:presenters: sarah
+:title: Angesichts, bezüglich und hinsichtlich
+:title-en: In view of & regarding
+:tags: preposition, formal
+
+Ich bin angesichts der Lage vorsichtig.
+: I'm cautious in view of the situation.
+
+Du hast hinsichtlich der Kosten noch Fragen.
+: You still have questions regarding the costs.
+
+Er ruft bezüglich des Termins an.
+: He's calling about the appointment.
+
+Sie ist hinsichtlich der Ergebnisse sehr zufrieden.
+: She's very pleased with the results.
+
+Es ist angesichts der vielen Patienten schwer, Termine zu finden.
+: In view of the many patients, it's hard to find appointments.
+
+Wir haben bezüglich der Untersuchung einige Fragen.
+: We have some questions regarding the examination.
+
+Ihr seid hinsichtlich der Zeit flexibel.
+: You're flexible regarding the time.
+
+Sie sind angesichts der Zahlen besorgt.
+: They're worried in view of the figures.
+
+Bezüglich Ihrer Anfrage melde ich mich morgen.
+: Regarding your enquiry, I'll get back to you tomorrow.
+
+Hinsichtlich der Kosten gibt es keine Probleme.
+: There are no problems regarding the costs.
+
+Angesichts der Lage verschieben wir den Termin.
+: In view of the situation, we're postponing the appointment.
+
+Bezüglich des Befunds rufe ich Sie morgen an.
+: Regarding the test results, I'll call you tomorrow.
+:::
+
+## *statt* & *anstelle*
+
+:::{subtitle} instead of
+:::
+
+Both mean "instead of" and take the genitive. *Statt* is the shorter and more common one, and *anstatt* is the same word in a longer form. *Anstelle* is more formal and sounds right when one person or thing replaces another: *anstelle des Chefs*,
 
 :::{ol-examples}
 :presenters: emilia
-{prep}`Wegen` **des** Serverproblem**s** wurde die Anmeldung unterbrochen.
-: Because of the server problem, registration was interrupted.
+Wir nehmen {prep}`statt` {article}`des` Flugs den Nachtzug.
+: Instead of the flight, we take the night train.
 
-{prep}`Dank` **der** klaren Struktur war der Bericht leicht nachvollziehbar.
-: Thanks to the clear structure, the report was easy to follow.
-
-{prep}`Infolge` **des** Starkregen**s** mussten mehrere Straßen gesperrt werden.
-: As a result of heavy rain, several roads had to be closed.
-
-{prep}`Aufgrund` **der** neuen Daten hat die Behörde ihre Empfehlung angepasst.
-: Due to the new data, the authority adjusted its recommendation.
-
-{prep}`Wegen` **der** vielen Rückfragen verschob sich die Entscheidung um eine Woche.
-: Because of many follow-up questions, the decision was delayed by a week.
+{prep}`Anstelle` {article}`des` Direktors begrüßt uns die Sekretärin.
+: Instead of the director, the secretary welcomes us.
 :::
 
-:::{tip}
-If you need a more conversational tone, replace a prepositional phrase with a clause: *wegen des Staus* -> *weil es einen Stau gab*. For formal summaries, the noun phrase is often preferable.
+:::{audio-examples}
+:track: b2/grammar/praepositionen-mit-genitiv-instead
+:presenters: emilia
+:title: Statt und anstelle
+:title-en: Instead of
+:tags: preposition, formal
+
+Ich schreibe statt eines Briefs eine E-Mail.
+: I'm writing an email instead of a letter.
+
+Du nimmst statt des Autos den Zug.
+: You take the train instead of the car.
+
+Er trinkt statt des Kaffees einen Tee.
+: He drinks a tea instead of the coffee.
+
+Sie schickt anstelle der Chefin eine Kollegin.
+: She sends a colleague instead of the boss.
+
+Es gibt statt der Suppe heute einen Salat.
+: There's a salad today instead of the soup.
+
+Wir nehmen statt des Flugs den Nachtzug.
+: Instead of the flight, we take the night train.
+
+Ihr kommt anstelle des Chefs zur Sitzung.
+: You're coming to the meeting instead of the boss.
+
+Sie kaufen statt eines Autos ein Fahrrad.
+: They're buying a bicycle instead of a car.
+
+Statt eines Hotels buche ich ein kleines Zimmer.
+: Instead of a hotel, I'm booking a small room.
+
+Anstelle des Direktors begrüßt uns die Sekretärin.
+: Instead of the director, the secretary welcomes us.
+
+Statt einer Besprechung gibt es eine Mail.
+: Instead of a meeting, there's an email.
+
+Sie nimmt statt des Lifts die Treppe.
+: She takes the stairs instead of the lift.
 :::
 
-### Practice: cause and consequence
+## *außerhalb*, *mithilfe* & *anhand*
 
-Use the following link to practice this section.
+:::{subtitle} outside, with the help of & on the basis of
+:::
 
----
+*Außerhalb* is the opposite of *innerhalb* and names a place or a time: *außerhalb der Öffnungszeiten*. *Mithilfe* names the tool or helper that makes something possible: *mithilfe eines Tests*. *Anhand* names what a statement rests on, a fact, a picture or a figure: *anhand der Zahlen*. All three take the genitive,
 
-## Gegengrund: trotz
+:::{ol-examples}
+:presenters: sarah
+Ich bin {prep}`außerhalb` {article}`der` Sprechzeiten nicht erreichbar.
+: I'm not reachable outside consultation hours.
 
-{prep}`Trotz` introduces a contrast: something happens even though an obstacle exists. This is especially useful in arguments, reports, and discussion writing.
+Du erkennst die Krankheit {prep}`mithilfe` {article}`eines` Tests.
+: You can recognise the illness with the help of a test.
+:::
 
-> {prep}`Trotz` + genitive noun phrase, main statement
+:::{audio-examples}
+:track: b2/grammar/praepositionen-mit-genitiv-place-means
+:presenters: sarah
+:title: Außerhalb, mithilfe und anhand
+:title-en: Outside, with the help of & on the basis of
+:tags: preposition, formal
+
+Ich bin außerhalb der Sprechzeiten nicht erreichbar.
+: I'm not reachable outside consultation hours.
+
+Du erkennst die Krankheit mithilfe eines Tests.
+: You can recognise the illness with the help of a test.
+
+Er erklärt anhand der Werte den Verlauf der Krankheit.
+: He explains the course of the illness on the basis of the values.
+
+Sie wohnt außerhalb der Stadt.
+: She lives outside the city.
+
+Es zeigt sich anhand der Zahlen deutlich.
+: It shows clearly in the figures.
+
+Wir finden mithilfe der Karte den Weg.
+: We find the way with the help of the map.
+
+Ihr erklärt anhand eines Beispiels die Regel.
+: You explain the rule using an example.
+
+Sie messen mithilfe eines Geräts den Blutdruck.
+: They measure the blood pressure with a device.
+
+Außerhalb der Öffnungszeiten ist die Praxis geschlossen.
+: Outside opening hours, the practice is closed.
+
+Anhand des Röntgenbilds sehe ich den Bruch.
+: I can see the break on the X-ray.
+
+Mithilfe einer App lernt er Vokabeln.
+: He learns vocabulary with the help of an app.
+
+Außerhalb des Ortes gibt es keine Läden.
+: Outside the village there are no shops.
+:::
+
+## *von* + dative
+
+When the genitive does not show, *von* with the {term}`dative <dative case>` takes over. A {term}`plural` noun without an article has no genitive ending, so *aufgrund Problemen* is wrong and *aufgrund von Problemen* is right. The same holds for most place names: *außerhalb von Berlin*. Formal writing may use the genitive with a name (*außerhalb Berlins*) and the form with *von* is also correct. With an article or a possessive the genitive shows, and *von* is not needed: *aufgrund der Probleme*,
 
 :::{ol-examples}
 :presenters: emilia
-{prep}`Trotz` **des** Widerstand**s** setzte die Stadt den Plan um.
-: Despite the resistance, the city implemented the plan.
+Ich komme {prep}`aufgrund` {prep}`von` Problemen mit dem Zug zu spät.
+: I'm late because of problems with the train.
 
-{prep}`Trotz` **der** hohen Kosten blieb das Angebot attraktiv.
-: Despite the high costs, the offer remained attractive.
-
-{prep}`Trotz` **des** Zeitdruck**s** arbeitete das Team sehr sorgfältig.
-: Despite the time pressure, the team worked very carefully.
-
-{prep}`Trotz` **der** kritischen Rückmeldungen veröffentlichte sie den Artikel.
-: Despite critical feedback, she published the article.
+Sie wohnt {prep}`außerhalb` {prep}`von` Berlin.
+: She lives outside Berlin.
 :::
 
-:::{note}
-In everyday speech, many people say *trotz dem Problem*. For formal writing and exams, use the genitive form: *trotz des Problems*.
+:::{audio-examples}
+:track: b2/grammar/praepositionen-mit-genitiv-von
+:presenters: emilia
+:title: Von mit Dativ
+:title-en: Von with the dative
+:tags: preposition, dative case
+
+Ich komme aufgrund von Problemen mit dem Zug zu spät.
+: I'm late because of problems with the train.
+
+Du lernst anhand von Beispielen am besten.
+: You learn best from examples.
+
+Er löst das Problem mithilfe von Freunden.
+: He solves the problem with the help of friends.
+
+Sie wohnt außerhalb von Berlin.
+: She lives outside Berlin.
+
+Es gibt infolge von Unfällen oft Staus.
+: There are often traffic jams as a result of accidents.
+
+Wir schaffen es mithilfe von Kollegen.
+: We manage it with the help of colleagues.
+
+Ihr fehlt oft aufgrund von Erkältungen.
+: You're often absent because of colds.
+
+Sie schreiben anhand von Notizen den Bericht.
+: They write the report from notes.
+
+Aufgrund von Bauarbeiten fährt die Linie 5 nicht.
+: Because of roadworks, line 5 isn't running.
+
+Anhand von Zahlen zeigt sie die Entwicklung.
+: She shows the development using figures.
+
+Außerhalb Berlins gibt es weniger Nachtzüge.
+: Outside Berlin there are fewer night trains.
+
+Infolge von Regen fallen viele Züge aus.
+: As a result of rain, many trains are cancelled.
 :::
-
-### Practice: contrast with trotz
-
-Use the following link to practice this section.
-
----
 
 ## Summary
+
+:::{important}
+Formal prepositions of reason, topic, replacement, place and means take the {term}`genitive <genitive case>`: *aufgrund des Streiks*, *anstelle des Chefs*.
+:::
 
 :::{admonition} Key points
 :class: note
 
-- Genitive prepositions at this level let you express time, place, cause, and contrast in a compact way.
-- {prep}`während`, {prep}`innerhalb`, and {prep}`außerhalb` are central for temporal and spatial boundaries.
-- {prep}`wegen`, {prep}`dank`, {prep}`infolge`, and {prep}`aufgrund` build noun-based cause statements.
-- {prep}`trotz` introduces a clear counter-reason.
-- Spoken German often uses dative after {prep}`wegen`, {prep}`dank`, {prep}`während`, and {prep}`trotz`, but formal writing usually prefers genitive.
-
+- *Aufgrund*, *infolge* and *dank* give reasons. *Infolge* follows an event, and *dank* gives a good reason.
+- *Angesichts* names the situation. *Bezüglich* and *hinsichtlich* name the topic.
+- *Statt* and *anstelle* mean "instead of". *Anstelle* is more formal.
+- *Außerhalb* names a place or time, *mithilfe* the tool and *anhand* the evidence.
+- A plural noun without an article takes *von* with the dative: *aufgrund von Problemen*.
 :::
-
-:::{admonition} Common mistakes
-:class: caution
-
-- *wegen dem starken Regen* -> **wegen des starken Regens**. (Use genitive in standard written German.)
-- *während wir der Sitzung* -> **während der Sitzung**. (Preposition needs a noun phrase; conjunction needs a clause.)
-- *innerhalb den Fristen* -> **innerhalb der Fristen**. (Plural genitive article is **der**.)
-- *aufgrund des neue Daten* -> **aufgrund der neuen Daten**. (Here the noun is plural: use **der** + adjective **-en**.)
-- *trotz des Probleme* -> **trotz des Problems**. (Masculine/neuter singular usually needs noun ending -(e)s.)
-
-:::
-
----
-
-## Full practice
-
-Use the link below to practice the full topic interactively.
-
----
 
 ## Related articles
 
 :::{related-articles}
-b2-grammar-konnektor-waehrend
-b2-grammar-nominalisierung
 b1-grammar-genitiv
-b1-grammar-wegen-trotz
 :::

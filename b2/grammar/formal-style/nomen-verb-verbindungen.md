@@ -1,218 +1,297 @@
 ---
+target-title: Nomen-Verb-Verbindungen
+skills: [b2-formal-style]
+tags: [formal, work]
 myst:
   html_meta:
-    description: "B2 German grammar: Nomen-Verb-Verbindungen, understand transparent and idiomatic combinations and use them naturally in formal and everyday contexts."
-    keywords: "german, german learning, b2, grammar, nomen-verb-verbindungen, funktionsverbgefuege, streckverb, nominalstil, unter druck stehen, in frage kommen, zur verfuegung stehen"
-    "property=og:title": "Nomen-Verb-Verbindungen – Light Verb Constructions in German"
-    "property=og:description": "B2 German grammar: Nomen-Verb-Verbindungen with meaning groups, fixed patterns, and practical usage in communication."
+    description: "German noun-verb phrases at B2: eine Entscheidung treffen, in Frage kommen, negating with kein or nicht, stellen and stehen, bringen and kommen."
+    keywords: "noun-verb phrases, eine entscheidung treffen, in frage kommen, kein or nicht, stellen und stehen, phrase or simple verb"
+    "property=og:title": "Nomen-Verb-Verbindungen: Noun-verb phrases"
+    "property=og:description": "German noun-verb phrases at B2: eine Entscheidung treffen, in Frage kommen, negating with kein or nicht, stellen and stehen, bringen and kommen."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b2-grammar-nomen-verb-verbindungen)=
-# Nomen-Verb-Verbindungen
+# Noun-verb phrases
 
-At B2, you hear and read many combinations like *eine Entscheidung treffen* or *unter Druck stehen*. These are called Nomen-Verb-Verbindungen (also known as *Funktionsverbgefüge* in grammar references). If you learn them as chunks, your German sounds more natural in discussions, reports, and professional communication.
+A noun-verb phrase pairs a noun with a verb to say one thing, such as *eine Entscheidung treffen* (make a decision).
 
-*Examples:*
-
-- *The proposal is under pressure right now.*
-- *This option is still under consideration.*
-- *The team made a clear decision yesterday.*
-
----
-
-## What Nomen-Verb-Verbindungen do
-
-In these combinations, the noun usually carries the main lexical meaning, while the verb often contributes grammar, perspective, or style. At B2, this matters because the same idea can sound more formal, more neutral, or more idiomatic depending on whether you choose a simple verb or a noun-verb combination.
-
-| Pattern | Typical effect | Example |
-| --- | --- | --- |
-| Nomen + light verb | often more formal or report-like | eine Entscheidung treffen |
-| Simple full verb | often shorter and more direct | entscheiden |
-| Fixed idiomatic chunk | meaning cannot be guessed from single words | in Frage kommen |
+In a {term}`noun-verb phrase` the noun carries the meaning and the verb adds little. English says *make a decision*, but German takes *treffen* and never *machen*. English cannot predict the pair, so each phrase is learned as vocabulary. The [first noun-verb phrases](#b1-vocabulary-noun-verb-phrases-noun-verb-phrases-1) {level}`B1` and the B2 packs [2](#b2-vocabulary-noun-verb-phrases-noun-verb-phrases-2), [3](#b2-vocabulary-noun-verb-phrases-noun-verb-phrases-3) and [4](#b2-vocabulary-noun-verb-phrases-noun-verb-phrases-4) list them. This page shows how they behave. For example,
 
 :::{ol-examples}
-:presenters: emilia
-Die Leitung hat gestern eine klare Entscheidung **getroffen**.
-: Management made a clear decision yesterday.
-
-Die Leitung hat gestern klar **entschieden**.
-: Management decided clearly yesterday.
-
-Für diese Stelle kommt nur jemand mit Erfahrung **in Frage**.
-: Only someone with experience is a possible candidate for this position.
-
-Das Team steht seit Wochen **unter Druck**.
-: The team has been under pressure for weeks.
+:presenters: sam
+Ich {verb}`treffe` heute eine {noun}`Entscheidung`.
+: I'm making a decision today.
 :::
 
-:::{note}
-At B2, both styles are useful. In conversations, shorter full verbs are often common. In reports, official statements, and presentations, noun-verb combinations are very frequent.
+:::{admonition} Prerequisites
+:class: note
+- [Noun-verb phrases](#b1-vocabulary-noun-verb-phrases-noun-verb-phrases-1) {level}`B1`
+- [Negation](#a1-grammar-sentence-structure-negation) {level}`A1`
 :::
 
-### Practice: identify the function
+## Same meaning as a simple verb
 
-Use the following link to practice this section.
-
----
-
-## Group 1: same core meaning as the underlying verb
-
-In this group, you can usually paraphrase the combination with a single verb without changing the core meaning too much. This makes the pattern easy to understand, but the style can still change.
-
-| Nomen-Verb-Verbindung | Close full-verb equivalent | Typical nuance |
-| --- | --- | --- |
-| eine Entscheidung treffen | entscheiden | often sounds more formal or deliberate |
-| eine Verbesserung vornehmen | verbessern | often used in technical or official contexts |
-| eine Erklärung abgeben | erklären | often used for official statements |
+Many phrases say what a single verb says: *eine Entscheidung treffen* is *entscheiden*, *eine Frage stellen* is *fragen* and *Kritik üben* is *kritisieren*. The phrase has one advantage. The noun can take an adjective, so *eine schnelle Entscheidung treffen* needs no {term}`adverb`,
 
 :::{ol-examples}
-:presenters: emilia
-Wir müssen bis Freitag eine Entscheidung **treffen**.
-: We have to make a decision by Friday.
+:presenters: sam
+Wir müssen eine schnelle {noun}`Entscheidung` treffen.
+: We have to make a quick decision.
 
-Wir müssen bis Freitag **entscheiden**.
-: We have to decide by Friday.
-
-Die IT hat eine kleine Verbesserung am System **vorgenommen**.
-: IT made a small improvement to the system.
-
-Die IT hat das System leicht **verbessert**.
-: IT improved the system slightly.
-
-Der Sprecher hat nach dem Vorfall eine kurze Erklärung **abgegeben**.
-: The spokesperson gave a short statement after the incident.
-
-Der Sprecher hat den Vorfall kurz **erklärt**.
-: The spokesperson explained the incident briefly.
+Sie leistet einen wichtigen {noun}`Beitrag` zum Projekt.
+: She makes an important contribution to the project.
 :::
 
-:::{tip}
-When both options are possible, choose by context: full verbs for direct spoken style, noun-verb combinations for structured and formal communication.
+:::{audio-examples}
+:track: b2/grammar/nomen-verb-verbindungen
+:presenters: sam
+:title: Wie ein einfaches Verb
+:title-en: Like a simple verb
+:tags: formal, work
+
+Ich treffe heute eine Entscheidung.
+: I'm making a decision today.
+
+Du stellst eine gute Frage.
+: You're asking a good question.
+
+Er übt scharfe Kritik am Plan.
+: He's sharply criticising the plan.
+
+Sie leistet einen wichtigen Beitrag zum Projekt.
+: She makes an important contribution to the project.
+
+Es nimmt großen Einfluss auf die Preise.
+: It has a big influence on prices.
+
+Wir führen morgen ein Gespräch mit der Chefin.
+: We're having a conversation with the boss tomorrow.
+
+Ihr gebt mir bald eine Antwort.
+: You'll give me an answer soon.
+
+Sie machen einen Vorschlag.
+: They make a suggestion.
+
+Treffen Sie bitte bald eine Entscheidung.
+: Please make a decision soon.
+
+Wir müssen eine schnelle Entscheidung treffen.
+: We have to make a quick decision.
+
+Das Team leistet seit Jahren gute Arbeit.
+: The team has done good work for years.
+
+Die Kollegin stellt eine wichtige Frage.
+: The colleague asks an important question.
 :::
 
-### Practice: paraphrase within Group 1
+## Meaning not the noun's
 
-Use the following link to practice this section.
-
----
-
-## Group 2: meaning is not directly predictable from the noun
-
-In this group, you cannot reliably derive the meaning from the noun alone. Learn these combinations as fixed chunks with their own meaning.
-
-| Fixed combination | Literal reading (misleading) |
-|---|---|
-| {stack}`unter Druck stehen \| to be under pressure` | to stand under pressure |
-| {stack}`in Frage kommen \| to be possible/to be considered` | to come into question |
-| {stack}`zur Verfügung stehen \| to be available` | to stand to disposal |
+In some phrases the noun does not keep its own meaning, and the whole phrase has to be learned. *In Frage kommen* does not mean "come into question". It means "be an option". *Zur Sprache bringen* means "bring up" and *in Kauf nehmen* means "accept a drawback". A phrase like this is often the only natural way to say the idea,
 
 :::{ol-examples}
-:presenters: emilia
-Das Team steht vor dem Launch stark **unter Druck**.
-: The team is under strong pressure before the launch.
+:presenters: sam
+Ich bringe das Problem morgen {noun}`zur Sprache`.
+: I'll bring up the problem tomorrow.
 
-Für die Leitung kommen aktuell drei Kandidaten **in Frage**.
-: Three candidates are currently being considered for management.
-
-Für Rückfragen stehe ich Ihnen gern **zur Verfügung**.
-: I am gladly available for follow-up questions.
-
-Nach 18 Uhr steht kein technischer Support mehr **zur Verfügung**.
-: After 6 p.m., no technical support is available anymore.
-
-Diese Lösung kommt aus rechtlichen Gründen nicht **in Frage**.
-: This solution is not an option for legal reasons.
-
-Viele Beschäftigte stehen durch die Reform dauerhaft **unter Druck**.
-: Many employees are under long-term pressure because of the reform.
+Er kommt für die Stelle {noun}`in Frage`.
+: He's an option for the job.
 :::
 
-:::{warning}
-Do not translate these chunks word by word from English. Treat them like fixed lexical units and memorize article, preposition, and verb together.
+:::{audio-examples}
+:track: b2/grammar/nomen-verb-verbindungen-meaning
+:presenters: sam
+:title: Eigene Bedeutung
+:title-en: A meaning of their own
+:tags: formal, work
+
+Ich bringe das Problem morgen zur Sprache.
+: I'll bring up the problem tomorrow.
+
+Du nimmst die lange Fahrt in Kauf.
+: You accept the long journey.
+
+Er kommt für die Stelle in Frage.
+: He's an option for the job.
+
+Sie bringt ihre Sorge zum Ausdruck.
+: She expresses her worry.
+
+Es steht uns genug Zeit zur Verfügung.
+: There's enough time available to us.
+
+Wir nehmen Rücksicht auf die Nachbarn.
+: We show consideration for the neighbours.
+
+Ihr zieht den Umzug in Betracht.
+: You're considering the move.
+
+Sie stellen die Preise in Frage.
+: They question the prices.
+
+Kommt das Angebot für Sie in Frage?
+: Is the offer an option for you?
+
+Die Firma bringt das neue Modell im Herbst auf den Markt.
+: The company is launching the new model in autumn.
+
+Das Büro stellt uns einen Raum zur Verfügung.
+: The office provides us with a room.
+
+Wir ziehen Konsequenzen aus dem Fehler.
+: We're drawing consequences from the mistake.
 :::
 
-### Practice: idiomatic meaning in context
+## Negating with *kein* or *nicht*
 
-Use the following link to practice this section.
-
----
-
-## How to use these combinations actively at B2
-
-To sound natural, you should not only recognize these combinations but also combine them with typical modifiers, negation, and connectors.
-
-| Skill | Useful pattern | Example |
-| --- | --- | --- |
-| Add precision | adjective + noun | eine **endgültige** Entscheidung treffen |
-| Set limits | nicht in Frage kommen | Diese Option kommt **nicht in Frage**. |
-| Formal service tone | zur Verfügung stehen + dative pronoun | Ich stehe Ihnen gern zur Verfügung. |
+The phrase decides how it is negated. A phrase with an {term}`indefinite article` or no article takes *kein*: *eine Entscheidung treffen* becomes *keine Entscheidung treffen*, and *Rücksicht nehmen* becomes *keine Rücksicht nehmen*. A phrase with a {term}`preposition` and a fixed article takes *nicht*: *in Frage kommen* becomes *nicht in Frage kommen*. The general rule is on the [negation page](#a1-grammar-sentence-structure-negation) {level}`A1`,
 
 :::{ol-examples}
-:presenters: emilia
-Nach langer Diskussion haben wir eine **endgültige** Entscheidung **getroffen**.
-: After a long discussion, we made a final decision.
+:presenters: sam
+Das spielt für mich {article}`keine` Rolle.
+: That doesn't matter to me.
 
-Unter den aktuellen Bedingungen kommt eine Preiserhöhung **nicht in Frage**.
-: Under the current conditions, a price increase is not an option.
-
-Unser Team steht Ihnen bei Rückfragen jederzeit **zur Verfügung**.
-: Our team is available at any time for follow-up questions.
-
-Die Abteilung hat mehrere konkrete Verbesserungen **vorgenommen**.
-: The department made several concrete improvements.
-
-Durch die Fristverkürzung stehen viele Projektgruppen weiter **unter Druck**.
-: Because of the shorter deadline, many project groups remain under pressure.
+Das kommt für mich {prep}`nicht` in Frage.
+: That's out of the question for me.
 :::
 
-:::{tip}
-Build your own phrase bank with whole chunks, for example: *nicht in Frage kommen*, *zur Verfügung stehen*, *eine Entscheidung treffen*. Revisiting complete chunks improves accuracy much faster than learning isolated words.
+:::{audio-examples}
+:track: b2/grammar/nomen-verb-verbindungen-negation
+:presenters: sam
+:title: Mit kein oder nicht verneinen
+:title-en: Negating with kein or nicht
+:tags: negation, formal
+
+Ich treffe heute keine Entscheidung.
+: I'm not making a decision today.
+
+Du nimmst keine Rücksicht auf andere.
+: You show no consideration for others.
+
+Er stellt keine Frage.
+: He doesn't ask a question.
+
+Sie übt keine Kritik an der Idee.
+: She doesn't criticise the idea.
+
+Es spielt keine Rolle, wer kommt.
+: It doesn't matter who comes.
+
+Wir leisten dazu keinen Beitrag.
+: We make no contribution to that.
+
+Ihr zieht das Angebot nicht in Betracht.
+: You're not considering the offer.
+
+Sie stehen uns leider nicht zur Verfügung.
+: Sadly, they're not available to us.
+
+Das kommt für mich nicht in Frage.
+: That's out of the question for me.
+
+Der Termin kommt für uns nicht in Frage.
+: The appointment isn't an option for us.
+
+Ihre Kritik spielt für mich keine Rolle.
+: Your criticism doesn't matter to me.
+
+Die Firma nimmt keine Rücksicht auf die Umwelt.
+: The company shows no consideration for the environment.
+
+Das spielt für mich keine Rolle.
+: That doesn't matter to me.
 :::
 
-### Practice: production with modifiers and negation
+## *stellen* & *stehen*, *bringen* & *kommen*
 
-Use the following link to practice this section.
+:::{subtitle} put & be, bring & come
+:::
 
----
+Many phrases come in pairs. With *stellen* or *bringen* someone acts: *Ich stelle den Plan zur Diskussion* (I put the plan up for discussion). With *stehen* or *kommen* the result is there: *Der Plan steht zur Diskussion*. *Stehen* names a state, and *kommen* names the change that happens by itself: *Das Projekt kommt in Gang*,
+
+:::{ol-examples}
+:presenters: sam
+Ich stelle den Plan {noun}`zur Diskussion`.
+: I'm putting the plan up for discussion.
+
+Wir kommen nach der Pause schnell wieder {noun}`in Gang`.
+: We get going again quickly after the break.
+:::
+
+:::{audio-examples}
+:track: b2/grammar/nomen-verb-verbindungen-pairs
+:presenters: sam
+:title: Stellen und stehen, bringen und kommen
+:title-en: Put and be, bring and come
+:tags: formal, work
+
+Ich stelle den Plan zur Diskussion.
+: I'm putting the plan up for discussion.
+
+Du stellst zwei Namen zur Wahl.
+: You put two names up for election.
+
+Er bringt die Arbeit in Gang.
+: He gets the work going.
+
+Sie bringt das Thema zur Sprache.
+: She brings up the topic.
+
+Es steht zur Diskussion, ob wir umziehen.
+: Whether we move is up for discussion.
+
+Wir kommen nach der Pause schnell wieder in Gang.
+: We get going again quickly after the break.
+
+Ihr bringt die Maschine zum Stillstand.
+: You bring the machine to a standstill.
+
+Sie bringen die Verhandlungen in Gang.
+: They get the negotiations going.
+
+Stellen Sie das bitte zur Diskussion.
+: Please put that up for discussion.
+
+Zwei Namen stehen zur Wahl.
+: Two names are up for election.
+
+Das Projekt kommt endlich in Gang.
+: The project is finally getting going.
+
+Der Verkehr kommt zum Stillstand.
+: Traffic comes to a standstill.
+
+Das Thema kommt morgen zur Sprache.
+: The topic will come up tomorrow.
+:::
+
+## Phrase or simple verb
+
+Written German, and meetings that follow a formal agenda, prefer the phrase: *eine Entscheidung treffen*, *zur Diskussion stellen*, *in Betracht ziehen*. When [taking part in a meeting](#b2-how-to-take-part-in-a-meeting), the phrases sound organised and careful. In speech between friends the simple verb is often more natural: *Wir entscheiden das später* instead of *Wir treffen die Entscheidung später*.
+
+Some phrases have no simple verb at all. *In Frage kommen* and *zur Sprache bringen* are used in speech and in writing. The phrase is also the form to use when the noun needs an adjective or a number, as in *zwei wichtige Entscheidungen treffen*. This is the same pull toward nouns as in [nominalisation](#b2-grammar-nominalisierung).
 
 ## Summary
+
+:::{important}
+In a noun-verb phrase the noun carries the meaning: *eine Entscheidung treffen*, *Kritik üben*, *in Frage kommen*.
+:::
 
 :::{admonition} Key points
 :class: note
 
-- Nomen-Verb-Verbindungen are frequent at B2, especially in formal and institutional German.
-- In transparent pairs, meaning stays close to a full verb, but style often changes.
-- In idiomatic pairs, meaning is not predictable from the noun alone, so learn the whole chunk.
-- Accuracy depends on fixed elements: article, preposition, and verb.
-- Active B2 usage means combining chunks with modifiers, negation, and context-appropriate register.
-
+- Many phrases mean the same as one verb: *eine Frage stellen* is *fragen*. The noun can take an adjective.
+- Some phrases have a meaning of their own: *in Frage kommen*, *zur Sprache bringen*, *in Kauf nehmen*.
+- A phrase with an indefinite article or no article takes *kein*, and a phrase with a preposition and a fixed article takes *nicht*.
+- *Stellen* and *bringen* name the act, *stehen* and *kommen* name the state or the change: *zur Diskussion stellen*, *zur Diskussion stehen*.
+- Phrases suit writing and formal meetings. In speech the simple verb is often more natural.
 :::
-
-:::{admonition} Common mistakes
-:class: caution
-
-- *Diese Option fragt in Frage.* -> Diese Option **kommt in Frage**. (Fixed chunk: *in Frage kommen*.)
-- *Ich stehe für Verfügung.* -> Ich stehe **zur Verfügung**. (Fixed preposition/article: *zur*.)
-- *Sie hat eine Entscheidung gemacht.* -> Sie hat eine Entscheidung **getroffen**. (Collocation choice.)
-- *Unter Druck drücken wir.* -> Wir **stehen unter Druck**. (Do not replace the idiomatic chunk with a literal verb.)
-- *Eine Verbesserung gemacht* -> eine Verbesserung **vorgenommen** / etwas **verbessert**. (Prefer natural collocations.)
-
-:::
-
----
-
-## Full practice
-
-Use the link below to practice the full topic interactively.
-
----
 
 ## Related articles
 
 :::{related-articles}
 b2-grammar-nomen-verben-adjektive-praepositionen
-b2-grammar-wortstellung-im-satz
-b2-grammar-negation
-b1-grammar-verben-mit-praepositionen
 :::
