@@ -27,12 +27,12 @@ At the front desk of his gym, Deniz cancels his membership because he is saving 
 :tags: money, formal
 
 deniz: Guten Tag, ich möchte meinen Vertrag kündigen.
-: Good afternoon, I would like to cancel my contract.
+: Hello, I would like to cancel my contract.
 sarah: Guten Tag. Darf ich fragen, warum Sie kündigen möchten? Gefällt es Ihnen bei uns nicht mehr?
-: Good afternoon. May I ask why you want to cancel? Don't you like it here any more?
+: Hello. May I ask why you want to cancel? Don't you like it here any more?
 deniz: Doch, das Studio ist gut. Ich spare gerade für etwas Größeres und muss jeden Monat genau rechnen.
 : Yes, the gym is good. I'm saving for something bigger at the moment and have to calculate exactly every month.
-sarah: Verstehe. Dann schauen wir in Ihren Vertrag. Er läuft noch bis Ende Oktober, und die Kündigungsfrist beträgt einen Monat.
+sarah: Verstehe. Dann schauen wir in Ihren Vertrag. Er läuft noch bis Ende Oktober und die Kündigungsfrist beträgt einen Monat.
 : I see. Then let's look at your contract. It still runs until the end of October, and the notice period is one month.
 deniz: Zu wann kann ich frühestens kündigen? Ich möchte fristgerecht kündigen, also zum nächstmöglichen Zeitpunkt.
 : What is the earliest date I can cancel for? I want to give notice in good time, that is, for the next possible date.
@@ -45,7 +45,7 @@ sarah: Nein, nicht für bestehende Mitglieder. Ein Sonderkündigungsrecht gibt e
 deniz: Dann bleibe ich bei der normalen Kündigung.
 : Then I'll stay with the normal cancellation.
 
-sarah: Bevor Sie unterschreiben: Wir könnten Ihnen ein Angebot machen. Zwei Monate kostenlos, und danach ein günstigerer Tarif für zwanzig Euro.
+sarah: Bevor Sie unterschreiben: Wir könnten Ihnen ein Angebot machen. Zwei Monate kostenlos und danach ein günstigerer Tarif für zwanzig Euro.
 : Before you sign: we could make you an offer. Two months free, and after that a cheaper plan for twenty euros.
 deniz: Das ist nett, aber ich bin an einem neuen Angebot nicht interessiert.
 : That's kind, but I'm not interested in a new offer.
@@ -56,7 +56,7 @@ deniz: Danke, aber ich bleibe bei meiner Entscheidung. Ich laufe ohnehin lieber 
 sarah: Verstanden. Dann bleibt es bei der Kündigung.
 : Understood. Then the cancellation stands.
 
-sarah: Die Kündigung muss schriftlich erfolgen. Entweder Sie füllen das Formular hier aus, oder Sie nutzen den Kündigungsbutton auf unserer Website.
+sarah: Die Kündigung muss schriftlich erfolgen. Entweder Sie füllen das Formular hier aus oder Sie nutzen den Kündigungsbutton auf unserer Website.
 : The cancellation has to be made in writing. Either you fill in the form here, or you use the cancellation button on our website.
 deniz: Kann ich es gleich hier ausfüllen? Und wo unterschreibe ich?
 : Can I fill it in right here? And where do I sign?
