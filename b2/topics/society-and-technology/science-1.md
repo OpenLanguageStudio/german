@@ -28,7 +28,7 @@ myst:
 | {stack}`die Hypothese \| the hypothesis` | {stack}`die Hypothesen \| the hypotheses` |
 | {stack}`der Wissenschaftler \| the scientist` | {stack}`die Wissenschaftler \| the scientists` |
 | {stack}`das Labor \| the laboratory` | {stack}`die Labore \| the laboratories` |
-| {stack}`None \| None` | {stack}`die Daten \| the data` |
+|  | {stack}`die Daten \| the data` |
 | {stack}`die Untersuchung \| the examination, the study` | {stack}`die Untersuchungen \| the examinations, the studies` |
 | {stack}`die Erkenntnis \| the finding, the insight` | {stack}`die Erkenntnisse \| the findings, the insights` |
 | {stack}`die Entdeckung \| the discovery` | {stack}`die Entdeckungen \| the discoveries` |
@@ -55,13 +55,13 @@ myst:
 :title-en: Science
 :tags: science
 
-Ich lese jeden Morgen die Zeitung, und am liebsten lese ich die Seiten über Wissenschaft.
+Ich lese jeden Morgen die Zeitung und am liebsten lese ich die Seiten über Wissenschaft.
 : I read the newspaper every morning, and I like reading the pages about science best.
 
-Als Ingenieur habe ich mit Zahlen gearbeitet, aber die Forschung hat mich schon immer fasziniert.
-: As an engineer I worked with numbers, but research has always fascinated me.
+Als Ingenieur arbeite ich mit Zahlen, aber die Forschung hat mich schon immer fasziniert.
+: As an engineer I work with numbers, but research has always fascinated me.
 
-Mein Fachgebiet war der Kraftwerksbau, und von Medizin verstehe ich fast nichts.
+Mein Fachgebiet war der Kraftwerksbau und von Medizin verstehe ich fast nichts.
 : My field was power plant construction, and I understand almost nothing about medicine.
 
 Trotzdem lese ich gern, was Wissenschaftler in anderen Fachgebieten herausgefunden haben.
@@ -154,10 +154,10 @@ Letzte Woche war ich zum ersten Mal in einem Hörsaal der Technischen Universit�
 Dort gab es eine öffentliche Vorlesung über Solarzellen.
 : There was a public lecture about solar cells there.
 
-Der Hörsaal war voll, und viele Zuhörer mussten auf den Treppen sitzen.
+Der Hörsaal war voll und viele Zuhörer mussten auf den Treppen sitzen.
 : The lecture hall was full, and many listeners had to sit on the stairs.
 
-Die Forschung an Solarzellen geht schnell voran, und das freut mich als Ingenieur.
+Die Forschung an Solarzellen geht schnell voran und das freut mich als Ingenieur.
 : Research on solar cells is progressing fast, and as an engineer that pleases me.
 
 Je besser die Forschung wird, desto billiger kann der Strom werden.
@@ -190,7 +190,7 @@ Viele Entdeckungen wurden zuerst belächelt und erst Jahre später ernst genomme
 In unserer Firma wird jede neue Anlage erst im Labor getestet.
 : In our company every new plant is first tested in the laboratory.
 
-Bei einem Versuch geht oft etwas schief, und genau davon lernt man am meisten.
+Bei einem Versuch geht oft etwas schief und genau davon lernt man am meisten.
 : In an experiment something often goes wrong, and that is exactly what you learn the most from.
 
 Als junger Ingenieur habe ich selbst viele Versuche durchgeführt und viele Fehler gemacht.
