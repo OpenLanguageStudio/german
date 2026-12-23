@@ -16,7 +16,7 @@ myst:
 
 A cover letter for a job, the German *Anschreiben*, is one page that goes with the CV. It shows why this person fits this post and ends with a date and a close.
 
-The letter goes with the CV as a PDF or as the body of the email. It has five moves: a hook, current work with evidence, why this employer, the start date and the salary. The salary only goes in if the ad asks. Then it closes. [Nominal style](#b2-grammar-nominalisierung) suits it: *nach Abschluss meines Studiums*, *während meiner Tätigkeit als …*. Many verbs and nouns come as pairs, such as *Erfahrungen sammeln* ([noun-verb phrases](#b2-grammar-nomen-verb-verbindungen)). The letter is longer than the short email in [Applying for a job](#b1-writing-email-formal-9). The interview that follows is in [Have a job interview](#b2-how-to-have-a-job-interview).
+The letter goes with the CV as a PDF or as the body of the email. It has five moves: a hook, current work with evidence, why this employer, the start date and a close. The salary goes in with the start date only if the ad asks for it. [Nominal style](#b2-grammar-nominalisierung) suits it: *nach Abschluss meines Studiums*, *während meiner Tätigkeit als …*. Many verbs and nouns come as pairs, such as *Erfahrungen sammeln* ([noun-verb phrases](#b2-grammar-nomen-verb-verbindungen)). The letter is longer than the short email in [Applying for a job](#b1-writing-email-formal-9). The interview that follows is in [Have a job interview](#b2-how-to-have-a-job-interview).
 
 ## Building blocks
 
@@ -70,7 +70,7 @@ Lukas Berger
 
 : What particularly appeals to me about this post is that with my work I could contribute to something tangible, namely to solar systems that really get built. I could start with you on 1 October at the earliest. My salary expectation is 48,000 euros gross a year.
 
-: I am sending you my CV and my certificates enclosed. I would be very glad of an invitation to an interview.
+: Attached I'm sending you my CV and my certificates. I would be very glad of an invitation to an interview.
 
 : Yours sincerely,
 : Lukas Berger
@@ -117,7 +117,7 @@ Julia Berger
 
 : What particularly appeals to me about your foundation is that it funds non-fiction books that show Europe from new angles. For my book I am planning twelve routes, which I travel myself. On the way I would like to talk to passengers and train staff. I could start work on 1 March at the earliest and finish the manuscript within twelve months. The book is meant to show how night trains connect countries and what travellers expect of them. The subject has accompanied me for many years.
 
-: I am sending you my outline and three reportage pieces enclosed. I would be very glad of a reply.
+: Attached I'm sending you my outline and three reportage pieces. I would be very glad of a reply.
 
 : Yours faithfully,
 : Julia Berger
@@ -164,7 +164,7 @@ Roman Petrenko
 
 : What particularly appeals to me about this post is that I can pass on my knowledge. I like explaining how a picture comes about, and I see how quickly beginners make progress. I could start with you on 1 February at the earliest, for example with one evening course a week.
 
-: I am sending you my references and some sample photos enclosed. I would be very glad of an invitation to a conversation.
+: Attached I'm sending you my references and some sample photos. I would be very glad of an invitation to a conversation.
 
 : Yours sincerely,
 : Roman Petrenko
