@@ -1,261 +1,402 @@
 ---
+target-title: Indefinitpronomen
+skills: [b2-sentence-and-words]
+tags: [pronoun, word order]
 myst:
   html_meta:
-    description: "B2 German grammar: Indefinitpronomen for people, places, time, and things, plus forms like einer/eins/eine and keins in natural usage."
-    keywords: "german, german learning, b2, grammar, indefinitpronomen, jemand, niemand, keiner, irgendwo, nirgendwo, etwas, nichts, einer eins eine"
-    "property=og:title": "Indefinitpronomen - Non-specific Reference at B2"
-    "property=og:description": "Learn B2 Indefinitpronomen across people, places, time, and things, including nuanced contrasts like jemand vs irgendwer and nichts vs keins."
+    description: "German indefinite pronouns and adverbs at B2: irgendwer, irgendetwas, irgendwo, irgendwann, irgendwie, nirgends, and man as einen and einem."
+    keywords: "indefinite pronouns, irgendwer, irgendjemand, irgendetwas, irgendwo, irgendwann, irgendwie, nirgends, nirgendwo, man einen einem"
+    "property=og:title": "Indefinitpronomen: Indefinite pronouns & adverbs"
+    "property=og:description": "German indefinite pronouns and adverbs at B2: irgendwer, irgendetwas, irgendwo, irgendwann, irgendwie, nirgends, and man as einen and einem."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b2-grammar-indefinitpronomen)=
-# Indefinitpronomen
+# Indefinite pronouns & adverbs
 
-At B2, the job goes well beyond simple words like *jemand* or *etwas*. The choice of form now answers to register, precision, and structure: neutral vs colloquial, person vs thing, and lexical negation vs sentence negation. Getting it right is what sounds exact in discussion, writing, and everyday argumentation.
+The *irgend-* words are indefinite pronouns and adverbs for a person, a thing, a place, a time or a way that is not named. The *nirgend-* words say that there is none.
 
-*Examples:*
-
-- *Someone must have left a note somewhere.*
-- *No one reacted, so nothing changed.*
-- *At some point everyone decides whether one option is better than another.*
-
----
-
-## Indefinitpronomen for people: man, jemand, einer, irgendwer, niemand, keiner
-
-These forms all refer to people, but they do not mean the same thing. At B2, the key is choosing by function: general statement (*man*), unspecified existence (*jemand*, *einer*, *irgendwer*), or negation (*niemand*, *keiner*).
-
-| Form | Typical use |
-|---|---|
-| {stack}`man \| people in general` | rules, habits, generic statements |
-| {stack}`jemand \| someone` | neutral, standard register |
-| {stack}`einer \| one person, someone` | often spoken, contextual |
-| {stack}`irgendwer \| somebody or other` | colloquial, vague |
-| {stack}`niemand \| no one` | absolute person negation |
-| {stack}`keiner \| no one / none of them` | often contrastive or set-based |
+*Irgend-* adds "some … or other, it doesn't matter which": *irgendwer* is "somebody or other". At A1 *man* meant "one", at A2 *jemand*, *etwas* and *alles* named people and things, and at B1 *irgendein* followed. At B2 the whole *irgend-* family is added, and *man* gets its other cases. For example,
 
 :::{ol-examples}
-:presenters: emilia
-{pronoun}`Man` kann diese Software auch ohne Schulung bedienen.
-: You/people can use this software even without training.
-
-Hat {pronoun}`jemand` den Bericht als PDF gespeichert?
-: Did someone save the report as a PDF?
-
-Im Meeting hat {pronoun}`einer` einen sehr guten Einwand gebracht.
-: In the meeting, someone made a very good objection.
-
-{pronoun}`Irgendwer` hat meinen Stift mitgenommen, aber ich weiß nicht, wer.
-: Somebody or other took my pen, but I don't know who.
-
-{pronoun}`Niemand` wollte die Verantwortung alleine übernehmen.
-: No one wanted to take responsibility alone.
-
-Von den drei Vorschlägen passt {pronoun}`keiner` wirklich zum Budget.
-: Of the three proposals, none really fits the budget.
+:presenters: roman
+{pronoun}`Irgendwer` hat meine Kamera genommen.
+: Somebody has taken my camera.
 :::
 
-:::{note}
-In careful writing, *jemand/niemand* often appear with endings in object position (*jemanden, niemandem*). In fast speech, reduced forms are common, but at B2 you should understand and produce both.
+:::{admonition} Prerequisites
+:class: note
+- [*alles*, *etwas* & *nichts*](#a2-grammar-pronouns-pronomen-alles-etwas-nichts) {level}`A2`
+- [Articles used as pronouns](#b1-grammar-artikelwoerter-als-pronomen) {level}`B1`
 :::
 
-### Practice: People forms
+## *irgendwer* & *irgendjemand*
 
-Use the following link to practice this section.
+:::{subtitle} Jemand, egal wer
+:::
 
----
+*Irgendwer* and *irgendjemand* both mean "somebody, no matter who". *Irgendwer* has the forms of *wer*: *irgendwen* in the {term}`accusative case` and *irgendwem* in the {term}`dative case`. *Irgendjemand* has the forms of *jemand*: *irgendjemanden* and *irgendjemandem*. The two are used the same way, and *irgendwer* is a little more casual,
 
-## Indefinite place forms: irgendwo, irgendwoher, irgendwohin, nirgendwo, nirgends
+:::{audio-examples}
+:track: b2/grammar/indefinitpronomen
+:presenters: roman
+:title: „irgendwer“ und „irgendjemand“
+:title-en: "irgendwer" & "irgendjemand"
+:tags: pronoun
 
-These forms are adverbial, but they function like indefinite location references. You use them when a place is unknown, irrelevant, or intentionally unspecific.
+Irgendwer hat meine Kamera genommen.
+: Somebody has taken my camera.
 
-| Form | Focus |
-|---|---|
-| {stack}`irgendwo \| somewhere` | location |
-| {stack}`irgendwoher \| from somewhere` | origin |
-| {stack}`irgendwohin \| to somewhere` | direction |
-| {stack}`nirgendwo \| nowhere` | negated location |
-| {stack}`nirgends \| nowhere` | stylistic variant of *nirgendwo* |
+Hat irgendjemand meine Kamera gesehen?
+: Has anybody seen my camera?
+
+Ich habe irgendjemanden im Studio gehört.
+: I heard somebody in the studio.
+
+Sie hat irgendwen angerufen, aber nicht mich.
+: She called somebody, but not me.
+
+Wir brauchen irgendjemanden, der die Lampen hält.
+: We need somebody to hold the lamps.
+
+Irgendwer muss den Müll rausbringen.
+: Somebody has to take the rubbish out.
+
+Hast du irgendwem davon erzählt?
+: Have you told anybody about it?
+
+Er hat irgendjemandem den Schlüssel gegeben.
+: He gave the key to somebody.
+
+Ist da irgendjemand?
+: Is anybody there?
+
+Irgendwen findet man immer.
+: You can always find somebody.
+
+Ich frage irgendjemanden nach dem Weg.
+: I'll ask somebody the way.
+
+Irgendjemand hat angerufen, aber ich kenne die Nummer nicht.
+: Somebody called, but I don't know the number.
+:::
+
+## *irgendetwas*
+
+:::{subtitle} Etwas, egal was
+:::
+
+*Irgendetwas* means "something, no matter what", and *irgendwas* is the casual form. Like *etwas* it does not change. An {term}`adjective` after it is written with a capital and takes *-es*: *irgendetwas Schönes*,
 
 :::{ol-examples}
-:presenters: emilia
-Ich hatte mein Ladegerät {adv}`irgendwo` im Büro liegen lassen.
-: I had left my charger somewhere in the office.
-
-Diese Idee kam nicht aus dem Team, sondern {adv}`irgendwoher` von außen.
-: This idea did not come from the team, but from somewhere outside.
-
-Nach dem Termin wollten alle nur noch {adv}`irgendwohin`, wo es ruhig ist.
-: After the meeting, everyone just wanted to go somewhere quiet.
-
-Die Datei ist {adv}`nirgendwo` auf dem Server zu finden.
-: The file is nowhere to be found on the server.
-
-Im Vertrag steht dazu {adv}`nirgends` etwas Konkretes.
-: There is nowhere in the contract anything concrete about that.
+:presenters: deniz
+Ich suche {pronoun}`irgendetwas` Schönes für meine Mutter.
+: I'm looking for something nice for my mother.
 :::
 
-:::{tip}
-*nirgendwo* and *nirgends* are near-synonyms. *nirgendwo* is often perceived as slightly more neutral in standard usage, while *nirgends* can sound a bit more compact or literary depending on context.
+:::{audio-examples}
+:track: b2/grammar/indefinitpronomen-irgendetwas
+:presenters: deniz
+:title: „irgendetwas“
+:title-en: "irgendetwas"
+:tags: pronoun
+
+Ich suche irgendetwas Schönes für meine Mutter.
+: I'm looking for something nice for my mother.
+
+Hast du irgendwas gehört?
+: Did you hear anything?
+
+Irgendetwas stimmt hier nicht.
+: Something isn't right here.
+
+Er hat irgendetwas vergessen.
+: He has forgotten something.
+
+Möchtest du irgendetwas trinken?
+: Would you like something to drink?
+
+Wir müssen irgendetwas tun.
+: We have to do something.
+
+Sie hat irgendwas gesagt, aber ich habe es nicht verstanden.
+: She said something, but I didn't understand it.
+
+Irgendwas fehlt noch.
+: Something is still missing.
+
+Ich nehme irgendetwas mit Fisch.
+: I'll have something with fish.
+
+Hast du irgendetwas Neues probiert?
+: Have you tried anything new?
+
+Irgendetwas Blaues, bitte.
+: Something blue, please.
+
+Mir fällt irgendetwas ein.
+: I'll think of something.
 :::
 
-### Practice: Place forms
+## *irgendwo*, *irgendwohin* & *irgendwoher*
 
-Use the following link to practice this section.
+:::{subtitle} Ort, Richtung und Herkunft
+:::
 
----
-
-## Indefinite time forms: irgendwann, nie, niemals
-
-These time words help you control how specific or absolute your statement is. At B2, the important distinction is between open time (*irgendwann*) and strict negation (*nie*, *niemals*).
-
-| Form | Nuance |
-|---|---|
-| {stack}`irgendwann \| sometime` | unspecified point in time |
-| {stack}`nie \| never` | neutral strong negation |
-| {stack}`niemals \| never, absolutely never` | often more emphatic |
+The place words split as *wo*, *wohin* and *woher* do. *Irgendwo* means "somewhere" and names a place. *Irgendwohin* names a direction, "to somewhere", and *irgendwoher* names an origin, "from somewhere". *Irgendwoher kenne ich dich* is a fixed phrase for "I know you from somewhere",
 
 :::{ol-examples}
-:presenters: emilia
-Wir müssen {adv}`irgendwann` entscheiden, welche Option wir finanzieren.
-: At some point we have to decide which option we will fund.
+:presenters: roman
+Ich habe meinen Schlüssel {adv}`irgendwo` verloren.
+: I've lost my key somewhere.
 
-So eine Gelegenheit bekommt man im Berufsleben {adv}`nie` häufig.
-: You almost never get an opportunity like that in professional life.
-
-Ich habe {adv}`nie` behauptet, dass der Plan perfekt ist.
-: I never claimed that the plan is perfect.
-
-Unter diesem Zeitdruck würde ich {adv}`niemals` eine finale Zusage geben.
-: Under this time pressure, I would never give a final commitment.
-
-Er kommt fast immer pünktlich, aber {adv}`nie` zu früh.
-: He is almost always on time, but never early.
+{adv}`Irgendwoher` kenne ich dich.
+: I know you from somewhere.
 :::
 
-:::{warning}
-Avoid double negation with *nie*/*niemals* unless you intentionally want non-standard emphasis. In standard usage, one clear negation marker is usually enough.
+:::{audio-examples}
+:track: b2/grammar/indefinitpronomen-irgendwo
+:presenters: roman
+:title: „irgendwo“, „irgendwohin“ und „irgendwoher“
+:title-en: "irgendwo", "irgendwohin" & "irgendwoher"
+:tags: pronoun
+
+Ich habe meinen Schlüssel irgendwo verloren.
+: I've lost my key somewhere.
+
+Irgendwoher kenne ich dich.
+: I know you from somewhere.
+
+Irgendwo muss die Kamera doch sein.
+: The camera has to be somewhere.
+
+Wir wohnen irgendwo in der Nähe.
+: We live somewhere nearby.
+
+Er will im Urlaub irgendwohin fahren, wo es warm ist.
+: On holiday he wants to go somewhere warm.
+
+Gehen wir heute Abend irgendwohin essen?
+: Shall we go somewhere to eat tonight?
+
+Ich will irgendwohin, wo es ruhig ist.
+: I want to go somewhere quiet.
+
+Der Brief kam irgendwoher aus dem Ausland.
+: The letter came from somewhere abroad.
+
+Er kommt irgendwoher aus Polen.
+: He comes from somewhere in Poland.
+
+Wir fahren irgendwohin ans Meer.
+: We're going somewhere to the sea.
+
+Irgendwo habe ich dich schon mal gesehen.
+: I've seen you somewhere before.
+
+Hast du irgendwo ein Ladekabel?
+: Do you have a charger somewhere?
 :::
 
-### Practice: Time forms
+## *irgendwann* & *irgendwie*
 
-Use the following link to practice this section.
+:::{subtitle} Zeit und Art und Weise
+:::
 
----
-
-## Indefinites for things: irgendetwas, etwas, nichts, keins
-
-For non-person reference, these forms let you mark existence, vagueness, absence, and set-based negation.
-
-| Form | Typical context |
-|---|---|
-| {stack}`etwas \| something` | neutral non-specific thing |
-| {stack}`irgendetwas \| something or other` | extra vagueness/emphasis |
-| {stack}`nichts \| nothing` | absolute negation for things/concepts |
-| {stack}`keins \| none (of a neuter noun/set)` | contrast to expected item |
+*Irgendwann* means "at some time", in the past or the future, and *irgendwie* means "somehow". *Irgendwie* also says that the speaker cannot say exactly why: *Irgendwie ist das komisch* is "It's odd somehow". Both are {term}`adverbs <adverb>`, so they do not change,
 
 :::{ol-examples}
-:presenters: emilia
-Wenn dir {pronoun}`etwas` unklar ist, frag bitte sofort nach.
-: If something is unclear to you, please ask immediately.
+:presenters: sam
+{adv}`Irgendwann` möchte ich eine eigene App bauen.
+: One day I'd like to build an app of my own.
 
-Ich habe {pronoun}`irgendetwas` im Anhang vergessen, aber ich finde den Fehler noch.
-: I forgot something or other in the attachment, but I will still find the mistake.
-
-Im Protokoll stand dazu {pronoun}`nichts` Verbindliches.
-: There was nothing binding about that in the minutes.
-
-Von den Geräten funktioniert heute {pronoun}`keins` zuverlässig.
-: None of the devices is working reliably today.
-
-Sie hat {pronoun}`nichts` gegen den Vorschlag, aber mehrere Rückfragen.
-: She has nothing against the proposal, but several follow-up questions.
+Ich schaffe das {adv}`irgendwie`.
+: I'll manage somehow.
 :::
 
-:::{tip}
-Use *keins* when you negate an expected item from a known set (for example, devices, options, tickets). Use *nichts* when you negate content in general.
+:::{audio-examples}
+:track: b2/grammar/indefinitpronomen-irgendwann
+:presenters: sam
+:title: „irgendwann“ und „irgendwie“
+:title-en: "irgendwann" & "irgendwie"
+:tags: pronoun, time and dates
+
+Irgendwann möchte ich eine eigene App bauen.
+: One day I'd like to build an app of my own.
+
+Ich schaffe das irgendwie.
+: I'll manage somehow.
+
+Wir sollten uns irgendwann treffen.
+: We should meet some time.
+
+Irgendwann war der Akku leer.
+: At some point the battery was empty.
+
+Irgendwie ist das komisch.
+: It's odd somehow.
+
+Er hat irgendwie recht.
+: In a way he's right.
+
+Das Bild gefällt mir irgendwie nicht.
+: Somehow I don't like the picture.
+
+Irgendwie finden wir einen Weg.
+: We'll find a way somehow.
+
+Ruf mich irgendwann an.
+: Call me some time.
+
+Das war irgendwann im Sommer.
+: That was some time in the summer.
+
+Irgendwann wird es klappen.
+: Some day it will work.
+
+Sie hat irgendwie anders geklungen.
+: She sounded somehow different.
 :::
 
-### Practice: Thing forms
+## *nirgends* & *nirgendwo*
 
-Use the following link to practice this section.
+:::{subtitle} Nirgendwo, nicht irgendwo
+:::
 
----
-
-## Form focus: einer, eins, eine
-
-The forms *einer, eins, eine* can stand alone and replace a previously mentioned noun. At B2, this matters in argumentation because it avoids repetition and create tighter discourse.
-
-| Replaced noun gender | Stand-alone form | Example |
-| --- | --- | --- |
-| Masculine | {pronoun}`einer` | Von den Bewerbern wirkt {pronoun}`einer` besonders erfahren. |
-| Neuter | {pronoun}`eins` | Zwei Konzepte sind interessant, aber {pronoun}`eins` ist realistischer. |
-| Feminine | {pronoun}`eine` | Von den Methoden wirkt {pronoun}`eine` besonders effizient. |
+*Nirgends* and *nirgendwo* both mean "nowhere" and are the negative of *irgendwo*. They are used the same way. *Nirgendwohin* is "nowhere" as a direction. The word already carries the [negation](#a1-grammar-sentence-structure-negation) {level}`A1`, so there is no *nicht* beside it: *Ich finde ihn nirgends*,
 
 :::{ol-examples}
-:presenters: emilia
-Von den drei Kandidaten hat {pronoun}`einer` besonders viel Führungserfahrung.
-: Of the three candidates, one has especially strong leadership experience.
+:presenters: max
+Ich finde mein Skizzenbuch {adv}`nirgends`.
+: I can't find my sketchbook anywhere.
 
-Wir haben zwei Modelle getestet; {pronoun}`eins` war deutlich stabiler.
-: We tested two models; one was clearly more stable.
-
-Im Team gibt es zwei Prioritäten, aber {pronoun}`eine` ist aktuell wichtiger.
-: In the team there are two priorities, but one is currently more important.
-
-Ich wollte ein ruhiges Café und {pronoun}`eins` habe ich gleich um die Ecke gefunden.
-: I wanted a quiet cafe, and I found one just around the corner.
-
-Von den Lösungen ist {pronoun}`keine` perfekt, aber {pronoun}`eine` ist gut genug für den Start.
-: None of the solutions is perfect, but one is good enough for the start.
+{adv}`Nirgendwo` war ein Platz frei.
+: There was no seat free anywhere.
 :::
 
-:::{note}
-Do not confuse stand-alone forms (*einer/eins/eine*) with article use before a noun (*ein/eine/ein* + noun). In this section, the noun is omitted because context already identifies it.
+:::{audio-examples}
+:track: b2/grammar/indefinitpronomen-nirgends
+:presenters: max
+:title: „nirgends“ und „nirgendwo“
+:title-en: "nirgends" & "nirgendwo"
+:tags: pronoun
+
+Ich finde mein Skizzenbuch nirgends.
+: I can't find my sketchbook anywhere.
+
+Nirgendwo war ein Platz frei.
+: There was no seat free anywhere.
+
+Der Schlüssel ist nirgendwo.
+: The key is nowhere.
+
+Hier gibt es nirgends einen Parkplatz.
+: There's no parking space anywhere here.
+
+Nirgendwo ist es so schön wie hier.
+: Nowhere is as beautiful as here.
+
+Wir haben nirgends ein Zimmer bekommen.
+: We couldn't get a room anywhere.
+
+Du findest den Laden nirgendwo.
+: You won't find the shop anywhere.
+
+Er fühlt sich nirgends zu Hause.
+: He doesn't feel at home anywhere.
+
+Sie ist nirgends zu sehen.
+: She is nowhere to be seen.
+
+Das gibt es nirgendwo anders.
+: You can't get that anywhere else.
+
+Ich will nirgendwohin gehen.
+: I don't want to go anywhere.
+
+Das Wetter ist nirgends besser.
+: The weather is better nowhere.
 :::
 
-### Practice: einer/eins/eine
+## *man* in the accusative & dative
 
-Use the following link to practice this section.
+:::{subtitle} „einen“ und „einem“
+:::
 
----
+*Man* exists only as a {term}`subject`. For any other case German borrows *ein-*: *einen* in the accusative and *einem* in the dative. *Das freut einen* means "It makes you glad". Later in the sentence the subject is *man* again. For the personal pronouns, see [personal pronouns](#a1-grammar-pronouns-personalpronomen) {level}`A1`,
+
+:::{ol-examples}
+:presenters: maria
+Das freut {pronoun}`einen`.
+: That makes you glad.
+
+So etwas kann {pronoun}`einem` passieren.
+: That can happen to anyone.
+:::
+
+:::{audio-examples}
+:track: b2/grammar/indefinitpronomen-man
+:presenters: maria
+:title: „man“ im Akkusativ und Dativ
+:title-en: "man" in the accusative & dative
+:tags: pronoun, accusative case
+
+Das freut einen.
+: That makes you glad.
+
+So etwas kann einem passieren.
+: That can happen to anyone.
+
+Das macht einen müde.
+: That makes you tired.
+
+Man ärgert sich, wenn einen jemand warten lässt.
+: You get annoyed when somebody keeps you waiting.
+
+Der Lärm stört einen.
+: The noise bothers you.
+
+Das gibt einem zu denken.
+: That gives you something to think about.
+
+Bei Regen wird einem schnell kalt.
+: In the rain you get cold quickly.
+
+Das fällt einem nicht leicht.
+: That doesn't come easily.
+
+Dort lässt einen niemand in Ruhe.
+: Nobody leaves you alone there.
+
+Nach dem Training tut einem alles weh.
+: After training everything hurts.
+
+Das kann einem leidtun.
+: You can feel sorry about that.
+
+So ein Wetter macht einen fertig.
+: Weather like this wears you out.
+:::
 
 ## Summary
+
+:::{important}
+*Irgend-* means "no matter which": *irgendwer*, *irgendwo*, *irgendwann*. *Nirgend-* means "none": *nirgends*, *nirgendwo*.
+:::
 
 :::{admonition} Key points
 :class: note
 
-- Indefinitpronomen let you refer to people, places, time, and things without naming a specific referent.
-- For people, choose by function and register: **man**, **jemand/einer/irgendwer**, **niemand/keiner**.
-- Place and time forms with **irgend-** are non-specific; forms with **nirgend-** and **nie/niemals** are negative.
-- For things, **nichts** is general negation, while **keins** usually negates an expected member of a known set.
-- **einer/eins/eine** are stand-alone pronoun forms that replace repeated nouns and improve text cohesion.
-
+- *Irgendwer* (*irgendwen*, *irgendwem*) and *irgendjemand* (*irgendjemanden*, *irgendjemandem*) name a person.
+- *Irgendetwas* and *irgendwas* name a thing. An adjective after them takes *-es* and a capital: *irgendetwas Schönes*.
+- *Irgendwo*, *irgendwohin* and *irgendwoher* follow *wo*, *wohin* and *woher*.
+- *Nirgends* and *nirgendwo* already negate, so *nicht* does not join them.
+- *Man* has *einen* and *einem* for the other cases.
 :::
-
-:::{admonition} Common mistakes
-:class: caution
-
-- *Ich habe **jemand** gesehen.* -> Ich habe **jemanden** gesehen. (Object forms with endings are standard in careful usage.)
-- *Von den Optionen passt **nichts**.* -> Von den Optionen passt **keine** / **keine davon**. (Use set-based negation instead of general content negation.)
-- *Wir treffen uns irgendwann nicht.* -> Wir treffen uns **nie** / **niemals**. (Use time negation forms for "never" meaning.)
-- *Ich habe zwei Ideen, aber **ein** ist besser.* -> Ich habe zwei Ideen, aber **eine** ist besser. (Stand-alone form must match noun gender.)
-- *Ich habe meinen Schlüssel nirgendwohin gelegt.* -> Ich habe meinen Schlüssel **nirgendwo** gefunden. (Use location form, not direction form.)
-
-:::
-
----
-
-## Practice: Full review
-
-Click the link below to practice everything from this page with an interactive tutor.
-
----
 
 ## Related articles
 
 :::{related-articles}
-b2-grammar-negation
-b2-grammar-relativsaetze-mit-wer
-a2-grammar-pronouns-pronomen-alles-etwas-nichts
+a1-grammar-pronouns-personalpronomen
 :::
