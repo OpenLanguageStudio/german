@@ -104,7 +104,7 @@ Each argument says which side it supports. *Dafür spricht, dass …* backs the 
 :mode: examples
 :presenters: lana
 :title: Argumente für und gegen Handys in der Schule
-:title-en: Phones at school, for and against
+:title-en: Arguments for and against phones at school
 :tags: opinions, reasons and consequences
 
 Dafür spricht, dass man im Unterricht schnell etwas nachschlagen kann.
@@ -154,11 +154,17 @@ Dagegen spricht außerdem, dass Lehrer weniger Aufmerksamkeit bekommen.
 
 A case gets stronger when arguments pile up and one comes out on top. *Hinzu kommt, dass …* adds a point, and *Man darf nicht vergessen, dass …* adds one that is easy to overlook. *Nicht nur … sondern auch …* lets one sentence carry two points. Then *Das stärkste Argument ist für mich …* picks the winner. This is a ranking, so it comes last.
 
-The two-part connector is explained in [Two-part connectors](#b1-grammar-zweiteilige-konnektoren) {level}`B1`. In an argument, the second part often opens a full clause: *nicht nur …, sondern sie macht auch …*.
+The two-part connector is explained in [Two-part connectors](#b1-grammar-zweiteilige-konnektoren) {level}`B1`. In an argument, the second part often opens a full clause,
+
+:::{ol-examples}
+:presenters: sarah
+Eine Viertagewoche spart {conj}`nicht nur` Energie, {conj}`sondern` sie macht {conj}`auch` zufriedener.
+: A four-day week doesn't just save energy, it also makes people happier.
+:::
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Hinzu kommt, dass … \| In addition, …` | adds a further point; *hinzu* is a separable prefix at the end of a clause |
+| {stack}`Hinzu kommt, dass … \| In addition, …` | adds a further point; *hinzukommen* is separable, and here its prefix *hinzu* stands first |
 | {stack}`Man darf nicht vergessen, dass … \| One must not forget that …` | stresses a point that is easy to miss |
 | {stack}`nicht nur …, sondern auch … \| not only …, but also …` | two arguments in one sentence; a comma before *sondern* |
 | {stack}`Das stärkste Argument ist für mich … \| The strongest argument for me is …` | ranks the points; *für mich* keeps it personal |
@@ -168,7 +174,7 @@ The two-part connector is explained in [Two-part connectors](#b1-grammar-zweitei
 :mode: examples
 :presenters: sarah
 :title: Argumente ergänzen und gewichten
-:title-en: Piling up points and picking the best
+:title-en: Adding and weighting arguments
 :tags: opinions, work
 
 Eine Viertagewoche spart nicht nur Energie, sondern sie macht auch zufriedener.
@@ -228,7 +234,7 @@ A strong case admits what the other side gets right. *Ich gebe zu, dass …, abe
 :mode: examples
 :presenters: maria
 :title: Einen Punkt zugestehen
-:title-en: Giving way on one point
+:title-en: Conceding a point
 :tags: opinions, politeness
 
 Ich gebe zu, dass das Auto im Alltag praktisch ist, aber die Innenstadt wird ohne Autos viel ruhiger.
@@ -295,7 +301,7 @@ Alles in allem überwiegen die Vorteile der Viertagewoche.
 Alles in allem überwiegen die Vorteile einer Touristensteuer.
 : All in all the advantages of a tourist tax outweigh the disadvantages.
 
-Alles in allem überwiegen für mich die Vorteile klar.
+Alles in allem überwiegen für mich klar die Vorteile.
 : All in all the advantages clearly outweigh the disadvantages for me.
 
 Alles in allem überwiegen die Nachteile eines Handyverbots.
@@ -326,7 +332,7 @@ Unterm Strich bin ich also dafür.
 : So the bottom line is that I'm in favour.
 
 Unterm Strich bin ich eher dagegen.
-: The bottom line is that I'm rather against.
+: The bottom line is that I'm rather against it.
 :::
 
 ## Summary
