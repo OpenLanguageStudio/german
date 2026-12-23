@@ -5,7 +5,7 @@ tags: [word order, sentence bracket]
 myst:
   html_meta:
     description: "German word order at B2: the order inside the Mittelfeld (TeKaMoLo, pronouns first, known before new) and what can stand in position 1."
-    keywords: "german word order, middle field, mittelfeld, tekamolo, vorfeld, position 1, pronouns before nouns, known before new"
+    keywords: "middle field, mittelfeld, tekamolo, vorfeld, position 1"
     "property=og:title": "Mittelfeld und Vorfeld: Middle field & first position"
     "property=og:description": "German word order at B2: the order inside the Mittelfeld (TeKaMoLo, pronouns first, known before new) and what can stand in position 1."
     "property=og:type": "article"
