@@ -1,243 +1,285 @@
 ---
+target-title: Das Wort „es“
+skills: [b2-sentence-and-words]
+tags: [pronoun, word order]
 myst:
   html_meta:
-    description: "B2 German grammar: Das Wort es - master impersonal es, fixed expressions, and es as a placeholder for dass-clauses and infinitive constructions."
-    keywords: "german, german learning, b2, grammar, das wort es, unpersoenliches es, korrelat es, dass satz, infinitivkonstruktion, wetterverben"
-    "property=og:title": "Das Wort es - Functions and Structures in German"
-    "property=og:description": "Learn how to use es in weather and time expressions, fixed phrases, and as a placeholder for clauses at B2 level."
+    description: "German es at B2: es as a placeholder in position 1, es pointing to a dass-clause or zu-infinitive, when it drops, and fixed es in es handelt sich um."
+    keywords: "german es, es as a placeholder, es in position 1, es handelt sich um, es kommt auf an, es freut mich dass, platzhalter es"
+    "property=og:title": "Das Wort „es“: es as a placeholder"
+    "property=og:description": "German es at B2: es as a placeholder in position 1, es pointing to a dass-clause or zu-infinitive, when it drops, and fixed es in es handelt sich um."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b2-grammar-das-wort-es)=
-# Das Wort es
+# *es* as a placeholder
 
-At B2, *es* is expected in several different patterns, not just as a simple pronoun. This page separates the core uses: impersonal *es* with weather and time, lexical phrases with fixed *es*, and *es* as a structural placeholder before longer clauses. Once you control these patterns, your sentences sound much more natural and flexible.
+The word *es* as a placeholder fills a place in the sentence without a meaning of its own. It stands in first position, points to a clause that follows, or belongs to a fixed expression.
 
-*Examples:*
+*Es* has plain jobs at A1, in *Es regnet*, *Es ist spät* and [*es gibt*](#a1-grammar-other-es-gibt). The B2 jobs differ in one thing: whether *es* stays or drops when the order of the sentence changes. A placeholder drops as soon as something else can stand in its place. A fixed *es* never drops. For example,
 
-- *It is freezing outside, so we should stay in.*
-- *It is obvious that the plan needs revision.*
-- *It is difficult to stay focused after a long meeting.*
+:::{ol-examples}
+:presenters: sarah
+{pronoun}`Es` kamen gestern viele Patienten in die Praxis.
+: Many patients came to the practice yesterday.
 
----
+{adv}`Gestern` kamen viele Patienten in die Praxis.
+: Yesterday many patients came to the practice.
+:::
 
-## Impersonal es with weather, natural events, and time flow
+:::{admonition} Prerequisites
+:class: note
+- [*es gibt*](#a1-grammar-other-es-gibt) {level}`A1`
+- [Infinitive with *zu*](#b1-grammar-infinitiv-mit-zu) {level}`B1`
+:::
 
-In this function, *es* does not point to a concrete thing. It is required by the sentence structure, especially with weather verbs and other impersonal events.
+## *es* in first position
 
-| Type | Typical pattern | Example |
-| --- | --- | --- |
-| Weather verbs | {pronoun}`es` + verb | {pronoun}`Es` regnet seit Stunden. |
-| Natural events | {pronoun}`es` + verb/adjective | {pronoun}`Es` donnert in der Ferne. |
-| Time progression | {pronoun}`es` + wird + adjective | {pronoun}`Es` wird langsam dunkel. |
+:::{subtitle} Platzhalter im Vorfeld
+:::
+
+German needs something before the verb in a statement. When the {term}`subject` is new and nothing else wants to come first, *es* fills position 1. The real subject stays behind the verb and the verb agrees with it: *Es kommt ein Gast*, *Es kommen zwei Gäste*. Once another word takes position 1, *es* is gone. The same *es* fills position 1 in a passive with no subject, which is on [Passive & its alternatives](#b2-grammar-passiv-und-passiversatzformen). The order after position 1 is on [Middle field & first position](#b2-grammar-wortstellung-im-satz),
+
+:::{audio-examples}
+:track: b2/grammar/das-wort-es
+:presenters: sarah
+:title: „es“ im Vorfeld
+:title-en: "es" in first position
+:tags: pronoun, word order
+
+Es kamen gestern viele Patienten in die Praxis.
+: Many patients came to the practice yesterday.
+
+Gestern kamen viele Patienten in die Praxis.
+: Yesterday many patients came to the practice.
+
+Es wartet jemand im Wartezimmer auf Sie.
+: Someone is waiting for you in the waiting room.
+
+Im Wartezimmer wartet jemand auf Sie.
+: Someone is waiting for you in the waiting room.
+
+Es fehlen noch zwei Unterschriften.
+: Two signatures are still missing.
+
+Es steht ein Paket vor der Tür.
+: There is a parcel in front of the door.
+
+Vor der Tür steht ein Paket.
+: In front of the door there is a parcel.
+
+Es sind heute noch drei Termine frei.
+: Three appointments are still free today.
+
+Heute sind noch drei Termine frei.
+: Three appointments are still free today.
+
+Es lief ein Film im Fernsehen.
+: A film was on television.
+
+Es kommt gleich ein Patient.
+: A patient is coming in a moment.
+
+Es kommen gleich zwei Patienten.
+: Two patients are coming in a moment.
+:::
+
+## *es* pointing to a clause
+
+:::{subtitle} „es“ als Hinweis auf einen Nebensatz
+:::
+
+*Es* can point forward to a *dass*-{term}`clause` or to an {term}`infinitive` with *zu*. The clause then says what *es* stands for. After verbs such as *finden*, *halten für* and *bereuen* the pointing *es* is an {term}`object`: *Ich finde es wichtig, früh zu kommen*,
 
 :::{ol-examples}
 :presenters: emilia
-{pronoun}`Es` **regnet** schon den ganzen Nachmittag.
-: It has been raining all afternoon.
+{pronoun}`Es` freut mich, {conj}`dass` du kommst.
+: I'm glad that you're coming.
 
-In den Bergen {pronoun}`es` **schneit** oft bis in den April.
-: In the mountains, it often snows until April.
-
-Heute Nacht {pronoun}`es` **blitzt** und **donnert** über der Stadt.
-: Tonight there is lightning and thunder over the city.
-
-Gegen sechs Uhr {pronoun}`es` **wird** plötzlich **hell**.
-: Around six o'clock, it suddenly gets bright.
-
-Nach dem Sturm {pronoun}`es` **bleibt** erstaunlich **ruhig**.
-: After the storm, it stays surprisingly calm.
+Ich finde {pronoun}`es` wichtig, früh anzufangen.
+: I think it's important to start early.
 :::
 
-:::{warning}
-Do not force *es* in every adjective sentence. Compare: **Es ist kalt.** (weather) but **Mir ist kalt.** (personal sensation).
+:::{audio-examples}
+:track: b2/grammar/das-wort-es-nebensatz
+:presenters: emilia
+:title: „es“ als Hinweis auf einen Nebensatz
+:title-en: "es" pointing to a clause
+:tags: pronoun, subordinate clause
+
+Es freut mich, dass du kommst.
+: I'm glad that you're coming.
+
+Es ärgert ihn, dass der Zug Verspätung hat.
+: It annoys him that the train is late.
+
+Es überrascht sie, dass so viele Leute kommen.
+: It surprises her that so many people are coming.
+
+Es ist wichtig, dass wir pünktlich sind.
+: It's important that we're on time.
+
+Ich finde es wichtig, früh anzufangen.
+: I think it's important to start early.
+
+Ich finde es schade, dass du nicht mitkommst.
+: I think it's a pity that you're not coming along.
+
+Wir halten es für nötig, noch einmal anzurufen.
+: We think it's necessary to call once more.
+
+Er hat es nie bereut, nach Berlin gezogen zu sein.
+: He has never regretted moving to Berlin.
+
+Es ist schwer zu sagen, wie lange das dauert.
+: It's hard to say how long that will take.
+
+Sie hat es gern, wenn man pünktlich ist.
+: She likes it when people are on time.
+
+Ich bin es leid, ständig zu warten.
+: I'm tired of waiting all the time.
+
+Es geht darum, dass alle zufrieden sind.
+: What matters is that everyone is satisfied.
 :::
 
-### Practice: impersonal es
+## When the pointing *es* drops
 
-Use the following link to practice this section.
+:::{subtitle} Wenn „es“ wegfällt
+:::
 
----
+The pointing *es* is a placeholder too. It goes when the clause itself takes position 1 (*Dass du kommst, freut mich*). It also goes when another word stands there and the clause follows (*Mich freut, dass du kommst*). As an object, *es* normally stays: *Ich finde es wichtig, dass …*,
 
-## Es with days, seasons, and clock-time expressions
+:::{audio-examples}
+:track: b2/grammar/das-wort-es-wegfall
+:presenters: lukas
+:title: Wenn „es“ wegfällt
+:title-en: When "es" drops
+:tags: pronoun, subordinate clause
 
-German often uses *es* in neutral statements about calendar and time reference points. At B2, this matters because these forms appear constantly in formal writing, planning, and spoken coordination.
+Dass du kommst, freut mich.
+: I'm glad that you're coming.
 
-| Context | Standard form |
-| --- | --- |
-| Clock time | {pronoun}`Es` ist zehn Uhr. |
-| Day/date statements | {pronoun}`Es` ist Montag. |
-| Seasons | {pronoun}`Es` ist noch Winter. |
+Mich freut, dass du kommst.
+: I'm glad that you're coming.
+
+Dass er so schnell fertig war, hat uns überrascht.
+: It surprised us that he was finished so quickly.
+
+Uns hat überrascht, dass er so schnell fertig war.
+: It surprised us that he was finished so quickly.
+
+Mir tut leid, dass ich zu spät bin.
+: I'm sorry that I'm late.
+
+Dass es regnet, ärgert mich nicht.
+: It doesn't annoy me that it's raining.
+
+Mich wundert, dass sie nicht anruft.
+: I'm surprised that she's not calling.
+
+Dass wir gewonnen haben, finde ich toll.
+: I think it's great that we won.
+
+Dass es so viel kostet, überrascht mich.
+: It surprises me that it costs so much.
+
+Mir gefällt, dass du so offen bist.
+: I like that you're so open.
+
+Dass der Zug ausfällt, ärgert uns alle.
+: It annoys all of us that the train is cancelled.
+
+Uns freut, dass ihr gekommen seid.
+: We're glad that you came.
+:::
+
+## Fixed *es*
+
+:::{subtitle} Festes „es“
+:::
+
+Some expressions contain *es* as a fixed part. One group takes the {term}`accusative case`: *es handelt sich um* and *es kommt auf … an*. Another takes the {term}`dative case`: *es fehlt an* and *es liegt an*. *Es lohnt sich* and *es geht … gut* belong here too. This *es* is not a placeholder, so it never drops. It also stays behind the verb when another word takes position 1: *Heute kommt es auf Ruhe an*. *Es geht um* behaves the same way,
 
 :::{ol-examples}
-:presenters: emilia
-{pronoun}`Es` **ist** kurz nach acht, wir sollten anfangen.
-: It's just after eight, we should start.
+:presenters: sarah
+{pronoun}`Es` handelt sich um eine leichte Grippe.
+: It's a mild case of flu.
 
-Morgen **ist** {pronoun}`es` schon Freitag, die Frist läuft aus.
-: Tomorrow is already Friday, the deadline expires.
-
-Noch **ist** {pronoun}`es` Winter, aber die Tage werden länger.
-: It is still winter, but the days are getting longer.
-
-Im Norden {pronoun}`es` **wird** im Herbst sehr früh dunkel.
-: In the north, it gets dark very early in autumn.
-
-Jetzt **ist** {pronoun}`es` endlich Frühjahr und die Parks sind voll.
-: Now it is finally spring and the parks are full.
+Heute kommt {pronoun}`es` auf Ruhe an.
+: Today, rest is what matters.
 :::
 
-:::{note}
-With fronted adverbials, *es* can stay or drop depending on structure and style. At B2, aim for clarity first: **Heute ist Montag** is usually the most natural option.
+:::{audio-examples}
+:track: b2/grammar/das-wort-es-fest
+:presenters: sarah
+:title: Festes „es“
+:title-en: Fixed "es"
+:tags: pronoun
+
+Es handelt sich um eine leichte Grippe.
+: It's a mild case of flu.
+
+Es kommt auf die Dosis an.
+: It depends on the dose.
+
+Es fehlt an Personal in der Pflege.
+: There is a lack of staff in nursing.
+
+Es liegt an der Hitze, dass viele müde sind.
+: Many people are tired because of the heat.
+
+Es lohnt sich, früh zum Arzt zu gehen.
+: It's worth going to the doctor early.
+
+Es geht um die Ergebnisse der Untersuchung.
+: It's about the results of the examination.
+
+Es handelt sich nicht um etwas Ernstes.
+: It's nothing serious.
+
+Es kommt darauf an, wie du dich fühlst.
+: It depends on how you feel.
+
+Heute kommt es auf Ruhe an.
+: Today, rest is what matters.
+
+Gestern handelte es sich nur um einen Fehlalarm.
+: Yesterday it was just a false alarm.
+
+Mir geht es heute viel besser.
+: I'm feeling much better today.
+
+Uns fehlt es an Zeit.
+: We don't have enough time.
 :::
-
-### Practice: time expressions
-
-Use the following link to practice this section.
-
----
-
-## Fixed lexical expressions with es
-
-Some high-frequency expressions require *es* as part of the idiomatic chunk. You should learn them as complete units, because replacing or removing *es* often sounds unnatural.
-
-| Expression | Notes |
-|---|---|
-| {stack}`es gibt \| there is/there are` | |
-| {stack}`es geht um \| it is about` | |
-| {stack}`es kommt auf ... an \| it depends on ...` | |
-| {stack}`es handelt sich um \| it is about / it concerns` | |
-| {stack}`es eilig haben \| to be in a hurry` | |
-
-:::{ol-examples}
-:presenters: emilia
-In dieser Debatte {pronoun}`es` **geht** vor allem **um** Vertrauen.
-: In this debate, it is mainly about trust.
-
-Bei der Entscheidung {pronoun}`es` **kommt** auf die Details **an**.
-: For this decision, it depends on the details.
-
-Im Bericht {pronoun}`es` **handelt sich um** drei zentrale Risiken.
-: The report is about three central risks.
-
-Heute {pronoun}`es` **gibt** nur noch wenige freie Termine.
-: Today there are only a few free slots left.
-
-Ich kann jetzt nicht lange sprechen, ich habe {pronoun}`es` **eilig**.
-: I can't talk long now, I'm in a hurry.
-:::
-
-:::{tip}
-Treat these as lexical patterns. Memorizing them as full chunks helps you avoid unnatural word-by-word translation from English.
-:::
-
-### Practice: lexical chunks
-
-Use the following link to practice this section.
-
----
-
-## Es as a placeholder for dass-clauses
-
-When a *dass*-clause functions as the logical subject and appears at the end, German often uses *es* in the main clause as a placeholder (often called *Korrelat-es*). This keeps the sentence easy to process.
-
-| Pattern | Example |
-| --- | --- |
-| {pronoun}`Es` + predicate + , dass ... | {pronoun}`Es` ist klar, dass wir handeln müssen. |
-| Main clause first, clause later | Mich überrascht {pronoun}`es`, dass niemand reagiert hat. |
-| Clause first -> no placeholder | Dass niemand reagiert hat, überrascht mich. |
-
-:::{ol-examples}
-:presenters: emilia
-{pronoun}`Es` **ist** offensichtlich, **dass** das Team Unterstützung braucht.
-: It is obvious that the team needs support.
-
-{pronoun}`Es` **freut** mich, **dass** ihr so schnell geantwortet habt.
-: It makes me happy that you answered so quickly.
-
-Viele fanden {pronoun}`es` problematisch, **dass** die Daten zu spät kamen.
-: Many found it problematic that the data arrived too late.
-
-**Dass** die Frist verschoben wurde, überrascht mich nicht.
-: That the deadline was moved does not surprise me.
-
-Im Rückblick war {pronoun}`es` entscheidend, **dass** wir früh reagiert haben.
-: In hindsight, it was decisive that we reacted early.
-:::
-
-:::{warning}
-If the *dass*-clause stands at the beginning as subject, you usually do not keep placeholder *es*: **Dass wir früher starten, ist sinnvoll.**
-:::
-
-### Practice: dass-clauses
-
-Use the following link to practice this section.
-
----
-
-## Es as a placeholder for infinitive constructions
-
-The same placeholder logic appears with infinitive groups (*zu + Infinitiv*). At B2, these structures help you build compact, nuanced statements in both spoken and written German.
-
-> {pronoun}`Es` + predicate + , ... **zu** + infinitive
-
-:::{ol-examples}
-:presenters: emilia
-{pronoun}`Es` **ist** wichtig, regelmäßig Feedback **zu geben**.
-: It is important to give feedback regularly.
-
-{pronoun}`Es` **fällt** mir schwer, in solchen Situationen ruhig **zu bleiben**.
-: I find it hard to stay calm in such situations.
-
-Wir fanden {pronoun}`es` hilfreich, den Ablauf vorher klar **zu planen**.
-: We found it helpful to plan the process clearly beforehand.
-
-Für das Projekt ist {pronoun}`es` sinnvoll, früher mit der Analyse **zu beginnen**.
-: For the project, it makes sense to begin the analysis earlier.
-
-**Früh zu kommunizieren**, ist in Krisen oft entscheidend.
-: To communicate early is often crucial in crises.
-:::
-
-:::{note}
-In formal writing, fronted infinitive clauses are possible, but they can sound heavy. At B2, the *es* pattern is often smoother in everyday communication.
-:::
-
-### Practice: infinitive constructions
-
-Use the following link to practice this section.
-
----
 
 ## Summary
+
+:::{important}
+*Es* as a placeholder drops when something else takes its place: *Es kamen viele Gäste*, but *Gestern kamen viele Gäste*. A fixed *es* stays: *Gestern handelte **es** sich um einen Fehler*.
+:::
 
 :::{admonition} Key points
 :class: note
 
-- In many weather, nature, and time expressions, **es** is a formal subject and does not refer to a concrete noun.
-- Statements about clock time, weekdays, and seasons frequently use fixed **es ist ...** frames.
-- Many high-frequency lexical chunks require fixed **es** (for example **es gibt**, **es geht um**, **es kommt auf ... an**).
-- As **Korrelat-es**, *es* can stand in the main clause when a **dass**-clause or **zu-infinitive** group carries the core content at the end.
-- If a subject clause is fronted, placeholder **es** is usually omitted.
-
+- *Es* fills position 1 when the subject is new and nothing else comes first. The verb agrees with the real subject.
+- *Es* points to a *dass*-clause or a *zu* infinitive: *Es freut mich, dass …*, *Ich finde es wichtig, … zu …*.
+- The pointing *es* drops when the clause comes first (*Dass …, freut mich*) or when another word stands in position 1 (*Mich freut, dass …*).
+- *Es handelt sich um*, *es kommt auf … an*, *es fehlt an* and *es liegt an* keep *es* in every position.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *Mir ist es kalt.* -> Mir ist kalt. (With personal sensation, German usually omits impersonal *es*.)
-- *Dass wir früher starten, es ist sinnvoll.* -> Dass wir früher starten, ist sinnvoll. (No placeholder *es* after a fronted subject clause.)
-- *Es kommt auf an die Details.* -> Es kommt auf die Details an. (Keep the full lexical frame.)
-- *Es ist wichtig, zu regelmäßig trainieren.* -> Es ist wichtig, regelmäßig zu trainieren. (*zu* belongs directly before the infinitive.)
-
+- **Keeping the placeholder when another word comes first.** *\*Gestern kamen es viele Gäste* → Gestern kamen viele Gäste. *Es* only holds position 1.
+- **Dropping a fixed *es*.** *\*Heute handelt sich um einen Fehler* → Heute handelt **es** sich um einen Fehler.
 :::
-
----
 
 ## Related articles
 
 :::{related-articles}
-b2-grammar-wortstellung-im-satz
-b2-grammar-infinitivkonnektoren
 b1-grammar-infinitiv-mit-zu
 :::
