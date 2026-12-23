@@ -5,7 +5,7 @@ tags: [infinitive, conjunction]
 myst:
   html_meta:
     description: "German infinitive connectors at B2: ohne … zu, ohne dass, (an)statt … zu, (an)statt dass, and zu with the past infinitive, as in gesehen zu haben."
-    keywords: "infinitive connectors, ohne zu, ohne dass, anstatt zu, statt dass, past infinitive with zu, gesehen zu haben"
+    keywords: "infinitive connectors, ohne zu, ohne dass, anstatt zu, statt dass, past infinitive, gesehen zu haben"
     "property=og:title": "Infinitivkonnektoren: Infinitive connectors"
     "property=og:description": "German infinitive connectors at B2: ohne … zu, ohne dass, (an)statt … zu, (an)statt dass, and zu with the past infinitive, as in gesehen zu haben."
     "property=og:type": "article"
