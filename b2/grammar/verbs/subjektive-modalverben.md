@@ -21,8 +21,8 @@ The first meaning is the one from A1: *Er muss heute arbeiten* says that he has 
 
 :::{ol-examples}
 :presenters: sarah
-Er {verb}`muss` krank {verb}`sein`.
-: He must be ill.
+Er {verb}`muss` krank {verb}`sein`, er hat nicht angerufen.
+: He must be ill, he did not call.
 :::
 
 :::{admonition} Prerequisites
