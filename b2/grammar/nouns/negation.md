@@ -5,7 +5,7 @@ tags: [negation, adjective]
 myst:
   html_meta:
     description: "German negative prefixes and suffixes at B2: un-, miss-, il-, ir-, des-, dis-, non-, -los, -frei and -leer, and Nicht- in compounds like Nichtraucher."
-    keywords: "negative prefixes, german negation, un and miss, il and ir, los frei leer, nichtraucher, nicht in compounds"
+    keywords: "negative prefixes, los frei leer, nichtraucher, nicht in compounds"
     "property=og:title": "Verneinung mit Präfixen und Suffixen: Negative prefixes & suffixes"
     "property=og:description": "German negative prefixes and suffixes at B2: un-, miss-, il-, ir-, des-, dis-, non-, -los, -frei and -leer, and Nicht- in compounds like Nichtraucher."
     "property=og:type": "article"
@@ -154,7 +154,7 @@ Words from Latin and Greek have their own negative prefixes. *In-* is the usual 
 Ich halte diese Entscheidung für {adj}`illegal`.
 : I think this decision is illegal.
 
-Das ist ein {adj}`atypischer` Fall.
+Es ist ein {adj}`atypischer` Fall.
 : That's an atypical case.
 :::
 
