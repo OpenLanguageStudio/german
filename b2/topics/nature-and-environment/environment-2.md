@@ -73,7 +73,7 @@ Eine Studie hat gezeigt, dass die Erderwärmung das Wetter extremer macht.
 Wer den Klimaschutz ernst nimmt, muss Emissionen reduzieren.
 : Whoever takes climate protection seriously has to reduce emissions.
 Wir haben den Verbrauch an unserer Schule im letzten Jahr deutlich reduziert.
-: We reduced the consumption at our school clearly last year.
+: We reduced the consumption at our school considerably last year.
 Beim Klimaschutz zählt nicht nur der große Plan, sondern auch jede kleine Entscheidung.
 : In climate protection it is not only the big plan that counts but also every small decision.
 Die Treibhausgase bleiben lange in der Luft, deshalb wirkt jede Tonne noch Jahre später.
@@ -174,5 +174,5 @@ Ich hoffe, dass die Artenvielfalt auf unseren Schulhöfen wieder zunimmt.
 
 :::{related-articles}
 b1-topics-environment-1
-b2-topics-politics-2
+b2-topics-radio-debate-on-a-speed-limit
 :::
