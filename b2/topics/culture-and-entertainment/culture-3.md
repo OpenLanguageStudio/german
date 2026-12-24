@@ -139,8 +139,8 @@ Man hört, dass die Stadt die Subventionen kürzen will.
 : One hears that the city wants to cut the subsidies.
 Wenn man die Mittel kürzt, trifft es zuerst die kleinen Häuser.
 : When the funds are cut, it hits the small theatres first.
-Letztes Jahr hat ein Haus seinen Spielplan kürzen müssen, weil das Geld fehlte.
-: Last year a theatre had to shorten its programme because the money was missing.
+Letztes Jahr hat ein Haus seinen Spielplan gekürzt, weil das Geld fehlte.
+: Last year a theatre shortened its programme because the money was missing.
 Ein gekürzter Spielplan bedeutet weniger Stücke und weniger Arbeit für das Ensemble.
 : A shortened programme means fewer plays and less work for the ensemble.
 
