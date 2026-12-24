@@ -66,8 +66,8 @@ maria: Und was denkst du selbst?
 : And what do you think yourself?
 emilia: Im Artikel steht nur, was er gesagt hat. Meine Meinung bleibt draußen. Aber privat finde ich es sehr schade.
 : In the article there is only what he said. My opinion stays out. But privately I find it a great pity.
-maria: Verstehe. Dann iss erst einmal etwas. Danach gibt es den Apfelkuchen von deinem Vater.
-: I see. Then eat something first. After that there is your father's apple cake.
+maria: Verstehe. Dann iss erst einmal etwas. Danach gibt es Apfelkuchen, Papas Lieblingskuchen.
+: I see. Then eat something first. After that there is apple cake, Dad's favourite cake.
 emilia: Den nehme ich gern. Nächste Woche zeige ich dir den Artikel.
 : I will gladly have that. Next week I will show you the article.
 maria: Gut. Ich korrigiere dir die Kommas.
