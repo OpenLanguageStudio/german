@@ -232,8 +232,8 @@ Ich wage keine Prognose.
 Wagst du den Sprung ins Wasser?
 : Do you dare to jump into the water?
 
-Mein Chef wagt selten etwas Neues.
-: My boss rarely dares to try something new.
+Mein Kollege wagt selten etwas Neues.
+: My colleague rarely dares to try something new.
 
 Wir wagen einen neuen Anfang.
 : We're daring to make a new start.
