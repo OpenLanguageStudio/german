@@ -1,200 +1,304 @@
 ---
+target-title: Relativsätze mit wer und was
+skills: [b2-clauses-and-connectors]
+tags: [relative clause, subordinate clause]
 myst:
   html_meta:
-    description: "B2 German grammar: Relativsätze mit wer, wen, wem, use free relative clauses with matching or mixed case patterns in precise statements."
-    keywords: "german, german learning, b2, grammar, relativsaetze mit wer, wer der, wen den, wem der, freie relativsaetze, relativpronomen, kasus"
-    "property=og:title": "Relativsätze mit wer – Free Relative Clauses at B2"
-    "property=og:description": "Learn B2 patterns like wer ..., der ..., wen ..., den ..., and wem ..., der/dem ... with clear case logic and natural usage."
+    description: "German relative clauses without a noun at B2: wer …, der …, wer and der in different cases, was …, das …, and derjenige, der in formal German."
+    keywords: "relative clauses with wer, wer der, whoever, was das, derjenige der, wer wagt gewinnt"
+    "property=og:title": "Relativsätze mit wer und was: Relative clauses without a noun"
+    "property=og:description": "German relative clauses without a noun at B2: wer …, der …, wer and der in different cases, was …, das …, and derjenige, der in formal German."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b2-grammar-relativsaetze-mit-wer)=
-# Relativsätze mit wer
+# Relative clauses without a noun
 
-*Wer/wen/wem* clauses do not refer to one specific noun like *der Mann* or *die Frau*. They make a general statement about people, often with a structure like *Wer ..., der ...*. At B2, this helps you sound concise in arguments, comments, and proverb-like sentences.
+Relative clauses with *wer* or *was* have no noun before them. They mean "whoever" or "whatever".
 
-*Examples:*
-
-- *Whoever takes responsibility earns trust.*
-- *Whoever you invite should get clear information.*
-- *Whoever you help usually helps you later.*
-
----
-
-## Satzbildung mit wer: the core pattern
-
-In this structure, the first clause is a free relative clause with {pronoun}`wer`, {pronoun}`wen`, or {pronoun}`wem`. The second clause usually has a correlating pronoun like {pronoun}`der`, {pronoun}`den`, or {pronoun}`dem`.
-
-The key B2 rule: the case in the first clause and the case in the second clause are independent. Each case comes from its own clause function.
-
-| First clause role | Start | Typical second-clause correlate | Example frame |
-| --- | --- | --- | --- |
-| Subject in first clause | {pronoun}`Wer` | der / den / dem | Wer ..., der/den/dem ... |
-| Direct object in first clause | {pronoun}`Wen` | der / den / dem | Wen ..., der/den/dem ... |
-| Indirect object in first clause | {pronoun}`Wem` | der / den / dem | Wem ..., der/den/dem ... |
+The relative clauses of [A2](#a2-grammar-sub-clauses-relativsaetze) {level}`A2` and [B1](#b1-grammar-relativsaetze) {level}`B1` describe a noun or *alles* and *etwas*. At B2, the {term}`relative clause` comes first and stands for the person or thing itself. Proverbs and rules are often built this way. For example,
 
 :::{ol-examples}
-:presenters: emilia
-**Wer** offen kommuniziert, **der** löst viele Konflikte schneller.
-: Whoever communicates openly solves many conflicts faster.
-
-**Wen** wir einstellen, **den** schulen wir in den ersten Wochen intensiv.
-: Whoever we hire, we train intensively in the first weeks.
-
-**Wem** du vertraust, **dem** gibst du oft auch mehr Verantwortung.
-: Whoever you trust, you often also give more responsibility.
-
-**Wem** wir heute schreiben, **der** antwortet meistens noch am selben Tag.
-: Whoever we write to today usually replies the same day.
+:presenters: maria
+{pronoun}`Wer` {verb}`rastet`, der rostet.
+: Whoever rests rusts.
 :::
 
-:::{tip}
-If you are unsure about the case, split the sentence into two simple clauses and ask case questions in each clause separately.
+:::{admonition} Prerequisites
+:class: note
+- [Relative clauses](#a2-grammar-sub-clauses-relativsaetze) {level}`A2`
+- [Relative clauses with was, wo & dessen](#b1-grammar-relativsaetze) {level}`B1`
 :::
 
-### Practice: Satzbildung mit wer
+## *wer* & *der*
 
-Use the following link to practice this section.
+:::{subtitle} whoever
+:::
 
----
-
-## Wer ..., der ... (Nominativ)
-
-Use this pattern when the free relative pronoun is the subject in the first clause. It is very common in general truths, recommendations, and formal advice.
-
-> {pronoun}`Wer` + ... + verb, {pronoun}`der` + ...
+*Wer* starts a {term}`subordinate clause` about any person who does something, so the verb goes to the end. It is followed by the {term}`main clause`, and *der* is the first word of the main clause, which picks up *wer*. The verb stays in second place after *der*. When both parts have the {term}`nominative case`, *der* can drop, and the main verb stands first: *Wer wagt, gewinnt.* Both forms mean the same. The form with *der* is more emphatic,
 
 :::{ol-examples}
-:presenters: emilia
-**Wer** regelmäßig Feedback einholt, **der** entwickelt sich schneller.
-: Whoever gets feedback regularly develops faster.
+:presenters: maria
+{pronoun}`Wer` Fragen {verb}`hat`, der kann sich melden.
+: Whoever has questions can speak up.
 
-**Wer** im Team klar priorisiert, **der** spart viel Zeit.
-: Whoever prioritizes clearly in a team saves a lot of time.
-
-**Wer** gut vorbereitet ist, **der** wirkt in Gesprächen souveräner.
-: Whoever is well prepared appears more confident in conversations.
-
-**Wer** Verantwortung übernimmt, **der** gewinnt oft das Vertrauen der anderen.
-: Whoever takes responsibility often gains others' trust.
+{pronoun}`Wer` {verb}`wagt`, gewinnt.
+: Whoever dares wins.
 :::
 
-:::{note}
-In modern German, the correlate can be omitted in many contexts: *Wer gut vorbereitet ist, wirkt souveräner.* At B2, both versions are useful; with *der* the contrast sounds more explicit.
+:::{audio-examples}
+:track: b2/grammar/relativsaetze-mit-wer
+:presenters: maria
+:title: wer …, der …
+:title-en: whoever
+:tags: relative clause, subordinate clause
+
+Wer rastet, der rostet.
+: Whoever rests rusts.
+
+Wer wagt, gewinnt.
+: Whoever dares wins.
+
+Wer zuletzt lacht, lacht am besten.
+: Whoever laughs last laughs best.
+
+Wer Fragen hat, der kann sich melden.
+: Whoever has questions can speak up.
+
+Wer Deutsch lernen will, der muss viel sprechen.
+: Whoever wants to learn German has to speak a lot.
+
+Wer nicht fragt, bleibt dumm.
+: Whoever doesn't ask stays ignorant.
+
+Wer in meiner Klasse zu spät kommt, der schreibt eine Entschuldigung.
+: Whoever comes late to my class writes an apology.
+
+Wer mitfahren möchte, soll sich bis Freitag anmelden.
+: Whoever wants to come along should sign up by Friday.
+
+Wer viel liest, der kennt viele Wörter.
+: Whoever reads a lot knows many words.
+
+Wer Hilfe braucht, der darf jederzeit zu mir kommen.
+: Whoever needs help may come to me at any time.
+
+Wer rechtzeitig anfängt, wird pünktlich fertig.
+: Whoever starts in good time finishes on time.
+
+Wer will, der kann.
+: Where there's a will, there's a way.
+
+Wer A sagt, muss auch B sagen.
+: Whoever says A must also say B.
 :::
 
-### Practice: Wer und der pattern
+## *wer* & *der* in different cases
 
-Use the following link to practice this section.
+:::{subtitle} „wer“ & „der“ in verschiedenen Fällen
+:::
 
----
+Each part has its own verb, so each part has its own case. *Wer* changes to *wen* or *wem* when its verb needs the {term}`accusative case` or the {term}`dative case`. The {term}`pronoun` that opens the main clause changes in the same way, and it does not have to match *wer*. The pronoun is never dropped when the cases differ,
 
-## Wer ..., den ... and Wen ..., der ... (Akkusativ patterns)
-
-In B2 usage, accusative often appears because the person from the first clause becomes a direct object in the second clause, or because the first clause itself needs an accusative object.
-
-> {pronoun}`Wer` + ... , {pronoun}`den` + subject + ...
-> {pronoun}`Wen` + subject + ... , {pronoun}`der` + ...
+| Pattern | Cases |
+|---|---|
+| *wer …, der …* | nominative, nominative |
+| *wen …, den …* | accusative, accusative |
+| *wem …, dem …* | dative, dative |
+| *wer …, den …* | nominative, accusative |
+| *wem …, der …* | dative, nominative |
 
 :::{ol-examples}
-:presenters: emilia
-**Wer** zu spät absagt, **den** berücksichtigen wir beim nächsten Termin später.
-: Whoever cancels late, we consider later for the next appointment.
+:presenters: maria
+{pronoun}`Wem` das Wetter zu kalt {verb}`ist`, der kann drinnen bleiben.
+: Whoever finds the weather too cold can stay inside.
 
-**Wer** gute Fragen stellt, **den** nehmen Personalverantwortliche oft positiv wahr.
-: Whoever asks good questions is often perceived positively by hiring managers.
-
-**Wen** das Thema interessiert, **der** kann sich für das Seminar anmelden.
-: Whoever is interested in the topic can register for the seminar.
-
-**Wen** wir nominieren, **der** muss die Entscheidung gut begründen.
-: Whoever we nominate must justify the decision well.
-
-**Wer** die Frist ignoriert, **den** informiert das System automatisch erneut.
-: Whoever ignores the deadline gets automatically informed again by the system.
+{pronoun}`Wer` zu spät {verb}`kommt`, den bestraft das Leben.
+: Whoever comes too late is punished by life.
 :::
 
-:::{warning}
-Do not force the same case in both halves. *Wer ..., den ...* is often correct, because the second clause may require an accusative object.
+:::{audio-examples}
+:track: b2/grammar/relativsaetze-mit-wer-faelle
+:presenters: maria
+:title: wer und der in verschiedenen Fällen
+:title-en: wer and der in different cases
+:tags: relative clause, subordinate clause
+
+Wen man liebt, den lässt man nicht allein.
+: Whoever you love, you don't leave alone.
+
+Wem das nicht gefällt, dem kann ich nicht helfen.
+: Whoever doesn't like that, I can't help.
+
+Wer zu spät kommt, den bestraft das Leben.
+: Whoever comes too late is punished by life.
+
+Wem das Wetter zu kalt ist, der kann drinnen bleiben.
+: Whoever finds the weather too cold can stay inside.
+
+Wen ich einlade, der darf auch einen Freund mitbringen.
+: Whoever I invite may bring a friend as well.
+
+Wem es hier zu laut ist, dem gebe ich gern einen anderen Platz.
+: Whoever finds it too loud here, I'll gladly give another seat.
+
+Wen die Kinder mögen, dem vertrauen auch die Eltern.
+: Whoever the children like, the parents trust as well.
+
+Wer die Hausaufgaben vergisst, dem gebe ich noch eine Chance.
+: Whoever forgets the homework, I'll give another chance.
+
+Wem ich helfe, der muss auch selbst etwas tun.
+: Whoever I help must also do something themselves.
+
+Wen das Thema interessiert, der soll mitmachen.
+: Whoever is interested in the topic should join in.
+
+Wem etwas auffällt, der sagt es bitte sofort.
+: Whoever notices something, please say so right away.
+
+Wen ich nicht kenne, dem öffne ich nicht die Tür.
+: Whoever I don't know, I don't open the door to.
 :::
 
-### Practice: Akkusativ patterns
+## *was* & *das*
 
-Use the following link to practice this section.
+:::{subtitle} whatever
+:::
 
----
-
-## Wem ..., der ... (Dativ in the first clause)
-
-This pattern appears when the first clause needs dative, often with verbs like *vertrauen*, *helfen*, *antworten*, or *zuhören*. In your target pattern, the second clause can still be nominative: *Wem ..., der ...*.
-
-> {pronoun}`Wem` + ... , {pronoun}`der` + ...
+*Was* works in the same way for things and ideas. The {term}`clause` with *was* comes first with the verb at the end, and the main clause often starts with *das*, which can drop. After *das* the verb stays in second place. When the main clause has the verb *sein* or another verb that sums up the idea, *das* is often left out. A *was*-clause is a handy way to put the thing being talked about at the start of the sentence,
 
 :::{ol-examples}
-:presenters: emilia
-**Wem** man früh Verantwortung überträgt, **der** wächst oft schnell in die Rolle hinein.
-: Whoever you give responsibility to early often grows into the role quickly.
+:presenters: maria
+{pronoun}`Was` ich {verb}`sage`, das stimmt.
+: What I say is true.
 
-**Wem** wir langfristig vertrauen, **der** bekommt strategische Projekte.
-: Whoever we trust long-term gets strategic projects.
-
-**Wem** du aufmerksam zuhörst, **der** fühlt sich ernst genommen.
-: Whoever you listen to attentively feels taken seriously.
-
-**Wem** das Angebot wirklich hilft, **der** soll sich direkt bei uns melden.
-: Whoever the offer really helps should contact us directly.
-
-**Wem** der Vorschlag nicht passt, **dem** bieten wir eine Alternative an.
-: Whoever the proposal does not suit, we offer an alternative.
+{pronoun}`Was` mich {verb}`ärgert`, ist die ständige Unruhe.
+: What annoys me is the constant noise.
 :::
 
-:::{tip}
-The pattern *Wem ..., der ...* is fully normal. You can also get *Wem ..., dem ...* when the second clause also needs dative.
+:::{audio-examples}
+:track: b2/grammar/relativsaetze-mit-wer-was
+:presenters: maria
+:title: was …, das …
+:title-en: whatever
+:tags: relative clause, subordinate clause
+
+Was ich sage, das stimmt.
+: What I say is true.
+
+Was du sagst, stimmt.
+: What you say is true.
+
+Was er erzählt, ist nicht immer wahr.
+: What he tells isn't always true.
+
+Was sie vorschlägt, klingt vernünftig.
+: What she suggests sounds sensible.
+
+Was es kostet, ist mir egal.
+: What it costs doesn't matter to me.
+
+Was wir gestern besprochen haben, gilt weiter.
+: What we discussed yesterday still applies.
+
+Was ihr plant, das gefällt mir.
+: What you're planning, I like.
+
+Was sie gelernt haben, das bleibt ihnen.
+: What they have learned stays with them.
+
+Was mich ärgert, ist die ständige Unruhe.
+: What annoys me is the constant noise.
+
+Was nicht passt, wird passend gemacht.
+: What doesn't fit gets made to fit.
+
+Was lange währt, wird endlich gut.
+: What takes long finally turns out well.
+
+Was man nicht im Kopf hat, hat man in den Beinen.
+: If you don't use your head, you use your legs.
 :::
 
-### Practice: Wem with der or dem
+## *derjenige, der*
 
-Use the following link to practice this section.
+:::{subtitle} the one who
+:::
 
----
+*Derjenige, der* means "the one who" and sounds formal. It belongs to writing, notices and speeches, where *wer* would be too general. *Derjenige* has two parts: the first declines like *der*, and the second ends like an adjective, so it is *denjenigen*, *demjenigen* and *diejenigen*. The {term}`relative pronoun` that follows matches *derjenige* in {term}`gender` and number. Its case comes from its own verb,
+
+:::{ol-examples}
+:presenters: sarah
+Derjenige, der den Fehler {verb}`findet`, bekommt eine Belohnung.
+: Whoever finds the mistake gets a reward.
+
+Diejenigen, die sich anmelden {verb}`möchten`, melden sich bitte am Empfang.
+: Those who wish to register, please report to reception.
+:::
+
+:::{audio-examples}
+:track: b2/grammar/relativsaetze-mit-wer-derjenige
+:presenters: sarah
+:title: derjenige, der
+:title-en: the one who
+:tags: relative clause, formal
+
+Derjenige, der den Fehler findet, bekommt eine Belohnung.
+: Whoever finds the mistake gets a reward.
+
+Diejenige, die zuerst fertig ist, darf gehen.
+: The one who finishes first may go.
+
+Diejenigen, die sich anmelden möchten, melden sich bitte am Empfang.
+: Those who wish to register, please report to reception.
+
+Demjenigen, der mir den Weg zeigt, danke ich sehr.
+: To whoever shows me the way, I'm very grateful.
+
+Denjenigen, die Hilfe brauchen, helfen wir gern.
+: We gladly help those who need help.
+
+Nur derjenige ist erfolgreich, der gut vorbereitet ist.
+: Only the one who is well prepared is successful.
+
+Diejenigen Patienten, die Schmerzen haben, kommen zuerst dran.
+: Those patients who are in pain are seen first.
+
+Wir suchen denjenigen, der den Schlüssel gefunden hat.
+: We are looking for the person who found the key.
+
+Derjenige, der unterschreibt, trägt die Verantwortung.
+: Whoever signs bears the responsibility.
+
+Diejenige, die das Rezept ausgestellt hat, ist heute nicht da.
+: The person who issued the prescription isn't here today.
+
+Für diejenigen, die mehr wissen möchten, gibt es eine Broschüre.
+: There is a brochure for those who want to know more.
+
+Denjenigen, der das gesagt hat, kenne ich nicht.
+: I don't know the person who said that.
+:::
 
 ## Summary
+
+:::{important}
+*Wer* and *was* start a relative clause with no noun before it: "whoever" and "whatever". The relative clause comes first, and the main clause starts with *der* or *das*.
+:::
 
 :::{admonition} Key points
 :class: note
 
-- *Relativsätze mit wer* are free relative clauses used for general statements about people.
-- Main patterns include **Wer ..., der ...**, **Wer ..., den ...**, **Wen ..., der ...**, and **Wem ..., der/dem ...**.
-- Case in the first clause and case in the second clause are decided separately.
-- The correlate (*der/den/dem*) is common and helps clarity, but can sometimes be omitted.
-- This structure is frequent in arguments, recommendations, and proverb-like statements.
-
+- *Wer …, der …*: both parts have the nominative, and *der* can drop: *Wer wagt, gewinnt.*
+- When the cases differ, each part takes its own case and *der* stays: *Wem das nicht gefällt, dem kann ich nicht helfen.*
+- *Was …, das …*: *das* can drop, and it often does before *sein*.
+- *Derjenige, der* is formal and written: *diejenigen, die*, *demjenigen, der*.
 :::
-
-:::{admonition} Common mistakes
-:class: caution
-
-- *Wer wir einstellen, der ...* -> **Wen** wir einstellen, der ... (In this clause the pronoun is a direct object, so accusative is needed.)
-- *Wem ich vertraue, dem ist sehr kompetent.* -> Wem ich vertraue, **der** ist sehr kompetent. (Second clause needs nominative subject, not dative.)
-- *Wer pünktlich ist, dern respektieren wir.* -> Wer pünktlich ist, **den** respektieren wir. (The correlate is object in the second clause.)
-- *Wen das betrifft der soll sich melden.* -> Wen das betrifft, **der** soll sich melden. (Use a comma before the second clause.)
-- *Wer Hilfe braucht, wir unterstützen.* -> Wer Hilfe braucht, **den** unterstützen wir. (In German, the correlate is typically expressed.)
-
-:::
-
----
-
-## Full practice
-
-Click the link below to practice everything from this page with an interactive tutor.
-
----
 
 ## Related articles
 
 :::{related-articles}
-b2-grammar-wortstellung-im-satz
 b1-grammar-relativsaetze
-a2-grammar-sub-clauses-relativsaetze
-b2-grammar-indefinitpronomen
 :::

@@ -1,177 +1,206 @@
 ---
+target-title: Modalsätze
+skills: [b2-clauses-and-connectors]
+tags: [subordinate clause, conjunction]
 myst:
   html_meta:
-    description: "B2 German grammar: Modalsätze with dadurch ... dass and indem to express how something happens, including structure, meaning, and common confusions."
-    keywords: "german, german learning, b2, grammar, modalsaetze, modalsaetze, indem, dadurch dass, nebensaetze, art und weise, satzverbindung"
-    "property=og:title": "Modalsätze – Expressing Manner in German"
-    "property=og:description": "Learn B2 Modalsätze with dadurch ... dass and indem to express method, process, and manner clearly in German."
+    description: "German clauses of manner at B2: indem and dadurch, dass for how something is done, how to choose between them, and indem or in dem."
+    keywords: "clauses of manner, how something is done, indem, dadurch dass, indem or in dem, by doing"
+    "property=og:title": "Modalsätze: Clauses of manner"
+    "property=og:description": "German clauses of manner at B2: indem and dadurch, dass for how something is done, how to choose between them, and indem or in dem."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b2-grammar-modalsaetze)=
-# Modalsätze
+# Clauses of manner
 
-Modalsätze explain the way an action happens. At B2 they make a process description more precise: not only what happened, but how it was done. Two key patterns are **dadurch ... dass** and **indem**.
+Clauses of manner say how something is done or how it comes about. *Indem* and *dadurch, dass* answer the question "how?".
 
-*Examples:*
-
-- *The team solved the problem by talking to users first.*
-- *Some families preserve a language by speaking it at home every day.*
-- *The project became more efficient by reducing unnecessary steps.*
-
----
-
-## What Modalsätze do in communication
-
-A Modalsatz adds information about method, procedure, or manner. In many contexts, you can think of it as answering the question: "How did this happen?"
-
-| Function | Typical question | Example connector |
-| --- | --- | --- |
-| Method / strategy | Wie? Auf welche Weise? | {conj}`indem` |
-| Process-based explanation | Wodurch? Auf welche Art? | {conj}`dadurch ... dass` |
+A clause of manner turns a method into a clause. The sentence below names an action and the way it is done,
 
 :::{ol-examples}
-:presenters: emilia
-Das Team hat den Konflikt gelöst, {conj}`indem` es frühzeitig moderierte.
-: The team solved the conflict by moderating early.
-
-Viele Start-ups sparen Kosten, {conj}`dadurch`, {conj}`dass` sie Prozesse automatisieren.
-: Many start-ups reduce costs by automating processes.
-
-Die Stadt verbessert die Luftqualität, {conj}`indem` sie den Busverkehr ausbaut.
-: The city improves air quality by expanding bus transport.
-
-Er hat die Präsentation verständlicher gemacht, {conj}`dadurch`, {conj}`dass` er mehr Beispiele eingebaut hat.
-: He made the presentation clearer by adding more examples.
+:presenters: arun
+Ich spare Strom, {conj}`indem` ich nachts die Anlage {verb}`abschalte`.
+: I save electricity by switching off the system at night.
 :::
 
-:::{tip}
-At B2, Modalsätze are very useful in reports, workplace communication, and argumentation because they let you describe a concrete strategy instead of a vague claim.
+:::{admonition} Prerequisites
+:class: note
+- [Subordinate clauses with weil](#a2-grammar-sub-clauses-nebensatz-weil) {level}`A2`
 :::
 
-### Practice: recognizing the modal meaning
+## *indem*
 
-Use the following link to practice this section.
+:::{subtitle} by doing
+:::
 
----
-
-## Dadurch ... dass
-
-Use **dadurch ... dass** when you want to foreground the process itself: a change or result is presented as happening through a specific action. In writing, you will often see a comma after **dadurch**.
-
-> main clause + {conj}`dadurch`, {conj}`dass` + subordinate clause (verb at the end)
-
-You can also place the clause first:
-
-> {conj}`Dadurch`, {conj}`dass` + subordinate clause, main clause
+*Indem* starts a {term}`subordinate clause`, so the verb goes to the end. It names the method someone uses: a person does the first thing by doing the second. Both clauses usually share the same {term}`subject`, and the *indem*-clause can come first or second. Lecturers use it all the time to explain how things work, so it is a word to listen for when [following a lecture](#b2-how-to-follow-a-lecture),
 
 :::{ol-examples}
-:presenters: emilia
-Viele Kinder verlieren die Familiensprache {conj}`dadurch`, {conj}`dass` zu Hause fast nur Deutsch gesprochen wird.
-: Many children lose the family language because mostly German is spoken at home.
+:presenters: arun
+Er löst das Problem, {conj}`indem` er die Pumpe {verb}`austauscht`.
+: He solves the problem by replacing the pump.
 
-Sprachwissen geht über Generationen {conj}`dadurch`, {conj}`dass` bestimmte Wörter nicht mehr aktiv verwendet werden, schrittweise verloren.
-: Language knowledge is gradually lost across generations because certain words are no longer actively used.
-
-Einige Familien stabilisieren ihre Herkunftssprache {conj}`dadurch`, {conj}`dass` sie feste Zeiten für Gespräche in dieser Sprache einführen.
-: Some families stabilize their heritage language by introducing fixed times for conversations in that language.
-
-Die Universität hat den Austausch verbessert, {conj}`dadurch`, {conj}`dass` sie Tandemprogramme mit Alumni aufgebaut hat.
-: The university improved exchange by setting up tandem programs with alumni.
-
-{conj}`Dadurch`, {conj}`dass` das Team Feedbackrunden verkürzt hat, wurden Entscheidungen schneller getroffen.
-: By shortening feedback rounds, the team made decisions faster.
+{conj}`Indem` ich {verb}`zuhöre`, verstehe ich die Menschen besser.
+: By listening, I understand people better.
 :::
 
-:::{note}
-In everyday German, you may also hear looser alternatives with *weil* or *durch + Nomen* (for example: *durch mehr Training*). At B2, **dadurch ... dass** is useful when you want a clear clause-based explanation of process.
+:::{audio-examples}
+:track: b2/grammar/modalsaetze
+:presenters: arun
+:title: indem
+:title-en: by doing
+:tags: subordinate clause, work
+
+Ich spare Strom, indem ich nachts die Anlage abschalte.
+: I save electricity by switching off the system at night.
+
+Du findest den Fehler schneller, indem du die Messwerte vergleichst.
+: You find the fault faster by comparing the readings.
+
+Er löst das Problem, indem er die Pumpe austauscht.
+: He solves the problem by replacing the pump.
+
+Sie überzeugt den Kunden, indem sie ein Beispiel zeigt.
+: She convinces the customer by showing an example.
+
+Es produziert mehr Strom, indem es die Sonne besser nutzt.
+: It produces more electricity by using the sun better.
+
+Wir halten die Kosten niedrig, indem wir alte Teile wiederverwenden.
+: We keep costs low by reusing old parts.
+
+Ihr lernt am schnellsten, indem ihr selbst Anlagen baut.
+: You learn fastest by building systems yourselves.
+
+Sie sparen Zeit, indem sie die Arbeit gut planen.
+: They save time by planning the work well.
+
+Indem wir die Fenster abdichten, sparen wir Heizkosten.
+: By sealing the windows, we save heating costs.
+
+Indem ich zuhöre, verstehe ich die Menschen besser.
+: By listening, I understand people better.
+
+Wir sparen Strom, indem wir die Lichter ausschalten.
+: We save electricity by switching off the lights.
+
+Ich lerne Deutsch, indem ich viel lese.
+: I learn German by reading a lot.
+
+Das ist das Büro, in dem ich arbeite.
+: This is the office where I work.
 :::
 
-### Practice: dadurch ... dass
+## *dadurch, dass*
 
-Use the following link to practice this section.
+:::{subtitle} through the fact that
+:::
 
----
-
-## Indem
-
-Use **indem** when you present a concrete method that someone actively uses to reach a goal. It is often close to English "by + -ing".
-
-> main clause + {conj}`indem` + subordinate clause (verb at the end)
-
-or
-
-> {conj}`Indem` + subordinate clause, main clause
+*Dadurch, dass* names the cause or the means. The *dass*-clause is a subordinate clause, so the verb goes to the end. *Dadurch* is a signpost in the {term}`main clause`, and the *dass*-clause can come before or after it. When it comes first, it fills the first place and the main-clause verb comes next. The two clauses can have different subjects,
 
 :::{ol-examples}
-:presenters: emilia
-Sie hat ihr Hörverstehen verbessert, {conj}`indem` sie täglich Nachrichtenausschnitte analysiert hat.
-: She improved her listening comprehension by analyzing news clips every day.
+:presenters: tobias
+{conj}`Dadurch, dass` die Anlage auf dem Dach {verb}`steht`, braucht die Schule weniger Strom.
+: Because the system is on the roof, the school needs less electricity.
 
-Das Unternehmen reduziert Fehler, {conj}`indem` es Abläufe regelmäßig dokumentiert.
-: The company reduces errors by documenting procedures regularly.
-
-{conj}`Indem` wir Rollen im Projekt klar verteilen, vermeiden wir doppelte Arbeit.
-: By distributing roles clearly in the project, we avoid duplicated work.
-
-Er hat das Gespräch beruhigt, {conj}`indem` er zuerst die wichtigsten Sorgen zusammengefasst hat.
-: He calmed the conversation by first summarizing the main concerns.
-
-Die Schule stärkt Mehrsprachigkeit, {conj}`indem` sie Elternabende auch in Herkunftssprachen unterstützt.
-: The school strengthens multilingualism by supporting parent meetings in heritage languages as well.
+{conj}`Dadurch, dass` wir früher {verb}`anfangen`, werden wir pünktlich fertig.
+: Because we start earlier, we'll finish on time.
 :::
 
-:::{warning}
-Do not confuse **indem** (one-word conjunction) with **in dem** (preposition + article in relative constructions).
+:::{audio-examples}
+:track: b2/grammar/modalsaetze-dadurch-dass
+:presenters: tobias
+:title: dadurch, dass
+:title-en: through the fact that
+:tags: subordinate clause, reasons and consequences
 
-- Modalsatz: *Sie spart Zeit, {conj}`indem` sie Termine bündelt.*  
-  *She saves time by bundling appointments.*
-- Relative construction: *Das ist der Zeitraum, **in dem** wir umgezogen sind.*  
-  *That is the period in which we moved.*
+Das Projekt gelingt dadurch, dass ich früh genug anfange.
+: The project succeeds because I start early enough.
+
+Der Fehler entsteht dadurch, dass du zu schnell arbeitest.
+: The mistake arises because you work too fast.
+
+Die Firma wächst dadurch, dass er neue Kunden gewinnt.
+: The company grows because he wins new customers.
+
+Die Arbeit gelingt dadurch, dass sie jeden Schritt prüft.
+: The work succeeds because she checks every step.
+
+Das Gerät hält länger dadurch, dass es weniger heiß wird.
+: The device lasts longer because it gets less hot.
+
+Wir sparen Strom dadurch, dass wir die Lichter ausschalten.
+: We save electricity because we switch off the lights.
+
+Ihr senkt die Kosten dadurch, dass ihr gemeinsam einkauft.
+: You cut costs by buying together.
+
+Sie gewinnen neue Kunden dadurch, dass sie die Preise senken.
+: They win new customers by lowering their prices.
+
+Dadurch, dass die Anlage auf dem Dach steht, braucht die Schule weniger Strom.
+: Because the system is on the roof, the school needs less electricity.
+
+Dadurch, dass es so viel regnet, steigt der Fluss.
+: Because it rains so much, the river is rising.
+
+Die Luft wird sauberer dadurch, dass weniger Autos fahren.
+: The air gets cleaner because fewer cars are driving.
+
+Dadurch, dass wir früher anfangen, werden wir pünktlich fertig.
+: Because we start earlier, we'll finish on time.
 :::
 
-### Practice: indem and the in dem distinction
+## *indem* or *dadurch, dass*
 
-Use the following link to practice this section.
+*Indem* fits a method, usually a person acting on purpose. *Dadurch, dass* fits a cause or a means. It is the usual choice when the two clauses have different subjects, and it suits sentences about things and events. Compare,
 
----
+:::{ol-examples}
+:presenters: tobias
+Wir sparen Strom {conj}`dadurch, dass` wir die Lichter {verb}`ausschalten`.
+: We save electricity because we switch off the lights.
+:::
+
+:::{ol-examples}
+:presenters: arun
+Wir sparen Strom, {conj}`indem` wir die Lichter {verb}`ausschalten`.
+: We save electricity by switching off the lights.
+:::
+
+When a person acts, both forms are correct, and *indem* is shorter and more common. To say what someone does *without* a step, use the [infinitive connectors](#b2-grammar-infinitivkonnektoren).
+
+## *indem* or *in dem*
+
+*Indem* is one word. *In dem* is two words, a {term}`preposition` and an article. It often opens a {term}`relative clause` that names a place or a thing: *das Büro, in dem ich arbeite*. A replacement test tells them apart. If *dadurch, dass* fits, the word is *indem*. If *in welchem* fits, it is *in dem*. The relative clause is taught in [relative clauses](#a2-grammar-sub-clauses-relativsaetze) {level}`A2`,
+
+:::{ol-examples}
+:presenters: arun
+Das ist das Büro, {conj}`in dem` ich {verb}`arbeite`.
+: This is the office where I work.
+
+Ich lerne Deutsch, {conj}`indem` ich viel {verb}`lese`.
+: I learn German by reading a lot.
+:::
 
 ## Summary
+
+:::{important}
+*Indem* names a method that someone uses on purpose. *Dadurch, dass* names a cause or a means, also with things as the subject.
+:::
 
 :::{admonition} Key points
 :class: note
 
-- Modalsätze describe **how** an action happens (method, manner, process).
-- **dadurch ... dass** is useful when you frame a process that leads to a change or effect.
-- **indem** is a one-word connector for an active method, often similar to "by doing ...".
-- Both patterns create subordinate clauses with verb-final position.
-- Keep **indem** separate from **in dem**, which belongs to relative constructions.
-
+- *Indem* and *dadurch, dass* start subordinate clauses, so the verb goes to the end.
+- Use *indem* for a person's method, with the same subject in both clauses.
+- Use *dadurch, dass* for a cause or a means, with any subject.
+- *Indem* is one word: *indem ich lese*. *In dem* is two words: *das Büro, in dem ich arbeite*.
 :::
-
-:::{admonition} Common mistakes
-:class: caution
-
-- *Die Firma spart Kosten, indem sie Prozesse \*automatisiert hat regelmäßig.* -> Die Firma spart Kosten, indem sie Prozesse **regelmäßig automatisiert**. (Verb-final clause with natural adverb placement.)
-- *Viele Familien sichern Mehrsprachigkeit dadurch dass sie täglich lesen.* -> Viele Familien sichern Mehrsprachigkeit **dadurch, dass** sie täglich lesen. (Comma before *dass* in this construction.)
-- *\*In dem sie regelmäßig übt, wird sie sicherer.* -> **Indem** sie regelmäßig übt, wird sie sicherer. (Connector is one word.)
-- *Das ist der Weg, indem wir gegangen sind.* -> Das ist der Weg, **in dem** wir gegangen sind. (Relative construction needs two words.)
-- *Dadurch, dass wir früher starten, wir sind pünktlich.* -> Dadurch, dass wir früher starten, **sind wir** pünktlich. (Main-clause inversion after fronted subordinate clause.)
-
-:::
-
----
-
-## Full practice
-
-Use the link below to practice the full topic interactively.
-
----
 
 ## Related articles
 
 :::{related-articles}
-b2-grammar-wortstellung-im-satz
-b2-grammar-zweiteilige-konnektoren
-b2-grammar-vergleichssaetze
+a2-grammar-sub-clauses-nebensatz-weil
 :::

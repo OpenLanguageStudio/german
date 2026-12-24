@@ -1,140 +1,279 @@
 ---
+target-title: Konnektoren für Gegensätze
+skills: [b2-clauses-and-connectors, b2-meet-people]
+tags: [conjunction, subordinate clause]
 myst:
   html_meta:
-    description: "B2 German grammar: use the connector während both temporally (while) and concessively/contrastively (whereas), with clear context-based meaning." 
-    keywords: "german, german learning, b2, grammar, konnektor während, waehrend, temporal nebensatz, konzessiv, adversativ, nebensatz, word order, contrast"
-    "property=og:title": "Konnektor während – Temporal and Concessive Usage"
-    "property=og:description": "Learn how während works as a temporal and concessive connector at B2 level, and how context determines meaning."
+    description: "German contrast connectors at B2: während as whereas, wohingegen, dagegen and hingegen, jedoch, and how to tell contrast from time."
+    keywords: "contrast connectors, whereas, wohingegen, dagegen, hingegen, jedoch, time or contrast"
+    "property=og:title": "Konnektoren für Gegensätze: Contrast connectors"
+    "property=og:description": "German contrast connectors at B2: während as whereas, wohingegen, dagegen and hingegen, jedoch, and how to tell contrast from time."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b2-grammar-konnektor-waehrend)=
-# Konnektor während
+# Contrast connectors
 
-With {conj}`während`, you can connect two clauses in two different ways. Sometimes it means two actions happen at the same time; sometimes it introduces a contrast between two facts. B1 teaches the first. At B2, the new step is the contrast, and reading the sentence to tell which meaning it has.
+Contrast connectors set two facts against each other. Each side stays true, and the connector shows the difference.
 
-*Examples:*
+*Obwohl* ("although") is not a contrast but a concession, and it is taught in [reason, result & concession](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv) {level}`B1`. The temporal *während* ("while") is taught in [time clauses](#b1-grammar-temporal-nebensaetze) {level}`B1`. At B2, *während* gets a second meaning, "whereas", and three more connectors join it. For example,
 
-- *While I was working, my phone kept ringing.*
-- *Whereas she prefers details, he wants quick decisions.*
-- *While some people support the plan, others reject it.*
+:::{ol-examples}
+:presenters: max
+Viele Kollegen wollen Homeoffice, {conj}`während` andere lieber ins Büro {verb}`kommen`.
+: Many colleagues want to work from home, whereas others prefer to come to the office.
+:::
 
----
+:::{admonition} Prerequisites
+:class: note
+- [Time clauses](#b1-grammar-temporal-nebensaetze) {level}`B1`
+- [Two-part connectors](#b1-grammar-zweiteilige-konnektoren) {level}`B1`
+:::
 
-## Recap: während for the same time
+## *während*
 
-At B1, {conj}`während` joins two things that happen at the same time: *Während ich koche, höre ich Radio.* That use is taught in [Time clauses](#b1-grammar-temporal-nebensaetze). This page adds the second meaning, a contrast, and how to tell the two apart.
+:::{subtitle} whereas
+:::
 
----
+In a contrast, *während* joins two {term}`clauses <clause>` that describe different people, things or places, and the sentence sets one against the other. It starts a {term}`subordinate clause`, so the verb goes to the end. The clause can come first or second, and a comma separates the two. When someone weighs up options, as in [deciding between options](#b2-how-to-decide-between-options), the two sides often come as such a pair,
 
-## Concessive während: contrast between two statements
+:::{ol-examples}
+:presenters: max
+Ich male gern am Abend, {conj}`während` er morgens am besten {verb}`arbeitet`.
+: I like to paint in the evening, whereas he works best in the morning.
 
-In concessive/contrastive use, {conj}`während` means "whereas" or "while" in the sense of opposition. It does not focus on time, but on a difference between two positions, behaviors, or situations.
+{conj}`Während` sie Tee {verb}`trinkt`, mag er nur Kaffee.
+: She drinks tea, whereas he only likes coffee.
+:::
 
-| Use | Typical question | Typical meaning |
-| --- | --- | --- |
-| Temporal | Wann? | at the same time |
-| Concessive/contrastive | Wie stehen die Aussagen zueinander? | opposition or contrast |
+The two halves are usually built in parallel: a different {term}`subject` and a different fact, as with *Tee* and *Kaffee*.
+
+## Time or contrast
+
+The word is the same in both meanings, so the sentence decides. The question is whether the two things happen at one time, or whether they are only compared. If *gleichzeitig* ("at the same time") fits, the meaning is temporal. If *im Gegensatz dazu* ("in contrast") fits, it is a contrast,
+
+:::{ol-examples}
+:presenters: max
+{conj}`Während` ich koche, deckt sie den Tisch.
+: While I cook, she sets the table.
+
+{conj}`Während` ich lieber koche, deckt sie lieber den Tisch.
+: Whereas I prefer to cook, she prefers to set the table.
+:::
+
+In the first sentence two actions run side by side. The second sentence compares two preferences and has no time at all. A sentence can also mean both, and then the reader may take either meaning. For a clear contrast, *wohingegen* or one of the {term}`adverbs <adverb>` below is safer.
+
+## *wohingegen*
+
+:::{subtitle} whereas
+:::
+
+*Wohingegen* is a formal connector that always means contrast and never time. It starts a subordinate clause, so the verb goes to the end, and the clause usually follows the {term}`main clause` after a comma. Because it cannot mean time, it removes any doubt. *Während* and *wohingegen* work the same way, so one track covers both,
+
+:::{ol-examples}
+:presenters: max
+Mein Bruder arbeitet gern im Team, {conj}`wohingegen` ich lieber allein {verb}`arbeite`.
+: My brother likes working in a team, whereas I prefer to work alone.
+:::
+
+:::{audio-examples}
+:track: b2/grammar/konnektor-waehrend
+:presenters: max
+:title: während und wohingegen
+:title-en: whereas
+:tags: conjunction, opinions
+
+Ich male gern am Abend, während er morgens am besten arbeitet.
+: I like to paint in the evening, whereas he works best in the morning.
+
+Du bleibst lieber zu Hause, während ich gern ausgehe.
+: You prefer to stay at home, whereas I like going out.
+
+Er liebt die Stadt, während seine Frau das Land vorzieht.
+: He loves the city, whereas his wife prefers the country.
+
+Sie trinkt Tee, während er nur Kaffee mag.
+: She drinks tea, whereas he only likes coffee.
+
+Es ist im Sommer laut, während es im Winter ruhig ist.
+: It's loud in summer, whereas it's quiet in winter.
+
+Wir zeichnen von Hand, während die anderen am Computer arbeiten.
+: We draw by hand, whereas the others work on the computer.
+
+Ihr plant jeden Schritt, während wir lieber spontan entscheiden.
+: You plan every step, whereas we prefer to decide on the spot.
+
+Sie sparen Geld, während wir lieber reisen.
+: They save money, whereas we prefer to travel.
+
+Viele Kollegen wollen Homeoffice, während andere lieber ins Büro kommen.
+: Many colleagues want to work from home, whereas others prefer to come to the office.
+
+Während sie Tee trinkt, mag er nur Kaffee.
+: She drinks tea, whereas he only likes coffee.
+
+Mein Bruder arbeitet gern im Team, wohingegen ich lieber allein arbeite.
+: My brother likes working in a team, whereas I prefer to work alone.
+
+Im Norden regnet es oft, wohingegen im Süden die Sonne scheint.
+: In the north it often rains, whereas in the south the sun shines.
+
+Die erste Version war zu bunt, wohingegen die neue ruhig wirkt.
+: The first version was too colourful, whereas the new one looks calm.
+
+Die Kunden mögen das Logo, wohingegen der Chef es zu klein findet.
+: The customers like the logo, whereas the boss finds it too small.
+
+Während ich koche, deckt sie den Tisch.
+: While I cook, she sets the table.
+
+Während ich lieber koche, deckt sie lieber den Tisch.
+: Whereas I prefer to cook, she prefers to set the table.
+:::
+
+## *dagegen* & *hingegen*
+
+:::{subtitle} by contrast
+:::
+
+*Dagegen* and *hingegen* are adverbs that mean "by contrast". They start no clause, so the verb stays in second place. The word can stand first, with the verb straight after it. It can also stand in the {term}`middle field`, after the verb. A third place is right after the first phrase, which puts a spotlight on the contrasting person or thing: *Er dagegen …*. *Hingegen* is a little more formal and rarely stands first. The [position overview](#b1-grammar-sentence-structure-index) {level}`B1` shows the same positions for *deshalb* and *trotzdem*,
+
+:::{ol-examples}
+:presenters: max
+Ich fahre gern Rad. {conj}`Dagegen` {verb}`gehst` du lieber zu Fuß.
+: I like cycling. You, by contrast, prefer to walk.
+
+Das Logo ist modern. Es {verb}`wirkt` {conj}`hingegen` etwas kalt.
+: The logo is modern. It looks a bit cold, by contrast.
+
+Ich arbeite gern früh. Er {conj}`dagegen` {verb}`ist` abends am besten.
+: I like working early. He, by contrast, is best in the evening.
+:::
+
+:::{audio-examples}
+:track: b2/grammar/konnektor-waehrend-dagegen
+:presenters: max
+:title: dagegen und hingegen
+:title-en: by contrast
+:tags: conjunction, comparing
+
+Mein Bruder liebt den Sommer. Ich mag dagegen den Winter.
+: My brother loves the summer. I like the winter, by contrast.
+
+Ich fahre gern Rad. Dagegen gehst du lieber zu Fuß.
+: I like cycling. You, by contrast, prefer to walk.
+
+Sie hat viel Geduld. Er wird dagegen schnell nervös.
+: She has a lot of patience. He, by contrast, gets nervous quickly.
+
+Er mag große Städte. Dagegen zieht sie das Land vor.
+: He likes big cities. She, by contrast, prefers the country.
+
+Das Logo ist modern. Es wirkt hingegen etwas kalt.
+: The logo is modern. It looks a bit cold, by contrast.
+
+Die anderen reisen viel. Wir bleiben dagegen lieber zu Hause.
+: The others travel a lot. We, by contrast, prefer to stay at home.
+
+Ich esse gern scharf. Ihr mögt es dagegen lieber mild.
+: I like spicy food. You, by contrast, prefer it mild.
+
+In Berlin gibt es viele Studios. In Stuttgart haben sie hingegen mehr Platz.
+: There are many studios in Berlin. In Stuttgart, by contrast, they have more space.
+
+Ich arbeite gern früh. Er dagegen ist abends am besten.
+: I like working early. He, by contrast, is best in the evening.
+
+Im Sommer ist es hier laut. Im Winter hingegen ist es ruhig.
+: It's loud here in summer. In winter, by contrast, it's quiet.
+
+Die erste Version war zu bunt. Dagegen wirkt die neue ruhig.
+: The first version was too colourful. The new one, by contrast, looks calm.
+
+Mein Chef will schnelle Ergebnisse. Ich dagegen brauche Zeit zum Denken.
+: My boss wants quick results. I, by contrast, need time to think.
+:::
+
+## *jedoch*
+
+:::{subtitle} however
+:::
+
+*Jedoch* means "however" and adds a limit or a surprise to what was just said. It is freer than the other connectors. At the start of a clause, after a comma or a full stop, the verb comes straight after it. In the middle field it needs no comma, and it often follows the subject. The word is common in reports and articles, and in speech *aber* is more usual,
 
 :::{ol-examples}
 :presenters: emilia
-{conj}`Während` viele Mitarbeitende Flexibilität fordern, wünschen sich andere klare Präsenzregeln.
-: While many employees demand flexibility, others want clear on-site rules.
+Sie hat die Prüfung bestanden, {conj}`jedoch` {verb}`ist` sie mit der Note nicht zufrieden.
+: She passed the exam, however she isn't happy with the grade.
 
-Die eine Gruppe priorisiert Tempo, {conj}`während` die andere mehr Wert auf Genauigkeit {verb}`legt`.
-: One group prioritizes speed, whereas the other places more value on accuracy.
-
-{conj}`Während` meine Kollegin lieber spontan entscheidet, plane ich jeden Schritt im Voraus.
-: While my colleague prefers to decide spontaneously, I plan every step in advance.
-
-Einige sehen Homeoffice als Chance, {conj}`während` andere den Teamzusammenhalt gefährdet {verb}`sehen`.
-: Some see remote work as an opportunity, whereas others see team cohesion at risk.
-
-{conj}`Während` der Entwurf intern gelobt wurde, reagierten externe Partner eher kritisch.
-: While the draft was praised internally, external partners reacted rather critically.
+Der Vorschlag ist gut. Er {verb}`kostet` {conj}`jedoch` viel Geld.
+: The proposal is good. However, it costs a lot of money.
 :::
 
-:::{note}
-In formal writing, concessive/contrastive {conj}`während` is common in reports and arguments. It often sounds more neutral than a short "aber" contrast.
-:::
-
-### Practice: concessive während
-
-Use the following link to practice this section.
-
----
-
-## How context tells you the meaning
-
-The form is the same in both uses, so meaning comes from context. Look at the kind of information in both clauses: time flow usually signals temporal meaning, opposing evaluations usually signal concessive meaning.
-
-:::{ol-examples}
+:::{audio-examples}
+:track: b2/grammar/konnektor-waehrend-jedoch
 :presenters: emilia
-{conj}`Während` ich den Vertrag {verb}`las`, machte sie sich Notizen.
-: While I was reading the contract, she took notes.
+:title: jedoch
+:title-en: however
+:tags: conjunction, reasons and consequences
 
-{conj}`Während` ich den Vertrag positiv {verb}`bewerte`, hält sie ihn für zu riskant.
-: While I evaluate the contract positively, she considers it too risky.
+Ich habe den Text gelesen, ich finde ihn jedoch zu lang.
+: I've read the text, however I find it too long.
 
-Er kochte, {conj}`während` ich den Tisch {verb}`deckte`.
-: He cooked while I set the table.
+Du hast viele gute Ideen, du solltest jedoch auch die Kosten bedenken.
+: You have many good ideas, however you should also think about the costs.
 
-Er arbeitet am liebsten allein, {conj}`während` sein Bruder ständig im Team {verb}`arbeitet`.
-: He prefers working alone, whereas his brother constantly works in a team.
+Er ist sehr freundlich, jedoch kommt er selten pünktlich.
+: He's very friendly, however he is rarely on time.
+
+Sie hat die Prüfung bestanden, jedoch ist sie mit der Note nicht zufrieden.
+: She passed the exam, however she isn't happy with the grade.
+
+Es klingt einfach, es ist jedoch nicht leicht umzusetzen.
+: It sounds simple, however it isn't easy to put into practice.
+
+Wir haben lange gesucht, jedoch haben wir keinen Fehler gefunden.
+: We searched for a long time, however we found no mistake.
+
+Ihr habt gut gearbeitet, ihr müsst jedoch noch den Schluss ändern.
+: You worked well, however you still have to change the ending.
+
+Sie sind pünktlich losgefahren, jedoch standen sie bald im Stau.
+: They set off on time, however they were soon stuck in traffic.
+
+Der Bericht ist fertig, jedoch fehlen noch die Zahlen.
+: The report is finished, however the figures are still missing.
+
+Die Idee gefällt mir. Jedoch glaube ich nicht, dass sie funktioniert.
+: I like the idea. However, I don't think it will work.
+
+Der Vorschlag ist gut. Er kostet jedoch viel Geld.
+: The proposal is good. However, it costs a lot of money.
+
+Das Wetter war schön, die Stimmung jedoch schlecht.
+: The weather was nice, the mood however bad.
 :::
-
-:::{warning}
-Do not confuse the connector {conj}`während` with the preposition **während + Genitiv**.
-
-- Connector: {conj}`Während` wir diskutieren, bleibt das Protokoll offen.
-- Preposition: Während **der Diskussion** bleibt das Protokoll offen.
-:::
-
-### Practice: context and meaning
-
-Use the following link to practice this section.
-
----
 
 ## Summary
+
+:::{important}
+*Während* means "whereas" when two different things are compared, and "while" when they happen at one time. For a clear contrast, use *wohingegen*.
+:::
 
 :::{admonition} Key points
 :class: note
 
-- {conj}`während` can be temporal (simultaneity) or concessive/contrastive (opposition).
-- In both uses, {conj}`während` introduces a subordinate clause with verb-final order.
-- The difference in meaning comes from context, not from form.
-- Temporal use focuses on overlapping actions; concessive use focuses on contrasting statements.
-- Distinguish connector {conj}`während` from preposition **während + Genitiv**.
-
+- *Während* and *wohingegen* start a subordinate clause, so the verb goes to the end.
+- If *gleichzeitig* fits, *während* is temporal. If *im Gegensatz dazu* fits, it is a contrast.
+- *Dagegen* and *hingegen* start no clause, so the verb stays in second place. They stand first, in the middle field or after the first phrase.
+- *Jedoch* starts a clause with the verb straight after it, or stands in the middle field.
 :::
-
-:::{admonition} Common mistakes
-:class: caution
-
-- *Während ich lese, ich trinke Kaffee.* -> Während ich lese, **trinke ich** Kaffee. (Main clause needs verb in position 2.)
-- *Während viele zustimmen, aber andere lehnen ab.* -> Während viele zustimmen, lehnen andere ab. (Avoid mixing extra contrast markers unnecessarily.)
-- *Während die Sitzung* (as connector) -> **Während wir in der Sitzung sind** ... or **Während der Sitzung** ... (Choose connector + clause or preposition + noun.)
-- *Während wir diskutieren, entscheidet der Chef schon* used for contrast only -> check meaning: this sentence is usually temporal unless you clearly contrast positions.
-- *Während die einen sparen wollen, die anderen investieren.* -> Während die einen sparen wollen, **wollen die anderen investieren**. (Complete finite verb structure in both clauses.)
-
-:::
-
----
-
-## Full practice
-
-Use the link below to practice the full topic interactively.
-
----
 
 ## Related articles
 
 :::{related-articles}
-b2-grammar-zweiteilige-konnektoren
-b2-grammar-wortstellung-im-satz
-b2-grammar-praepositionen-mit-genitiv
-b2-grammar-vergleichssaetze
 b1-grammar-temporal-nebensaetze
 b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv
 :::
