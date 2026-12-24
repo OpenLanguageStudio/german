@@ -11,7 +11,7 @@ This section holds the five tools of that style, and this page shows what they d
 
 ## One statement, two styles
 
-A verbal sentence says who does what and why. The nominal version packs the same facts into noun phrases. Nothing is lost except the verbs, and the sentence reads like a report. For example,
+A verbal sentence says who does what and why. The nominal version packs the same facts into noun phrases. The facts stay the same. The sentence reads like a report. For example,
 
 | Style | Sentence |
 |---|---|
@@ -35,7 +35,8 @@ Each tool has a page of its own.
 
 - Formal style says the same thing as speech with nouns where speech has verbs.
 - Nouns replace clauses, and genitive prepositions replace connectors.
-- Noun-verb phrases, passive alternatives and participle phrases keep the sentence short and impersonal.
+- Noun-verb phrases put the meaning in a noun. Passive alternatives keep the doer out of the sentence.
+- Participle phrases put a description before the noun, in place of a relative clause.
 - Speech and messages to friends stay verbal.
 :::
 
