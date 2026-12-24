@@ -65,7 +65,7 @@ myst:
 | {stack}`die Türkei \| Turkey` | {stack}`Türkisch \| Turkish` | {stack}`der Türke / die Türkin \| ` |
 | {stack}`die Ukraine \| Ukraine` | {stack}`Ukrainisch, Russisch \| Ukrainian, Russian` | {stack}`der Ukrainer / die Ukrainerin \| ` |
 | {stack}`Ungarn \| Hungary` | {stack}`Ungarisch \| Hungarian` | {stack}`der Ungar / die Ungarin \| ` |
-| {stack}`die Vatikanstadt \| Vatican City` | {stack}`Italienisch \| Italian` |  |  |
+| {stack}`die Vatikanstadt \| Vatican City` | {stack}`Italienisch \| Italian` |  |
 
 ### Verbs
 
