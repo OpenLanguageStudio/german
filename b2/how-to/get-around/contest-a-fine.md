@@ -146,7 +146,7 @@ Ich kann beweisen, dass ich zu dem Zeitpunkt woanders war.
 
 ## Lodging an objection
 
-An objection is made to the office, in writing, and it names the notice. *Ich lege Einspruch ein* is the standard phrase. *Ich bitte Sie, den Fall noch einmal zu prüfen* asks for a second look, a polite request after the facts. The *zu* phrase ends the sentence.
+An objection to a parking or speeding notice goes to the office that sent it, in writing, and names the notice. For the increased fare, it goes to the transport company. *Ich lege Einspruch ein* is the standard phrase. *Ich bitte Sie, den Fall noch einmal zu prüfen* asks for a second look, a polite request after the facts. The *zu* phrase ends the sentence.
 
 | Phrase | Notes |
 |---|---|

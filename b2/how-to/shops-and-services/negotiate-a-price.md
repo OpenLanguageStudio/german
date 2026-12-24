@@ -323,6 +323,5 @@ Können wir schriftlich festhalten, was in der Ablöse enthalten ist?
 ## Related articles
 
 :::{related-articles}
-a2-how-to-ask-for-advice-in-a-shop
 b1-how-to-return-a-faulty-item
 :::
