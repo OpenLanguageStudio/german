@@ -33,10 +33,10 @@ Ich bin ganz {adj}`unsicher`, ob das stimmt.
 
 ## *un-*
 
-:::{subtitle} Nicht, das Gegenteil
+:::{subtitle} not
 :::
 
-*Un-* is the most common negative prefix. It stands before adjectives (*unklar*, *unmöglich*) and before nouns (*die Unruhe*, *das Unglück*) and is stressed. The meaning is "not", often the opposite. A few words are only used with *un-*, such as *unbekannt* in the sense "not known to me". Not every adjective takes *un-*: *nicht schlecht* is the usual form, not *\*unschlecht*,
+*Un-* is the most common negative prefix. It stands before adjectives (*unklar*, *unmöglich*) and before nouns (*die Unruhe*, *das Unglück*) and is stressed. The meaning is "not", often the opposite. Not every adjective takes *un-*: *nicht schlecht* is the usual form, not *\*unschlecht*.
 
 :::{audio-examples}
 :track: b2/grammar/negation
@@ -84,10 +84,10 @@ Die Antwort ist unvollständig.
 
 ## *miss-*
 
-:::{subtitle} Falsch oder schlecht
+:::{subtitle} wrongly
 :::
 
-*Miss-* means "wrongly" or "badly" and is stressed. It makes verbs (*missverstehen*, *misstrauen*), nouns (*das Missverständnis*, *der Misserfolg*) and some adjectives. A verb with *miss-* is inseparable, so the {term}`past participle` has no *ge-*: *missverstanden*, *misstraut*,
+*Miss-* means "wrongly" or "badly". It makes verbs (*missverstehen*, *misstrauen*), nouns (*das Missverständnis*, *der Misserfolg*) and some adjectives. A verb with *miss-* is inseparable, so the {term}`past participle` has no *ge-*: *missverstanden*, *misstraut*,
 
 :::{ol-examples}
 :presenters: tobias
@@ -144,7 +144,7 @@ Misstrauen ist keine gute Basis.
 
 ## Prefixes in foreign words
 
-:::{subtitle} in-, il-, ir-, a-, des-, dis- & non-
+:::{subtitle} Präfixe in Fremdwörtern
 :::
 
 Words from Latin and Greek have their own negative prefixes. *In-* is the usual one (*inaktiv*, *inkorrekt*, *intolerant*), but it becomes *il-* before *l* and *ir-* before *r*: *illegal*, *irreal*. *A-* gives *atypisch* and *asozial*, and *des-*, *dis-* and *non-* give *desinteressiert*, *Disharmonie* and *nonverbal*. These words are mostly formal and common in news and reports,
@@ -204,10 +204,10 @@ Die Zahlen sind inkonsistent.
 
 ## *-los*, *-frei* & *-leer*
 
-:::{subtitle} Ohne, frei von und leer von
+:::{subtitle} without, free of & empty of
 :::
 
-All three suffixes say that something is missing, with a different feeling. The suffix *-los* means "without" and is neutral or negative: *arbeitslos*, *hilflos*. The suffix *-frei* means "free of" and often says that something unwanted is gone: *alkoholfrei*, *fehlerfrei*. The suffix *-leer* means "empty of" and fits places and content: *menschenleer*, *inhaltsleer*. Sometimes both *-los* and *-frei* exist. Then *schmerzlos* is "painless" and *schmerzfrei* is "free of pain",
+All three suffixes say that something is missing, with a different feeling. The suffix *-los* means "without" and is neutral or negative: *arbeitslos*, *hilflos*. The suffix *-frei* means "free of" and often says that something unwanted is gone: *alkoholfrei*, *fehlerfrei*. The suffix *-leer* means "empty of" and fits places and content: *menschenleer*, *inhaltsleer*. Sometimes both *-los* and *-frei* exist. Then *schmerzlos* says that something causes no pain, and *schmerzfrei* says that someone feels none. For example,
 
 :::{ol-examples}
 :presenters: sarah
@@ -264,10 +264,10 @@ Der Test war schmerzlos.
 
 ## *Nicht-* in compounds
 
-:::{subtitle} Nichtraucher & Nichtschwimmer
+:::{subtitle} „Nicht-“ in Zusammensetzungen
 :::
 
-The prefix *Nicht-* makes a {term}`compound noun` for a person or thing that lacks something: *der Nichtraucher*, *der Nichtschwimmer*, *die Nichtbeachtung*. The compound is written as one word. Before a name it takes a hyphen: *Nicht-EU-Bürger*. *Nichtamtlich* shows the same pattern with an adjective. These compounds are common on signs and in rules,
+The prefix *Nicht-* makes a {term}`compound noun` for a person who does not do something (*der Nichtraucher*, *der Nichtschwimmer*). It also names an act that is not done (*die Nichtbeachtung*). The compound is written as one word. Before an abbreviation it takes a hyphen: *Nicht-EU-Bürger*. *Nichtamtlich* shows the same pattern with an adjective. These compounds are common on signs and in rules. For example,
 
 :::{ol-examples}
 :presenters: roman
@@ -300,8 +300,8 @@ Sie sitzt im Nichtraucherbereich.
 Es gibt hier ein Becken für Nichtschwimmer.
 : There is a pool here for non-swimmers.
 
-Wir reservieren ein Nichtraucherabteil.
-: We're reserving a non-smoking compartment.
+Wir buchen ein Nichtraucherzimmer.
+: We're booking a non-smoking room.
 
 Ihr seid doch Nichtraucher, oder?
 : You don't smoke, do you?
