@@ -29,7 +29,7 @@ myst:
 | {stack}`angewiesen auf + Akk. \| reliant on`¹ | Ohne Auto bin ich {prep}`auf` den Bus angewiesen. |
 | {stack}`einverstanden mit + Dat. \| okay with, in agreement with` | Ich bin {prep}`mit` dem Termin einverstanden. |
 
-¹ Both mean "dependent". *Angewiesen auf* means you need it and can't do without.
+¹ Both mean "dependent". *Angewiesen auf* means needing it and not managing without it.
 
 :::{audio-examples}
 :track: b2/vocabulary/prepositional-adjectives-1

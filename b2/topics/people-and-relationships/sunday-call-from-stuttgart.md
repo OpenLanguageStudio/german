@@ -79,7 +79,7 @@ sam: Vielleicht komme ich einfach mal mit. Dann sage ich auch „gell“.
 
 ## What to listen for
 
-- *Moment, ich bin nicht aus dem Süden. Was heißt „gell“?* asks about one word and says why you need to ask.
+- *Moment, ich bin nicht aus dem Süden. Was heißt „gell“?* asks about one word and says why the question comes.
 - *Sagt man das nur da unten?* checks whether a form belongs to one region.
-- *Ich bin den Dialekt nicht gewohnt.* says why you need help, without blame.
+- *Ich bin den Dialekt nicht gewohnt.* says why help is needed, without blame.
 - *Du kommst zu Weihnachten, nicht wahr?* is the standard German for the southern question tag.
