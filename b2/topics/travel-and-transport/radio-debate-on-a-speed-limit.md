@@ -39,11 +39,11 @@ tobias: Hinzu kommt, dass der Verkehr bei gleichmäßiger Geschwindigkeit ruhige
 
 emilia: Herr Lehmann, Sie sehen das anders.
 : Mr Lehmann, you see it differently.
-max: Ja, ganz anders. Auf einem großen Teil der Strecken gilt doch längst ein Tempolimit. Auf den freien Abschnitten fahren die meisten ohnehin mit Augenmaß, und die Unfallursache ist selten die Geschwindigkeit allein.
-: Yes, quite differently. On a large part of the routes a speed limit has long applied anyway. On the open stretches most people drive sensibly anyway, and the cause of an accident is rarely speed alone.
+max: Ja, ganz anders. Auf einem großen Teil der Strecken gilt doch längst ein Tempolimit. Auf den freien Abschnitten fahren die meisten ohnehin mit Augenmaß und die Unfallursache ist selten die Geschwindigkeit allein.
+: Yes, quite differently. On a large part of the routes a speed limit already applies. On the open stretches most people drive sensibly anyway, and the cause of an accident is rarely speed alone.
 max: Man darf nicht vergessen, dass Freiheit auch zum Autofahren gehört. Wer sich an die Richtgeschwindigkeit hält, tut schon genug.
 : You must not forget that freedom is part of driving too. Anyone who keeps to the recommended speed is already doing enough.
-tobias: Da muss ich Ihnen widersprechen. Die Richtgeschwindigkeit ist nur eine Empfehlung, und viele fahren deutlich schneller.
+tobias: Da muss ich Ihnen widersprechen. Die Richtgeschwindigkeit ist nur eine Empfehlung und viele fahren deutlich schneller.
 : I have to contradict you there. The recommended speed is only a recommendation, and many drive considerably faster.
 max: Woher wissen Sie, dass es viele sind? Kann man das so verallgemeinern?
 : How do you know there are many? Can you generalise like that?
@@ -54,8 +54,8 @@ emilia: Wenn ich kurz einhaken darf: Herr Lehmann, Sie haben vorhin gesagt, dass
 : If I may cut in briefly: Mr Lehmann, you said earlier that speed is not the main cause. What are you getting at?
 max: Darauf, dass Ablenkung, Müdigkeit und zu wenig Abstand viel häufiger zu Unfällen führen. Ein Tempolimit löst dieses Problem nicht.
 : At the fact that distraction, tiredness and too little distance lead to accidents much more often. A speed limit does not solve that problem.
-tobias: Das stimmt schon, aber wer langsamer fährt, hat mehr Zeit zu reagieren. Im Prinzip sind wir uns also einig, dass es mehrere Ursachen gibt. Nur die Folgen werden eben bei jedem Tempo anders.
-: That is true, but anyone driving slower has more time to react. In principle we agree, then, that there are several causes. It is only that the consequences differ with every speed.
+tobias: Das stimmt schon, aber wer langsamer fährt, hat mehr Zeit zu reagieren. Im Prinzip sind wir uns also einig, dass es mehrere Ursachen gibt. Nur sind die Folgen bei hohem Tempo eben schwerer.
+: That is true, but anyone driving slower has more time to react. In principle we agree, then, that there are several causes. It is just that the consequences are more serious at high speed.
 max: Da ist schon was dran. Zugegeben, bei einem Unfall mit hundertachtzig ist die Wahrscheinlichkeit größer, dass jemand schwer verletzt wird. Aber das rechtfertigt noch keine Pflicht für alle.
 : There is something in that. Admittedly, in an accident at a hundred and eighty it is more likely that someone is seriously injured. But that doesn't yet justify an obligation for everyone.
 tobias: Ich verstehe Ihren Standpunkt, aber gerade deshalb sollte es eine Regel für alle geben.
@@ -72,13 +72,13 @@ max: Wie soll ich sagen … Das ist gar nicht so leicht zu beantworten. Ich gebe
 tobias: Sie haben vorhin gesagt, dass es um Freiheit geht. Wenn ich Sie richtig verstanden habe, meinen Sie, dass jeder selbst entscheiden soll. Aber ein Unfall betrifft immer auch andere.
 : Earlier you said that it is about freedom. If I understood you correctly, you mean everyone should decide for themselves. But an accident always affects others too.
 
-emilia: Dann fassen wir kurz zusammen: Beide sind sich einig, dass es mehrere Unfallursachen gibt und dass ein Tempolimit nicht alles löst. Uneinig sind Sie bei der Frage, ob eine feste Regel trotzdem sinnvoll ist.
+emilia: Dann fassen wir kurz zusammen: Sie sind sich beide einig, dass es mehrere Unfallursachen gibt und dass ein Tempolimit nicht alles löst. Uneinig sind Sie bei der Frage, ob eine feste Regel trotzdem sinnvoll ist.
 : Then let's sum up briefly: both of you agree that there are several causes of accidents and that a speed limit doesn't solve everything. You disagree on whether a fixed rule makes sense anyway.
-tobias: Unterm Strich überwiegen für mich die Vorteile, weil sie Leben schützen.
-: Bottom line, for me the advantages outweigh the disadvantages, because they protect lives.
+tobias: Unterm Strich überwiegen für mich die Vorteile, weil ein Tempolimit Leben schützt.
+: Bottom line, for me the advantages outweigh the disadvantages, because a speed limit protects lives.
 max: Für mich zählt am Ende, dass man Verantwortung nicht per Schild verordnen kann. Aber ich sehe, dass die Frage nicht einfach ist.
 : For me what counts in the end is that you can't order responsibility by sign. But I see that the question is not simple.
-emilia: Vielen Dank, Ihnen beiden. Eine Frage bleibt offen, und sie wird uns noch beschäftigen. Nach der Musik sprechen wir über Radwege.
+emilia: Vielen Dank, Ihnen beiden. Eine Frage bleibt offen und sie wird uns noch beschäftigen. Nach der Musik sprechen wir über Radwege.
 : Thank you both. One question remains open, and it will keep us busy. After the music we will talk about cycle paths.
 :::
 
@@ -93,4 +93,5 @@ emilia: Vielen Dank, Ihnen beiden. Eine Frage bleibt offen, und sie wird uns noc
 
 :::{related-articles}
 b2-topics-environment-2
+b2-topics-opinions-2
 :::
