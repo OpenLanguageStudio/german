@@ -65,7 +65,7 @@ Wenn die Wirtschaft wächst, bekomme ich mehr Aufträge.
 Im Radio hieß es gestern, die Konjunktur sei im Moment schwach.
 : On the radio yesterday they said the economic situation is weak at the moment.
 
-Die Wirtschaft ist im letzten Jahr kaum gewachsen, und viele Firmen sind vorsichtig geworden.
+Die Wirtschaft ist im letzten Jahr kaum gewachsen und viele Firmen sind vorsichtig geworden.
 : The economy hardly grew last year, and many firms have become cautious.
 
 Mein Umsatz hängt stark von der Konjunktur ab.
@@ -74,7 +74,7 @@ Mein Umsatz hängt stark von der Konjunktur ab.
 Im Sommer ist mein Umsatz gestiegen, weil viele Firmen neue Fotos für ihre Webseiten brauchten.
 : In the summer my turnover rose, because many firms needed new photos for their websites.
 
-Im Winter sinkt er meistens wieder, und dann rechne ich genau.
+Im Winter sinkt er meistens wieder und dann rechne ich genau.
 : In winter it usually falls again, and then I calculate carefully.
 
 Vom Umsatz bleibt aber nicht viel übrig, denn die Kosten laufen immer weiter.
@@ -89,7 +89,7 @@ Der Gewinn ist das, was am Ende übrig bleibt, nachdem alle Kosten bezahlt sind.
 Im ersten Jahr als Freiberufler habe ich keinen Gewinn gemacht.
 : In my first year as a freelancer I made no profit.
 
-Ich habe sogar einen Verlust gehabt, und meine Mutter hat mir heimlich Geld geliehen.
+Ich habe sogar einen Verlust gehabt und meine Mutter hat mir heimlich Geld geliehen.
 : I even had a loss, and my mother secretly lent me money.
 
 Seitdem schaue ich jeden Monat, ob die Kosten niedriger sind als der Umsatz.
@@ -113,7 +113,7 @@ Wenn die Nachfrage sinkt, sparen Firmen zuerst bei Fotos und Werbung.
 Das habe ich in der Krise vor ein paar Jahren erlebt.
 : I experienced that in the crisis a few years ago.
 
-In der Krise sind viele Aufträge ausgefallen, und mein Umsatz ist fast um die Hälfte geschrumpft.
+In der Krise sind viele Aufträge ausgefallen und mein Umsatz ist fast um die Hälfte geschrumpft.
 : In the crisis many jobs fell through, and my turnover shrank by almost half.
 
 Damals habe ich gelernt, dass man in guten Zeiten etwas zurücklegen muss.
@@ -122,7 +122,7 @@ Damals habe ich gelernt, dass man in guten Zeiten etwas zurücklegen muss.
 Eine Krise dauert oft länger, als man am Anfang denkt.
 : A crisis often lasts longer than you think at the start.
 
-Der Arbeitsmarkt war damals schwierig, und viele Leute haben ihre Stelle verloren.
+Der Arbeitsmarkt war damals schwierig und viele Leute haben ihre Stelle verloren.
 : The labour market was difficult back then, and many people lost their jobs.
 
 Heute ist der Arbeitsmarkt in vielen Berufen ganz anders, denn überall fehlen Fachkräfte.
@@ -140,7 +140,7 @@ Eine Fachkraft mit guter Ausbildung findet heute schnell eine Stelle.
 Ich kenne eine Firma, die seit einem Jahr zwei Fachkräfte sucht und niemanden findet.
 : I know a firm that has been looking for two skilled workers for a year and finds nobody.
 
-Dadurch kann die Firma weniger Aufträge annehmen, und das bremst das Wachstum.
+Dadurch kann die Firma weniger Aufträge annehmen und das bremst das Wachstum.
 : As a result the firm can take fewer orders, and that slows down growth.
 
 Wachstum ist nicht alles, aber ohne Wachstum gibt es weniger Arbeit.
@@ -170,7 +170,7 @@ Mein Freund Max arbeitet bei einer Agentur und erzählt mir viel über die Liefe
 Ein Lieferant, der zu spät liefert, kann eine ganze Produktion aufhalten.
 : A supplier who delivers late can hold up a whole production.
 
-Ich habe selbst einen Lieferanten für Fotopapier, und er hat die Preise zweimal erhöht.
+Ich habe selbst einen Lieferanten für Fotopapier und er hat die Preise zweimal erhöht.
 : I have a supplier for photo paper myself, and he has raised the prices twice.
 
 Jetzt vergleiche ich die Angebote von drei Lieferanten, bevor ich bestelle.
@@ -191,10 +191,10 @@ Seitdem ist mein Umsatz gewachsen, weil ich Aufträge annehmen kann, die vorher 
 Ich habe nie in Aktien investiert, weil ich lieber in meine Arbeit investiere.
 : I have never invested in shares, because I prefer to invest in my work.
 
-Eine Aktie ist ein Anteil an einer Firma, und ihr Preis kann steigen und sinken.
+Eine Aktie ist ein Anteil an einer Firma und ihr Preis kann steigen und sinken.
 : A share is a stake in a company, and its price can rise and fall.
 
-Wenn eine Aktie sinkt, verliert man Geld, und wenn sie steigt, macht man Gewinn.
+Wenn eine Aktie sinkt, verliert man Geld und wenn sie steigt, macht man Gewinn.
 : When a share falls you lose money, and when it rises you make a profit.
 
 Meine Mutter fragt mich oft, ob ich Aktien kaufen soll, aber ich rate ihr davon ab.
@@ -209,7 +209,7 @@ Im Radio sagen sie, das Wachstum werde im nächsten Jahr wieder steigen.
 Ob das stimmt, weiß ich nicht, aber ich plane lieber vorsichtig.
 : Whether that's true I don't know, but I'd rather plan carefully.
 
-Wenn die Konjunktur anzieht, steigt die Nachfrage, und dann haben alle in meiner Branche mehr zu tun.
+Wenn die Konjunktur anzieht, steigt die Nachfrage und dann haben alle in meiner Branche mehr zu tun.
 : When the economy picks up, demand rises, and then everyone in my line of business has more to do.
 
 Bis dahin halte ich meine Kosten niedrig und hoffe, dass kein Lieferant ausfällt.
