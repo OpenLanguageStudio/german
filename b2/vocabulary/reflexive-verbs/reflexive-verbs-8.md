@@ -58,7 +58,7 @@ Ich habe mich schon in der neunten Klasse für die Schülerzeitung engagiert.
 : I got involved in the school newspaper as early as ninth grade.
 
 Sie engagierte sich schon als Kind für Tiere.
-: Even as a child she was involved for animals.
+: Even as a child she campaigned for animals.
 
 Wir hatten uns monatelang für den neuen Fußballplatz engagiert.
 : We had campaigned for the new football pitch for months.
@@ -211,7 +211,7 @@ Es stellt sich bald heraus, wer recht hat.
 : It will soon turn out who is right.
 
 Das stellt sich morgen heraus.
-: That will turn out tomorrow.
+: That will become clear tomorrow.
 
 Die Vorwürfe stellen sich als falsch heraus.
 : The accusations turn out to be false.
