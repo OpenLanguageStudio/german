@@ -147,7 +147,7 @@ Wir ziehen Konsequenzen aus dem Fehler.
 
 ## Negating with *kein* or *nicht*
 
-The phrase decides how it is negated. A phrase with an {term}`indefinite article` or no article takes *kein*: *eine Entscheidung treffen* becomes *keine Entscheidung treffen*, and *Rücksicht nehmen* becomes *keine Rücksicht nehmen*. A phrase with a {term}`preposition` and a fixed article takes *nicht*: *in Frage kommen* becomes *nicht in Frage kommen*. The general rule is on the [negation page](#a1-grammar-sentence-structure-negation) {level}`A1`,
+The general rule is on the [negation page](#a1-grammar-sentence-structure-negation) {level}`A1`. With a noun-verb phrase, the phrase decides how it is negated. A phrase with an {term}`indefinite article` or no article takes *kein*: *eine Entscheidung treffen* becomes *keine Entscheidung treffen*, and *Rücksicht nehmen* becomes *keine Rücksicht nehmen*. A phrase built on a {term}`preposition` takes *nicht*, with or without an article. *In Frage kommen* becomes *nicht in Frage kommen*, and *zur Verfügung stehen* becomes *nicht zur Verfügung stehen*,
 
 :::{ol-examples}
 :presenters: sam
@@ -270,7 +270,7 @@ Das Thema kommt morgen zur Sprache.
 
 ## Phrase or simple verb
 
-Written German, and meetings that follow a formal agenda, prefer the phrase: *eine Entscheidung treffen*, *zur Diskussion stellen*, *in Betracht ziehen*. When [taking part in a meeting](#b2-how-to-take-part-in-a-meeting), the phrases sound organised and careful. In speech between friends the simple verb is often more natural: *Wir entscheiden das später* instead of *Wir treffen die Entscheidung später*.
+Written German, and meetings that follow a formal agenda, prefer the phrase: *eine Entscheidung treffen*, *zur Diskussion stellen*, *in Betracht ziehen*. The phrases make a speaker sound organised and careful when [taking part in a meeting](#b2-how-to-take-part-in-a-meeting). In speech between friends the simple verb is often more natural: *Wir entscheiden das später* instead of *Wir treffen die Entscheidung später*.
 
 Some phrases have no simple verb at all. *In Frage kommen* and *in Kauf nehmen* are used in speech and in writing. The phrase is also the form to use when the noun needs an adjective or a number, as in *zwei wichtige Entscheidungen treffen*. This is the same pull toward nouns as in [nominalisation](#b2-grammar-nominalisierung).
 
@@ -285,7 +285,7 @@ In a noun-verb phrase the noun carries the meaning: *eine Entscheidung treffen*,
 
 - Many phrases mean the same as one verb: *eine Frage stellen* is *fragen*. The noun can take an adjective.
 - Some phrases have a meaning of their own: *in Frage kommen*, *zur Sprache bringen*, *in Kauf nehmen*.
-- A phrase with an indefinite article or no article takes *kein*, and a phrase with a preposition and a fixed article takes *nicht*.
+- A phrase with an indefinite article or no article takes *kein*. A phrase built on a preposition takes *nicht*.
 - *Stellen* and *bringen* name the act, *stehen* and *kommen* name the state or the change: *zur Diskussion stellen*, *zur Diskussion stehen*.
 - Phrases suit writing and formal meetings. In speech the simple verb is often more natural.
 :::
