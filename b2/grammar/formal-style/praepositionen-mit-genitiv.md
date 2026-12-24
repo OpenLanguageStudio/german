@@ -69,8 +69,8 @@ Sie bleibt aufgrund ihrer Krankheit zu Hause.
 Es dauert aufgrund der Bauarbeiten länger.
 : It takes longer because of the roadworks.
 
-Wir kommen infolge der Verspätung zu spät an.
-: We arrive late as a result of the delay.
+Wir verpassen infolge der Verspätung den Anschluss.
+: We miss our connection as a result of the delay.
 
 Ihr gewinnt dank eurer Erfahrung den Auftrag.
 : You win the contract thanks to your experience.
@@ -198,8 +198,8 @@ Ihr kommt anstelle des Chefs zur Sitzung.
 Sie kaufen statt eines Autos ein Fahrrad.
 : They're buying a bicycle instead of a car.
 
-Statt eines Hotels buche ich ein kleines Zimmer.
-: Instead of a hotel, I'm booking a small room.
+Statt eines Hotels buche ich eine Ferienwohnung.
+: Instead of a hotel, I'm booking a holiday flat.
 
 Anstelle des Direktors begrüßt uns die Sekretärin.
 : Instead of the director, the secretary welcomes us.
@@ -273,7 +273,7 @@ Außerhalb des Ortes gibt es keine Läden.
 
 ## *von* + dative
 
-When the genitive does not show, *von* with the {term}`dative <dative case>` takes over. With an article or a possessive the genitive shows, and *von* is not needed: *aufgrund der Probleme*. A {term}`plural` noun without an article has no genitive ending, so *aufgrund Problemen* is wrong and *aufgrund von Problemen* is right. Place names often take *von* too, as in *außerhalb von Berlin*. Formal writing also uses the genitive *außerhalb Berlins*,
+When the genitive does not show, *von* with the {term}`dative <dative case>` takes over. With an article or a possessive the genitive shows, and *von* is not needed: *aufgrund der Probleme*. A {term}`plural` noun without an article has no genitive ending, so *aufgrund Problemen* is wrong and *aufgrund von Problemen* is right. Formal writing can give a place name the genitive, as in *außerhalb Berlins*. Everyday German more often uses *von* with a place name too,
 
 :::{ol-examples}
 :presenters: emilia
