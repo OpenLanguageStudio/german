@@ -14,13 +14,13 @@ myst:
 (b2-how-to-decide-between-options)=
 # Decide between options
 
-To decide between options in German, think the choice through aloud. You set out the options, compare them, say what the decision depends on and admit when you are torn. At the end you announce the decision.
+To decide between options in German, the speaker thinks the choice through aloud. The options are set out and compared, the speaker says what the decision depends on, admits being torn and at the end announces the decision.
 
-Two job offers, a move or a choice of course are typical cases. Explaining a choice that is already made is in [Explain a choice](#a2-how-to-explain-a-choice) {level}`A2`, with *Ich habe mich für … entschieden, weil …*. Asking others for their view is in [Give advice](#a2-how-to-give-advice) {level}`A2`. Agreeing a plan with other people is in [Negotiate a plan](#b2-how-to-negotiate-a-plan).
+Two job offers, a move or a choice of course are typical cases. Explaining a choice that is already made is in [Explain a choice](#a2-how-to-explain-a-choice) {level}`A2`, with *Ich habe mich für … entschieden, weil …*. Asking others for advice is in [Give advice](#a2-how-to-give-advice) {level}`A2`. Agreeing a plan with other people is in [Negotiate a plan](#b2-how-to-negotiate-a-plan).
 
 ## Setting out the options
 
-A decision starts with a statement of the choice. *Ich stehe vor der Entscheidung, ob …* says that a decision has to be made, and the *ob* {term}`clause` names it. *Zur Wahl stehen … und …* lists the two options. Goals and purposes behind a choice, such as *um … zu*, are in [Talk about goals and purpose](#b1-how-to-talk-about-goals-and-purpose) {level}`B1`.
+A decision starts with a statement of the choice. *Ich stehe vor der Entscheidung, ob …* says that a decision has to be made, and the *ob* {term}`clause` names it. *Zur Wahl stehen … und …* lists the two options.
 
 | Phrase | Notes |
 |---|---|
@@ -95,17 +95,17 @@ Each option has pluses and minuses. A trade-off is said with *dafür*: *Mehr Gel
 | Phrase | Notes |
 |---|---|
 | {stack}`mehr …, dafür weniger … \| more …, but in return less …` | *dafür* is an adverb; the verb is second after it |
-| {stack}`Während … , ist … \| Whereas … , … is …` | *während* sends the verb to the end of its clause |
+| {stack}`Während …, ist … \| Whereas …, … is …` | *während* sends the verb to the end of its clause |
 | {stack}`weder … noch … \| neither … nor …` | rules out both; no *nicht* is added |
 | {stack}`Wenn ich … nehme, hätte ich … \| If I take …, I'd have …` | *hätte* is the *Konjunktiv II* of *haben* |
 
 :::{ol-examples}
 :presenters: sarah
-Die Stelle in der Klinik bringt mehr Geld, dafür habe ich weniger Zeit für Patienten.
-: The position at the clinic brings more money, but in return I have less time for patients.
+Eine größere Praxis bringt mehr Geld, dafür habe ich weniger Zeit für Patienten.
+: A bigger practice brings more money, but in return I have less time for patients.
 
-Wenn ich die Praxis übernehme, hätte ich mehr Freiheit.
-: If I take over the practice, I'd have more freedom.
+Wenn ich die größeren Räume nehme, hätte ich mehr Platz.
+: If I take the bigger rooms, I'd have more space.
 :::
 
 :::{audio-examples}
@@ -116,8 +116,8 @@ Wenn ich die Praxis übernehme, hätte ich mehr Freiheit.
 :title-en: Comparing the options
 :tags: comparing, plans and invitations
 
-Die Stelle in der Klinik bringt mehr Geld, dafür habe ich weniger Zeit für Patienten.
-: The position at the clinic brings more money, but in return I have less time for patients.
+Eine größere Praxis bringt mehr Geld, dafür habe ich weniger Zeit für Patienten.
+: A bigger practice brings more money, but in return I have less time for patients.
 
 Die eine Wohnung ist größer, dafür ist sie weiter weg.
 : One flat is bigger, but in return it is further away.
@@ -131,8 +131,8 @@ Weniger Verantwortung, dafür mehr Freizeit.
 Während die Stelle in Hamburg sicher ist, ist die in Berlin spannender.
 : Whereas the position in Hamburg is secure, the one in Berlin is more exciting.
 
-Während die Klinik viele Kollegen hat, arbeite ich in der Praxis fast allein.
-: Whereas the clinic has many colleagues, I work almost alone in the practice.
+Während die alten Räume günstig sind, sind die neuen viel heller.
+: Whereas the old rooms are cheap, the new ones are much brighter.
 
 Während Hamburg am Wasser liegt, haben wir hier die Familie.
 : Whereas Hamburg is on the water, we have the family here.
@@ -146,11 +146,11 @@ Weder das Gehalt noch die Lage überzeugt mich bei dem Angebot.
 Ich will weder umziehen noch den Job wechseln.
 : I want neither to move nor to change jobs.
 
-Wenn ich die Praxis übernehme, hätte ich mehr Freiheit.
-: If I take over the practice, I'd have more freedom.
+Wenn ich die größeren Räume nehme, hätte ich mehr Platz.
+: If I take the bigger rooms, I'd have more space.
 
-Wenn ich in der Klinik bleibe, hätte ich ein festes Gehalt.
-: If I stay at the clinic, I'd have a fixed salary.
+Wenn ich in den alten Räumen bleibe, hätte ich weniger Kosten.
+: If I stay in the old rooms, I'd have lower costs.
 
 Wenn ich nach Hamburg gehe, hätte ich einen kürzeren Weg zum Meer.
 : If I go to Hamburg, I'd have a shorter way to the sea.
@@ -232,11 +232,11 @@ Darüber entscheide ich, wenn ich mehr weiß.
 
 ## Being torn
 
-Admitting doubt is normal, and German has several ways. *Ich schwanke noch zwischen … und …* is the direct one. *Ich bin hin- und hergerissen* is warmer and says the pull goes both ways. *Die Entscheidung fällt mir schwer* is a calm, factual way to say it is hard. Both of the first two take *zwischen* with the {term}`dative case`: *zwischen dem Job und dem Studium*.
+Admitting doubt is normal, and German has several ways. *Ich schwanke noch zwischen … und …* is the direct one. *Ich bin hin- und hergerissen* is warmer and says the pull goes both ways. *Die Entscheidung fällt mir schwer* is a calm, factual way to say it is hard. *Zwischen* names the two options and takes the {term}`dative case` here: *zwischen dem Job und dem Studium*.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich schwanke noch zwischen … und … \| I'm still wavering between … and …` | *zwischen* takes the dative when it names two options |
+| {stack}`Ich schwanke noch zwischen … und … \| I'm still wavering between … and …` | *zwischen* takes the dative here |
 | {stack}`Ich bin hin- und hergerissen. \| I'm torn.` | a set phrase; often with *zwischen* |
 | {stack}`Die Entscheidung fällt mir schwer. \| The decision is hard for me.` | *schwerfallen*: *mir* is the dative |
 | {stack}`Ich kann mich nicht entscheiden. \| I can't make up my mind.` | the plain version |
@@ -308,7 +308,7 @@ At the end, a decision needs a reason that tips the scale. *Den Ausschlag gibt f
 | Phrase | Notes |
 |---|---|
 | {stack}`Den Ausschlag gibt für mich … \| What tips it for me is …` | *der Ausschlag* is the tipping point; the reason follows |
-| {stack}`Ich muss noch eine Nacht darüber schlafen. \| I need to sleep on it.` | an idiom, said literally |
+| {stack}`Ich muss noch eine Nacht darüber schlafen. \| I need to sleep on it.` | an idiom; literally "sleep a night on it" |
 | {stack}`Ich habe mich dazu entschlossen, … zu … \| I've decided to …` | *dazu* points to the *zu* clause |
 | {stack}`Ich habe mich entschieden: … \| I've decided: …` | the plain version, with a colon |
 
