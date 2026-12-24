@@ -14,17 +14,17 @@ myst:
 (b2-how-to-have-a-job-interview)=
 # Have a job interview
 
-A job interview in German is a conversation with a set order. The interviewer asks why you applied, what you bring and what your weaknesses are. Later the talk turns to salary and a start date, and then you ask your own questions.
+A job interview in German is a conversation with a set order. The interviewer asks why the candidate applied, what they bring and what their weaknesses are.
 
-The facts of a CV, such as jobs held and courses taken, are in [Talk about education and career](#a2-how-to-talk-about-education-and-career) {level}`A2`. This page is about making the case for yourself and answering what comes back. Interviews use *Sie* throughout, and the interviewer's side is in its own section, so the candidate's lines and the interviewer's lines stay apart.
+Later the talk turns to salary and a start date, and then the candidate asks their own questions. The facts of a CV, such as jobs held and courses taken, are in [Talk about education and career](#a2-how-to-talk-about-education-and-career) {level}`A2`. This page is about making a case and answering what comes back. Interviews use *Sie* throughout, and the interviewer's side is in its own section, so the candidate's lines and the interviewer's lines stay apart.
 
 ## Background and motivation
 
-Most interviews start with a request: tell us about yourself and why you applied. *Ich bringe Erfahrung in … mit* names what you can already do. *In meiner jetzigen Position …* or *In meiner letzten Position …* turns to the present job or the one just ended. The verb *mitbringen* is {term}`separable verb <separable verb>`, so *mit* goes to the end: *Ich bringe viel Erfahrung in der Pflege mit*.
+Most interviews start with a request: tell us about yourself and why you applied. *Ich bringe Erfahrung in … mit* names what the candidate can already do. *In meiner jetzigen Position …* or *In meiner letzten Position …* turns to the present job or the one just ended. The verb *mitbringen* is a {term}`separable verb`, so *mit* goes to the end: *Ich bringe viel Erfahrung in der Pflege mit*.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich bringe Erfahrung in … mit. \| I bring experience in … .` | *mit* goes to the end; *in* plus dative: *in der Pflege* |
+| {stack}`Ich bringe Erfahrung in … mit. \| I bring experience in …` | *mit* goes to the end; *in* plus dative: *in der Pflege* |
 | {stack}`In meiner jetzigen Position … \| In my current position …` | *jetzig* is "present"; *Position* takes the dative after *in* |
 | {stack}`In meiner letzten Position … \| In my last position …` | for a job that has ended |
 | {stack}`Ich habe mich beworben, weil … \| I applied because …` | *sich bewerben um* names the job |
@@ -62,8 +62,8 @@ Ich bringe auch Erfahrung in der Leitung eines Teams mit.
 Ich bringe gute Kenntnisse in der Dokumentation mit.
 : I bring good knowledge of documentation.
 
-In meiner jetzigen Position arbeite ich auf einer Station mit 30 Betten.
-: In my current position I work on a ward with 30 beds.
+In meiner jetzigen Position leite ich das Team einer Arztpraxis.
+: In my current position I lead the team at a doctor's practice.
 
 In meiner jetzigen Position bin ich für die Einarbeitung neuer Kollegen zuständig.
 : In my current position I'm responsible for training new colleagues.
@@ -92,20 +92,20 @@ Mich reizt vor allem die Arbeit mit Menschen.
 
 ## Strengths and weaknesses
 
-Two questions are almost certain: your strength and your weakness. *Meine Stärke liegt darin, … zu …* names a strength with *zu* plus an {term}`infinitive`: *Meine Stärke liegt darin, ruhig zu bleiben*. For a weakness, the usual answer is a small one with a plan: *Eine meiner Schwächen ist …, aber ich arbeite daran*. A real weakness is fine, as long as the answer shows what you do about it.
+Two questions are almost certain: strengths and weaknesses. *Meine Stärke liegt darin, … zu …* names a strength with *zu* plus an {term}`infinitive`: *Meine Stärke liegt darin, ruhig zu bleiben*. For a weakness, the usual answer is a small one with a plan: *Eine meiner Schwächen ist …, aber ich arbeite daran*. A real weakness is fine, as long as the answer shows what the candidate does about it.
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Meine Stärke liegt darin, … zu … \| My strength lies in …ing.` | *zu* plus infinitive after a comma |
 | {stack}`Ich bin besonders gut darin, … zu … \| I'm particularly good at …ing.` | the same pattern, less formal |
 | {stack}`Eine meiner Schwächen ist …, aber ich arbeite daran. \| One of my weaknesses is …, but I'm working on it.` | *eine meiner* plus plural: *Schwächen* |
-| {stack}`Ich neige dazu, … \| I tend to …` | a gentle way to admit a habit |
+| {stack}`Ich neige dazu, … zu … \| I tend to …` | a gentle way to admit a habit |
 | {stack}`Dafür habe ich mir … angewöhnt. \| For that I've got into the habit of …` | shows the remedy |
 
 :::{ol-examples}
 :presenters: max
-Meine Stärke liegt darin, Ideen schnell zu zeigen.
-: My strength lies in showing ideas quickly.
+Meine Stärke liegt darin, Ideen schnell sichtbar zu machen.
+: My strength lies in making ideas visible quickly.
 
 Eine meiner Schwächen ist, dass ich ungeduldig bin, aber ich arbeite daran.
 : One of my weaknesses is that I'm impatient, but I'm working on it.
@@ -119,8 +119,8 @@ Eine meiner Schwächen ist, dass ich ungeduldig bin, aber ich arbeite daran.
 :title-en: Strengths and weaknesses
 :tags: work, formal
 
-Meine Stärke liegt darin, Ideen schnell zu zeigen.
-: My strength lies in showing ideas quickly.
+Meine Stärke liegt darin, Ideen schnell sichtbar zu machen.
+: My strength lies in making ideas visible quickly.
 
 Meine Stärke liegt darin, mich in andere hineinzuversetzen.
 : My strength lies in putting myself in other people's shoes.
@@ -161,7 +161,7 @@ Ich bitte auch früh um Rückmeldung.
 
 ## Tricky questions
 
-Interviewers may ask about a gap in the CV or why you are leaving a job. The answer is short, true and turned to the future. *Ich suche eine neue Herausforderung* works for leaving a job. A gap is explained in a sentence: what happened, what you did and what you want now. Complaining about a former employer usually counts against the candidate.
+Interviewers may ask about a gap in the CV or why the candidate is leaving a job. The answer is short, true and turned to the future. *Ich suche eine neue Herausforderung* works for leaving a job. A gap is explained in a sentence: what happened, what the candidate did and what they want now. Complaining about a former employer usually counts against the candidate.
 
 | Phrase | Notes |
 |---|---|
@@ -191,7 +191,7 @@ In dieser Zeit habe ich ein Praktikum im Ausland gemacht.
 : During that time I did an internship abroad.
 
 In dieser Zeit habe ich mich weitergebildet.
-: During that time I trained further.
+: During that time I did further training.
 
 In dieser Zeit habe ich mich um meine Familie gekümmert.
 : During that time I looked after my family.
@@ -304,7 +304,7 @@ Wir melden uns in der nächsten Woche bei Ihnen.
 
 ## Salary, start date and closing questions
 
-Near the end, two practical points come up. *Ich stelle mir ein Bruttojahresgehalt von … vor* names a salary, and *Ich habe eine Kündigungsfrist von … Monaten* says how soon you can start. At the end the candidate asks questions too. *Wie sieht ein typischer Arbeitstag aus?* shows interest in the work. *Wann kann ich mit einer Rückmeldung rechnen?* asks about the next step.
+Near the end, two practical points come up. *Ich stelle mir ein Bruttojahresgehalt von … vor* names a salary, and *Ich habe eine Kündigungsfrist von … Monaten* says how soon the candidate can start. At the end the candidate asks questions too. *Wie sieht ein typischer Arbeitstag aus?* shows interest in the work. *Wann kann ich mit einer Rückmeldung rechnen?* asks about the next step.
 
 :::{culture-note}
 In Germany a salary is usually given as gross per year (*brutto*). The notice period (*die Kündigungsfrist*) is often three months, but contracts vary.
@@ -344,8 +344,8 @@ Ich stelle mir ein Bruttojahresgehalt zwischen 55.000 und 60.000 Euro vor.
 Ich stelle mir ein Gehalt vor, das zu meiner Erfahrung passt.
 : I'm thinking of a salary that fits my experience.
 
-Darüber bin ich gesprächsbereit.
-: I'm open to discussing that.
+Darüber können wir gern sprechen.
+: I'm happy to discuss that.
 
 Ich habe eine Kündigungsfrist von drei Monaten.
 : I have a notice period of three months.
