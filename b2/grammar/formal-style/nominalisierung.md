@@ -88,7 +88,7 @@ Die Folge des Streiks ist eine lange Wartezeit.
 
 ## The subject becomes a genitive
 
-In a verbal sentence the verb has a subject: *Der Körper reagiert*. As a noun, the verb stands in front, and its subject moves behind it in the {term}`genitive`: *die Reaktion des Körpers*. The whole phrase can then be the subject or object of a new sentence,
+In a verbal sentence the verb has a subject: *Der Körper reagiert*. As a noun, the verb stands in front, and its subject moves behind it in the {term}`genitive`: *die Reaktion des Körpers*. A {term}`pronoun` subject becomes a possessive in front of the noun instead: *er kommt an* becomes *seine Ankunft*. The whole phrase can then be the subject or object of a new sentence,
 
 :::{ol-examples}
 :presenters: maria
@@ -388,14 +388,14 @@ Zur Vorbereitung auf die Prüfung lerne ich jeden Tag.
 (b2-grammar-nominalisierung-style)=
 ## Verbal or nominal style
 
-Whether to use verbal or {term}`nominal style` depends on who reads or listens. Nominal style suits text that is read slowly and more than once: reports, formal letters, lectures and news. News reports pack their facts into long noun phrases, so nominal style is what a learner meets when they [follow the news](#b2-how-to-follow-the-news). A formal [talk](#b2-how-to-give-a-talk) uses them for short, dense points. [Noun-verb phrases](#b2-grammar-nomen-verb-verbindungen) such as *Kritik üben* belong to the same style.
+Whether to use verbal or {term}`nominal style` depends on who reads or listens. Nominal style suits text that is read slowly and more than once: reports, formal letters, lectures and news. News reports pack their facts into long noun phrases, so nominal style is what a learner meets when they [follow the news](#b2-how-to-follow-the-news). A formal [talk](#b2-how-to-give-a-talk) uses noun phrases for short, dense points. [Noun-verb phrases](#b2-grammar-nomen-verb-verbindungen) such as *Kritik üben* belong to the same style.
 
 A noun phrase gives no tense and no subject. *Nach dem Abschluss des Studiums* leaves the reader to work out who finished and when. That is fine in a report. It is stiff in speech or in a message to a friend, where *Nachdem ich fertig war, habe ich dich angerufen* is natural.
 
 ## Summary
 
 :::{important}
-A verb becomes a noun and a connector becomes a preposition. The subject or object moves behind the noun in the {term}`genitive <genitive case>`: *nachdem ich angekommen war* becomes *nach meiner Ankunft*.
+A verb becomes a noun and a connector becomes a preposition. The subject or object moves behind the noun in the {term}`genitive <genitive case>`: *nachdem die Gäste angekommen waren* becomes *nach der Ankunft der Gäste*.
 :::
 
 :::{admonition} Key points
