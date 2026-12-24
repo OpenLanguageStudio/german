@@ -11,7 +11,7 @@ This section holds the five tools of that style, and this page shows what they d
 
 ## One statement, two styles
 
-A verbal sentence says who does what and why. The nominal version packs the same facts into noun phrases. The facts stay the same. The sentence reads like a report. For example,
+A verbal sentence says who does what and why. The nominal version packs the same facts into noun phrases. The sentence reads like a report. For example,
 
 | Style | Sentence |
 |---|---|
