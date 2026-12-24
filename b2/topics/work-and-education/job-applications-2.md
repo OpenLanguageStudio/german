@@ -90,14 +90,14 @@ Für die Eignung zählt nicht nur das Zeugnis, sondern auch der Eindruck im Gesp
 Ich glaube, dass ich mich für diese Stelle eigne, weil ich schon im Team gearbeitet habe.
 : I think I'm suited to this job, because I have already worked in a team.
 
-Die Firma sucht Leute, die sich für flexible Arbeitszeiten eignen.
-: The firm is looking for people who are suited to flexible working hours.
+Die Firma sucht Leute, die sich für die Arbeit mit Kunden eignen.
+: The firm is looking for people who are suited to working with clients.
 
 Was bringe ich mit? Ich bringe Neugier, Ausdauer und gute Programmierkenntnisse mit.
 : What do I bring? I bring curiosity, persistence and good programming skills.
 
-Im Studium habe ich viel mitgebracht, was andere erst im Beruf lernen.
-: In my studies I brought with me a lot that others only learn on the job.
+Aus dem Studium habe ich viel mitgebracht, was andere erst im Beruf lernen.
+: From my studies I have brought a lot that others only learn on the job.
 
 Eine meiner Stärken ist, dass ich Probleme ruhig angehe.
 : One of my strengths is that I approach problems calmly.
@@ -132,13 +132,13 @@ Ich weiß, dass ich mich auch in der neuen Firma erst einarbeiten muss.
 Die Probezeit dauert in den meisten Firmen sechs Monate.
 : The probation period lasts six months in most firms.
 
-In der Probezeit kann man schneller kündigen, und das gilt für beide Seiten.
+In der Probezeit kann man schneller kündigen und das gilt für beide Seiten.
 : During probation you can give notice more quickly, and that applies to both sides.
 
 Ich habe keine Angst vor der Probezeit, weil ich gern zeige, was ich kann.
 : I'm not afraid of the probation period, because I like to show what I can do.
 
-Wichtig ist auch das Gehalt, und darüber spricht man am Ende des Gesprächs.
+Wichtig ist auch das Gehalt und darüber spricht man am Ende des Gesprächs.
 : The salary is important too, and you talk about it at the end of the interview.
 
 Meine Gehaltsvorstellung habe ich vorher mit anderen Absolventen verglichen.
@@ -156,7 +156,7 @@ Ich möchte nicht zu hart verhandeln, aber ich lasse mich auch nicht unter Wert 
 Man hat mir geraten, in Ruhe zu verhandeln und nicht gleich Ja zu sagen.
 : I was advised to negotiate calmly and not say yes straight away.
 
-Bei Anpfiff habe ich über meinen Stundenlohn verhandelt, und das hat geklappt.
+Bei Anpfiff habe ich über meinen Stundenlohn verhandelt und das hat geklappt.
 : At Anpfiff I negotiated my hourly wage, and it worked.
 
 Als Berufseinsteiger hofft man auf einen Aufstieg, aber der kommt nicht von allein.
@@ -177,14 +177,14 @@ Zu den Unterlagen gehören auch Referenzen von früheren Arbeitgebern.
 Als Referenz kann ich meinen Chef bei Anpfiff nennen, der mich gut kennt.
 : As a reference I can name my boss at Anpfiff, who knows me well.
 
-Ein Arbeitszeugnis bekommt man am Ende eines Jobs, und es enthält Noten für die Leistung.
-: You get an employer's reference letter at the end of a job, and it contains grades for your performance.
+Ein Arbeitszeugnis bekommt man am Ende eines Jobs und darin wird die Leistung bewertet.
+: You get an employer's reference letter at the end of a job, and your performance is assessed in it.
 
 Ein Arbeitszeugnis klingt freundlich, aber manche Sätze haben eine versteckte Bedeutung.
 : An employer's reference letter sounds friendly, but some sentences have a hidden meaning.
 
-Ich habe schon zwei Arbeitszeugnisse von Praktika, und beide sind gut.
-: I already have two reference letters from internships, and both are good.
+Am Ende meiner Zeit bei Anpfiff bekomme ich auch ein Arbeitszeugnis. Ich hoffe, es wird gut.
+: At the end of my time at Anpfiff I'll get a reference letter too. I hope it will be good.
 
 Vor dem Gespräch habe ich mich genau über die Firma informiert.
 : Before the interview I found out exactly about the firm.
@@ -201,7 +201,7 @@ Vielleicht frage ich am Ende, wie die Einarbeitung abläuft.
 Wenn man mich nach meiner größten Stärke fragt, nenne ich lieber ein konkretes Projekt als ein großes Wort.
 : If I'm asked about my biggest strength, I'd rather name a concrete project than a big word.
 
-Gestern habe ich mit Sam geübt, und er hat mich nach meiner Schwäche gefragt.
+Gestern habe ich mit Sam geübt und er hat mich nach meiner Schwäche gefragt.
 : Yesterday I practised with Sam, and he asked me about my weakness.
 
 Ich habe geantwortet, dass ich manchmal zu viele Dinge gleichzeitig anfange.
