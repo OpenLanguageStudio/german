@@ -14,7 +14,7 @@ myst:
 (b2-how-to-claim-compensation)=
 # Claim compensation
 
-To claim compensation in German, a case is set out in a few firm steps: what is owed, the proof, a deadline, what comes next and how far the claimant will give way. A withheld deposit, damage in a flat and a ruined holiday all work the same way.
+To claim compensation in German, a case is set out in a few firm steps. It says what is owed, gives the proof, sets a deadline, says what comes next and states how far the claimant will give way. A withheld deposit, damage in a flat and a ruined holiday all work the same way.
 
 A first complaint comes before this. *Ich möchte mich beschweren* is in [Make a complaint](#b1-how-to-make-a-complaint) {level}`B1`. *Habe ich Anspruch auf …?* for a delayed trip is in [Deal with travel trouble](#b1-how-to-deal-with-travel-trouble) {level}`B1`. The price talk that can follow is in [Negotiate a price](#b2-how-to-negotiate-a-price).
 
