@@ -14,7 +14,7 @@ myst:
 (b2-how-to-take-part-in-a-meeting)=
 # Take part in a meeting
 
-To take part in a meeting in German, you do more than listen. You report where your work stands, raise concerns, cut in at the right moment and agree who does what by when.
+To take part in a meeting in German, listening is not enough. Each person reports where their work stands, raises concerns, cuts in at the right moment and agrees who does what by when.
 
 Here the aim is to move the work along in a team meeting or a project call. Teams in Germany often say *du*, so the notes say where a form changes. The basics are in [Plan an activity together](#a2-how-to-plan-an-activity-together) {level}`A2` (*Wer kümmert sich um …?*) and [Join a discussion](#b1-how-to-join-a-discussion) {level}`B1` (*Darf ich Sie kurz unterbrechen?*).
 
@@ -102,7 +102,6 @@ Business German also has fixed {term}`noun-verb phrases <noun-verb phrase>`: *zu
 | {stack}`Ich möchte etwas zur Sprache bringen. \| I'd like to raise something.` | *zur Sprache bringen* opens a topic |
 | {stack}`Wir sollten das Projekt in Angriff nehmen. \| We should get started on the project.` | *in Angriff nehmen* means to start |
 | {stack}`Ich möchte einen Vorschlag zur Diskussion stellen. \| I'd like to put a proposal up for discussion.` | *zur Diskussion stellen* invites comment |
-| {stack}`Mein Vorschlag wäre … \| My suggestion would be …` | a proposal with *wäre*, polite |
 
 :::{ol-examples}
 :presenters: tobias
@@ -151,12 +150,6 @@ Ich möchte einen Vorschlag zur Diskussion stellen.
 Ich stelle den Zeitplan zur Diskussion.
 : I'm putting the schedule up for discussion.
 
-Mein Vorschlag wäre, die Arbeit aufzuteilen.
-: My suggestion would be to split the work up.
-
-Mein Vorschlag wäre, dass wir uns wöchentlich treffen.
-: My suggestion would be that we meet weekly.
-
 Was meint ihr dazu?
 : What do you think about that?
 
@@ -174,7 +167,6 @@ Meetings move fast, so a polite cut-in is useful. *Darf ich da kurz einhaken?* m
 | {stack}`Darf ich kurz etwas ergänzen? \| May I add something quickly?` | adds to the speaker's point |
 | {stack}`Dazu würde ich gern etwas sagen. \| I'd like to say something on that.` | a more formal cut-in |
 | {stack}`Entschuldigung, bitte sprechen Sie weiter. \| Sorry, please carry on.` | gives the floor back; with *du*: *sprich weiter* |
-| {stack}`Lassen Sie mich bitte ausreden. \| Please let me finish.` | defends the floor; polite but firm |
 
 :::{ol-examples}
 :presenters: max
@@ -253,8 +245,8 @@ A meeting is worth little without agreed next steps. *Bis wann kann das erledigt
 Bis wann kann das erledigt sein?
 : By when can that be done?
 
-Die Zuständigkeit liegt bei Tobias.
-: Tobias is responsible for it.
+Die Zuständigkeit liegt bei Lukas.
+: Lukas is responsible for it.
 :::
 
 :::{audio-examples}
@@ -283,8 +275,8 @@ Das kann bis Ende der Woche erledigt sein.
 Das schaffen wir bis zum Fünfzehnten.
 : We'll manage that by the fifteenth.
 
-Die Zuständigkeit liegt bei Tobias.
-: Tobias is responsible for it.
+Die Zuständigkeit liegt bei Lukas.
+: Lukas is responsible for it.
 
 Die Zuständigkeit liegt beim Team in München.
 : The team in Munich is responsible for it.
@@ -298,8 +290,8 @@ Wer übernimmt das?
 Das übernehme ich.
 : I'll take that on.
 
-Dann halten wir fest: Tobias schickt die Zahlen bis Freitag.
-: Then let's note: Tobias sends the figures by Friday.
+Dann halten wir fest: Lukas schickt die Zahlen bis Freitag.
+: Then let's note: Lukas sends the figures by Friday.
 
 Ich schicke das Protokoll herum.
 : I'll circulate the minutes.
