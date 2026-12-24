@@ -55,7 +55,7 @@ myst:
 :title-en: Opinions 2
 :tags: opinions
 
-Ich unterrichte Deutsch und Geschichte, und in beiden Fächern lernen die Schüler zu argumentieren.
+Ich unterrichte Deutsch und Geschichte und in beiden Fächern lernen die Schüler zu argumentieren.
 : I teach German and history, and in both subjects the pupils learn to argue.
 Am Anfang steht fast immer eine Behauptung, die jemand einfach in den Raum stellt.
 : At the start there is almost always a claim that someone simply puts out there.
@@ -77,7 +77,7 @@ Die Debatte ist lebhaft geworden, weil beide Seiten viel zu sagen hatten.
 : The debate became lively because both sides had a lot to say.
 Ein Schüler hat gegen das Verbot eingewendet, dass man Handys auch zum Lernen braucht.
 : One pupil objected to the ban that you also need phones for learning.
-Dieser Einwand war nicht schlecht, und ich habe ihn an die Tafel geschrieben.
+Dieser Einwand war nicht schlecht und ich habe ihn an die Tafel geschrieben.
 : That objection wasn't bad, and I wrote it on the board.
 Ein guter Einwand zwingt die andere Seite, ihre Argumente zu überprüfen.
 : A good objection forces the other side to examine its arguments.
@@ -103,7 +103,7 @@ Dazu gehört, dass man Vor- und Nachteile in Ruhe abwägt, bevor man ein Urteil 
 : That includes weighing up advantages and disadvantages calmly before passing judgement.
 Ich habe selbst lange abgewogen, ob ich Geschichte oder nur Deutsch unterrichten soll.
 : I weighed up for a long time myself whether I should teach history or only German.
-Zu jedem Thema gibt es mehrere Aspekte, und kein einzelner erklärt alles.
+Zu jedem Thema gibt es mehrere Aspekte und kein einzelner erklärt alles.
 : On every topic there are several aspects, and no single one explains everything.
 Bei den Handyverboten ging es um Konzentration, um Gerechtigkeit und um die Frage, wer kontrolliert.
 : With the phone bans it was about concentration, about fairness and about the question of who checks.
