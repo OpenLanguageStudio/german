@@ -17,7 +17,7 @@ myst:
 
 Extended participle phrases put a whole description between the article and the noun. Formal German uses them to say a lot in a few words.
 
-At B1 a participle stood alone before a noun: *das schlafende Kind* ([participles as adjectives](#b1-grammar-partizip-als-adjektiv) {level}`B1`). In formal German the participle brings its own words along, as in *die seit Jahren steigenden Preise* (the prices that have been rising for years). This is an {term}`extended participle phrase`, and it says what a {term}`relative clause` says in a shorter form. For example,
+In [participles as adjectives](#b1-grammar-partizip-als-adjektiv) {level}`B1` a participle stood alone before a noun: *das schlafende Kind*. In formal German the participle brings its own words along, as in *die seit Jahren steigenden Preise* (the prices that have been rising for years). This is an {term}`extended participle phrase`, and it says what a {term}`relative clause` says in a shorter form. For example,
 
 :::{ol-examples}
 :presenters: arun
@@ -103,7 +103,7 @@ Er lobt die seit Jahren im Team {verb}`arbeitende` {noun}`Kollegin`.
 
 ## Participle phrase or relative clause
 
-Every extended participle phrase can be turned into a relative clause, and the other way round. A Partizip I becomes an active relative clause: *das an der Wand hängende Bild* is *das Bild, das an der Wand hängt*. A Partizip II of a verb with an {term}`object` has a {term}`passive` meaning. The logo is the object of the action: *das vom Kollegen entworfene Logo* is *das Logo, das ein Kollege entworfen hat*. A Partizip II of a verb like *ankommen* has no passive meaning: *die angekommenen Gäste* are *die Gäste, die angekommen sind*. The relative {term}`clause` itself is taught at [A2](#a2-grammar-sub-clauses-relativsaetze) {level}`A2`,
+Every extended participle phrase can be turned into a [relative clause](#a2-grammar-sub-clauses-relativsaetze) {level}`A2`. Many relative clauses can be turned into a participle phrase too. A Partizip I becomes an active relative clause: *das an der Wand hängende Bild* is *das Bild, das an der Wand hängt*. A Partizip II of a verb like *ankommen* is active too: *die angekommenen Gäste* are *die Gäste, die angekommen sind*. A Partizip II of a verb with an {term}`object` has a {term}`passive` meaning, because the noun is the object of the action. *Das von einem Kollegen entworfene Logo* is *das Logo, das ein Kollege entworfen hat*,
 
 :::{ol-examples}
 :presenters: max
@@ -173,7 +173,7 @@ Kennen Sie das neben dem Studio liegende Café?
 
 :::{ol-examples}
 :presenters: arun
-Die {article}`zu` lösende Aufgabe ist schwer.
+Die {verb}`zu` lösend{adj}`e` Aufgabe ist schwer.
 : The task to be solved is difficult.
 
 Du findest das auszufüllend{adj}`e` Formular im Büro.
