@@ -14,19 +14,19 @@ myst:
 (b2-how-to-give-a-talk)=
 # Give a talk
 
-To give a talk in German, you frame a question, guide the audience through the parts and back the points with figures. It then draws a conclusion and answers questions. At B2 the talk holds an argument together, with clear signals for where it goes.
+To give a talk in German, the speaker frames a question, guides the audience through the parts and backs the points with figures. A conclusion and the audience's questions close it.
 
-The basic frame is in [Give a short presentation](#b1-how-to-give-a-short-presentation) {level}`B1`: *Mein Thema ist …*, *Jetzt komme ich zu …* and *Haben Sie noch Fragen?* This page builds on it for a longer, more argued talk. Putting both sides of a question is in [Argue for and against](#b2-how-to-argue-for-and-against), and the listener's side is in [Follow a lecture](#b2-how-to-follow-a-lecture).
+At B2 the talk holds an argument together, with clear signals for where it goes. The basic frame is in [Give a short presentation](#b1-how-to-give-a-short-presentation) {level}`B1`: *Mein Thema ist …*, *Jetzt komme ich zu …* and *Haben Sie noch Fragen?* This page builds on it for a longer, more argued talk. Putting both sides of a question is in [Argue for and against](#b2-how-to-argue-for-and-against), and the listener's side is in [Follow a lecture](#b2-how-to-follow-a-lecture).
 
 ## Framing the question
 
-A longer talk starts from a question rather than a topic. *Ich möchte heute der Frage nachgehen, ob …* tells the audience what the talk will find out, and the answer comes at the end. The question is a *ob* {term}`clause`, so the verb goes last.
+A longer talk starts from a question rather than a topic. *Ich möchte heute der Frage nachgehen, ob …* tells the audience what the talk will find out, and the answer comes at the end. The question is an *ob* {term}`clause`, so the verb goes last.
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Ich möchte heute der Frage nachgehen, ob … \| Today I'd like to look into the question of whether …` | *nachgehen* takes the dative: *der Frage*; *ob* sends the verb to the end |
 | {stack}`Ich möchte heute der Frage nachgehen, wie … \| Today I'd like to look into the question of how …` | the same frame with a question word |
-| {stack}`Im Mittelpunkt steht die Frage, ob … \| The central question is whether …` | a variant; *im Mittelpunkt* is the centre |
+| {stack}`Im Mittelpunkt steht die Frage, ob … \| The central question is whether …` | a variant; *im Mittelpunkt* means "at the centre" |
 
 :::{ol-examples}
 :presenters: arun
@@ -94,7 +94,7 @@ A listener cannot flip back a page, so the speaker says where the talk is and wh
 | {stack}`Zunächst gehe ich auf … ein, anschließend … \| First I'll deal with …, then …` | *eingehen auf* plus accusative; *ein* goes to the end |
 | {stack}`Wie bereits erwähnt, … \| As I mentioned earlier, …` | points back; the verb follows straight after the comma |
 | {stack}`Damit komme ich zu … \| That brings me to …` | links two parts; the B1 *Jetzt komme ich zu …* with a bridge |
-| {stack}`Bevor ich … , möchte ich … \| Before I …, I'd like to …` | a short step aside before the next part |
+| {stack}`Bevor ich …, möchte ich … \| Before I …, I'd like to …` | a short step aside before the next part |
 
 :::{ol-examples}
 :presenters: tobias
@@ -158,7 +158,7 @@ Bevor ich zum Ergebnis komme, zeige ich noch eine Grafik.
 
 ## Figures and charts
 
-A B2 talk backs its claims with numbers. *Die Grafik zeigt …* introduces the chart, and the change is named with *gestiegen* or *gesunken*, with the size after *um*. *Sich verdoppeln* and *sich halbieren* say "doubled" and "halved". A comparison uses *im Vergleich zu* plus the {term}`dative case`.
+A B2 talk backs its claims with numbers. *Die Grafik zeigt …* introduces the chart, and the change is named with *gestiegen* or *gesunken*, with the size after *um*. *Sich verdoppeln* and *sich halbieren* mean "to double" and "to halve". A comparison uses *im Vergleich zu* plus the {term}`dative case`.
 
 The same ideas can be said with nouns: *Der Anstieg beträgt 20 Prozent* instead of *… ist um 20 Prozent gestiegen*. This is typical of formal speech and is in [Nominalisation](#b2-grammar-nominalisierung).
 
@@ -312,7 +312,6 @@ After a longer talk the questions can be hard. A question that fits a later part
 | {stack}`Darauf gehe ich gleich noch ein. \| I'll come to that in a moment.` | the answer is coming in the talk; *eingehen auf* again |
 | {stack}`Darf ich die Frage kurz zurückstellen? \| May I put the question aside for a moment?` | *zurückstellen* is separable: *stelle … zurück*, *zurückstellen* at the end after *darf* |
 | {stack}`Da bin ich ehrlich gesagt überfragt. \| Honestly, that's beyond me.` | *überfragt sein* means "not to know the answer" |
-| {stack}`Das kann ich Ihnen jetzt nicht sagen, aber … \| I can't tell you that now, but …` | adds what will follow |
 
 :::{ol-examples}
 :presenters: maria
@@ -353,8 +352,8 @@ Darauf komme ich am Ende zurück.
 Darf ich die Frage kurz zurückstellen?
 : May I put the question aside for a moment?
 
-Darf ich die Frage kurz zurückstellen? Ich komme gleich darauf.
-: May I put the question aside for a moment? I'll come to it shortly.
+Darf ich die Frage kurz zurückstellen? Ich komme gleich darauf zurück.
+: May I put the question aside for a moment? I'll come back to it shortly.
 
 Darf ich die Frage zurückstellen, bis ich die Zahlen gezeigt habe?
 : May I put the question aside until I've shown the figures?
