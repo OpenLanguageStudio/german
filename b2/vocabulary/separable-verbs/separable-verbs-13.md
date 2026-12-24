@@ -244,8 +244,8 @@ Viele Entwickler üben ihren Beruf von zu Hause aus.
 Er hat dieses Amt zehn Jahre lang ausgeübt.
 : He held this office for ten years.
 
-Sie übte den Beruf als Ärztin aus.
-: She practised as a doctor.
+Sie übte ihren Beruf als Ärztin aus.
+: She practised her profession as a doctor.
 
 :::
 
