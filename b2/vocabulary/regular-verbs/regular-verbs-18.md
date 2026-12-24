@@ -40,7 +40,7 @@ myst:
 Wie gelange ich am schnellsten zum Hauptbahnhof?
 : How do I get to the main station fastest?
 
-Gelangst du von hier aus zu Fuß zum Fluss?
+Kann man von hier zu Fuß zum Fluss gelangen?
 : Can you get to the river on foot from here?
 
 Der Strom gelangt über ein Kabel ins Haus.

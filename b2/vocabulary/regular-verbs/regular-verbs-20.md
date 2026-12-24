@@ -27,7 +27,7 @@ myst:
 | {stack}`behaupten \| to claim` | hat behauptet | behauptete |
 | {stack}`behandeln \| to treat` | hat behandelt | behandelte |
 | {stack}`klären \| to clear up, to clarify` | hat geklärt | klärte |
-| {stack}`beschließen \| to decide (formally)` | hat beschlossen | beschloss |
+| {stack}`beschließen \| to decide, to resolve` | hat beschlossen | beschloss |
 
 :::{audio-examples}
 :track: b2/vocabulary/regular-verbs-20
@@ -223,8 +223,8 @@ Klärt ihr das unter euch?
 Das Gericht hat die Schuldfrage geklärt.
 : The court settled the question of guilt.
 
-Die Experten klärten den Unfall nie vollständig.
-: The experts never fully clarified the accident.
+Die Experten klärten die Ursache des Unfalls nie vollständig.
+: The experts never fully cleared up the cause of the accident.
 
 Ich beschließe jetzt, nicht mehr zu warten.
 : I'm deciding now not to wait any longer.

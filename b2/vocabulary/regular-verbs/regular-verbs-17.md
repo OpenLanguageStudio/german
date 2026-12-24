@@ -91,8 +91,8 @@ Der Keller dient als Werkstatt.
 Alte Fahrradteile dienen als Material für meine Möbel.
 : Old bicycle parts serve as material for my furniture.
 
-Dient ihr beim Fest als Helfer?
-: Are you serving as helpers at the festival?
+Dient euer Gästezimmer auch als Büro?
+: Does your guest room also serve as an office?
 
 Der Text hat als Grundlage für das Gesetz gedient.
 : The text served as the basis for the law.
