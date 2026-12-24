@@ -16,7 +16,7 @@ myst:
 (b2-topics-cycling-accident)=
 # Cycling accident
 
-In a cycling accident at a junction, a driver turning right hits Julia on her bike. Julia is unhurt, but her front wheel is bent. They disagree about the blame until a police officer arrives.
+In a cycling accident at a junction, a driver turning right hits Julia on her bike. Julia is unhurt, but her front wheel is bent. They disagree about the blame, and a police officer takes down both accounts.
 
 :::{audio-examples}
 :track: b2/topics/cycling-accident
@@ -32,8 +32,8 @@ emilia: Es geht, ich bin nur erschrocken. Mir ist nichts passiert, aber das Vord
 : I'm all right, just shocked. Nothing happened to me, but the front wheel is bent. You didn't indicate when turning.
 sarah: Doch, ich habe geblinkt. Und Sie sind viel zu schnell gekommen, ich hätte Sie sonst gesehen.
 : Yes, I did indicate. And you came much too fast, otherwise I would have seen you.
-emilia: Das würde ich so nicht sagen. Ich bin von rechts gekommen und hatte Vorfahrt. Ich bin höchstens fünfzehn gefahren.
-: I wouldn't say that. I came from the right and had right of way. I was going fifteen at most.
+emilia: Das würde ich so nicht sagen. Ich bin auf dem Radweg geradeaus gefahren und hatte Vorfahrt. Ich bin höchstens fünfzehn gefahren.
+: I wouldn't say that. I was riding straight ahead on the cycle lane and had right of way. I was going fifteen at most.
 
 emilia: Ich möchte die Polizei hinzuziehen. Bei so einem Streit sollte jemand alles aufnehmen.
 : I would like to call the police in. With a dispute like this, someone should record everything.
@@ -41,32 +41,32 @@ sarah: Gut, das ist in Ordnung. Ich sichere inzwischen die Unfallstelle ab und s
 : Fine, that's all right. In the meantime I'll secure the scene of the accident and set up the warning triangle so nobody drives into us.
 emilia: Danke. Und wir sollten schon einmal die Daten austauschen. Bei welcher Versicherung sind Sie?
 : Thank you. And we should already exchange details. Which insurer are you with?
-sarah: Bei einer Haftpflichtversicherung in Lichterfelde, die Nummer steht in meinen Unterlagen. Und Sie?
-: With a liability insurer in Lichterfelde, the number is in my papers. And you?
-emilia: Ich schicke Ihnen meine Daten per Nachricht, sobald die Polizei da ist.
-: I'll send you my details in a message as soon as the police are here.
+sarah: Die Karte meiner Haftpflichtversicherung liegt im Auto, ich hole sie gleich. Und Sie?
+: The card for my liability insurance is in the car, I'll get it in a moment. And you?
+emilia: Ich schreibe Ihnen meinen Namen und meine Adresse auf.
+: I'll write down my name and address for you.
 
-deniz: Guten Tag, Polizei. Ich bin als Erster hier. Wer von Ihnen war beteiligt, und ist jemand verletzt?
-: Good day, police. I'm the first one here. Which of you was involved, and is anyone injured?
-emilia: Ich bin die Radfahrerin, und die Dame hat mich beim Abbiegen erwischt. Verletzt bin ich nicht, aber das Rad ist beschädigt.
+deniz: Guten Tag, Polizei. Was ist passiert und ist jemand verletzt?
+: Good day, police. What happened, and is anyone injured?
+emilia: Ich bin die Radfahrerin und die Dame hat mich beim Abbiegen erwischt. Verletzt bin ich nicht, aber das Rad ist beschädigt.
 : I'm the cyclist, and this lady caught me while turning. I'm not hurt, but the bike is damaged.
-deniz: Ich sehe es, das Vorderrad ist verbogen, und der Spiegel am Auto ist abgebrochen. Frau Neumann, erzählen Sie mir bitte, was Sie gesehen haben.
-: I can see it, the front wheel is bent, and the mirror on the car has broken off. Mrs Neumann, please tell me what you saw.
+deniz: Ich sehe es, das Vorderrad ist verbogen und der Spiegel am Auto ist abgebrochen. Fangen wir mit Ihnen an: Erzählen Sie mir bitte, was Sie gesehen haben.
+: I can see it, the front wheel is bent and the mirror on the car has broken off. Let's start with you: please tell me what you saw.
 sarah: Ich wollte nach rechts abbiegen und habe nach hinten geschaut. Plötzlich war die Radfahrerin da und ist gegen die Tür gefahren.
 : I wanted to turn right and looked behind me. Suddenly the cyclist was there and rode into the door.
 emilia: Das stimmt so nicht. Sie haben mir die Spur abgeschnitten, ich konnte nicht mehr ausweichen.
 : That isn't right. You cut across my lane, and I couldn't swerve any more.
-deniz: Gut, ich notiere beide Darstellungen. Ich habe noch eine Frage an Sie beide: Haben Sie den Unfall gesehen, und gibt es einen Zeugen?
-: Right, I'll note down both accounts. I have one more question for both of you: did you see the accident, and is there a witness?
+deniz: Gut, ich notiere beide Darstellungen. Gibt es Zeugen?
+: Right, I'll note down both accounts. Are there any witnesses?
 
-emilia: Der Mann vom Kiosk an der Ecke hat alles gesehen. Würden Sie als Zeuge aussagen? hat er mich eben gefragt, und er hat zugesagt.
-: The man from the kiosk on the corner saw everything. Would you testify as a witness? he just asked me, and he agreed.
-deniz: Das ist gut. Ich spreche gleich mit ihm. Frau Neumann, bitte geben Sie mir Ihre Versicherungsdaten.
-: That's good. I'll speak to him shortly. Mrs Neumann, please give me your insurance details.
-sarah: Bitte, hier ist meine Karte. Ich bin mir noch nicht sicher, wer schuld ist, aber den Schaden am Rad ersetzen wir natürlich.
-: Here you are, here is my card. I'm still not sure who is to blame, but of course we'll replace the damage to the bike.
-emilia: Danke, aber zur Schuldfrage sage ich jetzt nichts mehr. Das soll erst der Bericht klären. Sie müssen mir nur sagen, wo ich die Nummer bekomme.
-: Thank you, but I won't say anything more about the question of blame now. The report should settle that first. You only need to tell me where I can get the number.
+emilia: Ja, der Mann vom Kiosk an der Ecke hat alles gesehen. Ich habe ihn gefragt, ob er als Zeuge aussagen würde, und er hat Ja gesagt.
+: Yes, the man from the kiosk on the corner saw everything. I asked him whether he would testify as a witness, and he said yes.
+deniz: Das ist gut. Ich spreche gleich mit ihm. Und von Ihnen brauche ich bitte die Versicherungsdaten.
+: That's good. I'll speak to him shortly. And from you I need the insurance details, please.
+sarah: Bitte, hier ist meine Karte. Ich bleibe aber dabei, dass ich geblinkt habe.
+: Here you are, here is my card. But I maintain that I did indicate.
+emilia: Zur Schuldfrage sage ich jetzt nichts mehr. Das soll der Bericht klären. Können Sie mir sagen, wo ich die Nummer bekomme?
+: I won't say anything more about the question of blame now. The report should settle that. Can you tell me where I get the number?
 deniz: Die Vorgangsnummer steht auf diesem Zettel. Damit können Sie den Unfallbericht später anfordern und Ihre Versicherung informieren.
 : The case number is on this slip. With it you can request the accident report later and inform your insurer.
 emilia: Und das Rad lasse ich in der Werkstatt schätzen. Den Kostenvoranschlag schicke ich Ihrer Versicherung.
@@ -79,7 +79,7 @@ sarah: Das ist in Ordnung. Und es tut mir wirklich leid, dass es dazu gekommen i
 
 - *Sie haben beim Abbiegen nicht geblinkt.* and *Ich hatte Vorfahrt.* put the two claims about blame side by side.
 - *Das Vorderrad ist verbogen.* describes damage with the {term}`state passive`, as a fact rather than an act.
-- *Haben Sie den Unfall gesehen? Würden Sie als Zeuge aussagen?* is how an officer asks for a witness.
+- *Wir sollten schon einmal die Daten austauschen. Bei welcher Versicherung sind Sie?* starts the exchange of details after an accident.
 - *Zur Schuldfrage sage ich jetzt nichts mehr.* keeps the question of blame open until the report.
 
 ## Related articles
