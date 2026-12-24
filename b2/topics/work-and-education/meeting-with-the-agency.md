@@ -26,8 +26,8 @@ Anpfiff has a meeting with the agency Studio Brandt about a new look for its foo
 :presenters: max, sam, lukas
 :tags: work
 
-max: Dann fangen wir an. Ich würde gern kurz den aktuellen Stand berichten: Wir liegen im Zeitplan, und ich habe euch zwei Entwürfe für die neue App mitgebracht.
-: Then let's begin. I'd like to give a short report on the current status: we're on schedule, and I've brought you two designs for the new app.
+max: Dann fangen wir an. Ich würde gern kurz den aktuellen Stand berichten: Wir liegen im Zeitplan und ich habe euch zwei Entwürfe für das neue Design der App mitgebracht.
+: Then let's begin. I'd like to give a short report on the current status: we're on schedule, and I've brought you two designs for the app's new look.
 sam: Super. Auf der Tagesordnung steht heute ja nur das Design, oder?
 : Great. Only the design is on the agenda today, isn't it?
 max: Genau, und dann noch kurz die nächsten Schritte. Entwurf A ist ruhig und hell, mit einem grünen Rasen als Hintergrund. Entwurf B ist dunkler und moderner, mit einem neuen Logo.
@@ -37,8 +37,8 @@ lukas: Beide sehen gut aus. Ehrlich gesagt gefällt mir B besser, weil es auf de
 
 sam: Ich möchte zu bedenken geben, dass viele unserer Nutzer die App morgens auf dem Platz bei Sonne benutzen. Dunkle Farben sind da schlecht lesbar.
 : I'd like to point out that many of our users use the app on the pitch in the morning in the sun. Dark colours are hard to read there.
-lukas: Darf ich da kurz einhaken? Das stimmt, aber im Dunkelmodus müsste das doch nicht so sein. Wir können beide Varianten anbieten.
-: May I jump in briefly? That's true, but in dark mode it needn't be like that. We can offer both variants.
+lukas: Darf ich da kurz einhaken? Das stimmt, aber die dunkle Variante muss ja nicht die einzige sein. Wir können beide anbieten: hell für den Tag und einen Dunkelmodus für den Abend.
+: May I jump in briefly? That's true, but the dark variant doesn't have to be the only one. We can offer both: light for the day and a dark mode for the evening.
 max: Das ist möglich, aber es kostet mehr Zeit. Ich würde die Frage trotzdem gern zur Diskussion stellen.
 : That's possible, but it costs more time. I'd still like to put the question up for discussion.
 sam: Dann bringe ich einen zweiten Punkt zur Sprache: Das Logo in Entwurf B ist mir zu verspielt. Es soll auch auf einem kleinen Trikot erkennbar sein.
