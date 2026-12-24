@@ -16,6 +16,8 @@ terms:
   - preposition
   - two-way preposition
   - conjunction
+  - term: modal particle
+    forms: [modal particles]
   - compound noun
   - contraction
 
@@ -55,6 +57,8 @@ terms:
   - term: verb stem
     forms: [stem, stems]
   - prefix
+  - term: suffix
+    forms: [suffixes]
   - term: regular verb
   - term: irregular verb
   - strong verb
@@ -71,6 +75,7 @@ terms:
   - imperative
   - term: passive voice
     forms: [passive, passives]
+  - state passive
 
   # Tenses and moods
   - term: Perfekt
@@ -79,6 +84,8 @@ terms:
   - Plusquamperfekt
   - Konjunktiv I
   - Konjunktiv II
+  - indirect speech
+  - Futur II
 
   # Comparing
   - comparative
@@ -94,5 +101,11 @@ terms:
   - subordinate clause
   - relative clause
   - sentence bracket
+  - middle field
+  - nominal style
+  - term: noun-verb phrase
+    forms: [noun-verb phrases]
+  - term: extended participle phrase
+    forms: [extended participle phrases]
   - term: negation
     forms: [negate, negates, negated, negating]
