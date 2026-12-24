@@ -196,7 +196,7 @@ Das ist eine nonverbale Reaktion.
 : That's a non-verbal reaction.
 
 Die Idee ist irreal.
-: The idea is unreal.
+: The idea is unrealistic.
 
 Die Zahlen sind inkonsistent.
 : The figures are inconsistent.
