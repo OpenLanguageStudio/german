@@ -17,7 +17,7 @@ myst:
 
 Formal written German uses many more genitive prepositions than speech does. They give reasons, name topics and say what replaces what.
 
-B1 taught *wegen*, *trotz*, *während* and *innerhalb*, and the dative that speakers use instead ([prepositions with the genitive](#b1-grammar-wegen-trotz) {level}`B1`). Letters, reports and news use more, and every one of them takes the genitive. For example,
+[Prepositions with the genitive](#b1-grammar-wegen-trotz) {level}`B1` taught *wegen*, *trotz*, *während* and *innerhalb*, and the dative that speakers use instead. Letters, reports and news use more, and every one of them takes the genitive. For example,
 
 :::{ol-examples}
 :presenters: emilia
@@ -36,7 +36,7 @@ B1 taught *wegen*, *trotz*, *während* and *innerhalb*, and the dative that spea
 :::{subtitle} because of, as a result of & thanks to
 :::
 
-These three give a reason, like *wegen*. *Aufgrund* is neutral. *Infolge* names the result of an event, such as an accident or a strike. *Dank* gives a good reason: *dank guter Vorbereitung* means the preparation helped. In a text that [claims compensation](#b2-how-to-claim-compensation), *aufgrund* and *infolge* state what went wrong. *Dank* takes the genitive in formal writing, and the dative is also correct. These prepositions are what *weil* turns into in [nominal style](#b2-grammar-nominalisierung),
+These three give a reason, like *wegen*. *Aufgrund* is neutral. *Infolge* names an event, such as an accident or a strike, and what follows is its result. *Dank* gives a good reason: *dank guter Vorbereitung* means the preparation helped. In a text that [claims compensation](#b2-how-to-claim-compensation), *aufgrund* and *infolge* state what went wrong. *Dank* takes the genitive in formal writing, and the dative is also correct. These prepositions are what *weil* turns into in [nominal style](#b2-grammar-nominalisierung),
 
 :::{ol-examples}
 :presenters: emilia
@@ -273,7 +273,7 @@ Außerhalb des Ortes gibt es keine Läden.
 
 ## *von* + dative
 
-When the genitive does not show, *von* with the {term}`dative <dative case>` takes over. A {term}`plural` noun without an article has no genitive ending, so *aufgrund Problemen* is wrong and *aufgrund von Problemen* is right. The same holds for most place names: *außerhalb von Berlin*. Formal writing may use the genitive with a name (*außerhalb Berlins*) and the form with *von* is also correct. With an article or a possessive the genitive shows, and *von* is not needed: *aufgrund der Probleme*,
+When the genitive does not show, *von* with the {term}`dative <dative case>` takes over. With an article or a possessive the genitive shows, and *von* is not needed: *aufgrund der Probleme*. A {term}`plural` noun without an article has no genitive ending, so *aufgrund Problemen* is wrong and *aufgrund von Problemen* is right. Place names often take *von* too, as in *außerhalb von Berlin*. Formal writing also uses the genitive *außerhalb Berlins*,
 
 :::{ol-examples}
 :presenters: emilia
