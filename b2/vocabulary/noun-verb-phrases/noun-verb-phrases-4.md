@@ -240,5 +240,4 @@ Der Bürgermeister hielt eine kurze Rede.
 :::{related-articles}
 b2-grammar-nomen-verb-verbindungen
 b2-grammar-nominalisierung
-b2-vocabulary-noun-verb-phrases-noun-verb-phrases-3
 :::
