@@ -14,7 +14,7 @@ myst:
 (b2-how-to-negotiate-a-price)=
 # Negotiate a price
 
-To negotiate a price in German, the talk moves in small, clear steps: a question to open, an offer, a reason to push back, the middle, a limit and the close. It works for a second-hand camera, a flea-market table or a tradesperson's quote.
+To negotiate a price in German, the talk moves in small, clear steps. A question opens it, then come an offer, a reason to push back, the middle, a limit and the close. It works for a second-hand camera, a flea-market table or a tradesperson's quote.
 
 A complaint that ends in money is in [Claim compensation](#b2-how-to-claim-compensation). Bargaining over a plan instead of a price is in [Negotiate a plan](#b2-how-to-negotiate-a-plan).
 
