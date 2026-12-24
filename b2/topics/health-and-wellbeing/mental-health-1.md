@@ -25,7 +25,7 @@ myst:
 | {stack}`der Nerv \| the nerve` | {stack}`die Nerven \| the nerves` |
 | {stack}`die Schlafstörung \| the sleep disorder` | {stack}`die Schlafstörungen \| the sleep disorders` |
 | {stack}`die Konzentration \| the concentration` |  |
-| {stack}`das Gedächtnis \| the memory` | {stack}`die Gedächtnisse \| the memories` |
+| {stack}`das Gedächtnis \| the memory` |  |
 | {stack}`die Erschöpfung \| the exhaustion` |  |
 | {stack}`die Belastung \| the strain, the burden` | {stack}`die Belastungen \| the strains, the burdens` |
 | {stack}`die Depression \| the depression` | {stack}`die Depressionen \| the depressions` |
