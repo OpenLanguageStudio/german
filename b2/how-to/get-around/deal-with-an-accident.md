@@ -14,22 +14,22 @@ myst:
 (b2-how-to-deal-with-an-accident)=
 # Deal with an accident
 
-To deal with an accident in German, work through it in order. Secure the scene, exchange details, say exactly what happened, describe the damage and leave the question of fault open. This page is for a minor accident with a car or a bike, where nobody is badly hurt.
+To deal with an accident in German, the steps come in order: securing the scene, exchanging details, saying exactly what happened, describing the damage and leaving the question of fault open. This page is for a minor accident with a car or a bike, where nobody is badly hurt.
 
 Asking whether someone is hurt and calling for help are in [Get help in an emergency](#a1-how-to-get-help-in-an-emergency) {level}`A1`. The report to the police or an insurer is in [Report an incident](#b1-how-to-report-an-incident) {level}`B1`.
 
 ## First steps
 
-First make the place safe. *Die Unfallstelle absichern* covers everything you do for that, and *das Warndreieck aufstellen* is the most important part on a road. Put it up at a safe distance behind the car, and wear a high-visibility vest if you have one. *Ich möchte die Polizei hinzuziehen* says you want the police to come. Use it when the drivers disagree or there is any doubt.
-
-:::{culture-note}
-In Germany a warning triangle is usually carried in the car, and the distance to put it at depends on the road. The police are often called when someone is hurt, when the damage is large or when the drivers disagree. Rules change, so check the current ones for your situation.
-:::
+The first step is to make the place safe. *Die Unfallstelle absichern* covers everything done for that, and *das Warndreieck aufstellen* is the most important part on a road. The triangle goes at a safe distance behind the car. *Ich möchte die Polizei hinzuziehen* asks for the police to come, for example when the drivers disagree or there is any doubt.
 
 | Phrase | Notes |
 |---|---|
 | {stack}`die Unfallstelle absichern / das Warndreieck aufstellen \| to secure the scene / to put up the warning triangle` | *absichern* and *aufstellen* are separable; *die Warnweste* is the vest |
 | {stack}`Ich möchte die Polizei hinzuziehen. \| I'd like to call the police in.` | *hinzuziehen* is separable and formal; *rufen* is the everyday verb |
+
+:::{culture-note}
+At the time of writing, a car in Germany has to carry a warning triangle and a high-visibility vest, and the distance to put the triangle at depends on the road. The police are often called when someone is hurt, when the damage is large or when the drivers disagree. Rules change, so check the current ones for your situation.
+:::
 
 :::{audio-examples}
 :track: b2/how-to/deal-with-an-accident
@@ -108,7 +108,7 @@ Wir sollten die Daten austauschen, bevor die Polizei kommt.
 Bei welcher Versicherung sind Sie?
 : Which insurance are you with?
 
-Bei welcher Versicherung sind Sie, und wie lautet die Nummer?
+Bei welcher Versicherung sind Sie und wie lautet die Nummer?
 : Which insurance are you with, and what's the number?
 
 Bei welcher Versicherung ist das Auto versichert?
@@ -132,19 +132,19 @@ Hier sind meine Daten und mein Versicherungsnachweis.
 
 ## What happened
 
-Say it in short, factual sentences. Name what each vehicle did and use *Vorfahrt* for who had the right of way. *Von rechts kommend* and *von links kommend* give the direction, and are written and spoken in the same form.
+Short, factual sentences work best. Each one names what a vehicle did, and *Vorfahrt* says who had the right of way. *Von rechts kommend* and *von links kommend* give the direction.
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Sie sind mir hinten aufgefahren. \| You ran into the back of me.` | *auffahren* with *sein*; *mir* is the dative for the one hit |
 | {stack}`Ich hatte Vorfahrt. \| I had the right of way.` | no article after *haben*: *Ich hatte Vorfahrt* |
 | {stack}`Sie haben beim Abbiegen nicht geblinkt. \| You didn't indicate when turning.` | *beim Abbiegen* is "while turning"; *blinken* is "to flash, to indicate" |
-| {stack}`von rechts / links kommend \| coming from the right / left` | after a noun: *ein Auto von rechts kommend* |
+| {stack}`von rechts / links kommend \| coming from the right / left` | before a noun, *kommend* takes an adjective ending: *ein von rechts kommendes Auto* |
 
 :::{ol-examples}
 :presenters: deniz
-Ich hatte Vorfahrt, und Sie haben mich nicht gesehen.
-: I had the right of way, and you didn't see me.
+Ich hatte Vorfahrt und Sie haben mich nicht gesehen.
+: I had the right of way and you didn't see me.
 
 Sie haben beim Abbiegen nicht geblinkt.
 : You didn't indicate when turning.
@@ -173,31 +173,31 @@ Ich hatte Vorfahrt.
 Ich hatte Vorfahrt, denn ich bin geradeaus gefahren.
 : I had the right of way, because I was going straight on.
 
-Ich hatte Vorfahrt, und Sie haben mich nicht gesehen.
-: I had the right of way, and you didn't see me.
+Ich hatte Vorfahrt und Sie haben mich nicht gesehen.
+: I had the right of way and you didn't see me.
 
 Sie haben beim Abbiegen nicht geblinkt.
 : You didn't indicate when turning.
 
-Sie haben beim Abbiegen nicht geblinkt, und ich konnte nicht bremsen.
-: You didn't indicate when turning, and I couldn't brake.
+Sie haben beim Abbiegen nicht geblinkt und ich konnte nicht bremsen.
+: You didn't indicate when turning and I couldn't brake.
 
 Sie haben beim Abbiegen den Radweg nicht beachtet.
 : You didn't pay attention to the cycle path when turning.
 
-Ein Auto von rechts kommend hat mir die Vorfahrt genommen.
+Ein von rechts kommendes Auto hat mir die Vorfahrt genommen.
 : A car coming from the right took my right of way.
 
-Ich bin mit dem Rad gefahren, ein Auto von links kommend hat mich gestreift.
-: I was cycling, a car coming from the left brushed against me.
+Ich bin mit dem Rad gefahren und ein von links kommendes Auto hat mich gestreift.
+: I was cycling and a car coming from the left brushed against me.
 
-Der Radfahrer von links kommend ist plötzlich vor mir aufgetaucht.
+Der von links kommende Radfahrer ist plötzlich vor mir aufgetaucht.
 : The cyclist coming from the left suddenly appeared in front of me.
 :::
 
 ## The damage
 
-Say the damage with the *Zustandspassiv*, a *sein* form that describes the state afterwards. *Die Stoßstange ist eingedrückt* means the bumper is dented in, as the result of the crash. It is covered in [State passive](#b2-grammar-zustandspassiv). The description is the same in a conversation, a photo caption and a report.
+Damage is described with *sein* and a past participle, which gives the state after the crash. *Die Stoßstange ist eingedrückt* means the bumper is dented in. This is the *Zustandspassiv*, covered in [State passive](#b2-grammar-zustandspassiv). With verbs for a change that happens by itself, such as *abbrechen* or *springen*, the same shape is the {term}`Perfekt`, and the sentence still describes the state. The description is the same in a conversation, a photo caption and a report.
 
 | Phrase | Notes |
 |---|---|
@@ -251,7 +251,7 @@ Das Auto ist nicht mehr fahrbereit.
 
 ## Witnesses, the report and fault
 
-A witness can settle a dispute, so ask early: *Haben Sie den Unfall gesehen? Würden Sie als Zeuge aussagen?* Then both drivers fill in *der Europäische Unfallbericht*, a standard form for two parties. On the fault, say nothing yet: *Zur Schuldfrage sage ich jetzt nichts.*
+A witness can settle a dispute, so the question to a witness comes early. Then both drivers fill in *der Europäische Unfallbericht*, a standard form for two parties. On the question of fault, the safe line is to say nothing yet.
 
 :::{tip}
 It is common advice not to admit fault at the scene. The insurers decide who is responsible. State only the facts you are sure of, because your signature on the report usually confirms them.
@@ -292,7 +292,7 @@ Haben Sie einen Europäischen Unfallbericht im Auto?
 Wir füllen den Europäischen Unfallbericht gemeinsam aus.
 : We'll fill in the European accident report together.
 
-Ich fülle den Europäischen Unfallbericht aus, und Sie prüfen ihn.
+Ich fülle den Europäischen Unfallbericht aus und Sie prüfen ihn.
 : I'll fill in the European accident report and you check it.
 
 Ich unterschreibe nur, was ich sicher weiß.
