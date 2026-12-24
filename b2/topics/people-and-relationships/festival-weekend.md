@@ -26,7 +26,7 @@ Lana wants to go to a three-day festival with friends from her football team. He
 :presenters: lana, lina, tobias
 :tags: family, plans and invitations
 
-lana: Mama, Papa, ich muss mit euch reden. Im Sommer gibt es ein Festival in Brandenburg, drei Tage lang und ich möchte mit meinen Leuten aus der Mannschaft hinfahren.
+lana: Mama, Papa, ich muss mit euch reden. Im Sommer gibt es ein Festival in Brandenburg, drei Tage lang, und ich möchte mit meinen Leuten aus der Mannschaft hinfahren.
 : Mum, Dad, I need to talk to you. In summer there's a festival in Brandenburg, three days long, and I'd like to go with my people from the team.
 lina: Drei Tage? Ohne uns? Nein, Lana, das kommt nicht infrage.
 : Three days? Without us? No, Lana, that's out of the question.
@@ -60,8 +60,8 @@ lina: Sofern das Netz funktioniert, rufst du an. Wenn nicht, schickst du mir wen
 : As long as the network works, you call. If not, you at least send me a photo of the tent.
 lana: Damit kann ich leben. Und sonst?
 : I can live with that. And otherwise?
-lina: Das Festival beginnt an einem Freitag und die Chemiearbeit ist am Donnerstag davor. Ich lasse dich fahren, es sei denn, die Arbeit geht richtig schief.
-: The festival starts on a Friday and the chemistry test is on the Thursday before. I'll let you go, unless the test goes really wrong.
+lina: Das Festival beginnt an einem Freitag und die Chemiearbeit ist am Donnerstag davor. Ich lasse dich fahren, es sei denn, du lernst vorher nicht dafür.
+: The festival starts on a Friday and the chemistry test is on the Thursday before. I'll let you go, unless you don't study for it beforehand.
 lana: Ich bin gut in Chemie, das wird kein Problem.
 : I'm good at chemistry, that won't be a problem.
 tobias: Und ich habe auch noch Bedenken, wenn ihr am Sonntagabend allein mit dem Zug zurückkommt. Ehrlich gesagt ist mir dabei nicht ganz wohl.
@@ -89,9 +89,9 @@ lina: Ich muss zugeben, du hast gut argumentiert. Und jetzt hol deinen Chemiehef
 
 ## What to listen for
 
-- *Mein Vorschlag wäre, dass wir über die Bedingungen reden.* Tobias moves the talk from a flat yes or no to a deal.
+- *Mein Vorschlag wäre, dass wir nicht über Ja oder Nein reden, sondern über die Bedingungen.* Tobias moves the talk from a flat yes or no to a deal.
 - *Im Gegenzug könntest du …* offers a trade and makes both sides give something.
-- *Das ist für mich nicht verhandelbar.* Lina names the one point she won't move on.
+- *Trotzdem ist eines für mich nicht verhandelbar.* Lina names the one point she won't move on.
 - *Damit könnte ich leben.* closes the negotiation with a yes that still has conditions.
 
 ## Related articles
