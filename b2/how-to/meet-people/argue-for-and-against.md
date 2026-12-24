@@ -90,12 +90,10 @@ Zu diesem Thema vertrete ich eine klare Ansicht.
 
 ## Arguments for and against
 
-Each argument says which side it supports. *Dafür spricht, dass …* backs the position and *Dagegen spricht, dass …* backs the other side. The *dass* clause carries the argument itself. For a longer point, *Ein wichtiges Argument für … ist …* and *Ein wichtiges Argument gegen … ist …* name the topic first. After *ist* comes a noun phrase or a *dass* clause.
+Each argument says which side it supports. *Dafür spricht, dass …* and *Dagegen spricht, dass …* do this in one move; they are in [Organise an event together](#b1-how-to-organise-an-event-together) {level}`B1`. For a longer point, *Ein wichtiges Argument für … ist …* and *Ein wichtiges Argument gegen … ist …* name the topic first. After *ist* comes a noun phrase or a *dass* clause.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Dafür spricht, dass … \| In favour is the fact that …` | *dafür* points at the position just stated |
-| {stack}`Dagegen spricht, dass … \| Against it is the fact that …` | the counter-argument; the verb of the *dass* clause is last |
 | {stack}`Ein wichtiges Argument für … ist … \| An important argument for … is …` | *für* plus the accusative: *für die Viertagewoche* |
 | {stack}`Ein wichtiges Argument gegen … ist … \| An important argument against … is …` | *gegen* plus the accusative |
 
@@ -341,7 +339,7 @@ Unterm Strich bin ich eher dagegen.
 :class: note
 
 - *Ich vertrete die Ansicht, dass …* and *Ich bin fest davon überzeugt, dass …* state the position first.
-- *Dafür spricht, dass …* and *Dagegen spricht, dass …* name the side. *Ein wichtiges Argument für / gegen … ist …* names the topic.
+- Each argument names its side: *Ein wichtiges Argument für / gegen … ist …* names the topic as well.
 - *Hinzu kommt, dass …*, *Man darf nicht vergessen, dass …* and *nicht nur … sondern auch* add points. *Das stärkste Argument ist für mich …* ranks them.
 - *Ich gebe zu, dass …, aber …* and *Zugegeben, …* concede a point without giving up the position.
 - *Alles in allem überwiegen die Vorteile / Nachteile* and *Unterm Strich …* close.
