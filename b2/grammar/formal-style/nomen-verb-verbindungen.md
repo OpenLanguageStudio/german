@@ -4,10 +4,10 @@ skills: [b2-formal-style]
 tags: [formal, work]
 myst:
   html_meta:
-    description: "German noun-verb phrases at B2: eine Entscheidung treffen, in Frage kommen, negating with kein or nicht, stellen and stehen, bringen and kommen."
+    description: "German noun-verb phrases at B2: eine Entscheidung treffen, infrage kommen, negating with kein or nicht, stellen and stehen, bringen and kommen."
     keywords: "noun-verb phrases, eine entscheidung treffen, in frage kommen, kein or nicht, zur diskussion stellen, phrase or simple verb"
     "property=og:title": "Nomen-Verb-Verbindungen: Noun-verb phrases"
-    "property=og:description": "German noun-verb phrases at B2: eine Entscheidung treffen, in Frage kommen, negating with kein or nicht, stellen and stehen, bringen and kommen."
+    "property=og:description": "German noun-verb phrases at B2: eine Entscheidung treffen, infrage kommen, negating with kein or nicht, stellen and stehen, bringen and kommen."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
@@ -90,14 +90,14 @@ Die Kollegin stellt eine wichtige Frage.
 
 ## Meaning not the noun's
 
-In some phrases the noun does not keep its own meaning, and the whole phrase has to be learned. *In Frage kommen* does not mean "come into question". It means "be an option". *Zur Sprache bringen* means "bring up" and *in Kauf nehmen* means "accept a drawback". A phrase like this is often the only natural way to say the idea,
+In some phrases the noun does not keep its own meaning, and the whole phrase has to be learned. *Infrage kommen* does not mean "come into question". It means "be an option". *Zur Sprache bringen* means "bring up" and *in Kauf nehmen* means "accept a drawback". A phrase like this is often the only natural way to say the idea,
 
 :::{ol-examples}
 :presenters: sam
 Ich bringe das Problem morgen {noun}`zur Sprache`.
 : I'll bring up the problem tomorrow.
 
-Er kommt für die Stelle {noun}`in Frage`.
+Er kommt für die Stelle {noun}`infrage`.
 : He's an option for the job.
 :::
 
@@ -114,7 +114,7 @@ Ich bringe das Problem morgen zur Sprache.
 Du nimmst die lange Fahrt in Kauf.
 : You accept the long journey.
 
-Er kommt für die Stelle in Frage.
+Er kommt für die Stelle infrage.
 : He's an option for the job.
 
 Sie bringt ihre Sorge zum Ausdruck.
@@ -129,10 +129,10 @@ Wir nehmen Rücksicht auf die Nachbarn.
 Ihr zieht den Umzug in Betracht.
 : You're considering the move.
 
-Sie stellen die Preise in Frage.
+Sie stellen die Preise infrage.
 : They question the prices.
 
-Kommt das Angebot für Sie in Frage?
+Kommt das Angebot für Sie infrage?
 : Is the offer an option for you?
 
 Die Firma bringt das neue Modell im Herbst auf den Markt.
@@ -147,14 +147,14 @@ Wir ziehen Konsequenzen aus dem Fehler.
 
 ## Negating with *kein* or *nicht*
 
-The general rule is on the [negation page](#a1-grammar-sentence-structure-negation) {level}`A1`. With a noun-verb phrase, the phrase decides how it is negated. A phrase with an {term}`indefinite article` or no article takes *kein*: *eine Entscheidung treffen* becomes *keine Entscheidung treffen*, and *Rücksicht nehmen* becomes *keine Rücksicht nehmen*. A phrase built on a {term}`preposition` takes *nicht*, with or without an article. *In Frage kommen* becomes *nicht in Frage kommen*, and *zur Verfügung stehen* becomes *nicht zur Verfügung stehen*,
+The general rule is on the [negation page](#a1-grammar-sentence-structure-negation) {level}`A1`. With a noun-verb phrase, the phrase decides how it is negated. A phrase with an {term}`indefinite article` or no article takes *kein*: *eine Entscheidung treffen* becomes *keine Entscheidung treffen*, and *Rücksicht nehmen* becomes *keine Rücksicht nehmen*. A phrase built on a {term}`preposition` takes *nicht*, with or without an article. *Zur Verfügung stehen* becomes *nicht zur Verfügung stehen*, and *infrage kommen*, written as one word, still takes *nicht*,
 
 :::{ol-examples}
 :presenters: sam
 Das spielt für mich {article}`keine` Rolle.
 : That doesn't matter to me.
 
-Das kommt für mich {adv}`nicht` in Frage.
+Das kommt für mich {adv}`nicht` infrage.
 : That's out of the question for me.
 :::
 
@@ -189,10 +189,10 @@ Ihr zieht das Angebot nicht in Betracht.
 Sie stehen uns leider nicht zur Verfügung.
 : Sadly, they're not available to us.
 
-Das kommt für mich nicht in Frage.
+Das kommt für mich nicht infrage.
 : That's out of the question for me.
 
-Der Termin kommt für uns nicht in Frage.
+Der Termin kommt für uns nicht infrage.
 : The appointment isn't an option for us.
 
 Ihre Kritik spielt für mich keine Rolle.
@@ -272,19 +272,19 @@ Das Thema kommt morgen zur Sprache.
 
 Written German, and meetings that follow a formal agenda, prefer the phrase: *eine Entscheidung treffen*, *zur Diskussion stellen*, *in Betracht ziehen*. The phrases make a speaker sound organised and careful when [taking part in a meeting](#b2-how-to-take-part-in-a-meeting). In speech between friends the simple verb is often more natural: *Wir entscheiden das später* instead of *Wir treffen die Entscheidung später*.
 
-Some phrases have no simple verb at all. *In Frage kommen* and *in Kauf nehmen* are used in speech and in writing. The phrase is also the form to use when the noun needs an adjective or a number, as in *zwei wichtige Entscheidungen treffen*. This is the same pull toward nouns as in [nominalisation](#b2-grammar-nominalisierung).
+Some phrases have no simple verb at all. *Infrage kommen* and *in Kauf nehmen* are used in speech and in writing. The phrase is also the form to use when the noun needs an adjective or a number, as in *zwei wichtige Entscheidungen treffen*. This is the same pull toward nouns as in [nominalisation](#b2-grammar-nominalisierung).
 
 ## Summary
 
 :::{important}
-In a noun-verb phrase the noun carries the meaning: *eine Entscheidung treffen*, *Kritik üben*, *in Frage kommen*.
+In a noun-verb phrase the noun carries the meaning: *eine Entscheidung treffen*, *Kritik üben*, *infrage kommen*.
 :::
 
 :::{admonition} Key points
 :class: note
 
 - Many phrases mean the same as one verb: *eine Frage stellen* is *fragen*. The noun can take an adjective.
-- Some phrases have a meaning of their own: *in Frage kommen*, *zur Sprache bringen*, *in Kauf nehmen*.
+- Some phrases have a meaning of their own: *infrage kommen*, *zur Sprache bringen*, *in Kauf nehmen*.
 - A phrase with an indefinite article or no article takes *kein*. A phrase built on a preposition takes *nicht*.
 - *Stellen* and *bringen* name the act, *stehen* and *kommen* name the state or the change: *zur Diskussion stellen*, *zur Diskussion stehen*.
 - Phrases suit writing and formal meetings. In speech the simple verb is often more natural.
