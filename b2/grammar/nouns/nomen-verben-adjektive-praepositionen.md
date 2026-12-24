@@ -15,7 +15,7 @@ myst:
 (b2-grammar-nomen-verben-adjektive-praepositionen)=
 # Nouns & adjectives with prepositions
 
-Adjectives with prepositions and nouns with prepositions work like verbs: each takes a fixed preposition with a fixed case. *Stolz* goes with *auf*, and *die Angst* goes with *vor*.
+Adjectives with prepositions and nouns with prepositions work like verbs: each takes a fixed preposition with a fixed case.
 
 At A2 and B1, the same thing was taught for verbs, in [verbs with prepositions](#a2-grammar-prepositions-verben-mit-praeposition) and in [more verbs with prepositions](#b1-grammar-verben-mit-praepositionen). B2 adds the adjectives and nouns, and shows how they relate to the verbs. The {term}`preposition` carries no meaning of its own here, so it has to be learned together with the word. For example,
 
@@ -36,7 +36,7 @@ Ich bin {adj}`stolz` {prep}`auf` mein neues Logo.
 :::{subtitle} Adjektive mit Präposition
 :::
 
-An {term}`adjective` with a fixed preposition stands after *sein* or *werden*. Each preposition has its case: *stolz auf* takes the {term}`accusative case`, and *zufrieden mit*, *abhängig von* and *interessiert an* take the {term}`dative case`. A {term}`two-way preposition` has no rule here, so the case belongs to the word. Many of these adjectives are a {term}`past participle` (*interessiert*, *begeistert*),
+An {term}`adjective` with a fixed preposition stands after *sein* or *werden*. Each preposition has its case: *stolz auf* takes the {term}`accusative case`, and *zufrieden mit*, *abhängig von* and *interessiert an* take the {term}`dative case`. A {term}`two-way preposition` has no rule here, so the case belongs to the word. Many of these adjectives are a {term}`past participle` (*interessiert*, *begeistert*).
 
 :::{audio-examples}
 :track: b2/grammar/nomen-verben-adjektive-praepositionen
@@ -87,7 +87,7 @@ Ich bin gespannt auf deine Meinung.
 :::{subtitle} Nomen mit Präposition
 :::
 
-A noun with a fixed preposition follows the same pattern. The case comes with the preposition: *die Angst vor* + dative, *das Interesse an* + dative, *die Lust auf* + accusative. Often the noun has the adjective's preposition, so *stolz auf* gives *der Stolz auf*,
+A noun with a fixed preposition follows the same pattern. Often the noun has the adjective's preposition, so *stolz auf* gives *der Stolz auf*. The case comes with the preposition: *die Angst vor* + dative, *das Interesse an* + dative, *die Lust auf* + accusative. For example,
 
 :::{ol-examples}
 :presenters: lukas
@@ -123,10 +123,10 @@ Es gibt keinen Grund für Panik.
 Wir haben Lust auf einen Ausflug.
 : We fancy a trip.
 
-Ihr habt doch Interesse an dem Kurs.
+Ihr habt doch Interesse am Kurs.
 : You are interested in the course, aren't you?
 
-Sie haben viel Freude an dem Spiel.
+Sie haben viel Freude am Spiel.
 : They get a lot of enjoyment from the game.
 
 Die Freude über die Note war groß.
@@ -147,7 +147,7 @@ Der Streit um das Geld war lang.
 :::{subtitle} Wortfamilien mit gleicher Präposition
 :::
 
-When a noun is made from a verb, it often keeps the verb's preposition. *Sich freuen über* gives *die Freude über*, *sich ärgern über* gives *der Ärger über* and *warten auf* gives *das Warten auf*. The case stays the same too. This is the main use of the pattern: knowing the verb is often enough. The reverse step, from a verb to a noun, is on [Nominalisation](#b2-grammar-nominalisierung),
+When a noun is made from a verb, it often keeps the verb's preposition. *Sich freuen über* gives *die Freude über*, *sich ärgern über* gives *der Ärger über* and *warten auf* gives *das Warten auf*. The case stays the same too. This is the main use of the pattern: knowing the verb is often enough. How nouns are made from verbs is on [Nominalisation](#b2-grammar-nominalisierung). For example,
 
 :::{ol-examples}
 :presenters: roman
@@ -207,7 +207,7 @@ Die Hoffnung auf besseres Licht ist groß.
 :::{subtitle} Wortfamilien mit anderer Präposition
 :::
 
-Some nouns take another preposition than their verb. One pair is *sich interessieren für* and *das Interesse an*. Another is *sich verlieben in* and *die Liebe zu*. A third is *vertrauen auf* and *das Vertrauen in*. A fourth is *sich verstehen mit* and *das Verhältnis zu*. The noun's preposition is a new pair to learn,
+Some nouns take a different preposition from their verb. One pair is *sich interessieren für* and *das Interesse an*. Another is *sich verlieben in* and *die Liebe zu*. A third is *vertrauen auf* and *das Vertrauen in*. The noun's preposition is a new pair to learn.
 
 :::{audio-examples}
 :track: b2/grammar/nomen-verben-adjektive-praepositionen-wechsel
@@ -225,7 +225,7 @@ Das Interesse an Architektur ist groß.
 Du verliebst dich in die Stadt.
 : You're falling in love with the city.
 
-Die Liebe zu der Stadt wächst.
+Die Liebe zur Stadt wächst.
 : The love for the city grows.
 
 Er vertraut auf sein Team.
@@ -234,11 +234,11 @@ Er vertraut auf sein Team.
 Das Vertrauen in das Team ist wichtig.
 : Trust in the team is important.
 
-Ich verstehe mich gut mit meinem Chef.
-: I get on well with my boss.
+Wir interessieren uns für das Projekt.
+: We're interested in the project.
 
-Das Verhältnis zu meinem Chef ist gut.
-: My relationship with my boss is good.
+Unser Interesse am Projekt wächst.
+: Our interest in the project is growing.
 
 Ihr Interesse an Technik wächst.
 : Her interest in technology is growing.
@@ -249,25 +249,28 @@ Meine Liebe zu Leipzig ist groß.
 Sie hat kein Vertrauen in die Politik.
 : She has no trust in politics.
 
-Das Verhältnis zu den Nachbarn ist gut.
-: The relationship with the neighbours is good.
+Ihr vertraut auf eure Erfahrung.
+: You trust your experience.
 :::
 
 ## *da(r)-* after adjectives & nouns
 
-:::{subtitle} Hinweis auf einen Nebensatz
+:::{subtitle} „da(r)-“ nach Adjektiv & Nomen
 :::
 
-A {term}`clause` with *dass* or an {term}`infinitive` with *zu* can follow. Then the preposition becomes *da(r)-* and points ahead: *Ich bin stolz **darauf**, dass wir es geschafft haben*. The form is *dar-* before a vowel (*darauf*, *daran*, *darüber*) and *da-* before a consonant (*davor*, *dafür*, *damit*, *davon*). The same happens after a noun: *die Angst **davor**, zu spät zu kommen*. The pointing word is the same *da(r)-* as with verbs,
-
-:::{tip}
-Learn each adjective and noun with its preposition and case, as a pair: *stolz auf* + accusative, *die Angst vor* + dative. The vocabulary packs [Adjectives with prepositions](#b2-vocabulary-prepositional-adjectives-prepositional-adjectives-1) and [Verbs with prepositions](#b2-vocabulary-prepositional-verbs-prepositional-verbs-7) hold the common ones.
-:::
+An adjective or a noun with a preposition can be followed by a {term}`clause` with *dass* or an {term}`infinitive` with *zu*. Then the preposition joins *da(r)-* and points ahead to the clause. These are the same forms as after verbs, built as on [verbs with prepositions](#a2-grammar-prepositions-verben-mit-praeposition) {level}`A2`, and they work the same way after a noun. For example,
 
 :::{ol-examples}
 :presenters: max
 Ich bin stolz {adv}`darauf`, dass wir das geschafft haben.
 : I'm proud that we managed it.
+
+Die Angst {adv}`davor`, zu spät zu kommen, ist groß.
+: The fear of being late is great.
+:::
+
+:::{tip}
+Learn each adjective and noun with its preposition and case, as a pair: *stolz auf* + accusative, *die Angst vor* + dative. The vocabulary packs [Adjectives with prepositions](#b2-vocabulary-prepositional-adjectives-prepositional-adjectives-1) and [Verbs with prepositions](#b2-vocabulary-prepositional-verbs-prepositional-verbs-7) hold the common ones.
 :::
 
 :::{audio-examples}
@@ -289,8 +292,8 @@ Er ist abhängig davon, dass andere helfen.
 Sie ist gespannt darauf, was der Kunde sagt.
 : She's eager to hear what the client says.
 
-Es ist typisch dafür, wie er arbeitet.
-: It's typical of how he works.
+Das Studio ist bekannt dafür, dass es schnell arbeitet.
+: The studio is known for working fast.
 
 Wir sind begeistert davon, wie schnell es ging.
 : We're excited about how quickly it went.
