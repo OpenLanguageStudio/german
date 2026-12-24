@@ -16,7 +16,7 @@ myst:
 (b2-topics-public-lecture-on-sleep)=
 # Public lecture on sleep
 
-At an adult education centre in Berlin, Sarah gives an evening lecture on why we sleep, section by section. Afterwards Lana, a teenager in the audience, asks about phones at night.
+At an adult education centre in Berlin, Sarah gives an evening lecture on why we sleep, section by section. Before her summary, Lana, a teenager in the audience, asks about phones at night.
 
 :::{audio-examples}
 :track: b2/topics/public-lecture-on-sleep
@@ -47,13 +47,13 @@ sarah: Ein dritter Punkt: Was passiert, wenn wir zu wenig schlafen? Besonders wi
 : A third point: what happens when we sleep too little? The effect on concentration and on mood is especially important.
 sarah: Man kann den Schlafmangel kurz überspielen, indem man Kaffee trinkt. Ausgleichen kann man ihn so aber nicht.
 : You can cover up a lack of sleep briefly by drinking coffee. But you cannot make up for it that way.
-sarah: Das war der erste Teil. Haben Sie Fragen?
-: That was the first part. Do you have any questions?
+sarah: Bevor ich zum Schluss komme: Haben Sie Fragen?
+: Before I come to the conclusion: do you have any questions?
 
-lana: Ich hätte eine Rückfrage zu den Handys. Meine Freunde und ich schreiben abends oft noch bis spät. Schadet das dem Schlaf wirklich?
-: I have a follow-up question about phones. My friends and I often still write until late in the evening. Does that really harm sleep?
-sarah: Eine gute Frage. Mehrere Studien haben gezeigt, dass Bildschirme am späten Abend das Einschlafen verzögern können. Das liegt nicht nur am Licht. Nachrichten und Spiele regen das Gehirn auch auf.
-: A good question. Several studies have shown that screens late in the evening can delay falling asleep. That is not only because of the light. Messages and games also excite the brain.
+lana: Ich hätte eine Rückfrage zum Schlafmangel. Meine Freunde und ich schreiben abends oft noch bis spät auf dem Handy. Schadet das dem Schlaf wirklich?
+: I have a follow-up question about lack of sleep. My friends and I often still write on our phones until late in the evening. Does that really harm sleep?
+sarah: Eine gute Frage. Mehrere Studien haben gezeigt, dass Bildschirme am späten Abend das Einschlafen verzögern können. Das liegt nicht nur am Licht. Nachrichten und Spiele regen das Gehirn auch an.
+: A good question. Several studies have shown that screens late in the evening can delay falling asleep. That is not only because of the light. Messages and games also stimulate the brain.
 lana: Habe ich richtig verstanden, dass es also weniger um das blaue Licht geht als darum, dass man nicht abschaltet?
 : Have I understood correctly that it is therefore less about the blue light than about not switching off?
 sarah: Das trifft es ziemlich gut. Der Körper ist müde, aber der Kopf ist noch wach.
@@ -78,7 +78,7 @@ sarah: Zusammenfassend lässt sich sagen: Wer regelmäßig und genug schläft, k
 ## What to listen for
 
 - *Zunächst … Ein zweiter Punkt … Ein dritter Punkt …* numbers the sections, so the listener always knows where the lecture is.
-- *Unter Tiefschlaf versteht man …* explains a term in the middle of a sentence.
+- *Unter Tiefschlaf versteht man …* defines a term before the lecture goes on to use it.
 - *Am Rande bemerkt … Aber zurück zum Thema.* marks a side remark and the return.
 - *Habe ich richtig verstanden, dass …?* checks an understanding in a question from the audience.
 
