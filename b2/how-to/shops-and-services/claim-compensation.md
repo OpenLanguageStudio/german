@@ -14,7 +14,7 @@ myst:
 (b2-how-to-claim-compensation)=
 # Claim compensation
 
-To claim compensation in German, set out your case in a few firm steps. Say what you are owed, back it up, set a deadline, say what comes next and state how far you will give way. A withheld deposit, damage in a flat and a ruined holiday all work the same way.
+To claim compensation in German, a case is set out in a few firm steps: what is owed, the proof, a deadline, what comes next and how far the claimant will give way. A withheld deposit, damage in a flat and a ruined holiday all work the same way.
 
 A first complaint comes before this. *Ich möchte mich beschweren* is in [Make a complaint](#b1-how-to-make-a-complaint) {level}`B1`. *Habe ich Anspruch auf …?* for a delayed trip is in [Deal with travel trouble](#b1-how-to-deal-with-travel-trouble) {level}`B1`. The price talk that can follow is in [Negotiate a price](#b2-how-to-negotiate-a-price).
 
@@ -43,7 +43,7 @@ Mir steht ein Teil der Kaution zu.
 : I'm entitled to a part of the deposit.
 
 Mir steht eine Entschädigung für den Ausfall zu.
-: I'm entitled to compensation for the failure.
+: I'm entitled to compensation for the cancellation.
 
 Mir steht die volle Summe zu.
 : I'm entitled to the full amount.
@@ -75,7 +75,7 @@ Ich möchte die Miete für diesen Monat mindern.
 
 ## Backing it up
 
-A claim without proof is only an opinion. Name the defect and say what you did to record it. Formal writing makes the reason with *aufgrund* and the {term}`genitive case`: *aufgrund des Mangels*, *aufgrund der Verspätung*. The preposition is covered in [Formal genitive prepositions](#b2-grammar-praepositionen-mit-genitiv).
+A claim without proof is only an opinion. The defect is named, together with how it was recorded. Formal writing gives the reason with *aufgrund* and the {term}`genitive case`. The preposition is covered in [Formal genitive prepositions](#b2-grammar-praepositionen-mit-genitiv).
 
 | Phrase | Notes |
 |---|---|
@@ -138,11 +138,7 @@ Ich habe Sie am 3. März schriftlich auf den Mangel hingewiesen.
 
 ## Deadline and consequences
 
-After the evidence comes the deadline. *Ich setze Ihnen eine Frist bis …* gives a date, and *Andernfalls sehe ich mich gezwungen, …* says what follows if it passes. *Andernfalls* means "otherwise". After *gezwungen* comes a *zu* phrase with a noun-verb phrase such as *Schritte einleiten*, which is covered in [Noun-verb phrases](#b2-grammar-nomen-verb-verbindungen). *Ich wende mich an die Verbraucherzentrale* and *Ich behalte mir rechtliche Schritte vor* come last. A threat is also a promise to yourself, so only make one you would keep.
-
-:::{culture-note}
-A Verbraucherzentrale is a consumer advice centre. At the time of writing, most cities have one, and many offer advice for a fee or a small charge. Services and costs differ by region and change, so look up the current ones.
-:::
+After the evidence comes the deadline. *Ich setze Ihnen eine Frist bis …* gives a date, and *Andernfalls sehe ich mich gezwungen, …* says what follows if it passes. *Andernfalls* means "otherwise". After *gezwungen* comes a *zu* phrase with a noun-verb phrase such as *Schritte einleiten*, which is covered in [Noun-verb phrases](#b2-grammar-nomen-verb-verbindungen). *Ich wende mich an die Verbraucherzentrale* and *Ich behalte mir rechtliche Schritte vor* come last. A threat only works when it is meant, so it names only a step that will really be taken.
 
 | Phrase | Notes |
 |---|---|
@@ -150,6 +146,10 @@ A Verbraucherzentrale is a consumer advice centre. At the time of writing, most 
 | {stack}`Andernfalls sehe ich mich gezwungen, … \| Otherwise I'll be forced to …` | *sich gezwungen sehen*, then *zu* plus a verb at the end |
 | {stack}`Ich wende mich an die Verbraucherzentrale. \| I'll turn to the consumer advice centre.` | *sich wenden an* plus the accusative |
 | {stack}`Ich behalte mir rechtliche Schritte vor. \| I reserve the right to take legal action.` | *sich etwas vorbehalten*; the last and strongest step |
+
+:::{culture-note}
+A Verbraucherzentrale is a consumer advice centre. At the time of writing, there is one in every federal state, with advice offices in many towns. Some advice is free and some costs a small fee. Services and costs differ by region and change, so look up the current ones.
+:::
 
 :::{audio-examples}
 :track: b2/how-to/claim-compensation-deadline
@@ -190,15 +190,15 @@ Ich behalte mir rechtliche Schritte vor.
 : I reserve the right to take legal action.
 
 Ich behalte mir vor, den Schaden geltend zu machen.
-: I reserve the right to assert the damage.
+: I reserve the right to claim for the damage.
 
 Ich behalte mir weitere Schritte vor, falls Sie die Frist verstreichen lassen.
-: I reserve further steps in case you let the deadline pass.
+: I reserve the right to take further steps in case you let the deadline pass.
 :::
 
 ## A way out and its limits
 
-A firm claim can still leave a way out. *Können Sie mir aus Kulanz …?* asks for goodwill, something the other side doesn't have to give. *Aus Kulanz* is a favour, so keep it for a case where the claim itself is weak. To show you are not giving everything away, name your limit: *Ich bin bereit, … zu übernehmen, aber nicht mehr.*
+A firm claim can still leave a way out. *Können Sie mir aus Kulanz …?* asks for goodwill, something the other side doesn't have to give. *Aus Kulanz* is a favour, so it suits a case where the claim itself is weak. *Ich bin bereit, … zu übernehmen, aber nicht mehr* names the limit, so the other side knows where the concession ends.
 
 | Phrase | Notes |
 |---|---|
@@ -241,9 +241,9 @@ Ich bin bereit, auf den Schadensersatz zu verzichten, wenn Sie die Kaution zurü
 : I'm willing to give up the compensation if you pay back the deposit.
 
 Mehr kann ich Ihnen nicht entgegenkommen.
-: I can't come towards you any further than that.
+: I can't meet you any further than that.
 
-Das ist mein Vorschlag, und dabei bleibe ich.
+Das ist mein Vorschlag und dabei bleibe ich.
 : That is my proposal, and I'm sticking to it.
 
 Wenn Sie mir so entgegenkommen, ist die Sache für mich erledigt.
@@ -252,12 +252,12 @@ Wenn Sie mir so entgegenkommen, ist die Sache für mich erledigt.
 
 ## Staff replies
 
-The replies are cautious. Staff rarely agree on the spot, because they have to check the case. *Wir prüfen Ihren Fall* buys time. *Wir bieten Ihnen … als Kulanzleistung an* is a conditional offer, often with *nur*. Ask for it in writing, with a date.
+The replies are cautious. Staff rarely agree on the spot, because they have to check the case. *Wir prüfen Ihren Fall* buys time. *Wir bieten Ihnen … als Kulanzleistung an* is a goodwill offer, made without admitting any duty to pay. Such an offer is best confirmed in writing, with a date.
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Wir prüfen Ihren Fall. \| We're looking into your case.` | staff: not a yes; ask *Bis wann bekomme ich eine Antwort?* |
-| {stack}`Wir bieten Ihnen … als Kulanzleistung an. \| We're offering you … as a goodwill payment.` | staff: *die Kulanzleistung*; often with *ohne Anerkennung einer Pflicht* |
+| {stack}`Wir bieten Ihnen … als Kulanzleistung an. \| We're offering you … as a goodwill payment.` | staff: *die Kulanzleistung*; often with *ohne Anerkennung einer Rechtspflicht* |
 
 :::{tip}
 Firm and polite works better than angry. Keep to the facts and the dates, and put any threat last.
@@ -289,8 +289,8 @@ Wir bieten Ihnen einen Gutschein als Kulanzleistung an.
 Wir bieten Ihnen die Hälfte der Kosten als Kulanzleistung an.
 : We're offering you half of the costs as a goodwill payment.
 
-Das ist eine Kulanzleistung und keine Anerkennung einer Pflicht.
-: That is a goodwill payment and not an admission of obligation.
+Das ist eine Kulanzleistung und keine Anerkennung einer Rechtspflicht.
+: That is a goodwill payment and not an admission of a legal obligation.
 
 Leider können wir Ihren Anspruch so nicht anerkennen.
 : Unfortunately we can't accept your claim like that.
