@@ -36,8 +36,8 @@ tobias: Ich weiß. Aber wir haben noch Möglichkeiten. Zur Wahl stehen drei Wege
 arun: Gut. Gehen wir sie der Reihe nach durch. Was passiert, wenn wir einfach abwarten?
 : Good. Let's go through them one by one. What happens if we simply wait?
 
-tobias: Dann bauen wir nach den Ferien, und die Schule muss den Unterricht während der Bauarbeiten aushalten. Der Lärm wäre ein echtes Problem.
-: Then we build after the holidays, and the school has to put up with lessons during the building work. The noise would be a real problem.
+tobias: Dann bauen wir nach den Ferien und die Schule muss die Bauarbeiten während des Unterrichts aushalten. Der Lärm wäre ein echtes Problem.
+: Then we build after the holidays, and the school has to put up with the building work during lessons. The noise would be a real problem.
 arun: Das möchte ich nicht. Ich habe da noch Bedenken: Die Schüler arbeiten, während wir auf dem Dach stehen.
 : I don't want that. I still have reservations: the pupils are working while we are standing on the roof.
 tobias: Genau. Der zweite Weg: Ein anderer Lieferant hätte die Module in zwei Wochen, dafür kosten sie etwa zehn Prozent mehr.
@@ -46,19 +46,19 @@ arun: Zehn Prozent sind viel. Und wie ist die Qualität bei diesem Lieferanten?
 : Ten percent is a lot. And what is the quality like with this supplier?
 tobias: Das weiß ich nicht genau. Es hängt davon ab, ob die Zertifikate stimmen. Ich habe sie noch nicht gesehen.
 : I don't know exactly. It depends on whether the certificates are right. I haven't seen them yet.
-arun: Dann ist das für mich nicht entschieden. Bei der Qualität bin ich nicht bereit, Kompromisse zu machen.
-: Then it isn't decided for me. On quality I'm not prepared to compromise.
+arun: Dann kommt das für mich noch nicht infrage. Bei der Qualität bin ich nicht bereit, Kompromisse zu machen.
+: Then it isn't an option for me yet. On quality I'm not prepared to compromise.
 
-tobias: Verstanden. Der dritte Weg wäre, in zwei Etappen zu bauen. Wenn ich die Hälfte der Module nehme, die schon da sind, könnten wir in den Ferien die erste Hälfte aufs Dach bringen.
-: Understood. The third way would be to build in two stages. If I take the half of the panels that are already here, we could get the first half on the roof during the holidays.
+tobias: Verstanden. Der dritte Weg wäre, in zwei Etappen zu bauen. Die Hälfte der Module könnte der Lieferant sofort schicken. Wenn ich die nehme, könnten wir in den Ferien die erste Hälfte aufs Dach bringen.
+: Understood. The third way would be to build in two stages. The supplier could send half of the panels straight away. If I take those, we could get the first half on the roof during the holidays.
 arun: Das klingt vernünftig, aber ich schwanke noch. Während die erste Lösung billig, aber unruhig ist, wäre diese Lösung ruhig, aber das Dach hätte zunächst nur halbe Leistung.
 : That sounds sensible, but I'm still wavering. Whereas the first solution is cheap but noisy, this solution would be quiet, but the roof would at first have only half the output.
-tobias: Stimmt, das ist der Nachteil. Dafür bleibt der Preis gleich, und wir haben weder Lärm im Unterricht noch einen unsicheren Lieferanten.
+tobias: Stimmt, das ist der Nachteil. Dafür bleibt der Preis gleich und wir haben weder Lärm im Unterricht noch einen unsicheren Lieferanten.
 : True, that is the drawback. In return the price stays the same, and we have neither noise during lessons nor an uncertain supplier.
-arun: Das ist ein Argument. Den Ausschlag gibt für mich, dass die Schule bis zum Herbst wenigstens die Hälfte ihres Stroms selbst macht.
-: That is an argument. What tips it for me is that by the autumn the school at least produces half of its electricity itself.
-tobias: Dann mache ich einen Vorschlag: Wir bauen in zwei Etappen, und die zweite Hälfte kommt in den Herbstferien.
-: Then I'll make a proposal: we build in two stages, and the second half comes in the autumn holidays.
+arun: Das ist ein Argument. Den Ausschlag gibt für mich, dass auf dem Schuldach bis zum Herbst wenigstens die Hälfte der Anlage Strom erzeugt.
+: That is an argument. What tips it for me is that by the autumn at least half of the system on the school roof is producing electricity.
+tobias: Dann wäre mein Vorschlag, dass wir in zwei Etappen bauen und die zweite Hälfte in den Herbstferien aufs Dach kommt.
+: Then my proposal would be that we build in two stages and the second half goes on the roof in the autumn holidays.
 
 arun: Damit könnte ich leben, aber unter einer Bedingung: Die zweite Lieferung muss vorher schriftlich bestätigt sein. Sonst stehen wir im Herbst wieder da.
 : I could live with that, but on one condition: the second delivery has to be confirmed in writing beforehand. Otherwise we'll be back in the same spot in autumn.
@@ -81,7 +81,7 @@ tobias: Dann sprechen wir morgen früh noch einmal kurz darüber.
 ## What to listen for
 
 - *Zur Wahl stehen drei Wege: abwarten, einen teureren Lieferanten nehmen oder in zwei Etappen bauen.* lays out the options before anyone weighs them.
-- *Dafür bleibt der Preis gleich, und wir haben weder Lärm … noch …* names a trade-off and a double negative in one turn.
+- *Dafür bleibt der Preis gleich und wir haben weder Lärm … noch …* names a trade-off and rules out two things at once with *weder … noch*.
 - *Unter einer Bedingung* and *es sei denn* set the terms of the agreement.
 - *Dann teilen wir es so auf: …* turns the agreement into tasks.
 
