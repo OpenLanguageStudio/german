@@ -36,7 +36,7 @@ Ich habe gestern {adv}`wegen der Verspätung` lange am Bahnhof gewartet.
 :::{subtitle} Temporal, kausal, modal, lokal
 :::
 
-The middle field tends to run in the order time, reason, manner, place, which learners remember as *TeKaMoLo*. Only the parts that are there take part, so *heute* and *im Büro* keep their order even when reason and manner are missing. A part can move to the front for a reason, and then the order after it stays as it was. The place of *nicht* is a separate matter, taught on [negation](#a1-grammar-sentence-structure-negation) {level}`A1`,
+The middle field tends to run in the order time, reason, manner, place, which learners remember as *TeKaMoLo*. The place of *nicht* is a separate matter, taught on [negation](#a1-grammar-sentence-structure-negation) {level}`A1`. Only the parts that are there take part, so *heute* and *im Büro* keep their order even when reason and manner are missing. A part can move to the front for a reason, and then the order after it stays as it was. For example,
 
 :::{ol-examples}
 :presenters: tobias
@@ -61,7 +61,7 @@ Du kommst heute wegen des Staus später ins Büro.
 : You're coming to the office later today because of the traffic jam.
 
 Er arbeitet heute wegen der Hitze lieber im Garten.
-: He's working in the garden today because of the heat, as he prefers.
+: Because of the heat, he'd rather work in the garden today.
 
 Sie bleibt heute wegen des Regens gern zu Hause.
 : She likes staying at home today because of the rain.
@@ -70,7 +70,7 @@ Es regnet seit gestern ohne Pause in Hamburg.
 : It has been raining without a break in Hamburg since yesterday.
 
 Wir treffen uns morgen wegen des Wetters lieber im Café.
-: We're meeting in the café tomorrow because of the weather, which we prefer.
+: Because of the weather, we'd rather meet in the café tomorrow.
 
 Ihr müsst morgen wegen der Prüfung pünktlich im Hörsaal sein.
 : You have to be in the lecture hall on time tomorrow because of the exam.
@@ -93,7 +93,7 @@ Wir sind letzten Sommer wegen der Hochzeit mit dem Auto nach Leipzig gefahren.
 
 ## Prepositional objects & directions last
 
-:::{subtitle} Präpositionalobjekte und Richtungen am Ende
+:::{subtitle} Präpositionalobjekte & Richtungen am Ende
 :::
 
 A {term}`prepositional object`, the phrase a verb needs, such as *warten auf*, stands at the end of the middle field, after time, manner and place. A direction (*ins Büro*, *auf den Tisch*) stands last as well. A {term}`separable verb` or a {term}`past participle` still closes the bracket after them, which is why *Es hängt vom Wetter ab* ends with *ab*,
@@ -132,7 +132,7 @@ Es hängt natürlich vom Wetter ab.
 Wir freuen uns schon lange auf den Urlaub.
 : We've been looking forward to the holiday for a long time.
 
-Ihr habt gestern lange von dem Spiel erzählt.
+Ihr habt gestern lange vom Spiel erzählt.
 : You talked about the match for a long time yesterday.
 
 Sie diskutieren seit Stunden im Büro über die Taktik.
@@ -148,15 +148,12 @@ Ich fahre morgen mit dem Rad ins Büro.
 : I'm cycling to the office tomorrow.
 
 Wir gehen nach dem Spiel noch in die Kneipe.
-: After the match, we're still going to the pub.
+: After the match, we're going on to the pub.
 :::
 
 ## Pronouns first
 
-:::{subtitle} Pronomen zuerst
-:::
-
-A {term}`personal pronoun` stands right after the verb, before a noun, even before a noun {term}`subject`. In *Gestern hat ihn der Chef angerufen*, *ihn* comes before *der Chef*. A {term}`reflexive pronoun` does the same: *Heute hat sich der Zug verspätet*. The order of two objects is on the A2 page,
+A {term}`personal pronoun` stands right after the verb, before a noun, even before a noun {term}`subject`. A {term}`reflexive pronoun` does the same. The order of two objects is taught on [Dative & accusative objects](#a2-grammar-cases-verben-mit-dativ-akkusativ) {level}`A2`. For example,
 
 :::{ol-examples}
 :presenters: lukas
@@ -212,9 +209,6 @@ Heute hat sich der Zug wieder verspätet.
 :::
 
 ## Known before new
-
-:::{subtitle} Bekanntes vor Neuem
-:::
 
 A part the listener already knows stands before a part that is new. The new information goes late, where the sentence puts its weight. A definite noun therefore comes before an indefinite one. With two objects the dative usually comes first, but a definite accusative object goes before an indefinite dative object,
 
@@ -273,15 +267,15 @@ Gestern hat die Schule einen neuen Direktor ernannt.
 
 ## First position: linking back & emphasis
 
-:::{subtitle} Vorfeld: Anknüpfung und Betonung
+:::{subtitle} Vorfeld: Anknüpfung & Betonung
 :::
 
-First position holds one element, and the subject only takes it by default. A time word, a place or a link word such as *deshalb* or *dort* often goes there to tie the sentence to the one before. An object goes there to be stressed, and then the subject follows the verb. A part in position 1 is the main topic or the stressed part. Neither is "more correct", and the middle field keeps its order after it. For example, the word *es* has a job of its own in position 1, which is on [*es* as a placeholder](#b2-grammar-das-wort-es),
+First position holds one element. The subject stands there when nothing else is chosen. A time word, a place or a link word such as *deshalb* or *dort* often goes there to tie the sentence to the one before. An object goes there to be stressed, and then the subject follows the verb. Subject first and object first are both correct. The middle field keeps its order after either. The word *es* has a job of its own in position 1, which is on [*es* as a placeholder](#b2-grammar-das-wort-es). For example,
 
 :::{ol-examples}
 :presenters: emilia
 {adv}`Deshalb` habe ich den Artikel gestern noch geschrieben.
-: That's why I still wrote the article yesterday.
+: That's why I finished the article yesterday.
 
 {article}`Den` Schlüssel habe ich leider verloren.
 : I'm afraid I lost the key.
@@ -295,7 +289,7 @@ First position holds one element, and the subject only takes it by default. A ti
 :tags: word order
 
 Deshalb habe ich den Artikel gestern noch geschrieben.
-: That's why I still wrote the article yesterday.
+: That's why I finished the article yesterday.
 
 Den Schlüssel habe ich leider verloren.
 : I'm afraid I lost the key.
