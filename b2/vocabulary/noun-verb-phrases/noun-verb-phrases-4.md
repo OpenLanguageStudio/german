@@ -20,7 +20,7 @@ myst:
 
 | Phrase | Example |
 |---|---|
-| {stack}`Konsequenzen ziehen \| to take action, to draw conclusions` | Wir {verb}`ziehen` Konsequenzen {prep}`aus` dem Fehler. |
+| {stack}`Konsequenzen ziehen \| to take action, to draw conclusions` | Wir {verb}`ziehen` Konsequenzen aus dem Fehler. |
 | {stack}`Stellung nehmen zu + Dat. \| to comment on, to take a position on` | Der Direktor {verb}`nimmt` {prep}`zu` den Vorwürfen Stellung. |
 | {stack}`zur Kenntnis nehmen \| to take note of` | Ich {verb}`nehme` Ihre Entschuldigung zur Kenntnis. |
 | {stack}`Fortschritte machen \| to make progress` | Meine Schüler {verb}`machen` große Fortschritte. |
@@ -174,8 +174,8 @@ Er nutzt das Recht.
 Sie hat von der Möglichkeit Gebrauch gemacht.
 : She made use of the possibility.
 
-Wir machten von der Rücktrittsklausel Gebrauch.
-: We made use of the withdrawal clause.
+Wir machten von unserem Widerrufsrecht Gebrauch.
+: We made use of our right of withdrawal.
 
 Ich ziehe einen Umzug in Betracht.
 : I'm considering a move.

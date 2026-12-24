@@ -45,8 +45,8 @@ Ich profitiere von der Erfahrung meiner Kollegen.
 Wovon profitierst du am meisten?
 : What do you benefit from most?
 
-Davon, dass ich flexibel arbeiten kann.
-: From being able to work flexibly.
+Ich profitiere davon, dass ich flexibel arbeiten kann.
+: I benefit from being able to work flexibly.
 
 Profitiert ihr auch von dem Rabatt?
 : Do you benefit from the discount too?
@@ -87,8 +87,8 @@ Ich befasse mich seit Jahren mit analoger Fotografie.
 Womit befasst du dich zurzeit?
 : What are you working on at the moment?
 
-Mit der Geschichte alter Kameras.
-: With the history of old cameras.
+Ich befasse mich mit der Geschichte alter Kameras.
+: I'm looking into the history of old cameras.
 
 Damit befasst sich ein anderes Team.
 : Another team deals with that.
@@ -237,8 +237,8 @@ Ich sehne mich nach dem Meer.
 Wonach sehnst du dich?
 : What do you long for?
 
-Nach Ruhe.
-: For some peace and quiet.
+Ich sehne mich nach Ruhe.
+: I long for some peace and quiet.
 
 Sie sehnt sich danach, endlich wieder zu Hause zu sein.
 : She longs to finally be home again.

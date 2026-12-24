@@ -153,8 +153,8 @@ Wovon ist das abhängig?
 Das ist davon abhängig, wie viele Gäste kommen.
 : That depends on how many guests come.
 
-Ich bin finanziell von meinen Eltern abhängig.
-: I'm financially dependent on my parents.
+Viele Studenten sind finanziell von ihren Eltern abhängig.
+: Many students are financially dependent on their parents.
 
 Viele Menschen sind von ihrem Handy abhängig.
 : Many people are dependent on their phones.

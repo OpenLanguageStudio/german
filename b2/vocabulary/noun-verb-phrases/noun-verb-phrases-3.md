@@ -25,7 +25,7 @@ myst:
 | {stack}`Bezug nehmen auf + Akk. \| to refer to` | Ich {verb}`nehme` Bezug {prep}`auf` Ihr Schreiben vom 12. Mai. |
 | {stack}`unter Druck setzen \| to put under pressure` | Die Firma {verb}`setzt` die Lieferanten unter Druck. |
 | {stack}`Verantwortung übernehmen für + Akk. \| to take responsibility for` | Wer {verb}`übernimmt` die Verantwortung {prep}`für` das Projekt? |
-| {stack}`eine Forderung stellen \| to make a demand` | Die Gewerkschaft {verb}`stellt` eine Forderung {prep}`nach` höheren Löhnen. |
+| {stack}`eine Forderung stellen \| to make a demand` | Die Gewerkschaft {verb}`stellt` eine Forderung nach höheren Löhnen. |
 | {stack}`in Gang bringen \| to get going, to set in motion` | Der Ingenieur {verb}`bringt` die Maschine wieder in Gang. |
 | {stack}`in Kraft treten \| to come into force` | Das Gesetz {verb}`tritt` am 1. Januar in Kraft. |
 | {stack}`zum Ausdruck bringen \| to express` | Er {verb}`bringt` seine Dankbarkeit zum Ausdruck. |

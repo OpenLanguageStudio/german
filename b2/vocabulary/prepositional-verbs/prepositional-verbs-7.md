@@ -57,8 +57,8 @@ Der Mann hat lange als vermisst gegolten.
 Die Straße galt damals als gefährlich.
 : The street was regarded as dangerous back then.
 
-Die Frist gilt als eingehalten, wenn der Antrag bis Freitag eingeht.
-: The deadline counts as met if the application arrives by Friday.
+Die Frist gilt als eingehalten, wenn der Antrag bis Freitag vorliegt.
+: The deadline counts as met if the application is in by Friday.
 
 Sie zählt zu den besten Ärztinnen der Stadt.
 : She is one of the best doctors in the city.
@@ -81,8 +81,8 @@ Er hat schon als Kind zu den Besten gezählt.
 Das Museum zählte damals zu den modernsten Gebäuden der Stadt.
 : At the time the museum was one of the most modern buildings in the city.
 
-Zu den Aufgaben der Station zählt auch die Betreuung der Angehörigen.
-: The care of relatives is also one of the ward's tasks.
+Zu den Aufgaben der Praxis zählt auch die Beratung der Angehörigen.
+: Advising relatives is also one of the practice's tasks.
 
 Ich unterscheide mich in vielem von meiner Schwester.
 : I differ from my sister in many ways.
