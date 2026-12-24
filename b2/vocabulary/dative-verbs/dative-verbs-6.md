@@ -22,14 +22,14 @@ myst:
 | {stack}`entsprechen \| to correspond to, to meet` | hat entsprochen | entsprach |
 | {stack}`gleichen \| to resemble` | hat geglichen | glich |
 | {stack}`drohen \| to threaten` | hat gedroht | drohte |
-| {stack}`widmen \| to dedicate`² | hat gewidmet | widmete |
-| {stack}`überlassen \| to leave to`² | hat überlassen | überließ |
-| {stack}`gewähren \| to grant`² | hat gewährt | gewährte |
-| {stack}`schulden \| to owe`² | hat geschuldet | schuldete |
-| {stack}`vorwerfen \| to accuse of`² | hat vorgeworfen | warf … vor |
-| {stack}`gönnen \| not to begrudge, to treat`² | hat gegönnt | gönnte |
+| {stack}`widmen \| to dedicate`¹ | hat gewidmet | widmete |
+| {stack}`überlassen \| to leave to`¹ | hat überlassen | überließ |
+| {stack}`gewähren \| to grant`¹ | hat gewährt | gewährte |
+| {stack}`schulden \| to owe`¹ | hat geschuldet | schuldete |
+| {stack}`vorwerfen \| to accuse of`¹ | hat vorgeworfen | warf … vor |
+| {stack}`gönnen \| not to begrudge, to treat`¹ | hat gegönnt | gönnte |
 
-² These verbs take a person in the {term}`dative <dative case>` and a thing in the {term}`accusative <accusative case>`.
+¹ These verbs take a person in the {term}`dative <dative case>` and a thing in the {term}`accusative <accusative case>`.
 
 :::{audio-examples}
 :track: b2/vocabulary/dative-verbs-6

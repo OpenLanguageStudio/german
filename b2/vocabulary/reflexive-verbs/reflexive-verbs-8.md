@@ -147,8 +147,8 @@ Sie entschließt sich, in den Ferien zu arbeiten.
 Wir entschließen uns, den Ausflug zu machen.
 : We decide to go on the trip.
 
-Entschließt ihr euch endlich, das Zimmer aufzuräumen?
-: Will you finally decide to tidy the room?
+Entschließt ihr euch endlich, wohin die Klassenfahrt geht?
+: Will you finally decide where the class trip is going?
 
 Ich habe mich entschlossen, in den Ferien zu arbeiten.
 : I've decided to work during the holidays.
