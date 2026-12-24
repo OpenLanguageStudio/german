@@ -54,7 +54,7 @@ myst:
 :title-en: Values
 :tags: opinions
 
-Bei uns in Kreuzberg wohnt meine ganze Familie in zehn Minuten Entfernung, und wir reden viel über das, was uns wichtig ist.
+Bei uns in Kreuzberg wohnt meine ganze Familie in zehn Minuten Entfernung und wir reden viel über das, was uns wichtig ist.
 : In Kreuzberg my whole family lives within ten minutes of each other, and we talk a lot about what matters to us.
 Ein Wert ist für mich etwas, wonach ich handle, auch wenn es unbequem wird.
 : A value, for me, is something I act on even when it gets uncomfortable.
@@ -90,12 +90,12 @@ Meine Schwester Elif studiert Jura und setzt sich dafür ein, dass das Recht fü
 : My sister Elif studies law and stands up for the law applying equally to everyone.
 Ich habe mich selbst noch nie so stark für etwas eingesetzt wie sie, aber ich bewundere es.
 : I have never stood up for something as strongly as she has, but I admire it.
-Freiheit bedeutet nicht, dass jeder tun darf, was er will, sondern dass jeder etwas tun darf.
-: Freedom doesn't mean everyone may do what they want, but that everyone may do something.
+Freiheit bedeutet nicht, dass jeder alles tun darf, was er will.
+: Freedom doesn't mean that everyone may do everything they want.
 Meine Freiheit hört da auf, wo die Freiheit eines anderen anfängt.
 : My freedom ends where someone else's freedom begins.
-In einer Stadt wie Berlin leben viele Menschen mit verschiedenen Freiheiten und Gewohnheiten nebeneinander.
-: In a city like Berlin many people with different freedoms and habits live side by side.
+In einer Stadt wie Berlin leben viele Menschen mit verschiedenen Lebensweisen und Gewohnheiten nebeneinander.
+: In a city like Berlin many people with different ways of life and habits live side by side.
 Toleranz heißt nicht, alles gut zu finden, sondern anderen ihren Weg zu lassen.
 : Tolerance doesn't mean finding everything good but letting others go their own way.
 Ich muss nicht jede Meinung teilen, aber ich kann sie tolerieren, solange sie niemandem schadet.
@@ -146,16 +146,16 @@ Ich predige nicht gern, denn wer Moral zu laut verlangt, überzeugt selten jeman
 : I don't like to preach, because whoever demands morals too loudly rarely convinces anyone.
 Zivilcourage zeigt man nicht nur in großen Momenten, sondern auch in der U-Bahn.
 : You show moral courage not only in big moments but also on the U-Bahn.
-Neulich hat ein Mann in der U8 eine Frau beschimpft, und ich habe mich zuerst nicht getraut.
+Neulich hat ein Mann in der U8 eine Frau beschimpft und ich habe mich zuerst nicht getraut.
 : Recently a man on the U8 shouted at a woman, and at first I didn't dare.
 Dann ist eine ältere Dame aufgestanden und hat laut gesagt, dass das aufhören muss.
 : Then an older lady got up and said loudly that this had to stop.
-Das war echte Zivilcourage, und danach haben auch wir anderen den Mann zur Rede gestellt.
+Das war echte Zivilcourage und danach haben auch wir anderen den Mann zur Rede gestellt.
 : That was real moral courage, and afterwards the rest of us also confronted the man.
 Seitdem weiß ich: Man muss nicht stark sein, man muss nur nicht wegschauen.
 : Since then I know: you don't have to be strong, you just must not look away.
-Ich will nicht moralisch erscheinen, aber ich möchte ruhig schlafen können.
-: I don't want to seem moralistic, but I want to be able to sleep soundly.
+Ich will nicht moralisierend klingen, aber ich möchte ruhig schlafen können.
+: I don't want to sound moralising, but I want to be able to sleep soundly.
 Werte sind kein Besitz, sondern eine Übung, die man jeden Tag wiederholt.
 : Values are not a possession but an exercise you repeat every day.
 Und wenn ich mal falsch liege, hoffe ich, dass mir jemand freundlich die Wahrheit sagt.
