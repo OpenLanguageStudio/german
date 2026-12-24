@@ -88,7 +88,7 @@ Die Folge des Streiks ist eine lange Wartezeit.
 
 ## The subject becomes a genitive
 
-In a verbal sentence the verb has a subject: *Der Körper reagiert*. As a noun, the verb stands in front, and its subject moves behind it in the {term}`genitive`: *die Reaktion des Körpers*. A {term}`pronoun` subject becomes a possessive in front of the noun instead: *er kommt an* becomes *seine Ankunft*. The whole phrase can then be the subject or object of a new sentence,
+In a verbal sentence the verb has a subject: *Der Körper reagiert*. As a noun, the verb stands in front, and its subject moves behind it in the {term}`genitive <genitive case>`: *die Reaktion des Körpers*. A {term}`pronoun` subject becomes a possessive in front of the noun instead: *er kommt an* becomes *seine Ankunft*. The whole phrase can then be the subject or object of a new sentence,
 
 :::{ol-examples}
 :presenters: maria

@@ -17,7 +17,7 @@ myst:
 
 The state passive says what is the case after an action is finished. It is built with *sein* and the past participle.
 
-The {term}`state passive` looks at the result, not at the action. *Die Tür wird geschlossen* says that someone is closing the door now. *Die Tür ist geschlossen* (the state passive) says that the door is shut, whoever shut it and whenever it happened. The *werden*-{term}`passive` is B1, and this page is about the *sein*-form, as in the following example,
+The {term}`state passive` looks at the result, not at the action. *Die Tür wird geschlossen* says that someone is closing the door now. *Die Tür ist geschlossen* (the state passive) says that the door is shut, whoever shut it and whenever it happened. The *werden*-{term}`passive <passive voice>` is B1, and this page is about the *sein*-form, as in the following example,
 
 :::{ol-examples}
 :presenters: lina

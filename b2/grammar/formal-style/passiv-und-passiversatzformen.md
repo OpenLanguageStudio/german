@@ -17,7 +17,7 @@ myst:
 
 Passive alternatives: formal German says what is done, must be done or can be done without naming who does it. *Werden* is only the first way.
 
-The *werden*-{term}`passive` is B1, and this page starts from it. It adds the passive with no {term}`subject` and the form for the earlier past. Then it turns to the forms that avoid *werden*: *sein* + *zu*, *sich lassen* and adjectives with *-bar*. They are the passive alternatives, or *Passiversatzformen*, and they are common in rules, forms, contracts and reports, as in the following example,
+The *werden*-{term}`passive <passive voice>` is B1, and this page starts from it. It adds the passive with no {term}`subject` and the form for the earlier past. Then it turns to the forms that avoid *werden*: *sein* + *zu*, *sich lassen* and adjectives with *-bar*. They are the passive alternatives, or *Passiversatzformen*, and they are common in rules, forms, contracts and reports, as in the following example,
 
 :::{ol-examples}
 :presenters: tobias

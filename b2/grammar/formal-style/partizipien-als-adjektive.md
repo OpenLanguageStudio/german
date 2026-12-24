@@ -103,7 +103,7 @@ Er lobt die seit Jahren im Team {verb}`arbeitende` {noun}`Kollegin`.
 
 ## Participle phrase or relative clause
 
-Every extended participle phrase can be turned into a [relative clause](#a2-grammar-sub-clauses-relativsaetze) {level}`A2`. Many relative clauses can be turned into a participle phrase too. A Partizip I becomes an active relative clause: *das an der Wand hängende Bild* is *das Bild, das an der Wand hängt*. A Partizip II of a verb like *ankommen* is active too: *die angekommenen Gäste* are *die Gäste, die angekommen sind*. A Partizip II of a verb with an {term}`object` has a {term}`passive` meaning, because the noun is the object of the action. *Das von einem Kollegen entworfene Logo* is *das Logo, das ein Kollege entworfen hat*,
+Every extended participle phrase can be turned into a [relative clause](#a2-grammar-sub-clauses-relativsaetze) {level}`A2`. Many relative clauses can be turned into a participle phrase too. A Partizip I becomes an active relative clause: *das an der Wand hängende Bild* is *das Bild, das an der Wand hängt*. A Partizip II of a verb like *ankommen* is active too: *die angekommenen Gäste* are *die Gäste, die angekommen sind*. A Partizip II of a verb with an {term}`object` has a {term}`passive <passive voice>` meaning, because the noun is the object of the action. *Das von einem Kollegen entworfene Logo* is *das Logo, das ein Kollege entworfen hat*,
 
 :::{ol-examples}
 :presenters: max

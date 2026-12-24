@@ -96,7 +96,7 @@ Wir sind letzten Sommer wegen der Hochzeit mit dem Auto nach Leipzig gefahren.
 :::{subtitle} Präpositionalobjekte & Richtungen am Ende
 :::
 
-A {term}`prepositional object`, the phrase a verb needs, such as *warten auf*, stands at the end of the middle field, after time, manner and place. A direction (*ins Büro*, *auf den Tisch*) stands last as well. A {term}`separable verb` or a {term}`past participle` still closes the bracket after them, which is why *Es hängt vom Wetter ab* ends with *ab*,
+A {term}`prepositional object <object>`, the phrase a verb needs, such as *warten auf*, stands at the end of the middle field, after time, manner and place. A direction (*ins Büro*, *auf den Tisch*) stands last as well. A {term}`separable verb` or a {term}`past participle` still closes the bracket after them, which is why *Es hängt vom Wetter ab* ends with *ab*,
 
 :::{ol-examples}
 :presenters: sam
