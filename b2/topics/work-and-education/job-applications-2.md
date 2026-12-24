@@ -20,13 +20,13 @@ myst:
 
 | Singular | Plural |
 |---|---|
-| {stack}`die Berufserfahrung \| the work experience` | {stack}`die Berufserfahrungen \| the work experiences` |
+| {stack}`die Berufserfahrung \| the work experience` |  |
 | {stack}`die Stärke \| the strength` | {stack}`die Stärken \| the strengths` |
 | {stack}`die Schwäche \| the weakness` | {stack}`die Schwächen \| the weaknesses` |
 | {stack}`die Kompetenz \| the competence, the skill` | {stack}`die Kompetenzen \| the competences` |
 | {stack}`die Eignung \| the suitability` |  |
 | {stack}`die Probezeit \| the probation period` | {stack}`die Probezeiten \| the probation periods` |
-| {stack}`der Aufstieg \| the promotion, the advancement` | {stack}`die Aufstiege \| the promotions` |
+| {stack}`der Aufstieg \| the promotion, the advancement` |  |
 | {stack}`die Gehaltsvorstellung \| the salary expectation` | {stack}`die Gehaltsvorstellungen \| the salary expectations` |
 | {stack}`die Referenz \| the reference` | {stack}`die Referenzen \| the references` |
 | {stack}`der Werdegang \| the career path, the background` |  |

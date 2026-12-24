@@ -197,8 +197,8 @@ Eine Aktie ist ein Anteil an einer Firma und ihr Preis kann steigen und sinken.
 Wenn eine Aktie sinkt, verliert man Geld und wenn sie steigt, macht man Gewinn.
 : When a share falls you lose money, and when it rises you make a profit.
 
-Meine Mutter fragt mich oft, ob ich Aktien kaufen soll, aber ich rate ihr davon ab.
-: My mother often asks me whether I should buy shares, but I advise her against it.
+Meine Mutter fragt mich oft, ob sie Aktien kaufen soll, aber ich rate ihr davon ab.
+: My mother often asks me whether she should buy shares, but I advise her against it.
 
 Die Wirtschaft ist wie das Wetter: Man kann sie nicht ändern, aber man kann sich darauf einstellen.
 : The economy is like the weather: you can't change it, but you can adjust to it.
