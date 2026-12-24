@@ -133,8 +133,8 @@ Meine Mutter trägt immer etwas Selbstgekochtes bei.
 Die Gäste tragen alle etwas bei.
 : The guests all contribute something.
 
-Tragt ihr alle bei?
-: Are you all contributing?
+Tragt ihr alle etwas bei?
+: Are you all contributing something?
 
 Jeder hat ein paar Euro beigetragen.
 : Everyone has contributed a few euros.
@@ -167,7 +167,7 @@ Ich nehme jede Veränderung des Lichts wahr.
 : I notice every change in the light.
 
 Nimmst du das Geräusch auch wahr?
-: Do you hear the noise too?
+: Do you notice the noise too?
 
 Er nimmt das Angebot gern wahr.
 : He's happy to take up the offer.
