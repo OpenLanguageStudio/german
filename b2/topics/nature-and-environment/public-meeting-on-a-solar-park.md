@@ -49,7 +49,7 @@ arun: Zugegeben, es sieht danach anders aus. Wir pflanzen deshalb Hecken am Rand
 maria: Und die Tiere? Hasen, Vögel und Insekten leben auf diesen Feldern. Sie verlieren ihren Lebensraum.
 : And the animals? Hares, birds and insects live on these fields. They lose their habitat.
 arun: Dagegen spricht, dass ein Teil der Tiere die Fläche tatsächlich verliert. Dafür spricht, dass zwischen den Modulen Wiesen wachsen, die niemand spritzt.
-: Against it speaks that some of the animals really do lose the area. In its favour speaks that meadows grow between the panels which nobody sprays.
+: What speaks against it is that some of the animals really do lose the area. What speaks for it is that meadows grow between the panels which nobody sprays.
 maria: Ich gebe zu, dass ein Acker mit Pestiziden auch kein Paradies ist. Aber ich bin nicht sicher, ob eine Wiese zwischen Modulen dasselbe leistet.
 : I admit that a field with pesticides is no paradise either. But I am not sure whether a meadow between panels does the same.
 arun: Man darf nicht vergessen, dass wir einen Streifen für Wildbienen planen. Hinzu kommt, dass Gutachter vorher untersuchen, welche Tiere dort leben.
@@ -63,10 +63,10 @@ sam: Und der Strompreis für uns? Wird der billiger? Auf meiner Rechnung sehe ic
 : And the electricity price for us? Will it be cheaper? On my bill I have seen no difference so far.
 arun: Darf ich die Frage kurz zurückstellen? Ich komme gleich darauf zurück, sobald ich das Beteiligungsmodell erklärt habe.
 : May I put that question aside for a moment? I will come back to it in a moment, as soon as I have explained the participation model.
-sam: Gern. Dann stelle ich schon meine zweite Frage. Was passiert mit den Modulen, wenn sie nach Jahrzehnten nicht mehr funktionieren?
-: Gladly. Then I will ask my second question now. What happens to the panels when they no longer work after decades?
+sam: Gern. Dann stelle ich schon meine zweite Frage. Wer bezahlt den Abbau der Module, wenn sie nach Jahrzehnten nicht mehr funktionieren?
+: Gladly. Then I will ask my second question now. Who pays for taking down the panels when they no longer work after decades?
 arun: Da bin ich ehrlich gesagt überfragt, was die genauen Kosten angeht. Ich weiß nur, dass man einen großen Teil der Materialien heute wiederverwerten kann. Die Summe liefere ich Ihnen schriftlich nach.
-: Honestly, I am stumped on that, as far as the exact costs go. I only know that a large part of the materials can be reused today. I will send you the sum in writing.
+: Honestly, I am stumped on that, as far as the exact costs go. I only know that a large part of the materials can be recycled today. I will send you the sum in writing.
 sam: Das ist eine ehrliche Antwort. Hauptsache, Sie liefern sie wirklich nach.
 : That is an honest answer. The main thing is that you really do send it.
 arun: Selbstverständlich. Und zurück zu Ihrer ersten Frage, Herr Hall: Anwohner könnten sich mit kleinen Beträgen am Park beteiligen und am Gewinn teilhaben.
@@ -77,7 +77,7 @@ sam: Das klingt vernünftig. Ich bin fest davon überzeugt, dass wir mehr Strom 
 arun: Abschließend möchte ich festhalten: Der Park bringt sauberen Strom und eine Beteiligung für den Ort. Alles in allem überwiegen für mich die Vorteile, sofern wir die Natur ernsthaft schützen.
 : In conclusion I would like to state: the park brings clean electricity and a stake for the town. All in all the advantages outweigh the disadvantages for me, provided we protect nature seriously.
 maria: Ich danke Ihnen für die ehrlichen Antworten. Überzeugt bin ich aber noch nicht. Unterm Strich fehlt mir ein verbindlicher Plan für die Tiere.
-: Thank you for the honest answers. But I am not convinced yet. At the bottom line I am missing a binding plan for the animals.
+: Thank you for the honest answers. But I am not convinced yet. Bottom line, I am missing a binding plan for the animals.
 arun: Das kann ich verstehen. Wir schreiben die Maßnahmen in den Vertrag und Sie dürfen gern prüfen, ob wir sie einhalten.
 : I can understand that. We will write the measures into the contract, and you are welcome to check whether we keep to them.
 maria: Dann komme ich zum nächsten Treffen wieder. Aber nur, wenn ich den Plan vorher lesen kann.
