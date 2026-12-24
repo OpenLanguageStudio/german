@@ -5,7 +5,7 @@ tags: [formal, work]
 myst:
   html_meta:
     description: "German noun-verb phrases at B2: eine Entscheidung treffen, in Frage kommen, negating with kein or nicht, stellen and stehen, bringen and kommen."
-    keywords: "noun-verb phrases, eine entscheidung treffen, in frage kommen, kein or nicht, stellen und stehen, phrase or simple verb"
+    keywords: "noun-verb phrases, eine entscheidung treffen, in frage kommen, kein or nicht, zur diskussion stellen, phrase or simple verb"
     "property=og:title": "Nomen-Verb-Verbindungen: Noun-verb phrases"
     "property=og:description": "German noun-verb phrases at B2: eine Entscheidung treffen, in Frage kommen, negating with kein or nicht, stellen and stehen, bringen and kommen."
     "property=og:type": "article"
