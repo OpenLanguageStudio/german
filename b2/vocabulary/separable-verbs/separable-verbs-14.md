@@ -49,8 +49,8 @@ Der Schüler gibt den Streich zu.
 Wir geben nicht gern zu, dass wir uns geirrt haben.
 : We don't like admitting that we were wrong.
 
-Gebt ihr zu, wer das Fenster zerbrochen hat?
-: Will you admit who broke the window?
+Gebt ihr zu, dass ihr das Fenster zerbrochen habt?
+: Do you admit that you broke the window?
 
 Er hat die Lüge endlich zugegeben.
 : He has finally admitted the lie.
