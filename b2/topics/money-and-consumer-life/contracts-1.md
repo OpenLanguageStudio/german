@@ -96,6 +96,9 @@ Bei neueren Verträgen lässt sich der Vertrag nach der Mindestlaufzeit oft mona
 Das gehört zum Verbraucherschutz und als Verbraucherin bin ich ziemlich dankbar dafür.
 : That is part of consumer protection, and as a consumer I am quite grateful for it.
 
+Ein Verbraucher kann einen Vertrag, den er online abgeschlossen hat, in der Regel innerhalb von vierzehn Tagen widerrufen.
+: A consumer can usually withdraw from a contract they concluded online within fourteen days.
+
 Letztes Jahr habe ich den alten Stromvertrag gekündigt und einen neuen abgeschlossen.
 : Last year I cancelled the old electricity contract and took out a new one.
 

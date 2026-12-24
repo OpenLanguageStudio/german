@@ -52,7 +52,7 @@ myst:
 :display: inline
 :title: Wohnen 4
 :title-en: Home 4
-:tags: home
+:tags: home, money
 
 Meine Wohnung in Lichtenberg ist klein, aber sie hat einen Schrank im Bad, den ich als Dunkelkammer benutze.
 : My flat in Lichtenberg is small, but it has a cupboard in the bathroom that I use as a darkroom.

@@ -95,3 +95,10 @@ maria: Gut, ich halte den Laden bis dahin für Sie frei.
 - *Wer trägt die Kosten dafür?* asks plainly who pays for the conversion.
 - *Was passiert, wenn das Café nicht läuft …?* tests the contract against the worst case.
 - *Kann ich den Vertrag erst mal in Ruhe durchlesen?* buys time before a signature.
+
+## Related articles
+
+:::{related-articles}
+b2-topics-home-4
+b2-topics-law-1
+:::

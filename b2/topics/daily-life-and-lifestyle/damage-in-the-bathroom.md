@@ -56,7 +56,7 @@ roman: Auch in sieben Jahren nutzt sich ein Boden ab, erst recht bei Feuchtigkei
 
 sam: Das ist fair. Aber Sie verstehen, dass ich mich nicht allein auf Ihre Fotos verlassen kann.
 : That is fair. But you understand that I can't rely on your photos alone.
-roman: Dann setze ich Ihnen eine Frist bis Ende des Monats, die Wohnung oben zu prüfen. Andernfalls sehe ich mich gezwungen, mich an die Verbraucherzentrale zu wenden.
+roman: Dann setze ich Ihnen eine Frist bis Ende des Monats, die Wohnung oben zu prüfen. Andernfalls sehe ich mich gezwungen, mich an den Mieterverein zu wenden.
 : Then I'll set you a deadline until the end of the month to check the flat upstairs. Otherwise I'll feel forced to turn to the consumer advice centre.
 sam: Bitte drohen Sie nicht gleich. Ich möchte eine Lösung finden.
 : Please don't threaten straight away. I would like to find a solution.
@@ -91,3 +91,10 @@ roman: Gern. Fotos sind mein Beruf.
 - *Ich habe alles mit Fotos dokumentiert.* backs the claim with evidence the other side can check.
 - *Andernfalls sehe ich mich gezwungen …* names a deadline and what follows, without insults.
 - *Ich bin bereit, … zu übernehmen, aber nicht mehr.* offers a share and marks the limit.
+
+## Related articles
+
+:::{related-articles}
+b2-topics-contracts-1
+b2-topics-law-1
+:::
