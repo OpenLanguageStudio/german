@@ -82,8 +82,8 @@ Aus dem Gespräch ergab sich eine neue Idee.
 Die Miete beträgt 900 Euro.
 : The rent is 900 euros.
 
-Ein Espresso beträgt 2,50 Euro.
-: An espresso costs 2.50 euros.
+Der Preis für einen Espresso beträgt 2,50 Euro.
+: The price of an espresso is 2.50 euros.
 
 Die Wartezeit beträgt etwa zehn Minuten.
 : The waiting time is about ten minutes.
@@ -103,7 +103,7 @@ Die Wartezeit betrug gestern fast eine Stunde.
 Ich lade jeden Abend mein Handy.
 : I charge my phone every evening.
 
-Lädst du deinen Laptop im Café auf?
+Lädst du deinen Laptop im Café?
 : Are you charging your laptop at the café?
 
 Mein Handy lädt gerade.
