@@ -17,12 +17,12 @@ myst:
 
 Nominalisation turns a clause into a noun phrase, so one action becomes one noun. Formal German does this all the time.
 
-A report says *nach dem Abschluss des Studiums* (after completing the degree) where speech says *nachdem ich mein Studium abgeschlossen hatte*. English often keeps the verb here (*after I finished my degree*), and formal German often uses a noun. The verb becomes a noun, its {term}`subject` or {term}`object` moves behind it, and a connector becomes a {term}`preposition`. For example,
+A report says *nach dem Abschluss des Studiums* (after completing the degree) where speech says *nachdem ich mein Studium abgeschlossen hatte*. English often keeps the verb here ("after I finished my degree"), and formal German often uses a noun. The verb becomes a noun, its {term}`subject` or {term}`object` moves behind it, and a connector becomes a {term}`preposition`. For example,
 
 :::{ol-examples}
 :presenters: maria
-{prep}`Nach` {article}`dem` Abschluss des Studiums ziehe ich nach Hamburg.
-: After finishing my degree, I'm moving to Hamburg.
+{prep}`Nach` {article}`dem` Abschluss des Studiums bin ich in Berlin geblieben.
+: After finishing my degree, I stayed in Berlin.
 :::
 
 :::{admonition} Prerequisites
@@ -33,7 +33,7 @@ A report says *nach dem Abschluss des Studiums* (after completing the degree) wh
 
 ## Nouns from verbs
 
-B1 covered the nouns in *-ung* and *das* + {term}`infinitive`. German forms more nouns from verbs, and the ending shows the {term}`gender`, so each noun is learned with its article,
+[Word formation](#b1-grammar-nouns-wortbildung) {level}`B1` covered the nouns in *-ung* and *das* + {term}`infinitive`. German forms more nouns from verbs. The ending usually shows the {term}`gender`, but not always, so each noun is learned with its article.
 
 | Ending | Examples | Gender and note |
 |---|---|---|
@@ -139,13 +139,13 @@ Der Ausfall des Stroms dauert nur kurz.
 Die Ankunft der Gäste verzögert sich.
 : The arrival of the guests is delayed.
 
-Die Entdeckung des Fehlers rettet den Plan.
-: The discovery of the error saves the plan.
+Der Rücktritt des Ministers überrascht alle.
+: The minister's resignation surprises everyone.
 :::
 
-## The object as a genitive or *von*
+## The object becomes a genitive or *von*
 
-The object of the verb follows the noun in the genitive too: *Man baut das Kraftwerk* becomes *der Bau des Kraftwerks*. A {term}`plural` noun without an article shows no genitive, so *von* with the {term}`dative <dative case>` takes its place: *der Abbau von Arbeitsplätzen*. A noun keeps the preposition of its verb: *reagieren auf* gives *die Reaktion auf*. [Nouns, verbs & adjectives with prepositions](#b2-grammar-nomen-verben-adjektive-praepositionen) covers this,
+The object of the verb follows the noun in the genitive too: *Man baut das Kraftwerk* becomes *der Bau des Kraftwerks*. A {term}`plural` noun without an article shows no genitive, so *von* with the {term}`dative <dative case>` takes its place,
 
 :::{ol-examples}
 :presenters: arun
@@ -155,6 +155,8 @@ Sie planen den Bau {article}`des` Kraftwerks.
 Der Abbau {prep}`von` Arbeitsplätzen macht vielen Angst.
 : The cutting of jobs frightens many people.
 :::
+
+A noun keeps the preposition of its verb: *reagieren auf* gives *die Reaktion auf*. [Nouns & adjectives with prepositions](#b2-grammar-nomen-verben-adjektive-praepositionen) covers these nouns.
 
 :::{audio-examples}
 :track: b2/grammar/nominalisierung-object
@@ -316,7 +318,7 @@ Eine sorgfältige Planung spart Zeit.
 
 ## Connectors become prepositions
 
-A {term}`clause` with a connector becomes a noun phrase with a preposition. The verb of the clause turns into a noun, and the preposition decides the case,
+A {term}`clause` with a connector becomes a noun phrase with a preposition. The verb of the clause turns into a noun, and the preposition decides the case.
 
 | Connector | Preposition and case | Example |
 |---|---|---|
@@ -326,7 +328,7 @@ A {term}`clause` with a connector becomes a noun phrase with a preposition. The 
 | *obwohl* | *trotz* + genitive | *obwohl es laut ist* → *trotz des Lärms* |
 | *um … zu* | *zu* + dative | *um die Gäste zu begrüßen* → *zur Begrüßung der Gäste* |
 
-*Weil* becomes *wegen* with the genitive, as in [prepositions with the genitive](#b1-grammar-wegen-trotz) {level}`B1`. The formal prepositions *aufgrund* and *infolge* do the same job in writing, and [Formal genitive prepositions](#b2-grammar-praepositionen-mit-genitiv) teaches them,
+In a sentence, the noun phrase takes the place of the whole clause,
 
 :::{ol-examples}
 :presenters: maria
@@ -337,6 +339,8 @@ A {term}`clause` with a connector becomes a noun phrase with a preposition. The 
 : Despite the noise, she sleeps deeply.
 :::
 
+*Weil* becomes *wegen* with the genitive, as in [prepositions with the genitive](#b1-grammar-wegen-trotz) {level}`B1`. The formal prepositions *aufgrund* and *infolge* do the same job in writing, and [Formal genitive prepositions](#b2-grammar-praepositionen-mit-genitiv) teaches them.
+
 :::{audio-examples}
 :track: b2/grammar/nominalisierung-connectors
 :presenters: maria
@@ -344,8 +348,8 @@ A {term}`clause` with a connector becomes a noun phrase with a preposition. The 
 :title-en: Connectors as prepositions
 :tags: preposition, formal
 
-Nach dem Abschluss des Studiums ziehe ich nach Hamburg.
-: After finishing my degree, I'm moving to Hamburg.
+Nach dem Abschluss des Studiums bin ich in Berlin geblieben.
+: After finishing my degree, I stayed in Berlin.
 
 Vor dem Unterricht liest du den Text noch einmal.
 : Before the lesson, you read the text once more.
@@ -384,7 +388,7 @@ Zur Vorbereitung auf die Prüfung lerne ich jeden Tag.
 (b2-grammar-nominalisierung-style)=
 ## Verbal or nominal style
 
-The choice between verbal or {term}`nominal style` depends on who reads or listens. Nominal style suits text that is read slowly and more than once: reports, formal letters, lectures and news. News reports pack their facts into long noun phrases, as you see when you [follow the news](#b2-how-to-follow-the-news). A formal [talk](#b2-how-to-give-a-talk) uses them for short, dense points. [Noun-verb phrases](#b2-grammar-nomen-verb-verbindungen) such as *Kritik üben* belong to the same style.
+Whether to use verbal or {term}`nominal style` depends on who reads or listens. Nominal style suits text that is read slowly and more than once: reports, formal letters, lectures and news. News reports pack their facts into long noun phrases, so nominal style is what a learner meets when they [follow the news](#b2-how-to-follow-the-news). A formal [talk](#b2-how-to-give-a-talk) uses them for short, dense points. [Noun-verb phrases](#b2-grammar-nomen-verb-verbindungen) such as *Kritik üben* belong to the same style.
 
 A noun phrase gives no tense and no subject. *Nach dem Abschluss des Studiums* leaves the reader to work out who finished and when. That is fine in a report. It is stiff in speech or in a message to a friend, where *Nachdem ich fertig war, habe ich dich angerufen* is natural.
 
@@ -397,7 +401,7 @@ A verb becomes a noun and a connector becomes a preposition. The subject or obje
 :::{admonition} Key points
 :class: note
 
-- Nouns from verbs end in *-e*, *-nis* or *-ion*, or have no ending: *die Folge*, *das Ergebnis*, *die Reaktion*, *der Anstieg*.
+- Besides *-ung*, nouns from verbs end in *-e*, *-nis* or *-ion*, or have no ending: *die Folge*, *das Ergebnis*, *die Reaktion*, *der Anstieg*.
 - The subject follows the noun in the genitive: *die Reaktion des Körpers*.
 - The object follows in the genitive or with *von*: *der Bau des Kraftwerks*, *der Abbau von Stellen*.
 - The doer takes *durch*, and an adverb becomes an adjective: *die schnelle Prüfung der Unterlagen durch das Amt*.
