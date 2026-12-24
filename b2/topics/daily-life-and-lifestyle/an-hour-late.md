@@ -26,8 +26,8 @@ Julia and Roman wait at Berlin's main station for Lukas, who is coming on a week
 :presenters: emilia, roman
 :tags: travel, informal
 
-emilia: Es ist schon eine Stunde nach der verabredeten Zeit. Wo bleibt Lukas nur? Unser Zug fährt in zwanzig Minuten.
-: It is already an hour past the agreed time. Where is Lukas? Our train leaves in twenty minutes.
+emilia: Es ist schon eine Stunde nach der verabredeten Zeit. Wo bleibt Lukas nur? Den ersten Zug haben wir schon verpasst. Der nächste fährt in zwanzig Minuten.
+: It is already an hour past the agreed time. Where is Lukas? We have already missed the first train. The next one leaves in twenty minutes.
 roman: Ich habe ihn dreimal angerufen. Es geht immer nur die Mailbox ran.
 : I have called him three times. It always goes to voicemail.
 emilia: Typisch Lukas. Sonst antwortet er innerhalb von Sekunden.
@@ -42,8 +42,8 @@ emilia: Ausgeschlossen ist das nicht. Aber das Handy muss er nach dem Frühstüc
 : It isn't ruled out. But he must still have had the phone after breakfast.
 roman: Vielleicht ist der Akku leer. Dann hätte er das Ladekabel einpacken müssen.
 : Perhaps the battery is empty. Then he should have packed the charger.
-emilia: Oder er hat die Abfahrtszeit verwechselt. Es sieht ganz so aus, als hätte er den früheren Zug gemeint.
-: Or he mixed up the departure time. It looks very much as if he had meant the earlier train.
+emilia: Oder er hat die Abfahrtszeit verwechselt. Es sieht ganz so aus, als hätte er den späteren Zug gemeint.
+: Or he mixed up the departure time. It looks very much as if he had meant the later train.
 roman: Das könnte sein. Er könnte auch das falsche Gleis erwischt haben.
 : That could be. He could also have ended up on the wrong platform.
 emilia: Dann dürfte er längst in einem falschen Zug sitzen. Und das hätte zur Folge, dass er irgendwo in Brandenburg landet.
@@ -67,10 +67,10 @@ emilia: Das habe ich mir fast gedacht. Als Kind ist er schon an der falschen Hal
 : I almost thought so. As a child he already got off at the wrong stop.
 roman: Und jetzt? Unser Zug fährt in zehn Minuten.
 : And now? Our train leaves in ten minutes.
-emilia: Den kriegen wir ohne ihn. Er soll den nächsten Regionalzug nehmen, der direkt hierher fährt.
-: We will catch it without him. He should take the next regional train, which runs straight here.
-roman: Ich schreibe ihm. Und ich fotografiere ihn, wenn er aus dem Zug steigt.
-: I will write to him. And I will photograph him when he gets off the train.
+emilia: Zum Glück hält unser Zug auch am Südkreuz. Er soll einfach dort einsteigen.
+: Luckily our train also stops at Südkreuz. He should just get on there.
+roman: Ich schreibe ihm. Und ich fotografiere ihn, wenn er einsteigt.
+: I will write to him. And I will photograph him when he gets on.
 emilia: Mach das. Meine Kolumne beginnt dann mit einem kleinen Umweg.
 : Do that. My column will then begin with a small detour.
 :::
