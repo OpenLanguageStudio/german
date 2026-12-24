@@ -14,17 +14,17 @@ myst:
 (b2-how-to-negotiate-a-price)=
 # Negotiate a price
 
-To negotiate a price in German, move in small, clear steps. Open with a question, make an offer, give a reason when you push back, meet in the middle, say where your limit is and close. It works for a second-hand camera, a flea-market table or a tradesperson's quote.
+To negotiate a price in German, the talk moves in small, clear steps: a question to open, an offer, a reason to push back, the middle, a limit and the close. It works for a second-hand camera, a flea-market table or a tradesperson's quote.
 
 A complaint that ends in money is in [Claim compensation](#b2-how-to-claim-compensation). Bargaining over a plan instead of a price is in [Negotiate a plan](#b2-how-to-negotiate-a-plan).
 
 ## Opening
 
-Ask first, before you offer anything. *Ist der Preis noch verhandelbar?* is the opening question. *VB* in a classified ad stands for *Verhandlungsbasis* and means the seller expects offers below the price. *Was ist Ihre Preisvorstellung?* hands the first number to the other side.
+The first move is a question, not an offer. *Ist der Preis noch verhandelbar?* is the opening question. *VB* in a classified ad stands for *Verhandlungsbasis* and means the seller expects offers below the price. *Was ist Ihre Preisvorstellung?* hands the first number to the other side.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ist der Preis noch verhandelbar? \| Is the price still negotiable?` | works in both registers; *noch* shows you ask about an ad that is still up |
+| {stack}`Ist der Preis noch verhandelbar? \| Is the price still negotiable?` | works in both registers; *noch* asks whether there is still room on the price |
 | {stack}`VB (Verhandlungsbasis) \| or nearest offer` | an abbreviation in ads: *450 Euro VB*; read aloud as the two letters or the full word |
 | {stack}`Was ist Ihre Preisvorstellung? \| What price do you have in mind?` | with *du*: *Was ist deine Preisvorstellung?* |
 
@@ -83,8 +83,8 @@ An offer needs a number and a question. *Ich würde Ihnen … bieten* is a polit
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich würde Ihnen … bieten. \| I'd offer you …` | *bieten* with the dative and an amount: *Ich würde Ihnen dreihundertachtzig Euro bieten.* |
-| {stack}`Wäre … für Sie in Ordnung? \| Would … be all right for you?` | the number or a time: *Wäre Samstag für Sie in Ordnung?* |
+| {stack}`Ich würde Ihnen … bieten. \| I'd offer you …` | *bieten* with the dative and an amount; with *du*: *Ich würde dir … bieten* |
+| {stack}`Wäre … für Sie in Ordnung? \| Would … be all right for you?` | the number or a time; with *du*: *Wäre … für dich in Ordnung?* |
 
 :::{audio-examples}
 :track: b2/how-to/negotiate-a-price-offer
@@ -133,11 +133,11 @@ Ich würde Ihnen auch den Sattel extra bezahlen, wenn er dabei ist.
 
 ## Pushing back
 
-When the seller says no, give a reason. *Da müssen Sie mir schon etwas entgegenkommen* tells the other side that a concession is expected from both. A fault in the item is the best reason, and it is stated as a plain observation: *Da ist ja ein Kratzer drin.* *Ja* in the sentence means "as you can see".
+When the seller says no, the buyer gives a reason. *Da müssen Sie mir schon etwas entgegenkommen* tells the other side that a concession is expected from both. A fault in the item is the best reason, stated as a plain observation with *ja*. *Ja* here means "as you can see".
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Da müssen Sie mir schon etwas entgegenkommen. \| You'll have to meet me halfway.` | *schon* sharpens it; *entgegenkommen* is separable |
+| {stack}`Da müssen Sie mir schon etwas entgegenkommen. \| You'll have to meet me halfway.` | *schon* sharpens it; *entgegenkommen* is separable; with *du*: *Da musst du mir …* |
 | {stack}`Da ist ja ein Kratzer drin. \| There's a scratch in it, you know.` | a fault as a reason to pay less; *ja* points at what both can see |
 
 :::{ol-examples}
@@ -196,7 +196,7 @@ Ich müsste noch eine neue Hülle kaufen, das kostet auch.
 
 ## Meeting in the middle and limits
 
-When both sides stay apart, one of them suggests the middle. *Treffen wir uns in der Mitte?* does that. A limit is stated just as plainly: *Mein letztes Angebot ist …* and *Weiter runter kann ich nicht gehen*. If it still fails, *Da kommen wir nicht zusammen* ends the talk without a quarrel.
+When both sides stay apart, one of them suggests the middle. *Treffen wir uns in der Mitte?* does that. *Mein letztes Angebot ist …* and *Weiter runter kann ich nicht gehen* state a limit just as plainly. If it still fails, *Da kommen wir nicht zusammen* ends the talk without a quarrel.
 
 | Phrase | Notes |
 |---|---|
@@ -252,16 +252,16 @@ Schade, da kommen wir wohl nicht zusammen.
 
 ## Closing and taking over
 
-A deal is closed with a clear yes: *Gut, für … nehme ich es.* Then comes the handover. When you take over furniture from the last tenant, the sum paid for it is *die Ablöse*. It is agreed between the two sides, so ask about it before you move in.
-
-:::{culture-note}
-*Die Ablöse* is a payment to the previous tenant for furniture or a fitted kitchen left in the flat. It is agreed between the two people, and the amount often depends on the age of the items. Ask for a list of what is included, and get it in writing.
-:::
+*Gut, für … nehme ich es* closes the deal with a clear yes. Then comes the handover. For furniture taken over from the last tenant, the sum paid is *die Ablöse*.
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Gut, für … nehme ich es. \| Fine, I'll take it for …` | the number before *nehme*; *es* is the item |
 | {stack}`die Ablöse \| payment for furniture taken over` | feminine; *Wie hoch ist die Ablöse?* |
+
+:::{culture-note}
+*Die Ablöse* is a payment to the previous tenant for furniture or a fitted kitchen left in the flat. It is agreed between the two people, and the amount often depends on the age of the items. Ask for a list of what is included, and get it in writing.
+:::
 
 :::{audio-examples}
 :track: b2/how-to/negotiate-a-price-closing
@@ -296,7 +296,7 @@ Schreiben Sie mir bitte eine kurze Quittung?
 : Could you write me a short receipt, please?
 
 Wie hoch ist die Ablöse für die Möbel?
-: How high is the payment for the furniture?
+: How much is the payment for the furniture?
 
 Ist die Küche in der Ablöse enthalten?
 : Is the kitchen included in the payment?
@@ -304,8 +304,8 @@ Ist die Küche in der Ablöse enthalten?
 Ist die Ablöse verhandelbar?
 : Is the payment negotiable?
 
-Können wir die Ablöse in einer Liste festhalten?
-: Can we put the payment down in a list?
+Können wir schriftlich festhalten, was in der Ablöse enthalten ist?
+: Can we put in writing what the payment includes?
 :::
 
 ## Summary
