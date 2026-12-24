@@ -33,12 +33,12 @@ myst:
 | {stack}`das Krankenhaus \| the hospital` | {stack}`das Spital \| the hospital` | {stack}`das Spital \| the hospital` |
 | {stack}`die Karotte \| the carrot` |  | {stack}`das Rüebli \| the carrot` |
 | {stack}`das zweite Frühstück \| the second breakfast` |  | {stack}`der Znüni \| the mid-morning snack` |
-| {stack}`das Hähnchen \| the chicken` |  | {stack}`das Poulet \| the chicken` |
+| {stack}`das Hähnchen \| the chicken` | {stack}`das Hendl \| the chicken` | {stack}`das Poulet \| the chicken` |
 | {stack}`der Dachboden \| the attic` |  | {stack}`der Estrich \| the attic` |
-| {stack}`die Rote Bete \| the beetroot` |  | {stack}`die Randen \| the beetroot` |
+| {stack}`die Rote Bete \| the beetroot` | {stack}`die Rote Rübe \| the beetroot` | {stack}`die Randen \| the beetroot` |
 | {stack}`der Tretroller \| the scooter` |  | {stack}`das Trottinett \| the scooter` |
 | {stack}`der Führerschein \| the driving licence` |  | {stack}`der Führerausweis \| the driving licence` |
-| {stack}`die Sahne \| the cream` |  | {stack}`der Rahm \| the cream` |
+| {stack}`die Sahne \| the cream` | {stack}`das Obers \| the cream` | {stack}`der Rahm \| the cream` |
 
 ¹ An empty cell means the word is the same as in Germany.
 
@@ -68,8 +68,8 @@ In Wien sagt man Marille, in Deutschland sagt man Aprikose.
 Im Sommer gibt es in Österreich Marillenknödel, bei uns eher Aprikosenkuchen.
 : In summer in Austria there are Marillenknödel, with us more often apricot cake.
 
-Der Karfiol ist in Österreich ein Gemüse, in Deutschland heißt es Blumenkohl.
-: In Austria Karfiol is a vegetable, in Germany it is called Blumenkohl.
+In Österreich heißt der Blumenkohl Karfiol.
+: In Austria cauliflower is called Karfiol.
 
 Zum Nachtisch gibt es in Wien Kaffee mit Schlagobers, in Deutschland mit Schlagsahne.
 : For dessert in Vienna there is coffee with Schlagobers, in Germany with Schlagsahne.
@@ -77,8 +77,8 @@ Zum Nachtisch gibt es in Wien Kaffee mit Schlagobers, in Deutschland mit Schlags
 In Deutschland sagt man Johannisbeere, in Österreich sagt man Ribisel.
 : In Germany people say Johannisbeere, in Austria they say Ribisel.
 
-Beim Wiener Schnitzel mit Preiselbeeren habe ich das Wort Ribisel zum ersten Mal richtig gehört.
-: With Wiener Schnitzel and cranberries I heard the word Ribisel properly for the first time.
+Beim Frühstück in Wien gab es Ribiselmarmelade, also Johannisbeermarmelade.
+: At breakfast in Vienna there was Ribiselmarmelade, so currant jam.
 
 Der Kren steht in Österreich neben dem Tafelspitz, in Deutschland sagt man Meerrettich.
 : In Austria Kren stands next to the Tafelspitz, in Germany people say Meerrettich.
@@ -113,8 +113,8 @@ Vor der Abfahrt habe ich in der Trafik am Bahnhof eine Zeitung gekauft.
 Das Spital gibt es in Österreich und in der Schweiz, in Deutschland sagt man Krankenhaus.
 : The Spital exists in Austria and in Switzerland, in Germany people say Krankenhaus.
 
-Bei einem Notfall ruft man dort die Nummer und fährt ins Spital, also ins Krankenhaus.
-: In an emergency you call the number there and go to the Spital, so to the Krankenhaus.
+Bei einem Notfall fährt man dort ins Spital, also ins Krankenhaus.
+: In an emergency you go to the Spital there, so to the Krankenhaus.
 
 In Zürich sagt man Rüebli, in Deutschland sagt man Karotte.
 : In Zurich people say Rüebli, in Germany they say Karotte.
@@ -123,7 +123,7 @@ Ein Rüeblikuchen ist in der Schweiz ein Karottenkuchen.
 : A Rüeblikuchen in Switzerland is a carrot cake.
 
 Zum Znüni essen viele Schweizer ein Brot, in Deutschland sagt man zweites Frühstück.
-: Many Swiss eat a bread roll for Znüni, in Germany people say zweites Frühstück.
+: Many Swiss eat some bread for Znüni, in Germany people say zweites Frühstück.
 
 Der Znüni ist die kleine Pause am Vormittag, also das zweite Frühstück.
 : The Znüni is the little break in the morning, so the second breakfast.
@@ -133,6 +133,9 @@ Auf der Speisekarte in Zürich stand Poulet, in Deutschland steht dort Hähnchen
 
 Ich habe Poulet mit Reis bestellt, also Hähnchen mit Reis.
 : I ordered Poulet with rice, so chicken with rice.
+
+In Wien heißt das Hähnchen Hendl, zum Beispiel beim Backhendl.
+: In Vienna chicken is called Hendl, for example in Backhendl.
 
 Der Estrich ist in der Schweiz ein Dachboden, den man oft zum Lagern benutzt.
 : In Switzerland the Estrich is an attic that people often use for storage.
@@ -145,6 +148,9 @@ Randen sind in der Schweiz Rote Bete und sie sind im Herbst überall auf dem Mar
 
 Ein Randensalat ist also ein Rote-Bete-Salat.
 : A Randensalat is therefore a beetroot salad.
+
+In Österreich sagt man zur Roten Bete Rote Rübe.
+: In Austria people call Rote Bete Rote Rübe.
 
 Das Trottinett ist in der Schweiz ein Tretroller und fährt auf dem Trottoir oder auf der Straße.
 : In Switzerland the Trottinett is a Tretroller and goes on the pavement or on the road.
@@ -163,6 +169,9 @@ Rahm ist in der Schweiz die Sahne und man isst ihn zum Beispiel auf Beeren.
 
 Im Café in Bern habe ich Kaffee mit Rahm bestellt, in Berlin hätte ich Kaffee mit Sahne bestellt.
 : In the café in Bern I ordered coffee with Rahm, in Berlin I would have ordered coffee with Sahne.
+
+In Wien sagt man zur Sahne Obers, deshalb heißt die Schlagsahne dort Schlagobers.
+: In Vienna people call Sahne Obers, which is why Schlagsahne is called Schlagobers there.
 
 Manche Wörter sind in Süddeutschland auch bekannt, aber hier geht es um den Alltag in Österreich und der Schweiz.
 : Some words are also known in southern Germany, but here it's about everyday life in Austria and Switzerland.
