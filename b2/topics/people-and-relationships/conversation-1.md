@@ -133,8 +133,8 @@ Ein Fettnäpfchen findet man schnell, zum Beispiel wenn man den Chef beim Vornam
 Ich bin schon in mehrere Fettnäpfchen getreten und habe daraus gelernt.
 : I have stepped into several social blunders and learned from them.
 
-Beim Siezen habe ich jemanden einmal zu früh mit du angesprochen.
-: Once I addressed someone with du too early when you should have used Sie.
+Einmal habe ich eine ältere Nachbarin zu früh mit du angesprochen.
+: Once I addressed an older neighbour as du too early.
 
 Ironie ist ein besonderes Thema, weil Australier und Deutsche sie ganz verschieden benutzen.
 : Irony is a special topic because Australians and Germans use it very differently.
@@ -142,8 +142,8 @@ Ironie ist ein besonderes Thema, weil Australier und Deutsche sie ganz verschied
 Wenn ich ironisch bin, sagen meine deutschen Freunde manchmal: „Meinst du das ernst?“
 : When I'm being ironic, my German friends sometimes say: “Do you mean that seriously?”
 
-Also erkläre ich es jetzt dazu und lache dabei, damit keine Missverständnisse entstehen.
-: So now I explain it and laugh while doing it so that no misunderstandings arise.
+Also sage ich jetzt dazu, dass es ein Witz war, damit keine Missverständnisse entstehen.
+: So now I add that it was a joke so that no misunderstandings arise.
 
 Ein Kompliment nehmen viele Deutsche nicht gleich an, sondern spielen es herunter.
 : Many Germans don't accept a compliment right away but play it down.
@@ -157,7 +157,7 @@ Ich sage dann einfach: Doch, das war richtig gut.
 Eine Andeutung versteht man nicht immer, vor allem in einer Fremdsprache.
 : You don't always understand a hint, especially in a foreign language.
 
-Wenn jemand sagt „Es ist ziemlich spät geworden“, ist das oft eine Andeutung, dass er gehen möchte.
+Wenn jemand sagt: „Es ist ziemlich spät geworden“, ist das oft eine Andeutung, dass er gehen möchte.
 : When someone says “It has got quite late”, it's often a hint that they want to leave.
 
 Früher habe ich solche Andeutungen überhört und bin noch eine Stunde sitzen geblieben.
