@@ -17,7 +17,7 @@ myst:
 
 A noun-verb phrase pairs a noun with a verb to say one thing, such as *eine Entscheidung treffen* (make a decision).
 
-In a {term}`noun-verb phrase` the noun carries the meaning and the verb adds little. English says *make a decision*, but German takes *treffen* and never *machen*. English cannot predict the pair, so each phrase is learned as vocabulary. The [first noun-verb phrases](#b1-vocabulary-noun-verb-phrases-noun-verb-phrases-1) {level}`B1` and the B2 packs [2](#b2-vocabulary-noun-verb-phrases-noun-verb-phrases-2), [3](#b2-vocabulary-noun-verb-phrases-noun-verb-phrases-3) and [4](#b2-vocabulary-noun-verb-phrases-noun-verb-phrases-4) list them. This page shows how they behave. For example,
+In a {term}`noun-verb phrase` the noun carries the meaning and the verb adds little. English says "make a decision", but German takes *treffen* and never *machen*. English cannot predict the pair, so each phrase is learned as vocabulary. The [first noun-verb phrases](#b1-vocabulary-noun-verb-phrases-noun-verb-phrases-1) {level}`B1` and the B2 packs [2](#b2-vocabulary-noun-verb-phrases-noun-verb-phrases-2), [3](#b2-vocabulary-noun-verb-phrases-noun-verb-phrases-3) and [4](#b2-vocabulary-noun-verb-phrases-noun-verb-phrases-4) list them. This page shows how they behave. For example,
 
 :::{ol-examples}
 :presenters: sam
@@ -63,8 +63,8 @@ Er übt scharfe Kritik am Plan.
 Sie leistet einen wichtigen Beitrag zum Projekt.
 : She makes an important contribution to the project.
 
-Es nimmt großen Einfluss auf die Preise.
-: It has a big influence on prices.
+Es findet große Zustimmung.
+: It meets with wide approval.
 
 Wir führen morgen ein Gespräch mit der Chefin.
 : We're having a conversation with the boss tomorrow.
@@ -142,7 +142,7 @@ Das Büro stellt uns einen Raum zur Verfügung.
 : The office provides us with a room.
 
 Wir ziehen Konsequenzen aus dem Fehler.
-: We're drawing consequences from the mistake.
+: We're learning our lesson from the mistake.
 :::
 
 ## Negating with *kein* or *nicht*
@@ -154,7 +154,7 @@ The phrase decides how it is negated. A phrase with an {term}`indefinite article
 Das spielt für mich {article}`keine` Rolle.
 : That doesn't matter to me.
 
-Das kommt für mich {prep}`nicht` in Frage.
+Das kommt für mich {adv}`nicht` in Frage.
 : That's out of the question for me.
 :::
 
@@ -272,7 +272,7 @@ Das Thema kommt morgen zur Sprache.
 
 Written German, and meetings that follow a formal agenda, prefer the phrase: *eine Entscheidung treffen*, *zur Diskussion stellen*, *in Betracht ziehen*. When [taking part in a meeting](#b2-how-to-take-part-in-a-meeting), the phrases sound organised and careful. In speech between friends the simple verb is often more natural: *Wir entscheiden das später* instead of *Wir treffen die Entscheidung später*.
 
-Some phrases have no simple verb at all. *In Frage kommen* and *zur Sprache bringen* are used in speech and in writing. The phrase is also the form to use when the noun needs an adjective or a number, as in *zwei wichtige Entscheidungen treffen*. This is the same pull toward nouns as in [nominalisation](#b2-grammar-nominalisierung).
+Some phrases have no simple verb at all. *In Frage kommen* and *in Kauf nehmen* are used in speech and in writing. The phrase is also the form to use when the noun needs an adjective or a number, as in *zwei wichtige Entscheidungen treffen*. This is the same pull toward nouns as in [nominalisation](#b2-grammar-nominalisierung).
 
 ## Summary
 
