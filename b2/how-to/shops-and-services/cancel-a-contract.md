@@ -14,13 +14,13 @@ myst:
 (b2-how-to-cancel-a-contract)=
 # Cancel a contract
 
-To cancel a contract in German, say that you are cancelling, say from when, and ask for it in writing. The same few steps work for a phone, internet, gym or electricity contract, on the phone or at the counter.
+To cancel a contract in German, a customer says that the contract is ending and from when, then asks for it in writing. The same few steps work for a phone, internet, gym or electricity contract, on the phone or at the counter.
 
 The questions that come before a contract are in [Ask about a contract](#b2-how-to-ask-about-a-contract). Menus, waiting and asking for a confirmation by email are in [Call a service hotline](#b1-how-to-call-a-service-hotline) {level}`B1`. A written cancellation is in [Cancelling a contract](#b2-writing-email-formal-16).
 
 ## Giving notice
 
-The verb is *kündigen*, and the noun is *die Kündigung*. Say it first, plainly, and add the date after. *Fristgerecht* means within the notice period. *Zum nächstmöglichen Zeitpunkt* means at the earliest date the contract allows, which is the safe wording when you don't know the date.
+The verb is *kündigen*, and the noun is *die Kündigung*. The cancellation comes first, said plainly, and the date follows. *Fristgerecht* means within the notice period. *Zum nächstmöglichen Zeitpunkt* means at the earliest date the contract allows, which is the safe wording when the exact date is unknown.
 
 | Phrase | Notes |
 |---|---|
@@ -86,11 +86,11 @@ Können Sie die Kündigung gleich aufnehmen?
 
 ## Notice and dates
 
-When the contract really ends depends on the notice period, so ask for the first possible date. *Zu wann kann ich frühestens kündigen?* is the question. The answer is usually a date or a sentence with *bis*: *Der Vertrag läuft noch bis Ende März.* Say the same sentence yourself when you want to check a date.
+When the contract really ends depends on the notice period, so the first question is about the earliest possible date. *Zu wann kann ich frühestens kündigen?* is that question. The answer usually comes as a date with *bis*, and the customer can say the same sentence back to check it.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Zu wann kann ich frühestens kündigen? \| By when can I cancel at the earliest?` | *zu wann* asks for the end date, not the day of the call |
+| {stack}`Zu wann kann ich frühestens kündigen? \| What's the earliest date I can cancel for?` | *zu wann* asks for the end date, not the day of the call |
 | {stack}`Der Vertrag läuft noch bis … \| The contract still runs until …` | *laufen* for a contract; *bis Ende März*, *bis zum 30.* |
 
 :::{audio-examples}
@@ -102,16 +102,16 @@ When the contract really ends depends on the notice period, so ask for the first
 :tags: law, time and dates
 
 Zu wann kann ich frühestens kündigen?
-: By when can I cancel at the earliest?
+: What's the earliest date I can cancel for?
 
 Zu wann kann ich den Vertrag frühestens kündigen?
-: By when can I cancel the contract at the earliest?
+: What's the earliest date I can cancel the contract for?
 
 Zu wann kann ich mein Abo frühestens kündigen?
-: By when can I cancel my subscription at the earliest?
+: What's the earliest date I can cancel my subscription for?
 
 Zu wann kann ich frühestens kündigen, wenn ich heute anrufe?
-: By when can I cancel at the earliest if I call today?
+: What's the earliest date I can cancel for if I call today?
 
 Der Vertrag läuft noch bis Ende März.
 : The contract still runs until the end of March.
@@ -142,13 +142,13 @@ Ab wann zahle ich nichts mehr?
 
 Some contracts can end early for a particular reason. The wording is *Ich habe ein Sonderkündigungsrecht, weil …*, followed by the reason, with the verb at the end. Common reasons are a price rise, a change to the service and a move to an address the provider can't serve.
 
-:::{culture-note}
-In many cases a special right to cancel can apply after a price rise, a change of terms or a move the provider can't serve. The conditions differ between contracts and the rules change. Name the reason and ask the provider to confirm.
-:::
-
 | Phrase | Notes |
 |---|---|
 | {stack}`Ich habe ein Sonderkündigungsrecht, weil … \| I have a special right to cancel because …` | *das Sonderkündigungsrecht*; *weil* sends the verb to the end |
+
+:::{culture-note}
+In many cases a special right to cancel can apply after a price rise, a change of terms or a move the provider can't serve. The conditions differ between contracts and the rules change. Name the reason and ask the provider to confirm.
+:::
 
 :::{audio-examples}
 :track: b2/how-to/cancel-a-contract-special
@@ -174,7 +174,7 @@ Ich habe ein Sonderkündigungsrecht, weil es an meiner neuen Adresse kein Netz v
 : I have a special right to cancel because you have no network at my new address.
 
 Ich habe ein Sonderkündigungsrecht, weil das Studio länger geschlossen war.
-: I have a special right to cancel because the studio was closed for a long time.
+: I have a special right to cancel because the gym was closed for a long time.
 
 Ich habe ein Sonderkündigungsrecht, weil die Leistung nicht mehr dieselbe ist.
 : I have a special right to cancel because the service is no longer the same.
@@ -197,7 +197,7 @@ Dann kündige ich auf dieser Grundlage.
 
 ## Turning down an offer
 
-Providers often try to keep a customer with a discount or a new plan. A short, friendly refusal that repeats your decision is enough. *Danke, aber ich bleibe bei meiner Entscheidung* is polite and final. *Ich bin an einem neuen Angebot nicht interessiert* closes the offer itself.
+Providers often try to keep a customer with a discount or a new plan. A short, friendly refusal that repeats the decision is enough. *Danke, aber ich bleibe bei meiner Entscheidung* is polite and final. *Ich bin an einem neuen Angebot nicht interessiert* closes the offer itself.
 
 | Phrase | Notes |
 |---|---|
@@ -251,11 +251,7 @@ Bitte nehmen Sie die Kündigung jetzt auf.
 
 ## Confirmation and staff replies
 
-A cancellation by phone is only as good as the paper behind it. Ask for a confirmation before the call ends, and keep the date and the name of the person. The staff's replies follow a pattern. First they ask why, then they offer something, then they tell you how the cancellation has to be made.
-
-:::{culture-note}
-Many providers want the cancellation in writing, by letter, email or an online form, and a phone call may not be enough. This depends on the provider and the contract, and the rules change. Ask whether the call counts, and ask for the confirmation either way.
-:::
+A cancellation by phone is only as good as the paper behind it. The confirmation is best requested before the call ends, together with the date and the name of the person. The staff's replies follow a pattern. First they ask why, then they offer something, then they say how the cancellation has to be made.
 
 | Phrase | Notes |
 |---|---|
@@ -263,6 +259,10 @@ Many providers want the cancellation in writing, by letter, email or an online f
 | {stack}`Darf ich fragen, warum Sie kündigen möchten? \| May I ask why you want to cancel?` | staff: a standard first question |
 | {stack}`Wir könnten Ihnen ein Angebot machen. \| We could make you an offer.` | staff: *Konjunktiv II*, a polite suggestion |
 | {stack}`Die Kündigung muss schriftlich erfolgen. \| The cancellation has to be made in writing.` | staff: *erfolgen* is formal for "to be made" |
+
+:::{culture-note}
+Many providers want the cancellation in writing, by letter, email or an online form, and a phone call may not be enough. This depends on the provider and the contract, and the rules change. Ask whether the call counts, and ask for the confirmation either way.
+:::
 
 :::{audio-examples}
 :track: b2/how-to/cancel-a-contract-confirmation
