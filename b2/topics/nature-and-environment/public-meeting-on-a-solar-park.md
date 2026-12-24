@@ -17,7 +17,7 @@ myst:
 (b2-topics-public-meeting-on-a-solar-park)=
 # Meeting about the solar park
 
-At a public meeting in a district town hall in the south of Berlin, Arun gives a short talk on a planned solar park on farmland. His friends are in the audience: Maria worries about the fields and the wildlife, and Sam asks about the costs.
+At a public meeting in the south of Berlin, Arun gives a short talk on a planned solar park on farmland. His friends are in the audience: Maria worries about the fields and the wildlife, and Sam asks about the costs.
 
 :::{audio-examples}
 :track: b2/topics/public-meeting-on-a-solar-park
