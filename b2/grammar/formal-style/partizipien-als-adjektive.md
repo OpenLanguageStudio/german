@@ -169,7 +169,7 @@ Kennen Sie das neben dem Studio liegende Café?
 :::{subtitle} to be done
 :::
 
-*Zu* before a Partizip I gives a passive meaning with "must" or "can". *Die zu lösende Aufgabe* is the task that must be solved or can be solved, and the context shows which. *Zu* stands directly before the participle. A {term}`separable verb` has it inside: *das auszufüllende Formular*. It works only with verbs that have an object. It is the attribute form of *sein* + *zu*, which [Passive & its alternatives](#b2-grammar-passiv-und-passiversatzformen-sein-zu) teaches,
+*Zu* before a Partizip I gives a passive meaning with "must" or "can". It is the attribute form of *sein* + *zu*, which [Passive & its alternatives](#b2-grammar-passiv-und-passiversatzformen-sein-zu) teaches. It works only with verbs that have an object. *Die zu lösende Aufgabe* is the task that must be solved or can be solved, and the context shows which. *Zu* stands directly before the participle. A {term}`separable verb` has it inside, as in *das auszufüllende Formular*,
 
 :::{ol-examples}
 :presenters: arun
