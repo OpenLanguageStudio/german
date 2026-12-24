@@ -27,14 +27,14 @@ myst:
 | {stack}`die Stornierung \| the cancellation` | {stack}`die Stornierungen \| the cancellations` |
 | {stack}`der Rücktritt \| the withdrawal (from a contract)` | {stack}`die Rücktritte \| the withdrawals` |
 | {stack}`die Reiseleitung \| the tour guide, the tour management` |  |
-| {stack}`die Unterbringung \| the accommodation` | {stack}`die Unterbringungen \| the accommodations` |
+| {stack}`die Unterbringung \| the accommodation` |  |
 | {stack}`die Halbpension \| the half board` |  |
 | {stack}`die Vollpension \| the full board` |  |
 | {stack}`der Baulärm \| the construction noise` |  |
 | {stack}`die Rückerstattung \| the refund` | {stack}`die Rückerstattungen \| the refunds` |
 | {stack}`der Prospekt \| the brochure` | {stack}`die Prospekte \| the brochures` |
 | {stack}`die Beschreibung \| the description` | {stack}`die Beschreibungen \| the descriptions` |
-| {stack}`der Meerblick \| the sea view` | {stack}`die Meerblicke \| the sea views` |
+| {stack}`der Meerblick \| the sea view` |  |
 | {stack}`die Minderung \| the reduction (of the price)` | {stack}`die Minderungen \| the reductions` |
 
 ### Verbs

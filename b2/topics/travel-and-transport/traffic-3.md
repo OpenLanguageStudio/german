@@ -90,7 +90,7 @@ Seine Haftpflichtversicherung zahlt den Sachschaden an meinem Fahrrad.
 : His liability insurance pays for the material damage to my bike.
 Für den Sachschaden brauche ich einen Kostenvoranschlag aus der Werkstatt.
 : For the material damage I need an estimate from the workshop.
-Was viel schlimmer ist als ein Unfall, ist die Unfallflucht.
+Viel schlimmer als ein Unfall ist die Unfallflucht.
 : Much worse than an accident is a hit-and-run.
 Ein Bekannter von mir wurde angefahren und der Fahrer hat Unfallflucht begangen.
 : An acquaintance of mine was hit, and the driver committed a hit-and-run.
