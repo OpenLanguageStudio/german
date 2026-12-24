@@ -19,16 +19,16 @@ myst:
 
 | Infinitiv | Präsens | Perfekt | Präteritum |
 |---|---|---|---|
-| {stack}`erfolgen \| to take place`erfolgte | erfolgt | ist erfolgt |
-| {stack}`erscheinen \| to appear, to be published`erschien | erscheint | ist erschienen |
-| {stack}`geraten \| to get into`geriet | gerät | ist geraten |
-| {stack}`verlaufen \| to go, to proceed`verlief | verläuft | ist verlaufen |
-| {stack}`gelangen \| to reach, to get to`gelangte | gelangt | ist gelangt |
-| {stack}`scheitern \| to fail`scheiterte | scheitert | ist gescheitert |
-| {stack}`stoßen \| to come across (auf)`stieß | stößt | ist gestoßen |
-| {stack}`auftauchen \| to turn up`tauchte … auf | taucht … auf | ist aufgetaucht |
-| {stack}`zurückkehren \| to return`kehrte … zurück | kehrt … zurück | ist zurückgekehrt |
-| {stack}`vergehen \| to pass (time)`verging | vergeht | ist vergangen |
+| {stack}`erfolgen \| to take place` | erfolgt | ist erfolgt | erfolgte |
+| {stack}`erscheinen \| to appear, to be published` | erscheint | ist erschienen | erschien |
+| {stack}`geraten \| to get into` | gerät | ist geraten | geriet |
+| {stack}`verlaufen \| to go, to proceed` | verläuft | ist verlaufen | verlief |
+| {stack}`gelangen \| to reach, to get to` | gelangt | ist gelangt | gelangte |
+| {stack}`scheitern \| to fail` | scheitert | ist gescheitert | scheiterte |
+| {stack}`stoßen \| to come across (auf)` | stößt | ist gestoßen | stieß |
+| {stack}`auftauchen \| to turn up` | taucht … auf | ist aufgetaucht | tauchte … auf |
+| {stack}`zurückkehren \| to return` | kehrt … zurück | ist zurückgekehrt | kehrte … zurück |
+| {stack}`vergehen \| to pass (time)` | vergeht | ist vergangen | verging |
 
 :::{audio-examples}
 :track: b2/vocabulary/sein-verbs-6
