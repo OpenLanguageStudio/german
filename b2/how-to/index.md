@@ -1,49 +1,69 @@
+---
+myst:
+  html_meta:
+    description: "B2 German how-tos: one everyday task per page, from arguing for and against and claiming compensation to following the news and giving a talk."
+    keywords: "german, b2, how to, argue for and against, disagree politely, claim compensation, follow the news, give a talk, job interview"
+html_theme.sidebar_secondary.remove:
+---
 (b2-how-to-index)=
 # How to
 
-The B2 how-tos are about arguing and evaluating: giving reasons, agreeing and disagreeing, weighing advantages against disadvantages and connecting arguments into a discussion. The first article is below. The tasks listed after it are planned and not written yet.
+Each page covers one everyday task where German has to persuade, negotiate or follow real talk at normal speed, such as arguing a case or contesting a fine. The tasks are grouped by what they help with, and any page can be read first.
 
 ```{toctree}
 :maxdepth: 1
+:hidden:
 
-organise-a-festival
+meet-people/index
+talk-about-your-life/index
+shops-and-services/index
+get-around/index
+time-and-plans/index
+get-things-done/index
 ```
 
-## Planned
+::::{grid} 1 1 2 2
+:gutter: 3
 
-eine Begründung ausdrücken
-*(Give a reason)*
+:::{grid-item-card} Meet people
+:link: meet-people/index
+:link-type: doc
 
-Zustimmung ausdrücken
-*(Agree with someone)*
+Arguing for and against, disagreeing politely, keeping a discussion going and guessing what happened.
+:::
 
-Widerspruch/Ablehnung ausdrücken
-*(Disagree with someone)*
+:::{grid-item-card} Talk about your life
+:link: talk-about-your-life/index
+:link-type: doc
 
-Äußerungen bewerten
-*(Evaluate statements)*
+Following the news, reporting what others said, saying what an experience meant and telling an anecdote.
+:::
 
-über eigene Erwartungen sprechen
-*(Talk about expectations)*
+:::{grid-item-card} Shops and services
+:link: shops-and-services/index
+:link-type: doc
 
-starke Zweifel ausdrücken
-*(Express strong doubt)*
+Asking about and cancelling contracts, claiming compensation and negotiating a price.
+:::
 
-Wichtigkeit ausdrücken
-*(Say what matters)*
+:::{grid-item-card} Get around
+:link: get-around/index
+:link-type: doc
 
-Argumente/Gegenargumente nennen
-*(Give arguments and counterarguments)*
+Contesting a fine, dealing with an accident and understanding regional speech.
+:::
 
-Argumente verbinden
-*(Connect arguments)*
+:::{grid-item-card} Time and plans
+:link: time-and-plans/index
+:link-type: doc
 
-Argumente austauschen
-*(Exchange arguments)*
+Deciding between options and negotiating a plan.
+:::
 
-Vor- und Nachteile nennen
-*(Weigh pros and cons)*
+:::{grid-item-card} Get things done
+:link: get-things-done/index
+:link-type: doc
 
-Vermutungen ausdrücken
-*(Make assumptions)*
-
+Following a lecture, giving a talk, job interviews and meetings.
+:::
+::::
