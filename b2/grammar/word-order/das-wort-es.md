@@ -36,10 +36,19 @@ The word *es* as a placeholder fills a place in the sentence without a meaning o
 
 ## *es* in first position
 
-:::{subtitle} Platzhalter im Vorfeld
+:::{subtitle} „es“ im Vorfeld
 :::
 
-German needs something before the verb in a statement. When the {term}`subject` is new and nothing else wants to come first, *es* fills position 1. The real subject stays behind the verb and the verb agrees with it: *Es kommt ein Gast*, *Es kommen zwei Gäste*. Once another word takes position 1, *es* is gone. The same *es* fills position 1 in a passive with no subject, which is on [Passive & its alternatives](#b2-grammar-passiv-und-passiversatzformen). The order after position 1 is on [Middle field & first position](#b2-grammar-wortstellung-im-satz),
+German needs something before the verb in a statement. When the {term}`subject` is new and nothing else wants to come first, *es* fills position 1. The real subject stays behind the verb, and the verb agrees with it. Once another word takes position 1, *es* is gone. The same *es* fills position 1 in a passive with no subject, which is on [Passive & its alternatives](#b2-grammar-passiv-und-passiversatzformen). The order after position 1 is on [Middle field & first position](#b2-grammar-wortstellung-im-satz). For example,
+
+:::{ol-examples}
+:presenters: sarah
+{pronoun}`Es` kommt gleich ein Patient.
+: A patient is coming in a moment.
+
+{pronoun}`Es` kommen gleich zwei Patienten.
+: Two patients are coming in a moment.
+:::
 
 :::{audio-examples}
 :track: b2/grammar/das-wort-es
@@ -90,7 +99,7 @@ Es kommen gleich zwei Patienten.
 :::{subtitle} „es“ als Hinweis auf einen Nebensatz
 :::
 
-*Es* can point forward to a *dass*-{term}`clause` or to an {term}`infinitive` with *zu*. The clause then says what *es* stands for. After verbs such as *finden*, *halten für* and *bereuen* the pointing *es* is an {term}`object`: *Ich finde es wichtig, früh zu kommen*,
+*Es* can point forward to a *dass*-{term}`clause` or to an {term}`infinitive` with *zu*. The clause then says what *es* stands for. After verbs such as *finden*, *halten für* and *bereuen*, the pointing *es* is an {term}`object`. For example,
 
 :::{ol-examples}
 :presenters: emilia
@@ -150,7 +159,7 @@ Es geht darum, dass alle zufrieden sind.
 :::{subtitle} Wenn „es“ wegfällt
 :::
 
-The pointing *es* is a placeholder too. It goes when the clause itself takes position 1 (*Dass du kommst, freut mich*). It also goes when another word stands there and the clause follows (*Mich freut, dass du kommst*). As an object, *es* normally stays: *Ich finde es wichtig, dass …*,
+The pointing *es* is a placeholder too. It goes when the clause itself takes position 1. When another word stands in position 1 and the clause follows, *es* can go as well, and it often does. As an object, *es* normally stays, unless the clause itself comes first.
 
 :::{audio-examples}
 :track: b2/grammar/das-wort-es-wegfall
@@ -171,8 +180,8 @@ Dass er so schnell fertig war, hat uns überrascht.
 Uns hat überrascht, dass er so schnell fertig war.
 : It surprised us that he was finished so quickly.
 
-Mir tut leid, dass ich zu spät bin.
-: I'm sorry that I'm late.
+Mich ärgert, dass der Bus nicht kommt.
+: It annoys me that the bus isn't coming.
 
 Dass es regnet, ärgert mich nicht.
 : It doesn't annoy me that it's raining.
@@ -201,7 +210,7 @@ Uns freut, dass ihr gekommen seid.
 :::{subtitle} Festes „es“
 :::
 
-Some expressions contain *es* as a fixed part. One group takes the {term}`accusative case`: *es handelt sich um* and *es kommt auf … an*. Another takes the {term}`dative case`: *es fehlt an* and *es liegt an*. *Es lohnt sich* and *es geht … gut* belong here too. This *es* is not a placeholder, so it never drops. It also stays behind the verb when another word takes position 1: *Heute kommt es auf Ruhe an*. *Es geht um* behaves the same way,
+Some expressions contain *es* as a fixed part. One group takes the {term}`accusative case`: *es handelt sich um* and *es kommt auf … an*. Another takes the {term}`dative case`: *es fehlt an* and *es liegt an*. *Es geht … gut* and *es geht um* belong here too. This *es* is not a placeholder, so it never drops. It stays behind the verb when another word takes position 1. For example,
 
 :::{ol-examples}
 :presenters: sarah
@@ -228,11 +237,11 @@ Es kommt auf die Dosis an.
 Es fehlt an Personal in der Pflege.
 : There is a lack of staff in nursing.
 
-Es liegt an der Hitze, dass viele müde sind.
-: Many people are tired because of the heat.
+Es liegt wohl an der Hitze.
+: It's probably the heat.
 
-Es lohnt sich, früh zum Arzt zu gehen.
-: It's worth going to the doctor early.
+Es fehlt ihr an nichts.
+: She has everything she needs.
 
 Es geht um die Ergebnisse der Untersuchung.
 : It's about the results of the examination.
