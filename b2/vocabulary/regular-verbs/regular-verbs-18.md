@@ -37,8 +37,8 @@ myst:
 :title-en: Regular Verbs: 171 To 180
 :tags: regular verb, Perfekt, Präteritum
 
-Ich gelange mit der S-Bahn schnell zur Arbeit.
-: I get to work quickly by S-Bahn.
+Wie gelange ich am schnellsten zum Hauptbahnhof?
+: How do I get to the main station fastest?
 
 Gelangst du von hier aus zu Fuß zum Fluss?
 : Can you get to the river on foot from here?
@@ -49,8 +49,8 @@ Der Strom gelangt über ein Kabel ins Haus.
 Viele Touristen gelangen über diese Brücke in die Altstadt.
 : Many tourists reach the old town via this bridge.
 
-Gelangt ihr bei Regen trotzdem zum Park?
-: Do you still get to the park in the rain?
+Wie gelangt ihr ohne Schlüssel ins Gebäude?
+: How do you get into the building without a key?
 
 Die Information ist an die Öffentlichkeit gelangt.
 : The information reached the public.
@@ -100,8 +100,8 @@ Der Fahrer hat den Bus sicher durch die Stadt gesteuert.
 Früher steuerte man die Maschinen noch von Hand.
 : In the past, people still controlled the machines by hand.
 
-Ich ermögliche meinen Kindern eine gute Ausbildung.
-: I make a good education possible for my children.
+Ich ermögliche meinen Mitarbeitern eine Weiterbildung.
+: I make further training possible for my staff.
 
 Ermöglichst du deinem Team flexible Arbeitszeiten?
 : Do you make flexible working hours possible for your team?
