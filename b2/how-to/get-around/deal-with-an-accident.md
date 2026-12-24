@@ -14,7 +14,7 @@ myst:
 (b2-how-to-deal-with-an-accident)=
 # Deal with an accident
 
-To deal with an accident in German, the steps come in order: securing the scene, exchanging details, saying exactly what happened, describing the damage and leaving the question of fault open. This page is for a minor accident with a car or a bike, where nobody is badly hurt.
+To deal with an accident in German, the steps come in order. The scene is secured and details are exchanged. Then each side says exactly what happened, describes the damage and leaves the question of fault open. This page is for a minor accident with a car or a bike, where nobody is badly hurt.
 
 Asking whether someone is hurt and calling for help are in [Get help in an emergency](#a1-how-to-get-help-in-an-emergency) {level}`A1`. The report to the police or an insurer is in [Report an incident](#b1-how-to-report-an-incident) {level}`B1`.
 
@@ -28,7 +28,7 @@ The first step is to make the place safe. *Die Unfallstelle absichern* covers ev
 | {stack}`Ich möchte die Polizei hinzuziehen. \| I'd like to call the police in.` | *hinzuziehen* is separable and formal; *rufen* is the everyday verb |
 
 :::{culture-note}
-At the time of writing, a car in Germany has to carry a warning triangle and a high-visibility vest, and the distance to put the triangle at depends on the road. The police are often called when someone is hurt, when the damage is large or when the drivers disagree. Rules change, so check the current ones for your situation.
+At the time of writing, a car in Germany has to carry a warning triangle and a high-visibility vest. The distance to put the triangle at depends on the road. The police are often called when someone is hurt, when the damage is large or when the drivers disagree. Rules change, so check the current ones for your situation.
 :::
 
 :::{audio-examples}
@@ -197,7 +197,7 @@ Der von links kommende Radfahrer ist plötzlich vor mir aufgetaucht.
 
 ## The damage
 
-Damage is described with *sein* and a past participle, which gives the state after the crash. *Die Stoßstange ist eingedrückt* means the bumper is dented in. This is the *Zustandspassiv*, covered in [State passive](#b2-grammar-zustandspassiv). With verbs for a change that happens by itself, such as *abbrechen* or *springen*, the same shape is the {term}`Perfekt`, and the sentence still describes the state. The description is the same in a conversation, a photo caption and a report.
+Damage is described with *sein* and a {term}`past participle`, which gives the state after the crash. *Die Stoßstange ist eingedrückt* means the bumper is dented in. This is the *Zustandspassiv*, covered in [State passive](#b2-grammar-zustandspassiv). Verbs for a change that happens by itself, such as *abbrechen* or *springen*, form the {term}`Perfekt` the same way. The sentence still describes the state. The description is the same in a conversation, a photo caption and a report.
 
 | Phrase | Notes |
 |---|---|
