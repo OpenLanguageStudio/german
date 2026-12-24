@@ -20,7 +20,7 @@ The rent questions that come first, *Wie hoch sind die Nebenkosten?* and *die Ka
 
 ## Term and notice
 
-Three questions come before everything else. *Die Mindestlaufzeit* is the shortest time the contract runs. *Die Kündigungsfrist* is how long before the end you have to give notice. A contract that renews itself is the one that catches people out, so ask about it directly.
+Three questions come before everything else. *Die Mindestlaufzeit* is the shortest time the contract runs. *Die Kündigungsfrist* is how long before the end the notice has to come. A contract that renews itself is the one that catches people out, so the third question asks about it directly.
 
 | Phrase | Notes |
 |---|---|
@@ -166,7 +166,7 @@ Was passiert, wenn das Gerät kaputtgeht?
 : What happens if the device breaks?
 
 Was passiert, wenn ich das Studio nicht mehr nutzen kann?
-: What happens if I can no longer use the studio?
+: What happens if I can no longer use the gym?
 
 Was passiert, wenn ich ins Ausland gehe?
 : What happens if I go abroad?
@@ -183,17 +183,15 @@ Was passiert, wenn ich den Vertrag nicht verlängere?
 
 ## Unclear wording
 
-Contracts are written in a formal style, and the wording is where the surprises hide. There are two ways to ask. *Was genau ist mit … gemeint?* is for a word, and *Verstehe ich das richtig, dass …?* says the sentence back in your own words. *Steht das so im Vertrag?* checks that something said aloud is also on paper.
+Contracts are written in a formal style, and the wording is where the surprises hide. There are two ways to ask. *Was genau ist mit … gemeint?* is for a word, and *Verstehe ich das richtig, dass …?* says the sentence back in other words. *Steht das so im Vertrag?* checks that something said aloud is also on paper.
 
-Two patterns turn up in contract sentences again and again. *Sein* plus *zu* says what has to be done. *Die Miete ist bis zum Dritten zu zahlen* means the rent must be paid by the third. *Sich lassen* says what is possible: *Der Vertrag lässt sich monatlich kündigen* means it can be cancelled monthly. Both are covered in [Passive and its alternatives](#b2-grammar-passiv-und-passiversatzformen-sein-zu).
+Two patterns turn up in contract sentences again and again. *Sein* plus *zu* states a duty, what has to be done. *Sich lassen* states a possibility, what can be done. Both are covered in [Passive and its alternatives](#b2-grammar-passiv-und-passiversatzformen-sein-zu).
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Was genau ist mit … gemeint? \| What exactly is meant by …?` | *gemeint* from *meinen*; *mit* and the dative |
 | {stack}`Verstehe ich das richtig, dass …? \| Do I understand correctly that …?` | the verb of the *dass* clause goes last |
 | {stack}`Steht das so im Vertrag? \| Does it say that in the contract?` | for a promise made aloud |
-| {stack}`Die Miete ist bis zum Dritten zu zahlen. \| The rent is to be paid by the third.` | *sein + zu*: a duty, "must be paid" |
-| {stack}`Der Vertrag lässt sich monatlich kündigen. \| The contract can be cancelled monthly.` | *sich lassen*: a possibility, "can be" |
 
 :::{ol-examples}
 :presenters: max
@@ -233,7 +231,7 @@ Verstehe ich das richtig, dass der Preis nach einem Jahr steigt?
 Steht das so im Vertrag?
 : Does it say that in the contract?
 
-Steht das so im Vertrag, oder gilt das nur mündlich?
+Steht das so im Vertrag oder gilt das nur mündlich?
 : Does it say that in the contract, or does it only apply verbally?
 
 Steht die Zusage mit den zwei Gratismonaten auch im Vertrag?
@@ -249,21 +247,21 @@ Hier steht: Der Vertrag lässt sich monatlich kündigen.
 : It says here: The contract can be cancelled monthly.
 
 Hier steht: Der Vertrag lässt sich nur schriftlich kündigen.
-: Does that apply in the first year too? It says here: The contract can only be cancelled in writing.
+: It says here: The contract can only be cancelled in writing.
 :::
 
 ## Before signing
 
-Nobody has to sign on the spot. Asking for time is normal, and a polite *Kann ich den Vertrag erst mal in Ruhe durchlesen?* is rarely refused. For a contract made at a distance, *Habe ich ein Widerrufsrecht?* asks whether you can still take it back.
-
-:::{culture-note}
-At the time of writing, a contract made online or by phone can usually be withdrawn within 14 days. This often does not apply to a lease signed in person or to a membership signed at the studio. After the minimum term, many contracts can be cancelled monthly. The rules change, so check the current conditions in the contract.
-:::
+Nobody has to sign on the spot. Asking for time is normal, and a polite *Kann ich den Vertrag erst mal in Ruhe durchlesen?* is rarely refused. For a contract made at a distance, *Habe ich ein Widerrufsrecht?* asks whether the contract can still be taken back.
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Kann ich den Vertrag erst mal in Ruhe durchlesen? \| Can I read the contract through in peace first?` | *erst mal* means "first, for now" |
 | {stack}`Habe ich ein Widerrufsrecht? \| Do I have a right of withdrawal?` | *widerrufen* is "to withdraw"; ask for the period too |
+
+:::{culture-note}
+At the time of writing, a contract made online or by phone can usually be withdrawn within 14 days. This often does not apply to a lease signed in person or to a membership signed at the gym. After the minimum term, many contracts can be cancelled monthly. The rules change, so check the current conditions in the contract.
+:::
 
 :::{audio-examples}
 :track: b2/how-to/ask-about-a-contract-signing
