@@ -69,8 +69,8 @@ Ihr seid verantwortlich für die Verpackung.
 Sie sind neugierig auf das Ergebnis.
 : They're curious about the result.
 
-Ich bin müde von der Arbeit.
-: I'm tired from work.
+Ich bin böse auf meinen Nachbarn.
+: I'm angry with my neighbour.
 
 Das Studio ist bekannt für seine Logos.
 : The studio is known for its logos.
