@@ -14,24 +14,24 @@ myst:
 (b2-how-to-contest-a-fine)=
 # Contest a fine
 
-To contest a fine in German, you work in two steps. On the spot, you explain your side calmly. Later, you object to the office in time and in writing. It applies to a ticket inspection on a bus or train, a parking ticket and a speeding notice.
+To contest a fine in German, two steps matter: a calm explanation on the spot, then a written objection to the office in time. It applies to a ticket inspection on a bus or train, a parking ticket and a speeding notice.
 
 Forms, deadlines and the office's own wording are in [Deal with an office](#b1-how-to-deal-with-an-office) {level}`B1`. A claim for money from a company is in [Claim compensation](#b2-how-to-claim-compensation).
 
 ## Ticket inspection
 
-The inspector's line is short and formal: *Fahrkartenkontrolle, Ihren Fahrschein bitte.* Someone without a valid ticket has to pay *das erhöhte Beförderungsentgelt*. A rider with a pass left at home should say so straight away and offer to show it later. The words are *Ich habe ein gültiges Abo, nur nicht dabei. Ich reiche den Nachweis nach.*
-
-:::{culture-note}
-At the time of writing, many transport companies let riders show a valid pass afterwards. This is often within a few days and for a small fee. Rules differ between cities and change, so check the operator's terms.
-:::
+The inspector's line is short and formal. Someone without a valid ticket has to pay *das erhöhte Beförderungsentgelt*. A rider with a pass left at home says so straight away and offers to show it later.
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Fahrkartenkontrolle, Ihren Fahrschein bitte. \| Ticket inspection, your ticket please.` | the inspector; *der Fahrschein* is the ticket, *die Fahrkarte* is also used |
-| {stack}`das erhöhte Beförderungsentgelt \| the increased fare (a fine for travelling without a ticket)` | neuter; the official name for the fine, often just *das Bußgeld* in speech |
+| {stack}`das erhöhte Beförderungsentgelt \| the increased fare (a fine for travelling without a ticket)` | neuter; a charge set by the transport company, not a *Bußgeld* from an office; in speech often just *die Strafe* |
 | {stack}`Ich habe ein gültiges Abo, nur nicht dabei. \| I have a valid pass, I just don't have it with me.` | *nur nicht dabei* drops *ich habe es*; *das Abo* is the season pass |
 | {stack}`Ich reiche den Nachweis nach. \| I'll hand in the proof afterwards.` | *nachreichen* is separable; *der Nachweis* is the proof |
+
+:::{culture-note}
+At the time of writing, many transport companies let riders show a valid pass afterwards. This is often within one or two weeks and for a small fee. Rules differ between cities and change, so check the operator's terms.
+:::
 
 :::{ol-examples}
 :presenters: deniz
@@ -56,7 +56,7 @@ Fahrkartenkontrolle, Ihren Fahrschein bitte.
 Fahrkartenkontrolle, bitte halten Sie Ihre Fahrscheine bereit.
 : Ticket inspection, please have your tickets ready.
 
-Ihren Fahrschein bitte, und die Bahncard dazu.
+Ihren Fahrschein bitte und die Bahncard dazu.
 : Your ticket please, and the discount card with it.
 
 Ihr Fahrschein ist nicht entwertet, das kostet das erhöhte Beförderungsentgelt.
@@ -89,9 +89,9 @@ Ich kann das Abo auf meinem Handy zeigen.
 
 ## Explaining what happened
 
-If the pass doesn't help, explain what happened. A machine that didn't work, a sign that was hidden and a car that someone else was driving are the three common cases. Keep each to one fact. *Das Schild war nicht zu sehen* uses *sein* plus *zu*, as in [Passive and its alternatives](#b2-grammar-passiv-und-passiversatzformen-sein-zu): it means the sign couldn't be seen.
+When there is no pass to show, the next step is to explain what happened. A machine that didn't work, a sign that was hidden and a car that someone else was driving are the three common cases. Each explanation is one fact. *Das Schild war nicht zu sehen* uses *sein* plus *zu*, as in [Passive and its alternatives](#b2-grammar-passiv-und-passiversatzformen-sein-zu): it means the sign couldn't be seen.
 
-*Der Strafzettel* and *der Bußgeldbescheid* are the words for the ticket on the windscreen and the notice in the post. They are everyday nouns, so they are used here without a table.
+*Der Strafzettel* and *der Bußgeldbescheid* are the words for the ticket on the windscreen and the notice in the post.
 
 | Phrase | Notes |
 |---|---|
@@ -129,7 +129,7 @@ Das Schild war nicht zu sehen, es war zu dunkel.
 : The sign couldn't be seen, it was too dark.
 
 Das Parkverbot war nicht zu erkennen.
-: The parking ban wasn't recognisable.
+: The parking ban couldn't be made out.
 
 Ich saß zu dem Zeitpunkt nicht am Steuer.
 : I wasn't at the wheel at the time.
@@ -148,14 +148,14 @@ Ich kann beweisen, dass ich zu dem Zeitpunkt woanders war.
 
 An objection is made to the office, in writing, and it names the notice. *Ich lege Einspruch ein* is the standard phrase. *Ich bitte Sie, den Fall noch einmal zu prüfen* asks for a second look, a polite request after the facts. The *zu* phrase ends the sentence.
 
-:::{culture-note}
-For a fine notice from an office, the objection period is usually two weeks from delivery, and the objection is normally written. This depends on the kind of notice and can change. Read the instructions on the notice itself.
-:::
-
 | Phrase | Notes |
 |---|---|
 | {stack}`Ich lege Einspruch ein. \| I'm lodging an objection.` | *einlegen* is separable, so *ein* goes last; *gegen den Bescheid* names the target |
 | {stack}`Ich bitte Sie, den Fall noch einmal zu prüfen. \| I ask you to look at the case once more.` | *bitten* plus *zu*; *noch einmal* means "a second time" |
+
+:::{culture-note}
+For a fine notice from an office, the objection period is usually two weeks from delivery, and the objection is normally written. This depends on the kind of notice and can change. Read the instructions on the notice itself.
+:::
 
 :::{audio-examples}
 :track: b2/how-to/contest-a-fine-objection
@@ -204,7 +204,7 @@ Ich bitte Sie, mir die Entscheidung schriftlich mitzuteilen.
 
 ## Official replies
 
-The office's answers are short and strict. Expect a request for your details at the scene and a reminder of the deadline afterwards. *Ihre Personalien bitte* asks for your name, address and date of birth. *Sie haben zwei Wochen Zeit, …* gives the deadline, followed by a *zu* phrase with the action.
+The answers are short and strict: a request for personal details at the scene, then a reminder of the deadline afterwards. *Sie haben zwei Wochen Zeit, …* gives the deadline, followed by a *zu* phrase with the action.
 
 | Phrase | Notes |
 |---|---|
@@ -222,7 +222,7 @@ The office's answers are short and strict. Expect a request for your details at 
 Ihre Personalien bitte.
 : Your details please.
 
-Ihre Personalien bitte, und zeigen Sie mir Ihren Ausweis.
+Ihre Personalien bitte und zeigen Sie mir Ihren Ausweis.
 : Your details please, and show me your ID.
 
 Ich brauche Ihre Personalien für die Anzeige.
