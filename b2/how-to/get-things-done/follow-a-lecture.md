@@ -14,7 +14,7 @@ myst:
 (b2-how-to-follow-a-lecture)=
 # Follow a lecture
 
-To follow a lecture in German, listen for the signals that mark the structure. A speaker says where the talk is going, defines a word, gives an example, stresses a point, steps aside and sums up.
+To follow a lecture in German, the listener catches the signals that mark its structure. A speaker says where the talk is going, defines a word, gives an example, stresses a point, steps aside and sums up.
 
 At university or at work, the thread is easy to lose in a talk of forty minutes. The phrases on this page are the markers a listener catches. They are mostly formal speech, so the examples use *Sie*. The speaker's side is in [Give a talk](#b2-how-to-give-a-talk).
 
@@ -88,7 +88,7 @@ Dazu später mehr.
 
 ## Definitions
 
-Lectures introduce terms and define them on the spot. *Unter … versteht man …* gives the meaning of a term. *Man spricht von …, wenn …* gives the condition under which a word applies. After *unter*, the term is in the {term}`dative case`, so a {term}`masculine` noun takes *-m*: *unter einem Kraftwerk*. The listener can write the definition down word for word. Lectures also favour nouns over verbs, as in *die Umwandlung von Licht in Strom*, which is covered in [Nominalisation](#b2-grammar-nominalisierung).
+Lectures introduce terms and define them on the spot. *Unter … versteht man …* gives the meaning of a term. *Man spricht von …, wenn …* gives the condition under which a word applies. After *unter*, the term is in the {term}`dative case`, so *ein* becomes *einem* before a {term}`masculine` or {term}`neuter` noun: *unter einem Kraftwerk*. The listener can write the definition down word for word. Lectures also favour nouns over verbs, as in *die Umwandlung von Licht in Strom*, which is covered in [Nominalisation](#b2-grammar-nominalisierung).
 
 | Phrase | Notes |
 |---|---|
@@ -303,7 +303,7 @@ Damit ist der erste Teil abgeschlossen.
 
 ## Asking afterwards
 
-After a lecture, there is time for questions. A good question is short. *Ich hätte eine Rückfrage zu …* says the topic, *zu* takes the {term}`dative case`, and the listener can ask for an example or check an understanding. *Könnten Sie das an einem Beispiel erläutern?* asks for one more example. *Habe ich richtig verstanden, dass …?* repeats the point in the listener's own words and invites a correction.
+After a lecture, there is time for questions. A good question is short. *Ich hätte eine Rückfrage zu …* names the topic, and *zu* takes the {term}`dative case`. *Könnten Sie das an einem Beispiel erläutern?* asks for one more example. *Habe ich richtig verstanden, dass …?* repeats the point in the listener's own words and invites a correction.
 
 | Phrase | Notes |
 |---|---|
