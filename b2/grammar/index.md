@@ -2,73 +2,61 @@
 menu_hidden: true
 myst:
   html_meta:
-    description: "B2 German grammar index: links to all B2 grammar topics."
-    keywords: "german, german learning, german language, b2, grammar, index"
+    description: "B2 German grammar: indirect speech, guesses and claims, conditional and contrast clauses, word order, modal particles and the formal style of written German."
+    keywords: "b2, grammar, indirect speech, guesses and claims, modal particles, nominalisation, passive alternatives, genitive prepositions"
+html_theme.sidebar_secondary.remove:
 ---
 (b2-grammar-index)=
 # Grammar
 
-```{toctree}
-:maxdepth: 1
-:caption: Sentence Structure
-wortstellung-im-satz
-negation
-```
+Each grammar article covers one topic: its rules, forms, examples and common mistakes. B2 builds on the B1 grammar: reporting what others said, guessing and passing on claims, finer connectors and word order, and the formal style of reports, letters and lectures. Any page can be read first.
 
 ```{toctree}
 :maxdepth: 1
-:caption: Passive Voice
-passiv-und-passiversatzformen
-zustandspassiv
+:hidden:
+
+verbs/index
+sentence-structure/index
+word-order/index
+nouns/index
+formal-style/index
 ```
 
-```{toctree}
-:maxdepth: 1
-:caption: Subjunctive and Reported Speech
-indirekte-rede
-irreale-vergleichssaetze
-```
+::::{grid} 1 1 2 2
+:gutter: 3
 
-```{toctree}
-:maxdepth: 1
-:caption: Complex Sentences and Connectors
-vergleichssaetze
-zweiteilige-konnektoren
-infinitivkonnektoren
-konnektor-waehrend
-modalsaetze
-relativsaetze-mit-wer
-```
+:::{grid-item-card} Verbs & mood
+:link: verbs/index
+:link-type: doc
 
-```{toctree}
-:maxdepth: 1
-:caption: Nouns and Nominalization
-nomen-verb-verbindungen
-nominalisierung
-```
+Indirect speech, modal verbs for guesses and claims, and the state passive.
+:::
 
-```{toctree}
-:maxdepth: 1
-:caption: Adjectives and Participles
-partizipien-als-adjektive
-```
+:::{grid-item-card} Sentence building
+:link: sentence-structure/index
+:link-type: doc
 
-```{toctree}
-:maxdepth: 1
-:caption: Pronouns and Reference Words
-das-wort-es
-indefinitpronomen
-```
+Conditions, contrasts, comparisons, clauses of manner, infinitive connectors and relative clauses without a noun.
+:::
 
-```{toctree}
-:maxdepth: 1
-:caption: Prepositions and Government
-praepositionen-mit-genitiv
-nomen-verben-adjektive-praepositionen
-```
+:::{grid-item-card} Word order & particles
+:link: word-order/index
+:link-type: doc
 
-```{toctree}
-:maxdepth: 1
-:caption: Discourse and Register
-modalpartikeln
-```
+The middle field and position 1, *es* as a placeholder, and modal particles.
+:::
+
+:::{grid-item-card} Nouns & pronouns
+:link: nouns/index
+:link-type: doc
+
+Indefinite pronouns, negative prefixes and suffixes, and nouns and adjectives with prepositions.
+:::
+
+:::{grid-item-card} Formal style
+:link: formal-style/index
+:link-type: doc
+
+Nominalisation, noun-verb phrases, passive alternatives, formal genitive prepositions and participle phrases.
+:::
+::::
