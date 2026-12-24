@@ -33,10 +33,7 @@ Du weißt {adv}`ja`, dass ich gern koche.
 
 ## Where modal particles go
 
-:::{subtitle} Wo Modalpartikeln stehen
-:::
-
-A modal particle stands in the middle field, after the verb and after a {term}`personal pronoun`, and before the new information. It is unstressed, so the voice does not rise on it. It never takes position 1. The same word can also be stressed, and then it is no particle. Particles belong to speech, so they are rare in formal writing,
+A modal particle stands in the middle field, after the verb and after a {term}`personal pronoun`, and before the new information. It is unstressed, so the voice does not rise on it. It never takes position 1. The same word can also be stressed, and then it is no particle. Particles belong to speech, so they are rare in formal writing. For example,
 
 :::{ol-examples}
 :presenters: lukas
@@ -53,10 +50,10 @@ A stressed *doch* answers a negative question: *Kommst du nicht? Doch!* An unstr
 
 ## *ja* & *aber*
 
-:::{subtitle} Bekanntes und Überraschung
+:::{subtitle} you know & surprise
 :::
 
-*Ja* in a statement says that the listener knows it or can see it, so it sounds like "you know" or "of course". It can also mark surprise: *Das ist ja unglaublich!* *Aber* in an exclamation adds surprise too, and the sentence is not a contrast: *Das ist **aber** nett von dir!* means "How kind of you!". Both sit after the verb. In an exclamation the stress is on the particle,
+*Ja* in a statement says that the listener knows it or can see it, so it sounds like "you know" or "of course". In an exclamation it marks surprise. *Aber* in an exclamation adds surprise too, and the sentence is not a contrast: *Das ist **aber** nett von dir!* means "How kind of you!". Both sit after the verb.
 
 :::{audio-examples}
 :track: b2/grammar/modalpartikeln
@@ -104,10 +101,10 @@ Du bist aber früh heute!
 
 ## *doch*
 
-:::{subtitle} Erinnerung, Aufforderung und Protest
+:::{subtitle} reminding, urging & protesting
 :::
 
-*Doch* in the middle field reminds the listener of something they said or know: *Du hast **doch** einen Schlüssel* means "But you've got a key". In a request it urges, as in *Komm **doch** mit!*, "Come on, join us!". In a protest it says that something is wrong, as in *Das stimmt **doch** gar nicht!*. When you [disagree politely](#b2-how-to-disagree-politely), *doch* with a reminder is softer than a flat "no",
+*Doch* in the middle field reminds the listener of something they said or know. In a request it urges, and in a protest it says that something is wrong. To [disagree politely](#b2-how-to-disagree-politely), a reminder with *doch* is softer than a flat "no". For example,
 
 :::{ol-examples}
 :presenters: deniz
@@ -164,10 +161,10 @@ Das ist doch nicht dein Ernst!
 
 ## *mal*
 
-:::{subtitle} Bitten weicher machen
+:::{subtitle} softening a request
 :::
 
-*Mal* is short for *einmal*, and in a request it makes the request light, as if it were a small thing. It goes with the [imperative](#a1-grammar-verbs-imperativ) and with questions, and it never changes the meaning of the verb. *Komm mal her!* sounds friendlier than *Komm her!*. *Sag mal* opens a question between friends. The time word *mal* ("once", as in *Ich war mal in Wien*) is a different, stressed word,
+*Mal* is short for *einmal*, and in a request it makes the request light, as if it were a small thing. It goes with the [imperative](#a1-grammar-verbs-imperativ) and with questions. *Komm mal her!* sounds friendlier than *Komm her!*. *Sag mal* opens a question between friends. The time word *mal* ("once", as in *Ich war mal in Wien*) is a different word. For example,
 
 :::{ol-examples}
 :presenters: lana
@@ -204,7 +201,7 @@ Ihr könnt mal ein Foto machen.
 : You could take a photo.
 
 Sie können mal kurz warten.
-: Could you wait a moment?
+: You can just wait a moment.
 
 Komm mal her!
 : Come over here!
@@ -221,10 +218,10 @@ Kannst du mir mal helfen?
 
 ## *denn*
 
-:::{subtitle} Interessierte Fragen
+:::{subtitle} interested questions
 :::
 
-*Denn* in a question shows interest and sounds friendly: *Wo ist **denn** mein Ausweis?* is "So where is my ID?". It is common with question words. As a {term}`conjunction`, *denn* ("because") is a different word that takes a comma. Without the particle, many questions sound short and cold,
+*Denn* in a question shows interest and sounds friendly. It is common with question words. Without the particle, many questions sound short and cold. As a {term}`conjunction`, *denn* ("because") is a different word that takes a comma. For example,
 
 :::{ol-examples}
 :presenters: roman
@@ -285,10 +282,10 @@ Kommst du denn nicht mit?
 
 ## *eben* & *halt*
 
-:::{subtitle} So ist das eben
+:::{subtitle} that's just how it is
 :::
 
-*Eben* and *halt* mean the same: "that's just how it is". They give a reason that cannot be changed, and they often end a discussion. *Halt* is more southern, and everyone understands it. *Eben* can also be a time word ("just now") or a stressed answer, but as a particle it is unstressed,
+*Eben* and *halt* mean the same: "that's just how it is". They give a reason that cannot be changed, and they often end a discussion. *Halt* is more southern, and everyone understands it. *Eben* can also be a time word ("just now") or a stressed answer, but as a particle it is unstressed. For example,
 
 :::{ol-examples}
 :presenters: max
@@ -345,10 +342,10 @@ So ist das eben.
 
 ## *eigentlich*
 
-:::{subtitle} Weichere Fragen und Themenwechsel
+:::{subtitle} actually
 :::
 
-*Eigentlich* means "actually". In a statement it says that what follows is the truth underneath, often with a contrast: *Ich wollte **eigentlich** früher da sein*. In a question it softens the question or changes the topic. *Wie alt bist du **eigentlich**?* is a curious aside, not a demand,
+*Eigentlich* means "actually". In a statement it says that what follows is the truth underneath, often with a contrast. In a question it softens the question or changes the topic, so the question sounds like a curious aside, not a demand. For example,
 
 :::{ol-examples}
 :presenters: emilia
@@ -405,10 +402,10 @@ Hast du eigentlich schon gegessen?
 
 ## *schon*
 
-:::{subtitle} Beruhigung: Das wird schon
+:::{subtitle} reassurance
 :::
 
-*Schon* in a statement reassures: *Das wird **schon*** means "Don't worry, it'll be fine". The sentence is usually about the future or about something uncertain, and the particle says that the speaker is confident. The time word *schon* ("already", as in *Ich bin schon da*) is stressed and has a different job,
+*Schon* in a statement reassures: *Das wird schon* means "Don't worry, it'll be fine". The sentence is usually about the future or about something uncertain, and the particle says that the speaker is confident. The time word *schon* ("already", as in *Ich bin schon da*) has a different job. For example,
 
 :::{ol-examples}
 :presenters: lina
