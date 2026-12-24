@@ -196,8 +196,8 @@ Der Kunde tritt in den Laden ein.
 Wir treten gemeinsam in den Saal ein.
 : We enter the hall together.
 
-Tretet ihr leise ein?
-: Do you enter quietly?
+Tretet ihr auch in den Chor ein?
+: Are you joining the choir too?
 
 Der Fehler ist erst nach dem Update eingetreten.
 : The error only occurred after the update.

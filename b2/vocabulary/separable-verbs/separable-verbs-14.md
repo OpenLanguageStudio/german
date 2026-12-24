@@ -199,8 +199,8 @@ Wir stellen die Ausstattung aller Klassen sicher.
 Stellt ihr sicher, dass alle einen Platz haben?
 : Do you make sure that everyone has a place?
 
-Die Polizei hat Beweise sichergestellt.
-: The police have secured evidence.
+Die Firma hat sichergestellt, dass alle Daten geschützt sind.
+: The company has made sure that all data is protected.
 
 Der Direktor stellte sicher, dass alle informiert waren.
 : The head teacher made sure that everyone was informed.

@@ -61,8 +61,8 @@ Ich stieß mit dem Skateboard gegen den Bordstein und fiel hin.
 Zwei und zwei ergibt vier.
 : Two and two makes four.
 
-Ich ergebe mich, du hast gewonnen.
-: I give up, you've won.
+Meine Rechnung ergibt einen Fehler von zehn Euro.
+: My calculation shows an error of ten euros.
 
 Die Umfrage ergibt ein klares Bild.
 : The survey shows a clear picture.

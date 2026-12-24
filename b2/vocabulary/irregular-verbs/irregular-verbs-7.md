@@ -102,8 +102,8 @@ Die Klinik hat mit einem Video für Pflegeberufe geworben.
 Früher warb der Verein nur mit Flyern.
 : In the past the club only advertised with flyers.
 
-Ich entlasse die Patientin erst, wenn der Arzt unterschrieben hat.
-: I won't discharge the patient until the doctor has signed.
+Das Krankenhaus entlässt die Patientin erst, wenn der Arzt unterschrieben hat.
+: The hospital won't discharge the patient until the doctor has signed.
 
 Entlässt du den Patienten schon heute?
 : Are you discharging the patient today already?

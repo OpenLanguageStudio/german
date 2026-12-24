@@ -121,8 +121,8 @@ Bei vielen Patienten ist Fieber aufgetreten.
 Der Minister trat bei der Pressekonferenz sehr ruhig auf.
 : The minister came across very calmly at the press conference.
 
-Ich baue den Artikel mit einer kleinen Geschichte auf.
-: I'm building the article around a small story.
+Ich baue in der Redaktion ein kleines Team auf.
+: I'm building up a small team at the paper.
 
 Baust du den Stand auf dem Flohmarkt auf?
 : Are you setting up the stall at the flea market?
