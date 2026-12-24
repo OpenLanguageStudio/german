@@ -72,7 +72,7 @@ Gestern habe ich im Satz dreimal gewechselt und meine Freundin hat gelacht.
 Meine Muttersprache ist Arabisch, aber mein Deutsch ist inzwischen genauso stark.
 : My mother tongue is Arabic, but my German is now just as strong.
 
-Für viele Deutsche bin ich eine Muttersprachlerin, weil ich keinen Akzent höre.
+Für viele Deutsche bin ich eine Muttersprachlerin, weil sie keinen Akzent hören.
 : For many Germans I'm a native speaker because they hear no accent.
 
 Meine Mutter hat dagegen einen Akzent, den sie ein bisschen peinlich findet.
@@ -81,8 +81,8 @@ Meine Mutter hat dagegen einen Akzent, den sie ein bisschen peinlich findet.
 Ich finde, ein Akzent zeigt nur, dass jemand mehr als eine Sprache beherrscht.
 : I think an accent only shows that someone has command of more than one language.
 
-Ich habe Arabisch immer zu Hause gesprochen, aber ich beherrsche die Schrift nicht perfekt.
-: I have always spoken Arabic at home, but I don't have perfect command of the script.
+Ich habe Arabisch immer zu Hause gesprochen, aber die Schrift habe ich nie richtig beherrscht.
+: I have always spoken Arabic at home, but I have never really had command of the script.
 
 Mein Wortschatz in der Schule ist deutsch und mein Wortschatz für Gefühle ist arabisch.
 : My vocabulary at school is German and my vocabulary for feelings is Arabic.
@@ -102,20 +102,20 @@ Ein Übersetzer muss nicht nur Wörter kennen, sondern auch die Kultur dahinter.
 Ein Dolmetscher übersetzt gesprochene Sprache und ein Übersetzer arbeitet mit Texten.
 : An interpreter translates spoken language and a translator works with texts.
 
-Früher habe ich manchmal für meine Mutter gedolmetscht, zum Beispiel bei einem schwierigen Brief.
-: I used to interpret for my mother sometimes, for example with a difficult letter.
+Früher habe ich manchmal für meine Mutter gedolmetscht, zum Beispiel am Telefon mit dem Vermieter.
+: I used to interpret for my mother sometimes, for example on the phone with the landlord.
 
 Das war nicht immer leicht, weil ich manche Begriffe selbst nicht kannte.
 : That wasn't always easy because I didn't know some of the terms myself.
 
-Heute rufen wir bei schwierigen Terminen lieber einen Dolmetscher an.
-: Today for difficult appointments we'd rather call an interpreter.
+Heute braucht meine Mutter keinen Dolmetscher mehr, denn ihr Deutsch ist sehr gut.
+: Today my mother doesn't need an interpreter any more, because her German is very good.
 
 Eine Redewendung wörtlich zu übersetzen, geht fast immer schief.
 : Translating an idiom literally almost always goes wrong.
 
-Auf Deutsch sagt man „Da steht mir der Mund offen“ und auf Arabisch klingt es ganz anders.
-: In German people say “my mouth is hanging open” and in Arabic it sounds completely different.
+Auf Deutsch sagt man „Da bleibt mir der Mund offen stehen“ und auf Arabisch klingt es ganz anders.
+: In German people say “my mouth stays hanging open” and in Arabic it sounds completely different.
 
 Ich sammle Redewendungen aus beiden Sprachen und vergleiche ihre Bilder.
 : I collect idioms from both languages and compare their images.
@@ -147,8 +147,8 @@ Die meisten finden das nicht schlimm, sondern erklären mir gern ein Wort.
 Dialekt und Hochdeutsch sind für mich wie zwei Kleider für verschiedene Gelegenheiten.
 : Dialect and standard German are for me like two outfits for different occasions.
 
-Ich habe schon oft zwei ähnliche Wörter verwechselt, zum Beispiel „bekommen“ und „werden“.
-: I have often mixed up two similar words, for example “bekommen” and “werden”.
+Ich habe schon oft zwei ähnliche Wörter verwechselt, zum Beispiel „bekommen“ und „become“.
+: I have often mixed up two similar words, for example “bekommen” and “become”.
 
 Mein Englisch hilft mir dabei nicht immer, weil manche Wörter nur ähnlich aussehen.
 : My English doesn't always help me with that because some words only look similar.
