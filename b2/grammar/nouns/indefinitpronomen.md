@@ -33,10 +33,10 @@ The *irgend-* words are indefinite pronouns and adverbs for a person, a thing, a
 
 ## *irgendwer* & *irgendjemand*
 
-:::{subtitle} Jemand, egal wer
+:::{subtitle} somebody, no matter who
 :::
 
-*Irgendwer* and *irgendjemand* both mean "somebody, no matter who". *Irgendwer* has the forms of *wer*: *irgendwen* in the {term}`accusative case` and *irgendwem* in the {term}`dative case`. *Irgendjemand* has the forms of *jemand*: *irgendjemanden* and *irgendjemandem*. The two are used the same way, and *irgendwer* is a little more casual,
+*Irgendwer* and *irgendjemand* both mean "somebody, no matter who". *Irgendwer* has the forms of *wer*: *irgendwen* in the {term}`accusative case` and *irgendwem* in the {term}`dative case`. *Irgendjemand* has the forms of *jemand*: *irgendjemanden* and *irgendjemandem*. The two are used the same way, and *irgendwer* is a little more casual.
 
 :::{audio-examples}
 :track: b2/grammar/indefinitpronomen
@@ -84,10 +84,10 @@ Irgendjemand hat angerufen, aber ich kenne die Nummer nicht.
 
 ## *irgendetwas*
 
-:::{subtitle} Etwas, egal was
+:::{subtitle} something, no matter what
 :::
 
-*Irgendetwas* means "something, no matter what", and *irgendwas* is the casual form. Like *etwas* it does not change. An {term}`adjective` after it is written with a capital and takes *-es*: *irgendetwas Schönes*,
+*Irgendetwas* means "something, no matter what", and *irgendwas* is the casual form. Like *etwas* it does not change, and an {term}`adjective` after it works as after [*etwas*](#a2-grammar-pronouns-pronomen-alles-etwas-nichts) {level}`A2`. For example,
 
 :::{ol-examples}
 :presenters: deniz
@@ -135,16 +135,16 @@ Hast du irgendetwas Neues probiert?
 Irgendetwas Blaues, bitte.
 : Something blue, please.
 
-Mir fällt irgendetwas ein.
+Mir fällt schon irgendwas ein.
 : I'll think of something.
 :::
 
 ## *irgendwo*, *irgendwohin* & *irgendwoher*
 
-:::{subtitle} Ort, Richtung und Herkunft
+:::{subtitle} somewhere, to somewhere & from somewhere
 :::
 
-The place words split as *wo*, *wohin* and *woher* do. *Irgendwo* means "somewhere" and names a place. *Irgendwohin* names a direction, "to somewhere", and *irgendwoher* names an origin, "from somewhere". *Irgendwoher kenne ich dich* is a fixed phrase for "I know you from somewhere",
+The place words split as *wo*, *wohin* and *woher* do. *Irgendwo* means "somewhere" and names a place. *Irgendwohin* names a direction, "to somewhere", and *irgendwoher* names an origin, "from somewhere". For example,
 
 :::{ol-examples}
 :presenters: roman
@@ -186,11 +186,11 @@ Ich will irgendwohin, wo es ruhig ist.
 Der Brief kam irgendwoher aus dem Ausland.
 : The letter came from somewhere abroad.
 
-Er kommt irgendwoher aus Polen.
-: He comes from somewhere in Poland.
+Er hat das Geld irgendwoher bekommen.
+: He got the money from somewhere.
 
 Wir fahren irgendwohin ans Meer.
-: We're going somewhere to the sea.
+: We're going somewhere by the sea.
 
 Irgendwo habe ich dich schon mal gesehen.
 : I've seen you somewhere before.
@@ -201,7 +201,7 @@ Hast du irgendwo ein Ladekabel?
 
 ## *irgendwann* & *irgendwie*
 
-:::{subtitle} Zeit und Art und Weise
+:::{subtitle} some time & somehow
 :::
 
 *Irgendwann* means "at some time", in the past or the future, and *irgendwie* means "somehow". *Irgendwie* also says that the speaker cannot say exactly why: *Irgendwie ist das komisch* is "It's odd somehow". Both are {term}`adverbs <adverb>`, so they do not change,
@@ -261,10 +261,10 @@ Sie hat irgendwie anders geklungen.
 
 ## *nirgends* & *nirgendwo*
 
-:::{subtitle} Nirgendwo, nicht irgendwo
+:::{subtitle} nowhere
 :::
 
-*Nirgends* and *nirgendwo* both mean "nowhere" and are the negative of *irgendwo*. They are used the same way. *Nirgendwohin* is "nowhere" as a direction. The word already carries the [negation](#a1-grammar-sentence-structure-negation) {level}`A1`, so there is no *nicht* beside it: *Ich finde ihn nirgends*,
+*Nirgends* and *nirgendwo* both mean "nowhere" and are the negative of *irgendwo*. They are used the same way. *Nirgendwohin* is "nowhere" as a direction. The word already carries the [negation](#a1-grammar-sentence-structure-negation) {level}`A1`, so there is no *nicht* beside it. For example,
 
 :::{ol-examples}
 :presenters: max
@@ -288,8 +288,8 @@ Ich finde mein Skizzenbuch nirgends.
 Nirgendwo war ein Platz frei.
 : There was no seat free anywhere.
 
-Der Schlüssel ist nirgendwo.
-: The key is nowhere.
+Ich habe hier nirgendwo Empfang.
+: I've got no signal anywhere here.
 
 Hier gibt es nirgends einen Parkplatz.
 : There's no parking space anywhere here.
@@ -315,16 +315,16 @@ Das gibt es nirgendwo anders.
 Ich will nirgendwohin gehen.
 : I don't want to go anywhere.
 
-Das Wetter ist nirgends besser.
-: The weather is better nowhere.
+Das steht nirgends im Vertrag.
+: It doesn't say that anywhere in the contract.
 :::
 
 ## *man* in the accusative & dative
 
-:::{subtitle} „einen“ und „einem“
+:::{subtitle} „man“ im Akkusativ & Dativ
 :::
 
-*Man* exists only as a {term}`subject`. For any other case German borrows *ein-*: *einen* in the accusative and *einem* in the dative. *Das freut einen* means "It makes you glad". Later in the sentence the subject is *man* again. For the personal pronouns, see [personal pronouns](#a1-grammar-pronouns-personalpronomen) {level}`A1`,
+*Man*, the pronoun for people in general beside the [personal pronouns](#a1-grammar-pronouns-personalpronomen) {level}`A1`, exists only as a {term}`subject`. For any other case German borrows *ein-*: *einen* in the accusative and *einem* in the dative. Later in the sentence the subject is *man* again. For example,
 
 :::{ol-examples}
 :presenters: maria
@@ -372,8 +372,8 @@ Dort lässt einen niemand in Ruhe.
 Nach dem Training tut einem alles weh.
 : After training everything hurts.
 
-Das kann einem leidtun.
-: You can feel sorry about that.
+Der arme Kerl kann einem leidtun.
+: You can't help feeling sorry for the poor guy.
 
 So ein Wetter macht einen fertig.
 : Weather like this wears you out.
