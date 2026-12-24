@@ -88,5 +88,5 @@ tobias: Dann sprechen wir morgen früh noch einmal kurz darüber.
 ## Related articles
 
 :::{related-articles}
-
+b2-topics-environment-2
 :::

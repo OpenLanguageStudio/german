@@ -82,3 +82,9 @@ sarah: Gern. Und falls Sie es sich doch anders überlegen: Die Tür steht Ihnen 
 - *Zu wann kann ich frühestens kündigen?* asks for the earliest date, not just the rule.
 - *Danke, aber ich bleibe bei meiner Entscheidung.* declines politely and closes the offer.
 - *Bitte schicken Sie mir eine Kündigungsbestätigung.* secures proof of the cancellation.
+
+## Related articles
+
+:::{related-articles}
+b2-topics-law-1
+:::

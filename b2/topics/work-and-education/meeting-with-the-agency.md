@@ -85,5 +85,5 @@ lukas: Danke dir, Max. Das war eine gute Besprechung.
 ## Related articles
 
 :::{related-articles}
-
+b2-topics-technology-1
 :::

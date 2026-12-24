@@ -84,4 +84,5 @@ lina: Fahr vorsichtig und denk am Samstag an die Glätte.
 ## Related articles
 
 :::{related-articles}
+b2-topics-traffic-3
 :::
