@@ -32,16 +32,16 @@ lukas: Guten Tag, Herr Mehta. Vielen Dank für die Einladung. Ich habe mich sehr
 : Hello, Mr Mehta. Thank you very much for the invitation. I've been looking forward to the conversation.
 arun: Sie schließen gerade Ihren Master in Informatik ab. Warum haben Sie sich bei uns beworben?
 : You are just finishing your master's in computer science. Why did you apply to us?
-lukas: Ich suche nach dem Studium eine neue Herausforderung, und Solartechnik ist für mich ein Bereich, in dem Software wirklich etwas bewirkt. Ihre Projekte für Schulen und Büros haben mich überzeugt.
+lukas: Ich suche nach dem Studium eine neue Herausforderung und Solartechnik ist für mich ein Bereich, in dem Software wirklich etwas bewirkt. Ihre Projekte für Schulen und Büros haben mich überzeugt.
 : After my studies I'm looking for a new challenge, and solar technology is an area where software really makes a difference. Your projects for schools and offices convinced me.
 
 arun: Was bringen Sie für diese Stelle mit?
 : What do you bring to this job?
-lukas: Ich bringe Erfahrung in der Webentwicklung mit. In meiner jetzigen Position als Werkstudent bei Anpfiff entwickle ich seit zwei Jahren an einer App, mit der man Fußballplätze bucht.
+lukas: Ich bringe Erfahrung in der Webentwicklung mit. In meiner jetzigen Position als Werkstudent bei Anpfiff arbeite ich seit zwei Jahren an einer App, mit der man Fußballplätze bucht.
 : I bring experience in web development. In my current position as a working student at Anpfiff I have been working for two years on an app for booking football pitches.
 arun: Das klingt interessant. Erzählen Sie mir von einem Projekt, auf das Sie besonders stolz sind.
 : That sounds interesting. Tell me about a project you are particularly proud of.
-lukas: Gern. Wir haben die Buchung so umgebaut, dass sie auch bei vielen gleichzeitigen Anfragen schnell bleibt. Das war ein Teamprojekt, und ich habe den Teil für die Datenbank übernommen.
+lukas: Gern. Wir haben die Buchung so umgebaut, dass sie auch bei vielen gleichzeitigen Anfragen schnell bleibt. Das war ein Teamprojekt und ich habe den Teil für die Datenbank übernommen.
 : Gladly. We rebuilt the booking so that it stays fast even with many requests at the same time. It was a team project, and I took over the part for the database.
 arun: Und was war dabei die größte Schwierigkeit?
 : And what was the biggest difficulty?
@@ -87,7 +87,7 @@ lukas: Ich danke Ihnen, Herr Mehta. Auf Wiedersehen.
 ## What to listen for
 
 - *Ich bringe Erfahrung in der Webentwicklung mit.* states what the applicant offers, tied to a concrete job.
-- *Eine meiner Schwächen ist …, aber ich arbeite daran.* names a weakness and turns it into a plan.
+- *Eine meiner Schwächen ist, dass ich manchmal etwas chaotisch bin … Aber ich arbeite daran.* names a weakness and turns it into a plan.
 - *Ich stelle mir ein Bruttojahresgehalt von etwa … vor.* gives a salary figure without demanding it.
 - *Wann kann ich mit einer Rückmeldung rechnen?* closes the interview with a clear question.
 
