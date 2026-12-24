@@ -75,8 +75,8 @@ Ein Bescheid ist eine amtliche Entscheidung und sie kommt immer schriftlich.
 Am Ende des Briefs steht, wie man dagegen vorgehen kann.
 : At the end of the letter it says how you can take action against it.
 
-Gegen einen Bescheid kann man Widerspruch einlegen, aber nur innerhalb einer Frist.
-: You can lodge an objection against an official notice, but only within a deadline.
+In vielen Fällen kann man gegen einen Bescheid Widerspruch einlegen, aber nur innerhalb einer Frist.
+: In many cases you can lodge an objection against an official notice, but only within a deadline.
 
 Die Frist steht im Brief und man sollte sie auf keinen Fall verpassen.
 : The deadline is in the letter, and you should on no account miss it.
@@ -87,8 +87,8 @@ Ich habe in meinem Leben erst einmal Widerspruch eingelegt und das war nicht sch
 Ein Widerspruch muss schriftlich begründet werden.
 : An objection has to be justified in writing.
 
-Gegen einen Bußgeldbescheid legt man dagegen Einspruch ein, nicht Widerspruch.
-: Against a notice of a fine, on the other hand, you file an Einspruch, not a Widerspruch.
+Bei einem Bußgeldbescheid legt man dagegen Einspruch ein, nicht Widerspruch.
+: With a notice of a fine, on the other hand, you file an Einspruch, not a Widerspruch.
 
 Einen Bußgeldbescheid bekommt, wer gegen eine Verkehrsregel verstoßen hat.
 : Whoever has violated a traffic rule gets a notice of a fine.
@@ -159,8 +159,8 @@ Das Wichtigste bei Behörden: alles schriftlich, alles mit Datum und immer eine 
 Am Telefon wird vieles gesagt, aber nur das, was schriftlich vorliegt, zählt wirklich.
 : A lot is said on the phone, but only what exists in writing really counts.
 
-Ich gebe zu, dass ich Briefe vom Amt früher ungeöffnet liegen ließ.
-: I admit that I used to leave letters from the authority unopened.
+Briefe vom Amt öffne ich immer sofort, sonst läuft eine Frist, ohne dass ich es merke.
+: I always open letters from the authority straight away, otherwise a deadline runs without my noticing.
 
 Das war ein Fehler, denn eine Frist läuft auch dann, wenn man den Brief nicht liest.
 : That was a mistake, because a deadline runs even if you don't read the letter.

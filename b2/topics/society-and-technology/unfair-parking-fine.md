@@ -1,5 +1,5 @@
 ---
-target-title: "Zu Unrecht ein Bußgeld"
+target-title: "Ein unfaires Bußgeld"
 how-to:
   - /b2/how-to/get-around/contest-a-fine.md
 skills: [b2-get-around]
@@ -20,7 +20,7 @@ Tobias phones the public order office about a parking fine for a no-parking zone
 
 :::{audio-examples}
 :track: b2/topics/unfair-parking-fine
-:title: Zu Unrecht ein Bußgeld
+:title: Ein unfaires Bußgeld
 :title-en: Unfair parking fine
 :mode: dialogue
 :presenters: tobias, sarah
