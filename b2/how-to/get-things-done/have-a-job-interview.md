@@ -28,7 +28,6 @@ Most interviews start with a request: tell us about yourself and why you applied
 | {stack}`In meiner jetzigen Position … \| In my current position …` | *jetzig* is "present"; *Position* takes the dative after *in* |
 | {stack}`In meiner letzten Position … \| In my last position …` | for a job that has ended |
 | {stack}`Ich habe mich beworben, weil … \| I applied because …` | *sich bewerben um* names the job |
-| {stack}`Ich suche eine neue Herausforderung. \| I'm looking for a new challenge.` | the stock reason for a change; stays neutral |
 
 :::{ol-examples}
 :presenters: lina
@@ -79,12 +78,6 @@ Ich habe mich beworben, weil die Stelle gut zu meiner Erfahrung passt.
 
 Ich habe mich beworben, weil ich gern in einem größeren Team arbeiten möchte.
 : I applied because I'd like to work in a larger team.
-
-Ich suche eine neue Herausforderung.
-: I'm looking for a new challenge.
-
-Ich suche eine neue Herausforderung mit mehr Verantwortung.
-: I'm looking for a new challenge with more responsibility.
 
 Mich reizt vor allem die Arbeit mit Menschen.
 : What appeals to me most is the work with people.
@@ -167,6 +160,7 @@ Interviewers may ask about a gap in the CV or why the candidate is leaving a job
 |---|---|
 | {stack}`In dieser Zeit habe ich … \| During that time I …` | for a gap; the verb comes second, the participle last |
 | {stack}`Ich habe mich bewusst für … entschieden. \| I chose … deliberately.` | turns a gap into a decision |
+| {stack}`Ich suche eine neue Herausforderung. \| I'm looking for a new challenge.` | the stock reason for leaving; stays neutral |
 | {stack}`Ich möchte mich weiterentwickeln. \| I want to develop further.` | a reason for leaving |
 | {stack}`Dort gab es wenig Entwicklungsmöglichkeiten. \| There were few chances to develop there.` | neutral about the former employer |
 
@@ -207,6 +201,9 @@ Ich habe mich bewusst für eine Pause entschieden.
 
 Ich suche eine neue Herausforderung.
 : I'm looking for a new challenge.
+
+Ich suche eine neue Herausforderung mit mehr Verantwortung.
+: I'm looking for a new challenge with more responsibility.
 
 Ich möchte mich weiterentwickeln.
 : I want to develop further.
@@ -307,7 +304,7 @@ Wir melden uns in der nächsten Woche bei Ihnen.
 Near the end, two practical points come up. *Ich stelle mir ein Bruttojahresgehalt von … vor* names a salary, and *Ich habe eine Kündigungsfrist von … Monaten* says how soon the candidate can start. At the end the candidate asks questions too. *Wie sieht ein typischer Arbeitstag aus?* shows interest in the work. *Wann kann ich mit einer Rückmeldung rechnen?* asks about the next step.
 
 :::{culture-note}
-In Germany a salary is usually given as gross per year (*brutto*). The notice period (*die Kündigungsfrist*) is often three months, but contracts vary.
+In Germany a salary is usually given as gross per year (*brutto*). The notice period (*die Kündigungsfrist*) is at least four weeks by law, and many contracts set three months.
 :::
 
 | Phrase | Notes |
