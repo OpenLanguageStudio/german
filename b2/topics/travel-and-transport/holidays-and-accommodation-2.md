@@ -69,8 +69,8 @@ Wenn dort Meerblick steht, erwarte ich auch wirklich einen Blick auf das Meer.
 : When it says sea view there, I really expect a view of the sea.
 Ein Zimmer zur Straße hin entspricht dieser Beschreibung nicht.
 : A room facing the street doesn't match that description.
-Das Hotel hat uns beim Buchen einen ruhigen Zimmerblick versprochen.
-: When we booked, the hotel promised us a quiet view from the room.
+Der Veranstalter hat uns beim Buchen ein ruhiges Zimmer versprochen.
+: When we booked, the operator promised us a quiet room.
 Nach der Buchung bekommt man per E-Mail eine Buchungsbestätigung.
 : After booking, you receive a booking confirmation by email.
 Die Buchungsbestätigung sollte man genau lesen und gut aufbewahren.
@@ -96,7 +96,7 @@ Der Rücktritt vom Vertrag ist vor dem Reisebeginn für Kunden grundsätzlich m�
 Aber wer zurücktritt, muss unter Umständen eine Entschädigung zahlen.
 : But whoever withdraws may have to pay compensation under certain circumstances.
 Wenn der Reiseveranstalter selbst storniert, bekommt man das Geld zurück.
-: If the tour operator cancels itself, you get the money back.
+: If the tour operator itself cancels, you get the money back.
 Ein Mangel an der Reise heißt im Reiserecht Reisemangel.
 : A defect in the trip is called a Reisemangel in travel law.
 Ein Reisemangel liegt vor, wenn die Reise der Beschreibung nicht entspricht.
@@ -127,7 +127,7 @@ Nach der Reise schreibt man dem Reiseveranstalter und nennt eine Frist für die 
 : After the trip you write to the tour operator and set a deadline for the answer.
 Ein Anspruch auf Minderung verjährt nicht sofort, aber man sollte nicht zu lange warten.
 : A claim to a reduction doesn't lapse at once, but you shouldn't wait too long.
-Der Familie hat nach dem Urlaub ein Teil des Preises zugestanden, und der Veranstalter hat das anerkannt.
+Der Familie hat nach dem Urlaub ein Teil des Preises zugestanden und der Veranstalter hat das anerkannt.
 : After the holiday the family was entitled to part of the price, and the operator acknowledged that.
 Häufig zahlt der Veranstalter einen Teil des Preises als Rückerstattung zurück.
 : The operator often pays part of the price back as a refund.
@@ -143,23 +143,23 @@ Bei einer Pauschalreise haftet der Veranstalter für Fehler der Hotels, mit dene
 : With a package holiday the operator is liable for errors by the hotels it works with.
 Das unterscheidet sie von einer Reise, die man Stück für Stück selbst bucht.
 : That sets it apart from a trip you book bit by bit yourself.
-Sam fliegt zu Weihnachten nach Sydney, und diesen Flug hat er einzeln gebucht.
+Sam fliegt zu Weihnachten nach Sydney und diesen Flug hat er einzeln gebucht.
 : Sam is flying to Sydney for Christmas, and he booked that flight separately.
-Für ihn gilt keine Pauschalreise, also auch kein Reiserecht für Pauschalreisen.
-: No package holiday applies to him, so the rules for package holidays don't either.
+Das ist keine Pauschalreise, also gilt für ihn auch nicht das Reiserecht für Pauschalreisen.
+: That isn't a package holiday, so the law on package holidays doesn't apply to him either.
 Wenn der Flug ausfällt, hat er Rechte, aber sie sind anders geregelt.
 : If the flight is cancelled, he has rights, but they are regulated differently.
-Seine Fluggesellschaft hat die Verbindung noch nie storniert, soweit ich weiß.
-: His airline has never cancelled the connection, as far as I know.
-Ich fahre lieber mit der Bahn, aber einen Flug nach Australien nimmt man nun einmal.
-: I prefer to take the train, but you simply take a flight to Australia.
+Hat man eine Reise storniert, bekommt man je nach Termin nur einen Teil des Geldes zurück.
+: Once you have cancelled a trip, you only get part of the money back, depending on the date.
+Ich fahre lieber mit der Bahn, aber nach Australien muss man nun einmal fliegen.
+: I prefer to take the train, but to Australia you simply have to fly.
 Ich habe ihm geraten, die Buchungsbestätigung auch auszudrucken.
 : I advised him to print out the booking confirmation as well.
 Wenn der Prospekt Ruhe und Meerblick verspricht, will man genau das auch bekommen.
 : If the brochure promises peace and a sea view, you want to get exactly that.
 Hat der Veranstalter das nicht gehalten, entspricht die Reise nicht dem Vertrag.
 : If the operator hasn't kept that, the trip doesn't correspond to the contract.
-Ein Zimmer hat der Beschreibung im Prospekt einmal nicht entsprochen, und ich habe es sofort gemeldet.
+Ein Zimmer hat der Beschreibung im Prospekt einmal nicht entsprochen und ich habe es sofort gemeldet.
 : Once a room didn't match the description in the brochure, and I reported it immediately.
 Ein Urlauber, dem ein Zimmer ohne Meerblick zugewiesen wurde, hat das Recht auf Minderung.
 : A holidaymaker who was assigned a room without a sea view has the right to a reduction.
