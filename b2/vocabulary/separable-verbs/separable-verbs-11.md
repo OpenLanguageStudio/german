@@ -235,8 +235,8 @@ Schließt du das Ladekabel an?
 Der Elektriker schließt die Lampe an.
 : The electrician connects the lamp.
 
-Wir schließen den Drucker an das WLAN an.
-: We connect the printer to the wifi.
+Wir schließen den Drucker an den Computer an.
+: We connect the printer to the computer.
 
 Schließt ihr die Waschmaschine selbst an?
 : Do you connect the washing machine yourselves?
