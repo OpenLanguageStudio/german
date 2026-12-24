@@ -56,10 +56,10 @@ myst:
 :tags: feelings, regions
 
 Was Heimat bedeutet, hat sich für mich nach dem Umzug verändert.
-: What home means has changed for me since the move.
+: What home means has changed for me after the move.
 
-Meine Herkunft ist Damaskus, aber meine Heimat ist nicht nur ein Ort.
-: My origin is Damascus, but my home is not just a place.
+Ich stamme aus Damaskus, aber meine Heimat ist nicht nur ein Ort.
+: I come from Damascus, but my home is not just a place.
 
 Die Auswanderung war keine leichte Entscheidung, denn ich habe viel zurückgelassen.
 : Emigrating was not an easy decision, because I left a lot behind.
@@ -157,7 +157,7 @@ Die Einwanderung in ein neues Land ist ein Weg mit vielen kleinen Schritten.
 Zwar habe ich hier Freunde gefunden, aber manchmal fehlt mir meine Familie.
 : I have found friends here, it's true, but sometimes I miss my family.
 
-Beim Laufen am Tempelhofer Feld spüre ich, dass ich hier zugehörig bin.
+Beim Laufen am Tempelhofer Feld spüre ich, dass ich hierher gehöre.
 : When I run at Tempelhofer Feld I feel that I belong here.
 
 Lange habe ich versucht, mich zwischen zwei Ländern nicht zerrissen zu fühlen.
