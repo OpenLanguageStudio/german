@@ -14,13 +14,13 @@ myst:
 (b2-how-to-understand-regional-speech)=
 # Understand regional speech
 
-To understand regional speech in German, learn to recognise a small set of features that turn up all over the country. Shortened forms are everywhere. A few sounds mark Berlin and the north, and a few others the south. The forms on this page are for hearing. The standard German in the rest of the course is what you say, and it is understood everywhere.
+To understand regional speech in German, it helps to recognise a small set of features that turn up all over the country. Shortened forms are everywhere. A few sounds mark Berlin and the north, and a few others the south. The forms on this page are for hearing. The standard German in the rest of the course is the form to speak, and it is understood everywhere.
 
 Greetings such as *Moin*, *Grüß Gott* and *Servus* are in [Say hello and goodbye](#a1-how-to-say-hello-and-goodbye) {level}`A1`. Words that differ by region are in the Topics pack [Austrian and Swiss words](#b1-topics-austrian-and-swiss-words-1) {level}`B1`.
 
 ## Contractions everywhere
 
-People shorten common words in fast speech. These {term}`contraction`s go even further in German dialects. *Ich hab keine Zeit* is the same as *Ich habe keine Zeit*, and *Gibt's hier ein Café?* is *Gibt es hier ein Café?* These forms are informal, and speakers use them with friends more than with strangers. Writing them in a formal letter would be out of place.
+People shorten common words in fast speech. These {term}`contraction`s go even further in German dialects. These forms are informal, and speakers use them with friends more than with strangers. Writing them in a formal letter would be out of place.
 
 :::{important}
 These forms are to recognise, not to copy. Say the standard form yourself: it is always correct and everybody understands it.
@@ -29,9 +29,9 @@ These forms are to recognise, not to copy. Say the standard form yourself: it is
 | Phrase | Notes |
 |---|---|
 | {stack}`Ich hab keine Zeit. \| I have no time.` | *hab* is *habe*; the final *-e* drops off |
-| {stack}`Das ist nich schlimm. \| That's not bad.` | *nich* is *nicht*; the *t* disappears |
+| {stack}`Das ist nich schlimm. \| That's no big deal.` | *nich* is *nicht*; the *t* disappears |
 | {stack}`Das is gut. \| That's good.` | *is* is *ist*; also *wie geht's* for *wie geht es* |
-| {stack}`Wir ham Hunger. \| We're hungry.` | *ham* is *haben*; the ending *-en* shrinks to a hum |
+| {stack}`Wir ham Hunger. \| We're hungry.` | *ham* is *haben*; the *b* and the ending *-en* merge into an *m* |
 | {stack}`Ich hab 'ne Idee. \| I have an idea.` | *'ne* is *eine*; it sounds like a short *n* |
 | {stack}`Haste mal 'nen Euro? \| Got a euro?` | *haste* is *hast du*; *'nen* is *einen* |
 | {stack}`Gibt's hier ein Café? \| Is there a café here?` | *gibt's* is *gibt es*; spoken in one beat |
@@ -60,7 +60,7 @@ Ich hab das nich gewusst.
 : I didn't know that.
 
 Das ist nich schlimm.
-: That's not bad.
+: That's no big deal.
 
 Das is gut.
 : That's good.
@@ -98,7 +98,7 @@ Das gibt's doch nich!
 
 ## Berlin and the north
 
-The Berlin dialect is the best known in Germany. Four words and one sound mark it. *Ick* is *ich*, *det* is *das*, *wat* is *was* and *jut* is *gut*. The last one shows the main rule: a *g* at the start of a word becomes a *j*, so *gehen* turns into *jehen*. At the end of a sentence, northern speakers often add *ne?* to check that you agree.
+The Berlin dialect is the best known in Germany. Four words and one sound mark it. *Ick* is *ich*, *det* is *das*, *wat* is *was* and *jut* is *gut*. The last one shows the main rule: a *g* at the start of a word often becomes a *j*, so *gehen* turns into *jehen*. At the end of a sentence, northern speakers often add *ne?* to check that the listener agrees.
 
 | Phrase | Notes |
 |---|---|
@@ -160,18 +160,18 @@ Wir treffen uns um acht, ne?
 
 ## The south and Austria
 
-In the south, *ich* often shrinks to *i*, and *nicht* becomes *net* or *ned*. A speaker from Stuttgart says *I hab des net gwusst*. The tag in the south is *gell?*, for "isn't it?" Small things get an ending: *-le* in the south-west, *-erl* in Austria and *-li* in Switzerland. *Das Häusle* is a small house, *das Mädle* a girl and *das Packerl* a small parcel in Austria.
-
-:::{culture-note}
-Dialect is strongest in the south, in villages and in the family. Many speakers switch to a standard German that is closer to the written language when they talk to strangers. At the time of writing, Austria and Switzerland also have their own standard words, which the Topics pack lists.
-:::
+In the south, *ich* often shrinks to *i*, and *nicht* becomes *net* or *ned*. The tag in the south is *gell?*, for "isn't it?" Small things get an ending: *-le* in the south-west, *-erl* in Bavaria and Austria and *-li* in Switzerland. *Das Häusle* is a small house, *das Mädle* a girl and *das Packerl* a small parcel in Austria.
 
 | Phrase | Notes |
 |---|---|
 | {stack}`I bin gleich da. \| I'll be right there.` | *i* is *ich*; the south and Austria |
 | {stack}`Des is net so schlimm. \| That's not so bad.` | *net* or *ned* is *nicht*; *des* is *das* |
 | {stack}`Schönes Wetter, gell? \| Nice weather, isn't it?` | *gell?* is the southern tag, a bit like *ne?* in the north |
-| {stack}`ein Häusle / ein Mädle \| a little house / a girl` | *-le* for small things in the south-west; *-erl* in Austria, *-li* in Switzerland |
+| {stack}`ein Häusle / ein Mädle \| a little house / a girl` | *-le* for small things in the south-west; *-erl* in Bavaria and Austria, *-li* in Switzerland |
+
+:::{culture-note}
+Dialect is strongest in the south, in villages and in the family. Many speakers switch to a standard German that is closer to the written language when they talk to strangers. Austria and Switzerland also have their own standard words, which the Topics pack lists.
+:::
 
 :::{audio-examples}
 :track: b2/how-to/understand-regional-speech-south
@@ -226,14 +226,14 @@ Wart a Momentle.
 
 ## Regional grammar
 
-Some regional grammar differs from the standard form. In the south, people say *ich bin gestanden* and *ich bin gesessen*, where standard German says *ich habe gestanden*, *ich habe gesessen*. Names often carry an article: *die Anna*, *der Paul*. In the south and in Switzerland, *oder?* works as a tag, like *ne?* in the north. It means "isn't it?" and is not a real question.
+Some regional grammar differs from the standard form. In the south, people say *ich bin gestanden* and *ich bin gesessen*, where standard German says *ich habe gestanden*, *ich habe gesessen*. Names often carry an article: *die Anna*, *der Paul*. *Oder?* works as a tag too. It is heard all over the German-speaking area, most of all in the south and in Switzerland. It means "isn't it?" and is not a real question.
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Ich bin gestern lang gestanden. \| I stood a long time yesterday.` | the south: *sein* in the *Perfekt*; standard is *Ich habe … gestanden* |
 | {stack}`Ich bin im Café gesessen. \| I sat in the café.` | the south: standard is *Ich habe im Café gesessen* |
 | {stack}`Die Anna kommt auch. \| Anna's coming too.` | *der* or *die* before a first name; informal, common in the south |
-| {stack}`Das passt, oder? \| That works, doesn't it?` | *oder?* as a tag, in the south and in Switzerland |
+| {stack}`Das passt, oder? \| That works, doesn't it?` | *oder?* as a tag; heard everywhere, most often in the south and in Switzerland |
 
 :::{audio-examples}
 :track: b2/how-to/understand-regional-speech-grammar
@@ -285,7 +285,7 @@ Das ist nicht weit, oder?
 
 ## Asking politely
 
-When the speaker is hard to follow, say so politely. *Ich bin den Dialekt nicht gewohnt* is an honest, friendly way to ask for standard speech. *Entschuldigung, ich bin nicht von hier* explains why, and *Was heißt …?* asks for a word. *Sagt man das nur hier in der Gegend?* tells you whether a word is local.
+When a speaker is hard to follow, a polite remark helps. *Ich bin den Dialekt nicht gewohnt* is an honest, friendly way to ask for standard speech. *Entschuldigung, ich bin nicht von hier* explains why, and *Was heißt …?* asks for a word. *Sagt man das nur hier in der Gegend?* asks whether a word is local.
 
 | Phrase | Notes |
 |---|---|
@@ -311,7 +311,7 @@ Ich bin den Dialekt nicht gewohnt. Können Sie das bitte noch einmal sagen?
 : I'm not used to the dialect. Could you say that once more, please?
 
 Entschuldigung, ich bin nicht von hier. Was heißt das hier?
-: Sorry, I'm not from here. What does that mean here?
+: Sorry, I'm not from here. What does this mean?
 
 Entschuldigung, ich bin nicht von hier. Was heißt das?
 : Sorry, I'm not from here. What does that mean?
@@ -325,7 +325,7 @@ Entschuldigung, ich bin nicht von hier. Was heißt das auf Hochdeutsch?
 Sagt man das nur hier in der Gegend?
 : Do people only say that around here?
 
-Sagt man das nur hier in der Gegend, oder überall?
+Sagt man das nur hier in der Gegend oder überall?
 : Do people only say that around here, or everywhere?
 
 Sagt man das auch in Berlin?
