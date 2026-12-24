@@ -1,219 +1,339 @@
 ---
+target-title: Nomen und Adjektive mit Präpositionen
+skills: [b2-formal-style]
+tags: [preposition, adjective]
 myst:
   html_meta:
-    description: "B2 German grammar: Nomen, Verben und Adjektive mit Präpositionen, learn overlap patterns and choose the right preposition-case pair across word families."
-    keywords: "german, german learning, b2, grammar, präpositionen, nomen mit präpositionen, verben mit präpositionen, adjektive mit präpositionen, rektion, interesse an, interessieren für"
-    "property=og:title": "Nomen, Verben und Adjektive mit Präpositionen – Shared Preposition Patterns"
-    "property=og:description": "B2 German grammar overview: understand when nouns, verbs, and adjectives share a preposition and when patterns split."
+    description: "German nouns and adjectives with prepositions at B2: stolz auf, die Angst vor, word families like freuen über and Freude über, and darauf, davor, dafür."
+    keywords: "adjectives with prepositions, nouns with prepositions, stolz auf, die angst vor, sich freuen über, die freude über, darauf dass"
+    "property=og:title": "Nomen und Adjektive mit Präpositionen: Nouns & adjectives with prepositions"
+    "property=og:description": "German nouns and adjectives with prepositions at B2: stolz auf, die Angst vor, word families like freuen über and Freude über, and darauf, davor, dafür."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b2-grammar-nomen-verben-adjektive-praepositionen)=
-# Nomen, Verben und Adjektive mit Präpositionen
+# Nouns & adjectives with prepositions
 
-By B2, many fixed combinations like *warten auf* or *interessiert an* are already familiar. What follows is connecting families of words: noun, verb, and adjective patterns that often share a preposition, though not always. Learned as systems rather than one by one, they produce fewer mistakes and a much more natural sound in speech and writing.
+Adjectives with prepositions and nouns with prepositions work like verbs: each takes a fixed preposition with a fixed case.
 
-*Examples:*
-
-- *We have little hope of a quick solution.*
-- *She was very surprised by the reaction.*
-- *This topic is still under discussion.*
-
----
-
-## Why this topic matters at B2
-
-German often keeps the same preposition across related forms, but there are important exceptions. This is why direct translation from English or simple word-family logic is unreliable.
-
-| Overlap type | Typical pattern | Example set |
-| --- | --- | --- |
-| Full overlap | noun + verb + adjective use same preposition | *Hilfe bei* / *helfen bei* / *hilfreich bei* |
-| Partial overlap | only two forms match | *Interesse an* / *interessiert an* but *sich interessieren für* |
-| No reliable overlap | each form can differ | must be learned as separate chunks |
+At A2 and B1, the same thing was taught for verbs, in [verbs with prepositions](#a2-grammar-prepositions-verben-mit-praeposition) and in [more verbs with prepositions](#b1-grammar-verben-mit-praepositionen). B2 adds the adjectives and nouns, and shows how they relate to the verbs. The {term}`preposition` carries no meaning of its own here, so it has to be learned together with the word. For example,
 
 :::{ol-examples}
-:presenters: emilia
-Wir brauchen mehr {noun}`Hilfe` {prep}`bei` {dativ}`der` Planung.
-: We need more help with the planning.
+:presenters: max
+Ich bin {adj}`stolz` {prep}`auf` mein neues Logo.
+: I'm proud of my new logo.
+:::
 
-Das Team hilft uns {prep}`bei` {dativ}`der` Planung.
-: The team is helping us with the planning.
+:::{admonition} Prerequisites
+:class: note
+- [Verbs with prepositions](#a2-grammar-prepositions-verben-mit-praeposition) {level}`A2`
+- [Verbs with prepositions](#b1-grammar-verben-mit-praepositionen) {level}`B1`
+:::
 
-Diese Checkliste ist sehr hilfreich {prep}`bei` {dativ}`der` Planung.
-: This checklist is very helpful for planning.
+## Adjectives with prepositions
 
-Sie hat großes Interesse {prep}`an` {dativ}`dem` Thema, aber sie interessiert sich {prep}`für` {akk}`die` praktische Umsetzung.
-: She has great interest in the topic, but she is interested in the practical implementation.
+:::{subtitle} Adjektive mit Präposition
+:::
+
+An {term}`adjective` with a fixed preposition stands after *sein* or *werden*. Each preposition has its case: *stolz auf* takes the {term}`accusative case`, and *zufrieden mit*, *abhängig von* and *interessiert an* take the {term}`dative case`. A {term}`two-way preposition` has no rule here, so the case belongs to the word. Many of these adjectives are a {term}`past participle` (*interessiert*, *begeistert*).
+
+:::{audio-examples}
+:track: b2/grammar/nomen-verben-adjektive-praepositionen
+:presenters: max
+:title: Adjektive mit Präposition
+:title-en: Adjectives with prepositions
+:tags: preposition, adjective
+
+Ich bin stolz auf mein neues Logo.
+: I'm proud of my new logo.
+
+Du bist zufrieden mit dem Ergebnis.
+: You're satisfied with the result.
+
+Er ist abhängig von seinem Handy.
+: He's dependent on his phone.
+
+Sie ist interessiert an einer Stelle in Hamburg.
+: She's interested in a job in Hamburg.
+
+Es ist typisch für ihn.
+: It's typical of him.
+
+Wir sind begeistert von der Idee.
+: We're excited about the idea.
+
+Ihr seid verantwortlich für die Verpackung.
+: You are responsible for the packaging.
+
+Sie sind neugierig auf das Ergebnis.
+: They're curious about the result.
+
+Ich bin böse auf meinen Nachbarn.
+: I'm angry with my neighbour.
+
+Das Studio ist bekannt für seine Logos.
+: The studio is known for its logos.
+
+Der Kunde ist sauer auf uns.
+: The client is angry with us.
+
+Ich bin gespannt auf deine Meinung.
+: I'm eager to hear your opinion.
+:::
+
+## Nouns with prepositions
+
+:::{subtitle} Nomen mit Präposition
+:::
+
+A noun with a fixed preposition follows the same pattern. Often the noun has the adjective's preposition, so *stolz auf* gives *der Stolz auf*. The case comes with the preposition: *die Angst vor* + dative, *das Interesse an* + dative, *die Lust auf* + accusative. For example,
+
+:::{ol-examples}
+:presenters: lukas
+Ich habe {noun}`Angst` {prep}`vor` der Klausur.
+: I'm afraid of the exam.
+
+Du hast {noun}`Lust` {prep}`auf` Pizza.
+: You fancy pizza.
+:::
+
+:::{audio-examples}
+:track: b2/grammar/nomen-verben-adjektive-praepositionen-nomen
+:presenters: lukas
+:title: Nomen mit Präposition
+:title-en: Nouns with prepositions
+:tags: preposition
+
+Ich habe Angst vor der Klausur.
+: I'm afraid of the exam.
+
+Du hast Lust auf Pizza.
+: You fancy pizza.
+
+Er hat großes Interesse an Technik.
+: He has a great interest in technology.
+
+Sie hat Hoffnung auf eine gute Note.
+: She hopes for a good grade.
+
+Es gibt keinen Grund für Panik.
+: There is no reason to panic.
+
+Wir haben Lust auf einen Ausflug.
+: We fancy a trip.
+
+Ihr habt doch Interesse am Kurs.
+: You are interested in the course, aren't you?
+
+Sie haben viel Freude am Spiel.
+: They get a lot of enjoyment from the game.
+
+Die Freude über die Note war groß.
+: The joy about the grade was great.
+
+Der Stolz auf das Team ist groß.
+: The pride in the team is great.
+
+Die Lust auf Sport kommt zurück.
+: The desire to do sport is coming back.
+
+Der Streit um das Geld war lang.
+: The argument about the money was long.
+:::
+
+## Word families that keep the preposition
+
+:::{subtitle} Wortfamilien mit gleicher Präposition
+:::
+
+When a noun is made from a verb, it often keeps the verb's preposition. *Sich freuen über* gives *die Freude über*, *sich ärgern über* gives *der Ärger über* and *warten auf* gives *das Warten auf*. The case stays the same too. This is the main use of the pattern: knowing the verb is often enough. How nouns are made from verbs is on [Nominalisation](#b2-grammar-nominalisierung). For example,
+
+:::{ol-examples}
+:presenters: roman
+Ich freue mich {prep}`über` das Foto.
+: I'm pleased about the photo.
+
+Die Freude {prep}`über` das Foto ist groß.
+: The joy about the photo is great.
+:::
+
+:::{audio-examples}
+:track: b2/grammar/nomen-verben-adjektive-praepositionen-wortfamilien
+:presenters: roman
+:title: Wortfamilien mit gleicher Präposition
+:title-en: Word families that keep the preposition
+:tags: preposition
+
+Ich freue mich über das Foto.
+: I'm pleased about the photo.
+
+Die Freude über das Foto ist groß.
+: The joy about the photo is great.
+
+Du ärgerst dich über den Preis.
+: You're annoyed about the price.
+
+Der Ärger über den Preis ist groß.
+: The annoyance about the price is great.
+
+Er denkt oft an seine Heimat.
+: He often thinks of his home country.
+
+Der Gedanke an seine Heimat tut ihm gut.
+: The thought of his home country does him good.
+
+Sie wartet auf eine Antwort.
+: She's waiting for an answer.
+
+Das Warten auf die Antwort ist anstrengend.
+: Waiting for the answer is tiring.
+
+Wir erinnern uns an den Sommer.
+: We remember the summer.
+
+Die Erinnerung an den Sommer bleibt.
+: The memory of the summer stays.
+
+Ihr hofft auf besseres Licht.
+: You're hoping for better light.
+
+Die Hoffnung auf besseres Licht ist groß.
+: The hope for better light is great.
+:::
+
+## Word families that change it
+
+:::{subtitle} Wortfamilien mit anderer Präposition
+:::
+
+Some nouns take a different preposition from their verb. One pair is *sich interessieren für* and *das Interesse an*. Another is *sich verlieben in* and *die Liebe zu*. A third is *vertrauen auf* and *das Vertrauen in*. The noun's preposition is a new pair to learn.
+
+:::{audio-examples}
+:track: b2/grammar/nomen-verben-adjektive-praepositionen-wechsel
+:presenters: tobias
+:title: Wortfamilien mit anderer Präposition
+:title-en: Word families that change it
+:tags: preposition
+
+Ich interessiere mich für Architektur.
+: I'm interested in architecture.
+
+Das Interesse an Architektur ist groß.
+: The interest in architecture is great.
+
+Du verliebst dich in die Stadt.
+: You're falling in love with the city.
+
+Die Liebe zur Stadt wächst.
+: The love for the city grows.
+
+Er vertraut auf sein Team.
+: He trusts his team.
+
+Das Vertrauen in das Team ist wichtig.
+: Trust in the team is important.
+
+Wir interessieren uns für das Projekt.
+: We're interested in the project.
+
+Unser Interesse am Projekt wächst.
+: Our interest in the project is growing.
+
+Ihr Interesse an Technik wächst.
+: Her interest in technology is growing.
+
+Meine Liebe zu Leipzig ist groß.
+: My love for Leipzig is great.
+
+Sie hat kein Vertrauen in die Politik.
+: She has no trust in politics.
+
+Ihr vertraut auf eure Erfahrung.
+: You trust your experience.
+:::
+
+## *da(r)-* after adjectives & nouns
+
+:::{subtitle} „da(r)-“ nach Adjektiv & Nomen
+:::
+
+An adjective or a noun with a preposition can be followed by a {term}`clause` with *dass* or an {term}`infinitive` with *zu*. Then the preposition joins *da(r)-* and points ahead to the clause. These are the same forms as after verbs, built as on [verbs with prepositions](#a2-grammar-prepositions-verben-mit-praeposition) {level}`A2`, and they work the same way after a noun. For example,
+
+:::{ol-examples}
+:presenters: max
+Ich bin stolz {adv}`darauf`, dass wir das geschafft haben.
+: I'm proud that we managed it.
+
+Die Angst {adv}`davor`, zu spät zu kommen, ist groß.
+: The fear of being late is great.
 :::
 
 :::{tip}
-At B2, learn each entry with three pieces: base word, fixed preposition, and case. Then connect related entries only after checking real usage.
+Learn each adjective and noun with its preposition and case, as a pair: *stolz auf* + accusative, *die Angst vor* + dative. The vocabulary packs [Adjectives with prepositions](#b2-vocabulary-prepositional-adjectives-prepositional-adjectives-1) and [Verbs with prepositions](#b2-vocabulary-prepositional-verbs-prepositional-verbs-7) hold the common ones.
 :::
 
-### Practice: Overview patterns
+:::{audio-examples}
+:track: b2/grammar/nomen-verben-adjektive-praepositionen-darauf
+:presenters: max
+:title: „da(r)-“ nach Adjektiv und Nomen
+:title-en: ‘da(r)-’ after adjectives & nouns
+:tags: preposition, subordinate clause
 
-Use the following link to practice this section.
+Ich bin stolz darauf, dass wir das geschafft haben.
+: I'm proud that we managed it.
 
----
+Du bist doch zufrieden damit, wie es läuft.
+: You are satisfied with how it's going, aren't you?
 
-## Full overlap: noun, verb, and adjective share one preposition
+Er ist abhängig davon, dass andere helfen.
+: He depends on others helping.
 
-In many high-frequency patterns, all three forms keep the same preposition. These sets are efficient to learn because one preposition-case rule supports several structures.
+Sie ist gespannt darauf, was der Kunde sagt.
+: She's eager to hear what the client says.
 
-| Noun | Verb | Adjective | Case |
-| --- | --- | --- | --- |
-| Hilfe {prep}`bei` | helfen {prep}`bei` | hilfreich {prep}`bei` | Dativ |
-| Freude {prep}`über` | sich freuen {prep}`über` | erfreut {prep}`über` | Akkusativ |
-| Teilnahme {prep}`an` | teilnehmen {prep}`an` | beteiligt {prep}`an` | Dativ |
+Das Studio ist bekannt dafür, dass es schnell arbeitet.
+: The studio is known for working fast.
 
-:::{ol-examples}
-:presenters: emilia
-Vielen Dank für deine {noun}`Hilfe` {prep}`bei` {dativ}`dem` Bericht.
-: Thanks a lot for your help with the report.
+Wir sind begeistert davon, wie schnell es ging.
+: We're excited about how quickly it went.
 
-Kannst du mir {prep}`bei` {dativ}`dem` Bericht helfen?
-: Can you help me with the report?
+Ihr seid verantwortlich dafür, dass alles pünktlich ankommt.
+: You're responsible for everything arriving on time.
 
-Das neue Tool ist hilfreich {prep}`bei` {dativ}`der` Analyse großer Datenmengen.
-: The new tool is helpful when analyzing large data sets.
+Sie sind neugierig darauf, wie das aussieht.
+: They're curious how it looks.
 
-Die Kundin zeigte große {noun}`Freude` {prep}`über` {akk}`die` schnelle Lösung.
-: The client showed great joy about the quick solution.
+Die Angst davor, zu spät zu kommen, ist groß.
+: The fear of being late is great.
 
-Wir haben uns sehr {prep}`über` {akk}`die` Zusage gefreut.
-: We were very pleased about the confirmation.
+Die Hoffnung darauf, bald fertig zu werden, bleibt.
+: The hope of finishing soon remains.
 
-Das Team war sichtbar erfreut {prep}`über` {akk}`das` Ergebnis.
-: The team was visibly pleased about the result.
+Die Lust darauf, etwas Neues zu machen, wächst.
+: The desire to do something new grows.
+
+Das Interesse daran, das Logo zu ändern, fehlt.
+: There is no interest in changing the logo.
 :::
-
-:::{note}
-Not every matching set has the same lexical root, like *Teilnahme an* and *beteiligt an*. What matters is the stable preposition-case pattern.
-:::
-
-### Practice: Full overlap sets
-
-Use the following link to practice this section.
-
----
-
-## Noun + verb overlap, but adjective usually differs
-
-Many pairs match between noun and verb, while an adjective with the same preposition is uncommon or uses another pattern. This is a frequent source of overgeneralization.
-
-| Noun + preposition | Verb + preposition | Typical adjective behavior |
-| --- | --- | --- |
-| Bitte {prep}`um` + Akk | bitten {prep}`um` + Akk | often different pattern (*dankbar für*, *bereit zu*) |
-| Suche {prep}`nach` + Dat | suchen {prep}`nach` + Dat | often lexical adjective (*auf der Suche nach*) |
-| Warnung {prep}`vor` + Dat | warnen {prep}`vor` + Dat | adjective often differs by meaning (*vorsichtig bei/mit*) |
-
-:::{ol-examples}
-:presenters: emilia
-Unsere {noun}`Bitte` {prep}`um` {akk}`eine` Fristverlängerung wurde angenommen.
-: Our request for an extension was accepted.
-
-Wir bitten {prep}`um` {akk}`eine` kurze Rückmeldung bis Freitag.
-: We ask for a short reply by Friday.
-
-Die Polizei setzte die {noun}`Suche` {prep}`nach` {dativ}`dem` Vermissten fort.
-: The police continued the search for the missing person.
-
-Die Polizei sucht weiter {prep}`nach` {dativ}`dem` Vermissten.
-: The police are still searching for the missing person.
-
-Die {noun}`Warnung` {prep}`vor` {dativ}`dem` Unwetter kam rechtzeitig.
-: The warning about the storm came in time.
-
-Die Expertin warnte {prep}`vor` {dativ}`zu` hohen Erwartungen.
-: The expert warned against expectations that are too high.
-:::
-
-:::{warning}
-Do not force a parallel adjective just because noun and verb match. If no natural adjective pattern exists, use a different structure.
-:::
-
-### Practice: Noun and verb overlap
-
-Use the following link to practice this section.
-
----
-
-## Noun + adjective overlap, but the verb can split
-
-Another common B2 pattern is noun and adjective with one preposition, while the verb uses a different one. You must memorize the split explicitly.
-
-| Noun + preposition | Adjective + preposition | Verb pattern |
-| --- | --- | --- |
-| Interesse {prep}`an` + Dat | interessiert {prep}`an` + Dat | sich interessieren {prep}`für` + Akk |
-| Neugier {prep}`auf` + Akk | neugierig {prep}`auf` + Akk | often different verb expression |
-| Wut {prep}`auf` + Akk | wütend {prep}`auf` + Akk | verbs often use *über* (*sich ärgern über*) |
-
-:::{ol-examples}
-:presenters: emilia
-Es gibt großes {noun}`Interesse` {prep}`an` {dativ}`einer` schnellen Einigung.
-: There is great interest in a quick agreement.
-
-Viele Studierende sind {prep}`an` {dativ}`dem` Thema interessiert.
-: Many students are interested in the topic.
-
-Viele Studierende interessieren sich {prep}`für` {akk}`praktische` Anwendungen.
-: Many students are interested in practical applications.
-
-Die {noun}`Neugier` {prep}`auf` {akk}`das` neue Format war sofort spürbar.
-: The curiosity about the new format was immediately noticeable.
-
-Das Publikum war sehr neugierig {prep}`auf` {akk}`die` Ergebnisse.
-: The audience was very curious about the results.
-
-Er war lange wütend {prep}`auf` {akk}`seinen` Kollegen, hat sich später aber {prep}`über` {akk}`sich selbst` geärgert.
-: He was angry with his colleague for a long time, but later got upset with himself.
-:::
-
-:::{tip}
-Create contrast cards for split patterns: *Interesse an* vs *sich interessieren für* is one of the most useful B2 distinctions.
-:::
-
-### Practice: Noun and adjective overlap
-
-Use the following link to practice this section.
-
----
 
 ## Summary
+
+:::{important}
+Many adjectives and nouns have a fixed preposition and case: *stolz **auf** + accusative*, *die Angst **vor** + dative*.
+:::
 
 :::{admonition} Key points
 :class: note
 
-- This page is an overview: patterns can be full overlap, partial overlap, or split.
-- Learn each chunk with preposition and case, not just with a translation.
-- Full-overlap sets are efficient to memorize because one rule supports multiple forms.
-- Partial-overlap sets are the main error zone at B2, especially with adjective and verb mismatches.
-- High-value contrast: **Interesse an** vs **interessiert an** vs **sich interessieren für**.
+- An adjective with a preposition stands after *sein*: *stolz auf*, *zufrieden mit*, *abhängig von*, *interessiert an*.
+- A noun often keeps its verb's preposition: *sich freuen über*, *die Freude über*.
+- Some nouns change it: *sich interessieren für*, *das Interesse an*.
+- *da(r)-* + preposition points to a *dass*-clause or *zu* infinitive: *stolz darauf, dass …*.
 :::
-
-:::{admonition} Common mistakes
-:class: caution
-
-- *Ich habe Interesse für das Thema.* -> Ich habe Interesse **an dem** Thema. (Noun pattern: **an + Dativ**)
-- *Ich bin für das Thema interessiert.* -> Ich bin **an dem** Thema interessiert. (Adjective pattern: **an + Dativ**)
-- *Ich interessiere mich an das Thema.* -> Ich interessiere mich **für das** Thema. (Verb pattern: **für + Akkusativ**)
-- *Wir bitten nach eine Antwort.* -> Wir bitten **um eine** Antwort. (Fixed chunk: **bitten um + Akkusativ**)
-- *Die Warnung über dem Sturm* -> die Warnung **vor dem** Sturm. (Fixed chunk: **Warnung vor + Dativ**)
-:::
-
----
-
-## Full practice
-
-Click the link below to practice everything from this page with an interactive tutor.
-
----
 
 ## Related articles
 
 :::{related-articles}
-b2-grammar-nomen-verb-verbindungen
-b2-grammar-wortstellung-im-satz
-b1-grammar-verben-mit-praepositionen
-a2-grammar-prepositions-verben-mit-praeposition
+b2-grammar-nominalisierung
 :::

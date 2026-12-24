@@ -1,190 +1,348 @@
 ---
+target-title: Mittelfeld und Vorfeld
+skills: [b2-sentence-and-words]
+tags: [word order, sentence bracket]
 myst:
   html_meta:
-    description: "B2 grammar: Wortstellung im Satz, use TeKaMoLo, object order, and prepositional complements to build natural, precise German sentences."
-    keywords: "german, german learning, b2, grammar, wortstellung, satzbau, tekamolo, dativ, akkusativ, präpositionalergänzungen, mittelfeld, german word order"
-    "property=og:title": "Wortstellung im Satz – Advanced German Word Order"
-    "property=og:description": "B2 grammar: Wortstellung im Satz, use TeKaMoLo, object order, and prepositional complements to build natural, precise German sentences."
+    description: "German word order at B2: the order inside the Mittelfeld (TeKaMoLo, pronouns first, known before new) and what can stand in position 1."
+    keywords: "middle field, mittelfeld, tekamolo, vorfeld, position 1"
+    "property=og:title": "Mittelfeld und Vorfeld: Middle field & first position"
+    "property=og:description": "German word order at B2: the order inside the Mittelfeld (TeKaMoLo, pronouns first, known before new) and what can stand in position 1."
     "property=og:type": "article"
-    author: "German Learning Project"
+    author: "Open Language - German"
 ---
+
 (b2-grammar-wortstellung-im-satz)=
-# Wortstellung im Satz
+# Middle field & first position
 
-At B2, correct grammar is not enough. Word order also has to sound natural and match the communicative goal. This page sets out how to organise the *Mittelfeld* (the part between the finite verb and the verb at the end), which is where German gains its precision and fluency.
+In a German main clause the middle field, the part between the two verb parts, follows a favourite order. The part before the verb is chosen to link back or to stress. This page covers both.
 
-*Examples:*
+At A1 the verb took second place and a second verb part went to the end, which made a {term}`sentence bracket`. At B2 the interest is in everything inside the bracket, the {term}`middle field` (*Mittelfeld*). Its order is a strong tendency, not a law: the part with the news goes late, and a stressed part can break the pattern. The part before the verb is the *Vorfeld*, which holds exactly one element. For example,
 
-- *Tomorrow I can finally explain the problem to the team in detail.*
-- *I sent it to her yesterday from the office.*
-- *We mainly talked about this point in the meeting.*
+:::{ol-examples}
+:presenters: tobias
+Ich habe gestern {adv}`wegen der Verspätung` lange am Bahnhof gewartet.
+: I waited at the station for a long time yesterday because of the delay.
+:::
 
----
+:::{admonition} Prerequisites
+:class: note
+- [Word order in main clauses](#a1-grammar-sentence-structure-wortstellung) {level}`A1`
+- [Dative & accusative objects](#a2-grammar-cases-verben-mit-dativ-akkusativ) {level}`A2`
+:::
 
-## TeKaMoLo as a neutral pattern
+## Time, reason, manner & place
 
-TeKaMoLo (Temporal, Kausal, Modal, Lokal) is a strong default pattern for many neutral statements. It is not a rigid law, but it is a reliable starting point before elements move for emphasis.
+:::{subtitle} Temporal, kausal, modal, lokal
+:::
 
-| Slot | Question | Typical content |
-| --- | --- | --- |
-| {te}`Te` | Wann? | time phrase |
-| {ka}`Ka` | Warum? | reason phrase |
-| {mo}`Mo` | Wie? | manner phrase |
-| {lo}`Lo` | Wo? / Wohin? | place phrase |
+The middle field tends to run in the order time, reason, manner, place, which learners remember as *TeKaMoLo*. The place of *nicht* is a separate matter, taught on [negation](#a1-grammar-sentence-structure-negation) {level}`A1`. Only the parts that are there take part, so *heute* and *im Büro* keep their order even when reason and manner are missing. A part can move to the front for a reason, and then the order after it stays as it was. For example,
+
+:::{ol-examples}
+:presenters: tobias
+Ich fahre morgen {adv}`wegen der Messe` {adv}`mit dem Zug` {adv}`nach Leipzig`.
+: I'm going to Leipzig by train tomorrow because of the trade fair.
+
+Es regnet {adv}`seit gestern` {adv}`ohne Pause` {adv}`in Hamburg`.
+: It has been raining without a break in Hamburg since yesterday.
+:::
+
+:::{audio-examples}
+:track: b2/grammar/wortstellung-im-satz
+:presenters: tobias
+:title: Zeit, Grund, Art und Weise, Ort
+:title-en: Time, reason, manner & place
+:tags: word order, sentence bracket
+
+Ich fahre morgen wegen der Messe mit dem Zug nach Leipzig.
+: I'm going to Leipzig by train tomorrow because of the trade fair.
+
+Du kommst heute wegen des Staus später ins Büro.
+: You're coming to the office later today because of the traffic jam.
+
+Er arbeitet heute wegen der Hitze lieber im Garten.
+: Because of the heat, he'd rather work in the garden today.
+
+Sie bleibt heute wegen des Regens gern zu Hause.
+: She likes staying at home today because of the rain.
+
+Es regnet seit gestern ohne Pause in Hamburg.
+: It has been raining without a break in Hamburg since yesterday.
+
+Wir treffen uns morgen wegen des Wetters lieber im Café.
+: Because of the weather, we'd rather meet in the café tomorrow.
+
+Ihr müsst morgen wegen der Prüfung pünktlich im Hörsaal sein.
+: You have to be in the lecture hall on time tomorrow because of the exam.
+
+Sie liefern die Teile nächste Woche wegen eines Fehlers per Express ins Lager.
+: They're delivering the parts to the warehouse by express next week because of an error.
+
+Der Chef kommt nächste Woche wegen der Anlage mit dem Auto nach Adlershof.
+: The boss is coming to Adlershof by car next week because of the system.
+
+Ich habe gestern wegen der Verspätung lange am Bahnhof gewartet.
+: I waited at the station for a long time yesterday because of the delay.
+
+Kommst du morgen wegen der Besprechung mit dem Rad ins Büro?
+: Are you coming to the office by bike tomorrow because of the meeting?
+
+Wir sind letzten Sommer wegen der Hochzeit mit dem Auto nach Leipzig gefahren.
+: We drove to Leipzig by car last summer because of the wedding.
+:::
+
+## Prepositional objects & directions last
+
+:::{subtitle} Präpositionalobjekte & Richtungen am Ende
+:::
+
+A {term}`prepositional object`, the phrase a verb needs, such as *warten auf*, stands at the end of the middle field, after time, manner and place. A direction (*ins Büro*, *auf den Tisch*) stands last as well. A {term}`separable verb` or a {term}`past participle` still closes the bracket after them, which is why *Es hängt vom Wetter ab* ends with *ab*,
+
+:::{ol-examples}
+:presenters: sam
+Ich warte seit einer Stunde {prep}`am Bahnhof` {prep}`auf den Bus`.
+: I've been waiting for the bus at the station for an hour.
+
+Er stellt die Flasche vorsichtig {prep}`auf den Tisch`.
+: He carefully puts the bottle on the table.
+:::
+
+:::{audio-examples}
+:track: b2/grammar/wortstellung-im-satz-praepositionalobjekt
+:presenters: sam
+:title: Präpositionalobjekte und Richtungen am Ende
+:title-en: Prepositional objects & directions last
+:tags: word order, preposition
+
+Ich warte seit einer Stunde am Bahnhof auf den Bus.
+: I've been waiting for the bus at the station for an hour.
+
+Du kümmerst dich heute Abend zu Hause um das Essen.
+: You're taking care of the food at home this evening.
+
+Er ärgert sich schon wieder im Büro über den Drucker.
+: He's annoyed about the printer in the office again.
+
+Sie interessiert sich seit Jahren sehr für Fotografie.
+: She has been very interested in photography for years.
+
+Es hängt natürlich vom Wetter ab.
+: Of course it depends on the weather.
+
+Wir freuen uns schon lange auf den Urlaub.
+: We've been looking forward to the holiday for a long time.
+
+Ihr habt gestern lange vom Spiel erzählt.
+: You talked about the match for a long time yesterday.
+
+Sie diskutieren seit Stunden im Büro über die Taktik.
+: They've been discussing tactics in the office for hours.
+
+Ich arbeite seit Montag zu Hause an der App.
+: I've been working on the app at home since Monday.
+
+Er stellt die Flasche vorsichtig auf den Tisch.
+: He carefully puts the bottle on the table.
+
+Ich fahre morgen mit dem Rad ins Büro.
+: I'm cycling to the office tomorrow.
+
+Wir gehen nach dem Spiel noch in die Kneipe.
+: After the match, we're going on to the pub.
+:::
+
+## Pronouns first
+
+A {term}`personal pronoun` stands right after the verb, before a noun, even before a noun {term}`subject`. A {term}`reflexive pronoun` does the same. The order of two objects is taught on [Dative & accusative objects](#a2-grammar-cases-verben-mit-dativ-akkusativ) {level}`A2`. For example,
+
+:::{ol-examples}
+:presenters: lukas
+Gestern hat {pronoun}`mich` der Chef angerufen.
+: The boss phoned me yesterday.
+
+Heute hat {pronoun}`sich` der Zug wieder verspätet.
+: The train was late again today.
+:::
+
+:::{audio-examples}
+:track: b2/grammar/wortstellung-im-satz-pronomen
+:presenters: lukas
+:title: Pronomen zuerst
+:title-en: Pronouns first
+:tags: word order, personal pronoun
+
+Gestern hat mich der Chef angerufen.
+: The boss phoned me yesterday.
+
+Heute hat dich der Kunde gesucht.
+: The customer was looking for you today.
+
+Gestern hat ihn die Kollegin besucht.
+: His colleague visited him yesterday.
+
+Am Montag hat sie der Arzt angerufen.
+: The doctor phoned her on Monday.
+
+Leider hat es der Hund gefressen.
+: Unfortunately the dog ate it.
+
+Heute hat uns der Professor gelobt.
+: The professor praised us today.
+
+Gestern hat euch der Trainer gesehen.
+: The coach saw you yesterday.
+
+Nach dem Spiel hat sie der Trainer gelobt.
+: After the match, the coach praised them.
+
+Gestern hat mir der Chef die Daten geschickt.
+: Yesterday the boss sent me the data.
+
+Zum Glück hat uns der Nachbar geholfen.
+: Luckily the neighbour helped us.
+
+Dann hat sich der Kunde entschuldigt.
+: Then the customer apologised.
+
+Heute hat sich der Zug wieder verspätet.
+: The train was late again today.
+:::
+
+## Known before new
+
+A part the listener already knows stands before a part that is new. The new information goes late, where the sentence puts its weight. A definite noun therefore comes before an indefinite one. With two objects the dative usually comes first, but a definite accusative object goes before an indefinite dative object,
+
+:::{ol-examples}
+:presenters: maria
+Ich gebe {article}`dem` Kind {article}`das` Buch.
+: I give the child the book.
+
+Ich gebe {article}`das` Buch {article}`einem` Kind.
+: I give the book to a child.
+:::
+
+:::{audio-examples}
+:track: b2/grammar/wortstellung-im-satz-bekanntes
+:presenters: maria
+:title: Bekanntes vor Neuem
+:title-en: Known before new
+:tags: word order
+
+Ich gebe dem Kind das Buch.
+: I give the child the book.
+
+Ich gebe das Buch einem Kind.
+: I give the book to a child.
+
+Du hast das Paket einem Nachbarn gegeben.
+: You gave the parcel to a neighbour.
+
+Er hat das Rad einem Freund verkauft.
+: He sold the bike to a friend.
+
+Sie hat den Brief einer Kollegin gezeigt.
+: She showed the letter to a colleague.
+
+Wir schenken der Lehrerin die Blumen.
+: We're giving the teacher the flowers.
+
+Wir schenken die Blumen einer Lehrerin.
+: We're giving the flowers to a teacher.
+
+Ihr habt die Aufgabe einem Schüler erklärt.
+: You explained the task to a pupil.
+
+Sie haben das Klassenzimmer einer Gruppe gezeigt.
+: They showed the classroom to a group.
+
+Ich schicke dem Direktor einen Brief.
+: I'm sending the head teacher a letter.
+
+Die Schule hat den Lehrern einen neuen Plan gegeben.
+: The school gave the teachers a new plan.
+
+Gestern hat die Schule einen neuen Direktor ernannt.
+: Yesterday the school appointed a new head teacher.
+:::
+
+## First position: linking back & emphasis
+
+:::{subtitle} Vorfeld: Anknüpfung & Betonung
+:::
+
+First position holds one element. The subject stands there when nothing else is chosen. A time word, a place or a link word such as *deshalb* or *dort* often goes there to tie the sentence to the one before. An object goes there to be stressed, and then the subject follows the verb. Subject first and object first are both correct. The middle field keeps its order after either. The word *es* has a job of its own in position 1, which is on [*es* as a placeholder](#b2-grammar-das-wort-es). For example,
 
 :::{ol-examples}
 :presenters: emilia
-Wir haben {te}`gestern` {ka}`wegen eines Serverfehlers` {mo}`nur kurz` {lo}`im Büro` gesprochen.
-: Yesterday, we spoke only briefly in the office because of a server error.
+{adv}`Deshalb` habe ich den Artikel gestern noch geschrieben.
+: That's why I finished the article yesterday.
 
-Ich werde {te}`morgen` {ka}`aus Zeitgründen` {mo}`per Video` {lo}`aus Berlin` teilnehmen.
-: Tomorrow, I will take part from Berlin by video for time reasons.
-
-Das Team hat {te}`am Montag` {ka}`auf Wunsch der Kundin` {mo}`sehr detailliert` {lo}`über den Ablauf` diskutiert.
-: On Monday, the team discussed the process in great detail at the client’s request.
-
-Wir arbeiten {te}`dieses Jahr` {ka}`wegen der Umstrukturierung` {mo}`enger` {lo}`mit der Finanzabteilung` zusammen.
-: This year, we are working more closely with the finance department because of the restructuring.
+{article}`Den` Schlüssel habe ich leider verloren.
+: I'm afraid I lost the key.
 :::
 
-:::{tip}
-
-When one element is the real message, move it later in the sentence. Later position often adds focus: neutral order first, marked order for emphasis second.
-
-:::
-
-### Practice: TeKaMoLo
-
-Use the following link to practice this section.
-
----
-
-## Dativ and Akkusativ complements
-
-With two objects, German often places the dative object before the accusative object when both are full noun phrases. But pronouns change the order patterns, especially in fluent spoken and written B2 German.
-
-| Pattern | Typical order | Example |
-| --- | --- | --- |
-| Noun + noun | Dativ before Akkusativ | Ich erkläre {dativ}`dem neuen Kollegen` {akk}`den Ablauf`. |
-| Accusative pronoun + noun | Accusative pronoun before dative noun | Ich erkläre {akk}`ihn` {dativ}`dem neuen Kollegen`. |
-| Dative pronoun + noun | Dative pronoun often before accusative noun | Ich erkläre {dativ}`ihm` {akk}`den Ablauf`. |
-| Two pronouns | Often accusative pronoun before dative pronoun | Ich erkläre {akk}`es` {dativ}`ihm`. |
-
-:::{ol-examples}
+:::{audio-examples}
+:track: b2/grammar/wortstellung-im-satz-position-1
 :presenters: emilia
-Die Assistentin hat {dativ}`dem Kunden` {akk}`den Entwurf` noch am selben Tag geschickt.
-: The assistant sent the client the draft the same day.
+:title: Position 1: Anknüpfung und Betonung
+:title-en: Position 1: linking back & emphasis
+:tags: word order
 
-Die Assistentin hat {akk}`ihn` {dativ}`dem Kunden` noch am selben Tag geschickt.
-: The assistant sent it to the client the same day.
+Deshalb habe ich den Artikel gestern noch geschrieben.
+: That's why I finished the article yesterday.
 
-Kannst du {dativ}`mir` {akk}`die Datei` bis heute Abend weiterleiten?
-: Can you forward me the file by this evening?
+Den Schlüssel habe ich leider verloren.
+: I'm afraid I lost the key.
 
-Wir haben {akk}`es` {dativ}`ihnen` bereits im letzten Gespräch erklärt.
-: We already explained it to them in the last meeting.
+Dort hat mich ein Kollege angesprochen.
+: There a colleague spoke to me.
+
+Damals habe ich noch in Leipzig studiert.
+: Back then I was still studying in Leipzig.
+
+Darüber habe ich lange nachgedacht.
+: I thought about that for a long time.
+
+Im Juni fahre ich mit dem Nachtzug nach Wien.
+: In June I'm taking the night train to Vienna.
+
+Meine Mutter besuche ich jeden Sonntag.
+: I visit my mother every Sunday.
+
+Das Interview führe ich morgen früh.
+: I'm doing the interview early tomorrow.
+
+Trotzdem habe ich den Zug genommen.
+: I took the train anyway.
+
+Danach habe ich noch ein Foto bekommen.
+: After that I still got a photo.
+
+Gestern kam ein Brief an.
+: A letter arrived yesterday.
+
+Zum Glück hat der Redakteur zugestimmt.
+: Luckily the editor agreed.
 :::
-
-:::{warning}
-
-Do not memorize only one fixed formula. At B2, information structure matters too: known/short elements often come earlier, new/heavier elements later.
-
-:::
-
-### Practice: Dativ und Akkusativ
-
-Use the following link to practice this section.
-
----
-
-## Position of prepositional complements
-
-Prepositional phrases can have different functions, and this affects placement. A verb-bound prepositional complement is usually kept close to the verb phrase, while optional adverbial prepositional phrases are more mobile and can be arranged by information focus.
-
-| Type | Typical behavior | Example |
-| --- | --- | --- |
-| Verb-bound prepositional complement | Stays close to the verbal core | Wir müssen uns {prep}`auf` die Frist konzentrieren. |
-| Optional adverbial PP | More flexible in the middle field | Wir haben gestern {prep}`über` das Budget gesprochen. |
-| Heavy/long PP | Often later for readability | Ich habe im Meeting lange über die Auswirkungen auf internationale Partner gesprochen. |
-
-:::{ol-examples}
-:presenters: emilia
-Wir haben gestern lange {prep}`über` die neue Preisstrategie gesprochen.
-: We talked for a long time yesterday about the new pricing strategy.
-
-Sie konnte sich trotz des Lärms kaum {prep}`auf` die Präsentation konzentrieren.
-: Despite the noise, she could hardly concentrate on the presentation.
-
-Ich habe den Vorschlag im Workshop {prep}`mit` mehreren Teams aus Österreich diskutiert.
-: I discussed the proposal in the workshop with several teams from Austria.
-
-Der Projektleiter hat heute im Call {prep}`mit` Blick auf die Frist {prep}`auf` eine schnelle Entscheidung gedrängt.
-: In today’s call, with the deadline in mind, the project manager pushed for a quick decision.
-:::
-
-:::{note}
-
-When a sentence has many prepositional phrases, group related ones together and place the most important one later. This makes complex B2 sentences easier to process.
-
-:::
-
-### Practice: Präpositionalergänzungen
-
-Use the following link to practice this section.
-
----
 
 ## Summary
+
+:::{important}
+The middle field runs from the known to the new, and position 1 is chosen: *Gestern hat **ihn** der Chef angerufen*.
+:::
 
 :::{admonition} Key points
 :class: note
 
-- In main clauses, the finite verb stays in position 2; word order variation happens mostly in the *Mittelfeld*.
-- **TeKaMoLo** is a strong neutral default for adverbials: time before reason before manner before place.
-- With two objects, **Dativ + Akkusativ** is common for noun phrases, but pronouns often move left.
-- Prepositional complements are not all the same: verb-bound ones stay close to the verbal core, optional adverbials are more flexible.
-- At B2, order choices are often about information flow and emphasis, not only about strict grammar.
-
+- Time, reason, manner, place (*TeKaMoLo*) is the usual order inside the middle field.
+- A prepositional object and a direction stand at the end of the middle field.
+- *ihn*, *mich*, *sich* and the like stand before a noun, even before a noun subject.
+- A part the listener knows goes before a new part: *das Buch einem Kind*.
+- Position 1 holds one element, which links back or is stressed. The subject follows the verb then.
 :::
-
-:::{admonition} Common mistakes
-:class: caution
-
-- *Ich habe gestern im Büro mit dem Team über den Plan lange gesprochen.* → Ich habe gestern im Büro lange **mit dem Team über den Plan gesprochen**. (Keep the verbal core and related complements together.)
-- *Kannst du erklären es mir?* → Kannst du **es mir** erklären? (Short pronoun objects usually come before the infinitive and in a fixed internal order.)
-- *Wir haben aus Zeitgründen gestern im Zug kurz gearbeitet.* → Wir haben **gestern aus Zeitgründen kurz im Zug** gearbeitet. (Use TeKaMoLo as neutral order first.)
-- *Sie konzentriert sich trotz Stress auf das Problem kaum.* → Sie konzentriert sich trotz Stress kaum **auf das Problem**. (Verb-bound prepositional complement is typically close to the verbal core.)
-
-:::
-
----
-
-## Practice: Full review
-
-Click the link below to practice everything from this page with an interactive tutor.
-
----
 
 ## Related articles
 
 :::{related-articles}
-b2-grammar-zustandspassiv
-b2-grammar-nomen-verben-adjektive-praepositionen
-b1-grammar-verben-mit-praepositionen
-b1-grammar-relativsaetze
-a2-grammar-cases-verben-mit-dativ-akkusativ
-a1-grammar-prepositions-wechselpraepositionen
-b2-grammar-negation
-b2-grammar-modalsaetze
-b2-grammar-modalpartikeln
-b2-grammar-konnektor-waehrend
-b2-grammar-zweiteilige-konnektoren
-b2-grammar-infinitivkonnektoren
-b2-grammar-das-wort-es
-b2-grammar-indirekte-rede
-b2-grammar-nomen-verb-verbindungen
-b2-grammar-irreale-vergleichssaetze
-b2-grammar-vergleichssaetze
-b2-grammar-relativsaetze-mit-wer
-b2-grammar-nominalisierung
+a1-grammar-sentence-structure-negation
 :::
