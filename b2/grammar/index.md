@@ -2,8 +2,8 @@
 menu_hidden: true
 myst:
   html_meta:
-    description: "B2 German grammar: indirect speech, guesses and claims, conditional and contrast clauses, word order and modal particles, and the formal style of written German."
-    keywords: "b2, german grammar, indirect speech, konjunktiv i, modal particles, nominalisation, passive alternatives, genitive prepositions"
+    description: "B2 German grammar: indirect speech, guesses and claims, conditional and contrast clauses, word order, modal particles and the formal style of written German."
+    keywords: "b2, grammar, indirect speech, guesses and claims, modal particles, nominalisation, passive alternatives, genitive prepositions"
 html_theme.sidebar_secondary.remove:
 ---
 (b2-grammar-index)=
