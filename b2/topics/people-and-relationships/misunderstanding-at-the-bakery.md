@@ -41,7 +41,7 @@ arun: Also, es war ein kalter Morgen. Ich hatte den ganzen Weg lang einen Satz g
 : Well, it was a cold morning. I had practised one sentence the whole way: “I'd like two Brötchen and a piece of apple cake.”
 sam: Klingt doch perfekt.
 : Sounds perfect.
-arun: Das war es auch! Ich stehe also da, ganz stolz und sage den Satz ohne einen einzigen Fehler. Und der Bäcker sagt nur: „Sonst noch was?“
+arun: Das war es auch! Ich stehe also da, ganz stolz, und sage den Satz ohne einen einzigen Fehler. Und der Bäcker sagt nur: „Sonst noch was?“
 : It was! So I'm standing there, very proud, and I say the sentence without a single mistake. And the baker just says: “Anything else?”
 sam: Und das war das Problem?
 : And that was the problem?
