@@ -7,7 +7,7 @@ tags: [work]
 myst:
   html_meta:
     description: "B2 German situation: Anpfiff meets the design agency Studio Brandt, hears two designs, disagrees about the logo and ends with who does what by when."
-    keywords: "meeting with the agency, Besprechung, Entwurf, aktuellen Stand berichten, einhaken, vertagen, Zuständigkeit, Protokoll, bis wann"
+    keywords: "meeting with the agency, Besprechung, Entwurf, über den aktuellen Stand berichten, einhaken, vertagen, Zuständigkeit, Protokoll, bis wann"
     "property=og:title": "Meeting with the agency"
     "property=og:description": "B2 German situation: Anpfiff meets the design agency Studio Brandt, hears two designs, disagrees about the logo and ends with who does what by when."
     "property=og:type": "article"
@@ -26,7 +26,7 @@ Anpfiff has a meeting with the agency Studio Brandt about a new look for its foo
 :presenters: max, sam, lukas
 :tags: work
 
-max: Dann fangen wir an. Ich würde gern kurz den aktuellen Stand berichten: Wir liegen im Zeitplan und ich habe euch zwei Entwürfe für das neue Design der App mitgebracht.
+max: Dann fangen wir an. Ich würde gern kurz über den aktuellen Stand berichten: Wir liegen im Zeitplan und ich habe euch zwei Entwürfe für das neue Design der App mitgebracht.
 : Then let's begin. I'd like to give a short report on the current status: we're on schedule, and I've brought you two designs for the app's new look.
 sam: Super. Auf der Tagesordnung steht heute ja nur das Design, oder?
 : Great. Only the design is on the agenda today, isn't it?

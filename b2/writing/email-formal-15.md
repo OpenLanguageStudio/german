@@ -56,7 +56,7 @@ Sehr geehrte Damen und Herren,
 
 wir freuen uns, Sie zur Inbetriebnahme der Solaranlage auf dem Dach der Schule einladen zu dürfen. Die Anlage, die unser Unternehmen geplant hat, versorgt die Schule künftig mit Strom.
 
-Die Veranstaltung findet am Freitag, 19. Februar, um 15 Uhr in der Aula statt. Nach der Begrüßung führt Sie unser Ingenieur Herr Kowalski, der die Anlage geplant hat, über das Dach. Im Anschluss laden wir Sie zu einem kleinen Empfang im Foyer ein.
+Die Veranstaltung findet am Freitag, 19. Februar, um 15 Uhr in der Aula statt. Nach der Begrüßung führt Sie unser Ingenieur Herr Schmitt, der die Anlage geplant hat, über das Dach. Im Anschluss laden wir Sie zu einem kleinen Empfang im Foyer ein.
 
 Wir bitten um Ihre Rückmeldung bis zum 5. Februar.
 
@@ -69,7 +69,7 @@ Technischer Leiter
 
 : We are pleased to be able to invite you to the switch-on of the solar system on the school roof. The system, which our company planned, will supply the school with electricity in future.
 
-: The event takes place on Friday, 19 February, at 3 pm in the assembly hall. After the welcome, our engineer Mr Kowalski, who planned the system, will take you across the roof. Afterwards we invite you to a small reception in the foyer.
+: The event takes place on Friday, 19 February, at 3 pm in the assembly hall. After the welcome, our engineer Mr Schmitt, who planned the system, will take you across the roof. Afterwards we invite you to a small reception in the foyer.
 
 : We ask for your reply by 5 February.
 

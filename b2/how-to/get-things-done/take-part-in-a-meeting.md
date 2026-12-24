@@ -4,10 +4,10 @@ tags: [work, formal, plans and invitations]
 skills: [b2-get-things-done, b2-formal-style]
 myst:
   html_meta:
-    description: "How to take part in a meeting in German: Ich würde gern kurz den aktuellen Stand berichten, Darf ich da kurz einhaken? and Bis wann kann das erledigt sein?"
-    keywords: "take part in a meeting in german, den aktuellen stand berichten, wir liegen im zeitplan, darf ich da kurz einhaken, auf die nächste besprechung vertagen, bis wann kann das erledigt sein"
+    description: "How to take part in a meeting in German: Ich würde gern kurz über den aktuellen Stand berichten, Darf ich da kurz einhaken? and Bis wann kann das erledigt sein?"
+    keywords: "take part in a meeting in german, über den aktuellen stand berichten, wir liegen im zeitplan, darf ich da kurz einhaken, auf die nächste besprechung vertagen, bis wann kann das erledigt sein"
     "property=og:title": "Take part in a meeting"
-    "property=og:description": "How to take part in a meeting in German: Ich würde gern kurz den aktuellen Stand berichten, Darf ich da kurz einhaken? and Bis wann kann das erledigt sein?"
+    "property=og:description": "How to take part in a meeting in German: Ich würde gern kurz über den aktuellen Stand berichten, Darf ich da kurz einhaken? and Bis wann kann das erledigt sein?"
     "property=og:type": "article"
     author: "Open Language - German"
 ---
@@ -20,11 +20,11 @@ Here the aim is to move the work along in a team meeting or a project call. Team
 
 ## Reporting progress
 
-A meeting often begins with each person saying where they stand. *Ich würde gern kurz den aktuellen Stand berichten* opens the report. Then comes the answer people want most: is the work on time? *Wir liegen im Zeitplan* means yes. *Wir sind etwas im Verzug* means a delay, and *etwas* softens it. Hearing *im Zeitplan*, a colleague knows no action is needed.
+A meeting often begins with each person saying where they stand. *Ich würde gern kurz über den aktuellen Stand berichten* opens the report. Then comes the answer people want most: is the work on time? *Wir liegen im Zeitplan* means yes. *Wir sind etwas im Verzug* means a delay, and *etwas* softens it. Hearing *im Zeitplan*, a colleague knows no action is needed.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich würde gern kurz den aktuellen Stand berichten. \| I'd like to give a brief update.` | *berichten* goes to the end; *der Stand* is "the status" |
+| {stack}`Ich würde gern kurz über den aktuellen Stand berichten. \| I'd like to give a brief update.` | *berichten* goes to the end; *der Stand* is "the status" |
 | {stack}`Wir liegen im Zeitplan. \| We're on schedule.` | *im* is *in dem*, with the dative: *der Zeitplan* |
 | {stack}`Wir sind etwas im Verzug. \| We're somewhat behind.` | *der Verzug* is the delay; *etwas* softens it |
 | {stack}`Wir sind dem Zeitplan voraus. \| We're ahead of schedule.` | *voraus* takes the dative |
@@ -32,7 +32,7 @@ A meeting often begins with each person saying where they stand. *Ich würde ger
 
 :::{ol-examples}
 :presenters: arun
-Ich würde gern kurz den aktuellen Stand berichten.
+Ich würde gern kurz über den aktuellen Stand berichten.
 : I'd like to give a brief update.
 
 Wir liegen im Zeitplan.
@@ -43,11 +43,11 @@ Wir liegen im Zeitplan.
 :track: b2/how-to/take-part-in-a-meeting
 :mode: examples
 :presenters: arun
-:title: Den Stand berichten
+:title: Über den Stand berichten
 :title-en: Reporting progress
 :tags: work, formal
 
-Ich würde gern kurz den aktuellen Stand berichten.
+Ich würde gern kurz über den aktuellen Stand berichten.
 : I'd like to give a brief update.
 
 Ich würde gern kurz den aktuellen Stand unseres Projekts berichten.
@@ -380,7 +380,7 @@ Gibt es sonst noch etwas?
 :::{admonition} Key points
 :class: note
 
-- *Ich würde gern kurz den aktuellen Stand berichten* opens a report. *Wir liegen im Zeitplan* and *Wir sind etwas im Verzug* say whether the work is on time.
+- *Ich würde gern kurz über den aktuellen Stand berichten* opens a report. *Wir liegen im Zeitplan* and *Wir sind etwas im Verzug* say whether the work is on time.
 - *Ich möchte zu bedenken geben, dass …* raises a concern. *Zur Sprache bringen*, *in Angriff nehmen* and *zur Diskussion stellen* are the usual noun-verb phrases.
 - *Darf ich da kurz einhaken?* cuts in politely.
 - *Bis wann kann das erledigt sein?*, *Die Zuständigkeit liegt bei …* and *Ich schicke das Protokoll herum* settle the next steps.
