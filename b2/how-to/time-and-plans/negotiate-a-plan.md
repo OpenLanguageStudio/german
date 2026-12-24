@@ -14,7 +14,7 @@ myst:
 (b2-how-to-negotiate-a-plan)=
 # Negotiate a plan
 
-To negotiate a plan in German, you propose something, trade one thing for another and say yes on conditions. You also voice doubts, say what is not up for discussion and settle it.
+To negotiate a plan in German, each side proposes, trades one thing for another and says yes on conditions. Doubts and limits are voiced too, until the plan is settled.
 
 The situations are everyday ones: a joint holiday, who covers which days, who has the family at Christmas. The phrases here assume the people want different things and each gives something. The basics are in [Plan an activity together](#a2-how-to-plan-an-activity-together) {level}`A2` (*Wie wäre es, wenn wir …?*) and [Organise an event together](#b1-how-to-organise-an-event-together) {level}`B1` (*Lass uns einen Kompromiss finden*). Most of these talks are between friends, family or flatmates, so the phrases use *du*. With *Sie* they only change in the verb and the {term}`pronoun`.
 
@@ -25,8 +25,7 @@ A negotiation starts with an offer. *Mein Vorschlag wäre, dass …* puts a plan
 | Phrase | Notes |
 |---|---|
 | {stack}`Mein Vorschlag wäre, dass … \| My suggestion would be that …` | *dass* sends the verb to the end; *wäre* keeps it soft |
-| {stack}`Mein Vorschlag wäre, … zu … \| My suggestion would be to …` | *zu* plus infinitive when the subject stays the same |
-| {stack}`Was hältst du davon, wenn …? \| What do you think of it if …?` | invites an answer; *wenn* sends the verb to the end |
+| {stack}`Mein Vorschlag wäre, … zu … \| My suggestion would be to …` | *zu* plus infinitive when it is clear who does it |
 | {stack}`Ich hätte einen Vorschlag. \| I have a suggestion.` | announces a proposal before it comes |
 
 :::{ol-examples}
@@ -164,7 +163,7 @@ A yes is often conditional. *Unter der Bedingung, dass …* is the full form. Sh
 | Phrase | Notes |
 |---|---|
 | {stack}`unter der Bedingung, dass … \| on condition that …` | the full form; *dass* sends the verb to the end |
-| {stack}`sofern … \| provided that …` | neutral and a little formal: *Sofern das klappt, bin ich dabei.* |
+| {stack}`sofern … \| provided that …` | neutral and a little formal; the verb goes to the end |
 | {stack}`vorausgesetzt, dass … \| provided that …` | stresses the condition; *dass* clause |
 | {stack}`es sei denn, … \| unless …` | an exception: *Wir fahren, es sei denn, es regnet.* |
 | {stack}`Von mir aus, solange … \| Fine by me, as long as …` | *solange* is a time limit used as a condition |
@@ -281,14 +280,14 @@ Ehrlich gesagt ist mir das ein bisschen zu viel.
 Das ist für mich nicht verhandelbar.
 : That's not negotiable for me.
 
-Der Samstag ist für mich nicht verhandelbar, da spiele ich Fußball.
-: Saturday is not negotiable for me, I play football then.
+Der Samstag ist für mich nicht verhandelbar, da gehe ich angeln.
+: Saturday is not negotiable for me, I go fishing then.
 
 Die Sicherheit der Kinder ist für mich nicht verhandelbar.
 : The children's safety is not negotiable for me.
 
-Das Geld ist für mich nicht verhandelbar, ich kann nicht mehr ausgeben.
-: The money is not negotiable for me, I can't spend more.
+Das Budget ist für mich nicht verhandelbar, mehr kann ich nicht ausgeben.
+: The budget is not negotiable for me, I can't spend more.
 
 Da mache ich nicht mit.
 : I'm not going along with that.
@@ -308,7 +307,6 @@ At the end, the group needs a clear result. *Damit könnte ich leben* is a calm,
 |---|---|
 | {stack}`Damit könnte ich leben. \| I could live with that.` | a modest, honest yes; *könnte* is *Konjunktiv II* |
 | {stack}`Dann teilen wir es so auf: … \| Then we'll split it like this: …` | *aufteilen* is separable; a colon follows |
-| {stack}`Abgemacht? \| Deal?` | a short check |
 
 :::{ol-examples}
 :presenters: sam
@@ -363,8 +361,8 @@ Abgemacht, so machen wir es.
 Ich schreibe es kurz auf, dann haben wir es schwarz auf weiß.
 : I'll write it down briefly, then we have it in black and white.
 
-Danke, dass wir uns einig geworden sind.
-: Thanks for getting to an agreement.
+Schön, dass wir uns einig geworden sind.
+: Good that we've reached an agreement.
 :::
 
 ## Summary
