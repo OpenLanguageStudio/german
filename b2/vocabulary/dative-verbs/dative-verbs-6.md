@@ -29,7 +29,7 @@ myst:
 | {stack}`vorwerfen \| to accuse of`² | hat vorgeworfen | warf … vor |
 | {stack}`gönnen \| not to begrudge, to treat`² | hat gegönnt | gönnte |
 
-² These verbs take a person in the {term}`dative <dative case>` and a thing in the {term}`accusative <accusative case>`: *Ich überlasse dir die Entscheidung.*
+² These verbs take a person in the {term}`dative <dative case>` and a thing in the {term}`accusative <accusative case>`.
 
 :::{audio-examples}
 :track: b2/vocabulary/dative-verbs-6
@@ -111,8 +111,8 @@ Das Dorf hatte seinem Bild auf den Postkarten nie geglichen.
 Ich drohe dir nicht, ich sage nur, wie es ist.
 : I'm not threatening you, I'm just saying how it is.
 
-Du drohst deinem Bruder mit Hausarrest, aber du meinst es nicht so.
-: You threaten your brother with being grounded, but you don't mean it.
+Du drohst deinem Sohn mit Hausarrest, aber du meinst es nicht so.
+: You threaten your son with being grounded, but you don't mean it.
 
 Er droht mir mit einer Anzeige.
 : He threatens me with a complaint to the police.
@@ -132,8 +132,8 @@ Der Chef drohte den Mitarbeitern mit Entlassung.
 Der Region drohen neue Überschwemmungen.
 : New floods threaten the region.
 
-Ich widme meiner Frau diese Zeile.
-: I dedicate this line to my wife.
+Ich widme meiner Frau diesen Abend.
+: I'm devoting this evening to my wife.
 
 Du widmest deinen Kindern jeden Abend eine Stunde.
 : You devote an hour to your children every evening.
@@ -144,8 +144,8 @@ Er widmet seiner Tochter das Buch.
 Wir widmen den Gästen den ersten Tanz.
 : We dedicate the first dance to the guests.
 
-Widmet ihr dem Jubilar ein Ständchen?
-: Are you dedicating a serenade to the person celebrating?
+Widmet ihr eurer Oma ein Lied zum Geburtstag?
+: Are you dedicating a song to your grandma for her birthday?
 
 Der Autor hat seinem Lehrer das Buch gewidmet.
 : The author has dedicated the book to his teacher.
@@ -196,7 +196,7 @@ Die Stadt gewährt den Vereinen einen Zuschuss.
 : The city grants the clubs a subsidy.
 
 Gewährt ihr den Mitarbeitern Homeoffice?
-: Do you grant the employees home office?
+: Do you allow the employees to work from home?
 
 Das Amt hat dem Antragsteller eine Frist gewährt.
 : The office has granted the applicant a deadline.
