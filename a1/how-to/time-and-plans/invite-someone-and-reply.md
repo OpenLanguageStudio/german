@@ -18,13 +18,6 @@ When you invite someone in German, you usually ask a question: *Hast du Lust?* o
 
 A yes can be one word. To say no politely, give three parts: *leider* (unfortunately), a reason, and ideally another day. A bare *Nein* sounds as abrupt in German as it does in English, but the reason can be short: *Ich muss arbeiten.*
 
-:::{admonition} When to use it
-:class: note
-- [Sunday coffee and cake](#a1-topics-sunday-coffee-and-cake)
-- [Birthday party](#a1-topics-birthday-party)
-- [Dinner at a friend's home](#a1-topics-dinner-at-a-friends-home)
-:::
-
 ## Inviting
 
 | Phrase | Notes |

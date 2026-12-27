@@ -18,13 +18,6 @@ When you ask for permission in German, you mostly start with *Darf ich …?* (Ma
 
 *Darf ich …?* asks the other person whether something is all right with them. *Darf man hier …?* asks about a rule: whether something is allowed in a place. Both use *dürfen*, a [modal verb](#a1-grammar-verbs-modalverben), so the verb for the action goes to the very end.
 
-:::{admonition} When to use it
-:class: note
-- [First day at a new job](#a1-topics-first-day-at-a-new-job)
-- [Evening German course](#a1-topics-evening-german-course)
-- [Life in a shared flat](#a1-topics-life-in-a-shared-flat)
-:::
-
 ## Asking with *darf ich*
 
 :::{subtitle} Fragen mit „darf ich“

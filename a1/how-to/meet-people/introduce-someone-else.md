@@ -18,13 +18,6 @@ When you introduce someone in German, say *Das ist …* and the name. Then add a
 
 The sentences you use to introduce yourself carry over with one change. After *er* and *sie*, [the verb ends in *-t*](#a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben). For example, *ich heiße* becomes *er heißt*, *ich komme aus* becomes *sie kommt aus*, and *ich wohne in* becomes *er wohnt in*. *Das ist* stays the same for a man, a woman or a child. For two or more people it becomes *Das sind*.
 
-:::{admonition} When to use it
-:class: note
-- [First day at a new job](#a1-topics-first-day-at-a-new-job)
-- [Birthday party](#a1-topics-birthday-party)
-- [Showing family photos](#a1-topics-showing-family-photos)
-:::
-
 ## Introducing someone
 
 | Phrase | Notes |

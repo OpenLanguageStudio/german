@@ -18,13 +18,6 @@ In a first conversation, work usually comes up straight after names. Then people
 
 A job needs only *Ich bin* or *Ich arbeite als* and with a company *Ich arbeite bei* names the employer. You give the country or city with *Ich komme aus …* ([Introduce yourself](#a1-how-to-introduce-yourself) has it). Add more words for a longer answer: where you were born, where your family lives and how long you have been here.
 
-:::{admonition} When to use it
-:class: note
-- [Small talk at a party](#a1-topics-small-talk-at-a-party)
-- [First day at a new job](#a1-topics-first-day-at-a-new-job)
-- [Meeting the neighbours](#a1-topics-meeting-the-neighbours)
-:::
-
 ## Naming the job & workplace
 
 | Phrase | Notes |

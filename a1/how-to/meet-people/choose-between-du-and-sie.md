@@ -18,13 +18,6 @@ myst:
 
 Du or Sie is a choice about the relationship and it holds until someone changes it. With a new adult, *Sie* is the safe start. Once you both agree, switch to *du* and you rarely go back. Saying *du* is called *duzen* and saying *Sie* is *siezen*. If you mix them up, you are usually forgiven.
 
-:::{admonition} When to use it
-:class: note
-- [First day at a new job](#a1-topics-first-day-at-a-new-job)
-- [Evening German course](#a1-topics-evening-german-course)
-- [Meeting the neighbours](#a1-topics-meeting-the-neighbours)
-:::
-
 ## Questions with *Sie* and *du*
 
 :::{subtitle} Fragen mit „Sie“ und „du“

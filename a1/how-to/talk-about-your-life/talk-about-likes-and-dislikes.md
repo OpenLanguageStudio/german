@@ -18,13 +18,6 @@ When you talk about likes and dislikes in German, you choose between two shapes.
 
 English uses *like* for both, so the step to learn is the choice: gern or mögen. A sentence with an activity verb, such as *spielen*, *kochen* or *reisen*, takes *gern*. A sentence about a thing, such as a food, a drink or a season, takes *ich mag* and the other forms of *mögen*.
 
-:::{admonition} When to use it
-:class: note
-- [Meeting a new flatmate](#a1-topics-meeting-a-new-flatmate)
-- [After training with the team](#a1-topics-after-training-with-the-team)
-- [Dinner at a friend's home](#a1-topics-dinner-at-a-friends-home)
-:::
-
 ## Activities with *gern*
 
 :::{subtitle} Aktivitäten mit „gern“
