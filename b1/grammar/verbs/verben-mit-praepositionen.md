@@ -15,7 +15,7 @@ myst:
 (b1-grammar-verben-mit-praepositionen)=
 # Verbs with prepositions
 
-Verbs with prepositions can point forward to a whole clause. *Da(r)-* then stands in the main clause, and the clause follows.
+Verbs with prepositions can point forward to a whole clause. *Da(r)-* then stands in the main clause and the clause follows.
 
 At A2, a verb with a preposition takes a noun or a {term}`pronoun`, such as *darauf*. At B1, what it points to can be a whole {term}`clause`. The A2 rules stay the same: the preposition, its case, *wo(r)-* questions and *auf wen* for a person. For example,
 
@@ -267,7 +267,7 @@ Keeping *da(r)-* is never wrong.
 ## Summary
 
 :::{important}
-When in doubt, keep *da(r)-*. It is correct before a *dass*-clause, and some verbs, such as *warten auf* and *achten auf*, need it.
+When in doubt, keep *da(r)-*. It is correct before a *dass*-clause and some verbs, such as *warten auf* and *achten auf*, need it.
 :::
 
 :::{admonition} Key points

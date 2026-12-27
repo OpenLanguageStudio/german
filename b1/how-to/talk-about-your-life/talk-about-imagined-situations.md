@@ -14,13 +14,13 @@ myst:
 (b1-how-to-talk-about-imagined-situations)=
 # Talk about imagined situations
 
-To talk about imagined situations in German, one form does the work: the Konjunktiv II. It describes what would be, and what would have been.
+To talk about imagined situations in German, one form does the work: the Konjunktiv II. It describes what would be and what would have been.
 
-At A2, *würde*, *hätte*, *wäre*, *könnte* and *sollte* make requests, wishes and advice, as in [Give advice](#a2-how-to-give-advice) {level}`A2`. B1 uses the same forms for a daydream (*Wenn ich … hätte, würde ich …*) and for a regret about the past (*Wenn ich das gewusst hätte, …*). The [Konjunktiv II](#b1-grammar-konjunktiv-ii) explains the forms, and [Konjunktiv II at A2](#a2-grammar-verbs-konjunktiv-ii) {level}`A2` has the basics.
+At A2, *würde*, *hätte*, *wäre*, *könnte* and *sollte* make requests, wishes and advice, as in [Give advice](#a2-how-to-give-advice) {level}`A2`. B1 uses the same forms for a daydream (*Wenn ich … hätte, würde ich …*) and for a regret about the past (*Wenn ich das gewusst hätte, …*). The [Konjunktiv II](#b1-grammar-konjunktiv-ii) explains the forms and [Konjunktiv II at A2](#a2-grammar-verbs-konjunktiv-ii) {level}`A2` has the basics.
 
 ## Imagining a different now
 
-The *wenn* part states the imagined situation, and the {term}`main clause` says what would follow. With *haben* and *sein*, *hätte* and *wäre* go in the *wenn* part. *Wenn ich Zeit haben würde* is heard in speech, but *Wenn ich Zeit hätte* is the neater form.
+The *wenn* part states the imagined situation and the {term}`main clause` says what would follow. With *haben* and *sein*, *hätte* and *wäre* go in the *wenn* part. *Wenn ich Zeit haben würde* is heard in speech, but *Wenn ich Zeit hätte* is the neater form.
 
 | Phrase | Notes |
 |---|---|
@@ -180,7 +180,7 @@ Ich hätte zurückgehen sollen, aber ich bin geblieben.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *hätte* with a verb that takes *sein* in the Perfekt: the helper verb stays the same. It is Ich **wäre** lieber geblieben, not *Ich hätte lieber geblieben*.
+- *\*Ich hätte lieber geblieben.* → Ich **wäre** lieber geblieben: *bleiben* takes *sein* in the Perfekt, so the helper verb stays *wäre*.
 :::
 
 ## Related articles

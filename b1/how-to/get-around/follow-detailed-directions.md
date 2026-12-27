@@ -16,7 +16,7 @@ myst:
 
 Detailed directions in German give distances, junctions and landmarks one after another. A listener follows them step by step and checks them on the way.
 
-[Describe a route](#a2-how-to-describe-a-route) {level}`A2` covers the short route: *zuerst*, *dann*, *zum Schluss*. Long directions to an unknown place are often given by phone. They add a distance for every step, a landmark to watch for and the way to the door. A stranger is addressed with *Sie*. A friend on the phone says *du*, and the last section of the page follows that case.
+[Describe a route](#a2-how-to-describe-a-route) {level}`A2` covers the short route: *zuerst*, *dann*, *zum Schluss*. Long directions to an unknown place are often given by phone. They add a distance for every step, a landmark to watch for and the way to the door. A stranger is addressed with *Sie*. A friend on the phone says *du* and the last section of the page follows that case.
 
 ## Distances and junctions
 
@@ -94,7 +94,7 @@ Danach folgen Sie dem Schild zur Messe.
 
 ## Landmarks and checks
 
-A landmark tells the listener that the step is done, or that a step was missed. *Wenn Sie … sehen, sind Sie zu weit* uses a [*wenn* clause](#a2-grammar-sub-clauses-nebensatz-wenn) {level}`A2`. A [relative clause](#b1-grammar-relativsaetze) describes a place by what stands there: *das Haus, das an der Ecke steht*. The final reassurance is *Sie können es nicht verfehlen*.
+A landmark tells the listener that the step is done or that a step was missed. *Wenn Sie … sehen, sind Sie zu weit* uses a [*wenn* clause](#a2-grammar-sub-clauses-nebensatz-wenn) {level}`A2`. A [relative clause](#b1-grammar-relativsaetze) describes a place by what stands there: *das Haus, das an der Ecke steht*. The final reassurance is *Sie können es nicht verfehlen*.
 
 | Phrase | Notes |
 |---|---|
@@ -177,7 +177,7 @@ Wenn Sie zu weit gefahren sind, drehen Sie einfach um.
 
 ## Finding the door
 
-The last stretch is usually given by a friend on the phone, and in *du*. Many flats lie at the back of a courtyard, in *das Hinterhaus*, or in the side wing, *der Seitenflügel*. The floor and the name by the bell find the door.
+The last stretch is usually given by a friend on the phone and in *du*. Many flats lie at the back of a courtyard, in *das Hinterhaus*, or in the side wing, *der Seitenflügel*. The floor and the name by the bell find the door.
 
 :::{culture-note}
 In Germany, the *Erdgeschoss* is the ground floor, and *der erste Stock* is the floor above it. In British English that is the first floor, but in American English it is the second floor.
@@ -261,7 +261,7 @@ Du kannst es nicht verfehlen.
 - Each step has a distance or a place: *nach etwa … Metern*, *am Kreisverkehr die zweite Ausfahrt*, *kurz vor / kurz hinter …*.
 - *Wenn Sie … sehen, sind Sie zu weit* tells the listener that a step was missed. A relative clause names a landmark.
 - *Sie können es nicht verfehlen* closes the description.
-- A friend on the phone says *du*, and flats at the back are *im Hinterhaus* or *im Seitenflügel*. *Erster Stock* is the first floor in British English and the second in American English.
+- A friend on the phone says *du* and flats at the back are *im Hinterhaus* or *im Seitenflügel*. *Erster Stock* is the first floor in British English and the second in American English.
 :::
 
 ## Related articles

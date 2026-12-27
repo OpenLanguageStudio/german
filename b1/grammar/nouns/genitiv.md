@@ -17,7 +17,7 @@ myst:
 
 The genitive says whose something is or what it belongs to. It is the case of writing and of careful speech.
 
-The genitive is the fourth case, after the nominative, the accusative and the [dative](#a1-grammar-cases-dativ) {level}`A1`. A noun in the genitive stands after the noun it belongs to, and its article changes. For example,
+The genitive is the fourth case, after the nominative, the accusative and the [dative](#a1-grammar-cases-dativ) {level}`A1`. A noun in the genitive stands after the noun it belongs to and its article changes. For example,
 
 :::{ol-examples}
 :presenters: arun
@@ -60,7 +60,7 @@ Der Name {article}`der` Straße ist neu.
 | Nominative | ein | eine | ein | – |
 | Genitive | **eines** | **einer** | **eines** | – |
 
-*Kein* and the [possessive articles](#a1-grammar-articles-possessivartikel) {level}`A1` take the same endings as *ein*, and in the plural they take *-er*,
+*Kein* and the [possessive articles](#a1-grammar-articles-possessivartikel) {level}`A1` take the same endings as *ein*. In the plural they take *-er*,
 
 :::{ol-examples}
 :presenters: arun
@@ -331,14 +331,14 @@ Das Auto von Anna ist rot.
 ## Summary
 
 :::{important}
-A genitive noun stands after the noun it belongs to, and its article shows the case: *das Auto **des** Lehrers*.
+A genitive noun stands after the noun it belongs to and its article shows the case: *das Auto **des** Lehrers*.
 :::
 
 :::{admonition} Key points
 :class: note
 
 - The {term}`genitive <genitive case>` articles are *des* for masculine and neuter, *der* for feminine and plural, and *eines*, *einer* for *ein*.
-- A masculine or neuter noun adds *-s*, or *-es* after one syllable or a hissing sound. Feminine and plural nouns do not change.
+- A masculine or neuter noun adds *-s* or *-es* after one syllable or a hissing sound. Feminine and plural nouns do not change.
 - After *der* and *ein*, an adjective takes *-en* in every gender and in the plural.
 - A name takes *-s*, usually with no apostrophe, and stands before the noun: *Annas Wohnung*.
 - In speech, *von* with the {term}`dative <dative case>` often replaces the genitive: *das Auto von meinem Bruder*.
@@ -347,7 +347,7 @@ A genitive noun stands after the noun it belongs to, and its article shows the c
 :::{admonition} Common mistakes
 :class: caution
 
-- **Leaving the *-s* off a masculine or neuter noun.** The article *des* is not enough, because the noun ends in *-s* too. *\*das Auto des Lehrer* → das Auto des Lehrer**s**.
+- *\*das Auto des Lehrer* → das Auto des Lehrer**s**: the article *des* is not enough, because the noun ends in *-s* too.
 :::
 
 ## Related articles

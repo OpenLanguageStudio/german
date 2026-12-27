@@ -17,7 +17,7 @@ myst:
 
 German adjectives as nouns name people, as in *der Deutsche* and *die Bekannte*. They are written with a capital letter and keep their adjective endings.
 
-The noun *Deutsche* is the adjective *deutsch* "German" with a capital letter. It names a person, and it still changes its ending with the article, as an adjective does. *Der Deutsche* "the German man" becomes *ein Deutscher* "a German man", with *-r* where *ein* has no ending. The same holds for {term}`participles <past participle>` used as nouns, such as *die Angestellte* "the employee". For example,
+The noun *Deutsche* is the adjective *deutsch* "German" with a capital letter. It names a person and it still changes its ending with the article, as an adjective does. *Der Deutsche* "the German man" becomes *ein Deutscher* "a German man", with *-r* where *ein* has no ending. The same holds for {term}`participles <past participle>` used as nouns, such as *die Angestellte* "the employee". For example,
 
 :::{ol-examples}
 :presenters: deniz
@@ -112,7 +112,7 @@ Meine Eltern sind keine Fremden hier.
 :::{subtitle} Partizipien als Nomen
 :::
 
-A [participle used as an adjective](#b1-grammar-partizip-als-adjektiv) can name a person too. Both kinds follow the same rules as *Deutsche*. *Der Angestellte* comes from the Partizip II *angestellt*, and *der Reisende* "the traveller" comes from the Partizip I *reisend*. *Der Verantwortliche* "the person in charge" is an adjective, and it is the form to ask for in a [complaint](#b1-how-to-make-a-complaint). For example,
+A [participle used as an adjective](#b1-grammar-partizip-als-adjektiv) can name a person too. Both kinds follow the same rules as *Deutsche*. *Der Angestellte* comes from the Partizip II *angestellt* and *der Reisende* "the traveller" comes from the Partizip I *reisend*. *Der Verantwortliche* "the person in charge" is an adjective and it is the form to ask for in a [complaint](#b1-how-to-make-a-complaint). For example,
 
 :::{ol-examples}
 :presenters: lina
@@ -188,13 +188,13 @@ A noun made from an adjective or a participle keeps the adjective endings, so th
 :class: note
 
 - These nouns are written with a capital letter and name a person: *der Deutsche*, *die Bekannte*, *der Angestellte*, *die Reisenden*.
-- After *der* the ending is *-e* or *-en*, and after *ein* the masculine nominative takes *-er*: *ein Deutscher*. See the [adjective endings](#a2-grammar-adjectives-adjektivendungen) {level}`A2`.
+- After *der* the ending is *-e* or *-en* and after *ein* the masculine nominative takes *-er*: *ein Deutscher*. See the [adjective endings](#a2-grammar-adjectives-adjektivendungen) {level}`A2`.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- **Leaving out the ending after *ein*.** *Ein* has no ending in the masculine nominative, so the noun shows it. *\*Ein Deutsche* → ein Deutsch**er**.
+- *\*Ein Deutsche* → ein Deutsch**er**: *ein* has no ending in the masculine nominative, so the noun shows it.
 :::
 
 ## Related articles

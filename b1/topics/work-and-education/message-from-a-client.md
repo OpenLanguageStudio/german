@@ -37,15 +37,15 @@ tobias: Ja, das wäre gut. Es ist ein bisschen länger, haben Sie einen Moment Z
 
 lukas: Natürlich. Ich schreibe mit.
 : Of course. I'll take notes.
-tobias: Erstens war unser Platz am Samstag doppelt gebucht, und als wir ankamen, hat schon eine andere Mannschaft gespielt. Zweitens hat die App uns die Gebühr zweimal abgebucht, fünfzig Euro statt fünfundzwanzig. Drittens möchten wir das Geld zurückhaben, noch diese Woche.
+tobias: Erstens war unser Platz am Samstag doppelt gebucht und als wir ankamen, hat schon eine andere Mannschaft gespielt. Zweitens hat die App uns die Gebühr zweimal abgebucht, fünfzig Euro statt fünfundzwanzig. Drittens möchten wir das Geld zurückhaben, noch diese Woche.
 : First, our pitch was double-booked on Saturday, and when we arrived another team was already playing. Second, the app charged us the fee twice, fifty euros instead of twenty-five. Third, we'd like the money back, this week.
 lukas: Moment, ich schreibe mit. Ist das alles?
 : One moment, I'm writing it down. Is that everything?
 
 tobias: Nein, noch etwas: Bitte rufen Sie mich noch vor Freitag zurück.
 : No, one more thing: please call me back before Friday.
-lukas: Wie ist Ihre Nummer, und wie schreibt sich Ihr Name?
-: What is your number, and how is your name spelled?
+lukas: Wie ist Ihre Nummer und wie schreibt sich Ihr Name?
+: What is your number and how is your name spelled?
 tobias: Weber, W wie Wilhelm, E, B wie Berta, E, R. Die Nummer ist null drei null, zwei drei eins zwei fünf, eins neun sechs.
 : Weber, W for Wilhelm, E, B for Berta, E, R. The number is oh three oh, two three one two five, one nine six.
 lukas: Danke. Ich fasse noch mal zusammen: Der Platz war am Samstag doppelt gebucht, die App hat zweimal abgebucht, Sie möchten fünfundzwanzig Euro zurück, und Sie möchten vor Freitag einen Rückruf unter null drei null, zwei drei eins zwei fünf, eins neun sechs.
@@ -59,7 +59,7 @@ lukas: Hey Sam, ein Herr Weber vom FC Spreeufer hat für dich angerufen. Er hat 
 : Hey Sam, a Mr Weber from FC Spreeufer called for you. He has a problem, actually four.
 sam: Oje. Schieß los.
 : Oh dear. Go ahead.
-lukas: Erstens war sein Platz am Samstag doppelt gebucht. Zweitens hat die App zweimal abgebucht. Drittens will er fünfundzwanzig Euro zurück, und viertens soll ihn jemand vor Freitag anrufen.
+lukas: Erstens war sein Platz am Samstag doppelt gebucht. Zweitens hat die App zweimal abgebucht. Drittens will er fünfundzwanzig Euro zurück und viertens soll ihn jemand vor Freitag anrufen.
 : First, his pitch was double-booked on Saturday. Second, the app charged twice. Third, he wants twenty-five euros back, and fourth, someone should call him before Friday.
 sam: Okay, danke. Hast du seine Nummer?
 : Okay, thanks. Do you have his number?

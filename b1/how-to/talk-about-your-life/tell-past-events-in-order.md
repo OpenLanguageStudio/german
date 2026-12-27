@@ -176,7 +176,7 @@ Ich stand lange da und dachte nach.
 
 ## Ending the story
 
-The end says how it turned out, and often adds a small comment. *Zum Glück* and *Das Komische war, dass …* give the speaker's view of what happened.
+The end says how it turned out and often adds a small comment. *Zum Glück* and *Das Komische war, dass …* give the speaker's view of what happened.
 
 | Phrase | Notes |
 |---|---|

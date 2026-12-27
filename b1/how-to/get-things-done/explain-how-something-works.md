@@ -20,7 +20,7 @@ Following instructions is in [Follow instructions](#a2-how-to-follow-instruction
 
 ## Giving the steps
 
-*Das macht man so: …* opens an explanation, and *man* keeps it general. *Man kann …* with an {term}`infinitive` says what is possible. For a process that runs by itself, the [passive](#b1-grammar-passiv) is the natural form, because it says what happens and does not name who does it,
+*Das macht man so: …* opens an explanation and *man* keeps it general. *Man kann …* with an {term}`infinitive` says what is possible. For a process that runs by itself, the [passive](#b1-grammar-passiv) is the natural form, because it says what happens and does not name who does it,
 
 :::{ol-examples}
 :presenters: roman
@@ -183,7 +183,7 @@ Das ist normal.
 
 ## Checking they've got it
 
-An explanation is not finished until the other person can do it. A short question checks the understanding, and a request lets the other person try. *Mal* makes a request friendlier.
+An explanation is not finished until the other person can do it. A short question checks the understanding and a request lets the other person try. *Mal* makes a request friendlier.
 
 | Phrase | Notes |
 |---|---|
@@ -262,8 +262,8 @@ Das lernst du schnell.
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out *zu*: *wichtig* takes the [*zu* infinitive](#b1-grammar-infinitiv-mit-zu). It is *Es ist wichtig, die Datei **zu** speichern*.
-- Putting the verb second after *falls*: the *falls* part is a {term}`subordinate clause`, so the verb goes to the end. It is *Falls es nicht klappt, ruf mich an*, never *Falls es klappt nicht*.
+- *\*Es ist wichtig, die Datei speichern.* → Es ist wichtig, die Datei **zu** speichern: *wichtig* takes the [*zu* infinitive](#b1-grammar-infinitiv-mit-zu).
+- *\*Falls es klappt nicht, ruf mich an.* → Falls es nicht **klappt**, ruf mich an: *falls* starts a {term}`subordinate clause`, so the verb goes last.
 :::
 
 ## Related articles

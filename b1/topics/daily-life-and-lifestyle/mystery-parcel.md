@@ -16,7 +16,7 @@ myst:
 (b1-topics-mystery-parcel)=
 # Mystery parcel
 
-A parcel with no sender is waiting at Julia's shared flat in Wedding. Roman is visiting, and the two of them guess who sent it and what is inside.
+A parcel with no sender is waiting at Julia's shared flat in Wedding. Roman is visiting and the two of them guess who sent it and what is inside.
 
 :::{audio-examples}
 :track: b1/topics/mystery-parcel

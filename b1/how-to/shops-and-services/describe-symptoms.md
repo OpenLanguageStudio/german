@@ -14,9 +14,9 @@ myst:
 (b1-how-to-describe-symptoms)=
 # Describe symptoms
 
-To describe symptoms in German, say what kind of pain it is, where it goes and when it comes. Then add which medicines and earlier illnesses matter.
+To describe symptoms in German, say what kind of pain it is, where it goes and when it comes. Then add which medicines you take and which illnesses you had before.
 
-[See a doctor](#a2-how-to-see-a-doctor) {level}`A2` covers reception and the first sentences: *Ich habe seit … Schmerzen*, *Es tut weh, wenn …*. At B1 the doctor needs more detail. A doctor decides by what the pain is like, how long it lasts and what changes it. Doctors use *Sie*, and so does the patient.
+[See a doctor](#a2-how-to-see-a-doctor) {level}`A2` covers reception and the first sentences: *Ich habe seit … Schmerzen*, *Es tut weh, wenn …*. At B1 the doctor needs more detail. A doctor decides by what the pain is like, how long it lasts and what changes it. Doctors use *Sie* and so does the patient.
 
 ## Describing the pain
 
@@ -104,7 +104,7 @@ Ich habe schon eine Schmerztablette genommen.
 
 ## History and medicine
 
-Before treating anything the doctor needs three things: what the patient cannot tolerate, what the patient takes regularly and what was there before. *Vertragen* means "to tolerate". *Die Vorerkrankung* is an earlier illness, and doctors ask for them all at once.
+Before treating anything the doctor asks what the patient cannot tolerate, what the patient takes regularly and what was there before. *Vertragen* means "to tolerate". *Die Vorerkrankung* is an earlier illness and doctors ask for them all at once.
 
 | Phrase | Notes |
 |---|---|
@@ -267,7 +267,7 @@ Kommen Sie in einer Woche zur Kontrolle.
 - The kind of pain stands before the noun as an adjective: *stechende*, *drückende*, *ziehende Schmerzen*. After *einen* it is *-en*: *einen ziehenden Schmerz*.
 - *Der Schmerz zieht bis in …* gives the spread. *Vor allem nachts* and *Das kommt und geht* give the rhythm.
 - *Ich vertrage … nicht*, *Ich nehme regelmäßig …* and *Ich hatte schon mal …* answer the doctor's questions before they are asked.
-- *Die Überweisung* is a referral to a specialist. *Sie sollten … vermeiden* is advice, and *werden … genommen* is how medicine is explained.
+- *Die Überweisung* is a referral to a specialist. *Sie sollten … vermeiden* is advice and *werden … genommen* is how medicine is explained.
 :::
 
 ## Related articles

@@ -16,7 +16,7 @@ myst:
 
 An opinion post in a forum takes a side, gives reasons and an example from the writer's own life, and ends with a short conclusion.
 
-A post has four parts: the position, two reasons, one example and the conclusion. The reasons use *weil* or *denn*, and *deshalb* or *darum* for the result, as in [reason](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv-reason) and [result](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv-result). [Two-part connectors](#b1-grammar-zweiteilige-konnektoren) such as *einerseits … andererseits* and *nicht nur … sondern auch* weigh both sides. The opinion starters *Ich finde, dass …* and *Meiner Meinung nach …* are in [Give an opinion](#b1-how-to-give-an-opinion). Most German forums use *du*. A reply names the person it answers, as in *Lana, ich sehe das ähnlich wie du*. At A2, the forum thread asks for help: [Asking for advice online](#a2-writing-post-2).
+A post has four parts: the position, two reasons, one example and the conclusion. The reasons use *weil* or *denn* and *deshalb* or *darum* for the result, as in [reason](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv-reason) and [result](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv-result). [Two-part connectors](#b1-grammar-zweiteilige-konnektoren) such as *einerseits … andererseits* and *nicht nur … sondern auch* weigh both sides. The opinion starters *Ich finde, dass …* and *Meiner Meinung nach …* are in [Give an opinion](#b1-how-to-give-an-opinion). Most German forums use *du*. A reply names the person it answers, as in *Lana, ich sehe das ähnlich wie du*. At A2, the forum thread asks for help: [Asking for advice online](#a2-writing-post-2).
 
 ## Building blocks
 
@@ -70,8 +70,8 @@ Lana, ich sehe das ähnlich wie du, aber nicht in allem. Im Unterricht finde ich
 :::{admonition} Common mistakes
 :class: caution
 
-- *Denn* with the verb at the end: *denn man nicht zuhören kann* is wrong. After *denn* comes a {term}`main clause`, so the verb stays in second place: *denn man kann nicht zuhören*. *Weil* sends the verb to the end, as in [reason](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv-reason): *weil man nicht zuhören kann*.
-- The verb in the wrong place after *andererseits*: *andererseits viele schauen* is wrong. As after any {term}`adverb` at the start, the verb comes next: *andererseits schauen viele …* (learn more in [Two-part connectors](#b1-grammar-zweiteilige-konnektoren)).
+- *\*denn man nicht zuhören kann* → denn man **kann** nicht zuhören: *denn* is followed by a {term}`main clause`, unlike [*weil*](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv-reason).
+- *\*andererseits viele schauen* → andererseits **schauen** viele: as after any {term}`adverb` at the start, the verb comes next, as in [Two-part connectors](#b1-grammar-zweiteilige-konnektoren).
 :::
 
 ## Related articles

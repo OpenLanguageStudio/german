@@ -14,7 +14,7 @@ myst:
 (b1-how-to-retell-a-film-or-book)=
 # Retell a film or book
 
-To retell a film in German, the speaker says what it is about, tells the plot and gives a verdict. A book works the same way, and each part has fixed phrases.
+To retell a film in German, the speaker says what it is about, tells the plot and gives a verdict. A book works the same way and each part has fixed phrases.
 
 The plot is told in the present tense, whatever tense the book or film uses. The story of what happened to the speaker is a different task: [Tell a story](#b1-how-to-tell-past-events-in-order) uses the Präteritum.
 
@@ -100,7 +100,7 @@ Die Serie spielt in einem Krankenhaus.
 
 ## Retelling the plot
 
-The plot goes in three parts: the start, the middle and the end. Each is a short sentence in the present tense. A good retelling holds something back, and one phrase says so.
+The plot goes in three parts: the start, the middle and the end. Each is a short sentence in the present tense. A good retelling holds something back and one phrase says so.
 
 | Phrase | Notes |
 |---|---|
@@ -163,7 +163,7 @@ Ich will nicht zu viel verraten, aber das Ende ist traurig.
 : I don't want to give too much away, but the ending is sad.
 
 Mehr will ich nicht verraten, sonst ist das Buch nicht mehr spannend.
-: I don't want to say more, or the book won't be exciting any more.
+: I don't want to say more or the book won't be exciting any more.
 
 Ich will nur so viel sagen: Es lohnt sich.
 : I'll only say this much: it's worth it.
@@ -253,7 +253,7 @@ Ich kann es nur empfehlen, nehmen Sie sich aber Zeit.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *gefallen* like "like": it takes the [dative](#a1-grammar-cases-dativ), and the thing liked does the pleasing. It is Das Buch gefällt **mir**, not *Ich gefalle das Buch*.
+- *\*Ich gefalle das Buch.* → Das Buch gefällt **mir**: *gefallen* takes the [dative](#a1-grammar-cases-dativ) and the thing liked does the pleasing.
 :::
 
 ## Related articles

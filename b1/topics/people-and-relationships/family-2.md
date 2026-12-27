@@ -202,7 +202,7 @@ Eine Trennung und eine Scheidung sind nicht dasselbe.
 : A separation and a divorce are not the same.
 
 Meine Familie ist groß und ich liebe jede Generation.
-: My family is big, and I love every generation.
+: My family is big and I love every generation.
 
 Wer in einer warmen Familie aufwächst, hat es später leichter.
 : Whoever grows up in a warm family has it easier later.

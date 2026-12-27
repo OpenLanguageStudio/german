@@ -15,7 +15,7 @@ myst:
 (b1-grammar-nouns-wortbildung)=
 # Word formation
 
-German word formation builds new words from words a learner already knows. The ending tells the word class, and often the gender too.
+German word formation builds new words from words a learner already knows. The ending tells the word class and often the gender too.
 
 At B1, many new words are built from a known word, such as *frei* "free" and *die Freiheit* "freedom". A1 gave the endings *-ung* and *-chen* only as clues to [gender](#a1-grammar-other-nomen-genus-plural) {level}`A1`. Here they also give the meaning. A noun with *-heit*, *-keit* or *-ung* is always {term}`feminine`, and a noun with *-chen* is always {term}`neuter`. For example,
 
@@ -25,14 +25,14 @@ Die {noun}`Freiheit` ist mir wichtig.
 : Freedom is important to me.
 :::
 
-*Frei* is an adjective, and *Freiheit* is the noun that names the quality. The rule is the same for every adjective with this ending, so it is faster to learn the ending than the words.
+*Frei* is an adjective and *Freiheit* is the noun that names the quality. The rule is the same for every adjective with this ending, so it is faster to learn the ending than the words.
 
 ## Nouns with *-heit* & *-keit*
 
 :::{subtitle} Nomen mit „-heit“ & „-keit“
 :::
 
-These two endings turn an adjective into a noun that names the quality. *Sicher* "safe" becomes *die Sicherheit* "safety". The ending *-keit* follows adjectives that end in *-ig*, *-lich* or *-bar*, as in *möglich* and *die Möglichkeit* "possibility". The ending *-heit* follows most other adjectives, above all short ones. Both nouns are feminine, and the {term}`plural` ends in *-en*: *die Möglichkeiten*.
+These two endings turn an adjective into a noun that names the quality. *Sicher* "safe" becomes *die Sicherheit* "safety". The ending *-keit* follows adjectives that end in *-ig*, *-lich* or *-bar*, as in *möglich* and *die Möglichkeit* "possibility". The ending *-heit* follows most other adjectives, above all short ones. Both nouns are feminine and the {term}`plural` ends in *-en*: *die Möglichkeiten*.
 
 :::{ol-examples}
 :presenters: sam
@@ -98,7 +98,7 @@ Die Ehrlichkeit ist wichtig.
 :::{subtitle} Nomen mit „-ung“
 :::
 
-The ending *-ung* turns a verb into a noun for the act or for its result. The {term}`verb stem` stays: *wohnen* "live" becomes *die Wohnung*, and *lösen* "solve" becomes *die Lösung*. Some of these nouns name the act, as *die Untersuchung* "the examination" does. Some name what comes out of it, as *die Rechnung* "the bill" does. Many do both. The noun is feminine, and the plural ends in *-en*.
+The ending *-ung* turns a verb into a noun for the act or for its result. The {term}`verb stem` stays: *wohnen* "live" becomes *die Wohnung* and *lösen* "solve" becomes *die Lösung*. Some of these nouns name the act, as *die Untersuchung* "the examination" does. Some name what comes out of it, as *die Rechnung* "the bill" does. Many do both. The noun is feminine and the plural ends in *-en*.
 
 :::{ol-examples}
 :presenters: lina
@@ -164,7 +164,7 @@ Wir haben eine neue Wohnung.
 :::{subtitle} Verben als Nomen
 :::
 
-Any {term}`infinitive` can become a noun with *das* and a capital letter: *kochen* "cook" becomes *das Kochen* "cooking". It is always neuter and usually has no plural. Two forms are very common. *Beim* is *bei dem* and means "while doing", and *zum* is *zu dem* and means "for doing",
+Any {term}`infinitive` can become a noun with *das* and a capital letter: *kochen* "cook" becomes *das Kochen* "cooking". It is always neuter and usually has no plural. Two forms are very common. *Beim* is *bei dem* and means "while doing" and *zum* is *zu dem* and means "for doing",
 
 :::{ol-examples}
 :presenters: lukas
@@ -297,7 +297,7 @@ Five endings build adjectives. Each one adds a meaning to the word it is built f
 | *-bar* | verb | "can be done", so *trinken* gives *trinkbar* |
 | *-los* | noun | "without", so *die Arbeit* gives *arbeitslos* |
 
-Describing a thing by its features is one way to [explain a missing word](#b1-how-to-explain-a-word-you-dont-know), and *-bar* and *-los* are useful for it,
+Describing a thing by its features is one way to [explain a missing word](#b1-how-to-explain-a-word-you-dont-know) and *-bar* and *-los* are useful for it,
 
 :::{ol-examples}
 :presenters: arun
@@ -373,10 +373,10 @@ The ending tells the gender. *-heit*, *-keit* and *-ung* are always *die*. *-che
 :::{admonition} Key points
 :class: note
 
-- *-heit* and *-keit* build a noun from an adjective, and *-keit* follows *-ig*, *-lich* and *-bar*: *die Freiheit*, *die Möglichkeit*.
+- *-heit* and *-keit* build a noun from an adjective and *-keit* follows *-ig*, *-lich* and *-bar*: *die Freiheit*, *die Möglichkeit*.
 - *-ung* builds a noun from a verb, for the act or its result: *die Wohnung*.
 - *das* with an infinitive makes a noun, as in *beim Kochen* and *zum Lernen*.
-- *-chen* makes a small neuter noun, and the vowel takes an umlaut: *das Häuschen*.
+- *-chen* makes a small neuter noun and the vowel takes an umlaut: *das Häuschen*.
 - *-ig*, *-lich*, *-isch*, *-bar* and *-los* build adjectives. *-bar* means "can be done" and *-los* means "without".
 :::
 

@@ -111,7 +111,7 @@ Der Handel zwischen Indien und Deutschland ist für meine Firma wichtig.
 Ein Anbieter verkauft eine Ware oder einen Service.
 : A provider sells a product or a service.
 
-Es gibt viele Anbieter für Strom, und man kann jedes Jahr wechseln.
+Es gibt viele Anbieter für Strom und man kann jedes Jahr wechseln.
 : There are many providers of electricity and you can switch every year.
 
 Wir suchen einen neuen Anbieter für Kabel, weil der alte zu teuer ist.
@@ -183,7 +183,7 @@ Früher hat Deutschland viel Gas aus Russland importiert.
 Im Mai gibt es eine Konferenz in Hamburg über erneuerbare Energie.
 : In May there's a conference in Hamburg on renewable energy.
 
-Die Konferenz dauert drei Tage, und ich halte einen Vortrag.
+Die Konferenz dauert drei Tage und ich halte einen Vortrag.
 : The conference lasts three days and I'm giving a talk.
 
 Auf einer Konferenz trifft man viele Hersteller und Anbieter.

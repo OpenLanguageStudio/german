@@ -30,7 +30,7 @@ Mein Fahrrad {verb}`wurde` {verb}`gestohlen`.
 
 *Bei mir wurde eingebrochen* works the same way, with no subject at all.
 
-*Es ist gegen … Uhr passiert* gives the time, and *gegen* means "around". What was done before the incident goes in the [Plusquamperfekt](#b1-grammar-plusquamperfekt), which sets that moment before the incident,
+*Es ist gegen … Uhr passiert* gives the time and *gegen* means "around". What was done before the incident goes in the [Plusquamperfekt](#b1-grammar-plusquamperfekt), which sets that moment before the incident,
 
 :::{ol-examples}
 :presenters: emilia
@@ -216,7 +216,7 @@ Vielen Dank für Ihre Hilfe.
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out the *-n* of a person noun: the {term}`object` of *sehen* is in the {term}`accusative case`, and *Junge* takes *-n* there. It is *Ich habe den Jungen gesehen*, never *Ich habe den Junge gesehen*.
+- *\*Ich habe den Junge gesehen.* → Ich habe den Jung**en** gesehen: the {term}`object` of *sehen* is in the {term}`accusative case` and *Junge* takes *-n* there.
 :::
 
 ## Related articles

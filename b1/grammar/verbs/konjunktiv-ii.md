@@ -36,7 +36,7 @@ Wenn ich mehr Zeit {verb}`hätte`, {verb}`würde` ich öfter Fahrräder reparier
 :::{subtitle} Irreale Bedingungen
 :::
 
-A *wenn*-{term}`clause` names a condition that is not true now. The {term}`main clause` says what would follow. Both use the Konjunktiv II. The *wenn*-clause usually has *hätte*, *wäre* or a {term}`modal verb`. The main clause has *würde* with an {term}`infinitive`, or a form such as *wäre*. Either clause can come first. This is how people [talk about imagined situations](#b1-how-to-talk-about-imagined-situations). The word order is that of any [*wenn*-clause](#a2-grammar-sub-clauses-nebensatz-wenn),
+A *wenn*-{term}`clause` names a condition that is not true now. The {term}`main clause` says what would follow. Both use the Konjunktiv II. The *wenn*-clause usually has *hätte*, *wäre* or a {term}`modal verb`. The main clause has *würde* with an {term}`infinitive` or a form such as *wäre*. Either clause can come first. This is how people [talk about imagined situations](#b1-how-to-talk-about-imagined-situations). The word order is that of any [*wenn*-clause](#a2-grammar-sub-clauses-nebensatz-wenn),
 
 :::{ol-examples}
 :presenters: tobias
@@ -105,7 +105,7 @@ Wenn es morgen schön wäre, könnten wir grillen.
 :::{subtitle} Irreale Wünsche
 :::
 
-A wish for something that is not true can be a *wenn*-clause on its own. *Nur* or *doch* makes the wish stronger, and the verb stands at the end. The clause ends with an exclamation mark. A wish can also begin with *Ich wünschte*, followed by a main clause,
+A wish for something that is not true can be a *wenn*-clause on its own. *Nur* or *doch* makes the wish stronger and the verb stands at the end. The clause ends with an exclamation mark. A wish can also begin with *Ich wünschte*, followed by a main clause,
 
 :::{ol-examples}
 :presenters: lana
@@ -174,7 +174,7 @@ Ich wünschte, es gäbe mehr Sportplätze.
 :::{subtitle} would have to, would be allowed to, would know, there would be & would come
 :::
 
-These forms are built like *könnte* at A2: the {term}`Präteritum` with an {term}`umlaut`. *Musste* becomes *müsste*, *durfte* becomes *dürfte*, *wusste* becomes *wüsste* and *kam* becomes *käme*. The endings are the same as in the [A2 forms](#a2-grammar-verbs-modalverben-praeteritum), so *ich* and *er*, *sie*, *es* share one form. *Gäbe* comes from *geben* and is mostly heard as *es gäbe*, "there would be". *Müsste* and *dürfte* take an infinitive at the end like any modal verb, and *wüsste* takes a clause, as *wissen* does.
+These forms are built like *könnte* at A2: the {term}`Präteritum` with an {term}`umlaut`. *Musste* becomes *müsste*, *durfte* becomes *dürfte*, *wusste* becomes *wüsste* and *kam* becomes *käme*. The endings are the same as in the [A2 forms](#a2-grammar-verbs-modalverben-praeteritum), so *ich* and *er*, *sie*, *es* share one form. *Gäbe* comes from *geben* and is mostly heard as *es gäbe*, "there would be". *Müsste* and *dürfte* take an infinitive at the end like any modal verb and *wüsste* takes a clause, as *wissen* does.
 
 | | müsste | dürfte | wüsste | käme |
 |---|---|---|---|---|
@@ -253,7 +253,7 @@ Wenn sie morgen käme, wäre das perfekt.
 :::{subtitle} Konjunktiv II der Vergangenheit
 :::
 
-The past of the Konjunktiv II says what would have happened, and it is often a regret. It is built from *hätte* or *wäre* and the {term}`past participle`, in the same way as the [Plusquamperfekt](#b1-grammar-plusquamperfekt) is built from *hatte* or *war*. As in the {term}`Perfekt`, verbs of movement and change take *wäre* and most other verbs take *hätte*. In a *wenn*-clause the helper stands last, after the participle,
+The past of the Konjunktiv II says what would have happened and it is often a regret. It is built from *hätte* or *wäre* and the {term}`past participle`, in the same way as the [Plusquamperfekt](#b1-grammar-plusquamperfekt) is built from *hatte* or *war*. As in the {term}`Perfekt`, verbs of movement and change take *wäre* and most other verbs take *hätte*. In a *wenn*-clause the helper stands last, after the participle,
 
 :::{ol-examples}
 :presenters: maria
@@ -323,7 +323,7 @@ Wenn ich nur besser aufgepasst hätte!
 :::{subtitle} Vermutungen mit „könnte“, „dürfte“ & „müsste“
 :::
 
-These three forms say how sure the speaker is about something that is happening now. Each step is closer to certain. *Könnte* is the form from A2 for what is possible, and *dürfte* and *müsste* are the B1 layer. This is how people [make a guess](#b1-how-to-make-a-guess),
+These three forms say how sure the speaker is about something that is happening now. Each step is closer to certain. *Könnte* is the form from A2 for what is possible and *dürfte* and *müsste* are the B1 layer. This is how people [make a guess](#b1-how-to-make-a-guess),
 
 | Form | How sure |
 |---|---|
@@ -396,14 +396,14 @@ Das Ergebnis müsste morgen da sein.
 ## Summary
 
 :::{important}
-Use the Konjunktiv II for what is not real, and the Indikativ for what is. *Wenn ich Zeit habe, komme ich* is a real possibility. *Wenn ich Zeit hätte, würde ich kommen* says that there is no time.
+Use the Konjunktiv II for what is not real and the Indikativ for what is. *Wenn ich Zeit habe, komme ich* is a real possibility. *Wenn ich Zeit hätte, würde ich kommen* says that there is no time.
 :::
 
 :::{admonition} Key points
 :class: note
 
 - Unreal condition: *wenn* + *hätte*, *wäre* or a modal form, then *würde* + infinitive in the main clause.
-- Unreal wish: *Wenn … nur / doch …!* with the verb at the end, or *Ich wünschte, …*.
+- Unreal wish: *Wenn … nur / doch …!* with the verb at the end or *Ich wünschte, …*.
 - *müsste*, *dürfte*, *wüsste*, *käme* are the {term}`Präteritum` with an {term}`umlaut`. *Gäbe* is mostly *es gäbe*.
 - Past: *hätte* or *wäre* + {term}`past participle`, *wäre* for movement and change.
 - Guess: *könnte* (possible), *dürfte* (probable), *müsste* (almost certain).
@@ -412,8 +412,8 @@ Use the Konjunktiv II for what is not real, and the Indikativ for what is. *Wenn
 :::{admonition} Common mistakes
 :class: caution
 
-- **Using the Indikativ for an unreal condition.** The mood shows whether a situation is real. *\*Wenn ich Zeit habe, würde ich kommen* → Wenn ich Zeit **hätte**, würde ich kommen.
-- **Building the past with *würde*.** English "would have" does not translate word for word. The everyday past form uses *hätte* or *wäre*. *Ich würde gekommen sein* is correct but stiff and rare → Ich **wäre** gekommen.
+- *\*Wenn ich Zeit habe, würde ich kommen.* → Wenn ich Zeit **hätte**, würde ich kommen: the mood shows whether a situation is real.
+- *\*Ich würde gekommen sein.* → Ich **wäre** gekommen: the everyday past form uses *hätte* or *wäre* and "would have" does not translate word for word.
 :::
 
 ## Related articles

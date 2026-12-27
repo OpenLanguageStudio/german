@@ -78,14 +78,14 @@ Eine Reportage ist länger und erzählt eine Geschichte von einem Ort oder von M
 Für eine Reportage fährt man hin, sieht sich alles an und spricht mit den Leuten.
 : For a feature you go there, look at everything and talk to the people.
 
-Der Fotograf Roman macht die Fotos, und ich schreibe den Text.
-: The photographer Roman takes the photos, and I write the text.
+Der Fotograf Roman macht die Fotos und ich schreibe den Text.
+: The photographer Roman takes the photos and I write the text.
 
 Neulich habe ich über einen Nachtzug nach Wien berichtet.
 : Recently I reported on a night train to Vienna.
 
-Die Reportage ist am Wochenende erschienen, und viele Leser haben mir geschrieben.
-: The feature came out at the weekend, and many readers wrote to me.
+Die Reportage ist am Wochenende erschienen und viele Leser haben mir geschrieben.
+: The feature came out at the weekend and many readers wrote to me.
 
 Eine Zeitung veröffentlicht jeden Tag Dutzende Texte.
 : A newspaper publishes dozens of texts every day.
@@ -144,8 +144,8 @@ Die Zuschauer entscheiden mit der Fernbedienung, was ein Sender weiter zeigt.
 Ein Leser kauft die Zeitung oder liest sie online.
 : A reader buys the newspaper or reads it online.
 
-Die Leser schreiben uns Briefe, und wir drucken manche davon.
-: The readers write us letters, and we print some of them.
+Die Leser schreiben uns Briefe und wir drucken manche davon.
+: The readers write us letters and we print some of them.
 
 Eine Zeitung braucht ihre Leser, sonst gibt es sie bald nicht mehr.
 : A newspaper needs its readers, otherwise it soon won't exist any more.
@@ -174,8 +174,8 @@ Zeitung, Radio, Fernsehen und Internet sind verschiedene Medien.
 Ein Medium ist ein Weg, auf dem Informationen zu den Menschen kommen.
 : A medium is a way in which information reaches people.
 
-Die Presse ist frei, und kein Politiker darf bestimmen, was veröffentlicht wird.
-: The press is free, and no politician may decide what is published.
+Die Presse ist frei und kein Politiker darf bestimmen, was veröffentlicht wird.
+: The press is free and no politician may decide what is published.
 
 Die Medien berichten nicht nur, sie erklären auch.
 : The media don't just report, they also explain.

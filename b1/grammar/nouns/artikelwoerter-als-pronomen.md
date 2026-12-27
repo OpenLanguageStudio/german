@@ -15,7 +15,7 @@ myst:
 (b1-grammar-artikelwoerter-als-pronomen)=
 # Article words as pronouns
 
-An article word can stand alone when the noun is already clear. German then uses possessive pronouns such as *meiner*, and *einer*, *keiner*, *welche* and *irgendein* in the same way.
+An article word can stand alone when the noun is already clear. German then uses possessive pronouns such as *meiner* and *einer*, *keiner*, *welche* and *irgendein* in the same way.
 
 Words like *mein*, *ein* and *kein* normally stand before a noun. When the noun has just been named, it can be left out, and the article word takes its place. Because the noun is no longer there to show its {term}`gender` and case, the word shows them itself. For example,
 
@@ -41,7 +41,7 @@ deniz: Ja, ich habe {pronoun}`einen`.
 :::{subtitle} Possessivpronomen
 :::
 
-A possessive pronoun is the possessive article without its noun. It has the ending of *der*, *die*, *das* in the places where the article has none. These are the masculine {term}`nominative <nominative case>`, and the {term}`neuter` nominative and accusative. Everywhere else, it is the same as the article. Next to the possessive article *mein*, the changes are these:
+A possessive pronoun is the possessive article without its noun. It has the ending of *der*, *die*, *das* in the places where the article has none. These are the masculine {term}`nominative <nominative case>` and the {term}`neuter` nominative and accusative. Everywhere else, it is the same as the article. Next to the possessive article *mein*, the changes are these:
 
 | | Masculine | Feminine | Neuter | Plural |
 |---|---|---|---|---|
@@ -65,7 +65,7 @@ deniz: Nein, das ist nicht {pronoun}`meiner`.
 :::{subtitle} one & none
 :::
 
-*Ein* and *kein* standing alone take the same endings as a possessive pronoun, and they replace a noun that was named before. *Einer* "one" is for a single person or thing, and *keiner* "none" says there is not one. Next to the indefinite article, the changes are these:
+*Ein* and *kein* standing alone take the same endings as a possessive pronoun. They replace a noun that was named before. *Einer* "one" is for a single person or thing and *keiner* "none" says there is not one. Next to the indefinite article, the changes are these:
 
 | | Masculine | Feminine | Neuter |
 |---|---|---|---|
@@ -73,7 +73,7 @@ deniz: Nein, das ist nicht {pronoun}`meiner`.
 | Accusative | einen | eine | ein → ein**s** |
 | Dative | einem | einer | einem |
 
-*Keiner* has the same endings, and in the {term}`plural` it is *keine*,
+*Keiner* has the same endings and in the {term}`plural` it is *keine*,
 
 :::{ol-examples}
 :mode: dialogue
@@ -89,7 +89,7 @@ deniz: Nein, ich habe {pronoun}`keins`.
 :::{subtitle} some
 :::
 
-*Welche* as a pronoun means "some". It stands for a {term}`plural` noun, or for a thing that cannot be counted, such as milk or bread, that was just named. The question word *welcher* "which" is a different word. A thing that cannot be counted takes the ending of its gender, as *welcher* does,
+*Welche* as a pronoun means "some". It stands for a {term}`plural` noun or for a thing that cannot be counted, such as milk or bread, that was just named. The question word *welcher* "which" is a different word. A thing that cannot be counted takes the ending of its gender, as *welcher* does,
 
 :::{ol-examples}
 :mode: dialogue
@@ -107,7 +107,7 @@ so milk, *die Milch*, is *welche*, bread, *das Brot*, is *welches*, and cheese, 
 :::{subtitle} some … or other
 :::
 
-*Irgendein* means "some … or other" and says that it does not matter which one. It takes the endings of *ein*, and stands alone as *irgendeiner*, *irgendeine* and *irgendeins*. The plural is *irgendwelche*, as in *irgendwelche Fragen*.
+*Irgendein* means "some … or other" and says that it does not matter which one. It takes the endings of *ein* and stands alone as *irgendeiner*, *irgendeine* and *irgendeins*. The plural is *irgendwelche*, as in *irgendwelche Fragen*.
 
 :::{ol-examples}
 :mode: dialogue
@@ -212,15 +212,15 @@ An article word that stands alone shows the gender and the case itself: *Ist das
 :class: note
 
 - A possessive pronoun adds *-er* in the masculine nominative and *-s* in the neuter nominative and accusative: *meiner*, *meins*. Everywhere else it is the same as the article.
-- *Einer* and *keiner* follow the same pattern, and *eins* and *keins* are the neuter forms.
+- *Einer* and *keiner* follow the same pattern and *eins* and *keins* are the neuter forms.
 - *Welche* means "some" for plural nouns and for things that cannot be counted. After *haben*, it is *welches* for a neuter noun and *welchen* for a masculine one.
-- *Irgendein* means "some … or other". It stands alone as *irgendeiner*, and the plural is *irgendwelche*.
+- *Irgendein* means "some … or other". It stands alone as *irgendeiner* and the plural is *irgendwelche*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- **Using the article form for a masculine or neuter nominative.** A pronoun has no noun to show the gender, so it takes the ending. *\*Das ist mein* → Das ist mein**er**.
+- *\*Das ist mein.* → Das ist mein**er**: a pronoun has no noun to show the gender, so it takes the ending.
 :::
 
 ## Related articles

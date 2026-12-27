@@ -15,7 +15,7 @@ myst:
 (b1-grammar-passiv)=
 # Passive
 
-The passive puts the action first. It says what happens to something, and the person who does it often stays unnamed.
+The passive puts the action first. It says what happens to something and the person who does it often stays unnamed.
 
 The {term}`passive <passive voice>` is *werden* with the {term}`past participle`. In *Die Krankenschwester untersucht den Patienten*, the nurse does the action. In the passive, the patient becomes the {term}`subject`, and the doer can be dropped. For example,
 
@@ -259,7 +259,7 @@ Alle Gäste sind gut bedient worden.
 :::{subtitle} Passiv mit Modalverben
 :::
 
-A {term}`modal verb` takes the second place, as always. The participle and *werden* both stand at the end, and *werden* is an {term}`infinitive` there. This is the usual form in instructions, so it helps to [explain how something works](#b1-how-to-explain-how-something-works),
+A {term}`modal verb` takes the second place, as always. The participle and *werden* both stand at the end and *werden* is an {term}`infinitive` there. This is the usual form in instructions, so it helps to [explain how something works](#b1-how-to-explain-how-something-works),
 
 :::{ol-examples}
 :presenters: sam
@@ -325,7 +325,7 @@ Die Daten sollen nicht gelöscht werden.
 
 ## Naming who does it
 
-Most passive sentences leave out the doer. When the doer matters, *von* and the {term}`dative case` name it. For example,
+Most passive sentences leave out the doer. When the doer is important to the message, *von* and the {term}`dative case` name it. For example,
 
 :::{ol-examples}
 :presenters: max
@@ -341,7 +341,7 @@ Der Täter wurde {prep}`von` {dativ}`der` Polizei schnell gefunden.
 :::{subtitle} Drei Aufgaben von „werden“
 :::
 
-*Werden* does three jobs, and the word after it shows which one. With an adjective or a noun it means "become". With an infinitive it forms the [Futur I](#b1-grammar-futur-i). With a past participle it forms the passive,
+*Werden* does three jobs and the word after it shows which one. With an adjective or a noun it means "become". With an infinitive it forms the [Futur I](#b1-grammar-futur-i). With a past participle it forms the passive,
 
 :::{ol-examples}
 :presenters: lina
@@ -373,7 +373,7 @@ The passive is *werden* and the past participle. The Perfekt passive ends in *wo
 :::{admonition} Common mistakes
 :class: caution
 
-- **Using *geworden* in the passive Perfekt.** The passive takes *worden*. *\*Er ist gefragt geworden* → Er ist gefragt **worden**.
+- *\*Er ist gefragt geworden.* → Er ist gefragt **worden**: the passive takes *worden*.
 :::
 
 ## Related articles

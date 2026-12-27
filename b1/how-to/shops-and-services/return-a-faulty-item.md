@@ -20,7 +20,7 @@ At the counter two things decide how it goes: the receipt and the reason for the
 
 ## Taking it back
 
-The story is told in the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1`: what was bought, where, and when it broke. *Kaputtgehen* takes *sein* (*ist kaputtgegangen*). After the story comes the wish, and *Ich hätte lieber …* picks between the three possible solutions.
+The story is told in the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1`: what was bought, where, and when it broke. *Kaputtgehen* takes *sein* (*ist kaputtgegangen*). After the story comes the wish and *Ich hätte lieber …* picks between the three possible solutions.
 
 | Phrase | Notes |
 |---|---|

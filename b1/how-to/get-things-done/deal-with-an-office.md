@@ -14,13 +14,13 @@ myst:
 (b1-how-to-deal-with-an-office)=
 # Deal with an office
 
-To deal with an office in German, three things are needed: finding out what is required, understanding the answer and following up later. The language of an office is formal and long, and it often uses the passive. The aim here is to understand it and to answer in short, simple sentences.
+To deal with an office in German, three things are needed: finding out what is required, understanding the answer and following up later. The language of an office is formal and long and it often uses the passive. The aim here is to understand it and to answer in short, simple sentences.
 
 An office (*die Behörde*) is any public body: the immigration office, the registration office, the tax office. Everything on this page uses *Sie*.
 
 ## Asking what's needed
 
-The first question is usually about documents. *Unterlagen* means the papers to bring. In this sense the word is used in the {term}`plural`. An *Antrag* is an application. Someone applies for something with *einen Antrag auf … stellen*, and the thing applied for follows *auf* in the {term}`accusative case`: *einen Antrag auf Verlängerung stellen*.
+The first question is usually about documents. *Unterlagen* means the papers to bring. In this sense the word is used in the {term}`plural`. An *Antrag* is an application. Someone applies for something with *einen Antrag auf … stellen*. The thing applied for follows *auf* in the {term}`accusative case`: *einen Antrag auf Verlängerung stellen*.
 
 A *Bescheinigung* is a certificate. It says something about the person: *eine Bescheinigung über das Einkommen*. If a document must be officially certified, the question uses *beglaubigen lassen*. *Lassen* means "have it done by someone else" here. The pattern is in [lassen + infinitive](#b1-grammar-lassen-infinitiv-kausativ).
 
@@ -111,7 +111,7 @@ Kann ich das Formular heute schon ausfüllen?
 
 Official German is longer than the speech of learners and often uses the {term}`passive voice`. *Ihr Antrag wird bearbeitet* says that someone is working on the application, but not who. The [passive](#b1-grammar-passiv) with *werden* and a {term}`past participle` is the standard form in offices. It is enough to recognise it. The answers can stay short.
 
-*Die Frist* is a deadline. *Bis wann muss ich … einreichen?* asks for it, and *einreichen* means "hand in". An office also says what is missing (*Es fehlt noch …*) and how it will answer,
+*Die Frist* is a deadline. *Bis wann muss ich … einreichen?* asks for it and *einreichen* means "hand in". An office also says what is missing (*Es fehlt noch …*) and how it will answer,
 
 :::{ol-examples}
 :presenters: arun
@@ -133,7 +133,7 @@ A *Bescheid* is the official decision in writing.
 | {stack}`Bitte füllen Sie das Formular aus. \| Please fill in the form.` | *ausfüllen* is separable |
 
 :::{culture-note}
-Many offices in Germany usually give appointments online, and many see people only with one. Walk-in hours exist, but they vary and can be short. The office's website normally says which rule applies.
+Many offices in Germany usually give appointments online and many see people only with one. Walk-in hours exist, but they vary and can be short. The office's website normally says which rule applies.
 :::
 
 :::{audio-examples}
@@ -283,7 +283,7 @@ Vielen Dank für Ihre Hilfe.
 :::{admonition} Common mistakes
 :class: caution
 
-- Applying with *für*: an application is *auf* something, with the [accusative](#a1-grammar-cases-akkusativ). It is *einen Antrag **auf** Verlängerung stellen*.
+- *\*einen Antrag für Verlängerung stellen* → einen Antrag **auf** Verlängerung stellen: an application is *auf* something, with the [accusative](#a1-grammar-cases-akkusativ).
 :::
 
 ## Related articles

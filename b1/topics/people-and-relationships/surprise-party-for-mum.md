@@ -27,7 +27,7 @@ Julia and Lukas plan a surprise party for Mum, their mother Maria, who turns 55 
 :tags: plans and invitations, celebrations, informal
 
 emilia: Mama wird bald fünfundfünfzig und wir wollen ihr eine Überraschung machen. Was müssen wir alles klären?
-: Mum is turning fifty-five soon, and we want to surprise her. What do we need to sort out?
+: Mum is turning fifty-five soon and we want to surprise her. What do we need to sort out?
 lukas: Wo wir feiern, wer kommt, was es zu essen gibt und was wir ihr schenken.
 : Where we celebrate, who comes, what there is to eat and what we give her.
 
@@ -67,7 +67,7 @@ lukas: Genau. Und niemand verrät Mama etwas!
 - *Was müssen wir alles klären?* opens the planning by asking what is still open.
 - *Das finde ich keine so gute Idee, weil das Wetter unsicher ist.* disagrees politely and gives the reason in the same sentence.
 - *Wie wäre es, wenn wir den Garten nehmen und ein Zelt aufstellen?* offers a compromise that takes the objection seriously.
-- *Also: Wir feiern im Garten …* sums up every decision, and Lukas confirms with *Genau.*
+- *Also: Wir feiern im Garten …* sums up every decision and Lukas confirms with *Genau.*
 
 ## Related articles
 

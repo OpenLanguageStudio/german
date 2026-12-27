@@ -109,7 +109,7 @@ Morgen {verb}`fahre` ich nach Hamburg.
 : Tomorrow I'm going to Hamburg.
 :::
 
-Futur I is the better choice for a promise and for a prediction. *Werden* makes a promise sound firmer, and in a prediction it says what the speaker expects. For example,
+Futur I is the better choice for a promise and for a prediction. *Werden* makes a promise sound firmer and in a prediction it says what the speaker expects. For example,
 
 :::{ol-examples}
 :presenters: lukas
@@ -213,7 +213,7 @@ Futur I is not only about the future. With *wohl*, it is often a guess about now
 :::{admonition} Common mistakes
 :class: caution
 
-- **Leaving the infinitive in the middle.** It goes to the end, as with a modal verb. *\*Ich werde kommen morgen zu dir* → Ich werde morgen zu dir **kommen**.
+- *\*Ich werde kommen morgen zu dir.* → Ich werde morgen zu dir **kommen**: the infinitive goes to the end, as with a modal verb.
 :::
 
 ## Related articles

@@ -16,7 +16,7 @@ myst:
 
 To make a guess in German, a verb or a small word says what is probably true. A second small word says how sure the speaker is.
 
-[*Ich glaube …*](#a1-how-to-say-what-you-think) {level}`A1` is the everyday guess. B1 adds more exact phrases for the same job. The speaker does not know the answer, and the phrase says how close to certain the guess is.
+[*Ich glaube …*](#a1-how-to-say-what-you-think) {level}`A1` is the everyday guess. B1 adds more exact phrases for the same job. The speaker does not know the answer and the phrase says how close to certain the guess is.
 
 ## Guessing
 
@@ -115,7 +115,7 @@ Sie wird wohl gerade im Meeting sein.
 
 ## Saying how sure
 
-The same guess can be strong or weak. A short scale of small words changes how sure it sounds, and the whole sentence stays the same. More words of this kind are in the [adjective pack](#b1-vocabulary-adjectives-adjectives-12).
+The same guess can be strong or weak. A short scale of small words changes how sure it sounds. The whole sentence stays the same. More words of this kind are in the [adjective pack](#b1-vocabulary-adjectives-adjectives-12).
 
 | Phrase | Notes |
 |---|---|
@@ -192,7 +192,7 @@ Er ist kaum zu erreichen.
 :class: note
 
 - *Ich nehme an, dass …* and *Ich vermute, dass …* send the verb to the end.
-- *Das könnte … sein* means "possible", and *Das dürfte … sein* means "probably".
+- *Das könnte … sein* means "possible" and *Das dürfte … sein* means "probably".
 - *Wird wohl* is a guess about now: *Sie wird wohl im Stau stehen*.
 - *Ich bin mir nicht sicher, ob …* is "not sure whether". The scale runs *bestimmt*, *wahrscheinlich*, *vielleicht*, *kaum*.
 :::
@@ -200,8 +200,8 @@ Er ist kaum zu erreichen.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *dass* for "not sure whether": a question inside the sentence needs *ob*. It is Ich bin mir nicht sicher, **ob** er kommt.
-- Reading *wird wohl* as the future: it is a guess about now. *Sie wird wohl im Stau stehen* means she is probably stuck there at this moment.
+- *\*Ich bin mir nicht sicher, dass er kommt.* → Ich bin mir nicht sicher, **ob** er kommt: a question inside the sentence needs *ob*, not *dass*.
+- *\*Sie wird wohl im Stau stehen.* as "she will be stuck later" → she is probably stuck **now**: *wird wohl* guesses about the present.
 :::
 
 ## Related articles

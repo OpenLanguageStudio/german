@@ -37,8 +37,8 @@ tobias: Kurz nach der Ausfahrt Brück. Ich stehe auf dem Seitenstreifen.
 
 sam: Was ist denn passiert?
 : What happened?
-tobias: Zuerst hat eine Warnlampe geleuchtet, und kurz danach ist der Motor ausgegangen. Ich habe schon unter die Motorhaube geschaut, aber ich konnte nichts finden.
-: First a warning light came on, and shortly after that the engine cut out. I've already looked under the bonnet, but I couldn't find anything.
+tobias: Zuerst hat eine Warnlampe geleuchtet und kurz danach ist der Motor ausgegangen. Ich habe schon unter die Motorhaube geschaut, aber ich konnte nichts finden.
+: First a warning light came on and shortly after that the engine cut out. I've already looked under the bonnet, but I couldn't find anything.
 sam: Haben Sie das Warndreieck aufgestellt?
 : Have you put out the warning triangle?
 tobias: Ja, das Dreieck steht, und ich stehe hinter der Leitplanke.
@@ -68,8 +68,8 @@ sam: Genau. Bleiben Sie bitte hinter der Leitplanke. Bis gleich!
 
 ## What to listen for
 
-- *Kurz nach der Ausfahrt Brück. Ich stehe auf dem Seitenstreifen.* gives the place in two short pieces: after which exit, and where on the road.
-- *Zuerst hat eine Warnlampe geleuchtet, und kurz danach ist der Motor ausgegangen.* tells what the car did, in order.
+- *Kurz nach der Ausfahrt Brück. Ich stehe auf dem Seitenstreifen.* gives the place in two short pieces: after which exit and where on the road.
+- *Zuerst hat eine Warnlampe geleuchtet und kurz danach ist der Motor ausgegangen.* tells what the car did, in order.
 - *Habe ich auch Anspruch auf einen Mietwagen?* asks what he is entitled to, once the towing is settled.
 - *Also vierzig Minuten, auf dem Seitenstreifen.* repeats the waiting time and the place to make sure nothing was missed.
 

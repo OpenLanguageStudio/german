@@ -16,7 +16,7 @@ myst:
 
 A short job application email names the post, says who the writer is and why they fit, and ends with the wish for an interview. The CV goes in the attachment.
 
-The email makes five moves. It names the post and where the writer saw it. It says who the writer is now and gives one or two pieces of experience. It ends with why this job and the wish for an interview. A full German *Anschreiben* is longer and more formal. This page shows the short email that learners really need for a student job, a work placement or a part-time post. The verb *sich bewerben* is one of the [verbs with prepositions](#b1-grammar-verben-mit-praepositionen) and takes *um* with the accusative. The words for the field are in [Job applications](#a2-topics-job-applications-1), and the interview itself is in [Job interview](#a2-topics-job-interview).
+The email makes five moves. It names the post and where the writer saw it. It says who the writer is now and gives one or two pieces of experience. It ends with why this job and the wish for an interview. A full German *Anschreiben* is longer and more formal. This page shows the short email that learners really need for a student job, a work placement or a part-time post. The verb *sich bewerben* is one of the [verbs with prepositions](#b1-grammar-verben-mit-praepositionen) and takes *um* with the accusative. The words for the field are in [Job applications](#a2-topics-job-applications-1) and the interview itself is in [Job interview](#a2-topics-job-interview).
 
 ## Building blocks
 
@@ -149,7 +149,7 @@ Roman Petrenko
 
 : On your website I read that you are looking for a course leader for an evening course in analogue photography. Your advert really appealed to me. I am applying for the post of course leader.
 
-: I studied photography at the University of the Arts. For several years I have been working as a freelance photographer. I like best to take photos with old film cameras, and I have my own darkroom. I would like to show how to develop films and make prints yourself.
+: I studied photography at the University of the Arts. For several years I have been working as a freelance photographer. I like best to take photos with old film cameras and I have my own darkroom. I would like to show how to develop films and make prints yourself.
 
 : You will find my CV in the attachment. I would be very glad of an invitation to an interview.
 
@@ -163,15 +163,15 @@ Roman Petrenko
 :class: note
 
 - The moves in order: the post, who the writer is, some experience, why this job, the wish for an interview.
-- The email stays short, and the CV goes in the attachment.
+- The email stays short and the CV goes in the attachment.
 - End with *Über eine Einladung … würde ich mich sehr freuen.*
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *Sich bewerben für* the post: English says "apply for". *Für* is heard in speech, but a written application uses *um*: *Ich bewerbe mich um die Stelle*. The firm takes *bei*: *Ich bewerbe mich bei Ihnen um die Stelle*.
-- *ich* before the verb after *Zurzeit* or *Seit zwei Jahren*: *Zurzeit ich studiere …*. The time phrase takes the first place, so the verb is second: *Zurzeit studiere ich …*.
+- *\*Ich bewerbe mich für die Stelle.* → Ich bewerbe mich **um** die Stelle: a written application uses *um*, not *für*.
+- *\*Zurzeit ich studiere …* → Zurzeit **studiere ich** …: the time phrase takes the first place, so the verb is second.
 :::
 
 ## Related articles

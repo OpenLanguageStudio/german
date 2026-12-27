@@ -37,7 +37,7 @@ max: Ich habe heute Morgen in der Zeitung gelesen, dass die Leute dort nur noch 
 roman: Bei vollem Lohn? Das glaube ich erst, wenn ich es sehe.
 : With full pay? I'll believe that when I see it.
 
-max: Laut dem Artikel läuft der Versuch schon seit einem halben Jahr, und die Firma ist sehr zufrieden.
+max: Laut dem Artikel läuft der Versuch schon seit einem halben Jahr und die Firma ist sehr zufrieden.
 : According to the article the trial has been running for half a year and the firm is very pleased.
 roman: Natürlich sagt die Firma das. Als Freiberufler habe ich sowieso nie einen freien Tag.
 : Of course the firm says that. As a freelancer I never have a day off anyway.
@@ -52,8 +52,8 @@ deniz: Entschuldigt, ich bringe euch die Cappuccini. Darf ich mal kurz was dazu 
 : Sorry, I'm bringing you your cappuccinos. May I say something about this quickly?
 max: Klar, immer. Was denkst du?
 : Of course, anytime. What do you think?
-deniz: Meiner Meinung nach ist das keine Frage von Büro oder Krankenhaus. Bei uns im Café arbeiten alle sechs Tage, und die Hälfte ist ständig müde.
-: In my opinion it's not a question of office or hospital. In our café everyone works six days, and half of them are tired all the time.
+deniz: Meiner Meinung nach ist das keine Frage von Büro oder Krankenhaus. Bei uns im Café arbeiten alle sechs Tage und die Hälfte ist ständig müde.
+: In my opinion it's not a question of office or hospital. In our café everyone works six days and half of them are tired all the time.
 roman: Aber ein Café kann montags nicht zumachen, oder?
 : But a café can't close on Mondays, can it?
 deniz: Doch, ich glaube schon. Viele machen das. Und die Gäste kommen dann an den anderen Tagen.

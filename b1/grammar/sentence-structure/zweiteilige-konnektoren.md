@@ -17,7 +17,7 @@ myst:
 
 Two-part connectors work as a pair: the first part opens a contrast, a choice or an addition, and the second part closes it.
 
-Each of these pairs joins two words, two phrases or two {term}`clauses <clause>`. The first part is a signal, and the second part completes it. *Nicht … sondern* is in many everyday corrections, and *entweder … oder* is in many offers of a choice. Because the parts belong together, a learner hears the first one and expects the second. For example,
+Each of these pairs joins two words, two phrases or two {term}`clauses <clause>`. The first part is a signal and the second part completes it. *Nicht … sondern* is in many everyday corrections and *entweder … oder* is in many offers of a choice. Because the parts belong together, a learner hears the first one and expects the second. For example,
 
 :::{ol-examples}
 :presenters: roman
@@ -35,7 +35,7 @@ Ich komme {conj}`nicht` aus Kiew, {conj}`sondern` aus Odessa.
 :::{subtitle} Korrigieren: „nicht … sondern“
 :::
 
-*Nicht … sondern* means "not … but". It corrects something that someone has said or believes: the first part denies it, and the second part gives what is true. *Sondern* is in position 0, so it does not change the word order. After a comma, it connects a word, a phrase or a clause. Where *nicht* goes in the sentence is part of [negation](#a1-grammar-sentence-structure-negation) {level}`A1`. With a noun that has *kein*, the pair is *kein … sondern*. For example,
+*Nicht … sondern* means "not … but". It corrects something that someone has said or believes: the first part denies it and the second part gives what is true. *Sondern* is in position 0, so it does not change the word order. After a comma, it connects a word, a phrase or a clause. Where *nicht* goes in the sentence is part of [negation](#a1-grammar-sentence-structure-negation) {level}`A1`. With a noun that has *kein*, the pair is *kein … sondern*. For example,
 
 :::{ol-examples}
 :presenters: roman
@@ -43,7 +43,7 @@ Das ist {conj}`keine` neue Kamera, {conj}`sondern` eine sehr alte.
 : That isn't a new camera, it's a very old one.
 :::
 
-*Aber* also means "but", and it only adds a contrast. *Sondern* replaces what was denied.
+*Aber* also means "but" and it only adds a contrast. *Sondern* replaces what was denied.
 
 :::{audio-examples}
 :track: b1/grammar/zweiteilige-konnektoren
@@ -102,7 +102,7 @@ Das Bild ist nicht von mir, sondern von meinem Großvater.
 :::{subtitle} not only … but also
 :::
 
-*Nicht nur … sondern auch* adds a second thing that is also true, and it stresses that the first one is not alone. Here *sondern* does not correct anything, and *auch* always comes with it. For example,
+*Nicht nur … sondern auch* adds a second thing that is also true. It stresses that the first one is not alone. Here *sondern* does not correct anything and *auch* always comes with it. For example,
 
 :::{ol-examples}
 :presenters: arun
@@ -115,7 +115,7 @@ Ich spiele {conj}`nicht nur` Cricket, {conj}`sondern auch` Schach.
 :::{subtitle} both … and
 :::
 
-*Sowohl … als auch* means "both … and". It stands in front of two equal things, and it gives them the same weight. When two people or things are the {term}`subject`, the verb is in the {term}`plural`. For example,
+*Sowohl … als auch* means "both … and". It stands in front of two equal things and it gives them the same weight. When two people or things are the {term}`subject`, the verb is in the {term}`plural`. For example,
 
 :::{ol-examples}
 :presenters: arun
@@ -180,7 +180,7 @@ Der Kurs ist sowohl für Anfänger als auch für Profis gut.
 :::{subtitle} either … or
 :::
 
-*Entweder … oder* means "either … or". It offers two options, and only one of them will happen. *Oder* is in position 0. *Entweder* can also stand in position 0 or take the first place of its clause, so the verb comes next. Both orders are normal. For example,
+*Entweder … oder* means "either … or". It offers two options and only one of them will happen. *Oder* is in position 0. *Entweder* can also stand in position 0 or take the first place of its clause, so the verb comes next. Both orders are normal. For example,
 
 :::{ol-examples}
 :presenters: lukas
@@ -265,7 +265,7 @@ Mein Mitbewohner kocht weder gern noch gut.
 :::{subtitle} it's true … but
 :::
 
-*Zwar … aber* admits one point and then gives the point that matters more. *Zwar* means "it's true that". It stands in the middle of the first clause, after the verb, or it takes the first place. *Aber* is in position 0, so the second clause keeps its verb in second place. For example,
+*Zwar … aber* admits one point and then gives the point that carries more weight. *Zwar* means "it's true that". It stands in the middle of the first clause, after the verb, or it takes the first place. *Aber* is in position 0, so the second clause keeps its verb in second place. For example,
 
 :::{ol-examples}
 :presenters: sarah
@@ -349,7 +349,7 @@ Einerseits hast du Zeit, andererseits musst du früh aufstehen.
 : The more I repair, the better I get.
 :::
 
-The *je* clause normally comes first. It can also come second, and then *desto* stays in the first clause. For example,
+The *je* clause normally comes first. It can also come second and then *desto* stays in the first clause. For example,
 
 :::{ol-examples}
 :presenters: tobias
@@ -410,14 +410,14 @@ Das Essen schmeckt desto besser, je frischer es ist.
 ## Summary
 
 :::{important}
-*Sondern* corrects what was denied, and *aber* only adds a contrast. After a negative that corrects, use *sondern*.
+*Sondern* corrects what was denied and *aber* only adds a contrast. After a negative that corrects, use *sondern*.
 :::
 
 :::{admonition} Key points
 :class: note
 
-- *Nicht … sondern* corrects, and *nicht nur … sondern auch* adds.
-- *Sowohl … als auch* gives two things the same weight, and its subjects take a plural verb.
+- *Nicht … sondern* corrects and *nicht nur … sondern auch* adds.
+- *Sowohl … als auch* gives two things the same weight. Its subjects take a plural verb.
 - *Entweder … oder* offers a choice. *Weder … noch* denies two things and has no *nicht*.
 - *Zwar … aber* admits one point and stresses another. *Einerseits … andererseits* sets two points side by side.
 - *Je … desto* takes a comparative in each clause. The verb is at the end after *je* and in second place after *desto*.
@@ -426,9 +426,9 @@ Das Essen schmeckt desto besser, je frischer es ist.
 :::{admonition} Common mistakes
 :class: caution
 
-- **Using *aber* where the sentence corrects.** After a denial that is replaced, German uses *sondern*. *\*Ich komme nicht aus Kiew, aber aus Odessa* → Ich komme nicht aus Kiew, **sondern** aus Odessa.
-- **Adding *nicht* or *kein* to *weder … noch*.** The pair is already negative. *\*Ich habe weder keine Zeit noch Lust* → Ich habe **weder** Zeit **noch** Lust.
-- **Sending the verb to the end after *desto*.** The *desto* clause is a {term}`main clause`. *\*Je mehr ich übe, desto besser ich spreche* → Je mehr ich übe, desto besser **spreche ich**.
+- *\*Ich komme nicht aus Kiew, aber aus Odessa.* → Ich komme nicht aus Kiew, **sondern** aus Odessa: after a denial that is replaced, German uses *sondern*.
+- *\*Ich habe weder keine Zeit noch Lust.* → Ich habe **weder** Zeit **noch** Lust: the pair is already negative, so it takes no *nicht* or *kein*.
+- *\*Je mehr ich übe, desto besser ich spreche.* → desto besser **spreche ich**: the *desto* clause is a {term}`main clause`.
 :::
 
 ## Related articles

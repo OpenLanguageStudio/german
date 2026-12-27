@@ -14,9 +14,9 @@ myst:
 (b1-how-to-call-a-service-hotline)=
 # Call a service hotline
 
-A call to a service hotline in German goes through a menu and a number. Then comes the problem, and last a plan for what happens next.
+A call to a service hotline in German goes through a menu and a number. Then comes the problem and last a plan for what happens next.
 
-The call opening and the goodbye are covered in [Make a phone call](#a1-how-to-make-a-phone-call) {level}`A1`. A hotline adds a recorded menu, an agent who asks for numbers and a problem that has to be explained in a few clear sentences. The agent uses *Sie*, and so does the caller. If the matter is a bigger dispute, [Make a complaint](#b1-how-to-make-a-complaint) covers what to say.
+The call opening and the goodbye are covered in [Make a phone call](#a1-how-to-make-a-phone-call) {level}`A1`. A hotline adds a recorded menu, an agent who asks for numbers and a problem that has to be explained in a few clear sentences. The agent uses *Sie* and so does the caller. If the matter is a bigger dispute, [Make a complaint](#b1-how-to-make-a-complaint) covers what to say.
 
 ## Getting through
 
