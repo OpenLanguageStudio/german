@@ -18,7 +18,7 @@ myst:
 (a1-topics-evening-german-course)=
 # Evening German course
 
-Arun has come to Maria's evening German course for the first time. Everybody says a little about themselves. Arun learns slowly but carefully, so he asks again when he does not understand.
+Arun comes to Maria's evening German course for the first time, on the night everybody says a little about themselves. He learns slowly but carefully and asks again when he does not understand.
 
 :::{audio-examples}
 :track: a1/topics/evening-german-course
