@@ -16,7 +16,7 @@ myst:
 
 A message to a manager gives a reason, says sorry where that is due and proposes what happens next. It is short, written in *Sie*, and ends with an offer.
 
-The message makes four moves: the reason, an apology where it is due, a proposal and an offer. A manager needs a next step, so an apology never stands alone. *Leider muss ich Ihnen mitteilen, dass …* gives the bad news as a fact, and *Ich bitte um Ihr Verständnis.* is the apology. The proposal is softened with {term}`Konjunktiv II`: *Wären Sie damit einverstanden, wenn …?* and *Mein Vorschlag wäre, …* (more in [Negotiate a plan](#b2-how-to-negotiate-a-plan)). *Anstatt … zu* names what happens instead ([infinitive connectors](#b2-grammar-infinitivkonnektoren)). The register stays *Sie* even in a relaxed German office. *Sehr geehrte Frau …* opens a first or formal message, and *Liebe Frau …* fits where the two know each other well. At work the same moves are spoken in [Take part in a meeting](#b2-how-to-take-part-in-a-meeting). The short version is [Emailing your boss](#a1-writing-email-formal-1).
+The message makes four moves: the reason, an apology where it is due, a proposal and an offer. A manager needs a next step, so an apology never stands alone. *Leider muss ich Ihnen mitteilen, dass …* gives the bad news as a fact, and *Ich bitte um Ihr Verständnis.* is the apology. The proposal is softened with {term}`Konjunktiv II`: *Wären Sie damit einverstanden, wenn …?* and *Mein Vorschlag wäre, …* (more in [Negotiate a plan](#b2-how-to-negotiate-a-plan)). *Anstatt … zu* names what happens instead ([infinitive connectors](#b2-grammar-infinitivkonnektoren)). The register stays *Sie* even in a relaxed German office. *Sehr geehrte Frau …* opens a first or formal message and *Liebe Frau …* fits where the two know each other well. At work the same moves are spoken in [Take part in a meeting](#b2-how-to-take-part-in-a-meeting). The short version is [Emailing your boss](#a1-writing-email-formal-1).
 
 ## Building blocks
 
@@ -91,7 +91,7 @@ Betreff: Neuer Termin für die Buchungsfunktion
 
 Liebe Frau Krüger,
 
-leider muss ich Ihnen mitteilen, dass die neue Buchungsfunktion am Freitag nicht online gehen kann. Unser Partner hat seine Schnittstelle geändert, und wir müssen mehrere Teile neu programmieren. Ich bitte um Ihr Verständnis.
+leider muss ich Ihnen mitteilen, dass die neue Buchungsfunktion am Freitag nicht online gehen kann. Unser Partner hat seine Schnittstelle geändert und wir müssen mehrere Teile neu programmieren. Ich bitte um Ihr Verständnis.
 
 Mein Vorschlag wäre, am Mittwoch eine kleinere Version zu veröffentlichen, ohne die Bezahlfunktion einzubauen, damit die Nutzer schon früher buchen können. Wären Sie damit einverstanden, wenn wir die Bezahlfunktion dann bis zum 15. Januar nachliefern?
 
@@ -103,7 +103,7 @@ Sam Hall
 
 : Dear Ms Krüger,
 
-: Unfortunately I have to inform you that the new booking feature cannot go online on Friday. Our partner has changed its interface, and we have to reprogram several parts. I ask for your understanding.
+: Unfortunately I have to inform you that the new booking feature cannot go online on Friday. Our partner has changed its interface and we have to reprogram several parts. I ask for your understanding.
 
 : My proposal would be to publish a smaller version on Wednesday, without building in the payment function, so that the users can book earlier. Would you be happy with it if we then deliver the payment function by 15 January?
 
@@ -134,7 +134,7 @@ Betreff: Online-Terminbuchung für Routinetermine
 
 Liebe Frau Dr. Neumann,
 
-in den letzten Wochen hatten wir morgens zwischen acht und zehn Uhr etwa 60 Anrufe pro Tag, und die Leitung ist ständig besetzt. Aufgrund der vielen Anrufe kommen wir kaum noch dazu, uns um die Patienten in der Praxis zu kümmern.
+in den letzten Wochen hatten wir morgens zwischen acht und zehn Uhr etwa 60 Anrufe pro Tag und die Leitung ist ständig besetzt. Aufgrund der vielen Anrufe kommen wir kaum noch dazu, uns um die Patienten in der Praxis zu kümmern.
 
 Mein Vorschlag wäre, Routinetermine künftig auch online buchen zu lassen, damit die Leitung für dringende Fälle frei bleibt. Wären Sie damit einverstanden, wenn wir das einen Monat lang testen? Ich würde die Zahl der Anrufe jede Woche zählen und Ihnen danach berichten.
 
@@ -146,7 +146,7 @@ Lina Haddad
 
 : Dear Dr. Neumann,
 
-: In recent weeks we have had about 60 calls a day in the morning between eight and ten o'clock, and the line is constantly busy. Because of the many calls we hardly get round to looking after the patients in the practice.
+: In recent weeks we have had about 60 calls a day in the morning between eight and ten o'clock and the line is constantly busy. Because of the many calls we hardly get round to looking after the patients in the practice.
 
 : My proposal would be to let routine appointments be booked online as well from now on, so that the line stays free for urgent cases. Would you be happy with it if we test that for a month? I would count the number of calls every week and report to you afterwards.
 
@@ -169,8 +169,8 @@ Lina Haddad
 :::{admonition} Common mistakes
 :class: caution
 
-- An apology with no proposal: *Leider kann ich nicht kommen. Ich bitte um Ihr Verständnis.* The manager still has to ask what happens now. Add the next step: who does what instead, and by when.
-- The verb in second place after *wenn*: *Wären Sie damit einverstanden, wenn ich rufe den Kunden am Montag an?* is wrong. In a *wenn* {term}`clause` the verb goes to the end: *wenn ich den Kunden am Montag anrufe*.
+- *\*Leider kann ich nicht kommen. Ich bitte um Ihr Verständnis.* → Leider kann ich nicht kommen. **Ich schlage vor, dass …**: an apology needs a proposal, so add who does what instead and by when.
+- *\*wenn ich rufe den Kunden am Montag an* → wenn ich den Kunden am Montag **anrufe**: in a *wenn* {term}`clause` the verb goes to the end.
 :::
 
 ## Related articles

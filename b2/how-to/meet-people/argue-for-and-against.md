@@ -220,7 +220,7 @@ Das schwächste Argument ist für mich, dass die Arbeit dann liegen bleibt.
 
 ## Conceding a point
 
-A strong case admits what the other side gets right. *Ich gebe zu, dass …, aber …* grants the point and then returns to the position. *Zugegeben, …* does the same in one word and opens a {term}`main clause`: the verb is second. The concession makes the speaker sound fair, and the *aber* shows that the position has not changed.
+A strong case admits what the other side gets right. *Ich gebe zu, dass …, aber …* grants the point and then returns to the position. *Zugegeben, …* does the same in one word and opens a {term}`main clause`: the verb is second. The concession makes the speaker sound fair and the *aber* shows that the position has not changed.
 
 | Phrase | Notes |
 |---|---|
@@ -274,7 +274,7 @@ Zugegeben, das Gegenargument hat etwas für sich, aber es überzeugt mich nicht.
 
 ## Concluding
 
-The close ties the arguments together. *Alles in allem überwiegen die Vorteile* says that the pros weigh more, and *die Nachteile* says the opposite. *Unterm Strich …* is the spoken, slightly informal way to give the bottom line. A conclusion repeats the position in new words and never adds a new argument.
+The close ties the arguments together. *Alles in allem überwiegen die Vorteile* says that the pros weigh more and *die Nachteile* says the opposite. *Unterm Strich …* is the spoken, slightly informal way to give the bottom line. A conclusion repeats the position in new words and never adds a new argument.
 
 | Phrase | Notes |
 |---|---|
@@ -348,7 +348,7 @@ Unterm Strich bin ich eher dagegen.
 :::{admonition} Common mistakes
 :class: caution
 
-- Listing points without saying which side they back: *Ein Argument ist, dass es leiser wird* leaves the listener unsure. Naming the side makes the direction clear: *Ein wichtiges Argument **für** die autofreie Innenstadt ist, dass es leiser wird.*
+- *\*Ein Argument ist, dass es leiser wird.* → Ein Argument **für** die Innenstadt ist, dass es leiser wird: name the side. The listener is otherwise unsure.
 :::
 
 ## Related articles

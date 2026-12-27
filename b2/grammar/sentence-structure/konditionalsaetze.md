@@ -36,7 +36,7 @@ Ich übernehme die Spätschicht, {conj}`sofern` ich am Montag frei {verb}`habe`.
 :::{subtitle} in case or if
 :::
 
-*Falls* means "in case". It names something that may happen and that someone plans for, so the {term}`main clause` often says what to do then. *Wenn* can mean "whenever" or "if", and *falls* never means "when" or "whenever". If the event is certain to happen, or happens again and again, the connector is *wenn*. Compare,
+*Falls* means "in case". It names something that may happen and that someone plans for, so the {term}`main clause` often says what to do then. *Wenn* can mean "whenever" or "if" and *falls* never means "when" or "whenever". If the event is certain to happen or happens again and again, the connector is *wenn*. Compare,
 
 :::{ol-examples}
 :presenters: sam
@@ -47,7 +47,7 @@ Ich übernehme die Spätschicht, {conj}`sofern` ich am Montag frei {verb}`habe`.
 : When I get home, I always make tea first.
 :::
 
-In the first sentence rain is only possible, and the plan covers that case. In the second sentence coming home is certain and happens every day. Both are {term}`subordinate clauses <subordinate clause>` with the verb at the end.
+In the first sentence rain is only possible and the plan covers that case. In the second sentence coming home is certain and happens every day. Both are {term}`subordinate clauses <subordinate clause>` with the verb at the end.
 
 ## *sofern* & *vorausgesetzt, dass*
 
@@ -184,7 +184,7 @@ Ich bin morgen in der Schule, es sei denn, dass die Heizung ausfällt.
 :::{subtitle} Bedingungen ohne „wenn“
 :::
 
-A condition can drop *wenn* and put the finite verb first instead. The main clause then follows with its verb straight after the comma, or after *dann* or *so*. The *sollte* form is the formula of formal letters: *Sollten Sie Fragen haben, …* is a polite "if you have any questions". Its main clause often has an {term}`imperative` or a request. This is the form for [disputing a decision](#b2-writing-email-formal-12) in writing,
+A condition can drop *wenn* and put the finite verb first instead. The main clause then follows with its verb straight after the comma or after *dann* or *so*. The *sollte* form is the formula of formal letters: *Sollten Sie Fragen haben, …* is a polite "if you have any questions". Its main clause often has an {term}`imperative` or a request. This is the form for [disputing a decision](#b2-writing-email-formal-12) in writing,
 
 :::{ol-examples}
 :presenters: sam
@@ -195,7 +195,7 @@ A condition can drop *wenn* and put the finite verb first instead. The main clau
 : Once you've filled in the form, you can send it online.
 :::
 
-The same order works with other verbs. It is short and a little formal, and the unreal *Hätte ich das gewusst, …* uses it too,
+The same order works with other verbs. It is short and a little formal and the unreal *Hätte ich das gewusst, …* uses it too,
 
 :::{ol-examples}
 :presenters: sam
@@ -261,14 +261,14 @@ Hätte ich das gewusst, hätte ich anders entschieden.
 
 - *Falls* names a possibility: *Falls es regnet, …*. *Wenn* is also used for what is certain or repeated.
 - *Sofern* and *vorausgesetzt, dass* send the verb to the end of the clause.
-- *Es sei denn* follows the main clause, and the verb after it stays in second place. After *es sei denn, dass* the verb goes to the end.
+- *Es sei denn* follows the main clause and the verb after it stays in second place. After *es sei denn, dass* the verb goes to the end.
 - Without *wenn*, the verb comes first: *Sollten Sie Fragen haben, …*. The main clause may start with *dann* or *so*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- **Using *falls* for a time.** *Falls ich nach Hause komme* means "in case I get home", not "when I get home". Write *Wenn ich nach Hause komme, …* for a time that will come.
+- *\*Falls ich nach Hause komme, …* for a time → **Wenn** ich nach Hause komme, …: *falls* means "in case", so a time that will come takes *wenn*.
 :::
 
 ## Related articles

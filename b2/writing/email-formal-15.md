@@ -36,10 +36,10 @@ A printed invitation may still end with *u. A. w. g.*, short for *um Antwort wir
 ## Example: Switching on a solar roof
 
 :::{scene}
-Arun is head of engineering at a solar energy company in Adlershof. His company planned a solar system for a school roof, and he invites the school's partners to the switch-on.
+Arun is head of engineering at a solar energy company in Adlershof. His company planned a solar system for a school roof and he invites the school's partners to the switch-on.
 :::
 
-The invitation names the occasion first and gives the date and the place in one sentence. *Nach der Begrüßung* is a nominal phrase for the order of the programme. The {term}`relative clause` with *die* says who planned the system. The reception follows with *Im Anschluss*, and a date closes the email.
+The invitation names the occasion first and gives the date and the place in one sentence. *Nach der Begrüßung* is a nominal phrase for the order of the programme. The {term}`relative clause` with *die* says who planned the system. The reception follows with *Im Anschluss* and a date closes the email.
 
 :::{audio-examples}
 :track: b2/writing/email-formal-15
@@ -181,8 +181,8 @@ Hausarztpraxis Steglitz
 :::{admonition} Common mistakes
 :class: caution
 
-- *Für* after *einladen*: *Ich lade Sie für die Eröffnung ein.* *Einladen* takes *zu* with the {term}`dative case`: *Ich lade Sie zur Eröffnung ein.*
-- *In* for taking part: *Leider kann ich in der Veranstaltung nicht teilnehmen.* The verb *teilnehmen* takes *an* with the dative: *an der Veranstaltung teilzunehmen*.
+- *\*Ich lade Sie für die Eröffnung ein.* → Ich lade Sie **zur** Eröffnung ein: *einladen* takes *zu* with the {term}`dative case`.
+- *\*Leider kann ich in der Veranstaltung nicht teilnehmen.* → Leider kann ich **an** der Veranstaltung nicht teilnehmen: *teilnehmen* takes *an* with the dative.
 :::
 
 ## Related articles

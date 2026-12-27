@@ -17,7 +17,7 @@ myst:
 
 German modal particles are small unstressed words that change the tone of a sentence, not its facts. Native speakers use them all the time in speech.
 
-A {term}`modal particle` shows what the speaker assumes: that something is known, that it is a surprise, or that a request is meant softly. English has no word class for this, and English speakers tend to leave the words out and sound flat. Using too many sounds odd too, so the aim is a few in the right places. The English lines on this page give the tone, not a word-for-word translation. For example,
+A {term}`modal particle` shows what the speaker assumes: that something is known, that it is a surprise, or that a request is meant softly. English has no word class for this and English speakers tend to leave the words out and sound flat. Using too many sounds odd too, so the aim is a few in the right places. The English lines on this page give the tone, not a word-for-word translation. For example,
 
 :::{ol-examples}
 :presenters: lukas
@@ -33,7 +33,7 @@ Du weißt {adv}`ja`, dass ich gern koche.
 
 ## Where modal particles go
 
-A modal particle stands in the middle field, after the verb and after a {term}`personal pronoun`, and before the new information. It is unstressed, so the voice does not rise on it. It never takes position 1. The same word can also be stressed, and then it is no particle. Particles belong to speech, so they are rare in formal writing. For example,
+A modal particle stands in the middle field, after the verb and after a {term}`personal pronoun`, and before the new information. It is unstressed, so the voice does not rise on it. It never takes position 1. The same word can also be stressed and then it is no particle. Particles belong to speech, so they are rare in formal writing. For example,
 
 :::{ol-examples}
 :presenters: lukas
@@ -53,7 +53,7 @@ A stressed *doch* answers a negative question: *Kommst du nicht? Doch!* An unstr
 :::{subtitle} you know & surprise
 :::
 
-*Ja* in a statement says that the listener knows it or can see it, so it sounds like "you know" or "of course". In an exclamation it marks surprise. *Aber* in an exclamation adds surprise too, and the sentence is not a contrast: *Das ist **aber** nett von dir!* means "How kind of you!". Both sit after the verb.
+*Ja* in a statement says that the listener knows it or can see it, so it sounds like "you know" or "of course". In an exclamation it marks surprise. *Aber* in an exclamation adds surprise too and the sentence is not a contrast: *Das ist **aber** nett von dir!* means "How kind of you!". Both sit after the verb.
 
 :::{audio-examples}
 :track: b2/grammar/modalpartikeln
@@ -104,7 +104,7 @@ Du bist aber früh heute!
 :::{subtitle} reminding, urging & protesting
 :::
 
-*Doch* in the middle field reminds the listener of something they said or know. In a request it urges, and in a protest it says that something is wrong. To [disagree politely](#b2-how-to-disagree-politely), a reminder with *doch* is softer than a flat "no". For example,
+*Doch* in the middle field reminds the listener of something they said or know. In a request it urges and in a protest it says that something is wrong. To [disagree politely](#b2-how-to-disagree-politely), a reminder with *doch* is softer than a flat "no". For example,
 
 :::{ol-examples}
 :presenters: deniz
@@ -164,7 +164,7 @@ Das ist doch nicht dein Ernst!
 :::{subtitle} softening a request
 :::
 
-*Mal* is short for *einmal*, and in a request it makes the request light, as if it were a small thing. It goes with the [imperative](#a1-grammar-verbs-imperativ) and with questions. *Komm mal her!* sounds friendlier than *Komm her!*. *Sag mal* opens a question between friends. The time word *mal* ("once", as in *Ich war mal in Wien*) is a different word. For example,
+*Mal* is short for *einmal* and in a request it makes the request light, as if it were a small thing. It goes with the [imperative](#a1-grammar-verbs-imperativ) and with questions. *Komm mal her!* sounds friendlier than *Komm her!*. *Sag mal* opens a question between friends. The time word *mal* ("once", as in *Ich war mal in Wien*) is a different word. For example,
 
 :::{ol-examples}
 :presenters: lana
@@ -285,7 +285,7 @@ Kommst du denn nicht mit?
 :::{subtitle} that's just how it is
 :::
 
-*Eben* and *halt* mean the same: "that's just how it is". They give a reason that cannot be changed, and they often end a discussion. *Halt* is more southern, and everyone understands it. *Eben* can also be a time word ("just now") or a stressed answer, but as a particle it is unstressed. For example,
+*Eben* and *halt* mean the same: "that's just how it is". They give a reason that cannot be changed and they often end a discussion. *Halt* is more southern and everyone understands it. *Eben* can also be a time word ("just now") or a stressed answer, but as a particle it is unstressed. For example,
 
 :::{ol-examples}
 :presenters: max
@@ -405,7 +405,7 @@ Hast du eigentlich schon gegessen?
 :::{subtitle} reassurance
 :::
 
-*Schon* in a statement reassures: *Das wird schon* means "Don't worry, it'll be fine". The sentence is usually about the future or about something uncertain, and the particle says that the speaker is confident. The time word *schon* ("already", as in *Ich bin schon da*) has a different job. For example,
+*Schon* in a statement reassures: *Das wird schon* means "Don't worry, it'll be fine". The sentence is usually about the future or about something uncertain and the particle says that the speaker is confident. The time word *schon* ("already", as in *Ich bin schon da*) has a different job. For example,
 
 :::{ol-examples}
 :presenters: lina

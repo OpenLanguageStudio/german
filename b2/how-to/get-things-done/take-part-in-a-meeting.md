@@ -20,7 +20,7 @@ Here the aim is to move the work along in a team meeting or a project call. Team
 
 ## Reporting progress
 
-A meeting often begins with each person saying where they stand. *Ich würde gern kurz über den aktuellen Stand berichten* opens the report. Then comes the answer people want most: is the work on time? *Wir liegen im Zeitplan* means yes. *Wir sind etwas im Verzug* means a delay, and *etwas* softens it. Hearing *im Zeitplan*, a colleague knows no action is needed.
+A meeting often begins with each person saying where they stand. *Ich würde gern kurz über den aktuellen Stand berichten* opens the report. Then comes the answer people want most: is the work on time? *Wir liegen im Zeitplan* means yes. *Wir sind etwas im Verzug* means a delay and *etwas* softens it. Hearing *im Zeitplan*, a colleague knows no action is needed.
 
 | Phrase | Notes |
 |---|---|
@@ -230,7 +230,7 @@ Das war nur eine kurze Ergänzung.
 
 ## Next steps and deadlines
 
-A meeting is worth little without agreed next steps. *Bis wann kann das erledigt sein?* asks for a date. *Die Zuständigkeit liegt bei …* says who is in charge, and *Ich schicke das Protokoll herum* closes the meeting with the written record. *Herumschicken* is a separable verb. *Bei dem* contracts to *beim*: *Die Zuständigkeit liegt beim Team*.
+A meeting is worth little without agreed next steps. *Bis wann kann das erledigt sein?* asks for a date. *Die Zuständigkeit liegt bei …* says who is in charge and *Ich schicke das Protokoll herum* closes the meeting with the written record. *Herumschicken* is a separable verb. *Bei dem* contracts to *beim*: *Die Zuständigkeit liegt beim Team*.
 
 | Phrase | Notes |
 |---|---|
@@ -302,7 +302,7 @@ Ich schicke das Protokoll noch heute herum.
 
 ## Moving and deferring points
 
-A chair, or anyone who keeps an eye on the time, moves the meeting on. *Kommen wir zum nächsten Tagesordnungspunkt* turns to the next item on the agenda. When a point takes too long or involves only a few, *Das sollten wir im kleineren Kreis klären* sends it elsewhere. *Können wir das auf die nächste Besprechung vertagen?* postpones it. The two are different: one moves a point to fewer people, the other moves it to a later date.
+A chair or anyone who keeps an eye on the time, moves the meeting on. *Kommen wir zum nächsten Tagesordnungspunkt* turns to the next item on the agenda. When a point takes too long or involves only a few, *Das sollten wir im kleineren Kreis klären* sends it elsewhere. *Können wir das auf die nächste Besprechung vertagen?* postpones it. The two are different: one moves a point to fewer people, the other moves it to a later date.
 
 | Phrase | Notes |
 |---|---|

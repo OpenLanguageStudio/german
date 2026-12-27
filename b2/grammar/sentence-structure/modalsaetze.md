@@ -35,7 +35,7 @@ Ich spare Strom, {conj}`indem` ich nachts die Anlage {verb}`abschalte`.
 :::{subtitle} by doing
 :::
 
-*Indem* starts a {term}`subordinate clause`, so the verb goes to the end. It names the method someone uses: a person does the first thing by doing the second. Both clauses usually share the same {term}`subject`, and the *indem*-clause can come first or second. Lecturers use it all the time to explain how things work, so it is a word to listen for when [following a lecture](#b2-how-to-follow-a-lecture),
+*Indem* starts a {term}`subordinate clause`, so the verb goes to the end. It names the method someone uses: a person does the first thing by doing the second. Both clauses usually share the same {term}`subject` and the *indem*-clause can come first or second. Lecturers use it all the time to explain how things work, so it is a word to listen for when [following a lecture](#b2-how-to-follow-a-lecture),
 
 :::{ol-examples}
 :presenters: arun
@@ -98,7 +98,7 @@ Das ist das Büro, in dem ich arbeite.
 :::{subtitle} through the fact that
 :::
 
-*Dadurch, dass* names the cause or the means. The *dass*-clause is a subordinate clause, so the verb goes to the end. *Dadurch* is a signpost in the {term}`main clause`, and the *dass*-clause can come before or after it. When it comes first, it fills the first place and the main-clause verb comes next. The two clauses can have different subjects,
+*Dadurch, dass* names the cause or the means. The *dass*-clause is a subordinate clause, so the verb goes to the end. *Dadurch* is a signpost in the {term}`main clause` and the *dass*-clause can come before or after it. When it comes first, it fills the first place and the main-clause verb comes next. The two clauses can have different subjects,
 
 :::{ol-examples}
 :presenters: tobias
@@ -155,7 +155,7 @@ Dadurch, dass wir früher anfangen, werden wir pünktlich fertig.
 
 ## *indem* or *dadurch, dass*
 
-*Indem* fits a method, usually a person acting on purpose. *Dadurch, dass* fits a cause or a means. It is the usual choice when the two clauses have different subjects, and it suits sentences about things and events. Compare,
+*Indem* fits a method, usually a person acting on purpose. *Dadurch, dass* fits a cause or a means. It is the usual choice when the two clauses have different subjects and it suits sentences about things and events. Compare,
 
 :::{ol-examples}
 :presenters: tobias

@@ -55,7 +55,7 @@ myst:
 :tags: opinions
 
 Bei uns in Kreuzberg wohnt meine ganze Familie in zehn Minuten Entfernung und wir reden viel über das, was uns wichtig ist.
-: In Kreuzberg my whole family lives within ten minutes of each other, and we talk a lot about what matters to us.
+: In Kreuzberg my whole family lives within ten minutes of each other and we talk a lot about what matters to us.
 Ein Wert ist für mich etwas, wonach ich handle, auch wenn es unbequem wird.
 : A value, for me, is something I act on even when it gets uncomfortable.
 Meine Großeltern haben mir beigebracht, dass Werte nichts nützen, wenn man sie nur aufsagt.
@@ -127,7 +127,7 @@ Ein Wert, den nur eine Gruppe genießt, ist eigentlich ein Privileg.
 Deshalb sprechen wir in der Familie viel über Fairness, wenn es um die Aufgaben im Haushalt geht.
 : That is why in the family we talk a lot about fairness when it comes to household chores.
 Meine Schwester setzt sich dafür ein, dass jeder seinen Anteil trägt, und sie hat meistens recht.
-: My sister stands up for everyone taking their share, and she is usually right.
+: My sister stands up for everyone taking their share and she is usually right.
 Solidarität bedeutet für mich, dass man jemandem hilft, ohne eine Gegenleistung zu erwarten.
 : Solidarity means to me that you help someone without expecting anything in return.
 In unserer Familie hat die Solidarität nie aufgehört, auch wenn das Geld knapp war.
@@ -147,11 +147,11 @@ Ich predige nicht gern, denn wer Moral zu laut verlangt, überzeugt selten jeman
 Zivilcourage zeigt man nicht nur in großen Momenten, sondern auch in der U-Bahn.
 : You show moral courage not only in big moments but also on the U-Bahn.
 Neulich hat ein Mann in der U8 eine Frau beschimpft und ich habe mich zuerst nicht getraut.
-: Recently a man on the U8 shouted at a woman, and at first I didn't dare.
+: Recently a man on the U8 shouted at a woman and at first I didn't dare.
 Dann ist eine ältere Dame aufgestanden und hat laut gesagt, dass das aufhören muss.
 : Then an older lady got up and said loudly that this had to stop.
 Das war echte Zivilcourage und danach haben auch wir anderen den Mann zur Rede gestellt.
-: That was real moral courage, and afterwards the rest of us also confronted the man.
+: That was real moral courage and afterwards the rest of us also confronted the man.
 Seitdem weiß ich: Man muss nicht stark sein, man muss nur nicht wegschauen.
 : Since then I know: you don't have to be strong, you just must not look away.
 Ich will nicht moralisierend klingen, aber ich möchte ruhig schlafen können.

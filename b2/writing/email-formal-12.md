@@ -16,7 +16,7 @@ myst:
 
 Disputing a decision is the second round after a first complaint failed or a charge seems unfair. The letter is firm and polite: facts, proof, a claim and a date.
 
-A first complaint, as in [Making a complaint](#b1-writing-email-formal-10), says what went wrong. This letter does more. It names the earlier contact and the answer by date. It sets out the facts with proof, says exactly what the writer wants and by when, and says what happens next. The writer can *Widerspruch einlegen*, and *Ihre Ablehnung kann ich nicht nachvollziehen* says no without an insult. The phrases for claiming money back are in [Claim compensation](#b2-how-to-claim-compensation), and those for a fare surcharge are in [Contest a fine](#b2-how-to-contest-a-fine). Firm in a German letter means no capitals and no anger. Formal letters use the genitive after *trotz*, *wegen* and *aufgrund* ([*wegen* and *trotz*](#b1-grammar-wegen-trotz), [prepositions with the genitive](#b2-grammar-praepositionen-mit-genitiv)). A condition can start with the verb: [*Sollte ich … keine Antwort erhalten*](#b2-grammar-sentence-structure-konditionalsaetze-verb-first). The nouns behind these letters are in [nominalisation](#b2-grammar-nominalisierung).
+A first complaint, as in [Making a complaint](#b1-writing-email-formal-10), says what went wrong. This letter does more. It names the earlier contact and the answer by date. It sets out the facts with proof, says exactly what the writer wants and by when, and says what happens next. The writer can *Widerspruch einlegen* and *Ihre Ablehnung kann ich nicht nachvollziehen* says no without an insult. The phrases for claiming money back are in [Claim compensation](#b2-how-to-claim-compensation) and those for a fare surcharge are in [Contest a fine](#b2-how-to-contest-a-fine). Firm in a German letter means no capitals and no anger. Formal letters use the genitive after *trotz*, *wegen* and *aufgrund* ([*wegen* and *trotz*](#b1-grammar-wegen-trotz), [prepositions with the genitive](#b2-grammar-praepositionen-mit-genitiv)). A condition can start with the verb: [*Sollte ich … keine Antwort erhalten*](#b2-grammar-sentence-structure-konditionalsaetze-verb-first). The nouns behind these letters are in [nominalisation](#b2-grammar-nominalisierung).
 
 ## Building blocks
 
@@ -71,7 +71,7 @@ Lina Haddad
 ## Example: A rent deposit kept back
 
 :::{scene}
-Lukas rented a room for a semester, and the landlord, Herr Wagner, kept 400 euros of the deposit for scratches on the floor. Lukas writes to him.
+Lukas rented a room for a semester and the landlord, Herr Wagner, kept 400 euros of the deposit for scratches on the floor. Lukas writes to him.
 :::
 
 Lukas does not argue about the scratches. He points to the handover report, where they were already written down, and asks for the full amount by a date. *Bei Übergabe* is {term}`nominal style`.
@@ -110,10 +110,10 @@ Lukas Berger
 ## Example: A fare surcharge despite a valid ticket
 
 :::{scene}
-On the train Deniz's phone ticket would not open, because there was no signal. The inspector charged a surcharge, and Deniz writes to customer service.
+On the train Deniz's phone ticket would not open, because there was no signal. The inspector charged a surcharge and Deniz writes to customer service.
 :::
 
-Deniz states the fact that matters: he bought the ticket before the journey. The screenshot is his proof, and his request is exact. *Fahrpreisnacherhebung* is the Deutsche Bahn word for the charge, and local transport companies say *erhöhtes Beförderungsentgelt*.
+Deniz states the fact that decides the case: he bought the ticket before the journey. The screenshot is his proof and his request is exact. *Fahrpreisnacherhebung* is the Deutsche Bahn word for the charge and local transport companies say *erhöhtes Beförderungsentgelt*.
 
 :::{audio-examples}
 :track: b2/writing/email-formal-12-ticket
@@ -159,8 +159,8 @@ Deniz Kaya
 :::{admonition} Common mistakes
 :class: caution
 
-- *Trotz* with the {term}`dative case` in a letter: *trotz dem Protokoll*. You hear it in speech, but a formal letter expects the genitive: *trotz des Protokolls* (see [*wegen* and *trotz*](#b1-grammar-wegen-trotz)).
-- A claim with no amount or deadline: *Ich fordere eine Rückzahlung.* The reader cannot act on it. Say how much and by when: *die 400 Euro bis zum 30. April*.
+- *\*trotz dem Protokoll* → trotz **des Protokolls**: you hear the {term}`dative case` in speech, but a formal letter expects the genitive (see [*wegen* and *trotz*](#b1-grammar-wegen-trotz)).
+- *\*Ich fordere eine Rückzahlung.* → Ich fordere die 400 Euro **bis zum 30. April** zurück: a claim with no amount or deadline gives the reader nothing to act on.
 :::
 
 ## Related articles

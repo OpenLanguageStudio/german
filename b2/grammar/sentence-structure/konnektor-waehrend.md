@@ -15,9 +15,9 @@ myst:
 (b2-grammar-konnektor-waehrend)=
 # Contrast connectors
 
-Contrast connectors set two facts against each other. Each side stays true, and the connector shows the difference.
+Contrast connectors set two facts against each other. Each side stays true and the connector shows the difference.
 
-*Obwohl* ("although") is not a contrast but a concession, and it is taught in [reason, result & concession](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv) {level}`B1`. The temporal *während* ("while") is taught in [time clauses](#b1-grammar-temporal-nebensaetze) {level}`B1`. At B2, *während* gets a second meaning, "whereas", and three more connectors join it. For example,
+*Obwohl* ("although") is not a contrast but a concession and it is taught in [reason, result & concession](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv) {level}`B1`. The temporal *während* ("while") is taught in [time clauses](#b1-grammar-temporal-nebensaetze) {level}`B1`. At B2, *während* gets a second meaning, "whereas", and three more connectors join it. For example,
 
 :::{ol-examples}
 :presenters: max
@@ -36,7 +36,7 @@ Viele Kollegen wollen Homeoffice, {conj}`während` andere lieber ins Büro {verb
 :::{subtitle} whereas
 :::
 
-In a contrast, *während* joins two {term}`clauses <clause>` that describe different people, things or places, and the sentence sets one against the other. It starts a {term}`subordinate clause`, so the verb goes to the end. The clause can come first or second, and a comma separates the two. When someone weighs up options, as in [deciding between options](#b2-how-to-decide-between-options), the two sides often come as such a pair,
+In a contrast, *während* joins two {term}`clauses <clause>` that describe different people, things or places, and the sentence sets one against the other. It starts a {term}`subordinate clause`, so the verb goes to the end. The clause can come first or second and a comma separates the two. When someone weighs up options, as in [deciding between options](#b2-how-to-decide-between-options), the two sides often come as such a pair,
 
 :::{ol-examples}
 :presenters: max
@@ -51,7 +51,7 @@ The two halves are usually built in parallel: a different {term}`subject` and a 
 
 ## Time or contrast
 
-The word is the same in both meanings, so the sentence decides. The question is whether the two things happen at one time, or whether they are only compared. If *gleichzeitig* ("at the same time") fits, the meaning is temporal. If *im Gegensatz dazu* ("in contrast") fits, it is a contrast,
+The word is the same in both meanings, so the sentence decides. The question is whether the two things happen at one time or whether they are only compared. If *gleichzeitig* ("at the same time") fits, the meaning is temporal. If *im Gegensatz dazu* ("in contrast") fits, it is a contrast,
 
 :::{ol-examples}
 :presenters: max
@@ -62,7 +62,7 @@ The word is the same in both meanings, so the sentence decides. The question is 
 : Whereas I prefer to cook, she prefers to set the table.
 :::
 
-In the first sentence two actions run side by side. The second sentence compares two preferences and has no time at all. A sentence can also mean both, and then the reader may take either meaning. For a clear contrast, *wohingegen* or one of the {term}`adverbs <adverb>` below is safer.
+In the first sentence two actions run side by side. The second sentence compares two preferences and has no time at all. A sentence can also mean both and then the reader may take either meaning. For a clear contrast, *wohingegen* or one of the {term}`adverbs <adverb>` below is safer.
 
 ## *wohingegen*
 
@@ -201,7 +201,7 @@ Mein Chef will schnelle Ergebnisse. Ich dagegen brauche Zeit zum Denken.
 :::{subtitle} however
 :::
 
-*Jedoch* means "however" and adds a limit or a surprise to what was just said. It is freer than the other connectors. At the start of a clause, after a comma or a full stop, the verb comes straight after it. In the middle field it needs no comma, and it often follows the subject. The word is common in reports and articles, and in speech *aber* is more usual,
+*Jedoch* means "however" and adds a limit or a surprise to what was just said. It is freer than the other connectors. At the start of a clause, after a comma or a full stop, the verb comes straight after it. In the middle field it needs no comma and it often follows the subject. The word is common in reports and articles and in speech *aber* is more usual,
 
 :::{ol-examples}
 :presenters: emilia
@@ -259,7 +259,7 @@ Das Wetter war schön, die Stimmung jedoch schlecht.
 ## Summary
 
 :::{important}
-*Während* means "whereas" when two different things are compared, and "while" when they happen at one time. For a clear contrast, use *wohingegen*.
+*Während* means "whereas" when two different things are compared and "while" when they happen at one time. For a clear contrast, use *wohingegen*.
 :::
 
 :::{admonition} Key points
@@ -268,7 +268,7 @@ Das Wetter war schön, die Stimmung jedoch schlecht.
 - *Während* and *wohingegen* start a subordinate clause, so the verb goes to the end.
 - If *gleichzeitig* fits, *während* is temporal. If *im Gegensatz dazu* fits, it is a contrast.
 - *Dagegen* and *hingegen* start no clause, so the verb stays in second place. They stand first, in the middle field or after the first phrase.
-- *Jedoch* starts a clause with the verb straight after it, or stands in the middle field.
+- *Jedoch* starts a clause with the verb straight after it or stands in the middle field.
 :::
 
 ## Related articles

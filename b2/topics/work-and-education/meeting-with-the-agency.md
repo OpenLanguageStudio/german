@@ -27,7 +27,7 @@ Anpfiff has a meeting with the agency Studio Brandt about a new look for its foo
 :tags: work
 
 max: Dann fangen wir an. Ich würde gern kurz über den aktuellen Stand berichten: Wir liegen im Zeitplan und ich habe euch zwei Entwürfe für das neue Design der App mitgebracht.
-: Then let's begin. I'd like to give a short report on the current status: we're on schedule, and I've brought you two designs for the app's new look.
+: Then let's begin. I'd like to give a short report on the current status: we're on schedule and I've brought you two designs for the app's new look.
 sam: Super. Auf der Tagesordnung steht heute ja nur das Design, oder?
 : Great. Only the design is on the agenda today, isn't it?
 max: Genau, und dann noch kurz die nächsten Schritte. Entwurf A ist ruhig und hell, mit einem grünen Rasen als Hintergrund. Entwurf B ist dunkler und moderner, mit einem neuen Logo.

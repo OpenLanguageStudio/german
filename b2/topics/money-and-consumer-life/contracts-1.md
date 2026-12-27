@@ -61,7 +61,7 @@ Beim Handyvertrag fange ich an, denn der hat die längste Laufzeit von allen.
 : I start with the phone contract, because it has the longest term of all.
 
 Die Laufzeit beträgt vierundzwanzig Monate und das ist zugleich die Mindestlaufzeit.
-: The term is twenty-four months, and that is also the minimum term.
+: The term is twenty-four months and that is also the minimum term.
 
 Wir haben den Vertrag vor zwei Jahren abgeschlossen, weil der Tarif damals sehr günstig war.
 : We took out the contract two years ago because the plan was very cheap at the time.
@@ -76,7 +76,7 @@ Je nach Vertrag gibt uns eine solche Preiserhöhung ein Sonderkündigungsrecht.
 : Depending on the contract, a price rise like that gives us a special right to cancel.
 
 Ob das hier zutrifft, steht in den Bedingungen und die lese ich jetzt zum ersten Mal richtig.
-: Whether that applies here is in the conditions, and I am now reading them properly for the first time.
+: Whether that applies here is in the conditions and I am now reading them properly for the first time.
 
 Mein Mann Tobias hat den Vertrag damals unterschrieben, ohne das Kleingedruckte zu lesen.
 : My husband Tobias signed the contract back then without reading the small print.
@@ -94,7 +94,7 @@ Bei neueren Verträgen lässt sich der Vertrag nach der Mindestlaufzeit oft mona
 : With newer contracts, the contract can often be cancelled monthly after the minimum term.
 
 Das gehört zum Verbraucherschutz und als Verbraucherin bin ich ziemlich dankbar dafür.
-: That is part of consumer protection, and as a consumer I am quite grateful for it.
+: That is part of consumer protection and as a consumer I am quite grateful for it.
 
 Ein Verbraucher kann einen Vertrag, den er online abgeschlossen hat, in der Regel innerhalb von vierzehn Tagen widerrufen.
 : A consumer can usually withdraw from a contract they concluded online within fourteen days.
@@ -124,7 +124,7 @@ Mit einem Widerruf kann man einen solchen Vertrag ohne Begründung rückgängig 
 : With a withdrawal you can undo a contract like that without giving a reason.
 
 Ich habe einmal einen Vertrag im Internet widerrufen und das Geld kam nach zwei Wochen zurück.
-: I once withdrew from a contract I made online, and the money came back after two weeks.
+: I once withdrew from a contract I made online and the money came back after two weeks.
 
 Ein Widerruf muss nicht lang sein, ein kurzer Satz mit Datum und Unterschrift genügt meistens.
 : A withdrawal doesn't have to be long; a short sentence with a date and a signature is usually enough.
@@ -136,7 +136,7 @@ Bei neuen Geräten beträgt die Gewährleistung in der Regel zwei Jahre.
 : For new devices the statutory warranty is generally two years.
 
 Unser Handy hatte nach einem Jahr einen Defekt und wir konnten uns auf die Gewährleistung berufen.
-: Our phone had a fault after a year, and we were able to rely on the statutory warranty.
+: Our phone had a fault after a year and we were able to rely on the statutory warranty.
 
 Die Verbraucherzentrale hilft, wenn ein Vertragspartner so tut, als gäbe es keinen Anspruch.
 : The consumer advice centre helps when a contracting party acts as if there were no claim.
@@ -148,7 +148,7 @@ Ich frage immer, was genau mit einer Klausel gemeint ist, bevor ich etwas unters
 : I always ask what exactly a clause means before I sign anything.
 
 Mein Mann sagt, ich lese Verträge wie Patientenakten und ganz unrecht hat er nicht.
-: My husband says I read contracts like patient files, and he is not entirely wrong.
+: My husband says I read contracts like patient files and he is not entirely wrong.
 
 Wenn mir eine Bedingung nicht gefällt, rede ich mit dem Anbieter, bevor ich unterschreibe.
 : If I don't like a condition, I talk to the provider before I sign.
@@ -178,7 +178,7 @@ Deshalb vergleiche ich zuerst den Gesamtpreis über die ganze Laufzeit.
 : That is why I first compare the total price over the whole term.
 
 Preiserhöhungen müssen in der Regel rechtzeitig angekündigt werden und das steht meist in den Bedingungen.
-: Price rises generally have to be announced in good time, and that is usually in the conditions.
+: Price rises generally have to be announced in good time and that is usually in the conditions.
 
 Wer eine Preiserhöhung bekommt, sollte nachsehen, ob er ein Sonderkündigungsrecht hat.
 : Anyone who gets a price rise should check whether they have a special right to cancel.

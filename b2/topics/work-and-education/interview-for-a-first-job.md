@@ -33,7 +33,7 @@ lukas: Guten Tag, Herr Mehta. Vielen Dank für die Einladung. Ich habe mich sehr
 arun: Sie schließen gerade Ihren Master in Informatik ab. Warum haben Sie sich bei uns beworben?
 : You are just finishing your master's in computer science. Why did you apply to us?
 lukas: Ich suche nach dem Studium eine neue Herausforderung und Solartechnik ist für mich ein Bereich, in dem Software wirklich etwas bewirkt. Ihre Projekte für Schulen und Büros haben mich überzeugt.
-: After my studies I'm looking for a new challenge, and solar technology is an area where software really makes a difference. Your projects for schools and offices convinced me.
+: After my studies I'm looking for a new challenge and solar technology is an area where software really makes a difference. Your projects for schools and offices convinced me.
 
 arun: Was bringen Sie für diese Stelle mit?
 : What do you bring to this job?
@@ -42,7 +42,7 @@ lukas: Ich bringe Erfahrung in der Webentwicklung mit. In meiner jetzigen Positi
 arun: Das klingt interessant. Erzählen Sie mir von einem Projekt, auf das Sie besonders stolz sind.
 : That sounds interesting. Tell me about a project you are particularly proud of.
 lukas: Gern. Wir haben die Buchung so umgebaut, dass sie auch bei vielen gleichzeitigen Anfragen schnell bleibt. Das war ein Teamprojekt und ich habe den Teil für die Datenbank übernommen.
-: Gladly. We rebuilt the booking so that it stays fast even with many requests at the same time. It was a team project, and I took over the part for the database.
+: Gladly. We rebuilt the booking so that it stays fast even with many requests at the same time. It was a team project and I took over the part for the database.
 arun: Und was war dabei die größte Schwierigkeit?
 : And what was the biggest difficulty?
 lukas: Am Anfang haben wir die Last unterschätzt. Wir haben die Fehler gefunden, indem wir gemeinsam alles Schritt für Schritt getestet haben. Daraus habe ich viel gelernt.

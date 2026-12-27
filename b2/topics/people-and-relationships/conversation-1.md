@@ -59,7 +59,7 @@ Als Australier habe ich in Berlin viel über Smalltalk gelernt.
 : As an Australian I have learned a lot about small talk in Berlin.
 
 Ein gutes Gesprächsthema in Sydney ist das Wetter und in Berlin ist es manchmal die Wohnungssuche.
-: A good topic of conversation in Sydney is the weather, and in Berlin it is sometimes the flat hunt.
+: A good topic of conversation in Sydney is the weather and in Berlin it is sometimes the flat hunt.
 
 Mit Fremden plaudere ich gern, aber in Deutschland ist das nicht immer so einfach.
 : I like chatting with strangers, but in Germany that isn't always so easy.
@@ -89,7 +89,7 @@ Das stimmt nur halb, denn ich kenne viele sehr lustige Deutsche, die trotzdem p�
 : I'd rather not talk about gossip in the office because rumours spread quickly.
 
 Einmal habe ich über einen Kollegen gelästert und am nächsten Tag stand er neben mir.
-: Once I gossiped about a colleague, and the next day he was standing next to me.
+: Once I gossiped about a colleague and the next day he was standing next to me.
 
 Seitdem lästere ich nur noch über Wetter und Verspätungen der Bahn.
 : Since then I only gossip about the weather and train delays.
@@ -98,13 +98,13 @@ Höflichkeit sieht in Deutschland anders aus als in Australien.
 : Politeness looks different in Germany than in Australia.
 
 Bei uns sagt man ständig „sorry“ und „thanks“ und hier reichen oft ein klares Bitte und Danke.
-: With us people constantly say sorry and thanks, and here a clear please and thank you is often enough.
+: With us people constantly say sorry and thanks and here a clear please and thank you is often enough.
 
 Viele Höflichkeiten sind hier einfach direkter formuliert, aber nicht unfreundlich gemeint.
 : Many courtesies are simply phrased more directly here, but they aren't meant unkindly.
 
 Auch die Körpersprache ist anders und das merke ich besonders beim Händeschütteln.
-: Body language is different too, and I notice that especially when shaking hands.
+: Body language is different too and I notice that especially when shaking hands.
 
 In Deutschland ist Blickkontakt beim Anstoßen wichtig, sonst bringt es angeblich Pech.
 : In Germany eye contact matters when you clink glasses, otherwise it supposedly brings bad luck.
@@ -170,7 +170,7 @@ Ich habe oft unterbrochen, weil ich in Australien gewohnt war, dass man sich ins
 : I often interrupted because in Australia I was used to people talking over each other.
 
 Hier wartet man meistens, bis der andere fertig ist. Das finde ich eigentlich ganz angenehm.
-: Here people mostly wait until the other person has finished, and I actually find that quite pleasant.
+: Here people mostly wait until the other person has finished and I actually find that quite pleasant.
 
 Eine gute Unterhaltung braucht Fragen, Geduld und ein bisschen Humor.
 : A good conversation needs questions, patience and a little humour.

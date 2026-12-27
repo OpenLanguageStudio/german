@@ -90,7 +90,7 @@ Das ist keine leichte Wahl.
 
 ## Comparing the options
 
-Each option has pluses and minuses. A trade-off is said with *dafür*: *Mehr Geld, dafür weniger Freizeit* means "more money, but in return less free time". *Während* sets two options side by side, "whereas", as in [Contrast connectors](#b2-grammar-konnektor-waehrend). *Weder … noch …* rules both out, and is in [Two-part connectors](#b1-grammar-zweiteilige-konnektoren) {level}`B1`. A "what if" is *Wenn ich … nehme, hätte ich …*.
+Each option has pluses and minuses. A trade-off is said with *dafür*: *Mehr Geld, dafür weniger Freizeit* means "more money, but in return less free time". *Während* sets two options side by side, "whereas", as in [Contrast connectors](#b2-grammar-konnektor-waehrend). *Weder … noch …* rules both out and is in [Two-part connectors](#b1-grammar-zweiteilige-konnektoren) {level}`B1`. A "what if" is *Wenn ich … nehme, hätte ich …*.
 
 | Phrase | Notes |
 |---|---|
@@ -232,7 +232,7 @@ Darüber entscheide ich, wenn ich mehr weiß.
 
 ## Being torn
 
-Admitting doubt is normal, and German has several ways. *Ich schwanke noch zwischen … und …* is the direct one. *Ich bin hin- und hergerissen* is warmer and says the pull goes both ways. *Die Entscheidung fällt mir schwer* is a calm, factual way to say it is hard. *Zwischen* names the two options and takes the {term}`dative case` here: *zwischen dem Job und dem Studium*.
+Admitting doubt is normal and German has several ways. *Ich schwanke noch zwischen … und …* is the direct one. *Ich bin hin- und hergerissen* is warmer and says the pull goes both ways. *Die Entscheidung fällt mir schwer* is a calm, factual way to say it is hard. *Zwischen* names the two options and takes the {term}`dative case` here: *zwischen dem Job und dem Studium*.
 
 | Phrase | Notes |
 |---|---|

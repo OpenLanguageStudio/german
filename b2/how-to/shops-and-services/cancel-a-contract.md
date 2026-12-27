@@ -20,7 +20,7 @@ The questions that come before a contract are in [Ask about a contract](#b2-how-
 
 ## Giving notice
 
-The verb is *kündigen*, and the noun is *die Kündigung*. The cancellation comes first, said plainly, and the date follows. *Fristgerecht* means within the notice period. *Zum nächstmöglichen Zeitpunkt* means at the earliest date the contract allows, which is the safe wording when the exact date is unknown.
+The verb is *kündigen* and the noun is *die Kündigung*. The cancellation comes first, said plainly, and the date follows. *Fristgerecht* means within the notice period. *Zum nächstmöglichen Zeitpunkt* means at the earliest date the contract allows, which is the safe wording when the exact date is unknown.
 
 | Phrase | Notes |
 |---|---|
@@ -86,7 +86,7 @@ Können Sie die Kündigung gleich aufnehmen?
 
 ## Notice and dates
 
-When the contract really ends depends on the notice period, so the first question is about the earliest possible date. *Zu wann kann ich frühestens kündigen?* is that question. The answer usually comes as a date with *bis*, and the customer can say the same sentence back to check it.
+When the contract really ends depends on the notice period, so the first question is about the earliest possible date. *Zu wann kann ich frühestens kündigen?* is that question. The answer usually comes as a date with *bis* and the customer can say the same sentence back to check it.
 
 | Phrase | Notes |
 |---|---|
@@ -261,7 +261,7 @@ A cancellation by phone is only as good as the paper behind it. The confirmation
 | {stack}`Die Kündigung muss schriftlich erfolgen. \| The cancellation has to be made in writing.` | staff: *erfolgen* is formal for "to be made" |
 
 :::{culture-note}
-Many providers want the cancellation in writing, by letter, email or an online form, and a phone call may not be enough. This depends on the provider and the contract, and the rules change. Ask whether the call counts, and ask for the confirmation either way.
+Many providers want the cancellation in writing, by letter, email or an online form, and a phone call may not be enough. This depends on the provider and the contract and the rules change. Ask whether the call counts and ask for the confirmation either way.
 :::
 
 :::{audio-examples}

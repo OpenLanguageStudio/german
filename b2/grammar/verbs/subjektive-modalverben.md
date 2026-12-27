@@ -15,10 +15,10 @@ myst:
 (b2-grammar-verbs-subjektive-modalverben)=
 # Guesses & claims
 
-Modal verbs for assumptions and claims: *müssen, können, sollen* and *wollen* have a second meaning. It says how sure the speaker is, or whose claim a sentence is.
+Modal verbs for assumptions and claims: *müssen, können, sollen* and *wollen* have a second meaning. It says how sure the speaker is or whose claim a sentence is.
 
 <!-- OL-W7 bent: the body names the target-title term subjektive Modalverben once, so the keyword a learner searches for is on the page (OL-W29; Lex's decision in b2-decisions.md) -->
-The first meaning is the one from A1: *Er muss heute arbeiten* says that he has to work. The second meaning is a conclusion: *Er muss krank sein* says that the speaker is almost sure he is ill. The verb is the same, and only the context shows which meaning is meant. German calls this use *subjektive Modalverben*, as in the following example,
+The first meaning is the one from A1: *Er muss heute arbeiten* says that he has to work. The second meaning is a conclusion: *Er muss krank sein* says that the speaker is almost sure he is ill. The verb is the same and only the context shows which meaning is meant. German calls this use *subjektive Modalverben*, as in the following example,
 
 :::{ol-examples}
 :presenters: sarah
@@ -36,7 +36,7 @@ Er {verb}`muss` krank {verb}`sein`, er hat nicht angerufen.
 (b2-grammar-verbs-subjektive-modalverben-assumptions)=
 ## Guesses
 
-At B1, *könnte, dürfte* and *müsste* already made a softer guess about the present, and *wird wohl* did the same in the {term}`future tense`. *Müssen* and *können* draw a conclusion from what the speaker can see, hear or know. *Müssen* works like "must" in English, and *können* like "may" or, with *nicht*, "can't". The verb that follows is mostly *sein*, *haben* or another verb for a state, because a guess is about how things are.
+At B1, *könnte, dürfte* and *müsste* already made a softer guess about the present, and *wird wohl* did the same in the {term}`future tense`. *Müssen* and *können* draw a conclusion from what the speaker can see, hear or know. *Müssen* works like "must" in English and *können* like "may" or, with *nicht*, "can't". The verb that follows is mostly *sein*, *haben* or another verb for a state, because a guess is about how things are.
 
 ### *müssen*
 
@@ -102,7 +102,7 @@ Hier muss es eine Apotheke geben, da vorne ist ein rotes A.
 :::{subtitle} possible, impossible
 :::
 
-*Können* says that something is possible, and *nicht können* says that it is impossible, because the speaker knows a reason. *Es kann sein, dass …* is a fixed way to say "perhaps". *Das kann nicht stimmen* is stronger than "I don't think so". It means that the speaker has a reason to rule it out,
+*Können* says that something is possible and *nicht können* says that it is impossible, because the speaker knows a reason. *Es kann sein, dass …* is a fixed way to say "perhaps". *Das kann nicht stimmen* is stronger than "I don't think so". It means that the speaker has a reason to rule it out,
 
 :::{ol-examples}
 :presenters: tobias
@@ -157,7 +157,7 @@ Der Fehler kann auch an mir liegen.
 (b2-grammar-verbs-subjektive-modalverben-claims)=
 ## Claims
 
-*Sollen* and *wollen* do not say how sure the speaker is. They say who made the claim. The speaker passes it on and keeps distance, and often doubts it.
+*Sollen* and *wollen* do not say how sure the speaker is. They say who made the claim. The speaker passes it on and keeps distance and often doubts it.
 
 ### *sollen*
 
@@ -221,7 +221,7 @@ Die Mieten sollen bald steigen.
 :::{subtitle} what someone says about themselves
 :::
 
-*Wollen* in this meaning is "claims to". The claim comes from the person it is about, and the speaker doubts it. *Sie will nichts gesehen haben* means that she says she saw nothing, and the speaker doubts it. The verb after it is usually a past infinitive, which the next section explains. With a present infinitive, the claim is about a state or an ability,
+*Wollen* in this meaning is "claims to". The claim comes from the person it is about and the speaker doubts it. *Sie will nichts gesehen haben* means that she says she saw nothing and the speaker doubts it. The verb after it is usually a past infinitive, which the next section explains. With a present infinitive, the claim is about a state or an ability,
 
 :::{ol-examples}
 :presenters: tobias
@@ -275,7 +275,7 @@ Der Verkäufer will der Besitzer des Hauses sein.
 
 ## Guesses & claims about the past
 
-For the past, the modal verb stays in the present, and the main verb becomes a past infinitive: the {term}`past participle` + *haben* or *sein*. *Er muss krank gewesen sein* means "he must have been ill". The modal verb carries the meaning and the person, and the past infinitive stands at the end of a {term}`main clause`,
+For the past, the modal verb stays in the present, and the main verb becomes a past infinitive: the {term}`past participle` + *haben* or *sein*. *Er muss krank gewesen sein* means "he must have been ill". The modal verb carries the meaning and the person and the past infinitive stands at the end of a {term}`main clause`,
 
 :::{ol-examples}
 :presenters: sarah
@@ -283,7 +283,7 @@ Er {verb}`muss` krank {verb}`gewesen sein`.
 : He must have been ill.
 :::
 
-In a {term}`subordinate clause` all three parts stand at the end, and the modal verb comes last,
+In a {term}`subordinate clause` all three parts stand at the end and the modal verb comes last,
 
 :::{ol-examples}
 :presenters: sarah
@@ -405,12 +405,12 @@ Er wird den Termin wohl vergessen haben.
 
 ## Objective or subjective: telling them apart
 
-Context decides. *Er muss heute arbeiten* talks about a duty, and *Er muss krank sein* draws a conclusion. A past infinitive after the modal verb almost always means the second meaning. The past of the A1 meaning is *musste arbeiten* or *hat arbeiten müssen*, not *muss gearbeitet haben*. The negative helps too: *nicht müssen* means "need not" (A1), and *nicht können* is the negative of the guess. Words such as *wohl*, *bestimmt* and *anscheinend* also point to the second meaning.
+Context decides. *Er muss heute arbeiten* talks about a duty and *Er muss krank sein* draws a conclusion. A past infinitive after the modal verb almost always means the second meaning. The past of the A1 meaning is *musste arbeiten* or *hat arbeiten müssen*, not *muss gearbeitet haben*. The negative helps too: *nicht müssen* means "need not" (A1) and *nicht können* is the negative of the guess. Words such as *wohl*, *bestimmt* and *anscheinend* also point to the second meaning.
 
 ## Summary
 
 :::{important}
-*Er soll reich sein* means that people say he is rich. It does not mean "he should be rich". *Sollen* and *wollen* tell you whose claim it is, and *müssen* and *können* tell you how sure the speaker is.
+*Er soll reich sein* means that people say he is rich. It does not mean "he should be rich". *Sollen* and *wollen* tell you whose claim it is and *müssen* and *können* tell you how sure the speaker is.
 :::
 
 :::{admonition} Key points
@@ -426,7 +426,7 @@ Context decides. *Er muss heute arbeiten* talks about a duty, and *Er muss krank
 :::{admonition} Common mistakes
 :class: caution
 
-- **Reading *sollen* as "should".** In *Er soll sehr reich sein*, the claim comes from other people. For "should", German uses *sollte*: *Er sollte mehr schlafen*.
+- *\*Er soll mehr schlafen* meaning a claim → Er **sollte** mehr schlafen: *soll* passes on a claim. "Should" is *sollte*.
 :::
 
 ## Related articles

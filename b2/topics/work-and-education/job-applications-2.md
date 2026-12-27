@@ -133,13 +133,13 @@ Die Probezeit dauert in den meisten Firmen sechs Monate.
 : The probation period lasts six months in most firms.
 
 In der Probezeit kann man schneller kündigen und das gilt für beide Seiten.
-: During probation you can give notice more quickly, and that applies to both sides.
+: During probation you can give notice more quickly and that applies to both sides.
 
 Ich habe keine Angst vor der Probezeit, weil ich gern zeige, was ich kann.
 : I'm not afraid of the probation period, because I like to show what I can do.
 
 Wichtig ist auch das Gehalt und darüber spricht man am Ende des Gesprächs.
-: The salary is important too, and you talk about it at the end of the interview.
+: The salary is important too and you talk about it at the end of the interview.
 
 Meine Gehaltsvorstellung habe ich vorher mit anderen Absolventen verglichen.
 : I compared my salary expectation with other graduates beforehand.
@@ -157,7 +157,7 @@ Man hat mir geraten, in Ruhe zu verhandeln und nicht gleich Ja zu sagen.
 : I was advised to negotiate calmly and not say yes straight away.
 
 Bei Anpfiff habe ich über meinen Stundenlohn verhandelt und das hat geklappt.
-: At Anpfiff I negotiated my hourly wage, and it worked.
+: At Anpfiff I negotiated my hourly wage and it worked.
 
 Als Berufseinsteiger hofft man auf einen Aufstieg, aber der kommt nicht von allein.
 : As a career starter you hope for promotion, but it doesn't come by itself.
@@ -178,7 +178,7 @@ Als Referenz kann ich meinen Chef bei Anpfiff nennen, der mich gut kennt.
 : As a reference I can name my boss at Anpfiff, who knows me well.
 
 Ein Arbeitszeugnis bekommt man am Ende eines Jobs und darin wird die Leistung bewertet.
-: You get an employer's reference letter at the end of a job, and your performance is assessed in it.
+: You get an employer's reference letter at the end of a job and your performance is assessed in it.
 
 Ein Arbeitszeugnis klingt freundlich, aber manche Sätze haben eine versteckte Bedeutung.
 : An employer's reference letter sounds friendly, but some sentences have a hidden meaning.
@@ -202,7 +202,7 @@ Wenn man mich nach meiner größten Stärke fragt, nenne ich lieber ein konkrete
 : If I'm asked about my biggest strength, I'd rather name a concrete project than a big word.
 
 Gestern habe ich mit Sam geübt und er hat mich nach meiner Schwäche gefragt.
-: Yesterday I practised with Sam, and he asked me about my weakness.
+: Yesterday I practised with Sam and he asked me about my weakness.
 
 Ich habe geantwortet, dass ich manchmal zu viele Dinge gleichzeitig anfange.
 : I answered that I sometimes start too many things at the same time.

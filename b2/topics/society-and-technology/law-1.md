@@ -58,7 +58,7 @@ Als Ingenieur lese ich lieber Pläne als Gesetze, aber ein bisschen Recht muss m
 : As an engineer I'd rather read plans than laws, but you have to know a little about the law in everyday life.
 
 Jeder Mensch hat Rechte und Pflichten und beides steht irgendwo geschrieben.
-: Everyone has rights and duties, and both are written down somewhere.
+: Everyone has rights and duties and both are written down somewhere.
 
 Zu den Pflichten gehört zum Beispiel, dass man Steuern zahlt und sich an die Verkehrsregeln hält.
 : Among the duties is, for example, that you pay taxes and keep to the traffic rules.
@@ -70,7 +70,7 @@ Neulich kam ein Bescheid vom Amt, in dem es um unsere Abfallgebühren ging.
 : The other day an official notice came from the authority, which was about our waste fees.
 
 Ein Bescheid ist eine amtliche Entscheidung und sie kommt immer schriftlich.
-: A Bescheid is an official decision, and it always comes in writing.
+: A Bescheid is an official decision and it always comes in writing.
 
 Am Ende des Briefs steht, wie man dagegen vorgehen kann.
 : At the end of the letter it says how you can take action against it.
@@ -79,10 +79,10 @@ In vielen Fällen kann man gegen einen Bescheid Widerspruch einlegen, aber nur i
 : In many cases you can lodge an objection against an official notice, but only within a deadline.
 
 Die Frist steht im Brief und man sollte sie auf keinen Fall verpassen.
-: The deadline is in the letter, and you should on no account miss it.
+: The deadline is in the letter and you should on no account miss it.
 
 Ich habe in meinem Leben erst einmal Widerspruch eingelegt und das war nicht schwer.
-: In my life I have only lodged an objection once, and that was not difficult.
+: In my life I have only lodged an objection once and that was not difficult.
 
 Ein Widerspruch muss schriftlich begründet werden.
 : An objection has to be justified in writing.
@@ -103,7 +103,7 @@ Eine Verordnung ist eine Regel, die die Verwaltung auf der Grundlage eines Geset
 : A regulation is a rule that the administration issues on the basis of a law.
 
 Ein Paragraf ist ein Abschnitt in einem Gesetz und man schreibt ihn mit dem Zeichen §.
-: A Paragraf is a section in a law, and it is written with the sign §.
+: A Paragraf is a section in a law and it is written with the sign §.
 
 Wer wissen will, was erlaubt ist, muss manchmal den Paragrafen selbst lesen.
 : Whoever wants to know what is allowed sometimes has to read the section itself.
@@ -112,7 +112,7 @@ Meine Frau Lina ist da geduldiger als ich und liest solche Briefe zweimal.
 : My wife Lina is more patient than me about that and reads such letters twice.
 
 Ein Verfahren beginnt oft mit einem einzigen Schreiben und es kann Monate dauern.
-: A procedure often begins with a single letter, and it can take months.
+: A procedure often begins with a single letter and it can take months.
 
 Wenn man mit einer Entscheidung nicht einverstanden ist, kann man auch klagen.
 : If you do not agree with a decision, you can also take legal action.
@@ -124,16 +124,16 @@ Das Gericht hat nach langer Prüfung entschieden, dass die Stadt etwas ändern m
 : After a long examination the court has decided that the city has to change something.
 
 Ein Urteil ist die Entscheidung eines Gerichts und es steht in einem langen Dokument.
-: A judgement is the decision of a court, and it is set out in a long document.
+: A judgement is the decision of a court and it is set out in a long document.
 
 Ein Urteil ist nicht immer das Ende: Oft kann man es von einem höheren Gericht prüfen lassen.
 : A judgement is not always the end: often you can have it reviewed by a higher court.
 
 Ich bin kein Jurist und was ich sage, ist keine Rechtsberatung.
-: I am not a lawyer, and what I say is not legal advice.
+: I am not a lawyer and what I say is not legal advice.
 
 Ein früherer Nachbar hat gegen seinen Vermieter geklagt und das Verfahren hat zwei Jahre gedauert.
-: A former neighbour took his landlord to court, and the proceedings lasted two years.
+: A former neighbour took his landlord to court and the proceedings lasted two years.
 
 Wer klagt, braucht gute Gründe und meistens viel Geduld.
 : Whoever sues needs good reasons and, most of the time, a lot of patience.
@@ -151,7 +151,7 @@ In meinem Beruf spielt die Haftung eine große Rolle, denn ein Fehler bei der Pl
 : In my job liability plays a big role, because a mistake in planning a system can become expensive.
 
 Deshalb dokumentiere ich jeden Schritt und das hat mir schon oft geholfen.
-: That's why I document every step, and that has already helped me often.
+: That's why I document every step and that has already helped me often.
 
 Das Wichtigste bei Behörden: alles schriftlich, alles mit Datum und immer eine Kopie behalten.
 : The most important thing with authorities: everything in writing, everything with a date, and always keep a copy.
@@ -190,7 +190,7 @@ Trotzdem ist nicht jede Entscheidung einer Behörde richtig.
 : Still, not every decision of an authority is right.
 
 Auch Beamte machen Fehler und dafür gibt es ein Verfahren, mit dem man sie korrigieren kann.
-: Civil servants make mistakes too, and for that there is a procedure with which you can correct them.
+: Civil servants make mistakes too and for that there is a procedure with which you can correct them.
 
 Ein faires Verfahren bedeutet, dass beide Seiten gehört werden.
 : A fair procedure means that both sides are heard.

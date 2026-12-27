@@ -207,7 +207,7 @@ Das überrascht mich, ehrlich gesagt.
 
 ## Contradicting
 
-Contradiction needs a frame that keeps the tone even. *Da muss ich Ihnen widersprechen* is firm and polite, and *Das würde ich so nicht sagen* is the everyday way. *Davon bin ich nicht überzeugt* states a lack of conviction and leaves the door open. *Ich würde eher sagen, …* offers a different version instead of rejecting the first.
+Contradiction needs a frame that keeps the tone even. *Da muss ich Ihnen widersprechen* is firm and polite and *Das würde ich so nicht sagen* is the everyday way. *Davon bin ich nicht überzeugt* states a lack of conviction and leaves the door open. *Ich würde eher sagen, …* offers a different version instead of rejecting the first.
 
 :::{important}
 *Das ist falsch* and *Das ist doch Unsinn* sound blunt to a colleague or a stranger and often end the conversation. *Das würde ich so nicht sagen* says the same thing with far less friction.

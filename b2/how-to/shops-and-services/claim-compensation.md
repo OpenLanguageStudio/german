@@ -20,7 +20,7 @@ A first complaint comes before this. *Ich möchte mich beschweren* is in [Make a
 
 ## Stating the claim
 
-*Zustehen* is the verb of a claim: what a person is owed. *Mir steht … zu* names the thing owed, and it sounds firm without being rude. *Der Schadensersatz* is money for damage. *Die Miete mindern* means to reduce the rent because the flat has a defect.
+*Zustehen* is the verb of a claim: what a person is owed. *Mir steht … zu* names the thing owed and it sounds firm without being rude. *Der Schadensersatz* is money for damage. *Die Miete mindern* means to reduce the rent because the flat has a defect.
 
 | Phrase | Notes |
 |---|---|
@@ -138,7 +138,7 @@ Ich habe Sie am 3. März schriftlich auf den Mangel hingewiesen.
 
 ## Deadline and consequences
 
-After the evidence comes the deadline. *Ich setze Ihnen eine Frist bis …* gives a date, and *Andernfalls sehe ich mich gezwungen, …* says what follows if it passes. *Andernfalls* means "otherwise". After *gezwungen* comes a *zu* phrase with a noun-verb phrase such as *Schritte einleiten*, which is covered in [Noun-verb phrases](#b2-grammar-nomen-verb-verbindungen). *Ich wende mich an die Verbraucherzentrale* and *Ich behalte mir rechtliche Schritte vor* come last. A threat only works when it is meant, so it names only a step that will really be taken.
+After the evidence comes the deadline. *Ich setze Ihnen eine Frist bis …* gives a date and *Andernfalls sehe ich mich gezwungen, …* says what follows if it passes. *Andernfalls* means "otherwise". After *gezwungen* comes a *zu* phrase with a noun-verb phrase such as *Schritte einleiten*, which is covered in [Noun-verb phrases](#b2-grammar-nomen-verb-verbindungen). *Ich wende mich an die Verbraucherzentrale* and *Ich behalte mir rechtliche Schritte vor* come last. A threat only works when it is meant, so it names only a step that will really be taken.
 
 | Phrase | Notes |
 |---|---|
@@ -244,7 +244,7 @@ Mehr kann ich Ihnen nicht entgegenkommen.
 : I can't meet you any further than that.
 
 Das ist mein Vorschlag und dabei bleibe ich.
-: That is my proposal, and I'm sticking to it.
+: That is my proposal and I'm sticking to it.
 
 Wenn Sie mir so entgegenkommen, ist die Sache für mich erledigt.
 : If you meet me like that, the matter is settled for me.
@@ -260,7 +260,7 @@ The replies are cautious. Staff rarely agree on the spot, because they have to c
 | {stack}`Wir bieten Ihnen … als Kulanzleistung an. \| We're offering you … as a goodwill payment.` | staff: *die Kulanzleistung*; often with *ohne Anerkennung einer Rechtspflicht* |
 
 :::{tip}
-Firm and polite works better than angry. Keep to the facts and the dates, and put any threat last.
+Firm and polite works better than angry. Keep to the facts and the dates and put any threat last.
 :::
 
 :::{audio-examples}
@@ -313,7 +313,7 @@ Ihre Beschwerde ist bei uns eingegangen.
 :::{admonition} Key points
 :class: note
 
-- *Mir steht … zu* names what you are owed. *Der Schadensersatz* is money for damage, and *die Miete mindern* reduces the rent.
+- *Mir steht … zu* names what you are owed. *Der Schadensersatz* is money for damage and *die Miete mindern* reduces the rent.
 - *Aufgrund* plus the genitive gives the reason. *Ich habe alles mit Fotos dokumentiert* backs it up.
 - *Ich setze Ihnen eine Frist bis …* sets the deadline. *Andernfalls sehe ich mich gezwungen, …* says what follows.
 - *Ich wende mich an die Verbraucherzentrale* and *Ich behalte mir rechtliche Schritte vor* come last.

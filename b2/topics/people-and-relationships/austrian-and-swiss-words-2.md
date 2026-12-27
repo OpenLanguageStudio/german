@@ -57,7 +57,7 @@ Unterwegs sammle ich Wörter für Essen, Wohnung und Alltag.
 : On the way I collect words for food, the home and everyday life.
 
 Auf dem Markt in Wien sagt man Topfen und in Deutschland sagt man Quark.
-: At the market in Vienna people say Topfen, and in Germany they say Quark.
+: At the market in Vienna people say Topfen and in Germany they say Quark.
 
 Ein Topfenstrudel ist also ein Strudel mit Quark.
 : A Topfenstrudel is therefore a strudel with quark.
@@ -141,10 +141,10 @@ Der Estrich ist in der Schweiz ein Dachboden, den man oft zum Lagern benutzt.
 : In Switzerland the Estrich is an attic that people often use for storage.
 
 In Deutschland sagt man Dachboden und mit Estrich meint man dort meist den Boden im Neubau.
-: In Germany people say Dachboden, and Estrich there mostly means the floor screed in a new build.
+: In Germany people say Dachboden and Estrich there mostly means the floor screed in a new build.
 
 Randen sind in der Schweiz Rote Bete und sie sind im Herbst überall auf dem Markt.
-: Randen are Rote Bete in Switzerland, and in autumn they are everywhere at the market.
+: Randen are Rote Bete in Switzerland and in autumn they are everywhere at the market.
 
 Ein Randensalat ist also ein Rote-Bete-Salat.
 : A Randensalat is therefore a beetroot salad.
@@ -165,7 +165,7 @@ Wer in der Schweiz ein Auto mietet, zeigt den Führerausweis, in Deutschland den
 : Anyone renting a car in Switzerland shows the Führerausweis, in Germany the Führerschein.
 
 Rahm ist in der Schweiz die Sahne und man isst ihn zum Beispiel auf Beeren.
-: In Switzerland Rahm is cream, and you have it, for example, on berries.
+: In Switzerland Rahm is cream and you have it, for example, on berries.
 
 Im Café in Bern habe ich Kaffee mit Rahm bestellt, in Berlin hätte ich Kaffee mit Sahne bestellt.
 : In the café in Bern I ordered coffee with Rahm, in Berlin I would have ordered coffee with Sahne.
@@ -180,7 +180,7 @@ Mein Tipp: Hört gut zu und fragt nach, wenn ihr ein Wort nicht versteht.
 : My tip: listen closely and ask when you don't understand a word.
 
 Die meisten Menschen erklären es gern und oft kommt ein ganzes Gespräch daraus.
-: Most people are happy to explain it, and often a whole conversation comes out of it.
+: Most people are happy to explain it and often a whole conversation comes out of it.
 
 In Österreich sagt man Marille, in der Schweiz sagt man dazu meistens Aprikose.
 : In Austria people say Marille, in Switzerland they mostly say Aprikose.

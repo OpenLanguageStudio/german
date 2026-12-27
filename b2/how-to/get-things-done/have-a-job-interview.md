@@ -16,7 +16,7 @@ myst:
 
 A job interview in German is a conversation with a set order. The interviewer asks why the candidate applied, what they bring and what their weaknesses are.
 
-Later the talk turns to salary and a start date, and then the candidate asks their own questions. The facts of a CV, such as jobs held and courses taken, are in [Talk about education and career](#a2-how-to-talk-about-education-and-career) {level}`A2`. This page is about making a case and answering what comes back. Interviews use *Sie* throughout, and the interviewer's side is in its own section, so the candidate's lines and the interviewer's lines stay apart.
+Later the talk turns to salary and a start date and then the candidate asks their own questions. The facts of a CV, such as jobs held and courses taken, are in [Talk about education and career](#a2-how-to-talk-about-education-and-career) {level}`A2`. This page is about making a case and answering what comes back. Interviews use *Sie* throughout and the interviewer's side is in its own section, so the candidate's lines and the interviewer's lines stay apart.
 
 ## Background and motivation
 
@@ -301,10 +301,10 @@ Wir melden uns in der nächsten Woche bei Ihnen.
 
 ## Salary, start date and closing questions
 
-Near the end, two practical points come up. *Ich stelle mir ein Bruttojahresgehalt von … vor* names a salary, and *Ich habe eine Kündigungsfrist von … Monaten* says how soon the candidate can start. At the end the candidate asks questions too. *Wie sieht ein typischer Arbeitstag aus?* shows interest in the work. *Wann kann ich mit einer Rückmeldung rechnen?* asks about the next step.
+Near the end, two practical points come up. *Ich stelle mir ein Bruttojahresgehalt von … vor* names a salary and *Ich habe eine Kündigungsfrist von … Monaten* says how soon the candidate can start. At the end the candidate asks questions too. *Wie sieht ein typischer Arbeitstag aus?* shows interest in the work. *Wann kann ich mit einer Rückmeldung rechnen?* asks about the next step.
 
 :::{culture-note}
-In Germany a salary is usually given as gross per year (*brutto*). The notice period (*die Kündigungsfrist*) is at least four weeks by law, and many contracts set three months.
+In Germany a salary is usually given as gross per year (*brutto*). The notice period (*die Kündigungsfrist*) is at least four weeks by law and many contracts set three months.
 :::
 
 | Phrase | Notes |

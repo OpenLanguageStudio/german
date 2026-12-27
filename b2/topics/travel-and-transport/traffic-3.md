@@ -55,7 +55,7 @@ myst:
 :tags: travel
 
 Ich fahre bei jedem Wetter mit dem Rad ins Büro und das ist nicht immer ungefährlich.
-: I ride my bike to the office in every kind of weather, and that isn't always without danger.
+: I ride my bike to the office in every kind of weather and that isn't always without danger.
 Jede Verkehrsregel gilt auch für Radfahrer, aber nicht alle halten sich daran.
 : Every traffic rule applies to cyclists too, but not all of them stick to it.
 Letzte Woche hat ein Autofahrer eine rote Ampel missachtet und ist einfach weitergefahren.
@@ -71,7 +71,7 @@ Seitdem halte ich immer genug Abstand zu abbiegenden Lastwagen.
 Beim Überholen ist der Abstand zu Radfahrern in der Stadt oft viel zu klein.
 : When overtaking, the distance to cyclists in the city is often far too small.
 Auf der rechten Spur parken viele Lieferwagen und ich muss ständig ausweichen.
-: Many delivery vans park in the right-hand lane, and I constantly have to swerve.
+: Many delivery vans park in the right-hand lane and I constantly have to swerve.
 Dabei ist neulich eine Radfahrerin gestürzt, weil sie einer Autotür ausgewichen ist.
 : Recently a cyclist fell while swerving to avoid a car door.
 Zum Glück ist der Sturz ohne schwere Verletzungen ausgegangen.
@@ -93,7 +93,7 @@ Für den Sachschaden brauche ich einen Kostenvoranschlag aus der Werkstatt.
 Viel schlimmer als ein Unfall ist die Unfallflucht.
 : Much worse than an accident is a hit-and-run.
 Ein Bekannter von mir wurde angefahren und der Fahrer hat Unfallflucht begangen.
-: An acquaintance of mine was hit, and the driver committed a hit-and-run.
+: An acquaintance of mine was hit and the driver committed a hit-and-run.
 Er hat sich das Kennzeichen gemerkt und ist sofort zur Polizei gegangen.
 : He remembered the licence plate and went straight to the police.
 Wer nach einem Unfall einfach wegfährt, begeht eine Straftat.

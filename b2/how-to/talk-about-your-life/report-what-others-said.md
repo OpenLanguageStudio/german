@@ -153,7 +153,7 @@ Der Arzt sagte, ich solle viel trinken.
 
 ## Passing on questions and requests
 
-A yes/no question becomes an *ob* {term}`clause`, and a question with a question word keeps that word. The verb goes last. A request uses *solle*. The verbs of asking are *fragen*, *wissen wollen*, *bitten* and *auffordern*.
+A yes/no question becomes an *ob* {term}`clause` and a question with a question word keeps that word. The verb goes last. A request uses *solle*. The verbs of asking are *fragen*, *wissen wollen*, *bitten* and *auffordern*.
 
 | Phrase | Notes |
 |---|---|
@@ -214,7 +214,7 @@ Der Lehrer bat, wir sollten leiser sein.
 
 ## Hearsay and doubtful claims
 
-*Soll … haben* reports what others say without saying whether it is true. *Will … haben* reports what the {term}`subject` claims about themselves, and the speaker has doubts. Both take the perfect {term}`infinitive` for something in the past and the plain infinitive for the present. The forms are in [Guesses & claims](#b2-grammar-verbs-subjektive-modalverben-claims).
+*Soll … haben* reports what others say without saying whether it is true. *Will … haben* reports what the {term}`subject` claims about themselves and the speaker has doubts. Both take the perfect {term}`infinitive` for something in the past and the plain infinitive for the present. The forms are in [Guesses & claims](#b2-grammar-verbs-subjektive-modalverben-claims).
 
 | Phrase | Notes |
 |---|---|
@@ -279,7 +279,7 @@ Sie will nie davon gewusst haben, aber das glaubt ihr keiner.
 
 ## Everyday speech
 
-In conversation, most people skip the Konjunktiv I and use the indicative. It is natural in speech, and *meinen* is the usual verb. The Konjunktiv I belongs to news reports, minutes and written accounts. The register is explained in [Indirect speech](#b2-grammar-indirekte-rede-spoken). When the speaker wants to make clear that the words are not their own, *Ich gebe nur wieder, was … gesagt hat* does that.
+In conversation, most people skip the Konjunktiv I and use the indicative. It is natural in speech and *meinen* is the usual verb. The Konjunktiv I belongs to news reports, minutes and written accounts. The register is explained in [Indirect speech](#b2-grammar-indirekte-rede-spoken). When the speaker wants to make clear that the words are not their own, *Ich gebe nur wieder, was … gesagt hat* does that.
 
 | Phrase | Notes |
 |---|---|

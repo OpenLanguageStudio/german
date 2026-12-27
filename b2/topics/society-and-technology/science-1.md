@@ -56,13 +56,13 @@ myst:
 :tags: science
 
 Ich lese jeden Morgen die Zeitung und am liebsten lese ich die Seiten über Wissenschaft.
-: I read the newspaper every morning, and I like reading the pages about science best.
+: I read the newspaper every morning and I like reading the pages about science best.
 
 Als Ingenieur arbeite ich mit Zahlen, aber die Forschung hat mich schon immer fasziniert.
 : As an engineer I work with numbers, but research has always fascinated me.
 
 Mein Fachgebiet war der Kraftwerksbau und von Medizin verstehe ich fast nichts.
-: My field was power plant construction, and I understand almost nothing about medicine.
+: My field was power plant construction and I understand almost nothing about medicine.
 
 Trotzdem lese ich gern, was Wissenschaftler in anderen Fachgebieten herausgefunden haben.
 : Still, I like reading what scientists in other fields have found out.
@@ -101,7 +101,7 @@ Nur dann kann ein anderes Labor das Experiment wiederholen.
 : Only then can another laboratory repeat the experiment.
 
 Im Alltag sagt man oft, etwas sei nur eine Theorie, und meint eine bloße Vermutung.
-: In everyday speech people often say something is only a theory, and mean a mere guess.
+: In everyday speech people often say something is only a theory and mean a mere guess.
 
 In der Wissenschaft ist eine Theorie viel mehr: Sie erklärt viele Beobachtungen auf einmal.
 : In science a theory is much more: it explains many observations at once.
@@ -155,10 +155,10 @@ Dort gab es eine öffentliche Vorlesung über Solarzellen.
 : There was a public lecture about solar cells there.
 
 Der Hörsaal war voll und viele Zuhörer mussten auf den Treppen sitzen.
-: The lecture hall was full, and many listeners had to sit on the stairs.
+: The lecture hall was full and many listeners had to sit on the stairs.
 
 Die Forschung an Solarzellen geht schnell voran und das freut mich als Ingenieur.
-: Research on solar cells is progressing fast, and as an engineer that pleases me.
+: Research on solar cells is progressing fast and as an engineer that pleases me.
 
 Je besser die Forschung wird, desto billiger kann der Strom werden.
 : The better research gets, the cheaper electricity can become.
@@ -191,7 +191,7 @@ In unserer Firma wird jede neue Anlage erst im Labor getestet.
 : In our company every new plant is first tested in the laboratory.
 
 Bei einem Versuch geht oft etwas schief und genau davon lernt man am meisten.
-: In an experiment something often goes wrong, and that is exactly what you learn the most from.
+: In an experiment something often goes wrong and that is exactly what you learn the most from.
 
 Als junger Ingenieur habe ich selbst viele Versuche durchgeführt und viele Fehler gemacht.
 : As a young engineer I carried out many experiments myself and made many mistakes.
