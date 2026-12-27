@@ -14,13 +14,13 @@ myst:
 (b2-how-to-understand-regional-speech)=
 # Understand regional speech
 
-To understand regional speech in German, it helps to recognise a small set of features that turn up all over the country. Shortened forms are everywhere. A few sounds mark Berlin and the north, and a few others the south. The forms on this page are for hearing. The standard German in the rest of the course is the form to speak, and it is understood everywhere.
+To understand regional speech in German, it helps to recognise a small set of features that turn up all over the country. Shortened forms are everywhere. A few sounds mark Berlin and the north and a few others the south. The forms on this page are for hearing. The standard German in the rest of the course is the form to speak and it is understood everywhere.
 
 Greetings such as *Moin*, *Grüß Gott* and *Servus* are in [Say hello and goodbye](#a1-how-to-say-hello-and-goodbye) {level}`A1`. Words that differ by region are in the Topics pack [Austrian and Swiss words](#b1-topics-austrian-and-swiss-words-1) {level}`B1`.
 
 ## Contractions everywhere
 
-People shorten common words in fast speech. These {term}`contraction`s go even further in German dialects. These forms are informal, and speakers use them with friends more than with strangers. Writing them in a formal letter would be out of place.
+People shorten common words in fast speech. These {term}`contraction`s go even further in German dialects. These forms are informal and speakers use them with friends more than with strangers. Writing them in a formal letter would be out of place.
 
 :::{important}
 These forms are to recognise, not to copy. Say the standard form yourself: it is always correct and everybody understands it.
@@ -326,7 +326,7 @@ Sagt man das nur hier in der Gegend?
 : Do people only say that around here?
 
 Sagt man das nur hier in der Gegend oder überall?
-: Do people only say that around here, or everywhere?
+: Do people only say that around here or everywhere?
 
 Sagt man das auch in Berlin?
 : Do people say that in Berlin too?

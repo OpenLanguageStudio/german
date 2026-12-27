@@ -75,7 +75,7 @@ Läuft der Vertrag nach zwei Jahren einfach aus?
 
 ## Costs and what is included
 
-The price on the poster is rarely the whole price. Two questions find the rest: what is already covered, and what could come on top. *Ist die Heizung im Preis inbegriffen?* asks about one item. *Mit welchen zusätzlichen Kosten muss ich rechnen?* asks about everything at once. *Wer trägt die Kosten für …?* settles who pays for a repair or a service.
+The price on the poster is rarely the whole price. Two questions find the rest: what is already covered and what could come on top. *Ist die Heizung im Preis inbegriffen?* asks about one item. *Mit welchen zusätzlichen Kosten muss ich rechnen?* asks about everything at once. *Wer trägt die Kosten für …?* settles who pays for a repair or a service.
 
 | Phrase | Notes |
 |---|---|
@@ -183,7 +183,7 @@ Was passiert, wenn ich den Vertrag nicht verlängere?
 
 ## Unclear wording
 
-Contracts are written in a formal style, and the wording is where the surprises hide. There are two ways to ask. *Was genau ist mit … gemeint?* is for a word, and *Verstehe ich das richtig, dass …?* says the sentence back in other words. *Steht das so im Vertrag?* checks that something said aloud is also on paper.
+Contracts are written in a formal style and the wording is where the surprises hide. There are two ways to ask. *Was genau ist mit … gemeint?* is for a word and *Verstehe ich das richtig, dass …?* says the sentence back in other words. *Steht das so im Vertrag?* checks that something said aloud is also on paper.
 
 Two patterns turn up in contract sentences again and again. *Sein* plus *zu* states a duty, what has to be done. *Sich lassen* states a possibility, what can be done. Both are covered in [Passive and its alternatives](#b2-grammar-passiv-und-passiversatzformen-sein-zu).
 
@@ -232,7 +232,7 @@ Steht das so im Vertrag?
 : Does it say that in the contract?
 
 Steht das so im Vertrag oder gilt das nur mündlich?
-: Does it say that in the contract, or does it only apply verbally?
+: Does it say that in the contract or does it only apply verbally?
 
 Steht die Zusage mit den zwei Gratismonaten auch im Vertrag?
 : Is the promise of the two free months in the contract too?
@@ -252,7 +252,7 @@ Hier steht: Der Vertrag lässt sich nur schriftlich kündigen.
 
 ## Before signing
 
-Nobody has to sign on the spot. Asking for time is normal, and a polite *Kann ich den Vertrag erst mal in Ruhe durchlesen?* is rarely refused. For a contract made at a distance, *Habe ich ein Widerrufsrecht?* asks whether the contract can still be taken back.
+Nobody has to sign on the spot. Asking for time is normal and a polite *Kann ich den Vertrag erst mal in Ruhe durchlesen?* is rarely refused. For a contract made at a distance, *Habe ich ein Widerrufsrecht?* asks whether the contract can still be taken back.
 
 | Phrase | Notes |
 |---|---|
@@ -324,7 +324,7 @@ Ich möchte das zuerst mit meiner Vermieterin besprechen.
 :::{admonition} Common mistakes
 :class: caution
 
-- Moving the verb after *wenn*: it goes to the end of the clause, and a {term}`separable verb` joins up again. It is *Was passiert, wenn ich **umziehe***, never *wenn ich ziehe um*.
+- *\*Was passiert, wenn ich ziehe um?* → Was passiert, wenn ich **umziehe**?: the verb goes to the end and a {term}`separable verb` joins up.
 :::
 
 ## Related articles

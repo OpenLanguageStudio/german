@@ -33,7 +33,7 @@ lina: Guten Tag, Haddad hier. Ich bin gestern von einer Pauschalreise zurückgek
 lukas: Einen Moment, ich rufe die Buchung auf. Worum geht es genau?
 : One moment, I'll bring up the booking. What exactly is it about?
 lina: Direkt neben dem Hotel war eine Baustelle und der Baulärm hat jeden Morgen um sieben angefangen. Außerdem war der Pool die ganze Woche geschlossen und einen Meerblick gab es auch nicht, obwohl ich ihn gebucht hatte.
-: Right next to the hotel there was a building site, and the construction noise started every morning at seven. On top of that the pool was closed all week, and there was no sea view either, although I had booked one.
+: Right next to the hotel there was a building site and the construction noise started every morning at seven. On top of that the pool was closed all week and there was no sea view either, although I had booked one.
 lukas: Das tut mir leid. Haben Sie das vor Ort gemeldet?
 : I'm sorry to hear that. Did you report it on site?
 lina: Selbstverständlich. Ich habe alles mit Fotos dokumentiert und gleich am ersten Tag die Reiseleitung informiert. Die Meldung wurde schriftlich aufgenommen.

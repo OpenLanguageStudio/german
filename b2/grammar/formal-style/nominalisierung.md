@@ -17,7 +17,7 @@ myst:
 
 Nominalisation turns a clause into a noun phrase, so one action becomes one noun. Formal German does this all the time.
 
-A report says *nach dem Abschluss des Studiums* (after completing the degree) where speech says *nachdem ich mein Studium abgeschlossen hatte*. English often keeps the verb here ("after I finished my degree"), and formal German often uses a noun. The verb becomes a noun, its {term}`subject` or {term}`object` moves behind it, and a connector becomes a {term}`preposition`. For example,
+A report says *nach dem Abschluss des Studiums* (after completing the degree) where speech says *nachdem ich mein Studium abgeschlossen hatte*. English often keeps the verb here ("after I finished my degree") and formal German often uses a noun. The verb becomes a noun, its {term}`subject` or {term}`object` moves behind it, and a connector becomes a {term}`preposition`. For example,
 
 :::{ol-examples}
 :presenters: maria
@@ -261,7 +261,7 @@ Die Beratung durch eine Lehrerin hilft den Schülern.
 
 ## The adverb becomes an adjective
 
-An {term}`adverb` describes a verb, and an adjective describes a noun. When the verb becomes a noun, the adverb becomes an adjective. It takes the [adjective endings](#a2-grammar-adjectives-adjektivendungen) {level}`A2`: *Die Preise steigen stark* becomes *der starke Anstieg der Preise*,
+An {term}`adverb` describes a verb and an adjective describes a noun. When the verb becomes a noun, the adverb becomes an adjective. It takes the [adjective endings](#a2-grammar-adjectives-adjektivendungen) {level}`A2`: *Die Preise steigen stark* becomes *der starke Anstieg der Preise*,
 
 :::{ol-examples}
 :presenters: arun
@@ -318,7 +318,7 @@ Eine sorgfältige Planung spart Zeit.
 
 ## Connectors become prepositions
 
-A {term}`clause` with a connector becomes a noun phrase with a preposition. The verb of the clause turns into a noun, and the preposition decides the case.
+A {term}`clause` with a connector becomes a noun phrase with a preposition. The verb of the clause turns into a noun and the preposition decides the case.
 
 | Connector | Preposition and case | Example |
 |---|---|---|
@@ -339,7 +339,7 @@ In a sentence, the noun phrase takes the place of the whole clause,
 : Despite the noise, she sleeps deeply.
 :::
 
-*Weil* becomes *wegen* with the genitive, as in [prepositions with the genitive](#b1-grammar-wegen-trotz) {level}`B1`. The formal prepositions *aufgrund* and *infolge* do the same job in writing, and [Formal genitive prepositions](#b2-grammar-praepositionen-mit-genitiv) teaches them.
+*Weil* becomes *wegen* with the genitive, as in [prepositions with the genitive](#b1-grammar-wegen-trotz) {level}`B1`. The formal prepositions *aufgrund* and *infolge* do the same job in writing and [Formal genitive prepositions](#b2-grammar-praepositionen-mit-genitiv) teaches them.
 
 :::{audio-examples}
 :track: b2/grammar/nominalisierung-connectors
@@ -404,7 +404,7 @@ A verb becomes a noun and a connector becomes a preposition. The subject or obje
 - Besides *-ung*, nouns from verbs end in *-e*, *-nis* or *-ion*, or have no ending: *die Folge*, *das Ergebnis*, *die Reaktion*, *der Anstieg*.
 - The subject follows the noun in the genitive: *die Reaktion des Körpers*.
 - The object follows in the genitive or with *von*: *der Bau des Kraftwerks*, *der Abbau von Stellen*.
-- The doer takes *durch*, and an adverb becomes an adjective: *die schnelle Prüfung der Unterlagen durch das Amt*.
+- The doer takes *durch* and an adverb becomes an adjective: *die schnelle Prüfung der Unterlagen durch das Amt*.
 - *Nachdem* becomes *nach*, *bevor* becomes *vor*, *wenn* becomes *bei*, *obwohl* becomes *trotz* and *um … zu* becomes *zu*.
 - Nominal style suits reports, letters, lectures and news. Speech and messages to friends stay verbal.
 :::

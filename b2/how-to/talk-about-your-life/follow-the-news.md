@@ -16,11 +16,11 @@ myst:
 
 To follow the news in German at normal speed, a listener needs to know how a bulletin is built and which frames come back. A radio or TV bulletin runs on a set pattern: a time call, headlines, short items with their sources, and then the weather and traffic.
 
-This page is about understanding. The tracks are written as a presenter would read them, and the notes explain each frame. Passing a story on and reacting to it, *In den Nachrichten kam, dass …* and *Laut …*, is in [Talk about the news](#b1-how-to-talk-about-the-news) {level}`B1`. All the stories here are invented.
+This page is about understanding. The tracks are written as a presenter would read them and the notes explain each frame. Passing a story on and reacting to it, *In den Nachrichten kam, dass …* and *Laut …*, is in [Talk about the news](#b1-how-to-talk-about-the-news) {level}`B1`. All the stories here are invented.
 
 ## How a bulletin is built
 
-A bulletin opens with the time and the word *Nachrichten*. Then come the headlines, short and often without a verb. The headline names the topic, and the full item follows. A bulletin has about five items, and each one starts with the main fact and then adds details.
+A bulletin opens with the time and the word *Nachrichten*. Then come the headlines, short and often without a verb. The headline names the topic and the full item follows. A bulletin has about five items and each one starts with the main fact and then adds details.
 
 | Phrase | Notes |
 |---|---|
@@ -152,7 +152,7 @@ Die Angaben ließen sich zunächst nicht bestätigen.
 
 ## What was said
 
-News reports pass on statements in the {term}`Konjunktiv I`. *Der Minister sagte, man werde die Regeln ändern* reports without confirming. *Werde* is the Konjunktiv I of *werden* and sounds like a formal "will". The same pattern carries *sei*, *habe* and *gebe*. A listener does not need to form it. Hearing a Konjunktiv I form such as *werde* or *sei* after a report verb is enough to know that these are someone else's words. The forms are in [Indirect speech](#b2-grammar-indirekte-rede), and passing on statements oneself is in [Report what others said](#b2-how-to-report-what-others-said).
+News reports pass on statements in the {term}`Konjunktiv I`. *Der Minister sagte, man werde die Regeln ändern* reports without confirming. *Werde* is the Konjunktiv I of *werden* and sounds like a formal "will". The same pattern carries *sei*, *habe* and *gebe*. A listener does not need to form it. Hearing a Konjunktiv I form such as *werde* or *sei* after a report verb is enough to know that these are someone else's words. The forms are in [Indirect speech](#b2-grammar-indirekte-rede) and passing on statements oneself is in [Report what others said](#b2-how-to-report-what-others-said).
 
 | Phrase | Notes |
 |---|---|
@@ -213,7 +213,7 @@ Die Behörde betonte, es bestehe keine Gefahr.
 
 ## What happened
 
-The event itself is often in formal {term}`nominal style`. *Der Vorfall ereignete sich gegen 14 Uhr* is the standard line for something that happened at about a time. *Ereignen* is a {term}`reflexive verb`. The passive with *wurde* is as common here as in [Talk about the news](#b1-how-to-talk-about-the-news) {level}`B1`, and its alternatives are in [Passive & its alternatives](#b2-grammar-passiv-und-passiversatzformen). Nouns replace verbs: a noun with a {term}`genitive <genitive case>` stands where a clause could. This is covered in [Nominalisation](#b2-grammar-nominalisierung-style).
+The event itself is often in formal {term}`nominal style`. *Der Vorfall ereignete sich gegen 14 Uhr* is the standard line for something that happened at about a time. *Ereignen* is a {term}`reflexive verb`. The passive with *wurde* is as common here as in [Talk about the news](#b1-how-to-talk-about-the-news) {level}`B1` and its alternatives are in [Passive & its alternatives](#b2-grammar-passiv-und-passiversatzformen). Nouns replace verbs: a noun with a {term}`genitive <genitive case>` stands where a clause could. This is covered in [Nominalisation](#b2-grammar-nominalisierung-style).
 
 | Phrase | Notes |
 |---|---|

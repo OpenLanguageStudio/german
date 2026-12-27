@@ -20,7 +20,7 @@ Getting a turn and interrupting, *Darf ich kurz etwas dazu sagen?* and *Lass mic
 
 ## Gaining time
 
-A hard question does not need an instant answer. *Wie soll ich sagen …* fills the pause while the speaker looks for a word. *Da muss ich kurz überlegen* announces a short think. *Das ist gar nicht so leicht zu beantworten* shows that the question has been taken seriously. The listener waits, and the turn stays with the speaker.
+A hard question does not need an instant answer. *Wie soll ich sagen …* fills the pause while the speaker looks for a word. *Da muss ich kurz überlegen* announces a short think. *Das ist gar nicht so leicht zu beantworten* shows that the question has been taken seriously. The listener waits and the turn stays with the speaker.
 
 | Phrase | Notes |
 |---|---|
@@ -275,7 +275,7 @@ Ich würde gern auch die Seite von Frau Haddad hören.
 
 ## Steering back to the point
 
-Discussions drift. *Wir kommen vom Thema ab* says so without blame, and *Zurück zur eigentlichen Frage: …* brings everybody back. The *Wir* includes the speaker, which keeps the tone friendly.
+Discussions drift. *Wir kommen vom Thema ab* says so without blame and *Zurück zur eigentlichen Frage: …* brings everybody back. The *Wir* includes the speaker, which keeps the tone friendly.
 
 | Phrase | Notes |
 |---|---|

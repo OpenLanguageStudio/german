@@ -65,13 +65,13 @@ lina: Dann nimm lieber den Weg über Treptow.
 tobias: Mach ich. Und wer bezahlt eigentlich die Radwege? Das habe ich vorhin nur halb mitbekommen.
 : Will do. And who is actually paying for the cycle lanes? I only half caught that earlier.
 lina: Der Senat hat gesagt, es werden vierzig Kilometer gebaut und die Anwohner werden früh informiert. Und die Kosten übernimmt das Land.
-: The Senate said forty kilometres will be built, and the residents will be informed early. And the state covers the costs.
+: The Senate said forty kilometres will be built and the residents will be informed early. And the state covers the costs.
 lukas: Zum Schluss: Wie erst jetzt bekannt wurde, bleibt die Schwimmhalle im Stadtteil bis zum Sommer geschlossen. Das teilte das Bezirksamt am Montag mit.
 : Finally: as has only now become known, the swimming pool in the district stays closed until summer. The district office announced that on Monday.
 tobias: Die Schwimmhalle auch noch. Gut, dann muss ich jetzt wirklich los. Ich nehme den Weg über Treptow und bin hoffentlich um halb neun da.
 : The swimming pool too. Good, then I really have to go now. I'll take the route via Treptow and hopefully I'll be there by half past eight.
 lina: Fahr vorsichtig und denk am Samstag an die Glätte.
-: Drive carefully, and think of the ice on Saturday.
+: Drive carefully and think of the ice on Saturday.
 :::
 
 ## What to listen for

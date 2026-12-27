@@ -90,7 +90,7 @@ Die Kollegin stellt eine wichtige Frage.
 
 ## Meaning not the noun's
 
-In some phrases the noun does not keep its own meaning, and the whole phrase has to be learned. *Infrage kommen* does not mean "come into question". It means "be an option". *Zur Sprache bringen* means "bring up" and *in Kauf nehmen* means "accept a drawback". A phrase like this is often the only natural way to say the idea,
+In some phrases the noun does not keep its own meaning and the whole phrase has to be learned. *Infrage kommen* does not mean "come into question". It means "be an option". *Zur Sprache bringen* means "bring up" and *in Kauf nehmen* means "accept a drawback". A phrase like this is often the only natural way to say the idea,
 
 :::{ol-examples}
 :presenters: sam
@@ -147,7 +147,7 @@ Wir ziehen Konsequenzen aus dem Fehler.
 
 ## Negating with *kein* or *nicht*
 
-The general rule is on the [negation page](#a1-grammar-sentence-structure-negation) {level}`A1`. With a noun-verb phrase, the phrase decides how it is negated. A phrase with an {term}`indefinite article` or no article takes *kein*: *eine Entscheidung treffen* becomes *keine Entscheidung treffen*, and *Rücksicht nehmen* becomes *keine Rücksicht nehmen*. A phrase built on a {term}`preposition` takes *nicht*, with or without an article. *Zur Verfügung stehen* becomes *nicht zur Verfügung stehen*, and *infrage kommen*, written as one word, still takes *nicht*,
+The general rule is on the [negation page](#a1-grammar-sentence-structure-negation) {level}`A1`. With a noun-verb phrase, the phrase decides how it is negated. A phrase with an {term}`indefinite article` or no article takes *kein*: *eine Entscheidung treffen* becomes *keine Entscheidung treffen* and *Rücksicht nehmen* becomes *keine Rücksicht nehmen*. A phrase built on a {term}`preposition` takes *nicht*, with or without an article. *Zur Verfügung stehen* becomes *nicht zur Verfügung stehen* and *infrage kommen*, written as one word, still takes *nicht*,
 
 :::{ol-examples}
 :presenters: sam
@@ -210,7 +210,7 @@ Das spielt für mich keine Rolle.
 :::{subtitle} put & be, bring & come
 :::
 
-Many phrases come in pairs. With *stellen* or *bringen* someone acts: *Ich stelle den Plan zur Diskussion* (I put the plan up for discussion). With *stehen* or *kommen* the result is there: *Der Plan steht zur Diskussion*. *Stehen* names a state, and *kommen* names the change that happens by itself: *Das Projekt kommt in Gang*,
+Many phrases come in pairs. With *stellen* or *bringen* someone acts: *Ich stelle den Plan zur Diskussion* (I put the plan up for discussion). With *stehen* or *kommen* the result is there: *Der Plan steht zur Diskussion*. *Stehen* names a state and *kommen* names the change that happens by itself: *Das Projekt kommt in Gang*,
 
 :::{ol-examples}
 :presenters: sam
@@ -270,7 +270,7 @@ Das Thema kommt morgen zur Sprache.
 
 ## Phrase or simple verb
 
-Written German, and meetings that follow a formal agenda, prefer the phrase: *eine Entscheidung treffen*, *zur Diskussion stellen*, *in Betracht ziehen*. The phrases make a speaker sound organised and careful when [taking part in a meeting](#b2-how-to-take-part-in-a-meeting). In speech between friends the simple verb is often more natural: *Wir entscheiden das später* instead of *Wir treffen die Entscheidung später*.
+Written German and meetings that follow a formal agenda, prefer the phrase: *eine Entscheidung treffen*, *zur Diskussion stellen*, *in Betracht ziehen*. The phrases make a speaker sound organised and careful when [taking part in a meeting](#b2-how-to-take-part-in-a-meeting). In speech between friends the simple verb is often more natural: *Wir entscheiden das später* instead of *Wir treffen die Entscheidung später*.
 
 Some phrases have no simple verb at all. *Infrage kommen* and *in Kauf nehmen* are used in speech and in writing. The phrase is also the form to use when the noun needs an adjective or a number, as in *zwei wichtige Entscheidungen treffen*. This is the same pull toward nouns as in [nominalisation](#b2-grammar-nominalisierung).
 

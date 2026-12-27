@@ -16,7 +16,7 @@ myst:
 
 An email about a turning point answers a friend's news first, then tells what an event meant to the writer. It ends with a wish to hear more.
 
-The email has three parts. First it comments on the friend's news and asks sympathetic questions, so the friend can see that the news was read. Then it tells what happened and, above all, what it meant. Last, it asks the friend to write again. At B1, [Telling a friend what happened](#b1-writing-email-informal-7) says what happened, and this email says what it meant. The feelings come with *als ob* and the {term}`Konjunktiv II`, as in [clauses with *als ob*](#b2-grammar-vergleichssaetze-als-ob). The catching-up phrases are in [Catching up with a friend](#b1-writing-email-informal-9), and the phrases for a friend's feelings are in [Share your feelings](#b1-how-to-share-your-feelings). The spoken side of the second part is [Say what an experience meant](#b2-how-to-say-what-an-experience-meant).
+The email has three parts. First it comments on the friend's news and asks sympathetic questions, so the friend can see that the news was read. Then it tells what happened and, above all, what it meant. Last, it asks the friend to write again. At B1, [Telling a friend what happened](#b1-writing-email-informal-7) says what happened, and this email says what it meant. The feelings come with *als ob* and the {term}`Konjunktiv II`, as in [clauses with *als ob*](#b2-grammar-vergleichssaetze-als-ob). The catching-up phrases are in [Catching up with a friend](#b1-writing-email-informal-9) and the phrases for a friend's feelings are in [Share your feelings](#b1-how-to-share-your-feelings). The spoken side of the second part is [Say what an experience meant](#b2-how-to-say-what-an-experience-meant).
 
 ## Building blocks
 
@@ -80,7 +80,7 @@ Roman
 :::{admonition} Common mistakes
 :class: caution
 
-- *Als* with the verb at the end for "as if": *Es war, als ich träumte* means "It was when I was dreaming". Use *als ob* with the verb last: *Es war, als ob ich träumte*. Or use *als* with the verb second: *Es war, als träumte ich*.
+- *\*Es war, als ich träumte.* → Es war, **als ob** ich träumte: *als* means "when". "As if" takes *als ob* or *als* with the verb second (*Es war, als träumte ich*).
 :::
 
 ## Related articles

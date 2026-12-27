@@ -84,8 +84,8 @@ Der Bus hat sich der Haltestelle genähert.
 Der Hund näherte sich dem Zaun vorsichtig.
 : The dog approached the fence carefully.
 
-Der Winter hatte sich genähert, und alle trugen schon Mützen.
-: Winter had approached, and everybody was already wearing hats.
+Der Winter hatte sich genähert und alle trugen schon Mützen.
+: Winter had approached and everybody was already wearing hats.
 
 Ich schäme mich für meine Note in Mathe.
 : I'm ashamed of my maths grade.

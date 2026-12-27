@@ -147,7 +147,7 @@ Misstrauen ist keine gute Basis.
 :::{subtitle} Präfixe in Fremdwörtern
 :::
 
-Words from Latin and Greek have their own negative prefixes. *In-* is the usual one (*inaktiv*, *inkorrekt*, *intolerant*), but it becomes *il-* before *l* and *ir-* before *r*: *illegal*, *irreal*. *A-* gives *atypisch* and *asozial*, and *des-*, *dis-* and *non-* give *desinteressiert*, *Disharmonie* and *nonverbal*. These words are mostly formal and common in news and reports,
+Words from Latin and Greek have their own negative prefixes. *In-* is the usual one (*inaktiv*, *inkorrekt*, *intolerant*), but it becomes *il-* before *l* and *ir-* before *r*: *illegal*, *irreal*. *A-* gives *atypisch* and *asozial* and *des-*, *dis-* and *non-* give *desinteressiert*, *Disharmonie* and *nonverbal*. These words are mostly formal and common in news and reports,
 
 :::{ol-examples}
 :presenters: emilia
@@ -207,7 +207,7 @@ Die Zahlen sind inkonsistent.
 :::{subtitle} without, free of & empty of
 :::
 
-All three suffixes say that something is missing, with a different feeling. The suffix *-los* means "without" and is neutral or negative: *arbeitslos*, *hilflos*. The suffix *-frei* means "free of" and often says that something unwanted is gone: *alkoholfrei*, *fehlerfrei*. The suffix *-leer* means "empty of" and fits places and content: *menschenleer*, *inhaltsleer*. Sometimes both *-los* and *-frei* exist. Then *schmerzlos* says that something causes no pain, and *schmerzfrei* says that someone feels none. For example,
+All three suffixes say that something is missing, with a different feeling. The suffix *-los* means "without" and is neutral or negative: *arbeitslos*, *hilflos*. The suffix *-frei* means "free of" and often says that something unwanted is gone: *alkoholfrei*, *fehlerfrei*. The suffix *-leer* means "empty of" and fits places and content: *menschenleer*, *inhaltsleer*. Sometimes both *-los* and *-frei* exist. Then *schmerzlos* says that something causes no pain and *schmerzfrei* says that someone feels none. For example,
 
 :::{ol-examples}
 :presenters: sarah

@@ -16,7 +16,7 @@ myst:
 
 To give a talk in German, the speaker frames a question, guides the audience through the parts and backs the points with figures. A conclusion and the audience's questions close it.
 
-At B2 the talk holds an argument together, with clear signals for where it goes. The basic frame is in [Give a short presentation](#b1-how-to-give-a-short-presentation) {level}`B1`: *Mein Thema ist …*, *Jetzt komme ich zu …* and *Haben Sie noch Fragen?* This page builds on it for a longer, more argued talk. Putting both sides of a question is in [Argue for and against](#b2-how-to-argue-for-and-against), and the listener's side is in [Follow a lecture](#b2-how-to-follow-a-lecture).
+At B2 the talk holds an argument together, with clear signals for where it goes. The basic frame is in [Give a short presentation](#b1-how-to-give-a-short-presentation) {level}`B1`: *Mein Thema ist …*, *Jetzt komme ich zu …* and *Haben Sie noch Fragen?* This page builds on it for a longer, more argued talk. Putting both sides of a question is in [Argue for and against](#b2-how-to-argue-for-and-against) and the listener's side is in [Follow a lecture](#b2-how-to-follow-a-lecture).
 
 ## Framing the question
 
@@ -158,7 +158,7 @@ Bevor ich zum Ergebnis komme, zeige ich noch eine Grafik.
 
 ## Figures and charts
 
-A B2 talk backs its claims with numbers. *Die Grafik zeigt …* introduces the chart, and the change is named with *gestiegen* or *gesunken*, with the size after *um*. *Sich verdoppeln* and *sich halbieren* mean "to double" and "to halve". A comparison uses *im Vergleich zu* plus the {term}`dative case`.
+A B2 talk backs its claims with numbers. *Die Grafik zeigt …* introduces the chart and the change is named with *gestiegen* or *gesunken*, with the size after *um*. *Sich verdoppeln* and *sich halbieren* mean "to double" and "to halve". A comparison uses *im Vergleich zu* plus the {term}`dative case`.
 
 The same ideas can be said with nouns: *Der Anstieg beträgt 20 Prozent* instead of *… ist um 20 Prozent gestiegen*. This is typical of formal speech and is in [Nominalisation](#b2-grammar-nominalisierung).
 
@@ -392,8 +392,8 @@ Hat das Ihre Frage beantwortet?
 :::{admonition} Common mistakes
 :class: caution
 
-- Putting the verb second after *ob*: *ob* opens a {term}`subordinate clause`, so the verb goes last. It is *Ich möchte der Frage nachgehen, ob sich das lohnt*, never *ob das lohnt sich*.
-- Using *steigen* with *haben*: *steigen* and *sinken* take *sein*. It is *Die Zahl **ist** gestiegen*, but *Die Zahl **hat** sich verdoppelt*.
+- *\*Ich will fragen, ob das lohnt sich.* → Ich will fragen, ob sich das **lohnt**: *ob* opens a {term}`subordinate clause`: the verb goes last.
+- *\*Die Zahl hat gestiegen.* → Die Zahl **ist** gestiegen: *steigen* and *sinken* take *sein*, but *sich verdoppeln* takes *haben*.
 :::
 
 ## Related articles

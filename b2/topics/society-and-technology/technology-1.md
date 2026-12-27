@@ -54,7 +54,7 @@ myst:
 :tags: science
 
 Ich arbeite als Softwareentwickler bei Anpfiff in Friedrichshain und Technik begeistert mich nach Feierabend genauso wie im Büro.
-: I work as a software developer at Anpfiff in Friedrichshain, and technology excites me after work just as much as in the office.
+: I work as a software developer at Anpfiff in Friedrichshain and technology excites me after work just as much as in the office.
 
 Wir haben eine App entwickelt, mit der man Fußballplätze buchen kann.
 : We have developed an app that you can use to book football pitches.
@@ -75,7 +75,7 @@ Man kann ihn mit einem Kochrezept vergleichen, nur dass der Computer sich genau 
 : You can compare it with a recipe, except that the computer sticks to it exactly.
 
 Die erste Version habe ich an einem Wochenende programmiert und sie war noch ziemlich schlecht.
-: I programmed the first version over a weekend, and it was still pretty bad.
+: I programmed the first version over a weekend and it was still pretty bad.
 
 Die Digitalisierung hat in den letzten Jahren fast jeden Beruf verändert.
 : Digitalisation has changed almost every profession in recent years.
@@ -96,7 +96,7 @@ Fortschritt in der Technik bedeutet nicht immer, dass alles einfacher wird.
 : Progress in technology does not always mean that everything gets easier.
 
 Oft ersetzt eine neue Lösung die alte und man muss alles neu lernen.
-: Often a new solution replaces the old one, and you have to learn everything again.
+: Often a new solution replaces the old one and you have to learn everything again.
 
 Roboter haben in Fabriken viele schwere Arbeiten ersetzt.
 : Robots have replaced a lot of heavy work in factories.
@@ -138,7 +138,7 @@ Manche Erfindung wird erst Jahre später richtig nützlich.
 : Some inventions only become really useful years later.
 
 Das Internet war zuerst ein Netzwerk für Forscher und heute benutzt es fast jeder.
-: The internet was at first a network for researchers, and today almost everybody uses it.
+: The internet was at first a network for researchers and today almost everybody uses it.
 
 Technologie ist nie gut oder schlecht: Es kommt darauf an, was man damit macht.
 : Technology is never good or bad: it depends on what you do with it.
@@ -150,10 +150,10 @@ Beim Deutschlernen helfe ich mir damit, aber ich traue ihr nicht blind.
 : When learning German I use it as a help, but I don't trust it blindly.
 
 Bei uns zu Hause saugt ein Roboter den Boden und Sarah findet das genauso praktisch wie unheimlich.
-: At our place a robot vacuums the floor, and Sarah finds that just as practical as it is eerie.
+: At our place a robot vacuums the floor and Sarah finds that just as practical as it is eerie.
 
 In der Medizin wird Technik schon lange eingesetzt und das finde ich gut.
-: In medicine technology has been used for a long time, and I think that's good.
+: In medicine technology has been used for a long time and I think that's good.
 
 Als Entwickler weiß ich aber auch: Jede Software hat Fehler, egal wie gut sie getestet wurde.
 : As a developer I also know, though: every piece of software has errors, no matter how well it was tested.
@@ -168,7 +168,7 @@ In Australien sind die Entfernungen riesig, deshalb ist dort die Technik für Te
 : In Australia the distances are huge, which is why the technology for phone and internet in the countryside is especially important there.
 
 Meine Eltern in Sydney rufen mich zum Frühstück an und die Verbindung ist fast so gut, als säßen sie im Nebenzimmer.
-: My parents in Sydney call me at breakfast, and the connection is almost as good as if they were sitting in the next room.
+: My parents in Sydney call me at breakfast and the connection is almost as good as if they were sitting in the next room.
 
 Vor zwanzig Jahren wäre das eine kleine Sensation gewesen.
 : Twenty years ago that would have been a small sensation.
@@ -201,10 +201,10 @@ Er lacht und sagt, am Ende brauche jeder Algorithmus trotzdem einen Menschen, de
 : He laughs and says that in the end every algorithm still needs a person who makes the coffee.
 
 Das ist leider wahr und meistens koche ich ihn.
-: Unfortunately that's true, and most of the time I make it.
+: Unfortunately that's true and most of the time I make it.
 
 Am Sonntag spielen wir Fußball und dann bleibt das Handy in der Tasche.
-: On Sunday we play football, and then the phone stays in the bag.
+: On Sunday we play football and then the phone stays in the bag.
 
 :::
 

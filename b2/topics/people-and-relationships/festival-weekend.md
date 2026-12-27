@@ -40,7 +40,7 @@ lana: Danke, Papa. Wir sind zu fünft, alle aus dem Team. Wir zelten auf dem Cam
 lina: Ein Sanitätsdienst beruhigt mich nicht. Ich habe da noch Bedenken: Du bist sechzehn, drei Nächte im Zelt, große Menschenmengen.
 : A first-aid service doesn't reassure me. I still have concerns: you're sixteen, three nights in a tent, big crowds.
 lana: Aber ihr kennt doch meine Freundinnen und ihr wisst, dass ich vernünftig bin.
-: But you know my friends, and you know I'm sensible.
+: But you know my friends and you know I'm sensible.
 lina: Das weiß ich. Trotzdem ist eines für mich nicht verhandelbar: Du bist nachts nicht allein unterwegs.
 : I know that. Still, one thing is not negotiable for me: you're not out alone at night.
 tobias: Mein Vorschlag wäre, dass wir nicht über Ja oder Nein reden, sondern über die Bedingungen.

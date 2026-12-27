@@ -36,7 +36,7 @@ The relative clauses of [A2](#a2-grammar-sub-clauses-relativsaetze) {level}`A2` 
 :::{subtitle} whoever
 :::
 
-*Wer* starts a {term}`subordinate clause` about any person who does something, so the verb goes to the end. It is followed by the {term}`main clause`, and *der* is the first word of the main clause, which picks up *wer*. The verb stays in second place after *der*. When both parts have the {term}`nominative case`, *der* can drop, and the main verb stands first: *Wer wagt, gewinnt.* Both forms mean the same. The form with *der* is more emphatic,
+*Wer* starts a {term}`subordinate clause` about any person who does something, so the verb goes to the end. It is followed by the {term}`main clause` and *der* is the first word of the main clause, which picks up *wer*. The verb stays in second place after *der*. When both parts have the {term}`nominative case`, *der* can drop, and the main verb stands first: *Wer wagt, gewinnt.* Both forms mean the same. The form with *der* is more emphatic,
 
 :::{ol-examples}
 :presenters: maria
@@ -99,7 +99,7 @@ Wer A sagt, muss auch B sagen.
 :::{subtitle} „wer“ & „der“ in verschiedenen Fällen
 :::
 
-Each part has its own verb, so each part has its own case. *Wer* changes to *wen* or *wem* when its verb needs the {term}`accusative case` or the {term}`dative case`. The {term}`pronoun` that opens the main clause changes in the same way, and it does not have to match *wer*. The pronoun is never dropped when the cases differ,
+Each part has its own verb, so each part has its own case. *Wer* changes to *wen* or *wem* when its verb needs the {term}`accusative case` or the {term}`dative case`. The {term}`pronoun` that opens the main clause changes in the same way and it does not have to match *wer*. The pronoun is never dropped when the cases differ,
 
 | Pattern | Cases |
 |---|---|
@@ -167,7 +167,7 @@ Wen ich nicht kenne, dem öffne ich nicht die Tür.
 :::{subtitle} whatever
 :::
 
-*Was* works in the same way for things and ideas. The {term}`clause` with *was* comes first with the verb at the end, and the main clause often starts with *das*, which can drop. After *das* the verb stays in second place. When the main clause has the verb *sein* or another verb that sums up the idea, *das* is often left out. A *was*-clause is a handy way to put the thing being talked about at the start of the sentence,
+*Was* works in the same way for things and ideas. The {term}`clause` with *was* comes first with the verb at the end and the main clause often starts with *das*, which can drop. After *das* the verb stays in second place. When the main clause has the verb *sein* or another verb that sums up the idea, *das* is often left out. A *was*-clause is a handy way to put the thing being talked about at the start of the sentence,
 
 :::{ol-examples}
 :presenters: maria
@@ -227,7 +227,7 @@ Was man nicht im Kopf hat, hat man in den Beinen.
 :::{subtitle} the one who
 :::
 
-*Derjenige, der* means "the one who" and sounds formal. It belongs to writing, notices and speeches, where *wer* would be too general. *Derjenige* has two parts: the first declines like *der*, and the second ends like an adjective, so it is *denjenigen*, *demjenigen* and *diejenigen*. The {term}`relative pronoun` that follows matches *derjenige* in {term}`gender` and number. Its case comes from its own verb,
+*Derjenige, der* means "the one who" and sounds formal. It belongs to writing, notices and speeches, where *wer* would be too general. *Derjenige* has two parts: the first declines like *der* and the second ends like an adjective, so it is *denjenigen*, *demjenigen* and *diejenigen*. The {term}`relative pronoun` that follows matches *derjenige* in {term}`gender` and number. Its case comes from its own verb,
 
 :::{ol-examples}
 :presenters: sarah
@@ -285,15 +285,15 @@ Denjenigen, der das gesagt hat, kenne ich nicht.
 ## Summary
 
 :::{important}
-*Wer* and *was* start a relative clause with no noun before it: "whoever" and "whatever". The relative clause comes first, and the main clause starts with *der* or *das*.
+*Wer* and *was* start a relative clause with no noun before it: "whoever" and "whatever". The relative clause comes first and the main clause starts with *der* or *das*.
 :::
 
 :::{admonition} Key points
 :class: note
 
-- *Wer …, der …*: both parts have the nominative, and *der* can drop: *Wer wagt, gewinnt.*
+- *Wer …, der …*: both parts have the nominative and *der* can drop: *Wer wagt, gewinnt.*
 - When the cases differ, each part takes its own case and *der* stays: *Wem das nicht gefällt, dem kann ich nicht helfen.*
-- *Was …, das …*: *das* can drop, and it often does before *sein*.
+- *Was …, das …*: *das* can drop and it often does before *sein*.
 - *Derjenige, der* is formal and written: *diejenigen, die*, *demjenigen, der*.
 :::
 

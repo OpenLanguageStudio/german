@@ -16,7 +16,7 @@ myst:
 (b2-topics-sunday-call-from-stuttgart)=
 # Sunday call from Stuttgart
 
-Max has just had the Sunday call with his parents in Stuttgart. At the café on the Landwehrkanal he repeats what his mother said, and Sam asks what the southern forms mean.
+Max has just had the Sunday call with his parents in Stuttgart. At the café on the Landwehrkanal he repeats what his mother said and Sam asks what the southern forms mean.
 
 :::{audio-examples}
 :track: b2/topics/sunday-call-from-stuttgart
@@ -48,14 +48,14 @@ sam: Hm, „I“ und „net“. Ich bin den Dialekt nicht gewohnt. Meinst du „
 max: Genau. „I“ ist „ich“ und „net“ ist „nicht“. In Österreich sagt man „ned“. Ich habe als Kind nie bemerkt, dass das kein Hochdeutsch ist.
 : Exactly. “I” is “ich” and “net” is “nicht”. In Austria people say “ned”. As a child I never noticed that this isn't standard German.
 sam: Verstehe. In Berlin sagen sie „ick“ und „det“ und das habe ich nach zwei Jahren endlich kapiert.
-: I see. In Berlin they say “ick” and “det”, and I finally got that after two years.
+: I see. In Berlin they say “ick” and “det” and I finally got that after two years.
 
 max: Dann kam noch das mit dem Kuchen: „Es gibt noch ein bissle Kuchen für dich, wenn du kommst.“
 : Then came the thing about the cake: “There's still a bissle of cake for you when you come.”
 sam: Ein bissle? Ist das eine Mengenangabe?
 : A bissle? Is that a measure?
 max: Ja, das „-le“ am Ende macht etwas klein. „Ein bissle“ ist „ein bisschen“ und ein „Häusle“ wäre ein kleines Haus.
-: Yes, the “-le” at the end makes something small. “Ein bissle” is “ein bisschen”, and a “Häusle” would be a little house.
+: Yes, the “-le” at the end makes something small. “Ein bissle” is “ein bisschen” and a “Häusle” would be a little house.
 sam: Das ist süß. Ich glaube, da kommt noch mehr, oder?
 : That's cute. I think there's more coming, right?
 max: Ja, sie hat erzählt: „I bin den ganzen Tag in der Küche gestanden und dein Vater ist auf dem Sofa gesessen, gell?“

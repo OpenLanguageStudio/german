@@ -15,7 +15,7 @@ myst:
 (b2-grammar-vergleichssaetze)=
 # Comparison clauses
 
-Comparison clauses put a whole clause after *als* or *wie*, and an unreal comparison uses the Konjunktiv II.
+Comparison clauses put a whole clause after *als* or *wie* and an unreal comparison uses the Konjunktiv II.
 
 At A2, *als* and *so … wie* compare two things with a noun, as in [comparative & superlative](#a2-grammar-adjectives-komparativ-superlativ) {level}`A2`. *Je … desto* is taught in [two-part connectors](#b1-grammar-zweiteilige-konnektoren) {level}`B1`. At B2, comparison clauses compare a thing with a situation, an expectation or something imagined. For example,
 
@@ -157,7 +157,7 @@ Der Film war genauso gut, wie alle gesagt haben.
 :::{subtitle} different from & nothing but
 :::
 
-*Anders als* says that something differs from what was expected, and a clause can follow it with the verb at the end. *Nichts anderes als* means "nothing but" and sums up what something really is. *Anders als* can also start the sentence,
+*Anders als* says that something differs from what was expected and a clause can follow it with the verb at the end. *Nichts anderes als* means "nothing but" and sums up what something really is. *Anders als* can also start the sentence,
 
 :::{ol-examples}
 :presenters: lukas
@@ -218,7 +218,7 @@ Die Antwort ist nichts anderes als ein Missverständnis.
 :::{subtitle} Irreale Vergleichssätze
 :::
 
-An unreal comparison says how something seems, not how it is. The clause uses the {term}`Konjunktiv II`, because the situation is imagined. It follows verbs of appearance and behaviour such as *tun*, *aussehen*, *sich fühlen* and *klingen*, and *es scheint*. The unreal clause stands second, after the main clause. These are the comparisons that make a [story](#b2-how-to-tell-an-anecdote) vivid, and they help to [guess what happened](#b2-how-to-guess-what-happened) without saying it as a fact.
+An unreal comparison says how something seems, not how it is. The clause uses the {term}`Konjunktiv II`, because the situation is imagined. It follows verbs of appearance and behaviour such as *tun*, *aussehen*, *sich fühlen* and *klingen*, and *es scheint*. The unreal clause stands second, after the main clause. These are the comparisons that make a [story](#b2-how-to-tell-an-anecdote) vivid and they help to [guess what happened](#b2-how-to-guess-what-happened) without saying it as a fact.
 
 :::{note}
 In speech the indicative after *als ob* is common: *Er tut so, als ob er alles weiß.* Written German and careful speech keep the Konjunktiv II.
@@ -229,7 +229,7 @@ In speech the indicative after *als ob* is common: *Er tut so, als ob er alles w
 :::{subtitle} as if
 :::
 
-*Als ob* and *als wenn* mean the same. Both start a subordinate clause, so the verb goes to the end, and the verb is in the Konjunktiv II. *Als ob* is the usual form, and *als wenn* is more spoken. The Konjunktiv II of *wissen* or *können* is as it is in B1, and *würde* + {term}`infinitive` is the everyday form of other verbs,
+*Als ob* and *als wenn* mean the same. Both start a subordinate clause, so the verb goes to the end, and the verb is in the Konjunktiv II. *Als ob* is the usual form and *als wenn* is more spoken. The Konjunktiv II of *wissen* or *können* is as it is in B1 and *würde* + {term}`infinitive` is the everyday form of other verbs,
 
 :::{ol-examples}
 :presenters: roman
@@ -286,7 +286,7 @@ Sie tut so, als wenn sie müde wäre.
 :::{subtitle} „als“ + Verb an zweiter Stelle
 :::
 
-*Ob* and *wenn* can drop out. Then *als* is followed by the verb, and the verb stays in second place, as in a main clause. The {term}`subject` comes after the verb. This short form is common and it sounds a little more elegant,
+*Ob* and *wenn* can drop out. Then *als* is followed by the verb and the verb stays in second place, as in a main clause. The {term}`subject` comes after the verb. This short form is common and it sounds a little more elegant,
 
 :::{ol-examples}
 :presenters: lukas
@@ -340,7 +340,7 @@ Sie lächelt, als hätte sie die Lösung längst gefunden.
 
 ### About the past
 
-For how the past seemed, the clause takes *hätte* or *wäre* with the {term}`past participle`. The verb *haben* or *sein* is in the Konjunktiv II, and the participle stands at the end of the clause. The same works with *als ob*, with the auxiliary last, and with *als* alone, with the auxiliary second,
+For how the past seemed, the clause takes *hätte* or *wäre* with the {term}`past participle`. The verb *haben* or *sein* is in the Konjunktiv II and the participle stands at the end of the clause. The same works with *als ob*, with the auxiliary last, and with *als* alone, with the auxiliary second,
 
 :::{ol-examples}
 :presenters: roman

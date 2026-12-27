@@ -55,7 +55,7 @@ myst:
 :tags: work
 
 Ich leite die Technik in einer Solarfirma in Adlershof und bei uns gibt es viele Sitzungen.
-: I head the engineering in a solar company in Adlershof, and we have many meetings.
+: I head the engineering in a solar company in Adlershof and we have many meetings.
 
 Eine Sitzung beginnt bei uns pünktlich, denn Pünktlichkeit ist hier fast heilig.
 : A meeting starts on time with us, because punctuality is almost sacred here.
@@ -79,7 +79,7 @@ Danach tauschen wir uns über die offenen Fragen aus.
 : After that we exchange views on the open questions.
 
 Wir haben uns gestern lange ausgetauscht und am Ende waren alle zufrieden.
-: We exchanged views for a long time yesterday, and in the end everybody was satisfied.
+: We exchanged views for a long time yesterday and in the end everybody was satisfied.
 
 Wenn ein Thema zu groß ist, vertagen wir es auf die nächste Sitzung.
 : If a topic is too big, we postpone it to the next meeting.
@@ -109,7 +109,7 @@ Ein Beschluss kommt oft nach einer Abstimmung zustande.
 : A decision often comes about after a vote.
 
 Bei einer Abstimmung hebt jeder die Hand und die Mehrheit entscheidet.
-: In a vote everybody raises a hand, and the majority decides.
+: In a vote everybody raises a hand and the majority decides.
 
 Gestern haben wir darüber abgestimmt, ob wir die Frist verlängern.
 : Yesterday we voted on whether we extend the deadline.
@@ -130,7 +130,7 @@ Die Zuständigkeit muss immer klar sein, sonst fühlt sich keiner verantwortlich
 : The responsibility must always be clear, otherwise nobody feels responsible.
 
 Für die Planung der Anlagen liegt die Zuständigkeit bei Tobias und für den Einkauf bei einer anderen Kollegin.
-: For the planning of the systems the responsibility lies with Tobias, and for purchasing with another colleague.
+: For the planning of the systems the responsibility lies with Tobias and for purchasing with another colleague.
 
 Wer die Verantwortung trägt, muss auch entscheiden dürfen.
 : Whoever bears the responsibility must also be allowed to decide.
@@ -145,7 +145,7 @@ Früher habe ich zu wenig delegiert und abends noch im Büro gesessen.
 : In the past I delegated too little and was still sitting in the office in the evening.
 
 Heute delegiere ich mehr und das Team arbeitet selbstständiger.
-: Today I delegate more, and the team works more independently.
+: Today I delegate more and the team works more independently.
 
 Ein guter Vorgesetzter sagt klar, was er erwartet, und gibt Rückmeldung.
 : A good superior says clearly what he expects and gives feedback.
@@ -154,10 +154,10 @@ Ich gebe meinen Leuten jede Woche eine Rückmeldung, nicht nur beim Jahresgespr�
 : I give my people feedback every week, not only at the annual review.
 
 Eine Rückmeldung soll konkret sein: Was war gut und was kann besser werden?
-: Feedback should be concrete: what was good, and what can get better?
+: Feedback should be concrete: what was good and what can get better?
 
 Ich bin auch selbst ein Vorgesetzter, der Rückmeldung braucht, und ich bitte oft darum.
-: I'm also a superior who needs feedback myself, and I often ask for it.
+: I'm also a superior who needs feedback myself and I often ask for it.
 
 Mein Kollege Tobias hat mir am Anfang viel über das deutsche Büro erklärt.
 : My colleague Tobias explained a lot about the German office to me at the beginning.
@@ -187,7 +187,7 @@ Eine gute Übergabe enthält eine Liste der offenen Aufgaben und der wichtigsten
 : A good handover contains a list of the open tasks and the most important contacts.
 
 Letzten Monat hat eine Kollegin ihr Projekt an Tobias übergeben und die Übergabe lief ohne Probleme.
-: Last month a colleague handed her project over to Tobias, and the handover went without problems.
+: Last month a colleague handed her project over to Tobias and the handover went without problems.
 
 Bei zu vielen Aufgaben muss man Prioritäten setzen.
 : When there are too many tasks, you have to set priorities.

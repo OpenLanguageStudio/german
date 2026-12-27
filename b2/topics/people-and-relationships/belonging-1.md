@@ -83,7 +83,7 @@ In der Fremde muss man sich jeden Tag neu erklären.
 : Abroad you have to explain yourself anew every day.
 
 Ich habe mich langsam eingelebt und das hat länger gedauert, als ich gedacht hatte.
-: I settled in slowly, and that took longer than I had thought.
+: I settled in slowly and that took longer than I had thought.
 
 Die Anpassung an den Alltag ist mir leichter gefallen als die Anpassung an die Bürokratie.
 : Adjusting to everyday life came easier to me than adjusting to the bureaucracy.

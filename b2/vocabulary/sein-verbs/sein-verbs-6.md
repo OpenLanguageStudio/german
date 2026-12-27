@@ -263,8 +263,8 @@ Die Woche vergeht schneller, wenn ich viel zu tun habe.
 Der Schmerz vergeht bald.
 : The pain will pass soon.
 
-Die Jahre vergehen, und wir sehen uns kaum noch.
-: The years pass, and we hardly see each other any more.
+Die Jahre vergehen und wir sehen uns kaum noch.
+: The years pass and we hardly see each other any more.
 
 Vergehen eure Wochenenden auch immer so schnell?
 : Do your weekends also always pass so quickly?

@@ -16,7 +16,7 @@ myst:
 (b2-topics-on-the-night-train)=
 # On the night train
 
-On the night train to Vienna for Julia's travel column, the photographer Roman looks out of the dark window. Julia asks him what moving from Odessa to Berlin has meant to him, and where home is now.
+On the night train to Vienna for Julia's travel column, the photographer Roman looks out of the dark window. Julia asks him what moving from Odessa to Berlin has meant to him and where home is now.
 
 :::{audio-examples}
 :track: b2/topics/on-the-night-train
@@ -29,7 +29,7 @@ On the night train to Vienna for Julia's travel column, the photographer Roman l
 emilia: Schau mal, wir fahren gerade am Wasser entlang. Hast du das Meer in Odessa eigentlich vermisst, als du nach Berlin gekommen bist?
 : Look, we're just driving along the water. Did you actually miss the sea in Odessa when you came to Berlin?
 roman: Am Anfang jeden Tag. Unsere Wohnung dort war nur ein paar Minuten vom Meer entfernt und ich bin am Hafen aufgewachsen. Mit der alten Filmkamera meines Großvaters habe ich meine ersten Fotos gemacht.
-: In the beginning every day. Our flat there was only a few minutes from the sea, and I grew up by the harbour. I took my first photos with my grandfather's old film camera.
+: In the beginning every day. Our flat there was only a few minutes from the sea and I grew up by the harbour. I took my first photos with my grandfather's old film camera.
 emilia: Und trotzdem bist du 2014 nach Berlin gegangen, um Fotografie zu studieren.
 : And yet you went to Berlin in 2014 to study photography.
 roman: Ja, an der Universität der Künste. Damals war mir nicht bewusst, dass ich so lange bleiben würde. Ich wollte nach dem Studium eigentlich zurück.
@@ -66,7 +66,7 @@ roman: Im Nachhinein bin ich froh, dass ich hier die Seen entdeckt habe, vor all
 : In hindsight, I'm glad I discovered the lakes here, especially in the morning light. They don't replace the sea, but by now they have also become familiar to me.
 
 emilia: Ich kenne das Gefühl von zwei Orten ein bisschen. Ich bin mit Deutsch und Polnisch aufgewachsen und es hat lange gedauert, bis ich beides als meins empfunden habe.
-: I know the feeling of two places a little. I grew up with German and Polish, and it took a long time until I felt both as mine.
+: I know the feeling of two places a little. I grew up with German and Polish and it took a long time until I felt both as mine.
 roman: Dann verstehst du es besser als die meisten.
 : Then you understand it better than most.
 emilia: Vielleicht schreibe ich darüber in meiner Kolumne, wenn du einverstanden bist.
@@ -79,7 +79,7 @@ emilia: Abgemacht. Schau, wir sind schon fast an der Grenze und morgen früh sin
 
 ## What to listen for
 
-- *Das hat mich sehr geprägt.* says what an experience left behind, and *ein Wendepunkt in meinem Leben* names it as a turning point.
+- *Das hat mich sehr geprägt.* says what an experience left behind and *ein Wendepunkt in meinem Leben* names it as a turning point.
 - *Damals war mir nicht bewusst, dass …* looks back at what he didn't know then.
 - *Ich bin daran gewachsen.* turns a hard time into something gained.
 - *Im Nachhinein bin ich froh, dass …* gives his view now.

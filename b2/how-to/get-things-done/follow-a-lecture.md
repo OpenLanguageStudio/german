@@ -159,7 +159,7 @@ Diesen Begriff müssen Sie sich merken.
 
 ## Examples and emphasis
 
-A definition is usually followed by an example, then by a stress on the key point. *Nehmen wir als Beispiel …* opens an example. *Entscheidend ist dabei, dass …* and *Besonders wichtig ist …* mark what the listener should note down. Listeners often hear *indem* when a speaker explains how something works: *Man erreicht das, indem man …*. The *indem* clause says the way, and it is covered in [Clauses of manner](#b2-grammar-modalsaetze).
+A definition is usually followed by an example, then by a stress on the key point. *Nehmen wir als Beispiel …* opens an example. *Entscheidend ist dabei, dass …* and *Besonders wichtig ist …* mark what the listener should note down. Listeners often hear *indem* when a speaker explains how something works: *Man erreicht das, indem man …*. The *indem* clause says the way and it is covered in [Clauses of manner](#b2-grammar-modalsaetze).
 
 | Phrase | Notes |
 |---|---|
@@ -303,7 +303,7 @@ Damit ist der erste Teil abgeschlossen.
 
 ## Asking afterwards
 
-After a lecture, there is time for questions. A good question is short. *Ich hätte eine Rückfrage zu …* names the topic, and *zu* takes the {term}`dative case`. *Könnten Sie das an einem Beispiel erläutern?* asks for one more example. *Habe ich richtig verstanden, dass …?* repeats the point in the listener's own words and invites a correction.
+After a lecture, there is time for questions. A good question is short. *Ich hätte eine Rückfrage zu …* names the topic and *zu* takes the {term}`dative case`. *Könnten Sie das an einem Beispiel erläutern?* asks for one more example. *Habe ich richtig verstanden, dass …?* repeats the point in the listener's own words and invites a correction.
 
 | Phrase | Notes |
 |---|---|

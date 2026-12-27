@@ -16,7 +16,7 @@ myst:
 (b2-topics-cycling-accident)=
 # Cycling accident
 
-In a cycling accident at a junction, a driver turning right hits Julia on her bike. Julia is unhurt, but her front wheel is bent. They disagree about the blame, and a police officer takes down both accounts.
+In a cycling accident at a junction, a driver turning right hits Julia on her bike. Julia is unhurt, but her front wheel is bent. They disagree about the blame and a police officer takes down both accounts.
 
 :::{audio-examples}
 :track: b2/topics/cycling-accident
@@ -47,20 +47,20 @@ emilia: Ich schreibe Ihnen meinen Namen und meine Adresse auf.
 : I'll write down my name and address for you.
 
 deniz: Guten Tag, Polizei. Was ist passiert und ist jemand verletzt?
-: Good day, police. What happened, and is anyone injured?
+: Good day, police. What happened and is anyone injured?
 emilia: Ich bin die Radfahrerin und die Dame hat mich beim Abbiegen erwischt. Verletzt bin ich nicht, aber das Rad ist beschädigt.
-: I'm the cyclist, and this lady caught me while turning. I'm not hurt, but the bike is damaged.
+: I'm the cyclist and this lady caught me while turning. I'm not hurt, but the bike is damaged.
 deniz: Ich sehe es, das Vorderrad ist verbogen und der Spiegel am Auto ist abgebrochen. Fangen wir mit Ihnen an: Erzählen Sie mir bitte, was Sie gesehen haben.
 : I can see it, the front wheel is bent and the mirror on the car has broken off. Let's start with you: please tell me what you saw.
 sarah: Ich wollte nach rechts abbiegen und habe nach hinten geschaut. Plötzlich war die Radfahrerin da und ist gegen die Tür gefahren.
 : I wanted to turn right and looked behind me. Suddenly the cyclist was there and rode into the door.
 emilia: Das stimmt so nicht. Sie haben mir die Spur abgeschnitten, ich konnte nicht mehr ausweichen.
-: That isn't right. You cut across my lane, and I couldn't swerve any more.
+: That isn't right. You cut across my lane and I couldn't swerve any more.
 deniz: Gut, ich notiere beide Darstellungen. Gibt es Zeugen?
 : Right, I'll note down both accounts. Are there any witnesses?
 
 emilia: Ja, der Mann vom Kiosk an der Ecke hat alles gesehen. Ich habe ihn gefragt, ob er als Zeuge aussagen würde, und er hat Ja gesagt.
-: Yes, the man from the kiosk on the corner saw everything. I asked him whether he would testify as a witness, and he said yes.
+: Yes, the man from the kiosk on the corner saw everything. I asked him whether he would testify as a witness and he said yes.
 deniz: Das ist gut. Ich spreche gleich mit ihm. Und von Ihnen brauche ich bitte die Versicherungsdaten.
 : That's good. I'll speak to him shortly. And from you I need the insurance details, please.
 sarah: Bitte, hier ist meine Karte. Ich bleibe aber dabei, dass ich geblinkt habe.
