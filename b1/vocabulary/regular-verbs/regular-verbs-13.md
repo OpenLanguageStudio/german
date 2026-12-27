@@ -1,18 +1,18 @@
 ---
-target-title: "Regelmäßige Verben: 121 bis 130"
+target-title: "Häufige Verben: 121 bis 130"
 tags: [regular verb, Perfekt, Präteritum]
 skills: [b1-tenses-and-passive, b1-words]
 myst:
   html_meta:
-    description: "How to use the regular verbs 121 to 130 in German: fordern, drehen, klingen and seven more, each with its Präteritum and Perfekt forms."
-    keywords: "regular verbs, regelmäßige Verben, german verbs, präteritum, perfekt, past participle, fordern, drehen, klingen, erleben, melden"
-    "property=og:title": "Regular verbs: 121 to 130"
-    "property=og:description": "How to use the regular verbs 121 to 130 in German: fordern, drehen, klingen and seven more, each with its Präteritum and Perfekt forms."
+    description: "How to use the common verbs 121 to 130 in German: fordern, drehen, klingen and seven more, each with its Präteritum and Perfekt forms."
+    keywords: "common verbs, häufige Verben, german verbs, präteritum, perfekt, past participle, fordern, drehen, klingen, erleben, melden"
+    "property=og:title": "Common verbs: 121 to 130"
+    "property=og:description": "How to use the common verbs 121 to 130 in German: fordern, drehen, klingen and seven more, each with its Präteritum and Perfekt forms."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (b1-vocabulary-regular-verbs-regular-verbs-13)=
-# Regular verbs: 121 to 130
+# Common verbs: 121 to 130
 
 ## The words
 

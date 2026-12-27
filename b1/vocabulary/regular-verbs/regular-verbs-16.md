@@ -1,18 +1,18 @@
 ---
-target-title: "Regelmäßige Verben: 151 bis 160"
+target-title: "Häufige Verben: 151 bis 160"
 tags: [regular verb, Perfekt, Präteritum]
 skills: [b1-tenses-and-passive, b1-words]
 myst:
   html_meta:
-    description: "How to use the regular verbs 151 to 160 in German: vertrauen, benötigen, leiten and seven more, each with its Präteritum and Perfekt forms."
-    keywords: "regular verbs, regelmäßige Verben, german verbs, präteritum, perfekt, past participle, vertrauen, benötigen, leiten, verschwinden, reagieren"
-    "property=og:title": "Regular verbs: 151 to 160"
-    "property=og:description": "How to use the regular verbs 151 to 160 in German: vertrauen, benötigen, leiten and seven more, each with its Präteritum and Perfekt forms."
+    description: "How to use the common verbs 151 to 160 in German: vertrauen, benötigen, leiten and seven more, each with its Präteritum and Perfekt forms."
+    keywords: "common verbs, häufige Verben, german verbs, präteritum, perfekt, past participle, vertrauen, benötigen, leiten, verschwinden, reagieren"
+    "property=og:title": "Common verbs: 151 to 160"
+    "property=og:description": "How to use the common verbs 151 to 160 in German: vertrauen, benötigen, leiten and seven more, each with its Präteritum and Perfekt forms."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (b1-vocabulary-regular-verbs-regular-verbs-16)=
-# Regular verbs: 151 to 160
+# Common verbs: 151 to 160
 
 ## The words
 

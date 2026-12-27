@@ -1,18 +1,18 @@
 ---
-target-title: "Regelmäßige Verben: Top 10"
+target-title: "Häufige Verben: Top 10"
 tags: [regular verb, Perfekt]
 skills: [a1-verbs]
 myst:
   html_meta:
-    description: "How to use the top 10 regular verbs in German: machen, kommen, gehen and seven more, each with its Präteritum and Perfekt forms."
-    keywords: "regular verbs, german verbs, present tense, perfekt, past participle, machen"
-    "property=og:title": "Regular verbs: Top 10"
-    "property=og:description": "How to use the top 10 regular verbs in German: machen, kommen, gehen and seven more, each with its Präteritum and Perfekt forms."
+    description: "How to use the top 10 common verbs in German: machen, kommen, gehen and seven more, each with its Präteritum and Perfekt forms."
+    keywords: "common verbs, german verbs, present tense, perfekt, past participle, machen"
+    "property=og:title": "Common verbs: Top 10"
+    "property=og:description": "How to use the top 10 common verbs in German: machen, kommen, gehen and seven more, each with its Präteritum and Perfekt forms."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-vocabulary-regular-verbs-1)=
-# Regular verbs: Top 10
+# Common verbs: Top 10
 
 ## The words
 

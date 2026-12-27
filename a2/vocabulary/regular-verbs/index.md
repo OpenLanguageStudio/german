@@ -3,9 +3,9 @@ menu_hidden: true
 html_theme.sidebar_secondary.remove:
 ---
 (a2-vocabulary-regular-verbs-index)=
-# Regular verbs
+# Common verbs
 
-The most common regular verbs, ten to a pack.
+The most common verbs, ten to a pack.
 
 ```{toctree}
 :maxdepth: 1

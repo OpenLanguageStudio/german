@@ -1,18 +1,18 @@
 ---
-target-title: "Regelmäßige Verben: 81 bis 90"
+target-title: "Häufige Verben: 81 bis 90"
 tags: [regular verb, Perfekt]
 skills: [a2-verbs]
 myst:
   html_meta:
-    description: "How to use the regular verbs 81 to 90 in German: merken, liefern, sammeln and seven more, each with its Präteritum and Perfekt forms."
-    keywords: "regular verbs, german verbs, present tense, perfekt, past participle, merken, sammeln, wechseln, teilen, sparen"
-    "property=og:title": "Regular verbs: 81 to 90"
-    "property=og:description": "How to use the regular verbs 81 to 90 in German: merken, liefern, sammeln and seven more, each with its Präteritum and Perfekt forms."
+    description: "How to use the common verbs 81 to 90 in German: merken, liefern, sammeln and seven more, each with its Präteritum and Perfekt forms."
+    keywords: "common verbs, german verbs, present tense, perfekt, past participle, merken, sammeln, wechseln, teilen, sparen"
+    "property=og:title": "Common verbs: 81 to 90"
+    "property=og:description": "How to use the common verbs 81 to 90 in German: merken, liefern, sammeln and seven more, each with its Präteritum and Perfekt forms."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a2-vocabulary-regular-verbs-regular-verbs-9)=
-# Regular verbs: 81 to 90
+# Common verbs: 81 to 90
 
 ## The words
 

@@ -1,18 +1,18 @@
 ---
-target-title: "Regelmäßige Verben: 111 bis 120"
+target-title: "Häufige Verben: 111 bis 120"
 tags: [regular verb, Perfekt, Präteritum]
 skills: [b1-tenses-and-passive, b1-words]
 myst:
   html_meta:
-    description: "How to use the regular verbs 111 to 120 in German: entstehen, unterstützen, entscheiden and seven more, each with its Präteritum and Perfekt forms."
-    keywords: "regular verbs, regelmäßige Verben, german verbs, präteritum, perfekt, past participle, entstehen, unterstützen, entscheiden, stimmen, zählen"
-    "property=og:title": "Regular verbs: 111 to 120"
-    "property=og:description": "How to use the regular verbs 111 to 120 in German: entstehen, unterstützen, entscheiden and seven more, each with its Präteritum and Perfekt forms."
+    description: "How to use the common verbs 111 to 120 in German: entstehen, unterstützen, entscheiden and seven more, each with its Präteritum and Perfekt forms."
+    keywords: "common verbs, häufige Verben, german verbs, präteritum, perfekt, past participle, entstehen, unterstützen, entscheiden, stimmen, zählen"
+    "property=og:title": "Common verbs: 111 to 120"
+    "property=og:description": "How to use the common verbs 111 to 120 in German: entstehen, unterstützen, entscheiden and seven more, each with its Präteritum and Perfekt forms."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (b1-vocabulary-regular-verbs-regular-verbs-12)=
-# Regular verbs: 111 to 120
+# Common verbs: 111 to 120
 
 ## The words
 

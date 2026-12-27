@@ -1,18 +1,18 @@
 ---
-target-title: "Regelmäßige Verben: 31 bis 40"
+target-title: "Häufige Verben: 31 bis 40"
 tags: [regular verb, Perfekt]
 skills: [a1-verbs]
 myst:
   html_meta:
-    description: "How to use the regular verbs 31 to 40 in German: gewinnen, schließen, lernen and seven more, each with its Präteritum and Perfekt forms."
-    keywords: "regular verbs, german verbs, present tense, perfekt, past participle, lernen, warten"
-    "property=og:title": "Regular verbs: 31 to 40"
-    "property=og:description": "How to use the regular verbs 31 to 40 in German: gewinnen, schließen, lernen and seven more, each with its Präteritum and Perfekt forms."
+    description: "How to use the common verbs 31 to 40 in German: gewinnen, schließen, lernen and seven more, each with its Präteritum and Perfekt forms."
+    keywords: "common verbs, german verbs, present tense, perfekt, past participle, lernen, warten"
+    "property=og:title": "Common verbs: 31 to 40"
+    "property=og:description": "How to use the common verbs 31 to 40 in German: gewinnen, schließen, lernen and seven more, each with its Präteritum and Perfekt forms."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-vocabulary-regular-verbs-4)=
-# Regular verbs: 31 to 40
+# Common verbs: 31 to 40
 
 ## The words
 

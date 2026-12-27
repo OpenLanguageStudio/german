@@ -26,11 +26,11 @@ prepositional-adjectives/index
 ::::{grid} 1 1 2 2
 :gutter: 3
 
-:::{grid-item-card} Regular verbs
+:::{grid-item-card} Common verbs
 :link: regular-verbs/index
 :link-type: doc
 
-Regular verbs for B2, ten to a pack.
+Common verbs for B2, ten to a pack.
 :::
 
 :::{grid-item-card} Irregular verbs

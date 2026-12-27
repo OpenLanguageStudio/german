@@ -1,18 +1,18 @@
 ---
-target-title: "Regelmäßige Verben: 141 bis 150"
+target-title: "Häufige Verben: 141 bis 150"
 tags: [regular verb, Perfekt, Präteritum]
 skills: [b1-tenses-and-passive, b1-words]
 myst:
   html_meta:
-    description: "How to use the regular verbs 141 to 150 in German: zerstören, beobachten, eröffnen and seven more, each with its Präteritum and Perfekt forms."
-    keywords: "regular verbs, regelmäßige Verben, german verbs, präteritum, perfekt, past participle, zerstören, beobachten, eröffnen, stammen, verlangen"
-    "property=og:title": "Regular verbs: 141 to 150"
-    "property=og:description": "How to use the regular verbs 141 to 150 in German: zerstören, beobachten, eröffnen and seven more, each with its Präteritum and Perfekt forms."
+    description: "How to use the common verbs 141 to 150 in German: zerstören, beobachten, eröffnen and seven more, each with its Präteritum and Perfekt forms."
+    keywords: "common verbs, häufige Verben, german verbs, präteritum, perfekt, past participle, zerstören, beobachten, eröffnen, stammen, verlangen"
+    "property=og:title": "Common verbs: 141 to 150"
+    "property=og:description": "How to use the common verbs 141 to 150 in German: zerstören, beobachten, eröffnen and seven more, each with its Präteritum and Perfekt forms."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (b1-vocabulary-regular-verbs-regular-verbs-15)=
-# Regular verbs: 141 to 150
+# Common verbs: 141 to 150
 
 ## The words
 

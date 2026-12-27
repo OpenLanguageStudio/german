@@ -93,7 +93,7 @@ Model texts for everyday messages, with the phrases that frame them.
 :link: vocabulary/index
 :link-type: doc
 
-Word packs in series, such as the most common regular verbs.
+Word packs in series, such as the most common verbs.
 :::
 
 :::{grid-item-card} Topics

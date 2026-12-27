@@ -1,18 +1,18 @@
 ---
-target-title: "Regelmäßige Verben: 61 bis 70"
+target-title: "Häufige Verben: 61 bis 70"
 tags: [regular verb, Perfekt]
 skills: [a2-verbs]
 myst:
   html_meta:
-    description: "How to use the regular verbs 61 to 70 in German: denken, zeigen, setzen and seven more, each with its Präteritum and Perfekt forms."
-    keywords: "regular verbs, german verbs, present tense, perfekt, past participle, denken, zeigen, versuchen, ziehen, bestehen"
-    "property=og:title": "Regular verbs: 61 to 70"
-    "property=og:description": "How to use the regular verbs 61 to 70 in German: denken, zeigen, setzen and seven more, each with its Präteritum and Perfekt forms."
+    description: "How to use the common verbs 61 to 70 in German: denken, zeigen, setzen and seven more, each with its Präteritum and Perfekt forms."
+    keywords: "common verbs, german verbs, present tense, perfekt, past participle, denken, zeigen, versuchen, ziehen, bestehen"
+    "property=og:title": "Common verbs: 61 to 70"
+    "property=og:description": "How to use the common verbs 61 to 70 in German: denken, zeigen, setzen and seven more, each with its Präteritum and Perfekt forms."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a2-vocabulary-regular-verbs-regular-verbs-7)=
-# Regular verbs: 61 to 70
+# Common verbs: 61 to 70
 
 ## The words
 
