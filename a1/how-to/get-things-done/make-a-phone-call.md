@@ -265,8 +265,8 @@ Tschüss, Mama!
 :::{admonition} Common mistakes
 :class: caution
 
-- Asking for someone with *zu*, from English "speak to": German speaks *mit* (with) someone, as the [dative prepositions](#a1-grammar-prepositions-dativ-praepositionen) show. It is Kann ich **mit** Frau Neumann sprechen?
-- Using *telefonieren* with the person as its object: *telefonieren* needs *mit* and "to call someone" is the [separable verb](#a1-grammar-verbs-trennbare-verben) *anrufen*. It is Ich **rufe** dich morgen **an**.
+- *\*Kann ich zu Frau Neumann sprechen?* → Kann ich **mit** Frau Neumann sprechen?: German speaks *mit* (with) someone, as the [dative prepositions](#a1-grammar-prepositions-dativ-praepositionen) show.
+- *\*Ich telefoniere dich morgen.* → Ich **rufe** dich morgen **an**: *telefonieren* needs *mit* and "to call someone" is the [separable verb](#a1-grammar-verbs-trennbare-verben) *anrufen*.
 :::
 
 ## Related articles

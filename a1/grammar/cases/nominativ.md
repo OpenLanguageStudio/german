@@ -149,8 +149,8 @@ Mein Freund heißt Roman.
 :::{admonition} Common mistakes
 :class: caution
 
-- **Accusative after *sein*.** *Sein* and *heißen* link two names for the same thing, so both stay in the nominative. *Das ist **der** Bahnhof.*
-- **Verb not matched to a plural subject.** The verb ending follows the subject, also when the subject comes after the verb. *Heute komm**en** die Kinder.*
+- *\*Das ist den Bahnhof.* → Das ist **der** Bahnhof: *sein* and *heißen* link two names for the same thing, so both stay in the nominative.
+- *\*Heute kommt die Kinder.* → Heute komm**en** die Kinder: the verb ending follows the subject, also when the subject comes after the verb.
 :::
 
 ## Related articles

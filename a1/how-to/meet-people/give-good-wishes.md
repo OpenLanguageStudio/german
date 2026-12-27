@@ -291,9 +291,9 @@ Danke, guten Rutsch!
 :::{admonition} Common mistakes
 :class: caution
 
-- Translating "happy birthday" word for word: German doesn't use *glücklich* in this wish. It is **Alles Gute** zum Geburtstag!
-- Wishing *gutes Glück*: German wishes luck as a quantity. It is **Viel** Glück!
-- Saying *Guten Rutsch!* after New Year: it is only for the days before. From midnight on it is **Frohes neues Jahr!**
+- *\*Glücklichen Geburtstag!* → **Alles Gute** zum Geburtstag!: German doesn't use *glücklich* in this wish.
+- *\*Gutes Glück!* → **Viel** Glück!: German wishes luck as a quantity.
+- *\*Guten Rutsch!* → **Frohes neues Jahr!**: *Guten Rutsch* is only for the days before New Year and from midnight on it is *Frohes neues Jahr*.
 :::
 
 ## Related articles

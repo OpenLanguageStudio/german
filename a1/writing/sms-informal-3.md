@@ -80,8 +80,8 @@ Nein danke, ich bringe Brötchen mit. Bis Samstag!
 :::{admonition} Common mistakes
 :class: caution
 
-- *Treffen* without *uns*: English says "when shall we meet?", so learners write *Wann treffen wir?* To meet each other, German adds *uns*: **Wann treffen wir uns?**
-- The subject before the verb after a time word: *Danach wir frühstücken.* In German the verb comes second, so the subject moves behind it: **Danach frühstücken wir.** (learn more in [Word order](#a1-grammar-sentence-structure-wortstellung))
+- *\*Wann treffen wir?* → Wann treffen wir **uns**?: English says "when shall we meet?" but to meet each other German adds *uns*.
+- *\*Danach wir frühstücken.* → Danach **frühstücken wir**: the verb comes second so the subject moves behind it, as [word order](#a1-grammar-sentence-structure-wortstellung) explains.
 :::
 
 ## Related articles

@@ -305,9 +305,9 @@ Learn every noun with its article and its plural: *der Tisch, die Tische*.
 :::{admonition} Common mistakes
 :class: caution
 
-- Article not matched to the noun's gender. The gender belongs to the word and is learned with it: ***das** Fenster*, ***die** Tür*.
-- A {term}`singular` article with a plural noun. The plural article is always *die*: ***die** Bücher*.
-- Gender taken from the first noun of a compound. The last noun decides: *der Kaffee* and *die Tasse* make ***die** Kaffeetasse*.
+- *\*der Fenster* → **das** Fenster: the gender belongs to the word and is learned with it, as in *die Tür*.
+- *\*das Bücher* → **die** Bücher: a {term}`singular` article does not go with a plural noun: the plural article is always *die*.
+- *\*der Kaffeetasse* → **die** Kaffeetasse: the last noun of a compound decides the gender, so *der Kaffee* and *die Tasse* make *die Kaffeetasse*.
 :::
 
 ## Related articles

@@ -83,8 +83,8 @@ Tobias
 :::{admonition} Common mistakes
 :class: caution
 
-- *Halb sieben* for half past seven. *Halb sieben* is half an hour before seven: 6:30. Half past seven is *halb acht* (learn more in [Telling the time](#a1-how-to-tell-the-time-and-day)).
-- *Abholen* in one piece: *Ich abhole Lana um halb sieben.* In a sentence *ab* goes to the end: *Ich hole Lana um halb sieben ab* (learn more in [Separable verbs](#a1-grammar-verbs-trennbare-verben)).
+- *\*Halb sieben* for half past seven → **halb acht**: *halb sieben* is 6:30, as [telling the time](#a1-how-to-tell-the-time-and-day) explains.
+- *\*Ich abhole Lana um halb sieben.* → Ich hole Lana um halb sieben **ab**: *ab* goes to the end, as [separable verbs](#a1-grammar-verbs-trennbare-verben) explain.
 :::
 
 ## Related articles

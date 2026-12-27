@@ -80,8 +80,8 @@ Deine Lina
 :::{admonition} Common mistakes
 :class: caution
 
-- "Happy birthday" word for word: *Glücklichen Geburtstag* is not a German wish. The fixed form is **Alles Gute zum Geburtstag!**
-- *Dein* or *Deine* by the reader: the ending goes with the writer. A woman signs **Deine Lina**, a man signs **Dein Max**, whoever reads the card.
+- *\*Glücklichen Geburtstag* → **Alles Gute zum Geburtstag!**: the English wording is not a German wish.
+- *\*Dein Lina* → **Deine** Lina (and **Dein** Max): the ending goes with the writer, not the reader.
 :::
 
 ## Related articles

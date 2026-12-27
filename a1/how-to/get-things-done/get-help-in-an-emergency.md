@@ -263,7 +263,7 @@ Hier ist mein Pass.
 :::{admonition} Common mistakes
 :class: caution
 
-- Putting the past form next to *habe*, as in English: in the [Perfekt](#a1-grammar-tenses-perfekt) it goes to the end. It is Ich habe meinen Pass **verloren**.
+- *\*Ich habe verloren meinen Pass.* → Ich habe meinen Pass **verloren**: in the [Perfekt](#a1-grammar-tenses-perfekt) the past form goes to the end.
 :::
 
 ## Related articles

@@ -231,9 +231,9 @@ Nach dem Urlaub habe ich viel Arbeit.
 :::{admonition} Common mistakes
 :class: caution
 
-- **Preposition not matched to the kind of time.** A clock time takes *um*, a day *am*, a month or a season *im*: *Wir kommen **am** Freitag*, *Sie hat **im** Juni Urlaub*.
-- **Past tense with *seit*.** A time that still goes on takes the present tense: *Ich **lerne** seit einem Jahr Deutsch*.
-- **{term}`Accusative <accusative case>` after *seit*, *vor* or *nach*.** All three take the dative: *Ich trinke Tee **nach der** Arbeit*.
+- *\*Wir kommen im Freitag.* → Wir kommen **am** Freitag: a day takes *am*, while a clock time takes *um* and a month takes *im*.
+- *\*Ich habe seit einem Jahr Deutsch gelernt.* → Ich **lerne** seit einem Jahr Deutsch: a time that still goes on takes the present tense.
+- *\*Ich trinke Tee nach die Arbeit.* → Ich trinke Tee nach **der** Arbeit: *seit*, *vor* and *nach* all take the dative, never the {term}`accusative <accusative case>`.
 :::
 
 ## Related articles

@@ -153,8 +153,8 @@ Sie spielt mit den Kindern.
 :::{admonition} Common mistakes
 :class: caution
 
-- **Wrong case after a dative preposition.** *Aus, bei, mit, nach, seit, von* and *zu* always take the dative, never the {term}`accusative <accusative case>`. *Ich fahre mit **dem** Bus.*
-- **Dative plural without *-n*.** In the dative plural the article is *den* and the noun adds *-n*. *Ich spiele mit **den** Kinder**n**.*
+- *\*Ich fahre mit den Bus.* → Ich fahre mit **dem** Bus: *aus*, *bei*, *mit*, *nach*, *seit*, *von* and *zu* always take the dative, never the {term}`accusative <accusative case>`.
+- *\*Ich spiele mit den Kindern.* → Ich spiele mit den **Kindern**: in the dative plural the article is *den* and the noun adds *-n*.
 :::
 
 ## Related articles

@@ -172,8 +172,8 @@ Sarah Neumann
 :::{admonition} Common mistakes
 :class: caution
 
-- A past form with *seit*: English says "has been broken", so learners write *Seit gestern war die Heizung kaputt*. For something that is still broken, German uses the present tense: *Seit gestern ist die Heizung kaputt.*
-- A capital letter after the greeting: the greeting ends in a comma, so the first sentence starts in lower case: *ich wohne …*
+- *\*Seit gestern war die Heizung kaputt.* → Seit gestern **ist** die Heizung kaputt: something still broken takes the present tense.
+- *\*Sehr geehrte Frau Weber, Ich wohne …* → Sehr geehrte Frau Weber, **ich** wohne …: the greeting ends in a comma, so lower case follows.
 :::
 
 ## Related articles

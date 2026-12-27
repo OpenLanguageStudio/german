@@ -148,8 +148,8 @@ Der Zug soll um zehn Uhr ankommen.
 :::{admonition} Common mistakes
 :class: caution
 
-- Prefix left on the verb. In a statement or a question, the verb part stands second and the prefix goes to the end: *Er **kauft** am Montag **ein**.*
-- Verb split after a modal verb. After a modal verb, the separable verb stays whole at the end: *Du kannst mich morgen **anrufen**.*
+- *\*Er einkauft am Montag.* → Er **kauft** am Montag **ein**: the verb part stands second and the prefix goes to the end.
+- *\*Du kannst mich morgen ruf an.* → Du kannst mich morgen **anrufen**: after a modal verb the separable verb stays whole at the end.
 :::
 
 ## Related articles

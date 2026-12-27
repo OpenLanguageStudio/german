@@ -264,9 +264,9 @@ Der Kiosk hat bis spät in die Nacht offen.
 :::{admonition} Common mistakes
 :class: caution
 
-- Keeping *auf* next to *macht*: *aufmachen* is a [separable verb](#a1-grammar-verbs-trennbare-verben), so the *auf* goes to the end. It is Wann **macht** der Supermarkt **auf**?
-- Using *zu* for "to" in a span of time: opening times run *von … bis …*, as in [temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen). It is von neun **bis** achtzehn Uhr.
-- Hearing *halb neun* as 9.30, as British "half nine" would suggest: *halb* counts towards the next hour, so *halb neun* is **8.30**.
+- *\*Wann macht auf der Supermarkt?* → Wann **macht** der Supermarkt **auf**?: *aufmachen* is a [separable verb](#a1-grammar-verbs-trennbare-verben) so the *auf* goes to the end.
+- *\*Von neun zu achtzehn Uhr.* → Von neun **bis** achtzehn Uhr: opening times run *von … bis …*, as in [temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen).
+- *\*Wir öffnen um halb neun, also 9.30.* → Wir öffnen um halb neun, also **8.30**: *halb* counts towards the next hour.
 :::
 
 ## Related articles

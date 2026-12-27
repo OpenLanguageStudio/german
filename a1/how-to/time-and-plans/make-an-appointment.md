@@ -262,8 +262,8 @@ Bis dann!
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *du* after *passt*: the person asked is in the dative, as [personal pronouns](#a1-grammar-pronouns-personalpronomen) shows. It is Passt **dir** Montag? and Passt **Ihnen** Montag?
-- Reading *halb neun* as 9:30: *halb* names the coming hour, as [Tell the time and day](#a1-how-to-tell-the-time-and-day) explains. It is **8:30**.
+- *\*Passt du Montag?* → Passt **dir** Montag? and Passt **Ihnen** Montag?: the person asked is in the dative, as [personal pronouns](#a1-grammar-pronouns-personalpronomen) shows.
+- *\*Halb neun* read as 9:30 → **8:30**: *halb* names the coming hour, as [Tell the time and day](#a1-how-to-tell-the-time-and-day) explains.
 :::
 
 ## Related articles

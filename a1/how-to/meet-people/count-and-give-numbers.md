@@ -199,10 +199,10 @@ Das Brot kostet drei Euro fünfzig.
 :::{admonition} Common mistakes
 :class: caution
 
-- Putting the ten first: past twenty, the unit comes first, joined by *und*. It is **einundzwanzig**, not *zwanzigeins*.
-- Keeping the *s* of *eins*: inside a number *eins* becomes *ein*. It is **einundzwanzig**.
-- Keeping the full unit in 16 and 17: the teens drop letters. It is **sechzehn** and **siebzehn**.
-- Putting *in* before a year: a year stands alone or follows *im Jahr*. It is **2015** or **im Jahr 2015**.
+- *\*zwanzigeins.* → **einundzwanzig**: past twenty the unit comes first, joined by *und*.
+- *\*einsundzwanzig.* → **einundzwanzig**: inside a number *eins* becomes *ein*.
+- *\*sechszehn and siebenzehn.* → **sechzehn** and **siebzehn**: the teens drop letters.
+- *\*in 2015.* → **2015** or **im Jahr 2015**: a year stands alone or follows *im Jahr*.
 :::
 
 ## Related articles

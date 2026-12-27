@@ -270,8 +270,8 @@ Okay, alles klar.
 :::{admonition} Common mistakes
 :class: caution
 
-- Asking what a word *meint*: words *bedeuten*, people *meinen*. It is Was **bedeutet** dieses Wort?
-- Putting *nicht* before *das*: *nicht* comes after a short object such as *das*, as [negation with nicht](#a1-grammar-sentence-structure-negation) shows. It is Ich verstehe **das nicht**.
+- *\*Was meint dieses Wort?* → Was **bedeutet** dieses Wort?: words *bedeuten* and people *meinen*.
+- *\*Ich verstehe nicht das.* → Ich verstehe **das nicht**: *nicht* comes after a short object such as *das*, as [negation with nicht](#a1-grammar-sentence-structure-negation) shows.
 :::
 
 ## Related articles

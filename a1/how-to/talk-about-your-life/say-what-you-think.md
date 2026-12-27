@@ -215,9 +215,9 @@ Ja, gute Idee!
 :::{admonition} Common mistakes
 :class: caution
 
-- Asking "How do you like …?" with *mögen*: a question about an opinion takes *finden*. It is **Wie findest du** das Foto?
-- Keeping *er* after *finden*: a *der* word after *finden* is in the accusative, so the [pronoun](#a1-grammar-pronouns-personalpronomen) is *ihn*. It is Ich finde **ihn** super.
-- Translating "I think so" word for word: German says it with *glauben*. It is **Ich glaube schon** or **Ich glaube, ja**.
+- *\*Wie magst du das Foto?* → **Wie findest du** das Foto?: a question about an opinion takes *finden* and not *mögen*.
+- *\*Ich finde er super.* → Ich finde **ihn** super: a *der* word after *finden* is in the accusative so the [pronoun](#a1-grammar-pronouns-personalpronomen) is *ihn*.
+- *\*Ich denke so.* → **Ich glaube schon** or **Ich glaube, ja**: German says "I think so" with *glauben* and not word for word.
 :::
 
 ## Related articles

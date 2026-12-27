@@ -312,9 +312,9 @@ Heute gehe ich zu Fuß.
 :::{admonition} Common mistakes
 :class: caution
 
-- **Mixing up *zu* and *nach*.** *Zu* goes to a person or a building, *nach* to a city or a country: *Ich gehe **zum** Arzt*, *Ich fahre **nach** Wien*.
-- **Mixing up *aus* and *von*.** The country or town someone comes from takes *aus*: *Sie kommt **aus** Spanien*.
-- **{term}`Accusative <accusative case>` after a dative preposition.** These seven always take the dative, also after a verb of movement: *mit **dem** Zug*.
+- *\*Ich gehe nach Arzt.* → Ich gehe **zum** Arzt: *zu* goes to a person or a building and *nach* to a city or a country.
+- *\*Sie kommt von Spanien.* → Sie kommt **aus** Spanien: the country or town someone comes from takes *aus*.
+- *\*Ich fahre mit den Zug.* → Ich fahre mit **dem** Zug: these seven always take the dative, also after a verb of movement, never the {term}`accusative <accusative case>`.
 :::
 
 ## Related articles

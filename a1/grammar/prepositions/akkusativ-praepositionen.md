@@ -142,8 +142,8 @@ Ich trinke Tee ohne Zucker.
 :::{admonition} Common mistakes
 :class: caution
 
-- **{term}`Dative <dative case>` after *für* or *ohne*.** Both always take the accusative: *ohne **den** Hund*.
-- **Masculine noun without *-en*.** The masculine article after *für* takes *den* or *einen*: *Das ist für **einen** Freund*.
+- *\*ohne dem Hund* → ohne **den** Hund: *für* and *ohne* always take the accusative, never the {term}`dative <dative case>`.
+- *\*Das ist für ein Freund.* → Das ist für **einen** Freund: the masculine article after *für* takes *den* or *einen*.
 :::
 
 ## Related articles

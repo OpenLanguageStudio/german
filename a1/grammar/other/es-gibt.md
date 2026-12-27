@@ -133,8 +133,8 @@ Im Sommer gibt es hier viele Touristen.
 :::{admonition} Common mistakes
 :class: caution
 
-- **Masculine noun without *-en*.** The thing after *es gibt* is its object, so a masculine noun takes *-en*. *Es gibt **einen** Park.*
-- **Verb matched to a plural.** The subject is always *es*, so the verb stays *gibt*. *Es **gibt** viele Restaurants.*
+- *\*Es gibt ein Park.* → Es gibt **einen** Park: the thing after *es gibt* is its object, so a masculine noun takes *-en*.
+- *\*Es geben viele Restaurants.* → Es **gibt** viele Restaurants: the subject is always *es*, so the verb stays *gibt*.
 :::
 
 ## Related articles

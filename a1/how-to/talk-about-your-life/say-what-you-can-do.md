@@ -209,8 +209,8 @@ Noch nicht.
 :::{admonition} Common mistakes
 :class: caution
 
-- Putting the skill straight after *können*: the base form goes to the very end, after *gut*. It is Ich kann **gut schwimmen**.
-- Adding an ending after *er* or *sie*: [modal verbs](#a1-grammar-verbs-modalverben) have none there. It is Er **kann** kochen.
+- *\*Ich kann schwimmen gut.* → Ich kann **gut schwimmen**: the base form goes to the very end after *gut*.
+- *\*Er kannt kochen.* → Er **kann** kochen: [modal verbs](#a1-grammar-verbs-modalverben) have no ending after *er* or *sie*.
 :::
 
 ## Related articles

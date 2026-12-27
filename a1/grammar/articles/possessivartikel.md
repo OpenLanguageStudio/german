@@ -189,8 +189,8 @@ Der Bruder von Julia heißt Lukas.
 :::{admonition} Common mistakes
 :class: caution
 
-- Mixing up *sein* and *ihr*. The owner's gender decides, not the noun's: *Lukas und **seine** Schwester*, *Julia und **ihr** Bruder*.
-- Ending not matched to the noun's case. A masculine noun in the {term}`accusative <accusative case>` takes *-en*: *Ich besuche **meinen** Bruder.*
+- *\*Lukas und ihre Schwester* → Lukas und **seine** Schwester: the owner's gender decides, so *Julia und **ihr** Bruder* takes *ihr*.
+- *\*Ich besuche mein Bruder.* → Ich besuche **meinen** Bruder: a masculine noun in the {term}`accusative <accusative case>` takes *-en*.
 :::
 
 ## Related articles

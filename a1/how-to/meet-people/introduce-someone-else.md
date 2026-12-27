@@ -189,9 +189,9 @@ Er ist fünfundzwanzig.
 :::{admonition} Common mistakes
 :class: caution
 
-- Putting *ein* or *eine* before a job: a job after *sein* takes no article. It is Er ist **Ingenieur**.
-- Keeping *ist* for two people: two or more take *sind*. It is Das **sind** meine Eltern.
-- Keeping the vowel of *sprechen*: with *er* and *sie* it changes to *i*, as [Regular & irregular verbs](#a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben) shows. It is Er **spricht** Englisch.
+- *\*Er ist ein Ingenieur.* → Er ist **Ingenieur**: a job after *sein* takes no article.
+- *\*Das ist meine Eltern.* → Das **sind** meine Eltern: two or more take *sind*.
+- *\*Er sprecht Englisch.* → Er **spricht** Englisch: with *er* and *sie* the vowel changes to *i*, as [Regular & irregular verbs](#a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben) shows.
 :::
 
 ## Related articles

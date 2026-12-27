@@ -16,7 +16,7 @@ myst:
 
 Cancelling plans by text message in German comes down to saying sorry, giving the reason and suggesting a new day.
 
-A text message between friends uses *du* and has no formal greeting and no sign-off. *Hallo* and the friend's name are enough. The sentences are short, but they are full sentences. *Es tut mir leid, aber …* softens the news before it comes. A new day shows that the plan still matters. The friend's reply usually wishes something good and accepts the new plan.
+A text message between friends uses *du* and has no formal greeting and no sign-off. *Hallo* and the friend's name are enough. The sentences are short, but they are full sentences. *Es tut mir leid, aber …* softens the news before it comes. A new day shows that the friend still wants to meet. The friend's reply usually wishes something good and accepts the new plan.
 
 ## Building blocks
 
@@ -75,7 +75,7 @@ Mittwoch passt. Ich kaufe die Karten. Schlaf gut!
 :::{admonition} Common mistakes
 :class: caution
 
-- *Nicht* before the time: *Ich kann nicht heute Abend kommen* means "not tonight, but another evening". To cancel, *nicht* comes after the time: *Ich kann heute Abend nicht kommen* (learn more in [Negation](#a1-grammar-sentence-structure-negation)).
+- *\*Ich kann nicht heute Abend kommen.* → Ich kann heute Abend **nicht** kommen: *nicht* comes after the time to cancel, as [negation](#a1-grammar-sentence-structure-negation) explains.
 :::
 
 ## Related articles

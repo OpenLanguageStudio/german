@@ -261,9 +261,9 @@ Bis Sonntag, Lina!
 :::{admonition} Common mistakes
 :class: caution
 
-- Keeping the *du* ending with *Sie*: *Sie* takes the same verb form as *wir*, as [Regular & irregular verbs](#a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben) shows. It is Woher **kommen** Sie?
-- Writing a small *sie* to a stranger: small *sie* means "she" or "they". It is Wie heißen **Sie**?
-- Saying *du* first to a shop assistant or an official: adults you don't know get **Sie** until they offer *du*.
+- *\*Woher kommst Sie?* → Woher **kommen** Sie?: *Sie* takes the same verb form as *wir*, as [Regular & irregular verbs](#a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben) shows.
+- *\*Wie heißen sie?* → Wie heißen **Sie**?: small *sie* means "she" or "they".
+- *\*Hast du das in Blau?* → Haben **Sie** das in Blau?: adults you don't know get *Sie* until they offer *du*.
 :::
 
 ## Related articles

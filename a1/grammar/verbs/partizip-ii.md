@@ -283,9 +283,9 @@ Ich habe ihm alles erzählt.
 :::{admonition} Common mistakes
 :class: caution
 
-- Regular *-t* on an irregular verb. An irregular verb has its own participle, usually with *-en*: *Wir haben Wasser **getrunken**.*
-- Putting *ge-* in front of a separable verb. The *ge-* goes between the prefix and the stem: *Wir sind spät an**ge**kommen.*
-- Adding *ge-* to a verb that takes none. Verbs ending in *-ieren* and verbs starting with *be-*, *ver-* or *er-* have no *ge-*: *Er hat das Auto **repariert**.*
+- *\*Wir haben Wasser getrinkt.* → Wir haben Wasser **getrunken**: an irregular verb has its own participle, usually with *-en*.
+- *\*Wir sind spät gekommen an.* → Wir sind spät an**ge**kommen: the *ge-* goes between the prefix and the stem of a separable verb.
+- *\*Er hat das Auto gerepariert.* → Er hat das Auto **repariert**: verbs ending in *-ieren* and verbs starting with *be-*, *ver-* or *er-* have no *ge-*.
 :::
 
 ## Related articles

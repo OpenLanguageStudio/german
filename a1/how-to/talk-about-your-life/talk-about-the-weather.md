@@ -209,8 +209,8 @@ Im Winter schneit es manchmal.
 :::{admonition} Common mistakes
 :class: caution
 
-- Building "it's raining" with *ist*: German has no *-ing* form and the weather verb stands alone after *es*. It is Es **regnet**.
-- Keeping *es* before the verb after a time word: the verb comes [second](#a1-grammar-sentence-structure-wortstellung), so *es* follows it. It is Morgen **regnet es**.
+- *\*Es ist regnen.* → Es **regnet**: German has no *-ing* form and the weather verb stands alone after *es*.
+- *\*Morgen es regnet.* → Morgen **regnet es**: the verb comes [second](#a1-grammar-sentence-structure-wortstellung) so *es* follows it.
 :::
 
 ## Related articles

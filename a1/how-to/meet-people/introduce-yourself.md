@@ -202,9 +202,9 @@ Ich wohne in Lichtenberg. Und du?
 :::{admonition} Common mistakes
 :class: caution
 
-- Giving origin with *von*: where someone comes from takes *aus*. It is Ich komme **aus** England.
-- Asking about origin with *wo*: *wo* asks where someone is, *woher* where they come from, as [Questions](#a1-grammar-sentence-structure-fragen) shows. It is **Woher** kommst du?
-- Leaving out a country's article: a few countries keep it, such as *die Türkei* and *die Ukraine*. [Countries and languages](#a1-topics-countries-and-languages-index) gives each country with its article. It is Ich komme aus **der** Ukraine.
+- *\*Ich komme von England.* → Ich komme **aus** England: where you come from takes *aus*.
+- *\*Wo kommst du?* → **Woher** kommst du?: *wo* asks where someone is and [*woher*](#a1-grammar-sentence-structure-fragen) where they come from.
+- *\*Ich komme aus Ukraine.* → Ich komme aus **der** Ukraine: a few [countries](#a1-topics-countries-and-languages-index) keep their article, such as *die Türkei* and *die Ukraine*.
 :::
 
 ## Related articles

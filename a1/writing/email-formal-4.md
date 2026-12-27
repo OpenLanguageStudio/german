@@ -182,8 +182,8 @@ Lina Haddad
 :::{admonition} Common mistakes
 :class: caution
 
-- *Ich will* for "I would like": *wollen* means "want", so *Ich will die Wohnung sehen* sounds like a demand. A [modal verb](#a1-grammar-verbs-modalverben) question asks politely: *Kann ich die Wohnung am Samstag sehen?*
-- The person as the subject of *gefallen*: with *gefallen*, the thing liked is the subject and the person is in the [dative](#a1-grammar-cases-dativ). It is *Die Wohnung gefällt mir*, not *Ich gefalle die Wohnung*.
+- *\*Ich will die Wohnung sehen.* → **Kann ich** die Wohnung am Samstag sehen?: *wollen* sounds like a demand and a [modal verb](#a1-grammar-verbs-modalverben) question is polite.
+- *\*Ich gefalle die Wohnung.* → Die Wohnung gefällt **mir**: with *gefallen* the thing liked is the subject and the person is in the [dative](#a1-grammar-cases-dativ).
 :::
 
 ## Related articles

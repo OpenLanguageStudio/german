@@ -226,9 +226,9 @@ Gute Besserung!
 :::{admonition} Common mistakes
 :class: caution
 
-- Answering *Wie geht's?* with *Ich bin gut*: how someone is takes *es geht* with *mir* and *Ich bin gut* means "I'm good at it". It is **Mir geht es gut.**
-- Saying *Ich bin kalt* for feeling cold: feeling cold or warm takes *mir* and *Ich bin kalt* sounds like "I'm a cold person". It is **Mir ist** kalt.
-- Keeping *du* in *Wie geht es …?*: the question takes the [dative](#a1-grammar-pronouns-personalpronomen), like *mir* in the answer. It is Wie geht es **dir**?
+- *\*Ich bin gut.* → **Mir geht es gut.**: how someone is takes *es geht* with *mir* and *Ich bin gut* means "I'm good at it".
+- *\*Ich bin kalt.* → **Mir ist** kalt: feeling cold or warm takes *mir* and *Ich bin kalt* sounds like "I'm a cold person".
+- *\*Wie geht es du?* → Wie geht es **dir**?: the question takes the [dative](#a1-grammar-pronouns-personalpronomen) like *mir* in the answer.
 :::
 
 ## Related articles

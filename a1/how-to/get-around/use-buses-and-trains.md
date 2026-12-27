@@ -189,9 +189,9 @@ Manchmal muss ich zweimal umsteigen.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *gehen* for a vehicle: English "go" covers both, but *gehen* means on foot. It is Ich **fahre** mit dem Bus.
-- Leaving out the article after *mit*: the vehicle keeps it, in the [dative](#a1-grammar-prepositions-dativ-praepositionen). It is Ich fahre mit **dem** Bus.
-- Keeping a separable verb in one piece: its first part goes to the end of the sentence. It is Ich **steige** in Frankfurt **um**.
+- *\*Ich gehe mit dem Bus.* → Ich **fahre** mit dem Bus: English "go" covers both, but *gehen* means on foot.
+- *\*Ich fahre mit Bus.* → Ich fahre mit **dem** Bus: the vehicle keeps its article after *mit*, in the [dative](#a1-grammar-prepositions-dativ-praepositionen).
+- *\*Ich umsteige in Frankfurt.* → Ich **steige** in Frankfurt **um**: the first part of a separable verb goes to the end of the sentence.
 :::
 
 ## Related articles

@@ -85,9 +85,9 @@ Roman
 :::{admonition} Common mistakes
 :class: caution
 
-- The wrong greeting ending: *Lieber Julia*. The ending follows the friend: *Liebe Julia*, *Lieber Roman*.
-- A capital letter after the greeting: the greeting ends in a comma, so the first sentence starts in lower case: *wie geht es dir?*
-- *Sie* forms in an email to a friend: *Wie geht es Ihnen?* belongs to a formal email. To a friend it is *Wie geht es dir?*
+- *\*Lieber Julia* → **Liebe** Julia: the ending follows the friend, so it is *Liebe Julia* and *Lieber Roman*.
+- *\*Hallo Julia, Wie geht es dir?* → Hallo Julia, **wie** geht es dir?: the greeting ends in a comma, so lower case follows.
+- *\*Wie geht es Ihnen?* → Wie geht es **dir**?: *Ihnen* belongs to a formal email and a friend gets *dir*.
 :::
 
 ## Related articles

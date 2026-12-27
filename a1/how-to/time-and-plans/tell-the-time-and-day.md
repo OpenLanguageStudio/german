@@ -264,10 +264,10 @@ Heute ist der einunddreißigste Dezember.
 :::{admonition} Common mistakes
 :class: caution
 
-- Reading *halb* as English "half past": *halb* names the coming hour. 4:30 is **halb fünf**.
-- Asking for the time word for word from English: *Was ist die Zeit?* is not German. The question is **Wie spät ist es?**
-- Using *in* before a month: months take [*im*](#a1-grammar-prepositions-temporale-praepositionen). It is **im** Juli.
-- Keeping the ordinal ending after *am*: it becomes *-en*. It is am dritte**n** Mai.
+- *\*Halb vier* for 4:30 → **halb fünf**: *halb* names the coming hour.
+- *\*Was ist die Zeit?* → **Wie spät ist es?**: the English wording is not German.
+- *\*in Juli* → **im** Juli: months take [*im*](#a1-grammar-prepositions-temporale-praepositionen).
+- *\*am dritte Mai* → am dritte**n** Mai: the ordinal ending becomes *-en* after *am*.
 :::
 
 ## Related articles

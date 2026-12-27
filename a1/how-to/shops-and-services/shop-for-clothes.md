@@ -209,8 +209,8 @@ Dann kaufe ich das Kleid.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using the accusative with *stehen* or *passen*: both take the [dative](#a1-grammar-cases-dativ). It is Das steht **dir** gut.
-- Keeping *an* next to *probiere*: *anprobieren* is a [separable verb](#a1-grammar-verbs-trennbare-verben), so in a plain statement the *an* goes to the end. It is Ich probiere die Jacke **an**.
+- *\*Das steht dich gut.* → Das steht **dir** gut: *stehen* and *passen* both take the [dative](#a1-grammar-cases-dativ).
+- *\*Ich anprobiere die Jacke.* → Ich probiere die Jacke **an**: *anprobieren* is a [separable verb](#a1-grammar-verbs-trennbare-verben) so in a plain statement the *an* goes to the end.
 :::
 
 ## Related articles

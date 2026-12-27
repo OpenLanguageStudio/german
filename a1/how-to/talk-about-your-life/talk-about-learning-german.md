@@ -263,8 +263,8 @@ Du sprichst aber gut Deutsch!
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *studieren* for a language course: *studieren* is only for a degree at university. A learner in a course says Ich **lerne** Deutsch.
-- Using *für* and the past for "have been learning for": German uses [*seit*](#a1-grammar-prepositions-temporale-praepositionen) and the present. It is Ich **lerne seit** drei Monaten Deutsch.
+- *\*Ich studiere Deutsch.* → Ich **lerne** Deutsch: *studieren* is only for a degree at university so a learner in a course says *lernen*.
+- *\*Ich habe für drei Monate Deutsch gelernt.* → Ich **lerne seit** drei Monaten Deutsch: German uses [*seit*](#a1-grammar-prepositions-temporale-praepositionen) and the present for "have been learning for".
 :::
 
 ## Related articles

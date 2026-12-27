@@ -127,8 +127,8 @@ emilia: In diesem Haus.
 :::{admonition} Common mistakes
 :class: caution
 
-- Ending not matched to the noun's gender. The ending copies the noun's definite article: *die Straße*, so ***diese** Straße*.
-- Ending not matched to the case. A masculine noun in the {term}`accusative <accusative case>` takes *-en*, like *den*: *Ich nehme **diesen** Kuchen.*
+- *\*dieser Straße* → **diese** Straße: the ending copies the noun's definite article, as in *die Straße*.
+- *\*Ich nehme dieser Kuchen.* → Ich nehme **diesen** Kuchen: a masculine noun in the {term}`accusative <accusative case>` takes *-en*, like *den*.
 :::
 
 ## Related articles

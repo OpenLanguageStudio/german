@@ -203,7 +203,7 @@ Gute Reise!
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *zu* before a town: towns and countries take *nach*, as in the [dative prepositions](#a1-grammar-prepositions-dativ-praepositionen). It is Eine Fahrkarte **nach** Hamburg.
+- *\*Eine Fahrkarte zu Hamburg.* → Eine Fahrkarte **nach** Hamburg: towns and countries take *nach*, as in the [dative prepositions](#a1-grammar-prepositions-dativ-praepositionen).
 :::
 
 ## Related articles

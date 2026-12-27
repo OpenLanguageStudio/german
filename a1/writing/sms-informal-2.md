@@ -71,7 +71,7 @@ Ja, super! Vielen Dank, du bist der Beste. Ich bin um sechs zu Hause.
 :::{admonition} Common mistakes
 :class: caution
 
-- The second verb in the middle: *Kannst du abholen sie vom Fußball?* With a modal verb like *kannst*, the second verb goes to the end: **Kannst du sie vom Fußball abholen?** (learn more in [Modal verbs](#a1-grammar-verbs-modalverben))
+- *\*Kannst du abholen sie vom Fußball?* → Kannst du sie vom Fußball **abholen**?: the second verb goes to the end, as [modal verbs](#a1-grammar-verbs-modalverben) explain.
 :::
 
 ## Related articles

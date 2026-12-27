@@ -180,8 +180,8 @@ Schon gut.
 :::{admonition} Common mistakes
 :class: caution
 
-- Translating "you're welcome" as *Willkommen*: *Willkommen* only welcomes someone to a place. The reply to *Danke* is **Bitte!** or **Gern geschehen!**
-- Answering bad news with *Entschuldigung*: *Entschuldigung* is for your own small fault. Sympathy is **Das tut mir leid**.
+- *\*Willkommen!* → **Bitte!** or **Gern geschehen!**: *Willkommen* only welcomes someone to a place.
+- *\*Entschuldigung.* → **Das tut mir leid**: *Entschuldigung* is for your own small fault and sympathy is *Das tut mir leid*.
 :::
 
 ## Related articles

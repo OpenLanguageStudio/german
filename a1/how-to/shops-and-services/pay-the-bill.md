@@ -277,7 +277,7 @@ Einen schönen Abend noch!
 :::{admonition} Common mistakes
 :class: caution
 
-- Saying *Stimmt so* to agree with the total: it means "keep the change", so the server keeps all of it. To get change back, name the total you want to pay: **Machen Sie fünfundzwanzig**.
+- *\*Stimmt so.* → **Machen Sie fünfundzwanzig**: *Stimmt so* means "keep the change", so name the total you want to pay to get change back.
 :::
 
 ## Related articles

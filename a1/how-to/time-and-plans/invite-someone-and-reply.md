@@ -209,8 +209,8 @@ Bis Samstag!
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *für* after *Lust*: *Lust* takes *auf*. It is Hast du Lust **auf** einen Kaffee?
-- Keeping the subject next after *leider* at the start: the verb comes straight after *leider*, as [word order](#a1-grammar-sentence-structure-wortstellung) explains. It is Leider **kann ich** nicht.
+- *\*Hast du Lust für einen Kaffee?* → Hast du Lust **auf** einen Kaffee?: *Lust* takes *auf*.
+- *\*Leider ich kann nicht.* → Leider **kann ich** nicht: the verb comes straight after *leider*, as [word order](#a1-grammar-sentence-structure-wortstellung) explains.
 :::
 
 ## Related articles

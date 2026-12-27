@@ -240,9 +240,10 @@ A noun that would take *ein* or no article is negated with *kein*. Everything el
 :::{admonition} Common mistakes
 :class: caution
 
-- **Using *nicht* where a noun needs *kein*.** A noun with *ein* or no article is negated with *kein*. *\*nicht ein Bahnhof* → **kein** Bahnhof, *\*nicht Geld* → **kein** Geld.
-- **Ending not matched to the case.** In the accusative, *kein* before a masculine noun becomes *keinen*. *\*Er trinkt kein Kaffee.* → Er trinkt **keinen** Kaffee.
-- **Putting *nicht* before the conjugated verb.** In a {term}`main clause`, *nicht* comes after the conjugated verb. *\*Er nicht arbeitet.* → Er arbeitet **nicht**.
+- *\*nicht ein Bahnhof* → **kein** Bahnhof: a noun with *ein* is negated with *kein*.
+- *\*nicht Geld* → **kein** Geld: a noun with no article is negated with *kein*.
+- *\*Er trinkt kein Kaffee.* → Er trinkt **keinen** Kaffee: in the accusative *kein* before a masculine noun becomes *keinen*.
+- *\*Er nicht arbeitet.* → Er arbeitet **nicht**: in a {term}`main clause` *nicht* comes after the conjugated verb.
 :::
 
 ## Related articles

@@ -270,9 +270,9 @@ Ja, genau. Doppel-T am Ende.
 :::{admonition} Common mistakes
 :class: caution
 
-- Saying *E* and *I* with their English names: German *E* is "ay" and *I* is "ee". An English "ee" for *E* is heard as **I**.
-- Saying "double-u" for *W*: the German name is **"vay"** and a German listener may not recognise "double-u" at all.
-- Leaving out the umlaut: *ü* is a letter of its own, so *Müller* is **M, Ü, Doppel-L, E, R**. Without *Ü* it becomes a different name.
+- *\*"ee" for E.* → **"ay"** for E: an English "ee" for *E* is heard as *I*.
+- *\*"double-u" for W.* → **"vay"** for W: a German listener may not recognise "double-u" at all.
+- *\*Muller: M, U, Doppel-L, E, R.* → Müller: M, **Ü**, Doppel-L, E, R: *ü* is a letter of its own.
 :::
 
 ## Related articles

@@ -272,9 +272,9 @@ Gefällt dir die Wohnung?
 :::{admonition} Common mistakes
 :class: caution
 
-- Keeping *ein* after *es gibt*: *es gibt* takes the [accusative](#a1-grammar-cases-akkusativ), so a *der* word takes *einen*. It is Es gibt **einen** Balkon.
-- Using *nicht* to say something is missing: German uses [*kein*](#a1-grammar-sentence-structure-negation) before a noun. It is Ich habe **keinen** Garten.
-- Translating "on" for a floor: German uses *im*. It is Die Wohnung ist **im** vierten Stock.
+- *\*Es gibt ein Balkon.* → Es gibt **einen** Balkon: *es gibt* takes the [accusative](#a1-grammar-cases-akkusativ) so a *der* word takes *einen*.
+- *\*Ich habe nicht Garten.* → Ich habe **keinen** Garten: German uses [*kein*](#a1-grammar-sentence-structure-negation) before a noun to say something is missing.
+- *\*Die Wohnung ist auf dem vierten Stock.* → Die Wohnung ist **im** vierten Stock: German uses *im* for a floor where English says "on".
 :::
 
 ## Related articles

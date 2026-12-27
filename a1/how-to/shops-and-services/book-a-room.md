@@ -261,8 +261,8 @@ Einen schönen Aufenthalt!
 :::{admonition} Common mistakes
 :class: caution
 
-- Forgetting the umlaut in the plural of *Nacht*: the plural is *Nächte*, as in [noun plurals](#a1-grammar-other-nomen-genus-plural). It is für zwei **Nächte**.
-- Booking with *Ich will …*: *will* sounds like a demand. It is **Haben Sie noch** ein Zimmer frei? or **Ich hätte gern** ein Einzelzimmer.
+- *\*für zwei Nachte* → für zwei **Nächte**: the plural of *Nacht* takes an umlaut, as in [noun plurals](#a1-grammar-other-nomen-genus-plural).
+- *\*Ich will ein Einzelzimmer.* → **Ich hätte gern** ein Einzelzimmer: *will* sounds like a demand.
 :::
 
 ## Related articles

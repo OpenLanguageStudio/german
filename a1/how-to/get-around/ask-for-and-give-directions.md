@@ -210,8 +210,8 @@ Bitte schön!
 :::{admonition} Common mistakes
 :class: caution
 
-- Keeping the article of the dictionary form after *zu*: *zu* is one of the [dative prepositions](#a1-grammar-prepositions-dativ-praepositionen), so *der Bahnhof* becomes *zum Bahnhof*. It is Wie komme ich **zum** Bahnhof?
-- Translating "Excuse me" as *Entschuldigen Sie mich*: that asks to be excused, for example when leaving a table. A question to a stranger opens with **Entschuldigung** or **Entschuldigen Sie**.
+- *\*Wie komme ich zu der Bahnhof?* → Wie komme ich **zum** Bahnhof?: *zu* is one of the [dative prepositions](#a1-grammar-prepositions-dativ-praepositionen), so *der Bahnhof* becomes *zum Bahnhof*.
+- *\*Entschuldigen Sie mich.* → **Entschuldigung**: *Entschuldigen Sie mich* asks to be excused, so a question to a stranger opens with *Entschuldigung* or *Entschuldigen Sie*.
 :::
 
 ## Related articles

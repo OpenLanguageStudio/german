@@ -207,8 +207,8 @@ Wir können später einkaufen gehen.
 :::{admonition} Common mistakes
 :class: caution
 
-- **Keeping the subject first after a time or place.** When something else takes the first place, the subject moves behind the verb. *\*Heute ich fahre nach Berlin.* → Heute **fahre ich** nach Berlin.
-- **Second verb part not at the end.** An {term}`infinitive`, a {term}`past participle` or a separable {term}`prefix` goes to the end. *\*Der Kurs fängt an um neun.* → Der Kurs fängt um neun **an**.
+- *\*Heute ich fahre nach Berlin.* → Heute **fahre ich** nach Berlin: when something else takes the first place the subject moves behind the verb.
+- *\*Der Kurs fängt an um neun.* → Der Kurs fängt um neun **an**: an {term}`infinitive`, a {term}`past participle` or a separable {term}`prefix` goes to the end.
 :::
 
 ## Related articles

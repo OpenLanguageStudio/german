@@ -190,9 +190,9 @@ Hast du gut geschlafen?
 :::{admonition} Common mistakes
 :class: caution
 
-- Putting the *ge-* form straight after *habe*: it goes last, as [word order](#a1-grammar-sentence-structure-wortstellung) explains. It is Ich habe Fußball **gespielt**.
-- Using *habe* with a verb of going: *fahren* and *gehen* take *bin*, as [the Perfekt tense](#a1-grammar-tenses-perfekt) explains. It is Ich **bin** nach Hause gefahren.
-- Translating "I have been" word for word: *sein* does not form its past with *habe*. It is Ich **war** in Berlin, or Ich **bin** in Berlin gewesen.
+- *\*Ich habe gespielt Fußball.* → Ich habe Fußball **gespielt**: the *ge-* form goes last, as [word order](#a1-grammar-sentence-structure-wortstellung) explains.
+- *\*Ich habe nach Hause gefahren.* → Ich **bin** nach Hause gefahren: *fahren* and *gehen* take *bin*, as [the Perfekt tense](#a1-grammar-tenses-perfekt) explains.
+- *\*Ich habe in Berlin gewesen.* → Ich **war** in Berlin or Ich **bin** in Berlin gewesen: *sein* does not form its past with *habe*.
 :::
 
 ## Related articles

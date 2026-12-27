@@ -215,9 +215,9 @@ Gute Nacht, schlaf gut!
 :::{admonition} Common mistakes
 :class: caution
 
-- Saying *Gute Nacht* in the evening: it is only for parting late at night or for bedtime. Leaving a shop at 7 pm, it is **Schönen Abend noch!**
-- Asking *Wie geht es Sie?*: the question takes *Ihnen* or *dir*, the forms in [Personal pronouns](#a1-grammar-pronouns-personalpronomen). It is Wie geht es **Ihnen**?
-- Answering *Wie geht's?* with *Ich bin gut*: that sounds like "I'm good at it". German says how you are with *mir*, as [Say how you feel](#a1-how-to-say-how-you-feel) shows. It is **Gut, danke** or **Mir geht's gut**.
+- *\*Gute Nacht.* → **Schönen Abend noch!**: *Gute Nacht* is only for late-night partings and bedtime.
+- *\*Wie geht es Sie?* → Wie geht es **Ihnen**?: the question takes *Ihnen* or *dir*, the forms in [Personal pronouns](#a1-grammar-pronouns-personalpronomen).
+- *\*Ich bin gut.* → **Gut, danke** or **Mir geht's gut**: *Ich bin gut* sounds like "I'm good at it", so use [*mir*](#a1-how-to-say-how-you-feel).
 :::
 
 ## Related articles

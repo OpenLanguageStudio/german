@@ -249,8 +249,8 @@ Wo warst du gestern?
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *haben* with a verb of going. Verbs that describe going from one place to another take *sein*: *Wir **sind** nach Italien gefahren.*
-- Participle not at the end. The past participle goes to the very end of the sentence: *Er hat gestern ein Buch **gelesen**.*
+- *\*Wir haben nach Italien gefahren.* → Wir **sind** nach Italien gefahren: verbs that describe going from one place to another take *sein*.
+- *\*Er hat gelesen gestern ein Buch.* → Er hat gestern ein Buch **gelesen**: the past participle goes to the very end of the sentence.
 :::
 
 ## Related articles

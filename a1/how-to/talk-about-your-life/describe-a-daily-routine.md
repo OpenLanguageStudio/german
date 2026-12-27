@@ -279,9 +279,9 @@ Schläfst du am Sonntag lange?
 :::{admonition} Common mistakes
 :class: caution
 
-- Keeping a split verb together: the first part of [*aufstehen*](#a1-grammar-verbs-trennbare-verben) goes to the end. It is Ich **stehe** um sechs **auf**.
-- Putting *ich* before the verb after a time: the [verb comes second](#a1-grammar-sentence-structure-wortstellung). It is Um acht **fahre ich** zur Arbeit.
-- Using *zu Hause* for going home: going takes *nach*. It is Um sechs fahre ich **nach Hause**.
+- *\*Ich aufstehe um sechs.* → Ich **stehe** um sechs **auf**: the first part of [*aufstehen*](#a1-grammar-verbs-trennbare-verben) goes to the end.
+- *\*Um acht ich fahre zur Arbeit.* → Um acht **fahre ich** zur Arbeit: the [verb comes second](#a1-grammar-sentence-structure-wortstellung) so *ich* follows it.
+- *\*Um sechs fahre ich zu Hause.* → Um sechs fahre ich **nach Hause**: going home takes *nach* and *zu Hause* means being at home.
 :::
 
 ## Related articles

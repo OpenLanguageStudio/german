@@ -171,8 +171,8 @@ Ich gehe ins Bett.
 :::{admonition} Common mistakes
 :class: caution
 
-- **Dative for where something goes.** *Wohin?* takes the accusative: *Wir gehen **in den** Park*.
-- **Accusative for where something is.** *Wo?* takes the dative: *Die Milch ist **im** Kühlschrank*.
+- *\*Wir gehen in dem Park.* → Wir gehen in **den** Park: *wohin?* takes the accusative.
+- *\*Die Milch ist in den Kühlschrank.* → Die Milch ist **im** Kühlschrank: *wo?* takes the dative.
 :::
 
 ## Related articles

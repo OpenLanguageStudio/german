@@ -298,9 +298,9 @@ Ich fülle das Formular für meine Mutter aus.
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out *der* before a street: a street ending in *-straße* takes [*in der*](#a1-grammar-prepositions-wechselpraepositionen). It is Ich wohne **in der** Weserstraße.
-- Saying *in 1996*: a bare year takes no *in* and *geboren* goes to the end. It is Ich bin **1996** geboren.
-- Keeping *ausfüllen* in one piece: the first part goes to the end of the sentence. It is Ich **fülle** das Formular **aus**.
+- *\*Ich wohne in Weserstraße.* → Ich wohne **in der** Weserstraße: a street ending in *-straße* takes [*in der*](#a1-grammar-prepositions-wechselpraepositionen).
+- *\*Ich bin geboren in 1996.* → Ich bin **1996** geboren: a bare year takes no *in* and *geboren* goes to the end.
+- *\*Ich ausfülle das Formular.* → Ich **fülle** das Formular **aus**: the first part of the verb goes to the end of the sentence.
 :::
 
 ## Related articles

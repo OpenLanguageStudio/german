@@ -223,8 +223,8 @@ Gehen Sie nach links!
 :::{admonition} Common mistakes
 :class: caution
 
-- Vowel change from *e* to *i* dropped. The *du* form keeps the *i* of *du hilfst*: ***Hilf** mir bitte!*
-- Vowel change from *a* to *ä* kept. The *du* form has the *a* of *schlafen*, not the *ä* of *du schläfst*: ***Schlaf** gut!*
+- *\*Helf mir bitte!* → **Hilf** mir bitte!: the *du* form keeps the *i* of *du hilfst*.
+- *\*Schläf gut!* → **Schlaf** gut!: the *du* form has the *a* of *schlafen*, not the *ä* of *du schläfst*.
 :::
 
 ## Related articles

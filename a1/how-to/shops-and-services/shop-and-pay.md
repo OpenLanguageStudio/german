@@ -212,9 +212,9 @@ Schönen Tag noch!
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *kostet* for several things: the verb agrees with the thing. It is Was **kosten** die Äpfel?
-- Adding a word for "of" to a quantity: the thing follows the amount directly. It is ein Kilo **Äpfel**, not *ein Kilo von Äpfeln*.
-- Keeping *der* for the thing taken: it is in the [accusative](#a1-grammar-cases-akkusativ). It is Ich nehme **den** Käse.
+- *\*Was kostet die Äpfel?* → Was **kosten** die Äpfel?: the verb agrees with the thing, so several things take *kosten*.
+- *\*ein Kilo von Äpfeln* → ein Kilo **Äpfel**: the thing follows the amount directly with no word for "of".
+- *\*Ich nehme der Käse.* → Ich nehme **den** Käse: the thing taken is in the [accusative](#a1-grammar-cases-akkusativ).
 :::
 
 ## Related articles

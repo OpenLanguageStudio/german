@@ -199,7 +199,7 @@ Endstation. Bitte alle aussteigen.
 :::{admonition} Common mistakes
 :class: caution
 
-- Reading a separable verb word by word: the *aus* at the end belongs to *fällt* and *ausfallen* means "to be cancelled". *Der Zug fällt aus* means the train is **cancelled**.
+- *\*Der Zug fällt.* → Der Zug fällt **aus**: *aus* at the end belongs to *fällt* and *ausfallen* means "to be cancelled".
 :::
 
 ## Related articles

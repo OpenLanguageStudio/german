@@ -300,9 +300,9 @@ Zug oder Flugzeug? Lieber Zug!
 :::{admonition} Common mistakes
 :class: caution
 
-- Putting *gern* before the verb: the verb comes second in a [statement](#a1-grammar-sentence-structure-wortstellung) and *gern* follows it. It is Ich koche **gern**.
-- Using *nicht* for a thing with no article: such a thing is [negated](#a1-grammar-sentence-structure-negation) with *kein*. It is Ich mag **keinen** Fisch.
-- Building "prefer" from *mehr gern*: *gern* has its own form for comparing. It is Ich esse **lieber** Fisch.
+- *\*Ich gern koche.* → Ich koche **gern**: the verb comes second in a [statement](#a1-grammar-sentence-structure-wortstellung) and *gern* follows it.
+- *\*Ich mag nicht Fisch.* → Ich mag **keinen** Fisch: a thing with no article is [negated](#a1-grammar-sentence-structure-negation) with *kein*.
+- *\*Ich esse mehr gern Fisch.* → Ich esse **lieber** Fisch: *gern* has its own form for comparing.
 :::
 
 ## Related articles

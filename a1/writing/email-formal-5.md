@@ -179,7 +179,7 @@ Julia Berger
 :::{admonition} Common mistakes
 :class: caution
 
-- *Anmelden* without *mich*: English says "register for a course" with no {term}`object`, so learners write *Ich möchte für den Kurs anmelden*. The German verb is *sich anmelden* and the person registering is its object: *Ich möchte **mich** für den Kurs anmelden.*
+- *\*Ich möchte für den Kurs anmelden.* → Ich möchte **mich** für den Kurs anmelden: the verb is *sich anmelden* and the person registering is its {term}`object`.
 :::
 
 ## Related articles

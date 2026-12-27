@@ -260,8 +260,8 @@ Schönen Tag noch!
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *zu* for "to" before a country or a town: places take *nach*. It is ein Brief **nach** Polen.
-- Keeping *ab* next to *hole*: *abholen* is a [separable verb](#a1-grammar-verbs-trennbare-verben), so the *ab* goes to the end. It is Ich **hole** das Paket **ab**.
+- *\*ein Brief zu Polen* → ein Brief **nach** Polen: places such as countries and towns take *nach*.
+- *\*Ich abhole das Paket.* → Ich **hole** das Paket **ab**: *abholen* is a [separable verb](#a1-grammar-verbs-trennbare-verben) so the *ab* goes to the end.
 :::
 
 ## Related articles

@@ -329,8 +329,8 @@ Zum Mitnehmen oder für hier?
 :::{admonition} Common mistakes
 :class: caution
 
-- Keeping *der* for a masculine dish: the dish ordered is in the [accusative](#a1-grammar-cases-akkusativ). It is **Einen** Kaffee, bitte and Ich nehme **den** Fisch.
-- Asking for *das Menü*: it usually means a set meal. The list of dishes is **die Speisekarte**.
+- *\*Ich nehme der Fisch.* → Ich nehme **den** Fisch: the dish ordered is in the [accusative](#a1-grammar-cases-akkusativ) as in *Einen Kaffee, bitte*.
+- *\*Ich möchte das Menü, bitte.* → Ich möchte **die Speisekarte**, bitte: *das Menü* usually means a set meal and the list of dishes is *die Speisekarte*.
 :::
 
 ## Related articles

@@ -249,7 +249,7 @@ Hier darf man nicht telefonieren.
 :::{admonition} Common mistakes
 :class: caution
 
-- Keeping the action verb next to *darf*, as in English: with a [modal verb](#a1-grammar-verbs-modalverben) it goes to the end. It is Darf ich das Fenster **aufmachen**?
+- *\*Darf ich aufmachen das Fenster?* → Darf ich das Fenster **aufmachen**?: with a [modal verb](#a1-grammar-verbs-modalverben) the action verb goes to the end.
 :::
 
 ## Related articles

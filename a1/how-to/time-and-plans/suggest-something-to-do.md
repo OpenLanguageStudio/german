@@ -116,7 +116,7 @@ Treffen wir uns um zehn?
 | {stack}`Lieber nicht. \| I'd rather not.` | a soft no |
 | {stack}`Ich habe keine Lust. \| I don't feel like it.` | direct; fine between close friends |
 
-*Lieber* (rather) offers another plan. In a short reply it stands first with no verb at all. In a full sentence it comes after the verb: *Ich gehe lieber ins Kino*, or *Ich würde lieber ins Kino gehen*. [Talk about likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes) covers the word. For example,
+*Lieber* (rather) offers another plan. In a short reply it stands first with no verb at all. In a full sentence it comes after the verb: *Ich gehe lieber ins Kino* or *Ich würde lieber ins Kino gehen*. [Talk about likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes) covers the word. For example,
 
 :::{ol-examples}
 :presenters: lukas
@@ -192,8 +192,8 @@ Heute habe ich keine Lust. Lieber morgen.
 :::{admonition} Common mistakes
 :class: caution
 
-- Putting the main verb second after *lass uns*: it goes to the end. It is Lass uns ins Kino **gehen**.
-- Starting a full sentence with *lieber* and keeping the subject next: the verb stays second, as [word order](#a1-grammar-sentence-structure-wortstellung) explains. It is Ich gehe **lieber** ins Kino.
+- *\*Lass uns gehen ins Kino.* → Lass uns ins Kino **gehen**: the main verb goes to the end.
+- *\*Lieber ich gehe ins Kino.* → Ich gehe **lieber** ins Kino: the verb stays second, as [word order](#a1-grammar-sentence-structure-wortstellung) explains.
 :::
 
 ## Related articles

@@ -172,8 +172,8 @@ Maria Berger
 :::{admonition} Common mistakes
 :class: caution
 
-- A lower-case *sie* for the reader: *sie* means "she" or "they". The formal "you" always starts with a capital letter: *Ist das für **S**ie in Ordnung?*
-- *Grüße* without its *-n*: *mit* takes the [dative](#a1-grammar-cases-dativ) and the dative plural ends in *-n*. It is *Mit freundlichen Grüße**n***.
+- *\*Ist das für sie in Ordnung?* → Ist das für **S**ie in Ordnung?: the formal "you" always starts with a capital letter.
+- *\*Mit freundlichen Grüße* → Mit freundlichen Grüße**n**: *mit* takes the [dative](#a1-grammar-cases-dativ) and the dative plural ends in *-n*.
 :::
 
 ## Related articles

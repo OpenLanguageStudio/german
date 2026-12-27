@@ -292,9 +292,9 @@ Seit wann bist du in Deutschland?
 :::{admonition} Common mistakes
 :class: caution
 
-- Putting *ein* before a job: a job after *ich bin* takes no article. It is Ich bin **Fotograf**.
-- Using the male form for a woman: most jobs add *-in* for a woman. A woman says Ich bin Lehrer**in**.
-- Using *für* and the past for "have lived for": German uses [*seit*](#a1-grammar-prepositions-temporale-praepositionen) and the present. It is Ich **wohne seit** acht Jahren in Berlin.
+- *\*Ich bin ein Fotograf.* → Ich bin **Fotograf**: a job after *ich bin* takes no article.
+- *\*Ich bin Lehrer.* (said by a woman) → Ich bin Lehrer**in**: most jobs add *-in* for a woman.
+- *\*Ich habe für acht Jahre in Berlin gewohnt.* → Ich **wohne seit** acht Jahren in Berlin: German uses [*seit*](#a1-grammar-prepositions-temporale-praepositionen) and the present.
 :::
 
 ## Related articles

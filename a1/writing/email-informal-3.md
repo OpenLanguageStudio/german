@@ -93,8 +93,8 @@ Lukas
 :::{admonition} Common mistakes
 :class: caution
 
-- *Gern* before the verb: *Ich gern koche.* *Gern* comes after the verb: *Ich koche gern* (learn more in [Talking about likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes)).
-- The subject before the verb after a time phrase: *In meiner Freizeit ich spiele Fußball.* The verb comes second: *In meiner Freizeit spiele ich Fußball* (learn more in [Word order](#a1-grammar-sentence-structure-wortstellung)).
+- *\*Ich gern koche.* → Ich koche **gern**: *gern* comes after the verb, as [talking about likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes) explains.
+- *\*In meiner Freizeit ich spiele Fußball.* → In meiner Freizeit **spiele ich** Fußball: the verb comes second, as [word order](#a1-grammar-sentence-structure-wortstellung) explains.
 :::
 
 ## Related articles

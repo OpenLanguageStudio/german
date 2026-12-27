@@ -274,9 +274,9 @@ Wie geht es deiner Familie?
 :::{admonition} Common mistakes
 :class: caution
 
-- Keeping *ein* after *haben*: *haben* takes the [accusative](#a1-grammar-cases-akkusativ), so a *der* word takes *einen*. It is Ich habe **einen** Bruder.
-- Using *nicht* to say there is nobody: German uses [*kein*](#a1-grammar-sentence-structure-negation) before a noun. It is Ich habe **keine** Kinder.
-- Using *meine* for a *der* word: the ending comes from the word, not from the speaker. It is **Mein** Bruder heißt Lukas.
+- *\*Ich habe ein Bruder.* → Ich habe **einen** Bruder: *haben* takes the [accusative](#a1-grammar-cases-akkusativ) so a *der* word takes *einen*.
+- *\*Ich habe nicht Kinder.* → Ich habe **keine** Kinder: German uses [*kein*](#a1-grammar-sentence-structure-negation) before a noun to say there is nobody.
+- *\*Meine Bruder heißt Lukas.* → **Mein** Bruder heißt Lukas: the ending comes from the word and not from the speaker.
 :::
 
 ## Related articles

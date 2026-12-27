@@ -176,8 +176,8 @@ Ich komme ohne meinen Mann.
 :::{admonition} Common mistakes
 :class: caution
 
-- **Masculine object without *-en*.** A masculine direct object takes *den*, *einen*, *keinen* or *meinen*, not the nominative form. *Ich habe **einen** Bruder.*
-- **Nominative after *für* or *ohne*.** These prepositions always take the accusative, so a masculine noun after them takes *-en*. *Das ist für **den** Lehrer.*
+- *\*Ich habe ein Bruder.* → Ich habe **einen** Bruder: a masculine direct object takes *den*, *einen*, *keinen* or *meinen*, not the nominative form.
+- *\*Das ist für der Lehrer.* → Das ist für **den** Lehrer: *für* and *ohne* always take the accusative, so a masculine noun after them takes *-en*.
 :::
 
 ## Related articles

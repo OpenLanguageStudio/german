@@ -268,8 +268,8 @@ Bitte, gern.
 :::{admonition} Common mistakes
 :class: caution
 
-- Keeping the action verb next to *können*, as in English: with a [modal verb](#a1-grammar-verbs-modalverben) the action verb goes to the end. It is Kannst du **mir helfen**?
-- Leaving *Sie* out of a formal instruction: the [imperative](#a1-grammar-verbs-imperativ) for *Sie* needs the pronoun after the verb. It is **Helfen Sie mir** bitte.
+- *\*Kannst du helfen mir?* → Kannst du **mir helfen**?: with a [modal verb](#a1-grammar-verbs-modalverben) the action verb goes to the end.
+- *\*Helfen mir bitte.* → **Helfen Sie mir** bitte: the [imperative](#a1-grammar-verbs-imperativ) for *Sie* needs the pronoun after the verb.
 :::
 
 ## Related articles

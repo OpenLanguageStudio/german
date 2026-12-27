@@ -80,8 +80,8 @@ Ja, endlich! Aber ich bin oft hingefallen. Danke für deine Tipps, Lukas!
 :::{admonition} Common mistakes
 :class: caution
 
-- *Haben* with a verb of movement or a fall: *Ich habe oft hingefallen.* English says "I have fallen", but *fahren*, *gehen* and *fallen* take *sein*: **Ich bin oft hingefallen.** (learn more in [Perfekt](#a1-grammar-tenses-perfekt))
-- The {term}`participle <past participle>` in the middle: English says "I drew on the grass", so learners write *Ich habe gezeichnet im Gras.* The participle goes to the end: **Ich habe im Gras gezeichnet.**
+- *\*Ich habe oft hingefallen.* → Ich **bin** oft hingefallen: *fahren*, *gehen* and *fallen* take *sein*, as [Perfekt](#a1-grammar-tenses-perfekt) explains.
+- *\*Ich habe gezeichnet im Gras.* → Ich habe im Gras **gezeichnet**: the {term}`participle <past participle>` goes to the end.
 :::
 
 ## Related articles

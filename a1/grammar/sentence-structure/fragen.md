@@ -289,8 +289,9 @@ Warum ist der Laden zu?
 :::{admonition} Common mistakes
 :class: caution
 
-- **Using *wo* for every "where".** *Wo* asks only about a place. A destination takes *wohin*. An origin takes *woher*. *\*Wo fährst du?* → **Wohin** fährst du? *\*Wo kommt ihr?* → **Woher** kommt ihr?
-- **Using *wer* for the object.** *Wer* asks only about the {term}`subject`. The {term}`direct object` takes *wen*. *\*Wer siehst du?* → **Wen** siehst du?
+- *\*Wo fährst du?* → **Wohin** fährst du?: *wo* asks only about a place and a destination takes *wohin*.
+- *\*Wo kommt ihr?* → **Woher** kommt ihr?: *wo* asks only about a place and an origin takes *woher*.
+- *\*Wer siehst du?* → **Wen** siehst du?: *wer* asks only about the {term}`subject` and the {term}`direct object` takes *wen*.
 :::
 
 ## Related articles

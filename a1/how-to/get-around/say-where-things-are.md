@@ -208,7 +208,7 @@ Hier ist es, auf der Karte.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *den* for a place: a thing that stays where it is takes *dem* after a [two-way preposition](#a1-grammar-prepositions-wechselpraepositionen). It is Der Schlüssel liegt auf **dem** Tisch.
+- *\*Der Schlüssel liegt auf den Tisch.* → Der Schlüssel liegt auf **dem** Tisch: a thing that stays where it is takes *dem* after a [two-way preposition](#a1-grammar-prepositions-wechselpraepositionen).
 :::
 
 ## Related articles

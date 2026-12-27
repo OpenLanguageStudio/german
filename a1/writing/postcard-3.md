@@ -80,8 +80,8 @@ Julia
 :::{admonition} Common mistakes
 :class: caution
 
-- *Vielen Danke*: after *vielen* the noun is *Dank*, with no *e*: **Vielen Dank!** On its own, the word is *Danke!*
-- The dative after *für*: *für dem Geschenk*. *Für* always takes the accusative, so it is **für das Geschenk**, **für den Abend** (learn more in [Accusative prepositions](#a1-grammar-prepositions-akkusativ-praepositionen)).
+- *\*Vielen Danke* → Vielen **Dank**!: after *vielen* the noun is *Dank* with no *e*.
+- *\*für dem Geschenk* → für **das** Geschenk and für **den** Abend: *für* always takes the accusative, as [accusative prepositions](#a1-grammar-prepositions-akkusativ-praepositionen) explain.
 :::
 
 ## Related articles
