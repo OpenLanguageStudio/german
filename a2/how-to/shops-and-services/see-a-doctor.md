@@ -5,7 +5,7 @@ skills: [a2-shops-and-services, a2-everyday-words]
 myst:
   html_meta:
     description: "How to see a doctor in German: Ich habe einen Termin um …, Ich habe seit drei Tagen Fieber, Mir ist schlecht, and the doctor's questions."
-    keywords: "seeing a doctor in german, at the doctor's, seit wann, mir ist schlecht, krankschreiben"
+    keywords: "see a doctor in german, seit wann, mir ist schlecht, krankschreiben"
     "property=og:title": "See a doctor"
     "property=og:description": "How to see a doctor in German: Ich habe einen Termin um …, Ich habe seit drei Tagen Fieber, Mir ist schlecht, and the doctor's questions."
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (a2-how-to-see-a-doctor)=
 # See a doctor
 
-Seeing a doctor in German has three steps: checking in at reception, describing the problem and understanding the doctor. Each step has a small set of fixed phrases.
+When you see a doctor in German, you check in at reception, describe your problem and follow what the doctor says. Each step has a small set of fixed phrases.
 
-At the doctor's, the doctor asks most of the questions: what the problem is, where it hurts and since when. A good answer names the problem and how long it has lasted. Doctors and reception staff use *Sie*.
+The doctor asks most of the questions: what the problem is, where it hurts and since when. A good answer names the problem and how long you have had it. Doctors and reception staff use *Sie*.
 
 :::{admonition} Prerequisites
 :class: note
@@ -27,16 +27,16 @@ Before reading this article, make sure you are comfortable with:
 
 ## Checking in at reception
 
-The first sentence at the desk is the appointment time or that there is no appointment. A new patient also hands over the health insurance card.
+At the desk, first say your appointment time or that you have no appointment. If you are a new patient, you also hand over your health insurance card.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich habe einen Termin um … \| I have an appointment at …` | the time: *um zehn*, *um halb neun* |
-| {stack}`Ich habe leider keinen Termin. \| I'm afraid I don't have an appointment.` | many practices still fit in a patient who is ill |
-| {stack}`Es ist dringend. \| It's urgent.` | asks to be seen soon |
-| {stack}`Ich bin zum ersten Mal hier. \| It's my first time here.` | new patients often fill in a form |
-| {stack}`Hier ist meine Krankenkassenkarte. \| Here's my health insurance card.` | also called *Versichertenkarte* |
-| {stack}`Wie lange muss ich ungefähr warten? \| Roughly how long will I have to wait?` | *ungefähr* means "about" |
+| {stack}`Ich habe einen Termin um … \| I have an appointment at …` | Add the time: *um zehn*, *um halb neun*. |
+| {stack}`Ich habe leider keinen Termin. \| I'm afraid I don't have an appointment.` | Say it if you have no appointment. Many practices still fit in a patient who is ill. |
+| {stack}`Es ist dringend. \| It's urgent.` | Say it when you need to be seen soon. |
+| {stack}`Ich bin zum ersten Mal hier. \| It's my first time here.` | Say it as a new patient. You will often fill in a form. |
+| {stack}`Hier ist meine Krankenkassenkarte. \| Here's my health insurance card.` | Hand it over at the desk. It is also called *Versichertenkarte*. |
+| {stack}`Wie lange muss ich ungefähr warten? \| Roughly how long will I have to wait?` | Ask it when you want to know the wait. *Ungefähr* means "about". |
 
 :::{audio-examples}
 :track: a2/how-to/see-a-doctor
@@ -91,7 +91,7 @@ Brauche ich einen neuen Termin?
 
 ## Describing the problem
 
-*Seit* gives how long a problem has lasted. It takes the dative and the verb stays in the [present tense](#a1-grammar-prepositions-temporale-praepositionen) where English says "have had",
+Use *seit* to say how long you have had a problem. It takes the dative and the verb stays in the [present tense](#a1-grammar-prepositions-temporale-praepositionen) where English says "have had",
 
 :::{ol-examples}
 :presenters: tobias
@@ -106,13 +106,13 @@ so *drei Tage* becomes *drei Tagen*. A feeling in the body, such as *Mir ist sch
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich habe seit … \| I've had … for …` | the problem and how long: *seit gestern*, *seit einer Woche* |
-| {stack}`Mir ist schlecht. \| I feel sick.` | nausea; *mir*, as in *Mir ist kalt* |
-| {stack}`Mir ist schwindelig. \| I feel dizzy.` | dizziness, also with *mir* |
-| {stack}`Es tut weh, wenn … \| It hurts when …` | *[wenn](#a2-grammar-sub-clauses-nebensatz-wenn)* sends the verb to the end |
-| {stack}`Es ist schlimmer geworden. \| It's got worse.` | the Perfekt of *werden* |
-| {stack}`Ich habe schon … genommen. \| I've already taken …` | medicine taken before the visit |
-| {stack}`Können Sie mich krankschreiben? \| Can you sign me off sick?` | asks for a sick note for work |
+| {stack}`Ich habe seit … \| I've had … for …` | Name the problem and how long: *seit gestern*, *seit einer Woche*. |
+| {stack}`Mir ist schlecht. \| I feel sick.` | Say it when you feel nauseous. It takes *mir*, as in *Mir ist kalt*. |
+| {stack}`Mir ist schwindelig. \| I feel dizzy.` | Say it when you feel dizzy. It also takes *mir*. |
+| {stack}`Es tut weh, wenn … \| It hurts when …` | Say when the pain comes. *[Wenn](#a2-grammar-sub-clauses-nebensatz-wenn)* sends the verb to the end. |
+| {stack}`Es ist schlimmer geworden. \| It's got worse.` | Use it when a problem has got worse. It is the Perfekt of *werden*. |
+| {stack}`Ich habe schon … genommen. \| I've already taken …` | Say it about medicine you took before the visit. |
+| {stack}`Können Sie mich krankschreiben? \| Can you sign me off sick?` | Ask it when you need a sick note for work. |
 
 *Krankschreiben* means "to sign off sick". The note itself is *die Krankschreibung*.
 
@@ -178,16 +178,16 @@ Ich brauche eine Krankschreibung für die Arbeit.
 
 ## Understanding the doctor
 
-The doctor asks about the problem, examines the patient, then explains the treatment. *Seit wann …?* asks how long the problem has lasted. The instructions are in the polite [imperative](#a1-grammar-verbs-imperativ) with *Sie*: the verb first, then *Sie*.
+The doctor asks about the problem, examines you, then explains the treatment. *Seit wann …?* asks how long you have had the problem. The instructions are in the polite [imperative](#a1-grammar-verbs-imperativ) with *Sie*: the verb first, then *Sie*.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Was fehlt Ihnen? \| What's the matter?` | the usual first question; also *Was kann ich für Sie tun?* |
-| {stack}`Seit wann …? \| How long …?` | answered with *seit*: *seit Montag* |
-| {stack}`Machen Sie bitte … frei. \| Please uncover …` | *den Oberkörper*: undress to the waist |
-| {stack}`Ich verschreibe Ihnen … \| I'll prescribe you …` | the prescription, *das Rezept*, goes to the pharmacy |
-| {stack}`Nehmen Sie … täglich. \| Take … a day.` | how often: *dreimal täglich* |
-| {stack}`Ich schreibe Sie … krank. \| I'll sign you off sick …` | until when: *bis Freitag* |
+| {stack}`Was fehlt Ihnen? \| What's the matter?` | You hear it first. You may also hear *Was kann ich für Sie tun?* |
+| {stack}`Seit wann …? \| How long …?` | Answer with *seit*: *seit Montag*. |
+| {stack}`Machen Sie bitte … frei. \| Please uncover …` | You hear it before an examination: *den Oberkörper* means undress to the waist. |
+| {stack}`Ich verschreibe Ihnen … \| I'll prescribe you …` | Take the prescription, *das Rezept*, to the pharmacy. |
+| {stack}`Nehmen Sie … täglich. \| Take … a day.` | It tells you how often: *dreimal täglich*. |
+| {stack}`Ich schreibe Sie … krank. \| I'll sign you off sick …` | It tells you until when: *bis Freitag*. |
 
 :::{culture-note}
 In Germany, employees usually need a sick note from the fourth day of illness, but some employers ask for one from the first day. Many practices now send the note to the health insurer electronically. Most medicines, even simple painkillers, are sold only in a pharmacy, an *Apotheke*.
@@ -269,9 +269,9 @@ Gute Besserung!
 
 - At reception, say the appointment time or that you have none, and show your health insurance card.
 - Name the problem and how long it has lasted with *seit*: *Ich habe seit drei Tagen Fieber*.
-- *Mir ist schlecht* and *Mir ist schwindelig* take *mir*, not *ich*.
-- *Seit wann …?*, *Wo tut es weh?* and *Was fehlt Ihnen?* are the doctor's usual questions.
-- *Können Sie mich krankschreiben?* asks for a sick note for work.
+- Say *Mir ist schlecht* and *Mir ist schwindelig* with *mir*, not *ich*.
+- Expect these questions from the doctor: *Seit wann …?*, *Wo tut es weh?* and *Was fehlt Ihnen?*
+- Ask *Können Sie mich krankschreiben?* when you need a sick note for work.
 :::
 
 :::{admonition} Common mistakes

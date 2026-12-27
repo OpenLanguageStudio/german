@@ -5,7 +5,7 @@ skills: [a2-talk-about-life, a2-adjectives-and-pronouns]
 myst:
   html_meta:
     description: "How to describe people in German: Wie sieht er aus?, Sie hat lange Haare, Er ist ein ruhiger Mensch and der Mann mit der Brille."
-    keywords: "describing people in german, wie sieht er aus, lange haare, ein ruhiger mensch, er trägt eine brille, der mann mit der brille"
+    keywords: "describe people in german, wie sieht er aus, lange haare, ein ruhiger mensch, er trägt eine brille, der mann mit der brille"
     "property=og:title": "Describe people"
     "property=og:description": "How to describe people in German: Wie sieht er aus?, Sie hat lange Haare, Er ist ein ruhiger Mensch and der Mann mit der Brille."
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (a2-how-to-describe-people)=
 # Describe people
 
-Describing people in German, how they look and what they are like, rests on *sein* and *haben* with an adjective. A third pattern picks one person out of a group.
+To describe people in German, how they look and what they are like, use *sein* or *haben* with an adjective. A third pattern lets you pick one person out of a group.
 
-After *sein*, an adjective has no ending. Before a noun it always has one and descriptions are full of nouns with adjectives: hair, eyes, a person. So describing people is where the [adjective endings](#a2-grammar-adjectives-adjektivendungen) are used most. For example,
+After *sein*, an adjective has no ending. Before a noun it always has one and descriptions are full of nouns with adjectives: hair, eyes, a person. So when you describe people, you use the [adjective endings](#a2-grammar-adjectives-adjektivendungen) most. For example,
 
 :::{ol-examples}
 :presenters: lana
@@ -31,16 +31,16 @@ Meine Mama hat lang{adj}`e`, dunkl{adj}`e` Haare.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Er / Sie ist … \| He / She is …` | height and build: *groß*, *klein*, *schlank*, *sportlich* |
-| {stack}`Er / Sie hat … Haare. \| He / She has … hair.` | *Haare* is plural, with no article, so the adjective ends in *-e* |
-| {stack}`Er / Sie hat … Augen. \| He / She has … eyes.` | the same ending: *braune Augen*, *grüne Augen* |
-| {stack}`Er hat einen … Bart. \| He has a … beard.` | *Bart* is masculine, so *einen kurzen Bart* |
-| {stack}`Er / Sie trägt eine Brille. \| He / She wears glasses.` | *Brille* is singular: one pair is *eine Brille* |
-| {stack}`Er / Sie ist Anfang / Mitte / Ende … \| He / She is in his / her early / mid / late …` | an age without the exact number: *Anfang dreißig* |
-| {stack}`Er / Sie sieht … aus. \| He / She looks …` | *aussehen* is [separable](#a1-grammar-verbs-trennbare-verben) {level}`A1`: *Sie sieht jünger aus* |
-| {stack}`Wie sieht er / sie aus? \| What does he / she look like?` | the question takes *wie*, where English says "what" |
+| {stack}`Er / Sie ist … \| He / She is …` | Use it for height and build: *groß*, *klein*, *schlank*, *sportlich*. |
+| {stack}`Er / Sie hat … Haare. \| He / She has … hair.` | *Haare* is plural, with no article, so the adjective ends in *-e*. |
+| {stack}`Er / Sie hat … Augen. \| He / She has … eyes.` | Use the same ending: *braune Augen*, *grüne Augen*. |
+| {stack}`Er hat einen … Bart. \| He has a … beard.` | *Bart* is masculine, so say *einen kurzen Bart*. |
+| {stack}`Er / Sie trägt eine Brille. \| He / She wears glasses.` | *Brille* is singular. One pair is *eine Brille*. |
+| {stack}`Er / Sie ist Anfang / Mitte / Ende … \| He / She is in his / her early / mid / late …` | Use it for an age without the exact number: *Anfang dreißig*. |
+| {stack}`Er / Sie sieht … aus. \| He / She looks …` | *Aussehen* is [separable](#a1-grammar-verbs-trennbare-verben) {level}`A1`: *Sie sieht jünger aus*. |
+| {stack}`Wie sieht er / sie aus? \| What does he / she look like?` | Ask it with *wie*, where English says "what". |
 
-*Wie sieht er aus?* is the question for anyone who has to find a stranger, at a station or in a café. *Bart* is {term}`masculine` and *haben* takes the [accusative](#a1-grammar-cases-akkusativ) {level}`A1`, so after *einen* the ending is *-en*. For example,
+Ask *Wie sieht er aus?* when you have to find a stranger, at a station or in a café. *Bart* is {term}`masculine` and *haben* takes the [accusative](#a1-grammar-cases-akkusativ) {level}`A1`, so after *einen* the ending is *-en*. For example,
 
 :::{ol-examples}
 :presenters: lana
@@ -49,7 +49,7 @@ Mein Papa hat {article}`einen` kurz{adj}`en` Bart.
 :::
 
 :::{important}
-*Dick* "fat" is as blunt in German as in English. To be polite about weight, people say *kräftig* "sturdy" or *etwas kräftiger*. *Schlank* "slim" is the kind word for thin. *Dünn* can sound like a worry.
+*Dick* "fat" is as blunt in German as in English. To be polite about weight, say *kräftig* "sturdy" or *etwas kräftiger*. *Schlank* "slim" is the kind word for thin. *Dünn* can sound like a worry.
 :::
 
 :::{audio-examples}
@@ -113,14 +113,14 @@ Wie sieht dein Lehrer aus?
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Er / Sie ist sehr … \| He / She is very …` | *nett*, *lustig*, *ruhig*, *geduldig*, *direkt* |
-| {stack}`Er / Sie ist ein bisschen … \| He / She is a bit …` | softens a weakness: *ein bisschen chaotisch* |
-| {stack}`Er / Sie ist nicht so … wie … \| He / She isn't as … as …` | another gentle way to name a weakness, as on [Compare things](#a2-how-to-compare-things) |
-| {stack}`Er / Sie ist ein … Mensch. \| He / She is a … person.` | *Mensch* is masculine for everyone, so *ein ruhiger Mensch* |
-| {stack}`Er / Sie kann gut … \| He / She is good at …` | a strength as an action: *gut zuhören*, *gut erklären* |
-| {stack}`Ich finde ihn / sie sehr sympathisch. \| I find him / her very likeable.` | *sympathisch* means "likeable", not "sympathetic" |
-| {stack}`Wie ist er / sie so? \| What's he / she like?` | asks about character; *so* makes it casual |
-| {stack}`Was für ein Mensch ist er / sie? \| What kind of person is he / she?` | [*was für ein*](#a2-grammar-pronouns-interrogativartikel-was-fuer-welche) asks for the kind |
+| {stack}`Er / Sie ist sehr … \| He / She is very …` | Add a trait: *nett*, *lustig*, *ruhig*, *geduldig*, *direkt*. |
+| {stack}`Er / Sie ist ein bisschen … \| He / She is a bit …` | Use it to soften a weakness: *ein bisschen chaotisch*. |
+| {stack}`Er / Sie ist nicht so … wie … \| He / She isn't as … as …` | Use it as another gentle way to name a weakness, as on [Compare things](#a2-how-to-compare-things). |
+| {stack}`Er / Sie ist ein … Mensch. \| He / She is a … person.` | *Mensch* is masculine for everyone, so say *ein ruhiger Mensch*. |
+| {stack}`Er / Sie kann gut … \| He / She is good at …` | Use it to name a strength as an action: *gut zuhören*, *gut erklären*. |
+| {stack}`Ich finde ihn / sie sehr sympathisch. \| I find him / her very likeable.` | Say it about someone you like. *Sympathisch* means "likeable", not "sympathetic". |
+| {stack}`Wie ist er / sie so? \| What's he / she like?` | Ask it about character. *So* makes it casual. |
+| {stack}`Was für ein Mensch ist er / sie? \| What kind of person is he / she?` | [*Was für ein*](#a2-grammar-pronouns-interrogativartikel-was-fuer-welche) asks what kind. |
 
 After *ein*, a masculine noun shows its {term}`gender` in the adjective, which takes *-er* in the {term}`nominative <nominative case>`. For example,
 
@@ -194,13 +194,13 @@ Was für ein Mensch ist dein Chef?
 
 | Phrase | Notes |
 |---|---|
-| {stack}`der / die mit … \| the one with …` | *mit* takes the dative: *der mit dem Bart*, *die mit den roten Haaren* |
-| {stack}`der Mann / die Frau mit … \| the man / the woman with …` | the same with the noun: *die Frau mit der roten Jacke* |
-| {stack}`der Mann, der … \| the man who …` | a [relative clause](#a2-grammar-sub-clauses-relativsaetze); its verb goes to the end |
-| {stack}`die Frau, die … \| the woman who …` | the same for a woman; *die* again for a plural |
-| {stack}`… da drüben \| … over there` | after the noun: *der Mann da drüben* |
-| {stack}`Siehst du den Mann mit …? \| Do you see the man with …?` | *sehen* takes the accusative: *den Mann* |
-| {stack}`Welcher? / Welche? \| Which one?` | *welcher* for a man, *welche* for a woman |
+| {stack}`der / die mit … \| the one with …` | *Mit* takes the dative: *der mit dem Bart*, *die mit den roten Haaren*. |
+| {stack}`der Mann / die Frau mit … \| the man / the woman with …` | Use the same pattern with the noun: *die Frau mit der roten Jacke*. |
+| {stack}`der Mann, der … \| the man who …` | Use a [relative clause](#a2-grammar-sub-clauses-relativsaetze). Its verb goes to the end. |
+| {stack}`die Frau, die … \| the woman who …` | Use it for a woman. Use *die* again for a plural. |
+| {stack}`… da drüben \| … over there` | Put it after the noun: *der Mann da drüben*. |
+| {stack}`Siehst du den Mann mit …? \| Do you see the man with …?` | *Sehen* takes the accusative: *den Mann*. |
+| {stack}`Welcher? / Welche? \| Which one?` | Use *welcher* for a man and *welche* for a woman. |
 
 *Der Mann mit der Brille* names a person by one thing about them. A [relative clause](#a2-grammar-sub-clauses-relativsaetze) names them by what they do, like "who" in English. Its {term}`pronoun` is *der* for a man and *die* for a woman and the verb goes to the end. For example,
 
@@ -273,7 +273,7 @@ Nein, der neben ihm, mit der Mütze.
 - *Wie sieht er aus?* asks about looks. *Wie ist er so?* asks about character.
 - *Mensch* is masculine for everyone: *Sie ist ein netter Mensch*.
 - *Der mit der Brille* and *die Frau, die da drüben steht* pick one person out of a group.
-- Be kind about weaknesses: *ein bisschen*, *nicht so … wie*, and *kräftig* rather than *dick*.
+- Be kind when you name weaknesses: *ein bisschen*, *nicht so … wie*, and *kräftig* rather than *dick*.
 :::
 
 :::{admonition} Common mistakes

@@ -5,7 +5,7 @@ skills: [a2-talk-about-life, a2-clauses]
 myst:
   html_meta:
     description: "How to explain a choice in German: Ich habe mich für … entschieden, weil …, deshalb, um … zu and trotzdem, for a move, a job or a flat."
-    keywords: "explaining a choice in german, weil, deshalb, damit, trotzdem, eigentlich wollte ich"
+    keywords: "explain a choice in german, weil, deshalb, damit, trotzdem, eigentlich wollte ich"
     "property=og:title": "Explain a choice"
     "property=og:description": "How to explain a choice in German: Ich habe mich für … entschieden, weil …, deshalb, um … zu and trotzdem, for a move, a job or a flat."
     "property=og:type": "article"
@@ -14,21 +14,21 @@ myst:
 (a2-how-to-explain-a-choice)=
 # Explain a choice
 
-Explaining a choice in German, why this city, this job or this flat, mostly takes *weil* and *deshalb*. A few more words add the aim and what was given up.
+When you explain a choice in German, such as why you chose this city, this job or this flat, you mostly use *weil* and *deshalb*. A few more words add your aim and what you gave up.
 
-A choice is usually explained after it is made, so the question comes in the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1`. In the answer, the small word that links the reason to the choice decides where the verb goes.
+You usually explain a choice after you have made it, so use the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1`. In the answer, the small word that links the reason to the choice decides where the verb goes.
 
 ## Giving the reason
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich habe … genommen, weil … \| I took … because …` | *weil* sends the verb to the end: *weil er billiger war* |
-| {stack}`Ich habe mich für … entschieden, weil … \| I chose … because …` | *sich entscheiden für* takes the accusative: *für den Zug* |
-| {stack}`Weil … \| Because …` | the short answer to *Warum?*, very common in speech |
-| {stack}`…, denn … \| …, because …` | [*denn*](#a1-grammar-sentence-structure-konjunktionen) {level}`A1` keeps the usual word order |
-| {stack}`…, deshalb … \| …, so …` | the reason first, then the choice; the verb comes straight after *deshalb* |
-| {stack}`Der Grund war … \| The reason was …` | the reason as a noun, often after a colon |
-| {stack}`Warum hast du … genommen? \| Why did you take …?` | the question looks back, so it is in the Perfekt; *Warum haben Sie …?* with *Sie* |
+| {stack}`Ich habe … genommen, weil … \| I took … because …` | *Weil* sends the verb to the end: *weil er billiger war*. |
+| {stack}`Ich habe mich für … entschieden, weil … \| I chose … because …` | *Sich entscheiden für* takes the accusative: *für den Zug*. |
+| {stack}`Weil … \| Because …` | Use it as the short answer to *Warum?* It is very common in speech. |
+| {stack}`…, denn … \| …, because …` | [*Denn*](#a1-grammar-sentence-structure-konjunktionen) {level}`A1` keeps the usual word order. |
+| {stack}`…, deshalb … \| …, so …` | Give the reason first, then the choice. The verb comes straight after *deshalb*. |
+| {stack}`Der Grund war … \| The reason was …` | Use it to give the reason as a noun, often after a colon. |
+| {stack}`Warum hast du … genommen? \| Why did you take …?` | Ask it in the Perfekt, because it looks back. With *Sie*, ask *Warum haben Sie …?* |
 
 [*Weil*](#a2-grammar-sub-clauses-nebensatz-weil) opens a clause with the verb at the end. [*Deshalb*](#a2-grammar-sub-clauses-konnektoren) works the other way round. It starts a {term}`main clause` and the verb comes straight after it. For example,
 
@@ -96,9 +96,9 @@ Warum hast du dich für diese Wohnung entschieden?
 
 | Phrase | Notes |
 |---|---|
-| {stack}`…, um … zu … \| … (in order) to …` | the same person acts and has the aim; *zu* stands before the last verb |
-| {stack}`…, damit … \| … so that …` | another person, or a thing, has the aim; the verb goes to the end |
-| {stack}`Ich wollte …, deshalb … \| I wanted to …, so …` | the plan with [*wollte*](#a2-grammar-verbs-modalverben-praeteritum), then the step it led to |
+| {stack}`…, um … zu … \| … (in order) to …` | Use it when the same person acts and has the aim. *Zu* stands before the last verb. |
+| {stack}`…, damit … \| … so that …` | Use it when another person or a thing has the aim. The verb goes to the end. |
+| {stack}`Ich wollte …, deshalb … \| I wanted to …, so …` | Give your plan with [*wollte*](#a2-grammar-verbs-modalverben-praeteritum), then the step it led to. |
 
 [*Um … zu*](#a2-grammar-sub-clauses-finalsaetze) needs no second subject, because the person who acts also has the aim. With a [separable verb](#a1-grammar-verbs-trennbare-verben) {level}`A1`, *zu* goes inside it, as in *mitzubringen*. For example,
 
@@ -163,13 +163,13 @@ Lana möchte im Sommer ein Praktikum in der Praxis machen, um den Beruf kennenzu
 
 | Phrase | Notes |
 |---|---|
-| {stack}`…, aber … \| …, but …` | the simplest way to name what speaks against the choice |
-| {stack}`… ist …er, aber … \| … is …er, but …` | [compares](#a2-grammar-adjectives-komparativ-superlativ) the options: *teurer, aber schöner* |
-| {stack}`… Trotzdem … \| … Even so, …` | [*trotzdem*](#a2-grammar-sub-clauses-konnektoren): the choice still stands; the verb comes straight after it |
-| {stack}`Eigentlich wollte ich …, aber … \| Actually I wanted to …, but …` | a plan that changed |
-| {stack}`Ich hätte lieber …, aber … \| I'd rather have …, but …` | a wish in the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii) |
-| {stack}`Das war die beste Entscheidung. \| That was the best decision.` | looks back on the choice as a whole |
-| {stack}`Ich bereue es nicht. \| I don't regret it.` | *bereuen* means "to regret" |
+| {stack}`…, aber … \| …, but …` | Use it as the simplest way to name what speaks against your choice. |
+| {stack}`… ist …er, aber … \| … is …er, but …` | [Compare](#a2-grammar-adjectives-komparativ-superlativ) the options: *teurer, aber schöner*. |
+| {stack}`… Trotzdem … \| … Even so, …` | Use [*trotzdem*](#a2-grammar-sub-clauses-konnektoren) when your choice still stands. The verb comes straight after it. |
+| {stack}`Eigentlich wollte ich …, aber … \| Actually I wanted to …, but …` | Use it to explain a plan that changed. |
+| {stack}`Ich hätte lieber …, aber … \| I'd rather have …, but …` | Use it for a wish, in the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii). |
+| {stack}`Das war die beste Entscheidung. \| That was the best decision.` | Say it when you look back on your choice as a whole. |
+| {stack}`Ich bereue es nicht. \| I don't regret it.` | Say it when you are happy with your choice. *Bereuen* means "to regret". |
 
 *Trotzdem* "even so" starts its sentence like *deshalb*, with the verb straight after it. The sentence before it names the problem. For example,
 
@@ -234,8 +234,8 @@ Ich bereue es nicht.
 
 - *Weil* gives the reason, with the verb at the end. *Denn* gives it with the usual word order.
 - After *deshalb* and *trotzdem*, the verb comes next: *deshalb sind wir gekommen*.
-- *Um … zu* gives the aim when the same person acts. *Damit* gives it when someone else does.
-- *Eigentlich wollte ich …, aber …* explains a plan that changed.
+- Use *um … zu* for your aim when the same person acts. Use *damit* when someone else does.
+- Say *Eigentlich wollte ich …, aber …* to explain a plan that changed.
 :::
 
 :::{admonition} Common mistakes

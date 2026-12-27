@@ -5,7 +5,7 @@ skills: [a2-shops-and-services, a2-everyday-words]
 myst:
   html_meta:
     description: "How to view a flat in German: Wie hoch ist die Miete?, Wie hoch ist die Kaution?, Ab wann ist die Wohnung frei? and Ich würde die Wohnung gern nehmen."
-    keywords: "viewing a flat in german, wohnungsbesichtigung, kaltmiete, kaution, nebenkosten, ich würde die wohnung gern nehmen"
+    keywords: "view a flat in german, wohnungsbesichtigung, kaltmiete, kaution, nebenkosten, ich würde die wohnung gern nehmen"
     "property=og:title": "View a flat"
     "property=og:description": "How to view a flat in German: Wie hoch ist die Miete?, Wie hoch ist die Kaution?, Ab wann ist die Wohnung frei? and Ich würde die Wohnung gern nehmen."
     "property=og:type": "article"
@@ -14,25 +14,25 @@ myst:
 (a2-how-to-view-a-flat)=
 # View a flat
 
-Viewing a flat in German means asking about the money, the date and what comes with the flat. At the end, a short sentence shows interest.
+When you view a flat in German, ask about the money, the date and what comes with the flat. At the end, say a short sentence to show your interest.
 
-At a *Wohnungsbesichtigung* (flat viewing), the rent comes first. A German flat advert usually gives two figures. The *Kaltmiete* is the rent alone and the *Nebenkosten* are the extra costs for heating, water and rubbish collection. Together they make the *Warmmiete*. A landlord or an agent uses *Sie*. A room in a shared flat, a *WG*, is usually viewed with *du*.
+At a *Wohnungsbesichtigung* (flat viewing), the rent comes first. A German flat advert usually gives two figures. The *Kaltmiete* is the rent alone and the *Nebenkosten* are the extra costs for heating, water and rubbish collection. Together they make the *Warmmiete*. Use *Sie* with a landlord or an agent. For a room in a shared flat, a *WG*, you usually use *du*.
 
 ## Asking about the flat
 
-*Wie hoch ist …?* asks for an amount of money, such as the rent or the *Kaution* (deposit). *Ab wann …?* asks for the first day, with [*ab*](#a2-grammar-prepositions-temporale-praepositionen) and a date.
+Ask *Wie hoch ist …?* for an amount of money, such as the rent or the *Kaution* (deposit). Ask *Ab wann …?* for the first day, with [*ab*](#a2-grammar-prepositions-temporale-praepositionen) and a date.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Wie hoch ist die Miete? \| How much is the rent?` | also *Wie viel kostet die Wohnung?* |
-| {stack}`Ist das die Warmmiete oder die Kaltmiete? \| Is that with or without the extra costs?` | *warm* includes heating and the other extra costs |
-| {stack}`Wie hoch sind die Nebenkosten? \| How much are the extra costs?` | British "bills", American "utilities" |
-| {stack}`Wie hoch ist die Kaution? \| How much is the deposit?` | often two or three months' rent |
-| {stack}`Ab wann ist die Wohnung frei? \| When is the flat available from?` | *frei* means "free to move into" |
-| {stack}`Ist … dabei? \| Does it come with …?` | for things that stay in the flat: *die Küche*, *die Waschmaschine* |
-| {stack}`Darf man hier …? \| Is … allowed here?` | *Haustiere haben*, *rauchen* |
+| {stack}`Wie hoch ist die Miete? \| How much is the rent?` | Ask it first. You can also ask *Wie viel kostet die Wohnung?* |
+| {stack}`Ist das die Warmmiete oder die Kaltmiete? \| Is that with or without the extra costs?` | Ask it to be sure. *Warm* includes heating and the other extra costs. |
+| {stack}`Wie hoch sind die Nebenkosten? \| How much are the extra costs?` | Ask it about the extra costs. British "bills", American "utilities". |
+| {stack}`Wie hoch ist die Kaution? \| How much is the deposit?` | Ask it before you commit. It is often two or three months' rent. |
+| {stack}`Ab wann ist die Wohnung frei? \| When is the flat available from?` | Ask it about the move-in date. *Frei* means "free to move into". |
+| {stack}`Ist … dabei? \| Does it come with …?` | Ask it about things that stay in the flat: *die Küche*, *die Waschmaschine*. |
+| {stack}`Darf man hier …? \| Is … allowed here?` | Ask it about house rules: *Haustiere haben*, *rauchen*. |
 
-The questions at the end of a viewing change with the register. *Sie* goes with a landlord, *du* in a shared flat.
+The questions at the end of a viewing change with the register. Use *Sie* with a landlord and *du* in a shared flat.
 
 :::::{tab-set}
 
@@ -125,18 +125,18 @@ Wann kannst du mir Bescheid sagen?
 
 ## Showing interest
 
-*Ich hätte großes Interesse* and *Ich würde die Wohnung gern nehmen* use the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii), which keeps a clear yes polite. A [comparative](#a2-grammar-adjectives-komparativ-superlativ) compares the flat with its photos.
+*Ich hätte großes Interesse* and *Ich würde die Wohnung gern nehmen* use the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii), which keeps a clear yes polite. Use a [comparative](#a2-grammar-adjectives-komparativ-superlativ) to compare the flat with its photos.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich hätte großes Interesse. \| I'd be very interested.` | also *Ich habe großes Interesse an der Wohnung* |
-| {stack}`Ich würde die Wohnung gern nehmen. \| I'd like to take the flat.` | the clear yes |
-| {stack}`… ist … als auf den Fotos. \| … is … than in the photos.` | *heller*, *kleiner* |
-| {stack}`Welche Unterlagen brauchen Sie? \| Which documents do you need?` | *die Unterlagen* are the papers a landlord asks for |
-| {stack}`Ich melde mich bis … \| I'll get back to you by …` | *sich melden* is a [reflexive verb](#a2-grammar-verbs-reflexive-verben): *bis morgen* |
-| {stack}`… ist mir leider zu … \| … is too … for me, unfortunately.` | the polite no: *zu teuer*, *zu klein* |
+| {stack}`Ich hätte großes Interesse. \| I'd be very interested.` | Say it when you like the flat. You can also say *Ich habe großes Interesse an der Wohnung*. |
+| {stack}`Ich würde die Wohnung gern nehmen. \| I'd like to take the flat.` | Say it when you want the flat. It is a clear yes. |
+| {stack}`… ist … als auf den Fotos. \| … is … than in the photos.` | Use it to compare the flat with its photos: *heller*, *kleiner*. |
+| {stack}`Welche Unterlagen brauchen Sie? \| Which documents do you need?` | Ask it to find out what to bring. *Die Unterlagen* are the papers a landlord asks for. |
+| {stack}`Ich melde mich bis … \| I'll get back to you by …` | Say it when you need time. *Sich melden* is a [reflexive verb](#a2-grammar-verbs-reflexive-verben): *bis morgen*. |
+| {stack}`… ist mir leider zu … \| … is too … for me, unfortunately.` | Say it for a polite no: *zu teuer*, *zu klein*. |
 
-A detail that stands out takes an adjective before the noun, with the [adjective endings](#a2-grammar-adjectives-adjektivendungen) after *der, die* and *das*,
+To describe a detail that stands out, put an adjective before the noun, with the [adjective endings](#a2-grammar-adjectives-adjektivendungen) after *der, die* and *das*,
 
 :::{ol-examples}
 :presenters: emilia
@@ -208,15 +208,15 @@ Vielen Dank für die Besichtigung!
 
 ## Understanding the landlord
 
-A landlord or an agent gives the costs and the date, then asks about work, pets and smoking. At the end, the landlord usually asks for documents.
+A landlord or an agent gives you the costs and the date, then asks about your work, pets and smoking. At the end, you usually get a request for documents.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Die Wohnung ist ab … frei. \| The flat is available from …` | the date: *ab dem ersten März* |
-| {stack}`Dazu kommen … \| On top of that there's …` | the extra costs on top of the rent |
-| {stack}`Was machen Sie beruflich? \| What do you do for a living?` | landlords usually ask about work |
-| {stack}`Bringen Sie bitte … mit. \| Please bring …` | the documents: *eine Schufa-Auskunft*, the last payslips |
-| {stack}`Ich melde mich bis … bei Ihnen. \| I'll get back to you by …` | the answer often comes a few days later |
+| {stack}`Die Wohnung ist ab … frei. \| The flat is available from …` | You hear the date: *ab dem ersten März*. |
+| {stack}`Dazu kommen … \| On top of that there's …` | It introduces the extra costs on top of the rent. |
+| {stack}`Was machen Sie beruflich? \| What do you do for a living?` | Landlords usually ask it about your work. |
+| {stack}`Bringen Sie bitte … mit. \| Please bring …` | It names the documents you bring: *eine Schufa-Auskunft*, the last payslips. |
+| {stack}`Ich melde mich bis … bei Ihnen. \| I'll get back to you by …` | You often get the answer a few days later. |
 
 :::{culture-note}
 In Germany, a flat is often let without a kitchen, so *Ist die Küche dabei?* is a real question. Landlords often ask for a *Schufa-Auskunft*, a credit report, and recent payslips. In big cities, many other people may come to the same viewing.
@@ -289,8 +289,8 @@ Ich melde mich bis Freitag bei Ihnen.
 
 - *Wie hoch ist …?* asks for an amount: the rent, the extra costs, the deposit.
 - The *Kaltmiete* is the rent alone. The *Warmmiete* includes the *Nebenkosten*.
-- *Ist die Küche dabei?* is worth asking. Many flats come without one.
-- *Ich würde die Wohnung gern nehmen* is the polite, clear yes.
+- Ask *Ist die Küche dabei?* Many flats come without one.
+- Say *Ich würde die Wohnung gern nehmen* for a polite, clear yes.
 - Use *Sie* with a landlord and *du* in a shared flat.
 :::
 

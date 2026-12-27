@@ -14,23 +14,23 @@ myst:
 (a2-how-to-move-or-cancel-an-appointment)=
 # Move or cancel an appointment
 
-To move or cancel an appointment in German, people say what they need, give a short reason and agree on a new time.
+When you need to move or cancel an appointment in German, say what you need, give a short reason and agree on a new time.
 
-Two verbs do most of the work. To move an appointment is *einen Termin verschieben* and to cancel it is *einen Termin absagen*. Both work at a doctor's practice, at the office and between friends. Only the register changes. Making the first appointment is covered in [Make an appointment](#a1-how-to-make-an-appointment).
+Two verbs do most of the work. To move an appointment is *einen Termin verschieben* and to cancel it is *einen Termin absagen*. Both work at a doctor's practice, at the office and with friends. Only the register changes. Making the first appointment is covered in [Make an appointment](#a1-how-to-make-an-appointment).
 
 ## Moving an appointment
 
-To reschedule an appointment in German, *verschieben* takes *auf* with the new day or time: *auf Freitag*, *auf zehn Uhr*. A question in the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii) makes the request softer.
+To reschedule an appointment in German, use *verschieben* with *auf* and the new day or time: *auf Freitag*, *auf zehn Uhr*. Ask in the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii) to make the request softer.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich muss meinen Termin leider verschieben. \| I'm afraid I need to move my appointment.` | the opening line on the phone; *leider* makes it polite |
-| {stack}`… auf … verschieben \| move … to …` | *auf* names the new day or time |
-| {stack}`Wäre … auch möglich? \| Would … be possible too?` | asks about one new time |
-| {stack}`Hätten Sie … noch etwas frei? \| Would you have anything free …?` | asks a practice or an office to look for a time |
-| {stack}`Ich schaffe es erst um … \| I can't make it until …` | moves the time on the same day |
+| {stack}`Ich muss meinen Termin leider verschieben. \| I'm afraid I need to move my appointment.` | Use it as your opening line on the phone. *Leider* makes it polite. |
+| {stack}`… auf … verschieben \| move … to …` | Use *auf* to name the new day or time. |
+| {stack}`Wäre … auch möglich? \| Would … be possible too?` | Ask it about one new time. |
+| {stack}`Hätten Sie … noch etwas frei? \| Would you have anything free …?` | Ask it when you want a practice or an office to look for a time. |
+| {stack}`Ich schaffe es erst um … \| I can't make it until …` | Say it to move the time on the same day. |
 
-With a friend, the plan is often just *das*, and *du* replaces *Sie*.
+With a friend, you often say just *das*, and *du* replaces *Sie*.
 
 :::::{tab-set}
 
@@ -114,16 +114,16 @@ Gut, dann verschieben wir es auf Donnerstag.
 
 ## Cancelling an appointment
 
-*Absagen* is a [separable verb](#a1-grammar-verbs-trennbare-verben), so *ab* goes to the end of the sentence. A cancellation usually comes with a short reason. *Mir ist etwas dazwischengekommen* ("something has come up") is the set phrase when no details are needed.
+*Absagen* is a [separable verb](#a1-grammar-verbs-trennbare-verben), so *ab* goes to the end of the sentence. Give a short reason when you cancel. *Mir ist etwas dazwischengekommen* ("something has come up") is the set phrase when you don't want to give details.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich muss den Termin leider absagen. \| I'm afraid I have to cancel the appointment.` | with *müssen*, *absagen* stays in one piece at the end |
-| {stack}`Ich kann am … leider nicht kommen. \| I'm afraid I can't come on …` | the day first; a reason with *weil* can follow |
-| {stack}`Ich muss … für … leider absagen. \| I'm afraid I have to cancel … with you.` | the person is in the dative: *dir* with *du*, *Ihnen* with *Sie* |
-| {stack}`Tut mir leid, dass ich so kurzfristig absage. \| Sorry for cancelling at such short notice.` | *kurzfristig* means "at short notice" |
-| {stack}`Können wir das nachholen? \| Can we do it another time?` | *nachholen* means "do later what was missed" |
-| {stack}`Ich melde mich, wenn … \| I'll be in touch when …` | a promise to find a new date |
+| {stack}`Ich muss den Termin leider absagen. \| I'm afraid I have to cancel the appointment.` | With *müssen*, *absagen* stays in one piece at the end. |
+| {stack}`Ich kann am … leider nicht kommen. \| I'm afraid I can't come on …` | Name the day first. A reason with *weil* can follow. |
+| {stack}`Ich muss … für … leider absagen. \| I'm afraid I have to cancel … with you.` | Put the person in the dative: *dir* with *du*, *Ihnen* with *Sie*. |
+| {stack}`Tut mir leid, dass ich so kurzfristig absage. \| Sorry for cancelling at such short notice.` | Say it when you cancel late. *Kurzfristig* means "at short notice". |
+| {stack}`Können wir das nachholen? \| Can we do it another time?` | Ask it to find a new date. *Nachholen* means "do later what was missed". |
+| {stack}`Ich melde mich, wenn … \| I'll be in touch when …` | Say it to promise a new date. |
 
 :::{ol-examples}
 :presenters: tobias
@@ -191,13 +191,13 @@ A practice or an office answers with a few set phrases. Most of them offer the n
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Wann würde es Ihnen denn passen? \| When would suit you?` | the question after any request to move |
-| {stack}`Ich kann Ihnen … anbieten. \| I can offer you …` | a new day and time: *Donnerstag um zehn* |
-| {stack}`Der nächste freie Termin ist … \| The next free appointment is …` | *frei* means "not booked" |
-| {stack}`Da ist leider schon alles voll. \| I'm afraid that's fully booked.` | *voll* here means "fully booked" |
-| {stack}`Soll ich Sie auf die Warteliste setzen? \| Shall I put you on the waiting list?` | when nothing is free |
-| {stack}`Danke, dass Sie Bescheid sagen. \| Thanks for letting us know.` | the usual reply to a cancellation; *Bescheid sagen* means "let someone know" |
-| {stack}`Dann streiche ich den Termin. \| Then I'll cancel the appointment.` | *streichen* means "cross out" |
+| {stack}`Wann würde es Ihnen denn passen? \| When would suit you?` | You hear it after any request to move. |
+| {stack}`Ich kann Ihnen … anbieten. \| I can offer you …` | You hear it with a new day and time: *Donnerstag um zehn*. |
+| {stack}`Der nächste freie Termin ist … \| The next free appointment is …` | You hear it when staff look for a time. *Frei* means "not booked". |
+| {stack}`Da ist leider schon alles voll. \| I'm afraid that's fully booked.` | You hear it when nothing is free. *Voll* here means "fully booked". |
+| {stack}`Soll ich Sie auf die Warteliste setzen? \| Shall I put you on the waiting list?` | You hear it when nothing is free. |
+| {stack}`Danke, dass Sie Bescheid sagen. \| Thanks for letting us know.` | You hear it after you cancel. *Bescheid sagen* means "let someone know". |
+| {stack}`Dann streiche ich den Termin. \| Then I'll cancel the appointment.` | You hear it when your appointment is cancelled. *Streichen* means "cross out". |
 
 :::{culture-note}
 Many practices ask patients to cancel at least 24 hours before the appointment. Some charge a fee for an appointment missed without notice, so a short call helps even on the day itself.

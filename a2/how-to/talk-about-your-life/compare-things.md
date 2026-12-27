@@ -5,7 +5,7 @@ skills: [a2-talk-about-life, a2-adjectives-and-pronouns]
 myst:
   html_meta:
     description: "How to compare things in German: größer als, genauso gut wie, nicht so teuer wie and am besten, for prices, places, travel and favourites."
-    keywords: "comparing things in german, größer als, nicht so teuer wie, gefällt mir besser, am besten, which is better in german"
+    keywords: "compare things in german, größer als, nicht so teuer wie, gefällt mir besser, am besten, which is better in german"
     "property=og:title": "Compare things"
     "property=og:description": "How to compare things in German: größer als, genauso gut wie, nicht so teuer wie and am besten, for prices, places, travel and favourites."
     "property=og:type": "article"
@@ -14,22 +14,22 @@ myst:
 (a2-how-to-compare-things)=
 # Compare things
 
-Comparing things in German takes one ending, *-er*, and two small words, *als* and *wie*. The same few patterns cover prices, places, ways to travel and favourites.
+When you compare things in German, add *-er* to the adjective and use *als* or *wie*. The same few patterns cover prices, places, ways to travel and favourites.
 
-Most comparisons help with a choice: which flat, which train, which jacket. The forms come from the [comparative and the superlative](#a2-grammar-adjectives-komparativ-superlativ). In conversation, people often choose the gentler pattern. *Nicht so teuer wie* is softer than a plain "cheaper" and *gefällt mir besser* gives a taste, not a fact.
+Most comparisons help with a choice: which flat, which train, which jacket. The forms come from the [comparative and the superlative](#a2-grammar-adjectives-komparativ-superlativ). In conversation, choose the gentler pattern. *Nicht so teuer wie* is softer than a plain "cheaper" and *gefällt mir besser* gives a taste, not a fact.
 
 ## Comparing two things
 
 | Phrase | Notes |
 |---|---|
-| {stack}`… ist …er als … \| … is …er than …` | *-er* on the adjective, then *als*; short words often add an umlaut: *alt, älter* |
-| {stack}`… ist viel / etwas …er als … \| … is much / a bit …er than …` | *viel* and *etwas* go just before the comparative |
-| {stack}`… ist genauso … wie … \| … is just as … as …` | the two are equal; the adjective keeps its plain form |
-| {stack}`… ist nicht so … wie … \| … isn't as … as …` | the gentle way to say that something is worse |
-| {stack}`… gefällt mir besser als … \| I like … better than …` | a personal taste; *gut* becomes *besser* |
-| {stack}`Ich finde … besser als … \| I think … is better than …` | an opinion; any comparative fits: *schöner*, *bequemer* |
+| {stack}`… ist …er als … \| … is …er than …` | Add *-er* to the adjective, then *als*. Short words often add an umlaut: *alt, älter*. |
+| {stack}`… ist viel / etwas …er als … \| … is much / a bit …er than …` | Put *viel* or *etwas* just before the comparative. |
+| {stack}`… ist genauso … wie … \| … is just as … as …` | Say it when the two are equal. The adjective keeps its plain form. |
+| {stack}`… ist nicht so … wie … \| … isn't as … as …` | Use it as the gentle way to say that something is worse. |
+| {stack}`… gefällt mir besser als … \| I like … better than …` | Say it for a personal taste. *Gut* becomes *besser*. |
+| {stack}`Ich finde … besser als … \| I think … is better than …` | Say it for an opinion. Any comparative fits: *schöner*, *bequemer*. |
 
-After a comparative comes *als*. After *so* or *genauso* comes *wie*. English has a matching pair, "than" and "as" so the choice follows the English. For example,
+After a comparative comes *als*. After *so* or *genauso* comes *wie*. English has a matching pair, "than" and "as", so you can follow the English. For example,
 
 :::{ol-examples}
 :presenters: emilia
@@ -109,11 +109,11 @@ Die Reise dauert länger, aber sie ist viel entspannter.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`… ist am …sten. \| … is the …est.` | after *sein* and other verbs: *am schönsten*, *am billigsten* |
-| {stack}`der / die / das …ste … \| the …est …` | before a noun, with the [adjective ending](#a2-grammar-adjectives-adjektivendungen): *der billigste Flug* |
-| {stack}`… gefällt mir am besten. \| I like … best.` | the favourite of several things seen, heard or visited |
-| {stack}`Am liebsten … ich … \| Most of all I like to …` | a favourite activity; the verb comes straight after *am liebsten* |
-| {stack}`… ist mein Lieblings… \| … is my favourite …` | *Lieblings-* joins the noun: *mein Lieblingsplatz* |
+| {stack}`… ist am …sten. \| … is the …est.` | Use it after *sein* and other verbs: *am schönsten*, *am billigsten*. |
+| {stack}`der / die / das …ste … \| the …est …` | Use it before a noun, with the [adjective ending](#a2-grammar-adjectives-adjektivendungen): *der billigste Flug*. |
+| {stack}`… gefällt mir am besten. \| I like … best.` | Say it about your favourite of several things you saw, heard or visited. |
+| {stack}`Am liebsten … ich … \| Most of all I like to …` | Say it for a favourite activity. The verb comes straight after *am liebsten*. |
+| {stack}`… ist mein Lieblings… \| … is my favourite …` | Join *Lieblings-* to the noun: *mein Lieblingsplatz*. |
 
 Before a noun, the superlative takes the same endings as any adjective. *Urlaub* is {term}`masculine`, so after *mein* it ends in *-er*, as in
 
@@ -184,17 +184,17 @@ Am meisten freue ich mich auf Weihnachten zu Hause.
 
 ## Asking for a comparison
 
-To ask which is better in German, the question comes first and the options follow it, after a comma.
+To ask which is better in German, put the question first and the options after it, behind a comma.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Was ist besser, … oder …? \| Which is better, … or …?` | the two options come after the question; *was* even for "which" |
-| {stack}`Welcher / Welche / Welches … ist …er? \| Which … is …er?` | *welch-* takes the same endings as [*dieser*](#a1-grammar-articles-dieser-welcher) {level}`A1` |
-| {stack}`Was gefällt dir besser? \| Which do you like better?` | *Ihnen* with *Sie*: *Was gefällt Ihnen besser?* |
-| {stack}`Ist … …er als …? \| Is … …er than …?` | a yes/no question; the verb comes first |
-| {stack}`Wie viel …er ist …? \| How much …er is …?` | asks about the size of the difference |
-| {stack}`Was ist der Unterschied zwischen … und …? \| What's the difference between … and …?` | for two things that look alike |
-| {stack}`Was findest du am schönsten? \| What do you find the nicest?` | asks for a favourite of several |
+| {stack}`Was ist besser, … oder …? \| Which is better, … or …?` | Put the two options after the question. Use *was* even for "which". |
+| {stack}`Welcher / Welche / Welches … ist …er? \| Which … is …er?` | *Welch-* takes the same endings as [*dieser*](#a1-grammar-articles-dieser-welcher) {level}`A1`. |
+| {stack}`Was gefällt dir besser? \| Which do you like better?` | With *Sie*, say *Was gefällt Ihnen besser?* |
+| {stack}`Ist … …er als …? \| Is … …er than …?` | Use it for a yes/no question. The verb comes first. |
+| {stack}`Wie viel …er ist …? \| How much …er is …?` | Ask it when you want to know the size of the difference. |
+| {stack}`Was ist der Unterschied zwischen … und …? \| What's the difference between … and …?` | Ask it about two things that look alike. |
+| {stack}`Was findest du am schönsten? \| What do you find the nicest?` | Ask it when you want to know someone's favourite of several. |
 
 :::{audio-examples}
 :track: a2/how-to/compare-things-questions

@@ -5,7 +5,7 @@ skills: [a2-shops-and-services]
 myst:
   html_meta:
     description: "How to use a bank in German: Ich möchte ein Konto eröffnen, Ich möchte Geld überweisen, Ich möchte meine Karte sperren lassen, and the staff's questions."
-    keywords: "using a bank in german, ein konto eröffnen, girokonto, geld überweisen, karte sperren lassen"
+    keywords: "use a bank in german, ein konto eröffnen, girokonto, geld überweisen, karte sperren lassen"
     "property=og:title": "Use a bank"
     "property=og:description": "How to use a bank in German: Ich möchte ein Konto eröffnen, Ich möchte Geld überweisen, Ich möchte meine Karte sperren lassen, and the staff's questions."
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (a2-how-to-use-a-bank)=
 # Use a bank
 
-Using a bank in German mostly means opening an account, sorting out a card or moving money. Each of these starts with *Ich möchte …*.
+When you use a bank in German, you mostly open an account, sort out a card or move money. Each request starts with *Ich möchte …*.
 
-Much everyday banking now happens in an app. A visit to a branch is usually for something the app cannot do: a new account, a lost card, a question about fees. Many branches work by appointment and staff use *Sie*.
+Much everyday banking now happens in an app. You visit a branch for something the app cannot do: a new account, a lost card, a question about fees. Many branches work by appointment and staff use *Sie*.
 
 ## Opening an account
 
@@ -24,12 +24,12 @@ To open an account is *ein Konto eröffnen*. The account for everyday money is a
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich möchte ein Konto eröffnen. \| I'd like to open an account.` | *eröffnen* goes to the end |
-| {stack}`Was brauche ich dafür? \| What do I need for that?` | asks which documents to bring |
-| {stack}`Kostet das Konto etwas? \| Does the account cost anything?` | many banks charge a monthly fee |
-| {stack}`Wie hoch sind die Gebühren? \| How high are the fees?` | *die Gebühr* is a fee; *wie hoch* asks for an amount |
-| {stack}`Bekomme ich auch eine Karte? \| Do I get a card too?` | *bekommen* means "get", not "become" |
-| {stack}`Kann ich das auch online machen? \| Can I do that online too?` | many banks offer it |
+| {stack}`Ich möchte ein Konto eröffnen. \| I'd like to open an account.` | Say it to open an account. *Eröffnen* goes to the end. |
+| {stack}`Was brauche ich dafür? \| What do I need for that?` | Ask it to find out which documents to bring. |
+| {stack}`Kostet das Konto etwas? \| Does the account cost anything?` | Ask it before you open an account. Many banks charge a monthly fee. |
+| {stack}`Wie hoch sind die Gebühren? \| How high are the fees?` | Ask it about costs. *Die Gebühr* is a fee, and *wie hoch* asks for an amount. |
+| {stack}`Bekomme ich auch eine Karte? \| Do I get a card too?` | Ask it about your card. *Bekommen* means "get", not "become". |
+| {stack}`Kann ich das auch online machen? \| Can I do that online too?` | Ask it when you would rather not go to a branch. Many banks offer it. |
 
 :::{audio-examples}
 :track: a2/how-to/use-a-bank
@@ -91,13 +91,13 @@ Most of these requests start with *Ich möchte …* and put the verb at the end:
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich möchte meine Karte sperren lassen. \| I'd like to have my card blocked.` | *sperren lassen*: the bank does the blocking |
-| {stack}`Ich habe meine PIN vergessen. \| I've forgotten my PIN.` | *die PIN* is feminine |
-| {stack}`Ich möchte Geld überweisen. \| I'd like to transfer money.` | a transfer, *die Überweisung*, needs the IBAN |
-| {stack}`Ich möchte … abheben. \| I'd like to withdraw …` | from a cash machine or at the counter |
-| {stack}`Ich möchte … einzahlen. \| I'd like to pay in …` | *auf mein Konto*: into my account |
-| {stack}`Wo ist der nächste Geldautomat? \| Where's the nearest cash machine?` | British "cash machine", American "ATM" |
-| {stack}`Wie lange dauert …? \| How long does … take?` | *eine Überweisung*: a transfer |
+| {stack}`Ich möchte meine Karte sperren lassen. \| I'd like to have my card blocked.` | Say it when you lose your card. With *sperren lassen*, the bank does the blocking. |
+| {stack}`Ich habe meine PIN vergessen. \| I've forgotten my PIN.` | Say it at the counter. *Die PIN* is feminine. |
+| {stack}`Ich möchte Geld überweisen. \| I'd like to transfer money.` | For a transfer, *die Überweisung*, you need the IBAN. |
+| {stack}`Ich möchte … abheben. \| I'd like to withdraw …` | Use it at a cash machine or at the counter. |
+| {stack}`Ich möchte … einzahlen. \| I'd like to pay in …` | Add *auf mein Konto* for "into my account". |
+| {stack}`Wo ist der nächste Geldautomat? \| Where's the nearest cash machine?` | Ask it when you need cash. British "cash machine", American "ATM". |
+| {stack}`Wie lange dauert …? \| How long does … take?` | Ask it about a transfer: *eine Überweisung*. |
 
 *Abheben* (withdraw) and *einzahlen* (pay in) are [separable verbs](#a1-grammar-verbs-trennbare-verben). After *möchte* the whole verb goes to the end,
 
@@ -175,16 +175,16 @@ Ich brauche einen Kontoauszug.
 
 ## Understanding bank staff
 
-Staff ask for identification and give instructions in the polite [imperative](#a1-grammar-verbs-imperativ): *Unterschreiben Sie bitte hier*.
+Staff ask to see your ID and give instructions in the polite [imperative](#a1-grammar-verbs-imperativ): *Unterschreiben Sie bitte hier*.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Haben Sie einen Ausweis dabei? \| Do you have ID with you?` | a passport or an ID card; *dabei* means "on you" |
-| {stack}`Ich brauche noch … \| I still need …` | a missing document, often *Ihre Meldebescheinigung* |
-| {stack}`Füllen Sie bitte … aus. \| Please fill in …` | *ausfüllen* is separable: *das Formular* |
-| {stack}`Unterschreiben Sie bitte hier. \| Please sign here.` | for a form or a contract |
-| {stack}`… kommt mit der Post. \| … comes by post.` | the new card and the PIN, usually in two letters |
-| {stack}`Das können Sie auch in der App machen. \| You can do that in the app too.` | many banks send customers to the app |
+| {stack}`Haben Sie einen Ausweis dabei? \| Do you have ID with you?` | Show a passport or an ID card. *Dabei* means "on you". |
+| {stack}`Ich brauche noch … \| I still need …` | It names a document you still have to bring, often *Ihre Meldebescheinigung*. |
+| {stack}`Füllen Sie bitte … aus. \| Please fill in …` | You fill in a form: *das Formular*. *Ausfüllen* is separable. |
+| {stack}`Unterschreiben Sie bitte hier. \| Please sign here.` | You hear it for a form or a contract. |
+| {stack}`… kommt mit der Post. \| … comes by post.` | It tells you the new card and the PIN arrive, usually in two letters. |
+| {stack}`Das können Sie auch in der App machen. \| You can do that in the app too.` | Many banks send you to the app. |
 
 *Die Meldebescheinigung* is proof of a registered address, from the citizens' office (*Bürgeramt*). Many banks ask for it to open an account.
 
@@ -252,9 +252,9 @@ Brauchen Sie sonst noch etwas?
 
 - *Ich möchte …* starts most requests at a bank, with the verb at the end: *Ich möchte ein Konto eröffnen*.
 - A *Girokonto* is the everyday account. Ask *Kostet das Konto etwas?* before opening one.
-- Bring a passport or ID card. Many banks also ask for a *Meldebescheinigung*.
-- *Ich möchte meine Karte sperren lassen* blocks a lost card.
-- *Abheben* and *einzahlen* are separable: *Ich zahle das Geld morgen ein*.
+- Bring your passport or ID card. Many banks also ask for a *Meldebescheinigung*.
+- Say *Ich möchte meine Karte sperren lassen* to block a lost card.
+- *Abheben* and *einzahlen* are separable verbs: *Ich zahle das Geld morgen ein*.
 :::
 
 ## Related articles
