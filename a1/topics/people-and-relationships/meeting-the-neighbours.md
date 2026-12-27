@@ -17,7 +17,7 @@ myst:
 (a1-topics-meeting-the-neighbours)=
 # Meeting the neighbours
 
-Lina comes home in the evening with two heavy shopping bags. A young man from the same building holds the door for her, offers to help and says a little about himself. Meeting the neighbours starts with a hello. It is the first time they talk.
+Lina comes home in the evening with two heavy shopping bags. On the stairs a young man from her building, whom she has never spoken to, offers to help.
 
 :::{audio-examples}
 :track: a1/topics/meeting-the-neighbours
