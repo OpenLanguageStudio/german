@@ -1,0 +1,6 @@
+# Names, places and the like that the German tracks use. Source file for `lexctl wordlist build`; the engine reads a1.txt only.
+# Presenters and people
+max, sarah, sam, lukas, tobias, elif, arun, berger, schmitt, petrenko, brandt
+# Places
+stuttgart, wien, basel, münchen, berlin, hamburg, köln, potsdam, damaskus, rom, europa, asien, südamerika, ostsee
+berliner, tempelhofer, neukölln, schöneberg, tempelhof, kreuzberg, lichtenberg, moabit, müggelsee, alexanderplatz, hauptbahnhof, goethestrasse
