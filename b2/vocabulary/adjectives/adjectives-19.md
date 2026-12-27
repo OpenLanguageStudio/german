@@ -1,5 +1,5 @@
 ---
-target-title: "Adjektive: Wörter für Möglichkeit und Notwendigkeit"
+target-title: "Adjektive: möglich und notwendig"
 tags: [adjective, formal]
 skills: [b2-words]
 myst:
@@ -33,7 +33,7 @@ myst:
 :track: b2/vocabulary/adjectives-19
 :display: inline
 :presenters: sarah
-:title: Adjektive: Wörter für Möglichkeit und Notwendigkeit
+:title: Adjektive: möglich und notwendig
 :title-en: Adjectives: Words for possible and necessary
 :tags: adjective, formal
 
