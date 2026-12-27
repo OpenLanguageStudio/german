@@ -183,4 +183,3 @@ a1-how-to-make-and-answer-requests
 a1-how-to-tell-the-time-and-day
 :::
 
-<!-- OL-S44 bent: the A1 Formal Writing album needs three formal emails per theme (Sam, 2026-12-09) -->

@@ -144,7 +144,6 @@ Ich sage ihnen: Die EU ist ein Projekt für den Frieden.
 : I tell them: the EU is a project for peace.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

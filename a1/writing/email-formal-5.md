@@ -189,4 +189,3 @@ a1-how-to-talk-about-learning-german
 a1-topics-school-and-courses-1
 :::
 
-<!-- OL-S44 bent: the A1 Formal Writing album needs three formal emails per theme (Sam, 2026-12-09) -->

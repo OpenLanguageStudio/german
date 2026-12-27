@@ -173,4 +173,3 @@ b2-grammar-praepositionen-mit-genitiv
 b2-grammar-nominalisierung
 :::
 
-<!-- OL-S44 bent: the B2 Formal Writing album needs three formal emails per theme, as on A1, A2 and B1 (Lex, 2026-12-23, b2-decisions.md) -->

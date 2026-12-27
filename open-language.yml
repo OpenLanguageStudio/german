@@ -8,6 +8,7 @@ author: "Open Language Team"
 sections:
   citizenship:
     title: Citizenship test
+    closing_sections: [Questions]
 
 # The tab labels of the two registers, formal first (DE-W1).
 register_tabs: ["Formal (Sie)", "Informal (du)"]

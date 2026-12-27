@@ -173,4 +173,3 @@ a1-how-to-make-an-appointment
 a1-how-to-say-how-you-feel
 :::
 
-<!-- OL-S44 bent: the A1 Formal Writing album needs three formal emails per theme (Sam, 2026-12-09) -->

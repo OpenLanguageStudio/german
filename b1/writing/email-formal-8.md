@@ -173,4 +173,3 @@ b1-how-to-deal-with-an-office
 b1-topics-at-the-immigration-office
 :::
 
-<!-- OL-S44 bent: the B1 Formal Writing album needs three formal emails per theme, as on A1 and A2 (Lex, 2026-12-21, b1-decisions.md) -->

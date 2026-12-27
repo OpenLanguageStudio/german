@@ -193,4 +193,3 @@ a1-how-to-describe-your-home
 a1-how-to-make-and-answer-requests
 :::
 
-<!-- OL-S44 bent: the A1 Formal Writing album needs three formal emails per theme (Sam, 2026-12-09) -->

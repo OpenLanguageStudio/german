@@ -14,7 +14,6 @@ myst:
 (b1-vocabulary-prepositional-verbs-prepositional-verbs-4)=
 # Verbs with prepositions: 31 to 40
 
-<!-- OL-S1 bent: the series title, Verbs with prepositions, is four words, and the rank suffix makes it six -->
 
 ## The words
 

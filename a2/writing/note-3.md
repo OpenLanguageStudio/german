@@ -163,4 +163,3 @@ a2-topics-neighbour-in-the-stairwell
 a1-how-to-make-and-answer-requests
 :::
 
-<!-- OL-S44 bent: the A2 Formal Writing album needs three formal texts per theme, as on A1 (Lex, 2026-12-14, a2-decisions.md) -->

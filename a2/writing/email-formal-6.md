@@ -174,4 +174,3 @@ a2-how-to-apologise-and-explain
 a1-writing-email-formal-5
 :::
 
-<!-- OL-S44 bent: the A2 Formal Writing album needs three formal emails per theme, as on A1 (Lex, 2026-12-14, a2-decisions.md) -->

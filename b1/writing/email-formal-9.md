@@ -183,4 +183,3 @@ a2-writing-email-formal-7
 b1-topics-internship-at-the-practice
 :::
 
-<!-- OL-S44 bent: the B1 Formal Writing album needs three formal emails per theme, as on A1 and A2 (Lex, 2026-12-21, b1-decisions.md) -->
