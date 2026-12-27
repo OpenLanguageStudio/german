@@ -28,7 +28,7 @@ Lukas bought headphones a week ago and now they cut out on one side. He wants to
 
 deniz: Guten Tag. Wie kann ich Ihnen helfen?
 : Hello. How can I help you?
-lukas: Guten Tag. Ich habe diese Kopfhörer vor einer Woche bei Ihnen gekauft, und sie sind schon kaputtgegangen.
+lukas: Guten Tag. Ich habe diese Kopfhörer vor einer Woche bei Ihnen gekauft und sie sind schon kaputtgegangen.
 : Hello. I bought these headphones from you a week ago and they've already broken.
 deniz: Das tut mir leid. Was genau ist das Problem?
 : I'm sorry to hear that. What exactly is the problem?
@@ -37,7 +37,7 @@ lukas: Der Ton setzt links immer wieder aus, obwohl ich vorsichtig damit bin. Se
 
 deniz: Haben Sie den Kassenbon dabei?
 : Do you have the receipt with you?
-lukas: Leider nicht, den Zettel habe ich nicht mitgenommen. Aber ich habe mit Karte bezahlt, und die Bestätigung steht in meiner E-Mail.
+lukas: Leider nicht, den Zettel habe ich nicht mitgenommen. Aber ich habe mit Karte bezahlt und die Bestätigung steht in meiner E-Mail.
 : Unfortunately not, I didn't take the slip. But I paid by card and the confirmation is in my email.
 deniz: Das reicht normalerweise aus. Einen Moment, ich suche den Kauf im System.
 : That's normally enough. One moment, I'll look for the purchase in the system.
@@ -46,7 +46,7 @@ deniz: Da ist er, vom vierzehnten Dezember. Dann ist das noch auf Garantie.
 
 lukas: Was kann ich jetzt machen? Ich hätte gern mein Geld zurück.
 : What can I do now? I'd like my money back.
-deniz: Sie können die Kopfhörer umtauschen, oder wir lassen sie reparieren. Dann schicken wir sie zum Hersteller, und das dauert normalerweise drei bis vier Wochen.
+deniz: Sie können die Kopfhörer umtauschen oder wir lassen sie reparieren. Dann schicken wir sie zum Hersteller und das dauert normalerweise drei bis vier Wochen.
 : You can exchange the headphones or we have them repaired. Then we send them to the manufacturer and that normally takes three to four weeks.
 deniz: Das Geld bekommen Sie normalerweise nur zurück, wenn die Reparatur nicht klappt.
 : You normally only get the money back if the repair doesn't work.

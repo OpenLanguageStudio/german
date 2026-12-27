@@ -78,7 +78,7 @@ Viele Einwohner sind nicht in Berlin geboren, sondern von weit her gekommen.
 Ich komme selbst aus Wrocław und wohne seit 1993 hier.
 : I come from Wrocław myself and have lived here since 1993.
 
-Ich bin 1993 nach Berlin eingewandert, und meine Schwester ist in Polen geblieben.
+Ich bin 1993 nach Berlin eingewandert und meine Schwester ist in Polen geblieben.
 : I immigrated to Berlin in 1993 and my sister stayed in Poland.
 
 Für Polen war ich damals eine Frau, die ausgewandert ist.
@@ -111,7 +111,7 @@ Das Zusammenleben funktioniert nur, wenn alle Regeln einhalten.
 In meinem Haus wohnen Familien aus der Türkei, aus Polen, aus Syrien und aus Bayern.
 : In my building there are families from Turkey, from Poland, from Syria and from Bavaria.
 
-Wir leben schon viele Jahre zusammen, und wir kennen uns gut.
+Wir leben schon viele Jahre zusammen und wir kennen uns gut.
 : We have lived together for many years and we know each other well.
 
 Die Bewohner im Haus treffen sich im Sommer im Hof.
@@ -135,7 +135,7 @@ Wer sich engagiert, lernt schneller neue Leute und neue Wörter kennen.
 Ich habe mich auch immer engagiert, zuerst in der Schule, dann im Kurs.
 : I have always been involved too, first at school, then in the course.
 
-Integration ist ein langer Weg, und niemand geht ihn allein.
+Integration ist ein langer Weg und niemand geht ihn allein.
 : Integration is a long road and nobody walks it alone.
 
 Man kann sich nicht in einem Monat integrieren, das braucht Zeit.
@@ -147,10 +147,10 @@ Für mich bedeutet Integration vor allem: die Sprache lernen und Freunde finden.
 Integration gelingt am besten in beide Richtungen.
 : Integration works best in both directions.
 
-Die Gesellschaft muss offen sein, und die Neuen müssen mitmachen.
+Die Gesellschaft muss offen sein und die Neuen müssen mitmachen.
 : Society has to be open and the newcomers have to join in.
 
-Ein Bürger hat Rechte und Pflichten, und das lernen die Schüler im Kurs.
+Ein Bürger hat Rechte und Pflichten und das lernen die Schüler im Kurs.
 : A citizen has rights and duties and the students learn that in the course.
 
 Ein Bürger ist jemand, der zu einem Staat gehört.
@@ -162,7 +162,7 @@ Viele Einwohner haben keinen deutschen Pass, aber sie leben und arbeiten hier.
 Die Staatsbürgerschaft bekommt man nicht sofort, sondern erst nach einigen Jahren.
 : You don't get citizenship at once, but only after some years.
 
-Es gibt Regeln für die Staatsbürgerschaft, und sie ändern sich manchmal.
+Es gibt Regeln für die Staatsbürgerschaft und sie ändern sich manchmal.
 : There are rules for citizenship and they sometimes change.
 
 Eine Minderheit ist eine kleine Gruppe in einem Land, zum Beispiel mit einer anderen Sprache.
@@ -183,7 +183,7 @@ Jede Familie hat ihre Traditionen, vor allem zu Weihnachten und zu Ostern.
 Zu Ostern fahre ich immer zu meiner Schwester nach Wrocław.
 : At Easter I always go to my sister in Wrocław.
 
-In meinem Kurs erzählen die Schüler von ihren Traditionen, und ich lerne viel.
+In meinem Kurs erzählen die Schüler von ihren Traditionen und ich lerne viel.
 : In my course the students tell about their traditions and I learn a lot.
 
 Manche Traditionen sind religiös, andere sind einfach schön.
@@ -195,10 +195,10 @@ Die Religion spielt für viele Menschen eine große Rolle, für andere keine.
 In Berlin gibt es Kirchen, Moscheen, Synagogen und Tempel.
 : In Berlin there are churches, mosques, synagogues and temples.
 
-Jeder darf seine Religion frei wählen, und niemand muss eine haben.
+Jeder darf seine Religion frei wählen und niemand muss eine haben.
 : Everyone may choose their religion freely and nobody has to have one.
 
-Viele Religionen haben Feste mit gutem Essen, und das verbindet.
+Viele Religionen haben Feste mit gutem Essen und das verbindet.
 : Many religions have festivals with good food and that brings people together.
 
 Meine Schüler und ich sprechen in der Pause über unsere Länder.

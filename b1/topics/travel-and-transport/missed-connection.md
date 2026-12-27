@@ -29,11 +29,11 @@ A late train at Berlin Hauptbahnhof: first comes the announcement, then Julia st
 deniz: Achtung, eine Durchsage zum ICE aus Hamburg: Der Zug hat voraussichtlich vierzig Minuten Verspätung. Anschlusszüge können leider nicht garantiert werden.
 : Attention, an announcement about the ICE from Hamburg: the train is expected to be forty minutes late. We're sorry, connecting trains cannot be guaranteed.
 
-emilia: Guten Abend. Mein Zug aus Hamburg war zu spät, und deshalb habe ich meinen Nachtzug nach Wien verpasst.
+emilia: Guten Abend. Mein Zug aus Hamburg war zu spät und deshalb habe ich meinen Nachtzug nach Wien verpasst.
 : Good evening. My train from Hamburg was late and so I missed my night train to Vienna.
 deniz: Guten Abend. Das tut mir leid. Darf ich Ihre Fahrkarte sehen?
 : Good evening. I'm sorry. May I see your ticket?
-emilia: Hier, mit Reservierung für den Schlafwagen. Was kann ich jetzt tun, und was steht mir zu?
+emilia: Hier, mit Reservierung für den Schlafwagen. Was kann ich jetzt tun und was steht mir zu?
 : Here, with a reservation for the sleeper. What can I do now and what am I entitled to?
 
 deniz: Die Verspätung lag bei uns, also buchen wir Sie kostenlos um. Morgen Abend fährt wieder ein Nachtzug nach Wien.

@@ -35,8 +35,8 @@ arun: Die Hauptfigur ist Effi. Am Anfang lebt sie noch bei ihren Eltern, dann zi
 : The main character is Effi. At the beginning she still lives with her parents, then she moves with her husband to a town by the sea.
 maria: Und dort ist sie ziemlich einsam, oder?
 : And she's quite lonely there, isn't she?
-arun: Ja, und deshalb verliebt sie sich in einen anderen Mann. Am Ende findet ihr Mann alte Briefe, und dann ist alles vorbei.
-: Yes, and so she falls in love with another man. In the end her husband finds old letters, and then everything is over.
+arun: Ja und deshalb verliebt sie sich in einen anderen Mann. Am Ende findet ihr Mann alte Briefe und dann ist alles vorbei.
+: Yes and so she falls in love with another man. In the end her husband finds old letters and then everything is over.
 maria: Du hast schon fast alles verraten!
 : You've already given almost everything away!
 arun: Ich weiß, aber das Ende ist wirklich traurig.

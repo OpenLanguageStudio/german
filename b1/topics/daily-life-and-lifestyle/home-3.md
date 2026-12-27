@@ -66,7 +66,7 @@ Im Sommer habe ich es neu eingerichtet.
 Früher richtete ich meine Zimmer immer ganz schnell ein.
 : In the past I always furnished my rooms very quickly.
 
-Wir wohnen im dritten Stock, und auf unserer Etage gibt es noch eine zweite Wohnung.
+Wir wohnen im dritten Stock und auf unserer Etage gibt es noch eine zweite Wohnung.
 : We live on the third floor and on our floor there's one more flat.
 
 Auf jeder Etage hängt ein Bild von einem anderen Künstler.

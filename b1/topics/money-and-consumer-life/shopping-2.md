@@ -180,7 +180,7 @@ Den Pullover schicke ich zurück, weil er zu klein ist.
 Ich habe die Lampe schon zurückgeschickt.
 : I've already sent the lamp back.
 
-Gestern schickte ich das Paket zurück, und heute war es schon da.
+Gestern schickte ich das Paket zurück und heute war es schon da.
 : Yesterday I sent the parcel back and today it had already arrived.
 
 Die Rückgabe ist bei diesem Shop kostenlos.

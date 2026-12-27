@@ -413,7 +413,7 @@ Use the Konjunktiv II for what is not real and the Indikativ for what is. *Wenn 
 :class: caution
 
 - *\*Wenn ich Zeit habe, würde ich kommen.* → Wenn ich Zeit **hätte**, würde ich kommen: the mood shows whether a situation is real.
-- *\*Ich würde gekommen sein.* → Ich **wäre** gekommen: the everyday past form uses *hätte* or *wäre*, and "would have" does not translate word for word.
+- *\*Ich würde gekommen sein.* → Ich **wäre** gekommen: the everyday past form uses *hätte* or *wäre* and "would have" does not translate word for word.
 :::
 
 ## Related articles

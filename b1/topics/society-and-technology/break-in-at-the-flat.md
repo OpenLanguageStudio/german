@@ -29,14 +29,14 @@ Roman comes home from photographing at the lakes at dawn and finds that there ha
 
 deniz: Guten Tag. Was kann ich für Sie tun?
 : Good day. What can I do for you?
-roman: Guten Tag. Bei mir wurde eingebrochen, und ich möchte Anzeige erstatten.
+roman: Guten Tag. Bei mir wurde eingebrochen und ich möchte Anzeige erstatten.
 : Good day. My flat was broken into and I would like to file a report.
 deniz: Das tut mir leid. Setzen Sie sich bitte und erzählen Sie der Reihe nach, was passiert ist.
 : I'm sorry to hear that. Please sit down and tell me in order what happened.
 roman: Ich bin heute um fünf Uhr zum Müggelsee gefahren, um Fotos zu machen. Als ich nach Hause kam, hatte jemand die Tür aufgebrochen.
 : I went to the Müggelsee at five o'clock today to take photos. When I came home, someone had forced the door open.
 
-deniz: Wann genau sind Sie gegangen, und wann sind Sie zurückgekommen?
+deniz: Wann genau sind Sie gegangen und wann sind Sie zurückgekommen?
 : When exactly did you leave and when did you come back?
 roman: Ich bin um fünf gegangen und gegen zehn zurückgekommen. Es ist also irgendwann dazwischen passiert.
 : I left at five and came back around ten. So it happened sometime in between.

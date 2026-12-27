@@ -183,7 +183,7 @@ Meine Begründung für ein eigenes Café ist einfach: Ich will Gäste so empfang
 Mein Vater hat mich mit einem guten Argument überzeugt: Man braucht nur einen Anfang.
 : My father convinced me with a good argument: all you need is a start.
 
-Wir haben zwei Stunden diskutiert, und dann habe ich zugestimmt.
+Wir haben zwei Stunden diskutiert und dann habe ich zugestimmt.
 : We discussed it for two hours and then I agreed.
 
 Der Eindruck eines Cafés entsteht in den ersten Minuten.

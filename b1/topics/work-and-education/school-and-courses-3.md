@@ -71,7 +71,7 @@ Auf eine Klassenarbeit habe ich mich noch nie so gut vorbereitet wie dieses Mal.
 In Mathe bin ich nicht gut, deshalb nehme ich Nachhilfe.
 : I'm not good at maths, so I take extra lessons.
 
-Meine Nachhilfe ist eine Studentin von der Uni, und sie kommt zweimal in der Woche.
+Meine Nachhilfe ist eine Studentin von der Uni und sie kommt zweimal in der Woche.
 : My tutor is a university student and she comes twice a week.
 
 Nachhilfe kostet Geld, aber sie hilft mir wirklich.
@@ -116,7 +116,7 @@ Ich trage mein Referat langsam und deutlich vor.
 Mein Papa Tobias hat uns zu Hause seinen ganzen Vortrag vorgetragen.
 : My dad Tobias delivered his whole talk to us at home.
 
-Wir haben applaudiert, und er hat sich sehr gefreut.
+Wir haben applaudiert und er hat sich sehr gefreut.
 : We applauded and he was very pleased.
 
 In Deutsch müssen wir auch ein Gedicht auswendig vortragen.

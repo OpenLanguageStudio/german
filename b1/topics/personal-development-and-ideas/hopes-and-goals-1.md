@@ -83,7 +83,7 @@ Ohne Herausforderungen entwickelt man sich nicht.
 Ich habe mich in den letzten Jahren sehr entwickelt.
 : I've developed a lot over the last few years.
 
-Mit fünf bin ich nach Berlin gekommen, und ich habe viel erlebt.
+Mit fünf bin ich nach Berlin gekommen und ich habe viel erlebt.
 : I came to Berlin when I was five and I've experienced a lot.
 
 An die lange Reise erinnere ich mich nur in Bruchstücken.
@@ -197,7 +197,7 @@ Die Fotos aus Neukölln sind meine liebsten.
 Eines Tages will ich eine Ausstellung machen, das ist mein heimlicher Wunsch.
 : One day I want to put on an exhibition, that's my secret wish.
 
-Und bis dahin lerne ich weiter, und ich hoffe auf das Beste.
+Und bis dahin lerne ich weiter und ich hoffe auf das Beste.
 : And until then I keep studying and I'm hoping for the best.
 
 Ein Abenteuer beginnt oft mit einer kleinen Entscheidung.

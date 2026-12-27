@@ -8,7 +8,7 @@ html_theme.sidebar_secondary.remove:
 (b1-how-to-index)=
 # How to
 
-Each page covers one everyday task for when things get longer or don't go to plan, such as making a complaint or telling a story. The tasks are grouped by what they help with and any page can be read first.
+Each page covers one everyday task in German for when things get longer or don't go to plan. You learn to make a complaint, give an opinion, tell a story, describe symptoms and give a short presentation. The tasks are grouped by what they help with and any page can be read first.
 
 ```{toctree}
 :maxdepth: 1

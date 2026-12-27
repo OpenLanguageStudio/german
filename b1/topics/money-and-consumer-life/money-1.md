@@ -168,7 +168,7 @@ Wer ein Auto hat, muss eine Versicherung abschließen.
 Die Versicherung bucht den Betrag jeden Monat von meinem Konto ab.
 : The insurance company debits the amount from my account every month.
 
-Gestern hat die Bank zwölf Euro abgebucht, und ich weiß nicht, warum.
+Gestern hat die Bank zwölf Euro abgebucht und ich weiß nicht, warum.
 : Yesterday the bank debited twelve euros and I don't know why.
 
 Das Geld wird am Ersten des Monats abgebucht.
@@ -198,7 +198,7 @@ Ich zahle den Kredit in kleinen Raten zurück.
 Letzten Monat habe ich hundert Euro zurückgezahlt.
 : Last month I paid back a hundred euros.
 
-Meine Schwester hat mir früher Geld geliehen, und ich habe es ihr zurückgezahlt.
+Meine Schwester hat mir früher Geld geliehen und ich habe es ihr zurückgezahlt.
 : My sister used to lend me money and I paid it back to her.
 
 Zum Glück habe ich keine Schulden bei Freunden.

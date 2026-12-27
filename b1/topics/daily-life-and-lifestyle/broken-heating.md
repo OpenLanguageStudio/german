@@ -38,16 +38,16 @@ lina: Am Montag. Ich habe auf den Anrufbeantworter gesprochen, aber bis heute is
 
 max: Haben Sie schon etwas ausprobiert?
 : Have you already tried anything?
-lina: Ja. Mein Mann hat die Heizkörper entlüftet, und wir haben alle Ventile kontrolliert. Es kommt trotzdem keine Wärme.
+lina: Ja. Mein Mann hat die Heizkörper entlüftet und wir haben alle Ventile kontrolliert. Es kommt trotzdem keine Wärme.
 : Yes. My husband has bled the radiators and we've checked all the valves. There's still no heat.
 max: Dann ist wahrscheinlich die Heizungsanlage im Keller ausgefallen. Das muss sich ein Handwerker ansehen.
 : Then the central heating system in the cellar has probably failed. A tradesman has to take a look at that.
 
 max: Ich kann Ihnen einen Handwerker für nächsten Donnerstag anbieten.
 : I can offer you a tradesman for next Thursday.
-lina: Donnerstag ist viel zu spät. Nachts sind es in der Wohnung nur noch zehn Grad, und meine Tochter ist erkältet.
+lina: Donnerstag ist viel zu spät. Nachts sind es in der Wohnung nur noch zehn Grad und meine Tochter ist erkältet.
 : Thursday is much too late. At night it's only ten degrees in the flat and my daughter has a cold.
-lina: Ich habe schon am Montag angerufen, und jetzt soll ich noch eine Woche warten? Das kann doch nicht sein.
+lina: Ich habe schon am Montag angerufen und jetzt soll ich noch eine Woche warten? Das kann doch nicht sein.
 : I already called on Monday and now I'm supposed to wait another week? That can't be right.
 lina: Ich erwarte, dass jemand früher kommt.
 : I expect somebody to come sooner.
@@ -61,7 +61,7 @@ lina: Das ist besser, danke. Wie lange dauert die Reparatur dann?
 max: Normalerweise einen halben Tag. Wenn ein Teil ausgetauscht werden muss, kann es länger dauern.
 : Normally half a day. If a part has to be replaced, it can take longer.
 
-lina: Gut. Also morgen zwischen acht und zehn der Handwerker, und der Heizlüfter noch heute. Stimmt das?
+lina: Gut. Also morgen zwischen acht und zehn der Handwerker und der Heizlüfter noch heute. Stimmt das?
 : Good. So the tradesman tomorrow between eight and ten and the heater today. Is that right?
 max: Genau. Wir kümmern uns darum.
 : Exactly. We'll take care of it.

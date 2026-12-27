@@ -269,7 +269,7 @@ Auf die Reparatur gebe ich ein halbes Jahr Garantie.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Ich repariere mein Handy.* → Ich **lasse** mein Handy **reparieren**: the first sentence means the speaker does the work, and *lassen* says someone else does it.
+- *\*Ich repariere mein Handy.* → Ich **lasse** mein Handy **reparieren**: the first sentence means the speaker does the work and *lassen* says someone else does it.
 :::
 
 ## Related articles

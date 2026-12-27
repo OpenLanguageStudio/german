@@ -39,14 +39,14 @@ tobias: Die Anlage erzeugt im Jahr etwa fünfzigtausend Kilowattstunden. Das ist
 : The system produces about fifty thousand kilowatt hours a year. That's roughly the electricity of fifteen households.
 arun: Und was kostet das alles?
 : And what does all that cost?
-tobias: Dazu komme ich gleich. Die Kosten liegen bei rund neunzigtausend Euro, und die Anlage hat sich nach zwölf Jahren bezahlt gemacht.
+tobias: Dazu komme ich gleich. Die Kosten liegen bei rund neunzigtausend Euro und die Anlage hat sich nach zwölf Jahren bezahlt gemacht.
 : I'll come to that in a moment. The costs are around ninety thousand euros and the system has paid for itself after twelve years.
 
 tobias: Ich habe so etwas schon einmal gemacht, vor drei Jahren an einer Schule in Spandau.
 : I've done something like this before, three years ago at a school in Spandau.
-tobias: Damals haben wir das Dach zu spät geprüft, und deshalb mussten wir den Plan ändern.
+tobias: Damals haben wir das Dach zu spät geprüft und deshalb mussten wir den Plan ändern.
 : Back then we checked the roof too late and so we had to change the plan.
-tobias: Diesmal haben wir das Dach schon im Herbst geprüft, und es gab keine Probleme.
+tobias: Diesmal haben wir das Dach schon im Herbst geprüft und es gab keine Probleme.
 : This time we already checked the roof in the autumn and there were no problems.
 
 tobias: Jetzt zu den Vor- und Nachteilen. Ein Vorteil ist, dass die Schule viel Geld bei der Stromrechnung spart.

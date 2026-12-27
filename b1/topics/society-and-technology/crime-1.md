@@ -133,7 +133,7 @@ Ein Dieb stiehlt nicht immer teure Sachen, manchmal nimmt er nur ein Fahrrad.
 In Berlin werden jedes Jahr sehr viele Fahrräder gestohlen.
 : In Berlin a great many bikes are stolen every year.
 
-Eine Freundin von mir hat ihr Rad vor dem Bahnhof angeschlossen, und trotzdem war es weg.
+Eine Freundin von mir hat ihr Rad vor dem Bahnhof angeschlossen und trotzdem war es weg.
 : A friend of mine locked her bike in front of the station. It was gone all the same.
 
 Ein Verbrecher ist jemand, der eine schwere Straftat begeht.
@@ -196,7 +196,7 @@ Ich habe jetzt ein neues, sicheres Schloss an der Tür.
 Meine Mutter wohnt zwei Straßen weiter und hat sich sehr erschrocken.
 : My mother lives two streets away and was very shocked.
 
-Sie sagt: Ein Dieb schläft nie, und du solltest immer abschließen.
+Sie sagt: Ein Dieb schläft nie und du solltest immer abschließen.
 : She says: a thief never sleeps and you should always lock up.
 
 Wenn man etwas beobachtet, soll man es der Polizei melden.

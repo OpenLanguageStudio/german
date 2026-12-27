@@ -169,7 +169,7 @@ Manchmal reden die Gewerkschaft und die Firma wochenlang und finden keine Lösun
 Dann ruft die Gewerkschaft zum Streik auf.
 : Then the union calls for a strike.
 
-Letztes Jahr hat die Bahn gestreikt, und kaum ein Zug ist gefahren.
+Letztes Jahr hat die Bahn gestreikt und kaum ein Zug ist gefahren.
 : Last year the railway went on strike and hardly a train ran.
 
 Ich bin an dem Tag mit dem Fahrrad zur Uni gefahren.

@@ -39,7 +39,7 @@ sarah: Guten Tag, Neumann. Ich rufe wegen einer Lieferung an. Meine Kundennummer
 roman: Danke, Frau Neumann. Ich habe Ihre Bestellung gefunden. Was ist das Problem?
 : Thank you, Ms Neumann. I've found your order. What's the problem?
 
-sarah: Das Sofa ist zwei Wochen zu spät gekommen, und jetzt hat es einen langen Kratzer an der Seite.
+sarah: Das Sofa ist zwei Wochen zu spät gekommen und jetzt hat es einen langen Kratzer an der Seite.
 : The sofa came two weeks late and now it has a long scratch on the side.
 sarah: Ich habe keine Antwort bekommen, obwohl ich schon letzte Woche eine E-Mail geschrieben habe.
 : I haven't had an answer, although I already wrote an email last week.

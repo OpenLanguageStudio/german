@@ -34,7 +34,7 @@ tobias: Klar. Was ist los?
 lana: Ich habe Angst, dass meine Noten nicht gut genug sind für Medizin. Das macht mich fertig.
 : I'm afraid my grades won't be good enough for medicine. It's wearing me out.
 
-tobias: Das verstehe ich. Es ist ein großer Traum, und der Druck ist groß.
+tobias: Das verstehe ich. Es ist ein großer Traum und der Druck ist groß.
 : I understand that. It's a big dream and the pressure is big.
 lana: Ich schlafe schon seit Tagen schlecht.
 : I haven't been sleeping well for days.

@@ -42,7 +42,7 @@ lina: Ich hatte so viele Stempel, dass ich ein Album hätte füllen können.
 
 emilia: Wie hast du das alles geschafft?
 : How did you manage all that?
-lina: Abends habe ich bei deiner Mutter Deutsch gelernt. Dort habe ich auch Tobias kennengelernt, und am ersten Abend habe ich seine Grammatik verbessert.
+lina: Abends habe ich bei deiner Mutter Deutsch gelernt. Dort habe ich auch Tobias kennengelernt und am ersten Abend habe ich seine Grammatik verbessert.
 : In the evenings I learned German with your mother. That's also where I met Tobias and on the first evening I corrected his grammar.
 emilia: Und was hast du in dieser Zeit gelernt?
 : And what did you learn during that time?
