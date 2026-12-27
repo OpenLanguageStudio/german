@@ -18,7 +18,7 @@ myst:
 (a1-topics-birthday-party)=
 # Birthday party
 
-Julia is having a birthday party in her shared flat in Wedding. Her friend Roman arrives late with a present. She introduces him to her brother Lukas, who is already eating cake.
+Julia is having a birthday party in her shared flat in Wedding. Her friend Roman arrives late with a present and meets her brother Lukas, who is waiting for the cake.
 
 :::{audio-examples}
 :track: a1/topics/birthday-party
@@ -71,7 +71,7 @@ emilia: Das weiß ich schon!
 - *Entschuldigung, ich bin zu spät.* is answered with *Kein Problem.* The late guest is welcome anyway.
 - *Roman, das ist mein Bruder Lukas.* and *Lukas, das ist Roman.* introduce the two in turn, each with one or two details.
 - *Es ist erst halb neun.* says half past eight. *Um neun* gives the time of the cake.
-- *Am Sonntag … Um eins.* answers *Kommst du?* with a day and then a clock time.
+- *Am Sonntag essen wir bei Mama.* gives the day. *Um eins.* answers *Um wie viel Uhr?* with the clock time.
 
 ## Related articles
 
