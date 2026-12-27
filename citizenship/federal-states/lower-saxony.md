@@ -54,13 +54,13 @@ Niedersachsen liegt im Nordwesten von Deutschland.
 : Lower Saxony lies in the north-west of Germany.
 
 Im Norden liegt die Nordsee, und im Westen ist die Grenze zu den Niederlanden.
-: In the north is the North Sea, and in the west is the border with the Netherlands.
+: In the north is the North Sea and in the west is the border with the Netherlands.
 
 Mitten in Niedersachsen liegt das Bundesland Bremen.
 : In the middle of Lower Saxony lies the federal state of Bremen.
 
 Niedersachsen ist ein großes Bundesland, nur Bayern hat mehr Fläche.
-: Lower Saxony is a large federal state, and only Bavaria has more area.
+: Lower Saxony is a large federal state and only Bavaria has more area.
 
 Die Landeshauptstadt von Niedersachsen heißt Hannover.
 : The state capital of Lower Saxony is called Hannover.

@@ -56,7 +56,7 @@ Mecklenburg-Vorpommern liegt im Nordosten von Deutschland.
 : Mecklenburg-Western Pomerania lies in the north-east of Germany.
 
 Im Norden liegt die Ostsee, und im Osten grenzt das Land an Polen.
-: In the north is the Baltic Sea, and in the east the state borders on Poland.
+: In the north is the Baltic Sea and in the east the state borders on Poland.
 
 Es ist ein Bundesland mit sehr vielen Seen.
 : It is a federal state with a great many lakes.

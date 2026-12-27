@@ -219,7 +219,7 @@ Mit dem Rad fahre ich dann sehr langsam, weil die Blätter nass sind.
 : Then I cycle very slowly, because the leaves are wet.
 
 Jede Landschaft ist anders, und jede Reise wird ein Artikel.
-: Every landscape is different, and every trip becomes an article.
+: Every landscape is different and every trip becomes an article.
 :::
 
 ## Related articles

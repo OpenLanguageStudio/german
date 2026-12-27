@@ -94,7 +94,7 @@ Meine erste Gehaltsabrechnung in Deutschland habe ich lange gelesen.
 : I read my first payslip in Germany for a long time.
 
 Da stand ganz oben mein Gehalt, und darunter standen viele Abzüge.
-: At the top was my salary, and below it were many deductions.
+: At the top was my salary and below it were many deductions.
 
 Arbeitgeber und Arbeitnehmer zahlen die Sozialversicherung zusammen, meistens je die Hälfte.
 : Employers and employees pay the social insurance together, mostly half each.

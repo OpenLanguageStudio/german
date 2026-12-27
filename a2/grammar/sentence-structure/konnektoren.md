@@ -15,7 +15,7 @@ myst:
 (a2-grammar-sub-clauses-konnektoren)=
 # *deshalb* & *trotzdem*
 
-*Deshalb* gives the result of what was just said, and *trotzdem* says that something happens anyway. Both stand in first place, so the verb comes straight after them.
+*Deshalb* gives the result of what was just said. *Trotzdem* says that something happens anyway. Both stand in first place, so the verb comes straight after them.
 
 *Deshalb* and *trotzdem* link two {term}`main clauses <main clause>`. Unlike the [conjunctions](#a1-grammar-sentence-structure-konjunktionen) {level}`A1` *und* and *denn*, they are part of the second clause and take its first place. The {term}`conjugated <conjugation>` verb stays in [second place](#a1-grammar-sentence-structure-wortstellung) {level}`A1`, so the {term}`subject` moves behind it. A comma or a full stop goes before them. For example,
 
@@ -203,14 +203,14 @@ Ich habe schlecht geschlafen, trotzdem bin ich pünktlich zur Arbeit gekommen.
 - *Deshalb*, *darum* and *deswegen* mean "that's why" or "so" and give a result.
 - *Trotzdem* means "even so" or "anyway": something happens against what the listener expects.
 - A comma or a full stop goes before them.
-- *Weil* gives the reason, and *deshalb* gives the result.
+- *Weil* gives the reason. *Deshalb* gives the result.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- **Putting the {term}`subject` straight after the connector.** *Deshalb* and *trotzdem* take the first place, so the verb comes next. *\*Deshalb ich bleibe zu Hause* → Deshalb **bleibe ich** zu Hause.
-- **Sending the verb to the end, as after *weil*.** *Deshalb* and *trotzdem* start a main clause, not a {term}`subordinate clause`. *\*Es regnet, trotzdem wir draußen sitzen* → Es regnet, trotzdem **sitzen wir** draußen.
+- *\*Deshalb ich bleibe zu Hause.* → Deshalb **bleibe ich** zu Hause: *deshalb* and *trotzdem* take the first place, so the verb comes next.
+- *\*Es regnet, trotzdem wir draußen sitzen.* → Es regnet, trotzdem **sitzen wir** draußen: *deshalb* and *trotzdem* start a main clause, not a {term}`subordinate clause`.
 :::
 
 ## Related articles

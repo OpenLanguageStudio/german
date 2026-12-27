@@ -43,7 +43,7 @@ arun: Und ich wollte fragen, ob Jonas ein zweites Schachbrett mitbringen kann.
 : And I wanted to ask if Jonas can bring a second chessboard.
 
 lukas: Also: Samstag um neun, und ein zweites Schachbrett. Soll er Sie zurückrufen?
-: So: Saturday at nine, and a second chessboard. Should he call you back?
+: So: Saturday at nine and a second chessboard. Should he call you back?
 arun: Ja, bitte, heute noch. Er hat meine Nummer.
 : Yes, please, today if possible. He has my number.
 lukas: Alles klar. Ich richte es ihm aus.

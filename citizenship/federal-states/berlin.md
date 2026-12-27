@@ -72,7 +72,7 @@ Die Landesflagge von Berlin ist weiß und rot.
 : Berlin's state flag is white and red.
 
 Oben und unten ist ein roter Streifen, in der Mitte ist der Bär auf Weiß.
-: There is a red stripe at the top and the bottom, and in the middle the bear on white.
+: There is a red stripe at the top and the bottom and in the middle the bear on white.
 
 Das Parlament von Berlin heißt Abgeordnetenhaus.
 : Berlin's parliament is called the House of Representatives.
@@ -105,7 +105,7 @@ Bei dieser Kommunalwahl darf man in Berlin schon mit 16 Jahren wählen.
 : In this local election you can already vote in Berlin at 16.
 
 Ich wohne in Kreuzberg, und mit 16 habe ich zum ersten Mal gewählt.
-: I live in Kreuzberg, and I voted for the first time at 16.
+: I live in Kreuzberg and I voted for the first time at 16.
 
 Wer sich über Politik informieren möchte, geht zur Landeszentrale für politische Bildung.
 : Anyone who wants to find out about politics goes to the state centre for civic education.

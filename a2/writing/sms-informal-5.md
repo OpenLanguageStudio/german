@@ -16,7 +16,7 @@ myst:
 
 A group chat in German plans one thing with several people: one person suggests, the others say yes, change the plan and share the jobs.
 
-The first message speaks to everyone: *Hallo zusammen!* and *ihr*, *Habt ihr Zeit?* A reply to one person in the group goes back to *du*. *Wer ist dabei?* asks who is coming, and the short answer is *Ich bin dabei!* The phrases for suggesting, saying no and sharing the jobs are in [Plan an activity together](#a2-how-to-plan-an-activity-together). In a chat they come short, one or two lines a message, and the last message settles the plan.
+The first message speaks to everyone: *Hallo zusammen!* and *ihr*, *Habt ihr Zeit?* A reply to one person in the group goes back to *du*. *Wer ist dabei?* asks who is coming. The short answer is *Ich bin dabei!* The phrases for suggesting, saying no and sharing the jobs are in [Plan an activity together](#a2-how-to-plan-an-activity-together). In a chat they come short, one or two lines a message, and the last message settles the plan.
 
 ## Building blocks
 
@@ -33,7 +33,7 @@ The first message speaks to everyone: *Hallo zusammen!* and *ihr*, *Habt ihr Zei
 Maria turns fifty-five in May. Her children Julia and Lukas and her friend Lina plan a surprise day out for her in a group chat.
 :::
 
-Julia speaks to the whole group with *ihr* and ends her first message with a question everyone can answer. Each reply is short: a yes, a different idea, a job. Lukas's idea doesn't win, and the chat moves on without a long discussion.
+Julia speaks to the whole group with *ihr* and ends her first message with a question everyone can answer. Each reply is short: a yes, a different idea, a job. Lukas's idea doesn't win and the chat moves on without a long discussion.
 
 :::{audio-examples}
 :track: a2/writing/sms-informal-5
@@ -86,7 +86,7 @@ Super, danke euch! Und kein Wort zu Mama!
 :::{admonition} Common mistakes
 :class: caution
 
-- *Du* for the whole group: English uses "you" for one person and for many, but a question to the group takes *ihr*. It is *Habt ihr Zeit?*, not *Hast du Zeit?*
+- *\*Hast du Zeit?* → **Habt ihr** Zeit?: English uses "you" for one person and for many, but a question to the group takes *ihr*.
 :::
 
 ## Related articles

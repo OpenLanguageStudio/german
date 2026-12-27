@@ -30,7 +30,7 @@ A choice is usually explained after it is made, so the question comes in the [Pe
 | {stack}`Der Grund war … \| The reason was …` | the reason as a noun, often after a colon |
 | {stack}`Warum hast du … genommen? \| Why did you take …?` | the question looks back, so it is in the Perfekt; *Warum haben Sie …?* with *Sie* |
 
-[*Weil*](#a2-grammar-sub-clauses-nebensatz-weil) opens a clause with the verb at the end. [*Deshalb*](#a2-grammar-sub-clauses-konnektoren) works the other way round. It starts a {term}`main clause`, and the verb comes straight after it. For example,
+[*Weil*](#a2-grammar-sub-clauses-nebensatz-weil) opens a clause with the verb at the end. [*Deshalb*](#a2-grammar-sub-clauses-konnektoren) works the other way round. It starts a {term}`main clause` and the verb comes straight after it. For example,
 
 :::{ol-examples}
 :presenters: arun
@@ -241,8 +241,8 @@ Ich bereue es nicht.
 :::{admonition} Common mistakes
 :class: caution
 
-- Putting the subject straight after *deshalb*: [*deshalb*](#a2-grammar-sub-clauses-konnektoren) is followed by the verb, then the subject. It is Deshalb **sind wir** gekommen.
-- Leaving out *um* before an aim: English says "to learn", but German needs [*um … zu*](#a2-grammar-sub-clauses-finalsaetze). It is Ich lerne Deutsch, **um** hier **zu** arbeiten.
+- *\*Deshalb wir sind gekommen.* → Deshalb **sind wir** gekommen: [*deshalb*](#a2-grammar-sub-clauses-konnektoren) is followed by the verb, then the subject.
+- *\*Ich lerne Deutsch, hier arbeiten.* → Ich lerne Deutsch, **um** hier **zu** arbeiten: English says "to work", but German needs [*um … zu*](#a2-grammar-sub-clauses-finalsaetze).
 :::
 
 ## Related articles

@@ -69,5 +69,5 @@ lukas: Vielen Dank, Herr Mehta. Auf Wiedersehen!
 
 - *Ich arbeite seit zwei Jahren als Werkstudent bei Anpfiff.* is a job that is still going on: German uses the present tense here.
 - *Ich habe mich für die Stelle entschieden, weil …* gives the choice and the reason in one sentence.
-- *Trotzdem möchte ich jetzt etwas Neues lernen.* agrees that the old job is good, and the choice still stands.
+- *Trotzdem möchte ich jetzt etwas Neues lernen.* agrees that the old job is good and the choice still stands.
 - *Wir melden uns nächste Woche bei Ihnen.* is the usual end of an interview: no answer yet, only when it will come.

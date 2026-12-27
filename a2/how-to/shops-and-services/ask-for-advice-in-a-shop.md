@@ -16,7 +16,7 @@ myst:
 
 Asking for advice in a shop in German starts with the need, not the product. A sentence such as *Ich suche etwas für die Arbeit* is enough to begin.
 
-The customer says what the thing is for, who it is for and what it may cost. The assistant asks questions to narrow the choice, and the last step is usually a comparison of two models. To be advised in a shop is *sich beraten lassen*, and staff in most shops use *Sie*.
+The customer says what the thing is for, who it is for and what it may cost. The assistant asks questions to narrow the choice. The last step is usually a comparison of two models. To be advised in a shop is *sich beraten lassen* and staff in most shops use *Sie*.
 
 ## Describing what is needed
 
@@ -268,7 +268,7 @@ Haben Sie noch Fragen?
 :::{admonition} Key points
 :class: note
 
-- Start with the need: *Ich suche etwas für …* or *Ich brauche …*, then say what matters with *Es sollte … sein*.
+- Start with the need: *Ich suche etwas für …* or *Ich brauche …*, then say what the thing must be like with *Es sollte … sein*.
 - *Können Sie mir … empfehlen?* and *Was würden Sie mir empfehlen?* ask for a recommendation.
 - A comparative helps to choose between two models: *Welches ist leichter?*
 - *Was für ein …?* asks for the kind of thing. The answer usually has an adjective: *einen leichten Laptop*.
@@ -278,7 +278,7 @@ Haben Sie noch Fragen?
 :::{admonition} Common mistakes
 :class: caution
 
-- Putting the person in the accusative after *empfehlen*: the person who gets the recommendation is in the [dative](#a2-grammar-cases-verben-mit-dativ-akkusativ), as with *geben*. It is Können Sie **mir** etwas empfehlen?, not *mich*.
+- *\*Können Sie mich etwas empfehlen?* → Können Sie **mir** etwas empfehlen?: the person who gets the recommendation is in the [dative](#a2-grammar-cases-verben-mit-dativ-akkusativ), as with *geben*.
 :::
 
 ## Related articles

@@ -68,7 +68,7 @@ Deutschland ist eine Demokratie, keine Monarchie und keine Diktatur.
 : Germany is a democracy, not a monarchy and not a dictatorship.
 
 In einer Diktatur herrscht eine Person oder eine kleine Gruppe, und das Volk darf nicht entscheiden.
-: In a dictatorship one person or a small group rules, and the people may not decide.
+: In a dictatorship one person or a small group rules and the people may not decide.
 
 Deutschland ist ein Bundesstaat.
 : Germany is a federal state.
@@ -113,7 +113,7 @@ Das heißt: Die Staatsgewalt geht vom Volk aus, nicht vom König, nicht vom Bund
 : That means: state power comes from the people, not from a king, not from the Federal Constitutional Court and not from interest groups.
 
 Das Volk wählt das Parlament, und die Regierung bekommt ihre Macht vom Parlament.
-: The people elect parliament, and the government gets its power from parliament.
+: The people elect parliament and the government gets its power from parliament.
 
 Ich darf noch nicht bei der Bundestagswahl wählen, aber ich darf meine Meinung sagen.
 : I am not yet allowed to vote in the federal election, but I may say my opinion.

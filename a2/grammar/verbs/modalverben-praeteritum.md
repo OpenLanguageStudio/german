@@ -33,7 +33,7 @@ Ich {verb}`durfte` drei Jahre lang nicht als Krankenschwester {verb}`arbeiten`.
 
 ## How to conjugate
 
-The Präteritum of a modal verb is its {term}`stem <verb stem>` with no {term}`umlaut`, plus *-te*. *Können* becomes *konnte*, and *müssen* becomes *musste*. *Wollen* and *sollen* have no umlaut to lose, and *mögen* also changes its *g* to *ch*. As with [*war* and *hatte*](#a1-grammar-tenses-perfekt) {level}`A1`, *ich* and *er*, *sie*, *es* share one form with no ending of its own.
+The Präteritum of a modal verb is its {term}`stem <verb stem>` with no {term}`umlaut`, plus *-te*. *Können* becomes *konnte* and *müssen* becomes *musste*. *Wollen* and *sollen* have no umlaut to lose. *Mögen* also changes its *g* to *ch*. As with [*war* and *hatte*](#a1-grammar-tenses-perfekt) {level}`A1`, *ich* and *er*, *sie*, *es* share one form with no ending of its own.
 
 | | können | müssen | dürfen |
 |---|---|---|---|
@@ -54,7 +54,7 @@ The Präteritum of a modal verb is its {term}`stem <verb stem>` with no {term}`u
 | sie, Sie | wollten | sollten | mochten |
 
 :::{important}
-The umlaut makes the difference. *Konnte* is the past, "could" in the sense of "was able to". *Könnte* is the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii), "could" in a polite request or a possibility. *Ich konnte nicht kommen* means "I couldn't come", and *Könnten Sie mir helfen?* means "Could you help me?".
+The umlaut makes the difference. *Konnte* is the past, "could" in the sense of "was able to". *Könnte* is the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii), "could" in a polite request or a possibility. *Ich konnte nicht kommen* means "I couldn't come" and *Könnten Sie mir helfen?* means "Could you help me?".
 :::
 
 ::::{note}
@@ -142,7 +142,7 @@ Ich {verb}`bin` nach Berlin {verb}`gezogen` und {verb}`wollte` nur ein paar Jahr
 : I moved to Berlin and only wanted to stay a few years.
 :::
 
-*Bin gezogen* is the Perfekt of *ziehen*, and *wollte* is the Präteritum of *wollen*. This mix is how people [talk about their childhood](#a2-how-to-talk-about-your-childhood) and tell what happened at the weekend.
+*Bin gezogen* is the Perfekt of *ziehen* and *wollte* is the Präteritum of *wollen*. This mix is how people [talk about their childhood](#a2-how-to-talk-about-your-childhood) and tell what happened at the weekend.
 
 :::{audio-examples}
 :track: a2/grammar/modalverben-praeteritum-speech
@@ -214,8 +214,8 @@ Als Kind durfte er nie lange fernsehen.
 :::{admonition} Common mistakes
 :class: caution
 
-- **Keeping the umlaut in the past.** *Könnte*, *müsste* and *dürfte* are the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii), not the past. *\*Ich könnte gestern nicht kommen* → Ich **konnte** gestern nicht kommen.
-- **Building a Perfekt with a [participle](#a1-grammar-tenses-partizip-ii).** A modal verb with a second verb has no *ge-* form. *\*Ich habe arbeiten gemusst* → Ich **musste** arbeiten.
+- *\*Ich könnte gestern nicht kommen.* → Ich **konnte** gestern nicht kommen: *könnte*, *müsste* and *dürfte* are the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii), not the past.
+- *\*Ich habe arbeiten gemusst.* → Ich **musste** arbeiten: a modal verb with a second verb has no [participle](#a1-grammar-tenses-partizip-ii) with *ge-*.
 :::
 
 ## Related articles

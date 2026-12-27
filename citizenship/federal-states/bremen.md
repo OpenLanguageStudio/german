@@ -105,7 +105,7 @@ Hemelingen ist ein Stadtteil von Bremen.
 : Hemelingen is a part of the city of Bremen.
 
 Meine Tante wohnt in Hemelingen, und ich besuche sie oft.
-: My aunt lives in Hemelingen, and I often visit her.
+: My aunt lives in Hemelingen and I often visit her.
 
 Wer sich über Politik informieren möchte, geht zur Landeszentrale für politische Bildung.
 : Anyone who wants to find out about politics goes to the state centre for civic education.

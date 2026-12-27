@@ -17,7 +17,7 @@ myst:
 (a2-topics-neighbour-in-the-stairwell)=
 # Neighbour in the stairwell
 
-On a cold evening in Neukölln, Lina meets her neighbour Max Lehmann on the stairs of their building. The heating in her flat has stopped working, and she wants to know when the caretaker is coming.
+On a cold evening in Neukölln, Lina meets her neighbour Max Lehmann on the stairs of their building. The heating in her flat has stopped working and she wants to know when the caretaker is coming.
 
 :::{audio-examples}
 :track: a2/topics/neighbour-in-the-stairwell

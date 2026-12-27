@@ -57,7 +57,7 @@ Das Bundesland Hamburg liegt zwischen Schleswig-Holstein und Niedersachsen.
 : The federal state of Hamburg lies between Schleswig-Holstein and Lower Saxony.
 
 Der Zug fährt in Hamburg ein, und ich sehe schon den großen Hafen.
-: The train is pulling into Hamburg, and I can already see the big harbour.
+: The train is pulling into Hamburg and I can already see the big harbour.
 
 Der offizielle Name ist Freie und Hansestadt Hamburg.
 : The official name is the Free and Hanseatic City of Hamburg.

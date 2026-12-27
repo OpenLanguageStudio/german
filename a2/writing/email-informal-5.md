@@ -16,7 +16,7 @@ myst:
 
 An email about a trip in German tells a friend what happened, day by day, with the best moment and the thing that went wrong.
 
-A [postcard from a holiday](#a1-writing-postcard-1) is written on the spot and says what is happening now. This email is written after the trip, so it looks back. Actions are in the Perfekt, as in [Talk about the past](#a1-how-to-talk-about-the-past): *Ich bin nach Porto gefahren*. *War* and *hatte* say how things were. *Ich musste* and *Ich konnte nicht* say what had to happen and what wasn't possible, with [the past of the modal verbs](#a2-grammar-verbs-modalverben-praeteritum). Phrases such as *am ersten Tag* and *danach* keep the days in order, and *Stell dir vor:* comes just before the surprise.
+A [postcard from a holiday](#a1-writing-postcard-1) is written on the spot and says what is happening now. This email is written after the trip, so it looks back. Actions are in the Perfekt, as in [Talk about the past](#a1-how-to-talk-about-the-past): *Ich bin nach Porto gefahren*. *War* and *hatte* say how things were. *Ich musste* and *Ich konnte nicht* say what had to happen and what wasn't possible, with [the past of the modal verbs](#a2-grammar-verbs-modalverben-praeteritum). Phrases such as *am ersten Tag* and *danach* keep the days in order and *Stell dir vor:* comes just before the surprise.
 
 ## Building blocks
 
@@ -84,7 +84,7 @@ Max
 :::{admonition} Common mistakes
 :class: caution
 
-- *Ich* before the verb after a time phrase: *Am ersten Tag ich habe meinen Pass verloren*. When a time phrase starts the sentence, the verb comes next: *Am ersten Tag habe ich …* (learn more in [Word order](#a1-grammar-sentence-structure-wortstellung)).
+- *\*Am ersten Tag ich habe meinen Pass verloren.* → Am ersten Tag **habe ich** meinen Pass verloren: the [verb stays second](#a1-grammar-sentence-structure-wortstellung).
 :::
 
 ## Related articles

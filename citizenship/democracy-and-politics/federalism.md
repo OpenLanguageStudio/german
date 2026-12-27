@@ -64,7 +64,7 @@ Diese Ordnung heißt Föderalismus.
 : This order is called federalism.
 
 Ich bin in Sachsen zur Schule gegangen. Lana geht in Berlin aufs Gymnasium, und vieles ist anders.
-: I went to school in Saxony. Lana goes to a Gymnasium in Berlin, and a lot is different.
+: I went to school in Saxony. Lana goes to a Gymnasium in Berlin and a lot is different.
 
 Jedes Bundesland hat eine eigene Regierung. Das ist die Landesregierung.
 : Every federal state has its own government. That is the state government.

@@ -17,7 +17,7 @@ myst:
 
 German *was für ein* asks what kind of thing someone means. Its *ein* changes like the article *ein*.
 
-*Was für ein* asks about the kind of a thing, such as the kind of car or job someone has. Only *ein* changes, and it takes the endings of the [indefinite article](#a1-grammar-articles-artikel) {level}`A1`. The verb decides the case. For example,
+*Was für ein* asks about the kind of a thing, such as the kind of car or job someone has. Only *ein* changes. It takes the endings of the [indefinite article](#a1-grammar-articles-artikel) {level}`A1`. The verb decides the case. For example,
 
 :::{ol-examples}
 :presenters: maria
@@ -35,7 +35,7 @@ Was für {article}`einen` Kuchen backst du?
 
 ## Choosing the ending of *ein*
 
-The endings are those of *ein* before a noun in the same case. In the {term}`plural`, and before a noun that is not counted, such as *Musik*, there is no *ein*. A {term}`preposition` stands in front of *was für*, as in *in was für einem Haus*.
+The endings are those of *ein* before a noun in the same case. There is no *ein* in the {term}`plural` or before a noun that is not counted, such as *Musik*. A {term}`preposition` stands in front of *was für*, as in *in was für einem Haus*.
 
 | | Nominative | Accusative | Dative |
 |---|---|---|---|
@@ -122,8 +122,8 @@ Was sind das für Blumen?
 :::{admonition} Common mistakes
 :class: caution
 
-- **Taking the case from *für*.** The verb decides the case, not *für*. *\*Was für einen Film läuft heute?* → Was für **ein** Film läuft heute?
-- **Keeping *ein* in the plural.** Plural nouns have no *ein*. *\*Was für eine Bücher liest du?* → Was für Bücher liest du?
+- *\*Was für einen Film läuft heute?* → Was für **ein** Film läuft heute?: the verb decides the case, not *für*.
+- *\*Was für eine Bücher liest du?* → Was für Bücher liest du?: plural nouns have no *ein*.
 :::
 
 ## Related articles

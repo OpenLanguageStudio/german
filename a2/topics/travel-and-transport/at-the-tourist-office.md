@@ -39,7 +39,7 @@ arun: Bis Montag. Meine Frau und ich sind zum ersten Mal hier.
 maria: Schön! Wofür interessieren Sie sich?
 : Lovely! What are you interested in?
 arun: Für alte Gebäude, und wir gehen gern spazieren. Was kann man hier heute machen?
-: Old buildings, and we like going for walks. What can you do here today?
+: Old buildings and we like going for walks. What can you do here today?
 maria: Am besten machen Sie zuerst einen Rundgang durch die Altstadt. Die Führung fängt um elf vor der Frauenkirche an.
 : It's best to go on a walking tour of the old town first. The tour starts at eleven in front of the Frauenkirche.
 arun: Und wie lange dauert der Rundgang?

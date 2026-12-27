@@ -16,7 +16,7 @@ myst:
 
 Using a bank in German mostly means opening an account, sorting out a card or moving money. Each of these starts with *Ich möchte …*.
 
-Much everyday banking now happens in an app. A visit to a branch is usually for something the app cannot do: a new account, a lost card, a question about fees. Many branches work by appointment, and staff use *Sie*.
+Much everyday banking now happens in an app. A visit to a branch is usually for something the app cannot do: a new account, a lost card, a question about fees. Many branches work by appointment and staff use *Sie*.
 
 ## Opening an account
 

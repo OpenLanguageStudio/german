@@ -193,7 +193,7 @@ Er wohnt seit über zehn Jahren hier.
 :::{admonition} Common mistakes
 :class: caution
 
-- ***Von* for a start with no end.** *Von* marks a span together with *bis*. A start on its own is *ab*: ***Ab** Montag habe ich Ferien* (learn more in [Temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen)).
+- *\*Von Montag habe ich Ferien.* → **Ab** Montag habe ich Ferien: *von* marks a span together with *bis*. A start on its own is *ab*, as in the [temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen).
 :::
 
 ## Related articles

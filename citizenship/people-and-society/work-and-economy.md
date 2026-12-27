@@ -88,7 +88,7 @@ Ich bin angestellt, bei einer Firma in Adlershof.
 : I am employed, at a company in Adlershof.
 
 Mein Arbeitgeber bezahlt mir jeden Monat ein Gehalt, und ich verdiene gut.
-: My employer pays me a salary every month, and I earn well.
+: My employer pays me a salary every month and I earn well.
 
 Man hat die besten Chancen auf einen gut bezahlten Arbeitsplatz, wenn man gut ausgebildet ist.
 : You have the best chances of a well-paid job if you are well trained.
@@ -127,7 +127,7 @@ Dabei muss man die Kündigungsfrist beachten.
 : In doing so, you have to respect the notice period.
 
 Eine Frau bekommt ein Kind, und ihr Chef weiß das. Das darf nicht der Grund für eine Kündigung sein.
-: A woman is having a child, and her boss knows it. That must not be the reason for a dismissal.
+: A woman is having a child and her boss knows it. That must not be the reason for a dismissal.
 
 Manchmal kündigt ein Chef zu Unrecht. Eine solche Kündigung ist ungerecht.
 : Sometimes a boss dismisses someone unfairly. Such a dismissal is unjust.

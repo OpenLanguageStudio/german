@@ -223,8 +223,8 @@ Wir wurden alle sehr nervös.
 :::{admonition} Common mistakes
 :class: caution
 
-- **Adding an article before a job.** After *werden*, a job takes no article. *\*Er wird ein Arzt* → Er wird **Arzt**.
-- **Building the Perfekt with *haben*.** *Werden* is a change, so it takes *sein*. *\*Er hat Arzt geworden* → Er **ist** Arzt geworden.
+- *\*Er wird ein Arzt.* → Er wird **Arzt**: after *werden* a job takes no article.
+- *\*Er hat Arzt geworden.* → Er **ist** Arzt geworden: *werden* is a change, so it takes *sein*.
 :::
 
 ## Related articles

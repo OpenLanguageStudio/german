@@ -104,7 +104,7 @@ Im Plenarsaal des Bundestages hängt der Bundesadler an der Wand.
 : In the plenary hall of the Bundestag the Bundesadler hangs on the wall.
 
 Er ist sehr groß, und man sieht ihn bei jeder Sitzung.
-: It is very big, and you see it at every session.
+: It is very big and you see it at every session.
 
 Dort hängen weder die Fahne der Stadt Berlin noch der Reichsadler noch die Reichskrone.
 : Neither the flag of the city of Berlin nor the Reichsadler nor the imperial crown hangs there.
@@ -119,7 +119,7 @@ Das ist die dritte Strophe vom Deutschlandlied.
 : “Völker, hört die Signale” and “Freude schöner Götterfunken” are not the anthem.
 
 Bei Länderspielen im Fußball höre ich die Hymne oft, und viele Leute singen mit.
-: At football internationals I often hear the anthem, and many people sing along.
+: At football internationals I often hear the anthem and many people sing along.
 
 Das Bundesverdienstkreuz ist ein Orden für besondere Leistungen.
 : The Bundesverdienstkreuz is an order for special achievements.
@@ -131,7 +131,7 @@ Der Bundespräsident verleiht das Bundesverdienstkreuz.
 : The Federal President awards the Bundesverdienstkreuz.
 
 Der Bundesadler ist kein Orden, und den Titel „Held der DDR“ gibt es heute nicht mehr.
-: The Bundesadler is not an order, and the title “Hero of the GDR” no longer exists today.
+: The Bundesadler is not an order and the title “Hero of the GDR” no longer exists today.
 :::
 
 ## Questions

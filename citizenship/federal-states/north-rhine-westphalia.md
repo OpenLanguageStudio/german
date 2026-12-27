@@ -61,7 +61,7 @@ Es grenzt an die Niederlande und an Belgien.
 : It borders the Netherlands and Belgium.
 
 Hier fließt der Rhein, und hier liegt das Ruhrgebiet.
-: The Rhine flows here, and the Ruhr area is here.
+: The Rhine flows here and the Ruhr area is here.
 
 Nordrhein-Westfalen hat die meisten Einwohner von allen Bundesländern.
 : North Rhine-Westphalia has the most inhabitants of all the federal states.

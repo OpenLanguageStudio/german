@@ -15,7 +15,7 @@ myst:
 (a2-grammar-sub-clauses-nebensatz-wenn)=
 # *wenn* & *als*
 
-*Wenn* and *als* can both mean "when". *Als* is for one time in the past, and *wenn* is for everything else.
+*Wenn* and *als* can both mean "when". *Als* is for one time in the past. *Wenn* is for everything else.
 
 English "when" has three German words. *Wenn* and *als* each open a {term}`subordinate clause`, so the verb goes to the end. *Wann* is the [question word](#a1-grammar-sentence-structure-fragen) {level}`A1` "when?" and asks for a time. For example,
 
@@ -43,7 +43,7 @@ The first sentence is about every holiday, so it takes *wenn*. The second is abo
 :::{subtitle} if & when
 :::
 
-*Wenn* has two meanings. In a condition, it means "if". About time, it means "when" or "whenever". It is for the present and the future, and for things that happened again and again in the past. A *wenn* {term}`clause` about the future stays in the present tense. For example,
+*Wenn* has two meanings. In a condition, it means "if". About time, it means "when" or "whenever". It is for the present, the future and things that happened again and again in the past. A *wenn* {term}`clause` about the future stays in the present tense. For example,
 
 :::{ol-examples}
 :presenters: emilia
@@ -221,7 +221,7 @@ A question about a time takes *wann*, in a direct question and in an [indirect q
 :::{admonition} Key points
 :class: note
 
-- *Wenn* means "if" in a condition, and "when" or "whenever" about time: now, in the future, or again and again in the past.
+- *Wenn* means "if" in a condition. About time it means "when" or "whenever": now, in the future, or again and again in the past.
 - *Als* means "when" for one event or one period in the past.
 - *Wann* is the question word "when?", in direct and indirect questions.
 - *Wenn* and *als* open a {term}`subordinate clause`, so the verb goes to the end.
@@ -230,8 +230,8 @@ A question about a time takes *wann*, in a direct question and in an [indirect q
 :::{admonition} Common mistakes
 :class: caution
 
-- **Using *wenn* for one event in the past.** One time in the past takes *als*. *\*Wenn ich nach Berlin gekommen bin, war ich fünf* → **Als** ich nach Berlin gekommen bin, war ich fünf.
-- **Using *wenn* in a question about time.** A question takes *wann*. *\*Wenn fährt dein Zug?* → **Wann** fährt dein Zug?
+- *\*Wenn ich nach Berlin gekommen bin, war ich fünf.* → **Als** ich nach Berlin gekommen bin, war ich fünf: one time in the past takes *als*.
+- *\*Wenn fährt dein Zug?* → **Wann** fährt dein Zug?: a question about time takes *wann*.
 :::
 
 ## Related articles

@@ -29,7 +29,7 @@ myst:
 | {stack}`sich kümmern um + Akk. \| to look after, to take care of` | Er kümmert sich {prep}`um` den Hund. |
 | {stack}`sich interessieren für + Akk. \| to be interested in` | Sie interessiert sich {prep}`für` Musik. |
 
-¹ *Mit* names the person you talk to, and *über* names the topic. One sentence can have both: *mit Anna über den Urlaub*.
+¹ *Mit* names the person you talk to and *über* names the topic. One sentence can have both: *mit Anna über den Urlaub*.
 
 ² *Auf* is for something still to come, such as a holiday next month. *Über* is for something that is already here or has already happened, such as a present you've just opened.
 

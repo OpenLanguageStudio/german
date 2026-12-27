@@ -35,7 +35,7 @@ Kennst du den Mann, {pronoun}`der` dort steht?
 
 ## Choosing the relative pronoun
 
-The relative pronoun takes its {term}`gender` and number from the noun it refers to. It takes its case from the relative clause: from the verb there, or from a {term}`preposition` before it. Its forms are those of the [definite article](#a1-grammar-articles-artikel) {level}`A1`, with one exception. The dative {term}`plural` is *denen*, not *den*.
+The relative pronoun takes its {term}`gender` and number from the noun it refers to. It takes its case from the relative clause: from the verb there or from a {term}`preposition` before it. Its forms are those of the [definite article](#a1-grammar-articles-artikel) {level}`A1`, with one exception. The dative {term}`plural` is *denen*, not *den*.
 
 | | Nominative | Accusative | Dative |
 |---|---|---|---|
@@ -198,7 +198,7 @@ Die Nachbarn, {pronoun}`denen` der Hund gehört, sind im Urlaub.
 : The neighbours who own the dog are on holiday.
 :::
 
-*Helfen* takes the dative and *Patient* is masculine, so the relative pronoun is *dem*. *Gehören* takes the dative too, and *Nachbarn* is plural, so the relative pronoun is *denen*. It is the one form that differs from the article.
+*Helfen* takes the dative and *Patient* is masculine, so the relative pronoun is *dem*. *Gehören* takes the dative too. *Nachbarn* is plural, so the relative pronoun is *denen*. It is the one form that differs from the article.
 
 :::{audio-examples}
 :track: a2/grammar/relativsaetze-dative
@@ -335,7 +335,7 @@ Das Buch, über das wir sprechen, ist von einem indischen Autor.
 ## Summary
 
 :::{important}
-The relative pronoun takes its gender and number from the noun, and its case from the verb or preposition inside the relative clause.
+The relative pronoun takes its gender and number from the noun. Its case comes from the verb or preposition inside the relative clause.
 :::
 
 :::{admonition} Key points
@@ -351,10 +351,10 @@ The relative pronoun takes its gender and number from the noun, and its case fro
 :::{admonition} Common mistakes
 :class: caution
 
-- **Leaving out the relative pronoun.** English can drop *that* or *who* (the book I'm reading). German always needs it. *\*Das Buch, ich lese, ist spannend* → Das Buch, **das** ich lese, ist spannend.
-- **Taking the case from the main clause.** The noun's case in the main clause does not matter. *\*Ich kenne den Mann, den dort steht* → Ich kenne den Mann, **der** dort steht.
-- **Using *den* for the dative plural.** The dative plural relative pronoun is *denen*. *\*die Kinder, den sie hilft* → die Kinder, **denen** sie hilft.
-- **Putting the preposition at the end, as in English.** *\*die Firma, der ich arbeite bei* → die Firma, **bei der** ich arbeite.
+- *\*Das Buch, ich lese, ist spannend.* → Das Buch, **das** ich lese, ist spannend: German always needs the relative pronoun.
+- *\*Ich kenne den Mann, den dort steht.* → Ich kenne den Mann, **der** dort steht: the verb of the relative clause sets the case.
+- *\*die Kinder, den sie hilft.* → die Kinder, **denen** sie hilft: the dative plural relative pronoun is *denen*.
+- *\*die Firma, der ich arbeite bei.* → die Firma, **bei der** ich arbeite: the preposition comes before the relative pronoun, not at the end.
 :::
 
 ## Related articles

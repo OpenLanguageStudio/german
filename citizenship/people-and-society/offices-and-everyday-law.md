@@ -116,7 +116,7 @@ Nicht nur bei Ämtern kann etwas schiefgehen, auch im Laden.
 : Things can go wrong not only at offices, but also in a shop.
 
 Ich habe einen Fernseher gekauft, und zu Hause war er kaputt.
-: I bought a television, and at home it was broken.
+: I bought a television and at home it was broken.
 
 Da kann man den Fernseher reklamieren.
 : Then you can complain about the television.

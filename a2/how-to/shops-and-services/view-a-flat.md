@@ -16,7 +16,7 @@ myst:
 
 Viewing a flat in German means asking about the money, the date and what comes with the flat. At the end, a short sentence shows interest.
 
-At a *Wohnungsbesichtigung* (flat viewing), the rent comes first. A German flat advert usually gives two figures. The *Kaltmiete* is the rent alone, and the *Nebenkosten* are the extra costs for heating, water and rubbish collection. Together they make the *Warmmiete*. A landlord or an agent uses *Sie*. A room in a shared flat, a *WG*, is usually viewed with *du*.
+At a *Wohnungsbesichtigung* (flat viewing), the rent comes first. A German flat advert usually gives two figures. The *Kaltmiete* is the rent alone and the *Nebenkosten* are the extra costs for heating, water and rubbish collection. Together they make the *Warmmiete*. A landlord or an agent uses *Sie*. A room in a shared flat, a *WG*, is usually viewed with *du*.
 
 ## Asking about the flat
 
@@ -297,7 +297,7 @@ Ich melde mich bis Freitag bei Ihnen.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *in* after *Interesse*: English "interest in" is **Interesse an** with the [dative](#a1-grammar-cases-dativ) in German. It is Ich habe großes Interesse **an** der Wohnung.
+- *\*Ich habe großes Interesse in der Wohnung.* → Ich habe großes Interesse **an** der Wohnung: English "interest in" is *Interesse an* with the [dative](#a1-grammar-cases-dativ) in German.
 :::
 
 ## Related articles

@@ -43,7 +43,7 @@ Subordinate clauses, relative clauses, purpose, connectors and sentences with tw
 :link: adjectives/index
 :link-type: doc
 
-Adjective endings after every kind of article, and comparisons.
+Adjective endings after every kind of article and comparisons.
 :::
 
 :::{grid-item-card} Prepositions
@@ -57,6 +57,6 @@ Verbs of position, prepositions for a route, and prepositions of time.
 :link: nouns/index
 :link-type: doc
 
-Indefinite pronouns such as *jemand* and *etwas*, and *was für ein*.
+*Was für ein* and indefinite pronouns such as *jemand* and *etwas*.
 :::
 ::::

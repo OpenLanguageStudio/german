@@ -65,7 +65,7 @@ sam: Bis dann!
 
 ## What to listen for
 
-- *Na, wie war dein Wochenende?* opens the Monday chat: *na* keeps it casual, and the question invites the news.
+- *Na, wie war dein Wochenende?* opens the Monday chat: *na* keeps it casual and the question invites the news.
 - *Echt? Das ist ja toll! Ich freue mich für dich.* gives three reactions in a row: surprise, delight, then a personal wish.
 - *Nein, die mit den roten Haaren da drüben.* picks out the new colleague by her hair and where she is standing.
 - *Ich muss jetzt leider los* ends the chat, with the reason straight after it.

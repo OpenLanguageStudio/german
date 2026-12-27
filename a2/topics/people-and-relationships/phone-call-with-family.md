@@ -16,7 +16,7 @@ myst:
 (a2-topics-phone-call-with-family)=
 # Phone call with family
 
-Lukas is at his desk in Moabit when his sister Julia calls. She has just spoken to their aunt in Wrocław, and she has news about their cousin Kasia.
+Lukas is at his desk in Moabit when his sister Julia calls. She has just spoken to their aunt in Wrocław and she has news about their cousin Kasia.
 
 :::{audio-examples}
 :track: a2/topics/phone-call-with-family

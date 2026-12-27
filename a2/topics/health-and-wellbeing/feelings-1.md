@@ -78,7 +78,7 @@ Ein kleiner Junge hat heute laut geweint.
 : A little boy cried loudly today.
 
 Er hat fünf Minuten geweint, und dann hat er wieder gelacht.
-: He cried for five minutes, and then he was laughing again.
+: He cried for five minutes and then he was laughing again.
 
 Ich habe keine Angst vor Blut.
 : I'm not afraid of blood.
@@ -165,7 +165,7 @@ Aber ich rege mich eben schnell auf.
 : I used to get more worked up about little things.
 
 Am Abend war alles wieder gut, und Lana hatte wieder gute Laune.
-: By the evening everything was fine again, and Lana was in a good mood again.
+: By the evening everything was fine again and Lana was in a good mood again.
 
 Bei schlechter Laune hilft ein Stück Kuchen von Maria.
 : When you're in a bad mood, a piece of Maria's cake helps.
@@ -204,7 +204,7 @@ Dieses Gefühl kenne ich noch gut.
 : I still know that feeling well.
 
 Heute ist Berlin mein Zuhause, und das ist ein schönes Gefühl.
-: Today Berlin is my home, and that's a lovely feeling.
+: Today Berlin is my home and that's a lovely feeling.
 
 Ich bin froh, dass ich hier so gute Freunde habe.
 : I'm glad that I have such good friends here.

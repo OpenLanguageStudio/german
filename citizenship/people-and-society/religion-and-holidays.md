@@ -75,7 +75,7 @@ In Deutschland gilt der Grundsatz der religiösen Toleranz.
 : In Germany the principle of religious tolerance applies.
 
 Das bedeutet: Jeder kann glauben, was er möchte, oder auch nichts glauben.
-: That means: everyone can believe what they want, or not believe anything at all.
+: That means: everyone can believe what they want or not believe anything at all.
 
 Es gibt Kirchen, Moscheen und Synagogen, und die Menschen sollen tolerant miteinander umgehen.
 : There are churches, mosques and synagogues, and people should treat each other with tolerance.

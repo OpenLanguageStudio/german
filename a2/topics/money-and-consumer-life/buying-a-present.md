@@ -16,7 +16,7 @@ myst:
 (a2-topics-buying-a-present)=
 # Buying a present
 
-Sarah's colleague has her birthday on Friday, and Sarah still has no present. In a small gift shop in Steglitz she asks the shop assistant, Max, for an idea.
+Sarah's colleague has her birthday on Friday. Sarah still has no present. In a small gift shop in Steglitz she asks the shop assistant, Max, for an idea.
 
 :::{audio-examples}
 :track: a2/topics/buying-a-present

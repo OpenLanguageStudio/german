@@ -53,7 +53,7 @@ sam: Okay. Wie komme ich zu Gate D zwölf?
 max: Hier geradeaus und dann rechts. Das sind ungefähr zehn Minuten zu Fuß.
 : Straight on here and then right. It's about ten minutes on foot.
 sam: Habe ich das richtig verstanden: D zwölf, und jetzt eine Stunde später?
-: Did I get that right: D twelve, and an hour later now?
+: Did I get that right: D twelve and an hour later now?
 max: Richtig. Guten Flug und frohe Weihnachten!
 : Right. Have a good flight and merry Christmas!
 sam: Danke, Ihnen auch!

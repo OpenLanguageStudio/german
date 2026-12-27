@@ -135,7 +135,7 @@ Sie spricht langsamer als ihr Lehrer.
 :::{subtitle} (just) as … as & not as … as
 :::
 
-*So … wie* means "as … as" and says that two things are the same. *Genauso … wie* "just as … as" makes it stronger, and *nicht so … wie* "not as … as" says that the first has less. Between *so* and *wie* the adjective takes no ending. For example,
+*So … wie* means "as … as" and says that two things are the same. *Genauso … wie* "just as … as" makes it stronger. *Nicht so … wie* "not as … as" says that the first has less. Between *so* and *wie* the adjective takes no ending. For example,
 
 :::{ol-examples}
 :presenters: arun
@@ -379,16 +379,16 @@ Am liebsten koche ich mit Sam.
 
 - The comparative adds *-er*: *schneller*. Many short adjectives with *a*, *o* or *u* take an umlaut: *älter*.
 - *So … wie* says two things are the same, *nicht so … wie* that the first has less. The adjective has no ending.
-- The superlative is *am … -sten* after a verb, and *der, die, das … -ste* before a noun.
+- The superlative is *am … -sten* after a verb and *der, die, das … -ste* before a noun.
 - *gut, viel, gern, hoch* and *nah* are irregular: *besser, mehr, lieber, höher, näher*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- **Mixing up *als* and *wie*.** *Als* follows the comparative, *wie* follows *so*: *Er ist größer **als** ich*, *Er ist so groß **wie** ich*.
-- **Forgetting the umlaut.** Common short adjectives with *a*, *o* or *u* take it: *Mein Bruder ist **älter**.*
-- **Regular forms of an irregular word.** *Gut* becomes *besser* and *am besten*: *Der Kaffee hier ist **am besten**.*
+- *\*Er ist größer wie ich.* → Er ist größer **als** ich: *als* follows the comparative. *Wie* follows *so*, as in *Er ist so groß **wie** ich*.
+- *\*Mein Bruder ist alter.* → Mein Bruder ist **älter**: common short adjectives with *a*, *o* or *u* take an umlaut in the comparative.
+- *\*Der Kaffee hier ist am gutesten.* → Der Kaffee hier ist **am besten**: *gut* becomes *besser* and *am besten*.
 :::
 
 ## Related articles

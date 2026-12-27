@@ -94,7 +94,7 @@ Die Landesflagge von Bayern ist weiß und blau.
 : Bavaria's state flag is white and blue.
 
 Das sind zwei Streifen, oder es sind die weißen und blauen Rauten.
-: These are two stripes, or the white and blue diamonds.
+: These are two stripes or the white and blue diamonds.
 
 Das Parlament von Bayern heißt Landtag.
 : Bavaria's parliament is called the Landtag.
@@ -118,7 +118,7 @@ Bei der Kommunalwahl darf man in Bayern erst mit 18 Jahren wählen.
 : In the local election you can only vote in Bavaria from the age of 18.
 
 Ich schaue die Bundesliga, und am Wochenende ist ein Spiel in München.
-: I watch the Bundesliga, and at the weekend there is a match in Munich.
+: I watch the Bundesliga and at the weekend there is a match in Munich.
 
 Wer sich über Politik informieren möchte, geht zur Bayerischen Landeszentrale für politische Bildungsarbeit.
 : Anyone who wants to find out about politics goes to the Bavarian state centre for civic education.

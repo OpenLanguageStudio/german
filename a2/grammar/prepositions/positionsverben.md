@@ -15,7 +15,7 @@ myst:
 (a2-grammar-prepositions-positionsverben)=
 # Verbs of position
 
-German verbs of position come in pairs. One verb puts something in a place, and the other says where it then is.
+German verbs of position come in pairs. One verb puts something in a place. The other says where it then is.
 
 Where English says "put", German chooses a verb by how the thing ends up: standing, lying or sitting. Where English says "is", German often uses the matching verb of position. For example,
 
@@ -338,8 +338,8 @@ Wo hängt meine Jacke?
 :::{admonition} Common mistakes
 :class: caution
 
-- **Dative after a verb that puts.** *Stellen*, *legen* and *setzen* answer *wohin?*: *Ich lege das Buch auf **den** Tisch* (learn more in [Two-way prepositions](#a1-grammar-prepositions-wechselpraepositionen)).
-- **Leaving out *sich*.** Someone who sits down sits themselves down: *Wir setzen **uns** in die erste Reihe* (learn more in [Reflexive verbs](#a2-grammar-verbs-reflexive-verben)).
+- *\*Ich lege das Buch auf dem Tisch.* → Ich lege das Buch auf **den** Tisch: *legen* answers *wohin?*, so the [two-way preposition](#a1-grammar-prepositions-wechselpraepositionen) takes the accusative.
+- *\*Wir setzen in die erste Reihe.* → Wir setzen **uns** in die erste Reihe: someone who sits down sits themselves down, as in the [reflexive verbs](#a2-grammar-verbs-reflexive-verben).
 :::
 
 ## Related articles

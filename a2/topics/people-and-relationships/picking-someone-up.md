@@ -31,7 +31,7 @@ lukas: Deniz, kannst du mir einen Gefallen tun? Meine Cousine Ania kommt am Sonn
 deniz: Klar. Soll ich sie vom Bahnhof abholen?
 : Sure. Shall I pick her up from the station?
 lukas: Ja, bitte! Der Zug kommt um zehn am Hauptbahnhof an, und ich habe ein Fußballspiel.
-: Yes, please! The train gets into the Hauptbahnhof at ten, and I've got a football match.
+: Yes, please! The train gets into the Hauptbahnhof at ten and I've got a football match.
 
 deniz: Kein Problem. Aber ich kenne sie gar nicht. Wie sieht sie denn aus?
 : No problem. But I don't know her at all. What does she look like?

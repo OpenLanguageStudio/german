@@ -153,7 +153,7 @@ Sam Hall
 :::{admonition} Common mistakes
 :class: caution
 
-- The verb in second place after *dass*: *Wäre es möglich, dass Sie nehmen unsere Post?* In a *dass* clause the verb goes to the end: *dass Sie unsere Post nehmen* (learn more in [Subordinate clauses](#a2-grammar-sub-clauses-nebensatz-weil)).
+- *\*Wäre es möglich, dass Sie nehmen unsere Post?* → Wäre es möglich, dass Sie unsere Post **nehmen**: a [*dass* clause](#a2-grammar-sub-clauses-nebensatz-weil) puts the verb last.
 :::
 
 ## Related articles

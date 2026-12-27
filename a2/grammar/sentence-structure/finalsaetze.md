@@ -43,7 +43,7 @@ In the first sentence, the person who swims is also the one who stays fit. In th
 :::{subtitle} in order to
 :::
 
-*Um … zu* means "to" or "in order to". The purpose part has no {term}`subject` of its own and no {term}`conjugated <conjugation>` verb. *Um* opens it, and *zu* with the infinitive closes it. With a [separable verb](#a1-grammar-verbs-trennbare-verben) {level}`A1`, *zu* goes between the prefix and the verb, all in one word. For example,
+*Um … zu* means "to" or "in order to". The purpose part has no {term}`subject` of its own and no {term}`conjugated <conjugation>` verb. *Um* opens it. *Zu* with the infinitive closes it. With a [separable verb](#a1-grammar-verbs-trennbare-verben) {level}`A1`, *zu* goes between the prefix and the verb, all in one word. For example,
 
 :::{ol-examples}
 :presenters: sarah
@@ -115,7 +115,7 @@ Wir gehen am Sonntag zu meinen Eltern, um Kuchen zu essen.
 :::{subtitle} so that
 :::
 
-*Damit* means "so that". It opens a subordinate clause with a subject of its own, and its verb goes to the end. German uses it when the purpose concerns someone else. When the subject is the same in both parts, *um … zu* is the usual choice. For example,
+*Damit* means "so that". It opens a subordinate clause with a subject of its own. Its verb goes to the end. German uses it when the purpose concerns someone else. When the subject is the same in both parts, *um … zu* is the usual choice. For example,
 
 :::{ol-examples}
 :presenters: roman
@@ -188,7 +188,7 @@ When the same person does both actions, German takes *um … zu*. When the perso
 :::{admonition} Key points
 :class: note
 
-- *Um … zu* means "in order to". It has no subject, and *zu* with the {term}`infinitive` comes at the end.
+- *Um … zu* means "in order to". It has no subject. *Zu* with the {term}`infinitive` comes at the end.
 - With a separable verb, *zu* goes between the prefix and the verb, as in *anzukommen*.
 - *Damit* means "so that". It opens a {term}`subordinate clause`, so its verb goes to the end.
 - A comma goes before *um* and before *damit*.
@@ -197,8 +197,8 @@ When the same person does both actions, German takes *um … zu*. When the perso
 :::{admonition} Common mistakes
 :class: caution
 
-- **Using *um … zu* when the person changes.** Another person needs *damit* and a subject. *\*Ich spreche langsam, um du mich zu verstehen* → Ich spreche langsam, **damit du mich verstehst**.
-- **Putting a subject into the *um … zu* part.** *Um … zu* never has a subject. *\*Ich lerne Deutsch, um ich in Berlin zu arbeiten* → Ich lerne Deutsch, **um in Berlin zu arbeiten**.
+- *\*Ich spreche langsam, um du mich zu verstehen.* → Ich spreche langsam, **damit du mich verstehst**: another person needs *damit* and a subject.
+- *\*Ich lerne Deutsch, um ich in Berlin zu arbeiten.* → Ich lerne Deutsch, **um in Berlin zu arbeiten**: *um … zu* never has a subject.
 :::
 
 ## Related articles

@@ -45,7 +45,7 @@ sam: Hoffentlich nur Gutes! Ja, ich bin in Sydney aufgewachsen.
 deniz: Und wie war das als Kind in Sydney? Immer Strand, oder?
 : And what was it like as a child in Sydney? The beach all the time, right?
 sam: Fast. Jeden Sommer waren wir am Meer, und zu Weihnachten haben wir am Strand gegrillt.
-: Nearly. Every summer we were at the sea, and at Christmas we had a barbecue on the beach.
+: Nearly. Every summer we were at the sea and at Christmas we had a barbecue on the beach.
 deniz: Weihnachten am Strand? Das gibt's doch nicht! Bei uns in Kreuzberg gab es nur Schnee und Hinterhöfe.
 : Christmas on the beach? No way! Where we lived in Kreuzberg there was only snow and back courtyards.
 
@@ -56,7 +56,7 @@ deniz: Super. Die ganze Familie hat in der Nähe gewohnt. Als ich klein war, dur
 sam: Das klingt schön. Und was wolltest du als Kind werden?
 : That sounds lovely. And what did you want to be as a child?
 deniz: Architekt. Ich habe es sogar ein Semester studiert. Jetzt mache ich Kaffee, und das gefällt mir viel besser.
-: An architect. I even studied it for a semester. Now I make coffee, and I like that much better.
+: An architect. I even studied it for a semester. Now I make coffee and I like that much better.
 
 sam: Ein Barista! Dann komme ich bestimmt mal bei dir im Café vorbei. Oh, ich glaube, meine Frau sucht mich.
 : A barista! Then I'll be sure to drop by the café where you work some time. Oh, I think my wife's looking for me.

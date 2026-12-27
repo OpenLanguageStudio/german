@@ -16,7 +16,7 @@ myst:
 
 To move or cancel an appointment in German, people say what they need, give a short reason and agree on a new time.
 
-Two verbs do most of the work. To move an appointment is *einen Termin verschieben*, and to cancel it is *einen Termin absagen*. Both work at a doctor's practice, at the office and between friends. Only the register changes. Making the first appointment is covered in [Make an appointment](#a1-how-to-make-an-appointment).
+Two verbs do most of the work. To move an appointment is *einen Termin verschieben* and to cancel it is *einen Termin absagen*. Both work at a doctor's practice, at the office and between friends. Only the register changes. Making the first appointment is covered in [Make an appointment](#a1-how-to-make-an-appointment).
 
 ## Moving an appointment
 
@@ -274,8 +274,8 @@ Bitte sagen Sie beim nächsten Mal einen Tag vorher ab.
 :::{admonition} Common mistakes
 :class: caution
 
-- Keeping *ab* in front of *sagen*: *absagen* is a [separable verb](#a1-grammar-verbs-trennbare-verben), so *ab* goes to the end. It is **Ich sage den Termin ab**, or with *müssen* **Ich muss den Termin absagen**.
-- Moving an appointment *zu* or *nach* a new day, as in English "to": *verschieben* takes *auf*. It is **Können wir den Termin auf Freitag verschieben?**
+- *\*Ich absage den Termin.* → Ich sage den Termin **ab**: *absagen* is a [separable verb](#a1-grammar-verbs-trennbare-verben), so *ab* goes to the end.
+- *\*Können wir den Termin zu Freitag verschieben?* → Können wir den Termin **auf** Freitag verschieben?: English says "to", but *verschieben* takes *auf*.
 :::
 
 ## Related articles

@@ -313,7 +313,7 @@ Grüß Deniz von mir!
 :::{admonition} Common mistakes
 :class: caution
 
-- Answering *Wie lange …?* in the {term}`Perfekt`: German uses the present tense with [*seit*](#a1-grammar-prepositions-temporale-praepositionen) for something still going on. It is **Ich wohne seit drei Jahren hier**.
+- *\*Ich habe drei Jahre hier gewohnt.* → Ich **wohne seit** drei Jahren hier: something still going on takes the present tense with [*seit*](#a1-grammar-prepositions-temporale-praepositionen).
 :::
 
 ## Related articles

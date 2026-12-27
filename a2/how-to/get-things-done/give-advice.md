@@ -16,7 +16,7 @@ myst:
 
 Giving advice in German mostly takes *Du solltest …* "you should" or *An deiner Stelle würde ich …* "if I were you, I'd". Both are softer than an order.
 
-*Sollte* and *würde* are forms of the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii), the verb forms for what is imagined rather than real. They do the same job as English "should" and "would". Who gets the advice decides the register. A doctor, a colleague or a stranger gets *Sie*. Friends and family get *du*, and the advice can be more direct.
+*Sollte* and *würde* are forms of the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii), the verb forms for what is imagined rather than real. They do the same job as English "should" and "would". Who gets the advice decides the register. A doctor, a colleague or a stranger gets *Sie*. Friends and family get *du* and the advice can be more direct.
 
 ## Asking for advice
 
@@ -98,7 +98,7 @@ Das habe ich schon versucht.
 | {stack}`Es wäre besser, wenn … \| It would be better if …` | the verb goes to the end of the [*wenn* part](#a2-grammar-sub-clauses-nebensatz-wenn) |
 | {stack}`Sie sollten lieber nicht … \| You'd better not …` | a warning; *lieber* (rather) keeps it friendly |
 
-*Sollte* and *würde* are like the [modal verbs](#a1-grammar-verbs-modalverben) {level}`A1`. They stand second, and the verb for the action goes to the very end. Only the verb form and the word for "you" change between the two registers:
+*Sollte* and *würde* are like the [modal verbs](#a1-grammar-verbs-modalverben) {level}`A1`. They stand second and the verb for the action goes to the very end. Only the verb form and the word for "you" change between the two registers:
 
 :::::{tab-set}
 
@@ -263,7 +263,7 @@ Du musst unbedingt diesen Film sehen.
 
 - *Du solltest …* / *Sie sollten …* is the usual advice. *An deiner Stelle würde ich …* / *An Ihrer Stelle würde ich …* sounds personal.
 - The action goes to the end: *Sie sollten mehr Wasser trinken.*
-- *Am besten …* gives the best option, and *lieber nicht* warns.
+- *Am besten …* gives the best option and *lieber nicht* warns.
 - Among friends, *Warum … du nicht …?*, *Ruf doch mal an!* and *Wie wäre es mit …?* are friendly pushes.
 - To ask for advice: *Was soll ich machen?* or *Was würdest du an meiner Stelle machen?*
 :::
@@ -271,7 +271,7 @@ Du musst unbedingt diesen Film sehen.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *musst nicht* for "mustn't": *nicht müssen* means "not have to". A warning is Du **solltest nicht** allein fahren or Du **darfst nicht** allein fahren.
+- *\*Du musst nicht allein fahren.* → Du **solltest nicht** allein fahren or Du **darfst nicht** allein fahren: *nicht müssen* means "not have to", not a warning.
 :::
 
 ## Related articles

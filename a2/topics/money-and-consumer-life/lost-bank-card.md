@@ -34,7 +34,7 @@ maria: Guten Morgen. Entschuldigung, der Automat draußen hat meine Karte nicht 
 sam: Oh, das tut mir leid. Was ist passiert?
 : Oh, I'm sorry. What happened?
 maria: Ich wollte hundert Euro abheben. Ich habe die PIN eingegeben, und dann war die Karte weg.
-: I wanted to take out a hundred euros. I entered my PIN, and then the card was gone.
+: I wanted to take out a hundred euros. I entered my PIN and then the card was gone.
 
 sam: Ach so. Manchmal ist der Chip kaputt. Haben Sie einen Ausweis dabei?
 : I see. Sometimes the chip is broken. Do you have ID with you?
@@ -43,7 +43,7 @@ maria: Ja, hier, bitte.
 sam: Danke, Frau Berger. Die Karte im Automaten kann ich Ihnen leider nicht zurückgeben.
 : Thank you, Mrs Berger. I'm afraid I can't give you back the card in the machine.
 sam: Ich sperre die alte Karte, und Sie bekommen eine neue.
-: I'll block the old card, and you'll get a new one.
+: I'll block the old card and you'll get a new one.
 
 maria: Gut. Wann bekomme ich die neue Karte?
 : Fine. When will I get the new card?

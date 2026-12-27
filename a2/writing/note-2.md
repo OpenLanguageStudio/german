@@ -33,7 +33,7 @@ The note is in the order the reader needs it. *Anruf von …* names the caller i
 The landlord, Herr Braun, can't reach Julia's flatmate Paul, so he calls Julia. She leaves Paul a note on the kitchen table.
 :::
 
-Julia puts the caller and the time first, then the news: a workman is coming. The question *Ist da jemand zu Hause?* is the reason Paul has to call back, and the number is right there.
+Julia puts the caller and the time first, then the news: a workman is coming. The question *Ist da jemand zu Hause?* is the reason Paul has to call back. The number is right there.
 
 :::{audio-examples}
 :track: a2/writing/note-2
@@ -99,14 +99,14 @@ Lina
 :class: note
 
 - Caller and time first, then the reason, then the action.
-- *Bitte ruf … unter … zurück* with the number, or *… ruft später noch mal an*.
+- *Bitte ruf … unter … zurück* with the number or *… ruft später noch mal an*.
 - No greeting and no sign-off except the writer's name.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *Herr* without its *-n*: after *von* and after a verb such as *anrufen*, *Herr* becomes *Herrn*. It is *Anruf von Herrn Braun* and *Bitte ruf Herrn Braun zurück*, not *von Herr Braun*.
+- *\*Anruf von Herr Braun.* → Anruf von **Herrn** Braun: after *von* and after a verb such as *anrufen*, *Herr* becomes *Herrn*.
 :::
 
 ## Related articles

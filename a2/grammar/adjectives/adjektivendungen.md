@@ -17,7 +17,7 @@ myst:
 
 German adjective endings appear when an adjective stands in front of a noun. The article before it decides which one.
 
-After *sein*, an adjective has no ending. Before a noun, the ending changes with the {term}`gender` of the noun, its [case](#a1-grammar-cases-index) {level}`A1` and the article before it. The article matters most. Before *Kaffee*, *heiß* "hot" takes *-e* after *der*, and *-er* after *ein* or with no article,
+After *sein*, an adjective has no ending. Before a noun, the ending changes with the {term}`gender` of the noun, its [case](#a1-grammar-cases-index) {level}`A1` and the article before it. The ending changes most with the article. Before *Kaffee*, *heiß* "hot" takes *-e* after *der* and *-er* after *ein* or with no article,
 
 :::{ol-examples}
 :presenters: maria
@@ -139,7 +139,7 @@ Diese warmen Socken sind für den Winter.
 :::{subtitle} Adjektive nach „ein, kein & mein“
 :::
 
-After the [indefinite article](#a1-grammar-articles-artikel) {level}`A1` *ein*, its negative *kein* and the [possessive articles](#a1-grammar-articles-possessivartikel) {level}`A1` such as *mein*, an adjective takes one shared set of endings. In most places *ein* shows the gender and the case, and the adjective takes the same ending as after *der*. In three places *ein* has no ending of its own: the masculine nominative, and the neuter nominative and accusative. There the adjective takes the last letter of *der* or *das* instead. For example,
+After the [indefinite article](#a1-grammar-articles-artikel) {level}`A1` *ein*, its negative *kein* and the [possessive articles](#a1-grammar-articles-possessivartikel) {level}`A1` such as *mein*, an adjective takes one shared set of endings. In most places *ein* shows the gender and the case. The adjective then takes the same ending as after *der*. In three places *ein* has no ending of its own: the masculine nominative and the neuter nominative and accusative. There the adjective takes the last letter of *der* or *das* instead. For example,
 
 :::{ol-examples}
 :presenters: tobias
@@ -232,7 +232,7 @@ Some nouns stand with no article: plurals such as *Schuhe*, things not counted s
 | Neuter | da**s** → neu**es** | da**s** → neu**es** | de**m** → neu**em** |
 | Plural | di**e** → neu**e** | di**e** → neu**e** | de**n** → neu**en** |
 
-Many greetings and wishes are an adjective and a noun with no article. They take the same endings as the table above. *Guten Tag* is short for *Ich wünsche Ihnen einen guten Tag*. So it is in the accusative, and *guten* takes the *-n* of *den Tag*. *Schönes Wochenende* takes the *-s* of *das Wochenende*.
+Many greetings and wishes are an adjective and a noun with no article. They take the same endings as the table above. *Guten Tag* is short for *Ich wünsche Ihnen einen guten Tag*. So it is in the accusative. *Guten* takes the *-n* of *den Tag*. *Schönes Wochenende* takes the *-s* of *das Wochenende*.
 
 :::{audio-examples}
 :track: a2/grammar/adjektivendungen-no-article
@@ -320,8 +320,8 @@ Where the article shows the gender and the case, the adjective takes *-e* or *-e
 :::{admonition} Common mistakes
 :class: caution
 
-- **Using *-e* after *ein* for a masculine noun.** *Ein* does not show that the noun is masculine, so the adjective has to. *\*ein neue Lehrer* → ein neu**er** Lehrer.
-- **Using *-e* in the plural after an article.** After *die*, *keine* or *meine* in the plural, the adjective takes *-en*. *\*die neue Schuhe* → die neu**en** Schuhe.
+- *\*ein neue Lehrer.* → ein neu**er** Lehrer: *ein* does not show that the noun is masculine, so the adjective has to.
+- *\*die neue Schuhe.* → die neu**en** Schuhe: after *die*, *keine* or *meine* in the plural the adjective takes *-en*.
 :::
 
 ## Related articles

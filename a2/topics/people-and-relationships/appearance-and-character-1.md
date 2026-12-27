@@ -88,13 +88,13 @@ Ein Schiedsrichter muss auch streng sein.
 : A referee has to be strict too.
 
 Aber ich lächle viel, und ich höre gut zu.
-: But I smile a lot, and I listen well.
+: But I smile a lot and I listen well.
 
 Eine Lehrerin muss gut zuhören können.
 : A teacher has to be able to listen well.
 
 Gestern hat mir ein Schüler eine halbe Stunde von seinem Hund erzählt, und ich habe zugehört.
-: Yesterday a student told me about his dog for half an hour, and I listened.
+: Yesterday a student told me about his dog for half an hour and I listened.
 
 In meiner Klasse gibt es fleißige und faule Schüler.
 : In my class there are hard-working students and lazy ones.
@@ -154,7 +154,7 @@ Julia hat braune Haare und grüne Augen.
 : Julia has brown hair and green eyes.
 
 Meine Haare sind heute grau, und das finde ich schön.
-: My hair is grey now, and I think that's nice.
+: My hair is grey now and I think that's nice.
 
 Der Weihnachtsmann hat einen langen, weißen Bart.
 : Father Christmas has a long white beard.

@@ -66,7 +66,7 @@ Im Kabinett sitzen die Minister und die Ministerinnen.
 : The ministers sit in the cabinet.
 
 Das Kabinett leitet nicht der Bundespräsident und auch nicht der Bundestagspräsident.
-: The cabinet is not led by the federal president, and not by the president of the Bundestag either.
+: The cabinet is not led by the federal president and not by the president of the Bundestag either.
 
 Den Bundeskanzler wählt der Bundestag. Das Volk wählt ihn nicht direkt.
 : The Bundestag elects the federal chancellor. The people do not elect him directly.

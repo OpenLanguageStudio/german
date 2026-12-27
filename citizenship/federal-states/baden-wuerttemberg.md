@@ -118,7 +118,7 @@ Zu Weihnachten esse ich bei meinen Eltern Maultaschen.
 : At Christmas I eat Maultaschen with my parents.
 
 Meine Mutter macht die besten Maultaschen, und ich vermisse sie in Berlin.
-: My mother makes the best Maultaschen, and I miss them in Berlin.
+: My mother makes the best Maultaschen and I miss them in Berlin.
 
 Wer sich über Politik informieren möchte, geht zur Landeszentrale für politische Bildung.
 : Anyone who wants to find out about politics goes to the state centre for civic education.

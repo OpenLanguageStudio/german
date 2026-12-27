@@ -66,7 +66,7 @@ roman: Abgemacht!
 
 - *Ich hätte eine Idee: ein neues Skizzenbuch und gute Stifte.* puts the first idea on the table without pushing it.
 - *An deiner Stelle würde ich etwas für seine Reisen kaufen.* turns the idea down gently and offers a better one.
-- *Und wer kümmert sich um das Geschenk?* shares out the tasks, and Deniz takes one at once.
+- *Und wer kümmert sich um das Geschenk?* shares out the tasks and Deniz takes one at once.
 - *Also noch mal: …* sums up the plan, so both know who does what and when.
 
 ## Related articles

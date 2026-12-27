@@ -16,7 +16,7 @@ myst:
 (a2-topics-new-washing-machine)=
 # New washing machine
 
-Lukas has brought his laundry to his mother's flat in Schöneberg, as he does every Sunday. Maria has a new washing machine, and before he starts she shows him how it works.
+Lukas has brought his laundry to his mother's flat in Schöneberg, as he does every Sunday. Maria has a new washing machine. Before he starts she shows him how it works.
 
 :::{audio-examples}
 :track: a2/topics/new-washing-machine
@@ -34,7 +34,7 @@ maria: Als Erstes sortierst du die Wäsche: die hellen Sachen hier, die dunklen 
 : First you sort the laundry: the light things here, the dark ones there.
 
 lukas: Okay. Muss ich zuerst die Wäsche reintun oder das Waschmittel?
-: Okay. Do I have to put the laundry in first, or the detergent?
+: Okay. Do I have to put the laundry in first or the detergent?
 maria: Zuerst die Wäsche. Pass auf, dass keine Taschentücher in den Hosen sind.
 : The laundry first. Make sure there are no tissues in the trousers.
 lukas: Ups. Das ist mir letztes Mal passiert.

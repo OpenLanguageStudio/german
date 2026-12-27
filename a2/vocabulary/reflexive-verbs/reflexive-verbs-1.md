@@ -209,7 +209,7 @@ Papa beeilt sich, denn der Film fängt gleich an.
 : Dad is hurrying, because the film is about to start.
 
 Wir beeilen uns, sonst ist der Bus weg.
-: We're hurrying, or the bus will be gone.
+: We're hurrying or the bus will be gone.
 
 Beeilt euch!
 : Hurry up!

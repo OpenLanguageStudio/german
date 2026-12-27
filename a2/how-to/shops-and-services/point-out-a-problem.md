@@ -14,7 +14,7 @@ myst:
 (a2-how-to-point-out-a-problem)=
 # Point out a problem
 
-Pointing out a problem in German, such as cold food, a broken light or a wrong bill, takes one calm sentence. A polite request for the fix follows.
+Pointing out a problem in German, such as cold food, a broken light or a wrong bill, takes a calm description. A polite request for the fix follows.
 
 The two steps stay separate. First comes what is wrong, opened with *Entschuldigung*: *Die Suppe ist kalt* or *Die Heizung funktioniert nicht*. Then comes the request, in the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii), the same polite form as in any other request. Staff usually apologise and fix it straight away.
 
@@ -262,8 +262,8 @@ Ist jetzt alles in Ordnung?
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *arbeiten* for a machine: English "it doesn't work" is not *Es arbeitet nicht*. For a light, a lift or the wifi, German says **Es funktioniert nicht** or **Es geht nicht**.
-- Asking for the fix with *Ich will …*: it sounds like a demand. **Könnten Sie …?** or **Ich hätte gern …** keeps the request polite.
+- *\*Es arbeitet nicht.* → **Es funktioniert nicht** or **Es geht nicht**: a light or a lift does not *arbeiten* in German.
+- *\*Ich will einen neuen Teller.* → **Könnten Sie** mir einen neuen Teller bringen? or **Ich hätte gern** einen neuen Teller: *ich will* sounds like a demand.
 :::
 
 ## Related articles

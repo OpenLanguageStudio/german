@@ -122,7 +122,7 @@ Vielen Dank, das hilft mir sehr.
 | {stack}`Schönen Aufenthalt! \| Enjoy your stay!` | the usual goodbye at a tourist office or a hotel |
 
 :::{culture-note}
-Most German towns have a *Touristeninformation*, often signed *Tourist-Information* or with a large *i*. Many sell tickets for tours and events, and some help to find a room. In spa and seaside towns, a hotel often gives its guests a *Gästekarte* (guest card), which can mean free buses or cheaper museum tickets.
+Most German towns have a *Touristeninformation*, often signed *Tourist-Information* or with a large *i*. Many sell tickets for tours and events. Some help to find a room. In spa and seaside towns, a hotel often gives its guests a *Gästekarte* (guest card), which can mean free buses or cheaper museum tickets.
 :::
 
 The staff often answer with the three facts a tour needs: the time, the meeting point and the price. *Am besten* turns a fact into advice. It counts as the first part of the sentence, so the verb follows it at once and *Sie* comes after the verb,
@@ -213,7 +213,7 @@ Schönen Aufenthalt!
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *frei* for "free of charge": *frei* means "not taken" or "not busy", as in *Ist der Platz frei?*. A map that costs nothing is **kostenlos**. *Eintritt frei* is a fixed phrase on signs.
+- *\*Die Karte ist frei.* → Die Karte ist **kostenlos**: *frei* means "not taken" or "not busy", as in *Ist der Platz frei?*. *Eintritt frei* is a fixed phrase on signs.
 :::
 
 ## Related articles

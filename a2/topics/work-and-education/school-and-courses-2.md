@@ -89,13 +89,13 @@ Am Nachmittag saß ich oft in der Bibliothek.
 : In the afternoons I often sat in the library.
 
 In der Bibliothek war es ruhig, und die Bücher waren kostenlos.
-: The library was quiet, and the books were free.
+: The library was quiet and the books were free.
 
 Für viele Studenten ist die Bibliothek wie ein zweites Zuhause.
 : For a lot of students the library is like a second home.
 
 Eine Freundin aus Krakau hatte ein Stipendium, ich nicht.
-: A friend from Kraków had a scholarship, and I didn't.
+: A friend from Kraków had a scholarship and I didn't.
 
 Mit dem Stipendium musste sie neben dem Studium nicht arbeiten.
 : With the scholarship she didn't have to work alongside her studies.
@@ -170,7 +170,7 @@ Das Wort Eichhörnchen kann fast niemand richtig aussprechen.
 : Almost nobody can pronounce the word Eichhörnchen properly.
 
 Ich spreche es langsam aus, und alle sprechen es nach.
-: I say it slowly, and everyone repeats it after me.
+: I say it slowly and everyone repeats it after me.
 
 Meine Freundin Lina hat in meinem Kurs Deutsch gelernt.
 : My friend Lina learned German in my class.

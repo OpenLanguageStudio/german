@@ -62,7 +62,7 @@ Es grenzt an Frankreich, Luxemburg und Belgien.
 : It borders France, Luxembourg and Belgium.
 
 Hier fließen der Rhein und die Mosel, und hier wächst viel Wein.
-: The Rhine and the Moselle flow here, and a lot of wine grows here.
+: The Rhine and the Moselle flow here and a lot of wine grows here.
 
 Die Landeshauptstadt von Rheinland-Pfalz ist Mainz.
 : The state capital of Rhineland-Palatinate is Mainz.

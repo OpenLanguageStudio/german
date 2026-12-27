@@ -78,7 +78,7 @@ Arun Mehta
 Lana was ill from Monday to Wednesday. Most German schools want a written excuse, an *Entschuldigung*, so her father Tobias writes to her class teacher, Herr Fischer.
 :::
 
-An excuse note names the child, the days and the reason, and the parent signs it. *Entschuldigung* means "sorry", and it is also the name of this note. Tobias adds how Lana will catch up, which answers the teacher's next question.
+An excuse note names the child, the days and the reason. The parent signs it. *Entschuldigung* means "sorry" and is also the name of this note. Tobias adds how Lana will catch up, which answers the teacher's next question.
 
 :::{audio-examples}
 :track: a2/writing/email-formal-6-excuse
@@ -117,7 +117,7 @@ Tobias Schmitt
 Because she was ill, Lana also missed a chemistry test on Tuesday. She writes to her chemistry teacher, Frau Yilmaz, herself.
 :::
 
-Lana gives the reason with *deshalb*, and the verb comes straight after it. She asks to take the test later and offers two times. *Nachschreiben* is the word for writing a missed test on another day.
+Lana gives the reason with *deshalb*. The verb comes straight after it. She asks to take the test later and offers two times. *Nachschreiben* is the word for writing a missed test on another day.
 
 :::{audio-examples}
 :track: a2/writing/email-formal-6-test
@@ -155,7 +155,7 @@ Lana Haddad
 :::{admonition} Key points
 :class: note
 
-- *Liebe Frau …* or *Lieber Herr …* with *Sie*, and *Viele Grüße* at the end: polite and friendly at once.
+- *Liebe Frau …* or *Lieber Herr …* with *Sie* and *Viele Grüße* at the end: polite and friendly at once.
 - What happened, why, and then a question about what comes next.
 - *Ich konnte … nicht* says what didn't happen.
 :::
@@ -163,8 +163,8 @@ Lana Haddad
 :::{admonition} Common mistakes
 :class: caution
 
-- The wrong ending on *liebe*: it goes with the person, like *Sehr geehrte* and *Sehr geehrter*. A woman gets *Liebe Frau Wagner*, a man *Lieber Herr Fischer*.
-- The verb in second place after *weil*: *weil ich war krank*. In a *weil* clause the verb goes to the end: *weil ich krank war* (learn more in [Subordinate clauses](#a2-grammar-sub-clauses-nebensatz-weil)).
+- *\*Liebe Herr Fischer* → **Lieber** Herr Fischer: the ending goes with the person, so a woman gets *Liebe Frau Wagner* and a man *Lieber Herr Fischer*.
+- *\*weil ich war krank* → weil ich krank **war**: a *weil* clause sends the verb to the end, as [Subordinate clauses](#a2-grammar-sub-clauses-nebensatz-weil) explains.
 :::
 
 ## Related articles

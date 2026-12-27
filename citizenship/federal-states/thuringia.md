@@ -80,7 +80,7 @@ Im Wappen von Thüringen ist ein Löwe mit roten und weißen Streifen.
 : There is a lion with red and white stripes in Thuringia's coat of arms.
 
 Der Grund ist blau, und um den Löwen sind acht weiße Sterne.
-: The background is blue, and around the lion there are eight white stars.
+: The background is blue and around the lion there are eight white stars.
 
 Der Löwe von Hessen sieht ähnlich aus, aber dort gibt es keine Sterne.
 : Hesse's lion looks similar, but there are no stars there.

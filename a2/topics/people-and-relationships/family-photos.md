@@ -17,7 +17,7 @@ myst:
 (a2-topics-family-photos)=
 # Family photos
 
-Lana brings Roman's old film camera back to his flat in Lichtenberg. She has her mother's photo album with her, and together they look at pictures of her family in Damascus.
+Lana brings Roman's old film camera back to his flat in Lichtenberg. She has her mother's photo album with her and together they look at pictures of her family in Damascus.
 
 :::{audio-examples}
 :track: a2/topics/family-photos

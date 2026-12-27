@@ -106,7 +106,7 @@ Er macht gerade seinen Master.
 | {stack}`Ich habe viel Erfahrung mit … \| I have a lot of experience with …` | *Erfahrung mit* takes the dative: *mit großen Projekten* |
 | {stack}`Ich bin für … zuständig. \| I'm responsible for …` | the usual way to say what a job covers |
 
-*Berufserfahrung* "work experience" is told in two tenses. A job that is over goes into the Perfekt, and the job of today goes into the present with *seit*. For example,
+*Berufserfahrung* "work experience" is told in two tenses. A job that is over goes into the Perfekt and the job of today goes into the present with *seit*. For example,
 
 :::{ol-examples}
 :presenters: arun
@@ -273,9 +273,9 @@ Gefällt Ihnen Ihre Arbeit?
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *studieren* for school: German *studieren* is only for university. It is Ich habe Deutsch in der Schule **gelernt**.
-- Using the Perfekt with *seit* for a job that goes on: *seit* takes the present tense, as on [Talk about work and origin](#a1-how-to-talk-about-work-and-origin) {level}`A1`. It is Ich **arbeite** seit drei Jahren hier.
-- Putting an article before the job after *als*: the job stands alone. It is Ich habe eine Ausbildung **als Krankenschwester** gemacht.
+- *\*Ich habe Deutsch in der Schule studiert.* → Ich habe Deutsch in der Schule **gelernt**: *studieren* is only for university.
+- *\*Ich habe seit drei Jahren hier gearbeitet.* → Ich **arbeite** seit drei Jahren hier: *seit* takes the present tense, as in [Talk about work and origin](#a1-how-to-talk-about-work-and-origin).
+- *\*Ich habe eine Ausbildung als eine Krankenschwester gemacht.* → Ich habe eine Ausbildung **als Krankenschwester** gemacht: the job after *als* stands alone, without an article.
 :::
 
 ## Related articles

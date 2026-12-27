@@ -81,7 +81,7 @@ Die Wahlen in Deutschland sind frei, gleich und geheim.
 : Elections in Germany are free, equal and secret.
 
 Die Wahl ist frei: Niemand darf mich zwingen, und ich entscheide selbst, ob und wen ich wähle.
-: The election is free: nobody may force me, and I decide for myself whether and whom I vote for.
+: The election is free: nobody may force me and I decide for myself whether and whom I vote for.
 
 Die Wahl ist geheim: Niemand sieht, wo ich mein Kreuz mache.
 : The election is secret: nobody sees where I put my cross.

@@ -16,7 +16,7 @@ myst:
 
 Comparing things in German takes one ending, *-er*, and two small words, *als* and *wie*. The same few patterns cover prices, places, ways to travel and favourites.
 
-Most comparisons help with a choice: which flat, which train, which jacket. The forms come from the [comparative and the superlative](#a2-grammar-adjectives-komparativ-superlativ). In conversation, people often choose the gentler pattern. *Nicht so teuer wie* is softer than a plain "cheaper", and *gefällt mir besser* gives a taste, not a fact.
+Most comparisons help with a choice: which flat, which train, which jacket. The forms come from the [comparative and the superlative](#a2-grammar-adjectives-komparativ-superlativ). In conversation, people often choose the gentler pattern. *Nicht so teuer wie* is softer than a plain "cheaper" and *gefällt mir besser* gives a taste, not a fact.
 
 ## Comparing two things
 
@@ -29,7 +29,7 @@ Most comparisons help with a choice: which flat, which train, which jacket. The 
 | {stack}`… gefällt mir besser als … \| I like … better than …` | a personal taste; *gut* becomes *besser* |
 | {stack}`Ich finde … besser als … \| I think … is better than …` | an opinion; any comparative fits: *schöner*, *bequemer* |
 
-After a comparative comes *als*, and after *so* or *genauso* comes *wie*. English has a matching pair, "than" and "as", so the choice follows the English. For example,
+After a comparative comes *als*. After *so* or *genauso* comes *wie*. English has a matching pair, "than" and "as" so the choice follows the English. For example,
 
 :::{ol-examples}
 :presenters: emilia
@@ -267,7 +267,7 @@ Was trinkst du lieber, Tee oder Kaffee?
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *mehr* for "more" with a long adjective: every German [comparative](#a2-grammar-adjectives-komparativ-superlativ) takes *-er*. It is **teurer** and **bequemer**, never *mehr teuer*.
+- *\*mehr teuer* → **teurer**: every German [comparative](#a2-grammar-adjectives-komparativ-superlativ) takes *-er*, even on a long adjective such as *bequemer*.
 :::
 
 ## Related articles

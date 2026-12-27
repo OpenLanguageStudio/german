@@ -132,7 +132,7 @@ Auf dem Tempelhofer Feld habe ich oft fotografiert. Dort landeten 1948 die Rosin
 : I have often taken photos at Tempelhofer Feld. That is where the "raisin bombers" landed in 1948.
 
 Die Versorgung aus der Luft funktionierte und die Sowjetunion hob die Blockade auf.
-: The supply by air worked, and the Soviet Union lifted the blockade.
+: The supply by air worked and the Soviet Union lifted the blockade.
 
 Danach entstanden aus den Westzonen die Bundesrepublik und aus der sowjetischen Zone die DDR.
 : After that the Federal Republic arose from the western zones and the GDR from the Soviet zone.

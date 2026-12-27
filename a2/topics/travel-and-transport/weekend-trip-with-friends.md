@@ -41,7 +41,7 @@ emilia: Wirklich? Mit dem Zug dauert es ungefähr dreieinhalb Stunden. Und mit d
 roman: Hm, mit dem Auto gut drei Stunden. Das ist nicht viel schneller.
 : Hmm, by car a good three hours. That isn't much quicker.
 emilia: Und der Zug ist billiger und viel entspannter. Ich kann lesen, und du kannst schlafen.
-: And the train is cheaper and much more relaxing. I can read, and you can sleep.
+: And the train is cheaper and much more relaxing. I can read and you can sleep.
 roman: Na gut, einverstanden.
 : All right, agreed.
 
@@ -59,7 +59,7 @@ emilia: Typisch Roman! Okay, die Ferienwohnung.
 emilia: Wer kümmert sich um die Fahrkarten?
 : Who's taking care of the tickets?
 roman: Ich besorge die Fahrkarten, und du buchst die Ferienwohnung, ja?
-: I'll get the tickets, and you book the holiday flat, okay?
+: I'll get the tickets and you book the holiday flat, okay?
 emilia: Abgemacht! Also noch mal: Samstag früh mit dem Zug nach Rügen.
 : Deal! So, once more: Saturday morning by train to Rügen.
 roman: Genau. Dann machen wir es so.
@@ -68,9 +68,9 @@ roman: Genau. Dann machen wir es so.
 
 ## What to listen for
 
-- *Ich hätte eine Idee: Wir fahren an die Ostsee, nach Rügen.* puts a plan on the table without deciding it alone.
+- *Ich hätte eine Idee: Wir fahren an die Ostsee, nach Rügen.* offers a plan without deciding it alone.
 - *Das ist nicht viel schneller.* admits the first idea was not much better, gently.
-- *Die Jugendherberge ist billiger, aber die Ferienwohnung ist näher am Strand.* compares the two places to stay on the point that matters to each.
+- *Die Jugendherberge ist billiger, aber die Ferienwohnung ist näher am Strand.* compares two places to stay. The hostel wins on price and the flat on distance to the beach.
 - *Also noch mal: Samstag früh mit dem Zug nach Rügen.* sums up the plan before they say goodbye.
 
 ## Related articles

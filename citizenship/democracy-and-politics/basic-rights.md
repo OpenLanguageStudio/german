@@ -107,7 +107,7 @@ Wer auf der Straße demonstrieren will, muss die Demonstration vorher anmelden.
 : Anyone who wants to demonstrate in the street has to register the demonstration beforehand.
 
 Man darf nicht überall und jederzeit demonstrieren. Aber Demonstrationen sind nicht verboten, und man braucht dafür keinen Verein.
-: You may not demonstrate everywhere and at any time. But demonstrations are not forbidden, and you do not need an association for them.
+: You may not demonstrate everywhere and at any time. But demonstrations are not forbidden and you do not need an association for them.
 
 Manchmal gehe ich selbst zu einer Demonstration in Berlin. Die Organisatoren melden sie vorher an.
 : Sometimes I go to a demonstration in Berlin myself. The organisers register it beforehand.
@@ -140,7 +140,7 @@ In Deutschland sind Staat und Religionsgemeinschaften getrennt.
 : In Germany, state and religious communities are separate.
 
 Die Religionsgemeinschaften bilden nicht den Staat, und der Staat ist nicht von ihnen abhängig.
-: The religious communities do not form the state, and the state does not depend on them.
+: The religious communities do not form the state and the state does not depend on them.
 :::
 
 ## Questions

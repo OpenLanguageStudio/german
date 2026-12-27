@@ -16,7 +16,7 @@ myst:
 
 Indirect questions in German put a question inside a polite frame, such as *Können Sie mir sagen, …?* or *Wissen Sie, ob …?* They are the usual way to ask a stranger, an office or a shop for information.
 
-As in English, a frame makes a question softer. "Where is the post office?" becomes "Can you tell me where the post office is?", and the German works the same way. A stranger, a counter or a phone call gets *Sie*. Friends and family get *du* and a few frames of their own. The same word order also says what someone does not know: *Ich weiß nicht, ob …*.
+As in English, a frame makes a question softer. "Where is the post office?" becomes "Can you tell me where the post office is?" and the German works the same way. A stranger, a counter or a phone call gets *Sie*. Friends and family get *du* and a few frames of their own. The same word order also says what someone does not know: *Ich weiß nicht, ob …*.
 
 ## Asking strangers and staff
 
@@ -29,7 +29,7 @@ As in English, a frame makes a question softer. "Where is the post office?" beco
 | {stack}`Ich wollte fragen, ob … \| I wanted to ask if …` | very common at counters and on the phone; *wollte* is the [past of *wollen*](#a2-grammar-verbs-modalverben-praeteritum) |
 | {stack}`Darf ich fragen, …? \| May I ask …?` | for a personal question |
 
-The frame comes first, then a comma and the question. The question becomes a [subordinate clause](#a2-grammar-sub-clauses-nebensatz-weil), so its verb goes to the end. A question word such as *wo* or *wann* stays at the front of it, and a yes/no question opens with *ob* "if, whether". Only the frame changes between the two registers:
+The frame comes first, then a comma, then the question. The question becomes a [subordinate clause](#a2-grammar-sub-clauses-nebensatz-weil), so its verb goes to the end. A question word such as *wo* or *wann* stays at the front of it. A yes/no question opens with *ob* "if, whether". Only the frame changes between the two registers:
 
 :::::{tab-set}
 
@@ -259,8 +259,8 @@ Ich muss erst nachschauen, ob ich am Freitag Zeit habe.
 :::{admonition} Common mistakes
 :class: caution
 
-- Keeping the verb second after the frame: the question is a [subordinate clause](#a2-grammar-sub-clauses-nebensatz-weil), so its verb goes to the end. It is Können Sie mir sagen, wo der Bahnhof **ist**?
-- Using *wenn* for "if": in an indirect question "if" is always **ob**. It is Weißt du, **ob** er kommt?
+- *\*Können Sie mir sagen, wo ist der Bahnhof?* → Können Sie mir sagen, wo der Bahnhof **ist**?: a [subordinate clause](#a2-grammar-sub-clauses-nebensatz-weil) puts the verb last.
+- *\*Weißt du, wenn er kommt?* → Weißt du, **ob** er kommt?: in an indirect question "if" is always *ob*.
 :::
 
 ## Related articles
