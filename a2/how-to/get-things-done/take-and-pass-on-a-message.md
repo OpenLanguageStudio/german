@@ -14,22 +14,22 @@ myst:
 (a2-how-to-take-and-pass-on-a-message)=
 # Take and pass on messages
 
-To take a message in German, the speaker offers *Kann ich etwas ausrichten?* and notes the name, the number and the reason. Passing it on later takes *Er hat gesagt, dass …* and *Du sollst ihn zurückrufen*.
+When you take a message in German, offer *Kann ich etwas ausrichten?* and note the name, the number and the reason. Later, you pass it on with *Er hat gesagt, dass …* and *Du sollst ihn zurückrufen*.
 
-[Make a phone call](#a1-how-to-make-a-phone-call) {level}`A1` covers the caller who leaves a message. Taking one is the other end of the line. Someone answers for a colleague, a flatmate or a family member, notes the message and passes it on later. On the way, the message changes its person. *Ich komme später* becomes *Sie kommt später*, because someone else now says it.
+[Make a phone call](#a1-how-to-make-a-phone-call) {level}`A1` covers the caller who leaves a message. Taking one is the other end of the line. You answer for a colleague, a flatmate or a family member, note the message and pass it on later. On the way, the message changes its person. *Ich komme später* becomes *Sie kommt später*, because you now say it for someone else.
 
 ## Taking a message
 
 | Phrase | Notes |
 |---|---|
-| {stack}`… ist gerade nicht da. \| … isn't here right now.` | or a reason: *ist gerade bei einer Patientin*, *in einer Besprechung* |
-| {stack}`Kann ich etwas ausrichten? \| Can I take a message?` | the usual offer; *ausrichten* means "to pass on" |
-| {stack}`Soll … Sie zurückrufen? \| Should … call you back?` | with *du*: *Soll er dich zurückrufen?* |
-| {stack}`Wie ist Ihre Telefonnummer? \| What's your phone number?` | the number is read back to check it |
-| {stack}`Moment, ich schreibe mit. \| One moment, I'll write it down.` | *mitschreiben* is to write while someone speaks |
-| {stack}`Worum geht es? \| What is it about?` | asks the reason for the call |
-| {stack}`Ich sage … Bescheid. \| I'll let … know.` | *Bescheid sagen* takes the person in the dative: *ihr*, *ihm* |
-| {stack}`Ich richte es … aus. \| I'll pass it on to …` | the message in the accusative, the person in the dative |
+| {stack}`… ist gerade nicht da. \| … isn't here right now.` | Add a reason if you like: *ist gerade bei einer Patientin*, *in einer Besprechung*. |
+| {stack}`Kann ich etwas ausrichten? \| Can I take a message?` | Make this offer first. *ausrichten* means "to pass on". |
+| {stack}`Soll … Sie zurückrufen? \| Should … call you back?` | With *du*, say *Soll er dich zurückrufen?* |
+| {stack}`Wie ist Ihre Telefonnummer? \| What's your phone number?` | Read the number back to check it. |
+| {stack}`Moment, ich schreibe mit. \| One moment, I'll write it down.` | *mitschreiben* means to write while someone speaks. |
+| {stack}`Worum geht es? \| What is it about?` | Ask it to learn the reason for the call. |
+| {stack}`Ich sage … Bescheid. \| I'll let … know.` | *Bescheid sagen* takes the person in the dative: *ihr*, *ihm*. |
+| {stack}`Ich richte es … aus. \| I'll pass it on to …` | Put the message in the accusative and the person in the dative. |
 
 *Ausrichten* and *Bescheid sagen* both need the person in the [dative](#a1-grammar-cases-dativ) {level}`A1`. With *ausrichten* a short sentence holds two {term}`pronouns <pronoun>`, *es* for the message and *ihr* or *ihm* for the person. [Sentences with two objects](#a2-grammar-cases-verben-mit-dativ-akkusativ) explains their order. Only the word for "you" changes between the two registers:
 
@@ -120,13 +120,13 @@ Ich richte es ihm aus.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`… hat angerufen. \| … called.` | the first thing to say |
-| {stack}`Er hat gesagt, dass … \| He said that …` | [*dass*](#a2-grammar-sub-clauses-nebensatz-weil) sends the verb to the end |
-| {stack}`Sie lässt fragen, ob … \| She's asking if …` | a question passed on; *ob* for a yes/no question |
-| {stack}`Du sollst … zurückrufen. \| … wants you to call back.` | *sollen* passes on what someone else wants; with *Sie*: *Sie sollen …* |
-| {stack}`Schöne Grüße von …! \| … says hello!` | *Er lässt dich grüßen* means the same |
+| {stack}`… hat angerufen. \| … called.` | Say it first. |
+| {stack}`Er hat gesagt, dass … \| He said that …` | [*dass*](#a2-grammar-sub-clauses-nebensatz-weil) sends the verb to the end. |
+| {stack}`Sie lässt fragen, ob … \| She's asking if …` | Use it to pass on a question. Use *ob* for a yes/no question. |
+| {stack}`Du sollst … zurückrufen. \| … wants you to call back.` | *sollen* passes on what someone else wants. With *Sie*, say *Sie sollen …* |
+| {stack}`Schöne Grüße von …! \| … says hello!` | Use it to pass on a greeting. *Er lässt dich grüßen* means the same. |
 
-A message passed on changes its person. *Ich* in the caller's words becomes *er* or *sie* and the verb changes with it. [*Sollen*](#a1-grammar-verbs-modalverben) {level}`A1` says that the wish comes from someone else, not from the speaker,
+A message passed on changes its person. *Ich* in the caller's words becomes *er* or *sie* and the verb changes with it. [*Sollen*](#a1-grammar-verbs-modalverben) {level}`A1` says that the wish comes from someone else, not from you,
 
 :::{ol-examples}
 :presenters: maria

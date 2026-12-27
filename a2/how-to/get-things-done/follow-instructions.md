@@ -14,21 +14,21 @@ myst:
 (a2-how-to-follow-instructions)=
 # Follow instructions
 
-Following instructions in German, for a recipe, a machine or a task at work, means catching each step and each warning in between. A few questions check the next step before it goes wrong.
+When you are following instructions in German, for a recipe, a machine or a task, you catch each step and each warning in between. A few questions let you check the next step before it goes wrong.
 
-Spoken instructions come as an order in the [imperative](#a1-grammar-verbs-imperativ) {level}`A1`, such as *Rühr um!*, or as a plain statement, such as *Du rührst um*. Both give the same step. Written instructions are different. A recipe in German or a manual often leaves out the person and the verb goes to the end in its basic form. People read these aloud just as they are written.
+Spoken instructions come as an order in the [imperative](#a1-grammar-verbs-imperativ) {level}`A1`, such as *Rühr um!*, or as a plain statement, such as *Du rührst um*. Both give the same step. Written instructions are different. A recipe in German or a manual often leaves out the person and puts the verb at the end in its basic form. You will hear people read these aloud just as they are written.
 
 ## Catching the steps
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Zuerst … / Als Erstes … \| First …` | the first step; the verb follows at once: *Zuerst kochst du …* |
-| {stack}`Dann … / Danach … \| Then … / After that …` | the steps in the middle |
-| {stack}`In der Zeit … \| Meanwhile …` | a step that happens while another one runs |
-| {stack}`Wenn … fertig ist, … \| When … is ready, …` | the next step waits for this one; [*wenn*](#a2-grammar-sub-clauses-nebensatz-wenn) sends its verb to the end |
-| {stack}`… ungefähr … Minuten … \| … for about … minutes` | how long a step takes |
-| {stack}`Zum Schluss … \| Finally …` | the last step |
-| {stack}`… klein schneiden. \| Chop … finely.` | the written form: no person, the verb at the end |
+| {stack}`Zuerst … / Als Erstes … \| First …` | Start with it. The verb follows at once: *Zuerst kochst du …* |
+| {stack}`Dann … / Danach … \| Then … / After that …` | Use either for the steps in the middle. |
+| {stack}`In der Zeit … \| Meanwhile …` | Use it for a step you do while another one runs. |
+| {stack}`Wenn … fertig ist, … \| When … is ready, …` | Your next step waits for this one. [*wenn*](#a2-grammar-sub-clauses-nebensatz-wenn) sends its verb to the end. |
+| {stack}`… ungefähr … Minuten … \| … for about … minutes` | It tells you how long a step takes. |
+| {stack}`Zum Schluss … \| Finally …` | It marks the last step. |
+| {stack}`… klein schneiden. \| Chop … finely.` | This is the written form. It has no person and puts the verb at the end. |
 
 The spoken statement and the written form give the same step. Only the place of the verb changes,
 
@@ -108,12 +108,12 @@ Heiß servieren.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Vorsicht, …! \| Careful, …!` | before something hot, sharp or heavy |
-| {stack}`Passen Sie auf, dass … \| Make sure …` | *dass* sends the verb to the end |
-| {stack}`… auf keinen Fall … \| … on no account …` | the strongest warning |
-| {stack}`Nicht zu … \| Not too …` | *nicht zu fest*, *nicht zu viel* |
-| {stack}`Warten Sie, bis … \| Wait until …` | *bis* also sends the verb to the end |
-| {stack}`…, sonst … \| …, otherwise …` | gives the reason for a warning |
+| {stack}`Vorsicht, …! \| Careful, …!` | You hear it before something hot, sharp or heavy. |
+| {stack}`Passen Sie auf, dass … \| Make sure …` | *dass* sends the verb to the end. |
+| {stack}`… auf keinen Fall … \| … on no account …` | This is the strongest warning. Don't do it. |
+| {stack}`Nicht zu … \| Not too …` | It tells you not to overdo it: *nicht zu fest*, *nicht zu viel*. |
+| {stack}`Warten Sie, bis … \| Wait until …` | *bis* also sends the verb to the end. |
+| {stack}`…, sonst … \| …, otherwise …` | It gives the reason for a warning. |
 
 Warnings often hang a second part on the instruction. After [*dass*](#a2-grammar-sub-clauses-nebensatz-weil), *bis* and *wenn*, the verb goes to the end. Only the verb form and the word for "you" change between the two registers:
 
@@ -198,14 +198,14 @@ Erst den Stecker ziehen, dann das Gerät öffnen.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Und was mache ich dann? \| And what do I do then?` | asks for the next step |
-| {stack}`Muss ich zuerst … oder …? \| Do I have to … first or …?` | checks the order |
-| {stack}`Wie lange muss …? \| How long does … have to …?` | checks a time |
-| {stack}`So? Ist das so richtig? \| Like this? Is this right?` | while doing the step |
-| {stack}`Also: zuerst …, dann …? \| So: first …, then …?` | repeats the steps to check them |
-| {stack}`Und wenn …? \| And what if …?` | asks about a problem before it happens |
+| {stack}`Und was mache ich dann? \| And what do I do then?` | Ask it when you need the next step. |
+| {stack}`Muss ich zuerst … oder …? \| Do I have to … first or …?` | Ask it to check the order. |
+| {stack}`Wie lange muss …? \| How long does … have to …?` | Ask it to check a time. |
+| {stack}`So? Ist das so richtig? \| Like this? Is this right?` | Ask it while you do the step. |
+| {stack}`Also: zuerst …, dann …? \| So: first …, then …?` | Say it to repeat the steps and check them. |
+| {stack}`Und wenn …? \| And what if …?` | Ask it to learn about a problem before it happens. |
 
-Asking for a repeat or a slower explanation is covered in [Ask for help and clarification](#a1-how-to-ask-for-help-and-clarification) {level}`A1`. The questions here check a step while the hands are busy, so they are short.
+Asking for a repeat or a slower explanation is covered in [Ask for help and clarification](#a1-how-to-ask-for-help-and-clarification) {level}`A1`. The questions here check a step while your hands are busy, so they are short.
 
 :::{audio-examples}
 :track: a2/how-to/follow-instructions-checking

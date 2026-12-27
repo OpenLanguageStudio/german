@@ -14,24 +14,24 @@ myst:
 (a2-how-to-ask-at-the-tourist-office)=
 # Ask at the tourist office
 
-At a tourist office in German, a visitor asks for a map, for ideas and for times and prices. *Können Sie mir … empfehlen?* and *Was kann man hier machen?* get most of the answers.
+At a tourist office in German, you ask for a map, for ideas, and for times and prices. *Können Sie mir … empfehlen?* and *Was kann man hier machen?* get most of the answers.
 
-The staff know the town, so a good question is an open one. A visitor who says how long they are staying and what they like gets better tips than one who asks for a list. Most questions are about a *Stadtführung* (a guided tour of the town), a museum or a trip nearby. A visitor asks when it starts, how long it takes and what it costs. Staff and visitors say *Sie* to each other.
+The staff know the town, so ask an open question. Say how long you are staying and what you like. You get better tips than if you ask for a list. Most questions are about a *Stadtführung* (a guided tour of the town), a museum or a trip nearby. Ask when it starts, how long it takes and what it costs. You and the staff say *Sie* to each other.
 
 ## Asking for information
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich hätte gern … \| I'd like …` | the polite way to ask for a thing: *einen Stadtplan* |
-| {stack}`Haben Sie Informationen über …? \| Do you have information about …?` | *über* takes the accusative here: *über die Altstadt* |
-| {stack}`Können Sie mir … empfehlen? \| Can you recommend …?` | *mir* means "to me"; the thing recommended is in the accusative: *einen Ausflug* |
-| {stack}`Was kann man hier … machen? \| What can you do here …?` | add the time or the weather: *am Wochenende*, *bei Regen* |
-| {stack}`Was gibt es hier zu sehen? \| What is there to see here?` | asks for the sights |
-| {stack}`Gibt es …? \| Is there …?` | a tour, a card or an event: *Gibt es heute eine Führung?* |
-| {stack}`Wissen Sie, ob …? \| Do you know if …?` | an indirect question: the verb goes to the end |
-| {stack}`Muss man … vorher buchen? \| Do you have to book … in advance?` | for a tour or a boat trip |
+| {stack}`Ich hätte gern … \| I'd like …` | The polite way to ask for something, such as *einen Stadtplan*. |
+| {stack}`Haben Sie Informationen über …? \| Do you have information about …?` | Use *über* with the accusative: *über die Altstadt*. |
+| {stack}`Können Sie mir … empfehlen? \| Can you recommend …?` | *mir* means "to me". Put the thing you want recommended in the accusative: *einen Ausflug*. |
+| {stack}`Was kann man hier … machen? \| What can you do here …?` | Add the time or the weather: *am Wochenende*, *bei Regen*. |
+| {stack}`Was gibt es hier zu sehen? \| What is there to see here?` | Ask it when you want to know the sights. |
+| {stack}`Gibt es …? \| Is there …?` | Ask about a tour, a card or an event: *Gibt es heute eine Führung?* |
+| {stack}`Wissen Sie, ob …? \| Do you know if …?` | This is an indirect question, so put the verb at the end. |
+| {stack}`Muss man … vorher buchen? \| Do you have to book … in advance?` | Ask it before you plan a tour or a boat trip. |
 
-*Man* means "people in general", like English "you" in "What can you do here?". It takes the same verb form as *er* and *sie*. A visitor who asks *Was kann man hier machen?* asks about the town, not about a plan of their own.
+*Man* means "people in general", like English "you" in "What can you do here?". It takes the same verb form as *er* and *sie*. When you ask *Was kann man hier machen?*, you ask about the town, not about a plan of your own.
 
 A question about times often comes as an [indirect question](#a2-how-to-ask-indirect-questions), which sounds a little more polite. Its verb goes to the end of the sentence,
 
@@ -115,11 +115,11 @@ Vielen Dank, das hilft mir sehr.
 | Phrase | Notes |
 |---|---|
 | {stack}`Wofür interessieren Sie sich? \| What are you interested in?` | *sich interessieren für*, a [verb with a preposition](#a2-grammar-prepositions-verben-mit-praeposition) |
-| {stack}`Wie lange bleiben Sie? \| How long are you staying?` | the answer decides the tips |
-| {stack}`Am besten … \| It's best to …` | a tip; the verb comes straight after it |
-| {stack}`… ist kostenlos. \| … is free.` | *kostenlos* means "free of charge" |
-| {stack}`Es gibt nur noch … \| There are only … left.` | *nur noch* means "only … left" |
-| {stack}`Schönen Aufenthalt! \| Enjoy your stay!` | the usual goodbye at a tourist office or a hotel |
+| {stack}`Wie lange bleiben Sie? \| How long are you staying?` | Your answer decides the tips. |
+| {stack}`Am besten … \| It's best to …` | The staff give a tip with it. The verb comes straight after it. |
+| {stack}`… ist kostenlos. \| … is free.` | *kostenlos* means "free of charge". |
+| {stack}`Es gibt nur noch … \| There are only … left.` | *nur noch* means "only … left". |
+| {stack}`Schönen Aufenthalt! \| Enjoy your stay!` | You hear it as a goodbye at a tourist office or a hotel. |
 
 :::{culture-note}
 Most German towns have a *Touristeninformation*, often signed *Tourist-Information* or with a large *i*. Many sell tickets for tours and events. Some help to find a room. In spa and seaside towns, a hotel often gives its guests a *Gästekarte* (guest card), which can mean free buses or cheaper museum tickets.

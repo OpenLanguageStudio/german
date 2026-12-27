@@ -14,22 +14,22 @@ myst:
 (a2-how-to-understand-delays-and-changes)=
 # Understand delays and changes
 
-A train delay in German comes with an announcement that says what has changed and often why. A late train, a new platform, a train that ends early and a bus instead of a train each have their own set phrase.
+When you hear a train delay in German, the announcement says what has changed and often why. A late train, a new platform, a train that ends early and a bus instead of a train each have their own set phrase.
 
-[Understand signs and announcements](#a1-how-to-understand-signs-and-announcements) {level}`A1` covers the basic words: *Gleis*, *Verspätung* and *fällt aus*. A change of plan adds a little more. The announcement names the train, says what is different today, gives a reason and ends with an apology. The words to catch are the change and what to do now. The rest can go past.
+[Understand signs and announcements](#a1-how-to-understand-signs-and-announcements) {level}`A1` covers the basic words: *Gleis*, *Verspätung* and *fällt aus*. A change of plan adds a little more. The announcement names the train, says what is different today, gives a reason and ends with an apology. Listen for the change and for what you must do now. You can let the rest go past.
 
 ## Catching the change
 
 | Phrase | Notes |
 |---|---|
-| {stack}`… hat heute circa … Minuten Verspätung. \| … is about … minutes late today.` | *circa* means "about"; announcers use it more than *ungefähr* |
-| {stack}`… fährt heute von Gleis … \| … leaves from platform … today.` | a new platform; *heute* marks the change |
-| {stack}`… fällt heute zwischen … und … aus. \| … is cancelled between … and … today.` | only part of the route is cancelled |
-| {stack}`… endet heute in … \| … terminates at … today.` | everyone gets off there |
-| {stack}`Reisende nach … steigen bitte in … um. \| Passengers for … please change at …` | *Reisende* means "travellers"; the place to change comes after *in* |
-| {stack}`Als Ersatz fahren Busse. \| Buses are running instead.` | on signs often *Ersatzverkehr* or *SEV* |
-| {stack}`Grund dafür ist … \| The reason is …` | *eine Störung* (a fault), *eine Reparatur*, *Bauarbeiten* |
-| {stack}`Wir bitten um Entschuldigung. \| We apologise.` | closes almost every announcement of a change |
+| {stack}`… hat heute circa … Minuten Verspätung. \| … is about … minutes late today.` | *circa* means "about". Announcers use it more than *ungefähr*. |
+| {stack}`… fährt heute von Gleis … \| … leaves from platform … today.` | It names a new platform. *heute* marks the change. |
+| {stack}`… fällt heute zwischen … und … aus. \| … is cancelled between … and … today.` | Only part of the route is cancelled. |
+| {stack}`… endet heute in … \| … terminates at … today.` | Everyone gets off there, so get ready to leave the train. |
+| {stack}`Reisende nach … steigen bitte in … um. \| Passengers for … please change at …` | *Reisende* means "travellers". The place where you change comes after *in*. |
+| {stack}`Als Ersatz fahren Busse. \| Buses are running instead.` | On signs you often see *Ersatzverkehr* or *SEV*. |
+| {stack}`Grund dafür ist … \| The reason is …` | You hear *eine Störung* (a fault), *eine Reparatur* or *Bauarbeiten*. |
+| {stack}`Wir bitten um Entschuldigung. \| We apologise.` | It ends almost every announcement of a change. |
 
 The verbs that carry a change are often [separable verbs](#a1-grammar-verbs-trennbare-verben) {level}`A1`. Their small first part comes at the very end, after the places and the platform, so the meaning arrives with the last word,
 
@@ -113,15 +113,15 @@ Vielen Dank für Ihr Verständnis.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Fährt der Zug nach … heute noch? \| Is the train to … still running today?` | after a cancellation or a long delay |
-| {stack}`Wie viel Verspätung hat …? \| How late is …?` | *Verspätung* goes with *haben* |
-| {stack}`Erreiche ich meinen Anschluss in … noch? \| Will I still make my connection in …?` | *der Anschluss* is the next train of the journey |
-| {stack}`Wie komme ich jetzt nach …? \| How do I get to … now?` | asks for a new way |
-| {stack}`Wo fährt der Ersatzbus ab? \| Where does the replacement bus leave from?` | *abfahren* is separable |
-| {stack}`Gilt meine Fahrkarte auch für …? \| Is my ticket also valid for …?` | *gelten* means "to be valid" |
-| {stack}`Habe ich das richtig verstanden: …? \| Did I get that right: …?` | checks a number or a place that went past |
+| {stack}`Fährt der Zug nach … heute noch? \| Is the train to … still running today?` | Ask it after a cancellation or a long delay. |
+| {stack}`Wie viel Verspätung hat …? \| How late is …?` | Use *haben* with *Verspätung*. |
+| {stack}`Erreiche ich meinen Anschluss in … noch? \| Will I still make my connection in …?` | *der Anschluss* is the next train of your journey. |
+| {stack}`Wie komme ich jetzt nach …? \| How do I get to … now?` | Ask it when you need a new way. |
+| {stack}`Wo fährt der Ersatzbus ab? \| Where does the replacement bus leave from?` | *abfahren* is separable. |
+| {stack}`Gilt meine Fahrkarte auch für …? \| Is my ticket also valid for …?` | *gelten* means "to be valid". |
+| {stack}`Habe ich das richtig verstanden: …? \| Did I get that right: …?` | Say it to check a number or a place you missed. |
 
-Staff on the platform and on the train answer the same few questions all day. An [indirect question](#a2-how-to-ask-indirect-questions) with *Wissen Sie, ob …?* is a polite way to ask one. Its verb goes to the end,
+Staff on the platform and on the train answer the same few questions all day. To ask one politely, use an [indirect question](#a2-how-to-ask-indirect-questions) with *Wissen Sie, ob …?* Its verb goes to the end,
 
 :::{ol-examples}
 :presenters: emilia
