@@ -14,7 +14,7 @@ myst:
 (b1-how-to-join-a-discussion)=
 # Join a discussion
 
-To join a discussion in German, you have three jobs: getting a turn, agreeing or disagreeing politely, and keeping the talk on track. Short fixed phrases do all three.
+When you join a discussion in German, you have three jobs: getting a turn, agreeing or disagreeing politely, and keeping the talk on track. Short fixed phrases do all three.
 
 A discussion mixes more than one view, so it is also a place where the register shows. At work and in a course many people say *Sie*. Among friends it is *du*. Where the two differ, the phrases below come in both forms. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) {level}`A1` explains which to use. The view itself is [Give an opinion](#b1-how-to-give-an-opinion).
 

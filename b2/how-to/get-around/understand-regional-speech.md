@@ -14,7 +14,7 @@ myst:
 (b2-how-to-understand-regional-speech)=
 # Understand regional speech
 
-To understand regional speech in German, it helps to recognise a small set of features that turn up all over the country. Shortened forms are everywhere. A few sounds mark Berlin and the north and a few others the south. The forms on this page are for hearing. The standard German in the rest of the course is the form to speak and it is understood everywhere.
+A small set of features turns up all over the country, so it helps to recognise them when you understand regional speech in German. Shortened forms are everywhere, a few sounds mark Berlin and the north and others mark the south.
 
 Greetings such as *Moin*, *Grüß Gott* and *Servus* are in [Say hello and goodbye](#a1-how-to-say-hello-and-goodbye) {level}`A1`. Words that differ by region are in the Topics pack [Austrian and Swiss words](#b1-topics-austrian-and-swiss-words-1) {level}`B1`.
 

@@ -14,7 +14,7 @@ myst:
 (b1-how-to-report-an-incident)=
 # Report an incident
 
-To report an incident in German, the facts come in a fixed order: what happened, when, what was done before and what is missing. The police, an insurer or a landlord then ask for the details.
+The police, an insurer or a landlord will ask for details. When you report an incident in German, give the facts in a fixed order: what happened, when, what you did before and what is missing.
 
 This page is the report afterwards, when the danger is over. Calling for help in the moment (*Hilfe!*, 110, 112) is in [Get help in an emergency](#a1-how-to-get-help-in-an-emergency) {level}`A1`. The story in order is in [Tell past events in order](#b1-how-to-tell-past-events-in-order).
 

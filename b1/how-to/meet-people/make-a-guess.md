@@ -14,7 +14,7 @@ myst:
 (b1-how-to-make-a-guess)=
 # Make a guess
 
-To make a guess in German, a verb or a small word says what is probably true. A second small word says how sure the speaker is.
+When you make a guess in German, a verb or a small word says what is probably true. A second small word says how sure you are.
 
 [*Ich glaube …*](#a1-how-to-say-what-you-think) {level}`A1` is the everyday guess. B1 adds more exact phrases for the same job. The speaker does not know the answer and the phrase says how close to certain the guess is.
 

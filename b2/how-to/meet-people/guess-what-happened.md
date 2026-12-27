@@ -14,7 +14,7 @@ myst:
 (b2-how-to-guess-what-happened)=
 # Guess what happened
 
-To guess what happened in German, a speaker picks a modal verb for how sure the guess is. The verb of the event goes in the perfect infinitive. *Sie muss den Zug verpasst haben* is a sure guess. *Sie könnte den Zug verpasst haben* is only a possibility. After that, a few fixed phrases look for the cause or follow the guess to its result.
+To guess what happened in German, pick a modal verb for how sure you are and put the event verb in the perfect infinitive. *Sie muss den Zug verpasst haben* is sure, *Sie könnte …* only possible.
 
 Guesses about now, *Das wird wohl so sein* and *Das könnte … sein*, are in [Make a guess](#b1-how-to-make-a-guess) {level}`B1`. The forms are explained in [Guesses & claims](#b2-grammar-verbs-subjektive-modalverben-assumptions). This page is about using them.
 

@@ -14,7 +14,7 @@ myst:
 (b2-how-to-deal-with-an-accident)=
 # Deal with an accident
 
-To deal with an accident in German, the steps come in order. The scene is secured and details are exchanged. Then each side says exactly what happened, describes the damage and leaves the question of fault open. This page is for a minor accident with a car or a bike, where nobody is badly hurt.
+After a minor accident, the steps come in order when you deal with an accident in German. Secure the scene, exchange details, then say what happened and describe the damage while you leave the question of fault open.
 
 Asking whether someone is hurt and calling for help are in [Get help in an emergency](#a1-how-to-get-help-in-an-emergency) {level}`A1`. The report to the police or an insurer is in [Report an incident](#b1-how-to-report-an-incident) {level}`B1`.
 

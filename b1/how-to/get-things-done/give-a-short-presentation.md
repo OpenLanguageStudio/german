@@ -14,7 +14,7 @@ myst:
 (b1-how-to-give-a-short-presentation)=
 # Give a short presentation
 
-To give a presentation in German, a few fixed phrases carry the whole talk: the opening, the outline, the points, the close and the questions. A talk of a few minutes at a course or at work needs nothing more.
+A few fixed phrases carry the whole talk when you give a presentation in German. They are the opening, the outline, the points, the close and the questions. A talk of a few minutes needs nothing more.
 
 Giving an opinion on a point is in [Give an opinion](#b1-how-to-give-an-opinion). Reacting in a discussion afterwards is in [Join a discussion](#b1-how-to-join-a-discussion).
 

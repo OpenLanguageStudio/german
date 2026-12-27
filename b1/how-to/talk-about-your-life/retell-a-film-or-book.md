@@ -14,7 +14,7 @@ myst:
 (b1-how-to-retell-a-film-or-book)=
 # Retell a film or book
 
-To retell a film in German, the speaker says what it is about, tells the plot and gives a verdict. A book works the same way and each part has fixed phrases.
+When you retell a film in German, you say what it is about, tell the plot and give a verdict. A book works the same way and each part has fixed phrases.
 
 The plot is told in the present tense, whatever tense the book or film uses. The story of what happened to the speaker is a different task: [Tell a story](#b1-how-to-tell-past-events-in-order) uses the Präteritum.
 

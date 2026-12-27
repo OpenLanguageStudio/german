@@ -15,7 +15,7 @@ myst:
 (b2-grammar-wortstellung-im-satz)=
 # Middle field & first position
 
-In a German main clause the middle field, the part between the two verb parts, follows a favourite order. The part before the verb is chosen to link back or to stress. This page covers both.
+In a German main clause the middle field, the part between the two verb parts, follows a favourite order. The part before the verb is chosen to link back or to stress. Both follow a pattern.
 
 At A1 the verb took second place and a second verb part went to the end, which made a {term}`sentence bracket`. At B2 the interest is in everything inside the bracket, the {term}`middle field` (*Mittelfeld*). Its order is a strong tendency, not a law: the part with the news goes late and a stressed part can break the pattern. The part before the verb is the *Vorfeld*, which holds exactly one element. For example,
 

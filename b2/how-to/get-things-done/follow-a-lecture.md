@@ -14,9 +14,9 @@ myst:
 (b2-how-to-follow-a-lecture)=
 # Follow a lecture
 
-To follow a lecture in German, the listener catches the signals that mark its structure. A speaker says where the talk is going, defines a word, gives an example, stresses a point, steps aside and sums up.
+When you follow a lecture in German, you catch the signals that mark its structure. The speaker says where the talk is going, defines a word, gives an example, stresses a point, steps aside and sums up.
 
-At university or at work, the thread is easy to lose in a talk of forty minutes. The phrases on this page are the markers a listener catches. They are mostly formal speech, so the examples use *Sie*. The speaker's side is in [Give a talk](#b2-how-to-give-a-talk).
+At university or at work, the thread is easy to lose in a talk of forty minutes. The phrases below are the markers you listen for. They are mostly formal speech, so the examples use *Sie*. The speaker's side is in [Give a talk](#b2-how-to-give-a-talk).
 
 ## Structure signals
 

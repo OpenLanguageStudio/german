@@ -14,9 +14,9 @@ myst:
 (b1-how-to-organise-an-event-together)=
 # Organise an event together
 
-To organise an event in German, a group has to settle several points: the date, the place, the food, who does what. The talk follows a pattern: list what is open, weigh the options, object with a reason and agree on a compromise.
+A group has to settle several points when you organise an event in German: the date, the place, the food and who does what. The talk follows a pattern of listing what is open, weighing options, objecting with a reason and agreeing on a compromise.
 
-This page covers that pattern. Making a first suggestion (*Wir könnten …*, *Wie wäre es, wenn …?*) is in [Plan an activity together](#a2-how-to-plan-an-activity-together) {level}`A2`.
+Making a first suggestion (*Wir könnten …*, *Wie wäre es, wenn …?*) is in [Plan an activity together](#a2-how-to-plan-an-activity-together) {level}`A2`.
 
 ## Listing what's open
 

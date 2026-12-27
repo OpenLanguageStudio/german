@@ -14,7 +14,7 @@ myst:
 (b2-how-to-say-what-an-experience-meant)=
 # Say what an experience meant
 
-To say what an experience meant in German, a speaker explains how much it mattered, what changed, what it taught and how it looks now. This is the step beyond telling what happened. A move, a job, an illness or a year abroad gets a meaning.
+When you say what an experience meant in German, you explain how much it mattered, what changed, what it taught and how it looks now. A move, a job, an illness or a year abroad gets a meaning.
 
 Feelings about an event, *Ich bin stolz auf …* and *Ich bin enttäuscht von …*, are in [Share your feelings](#b1-how-to-share-your-feelings) {level}`B1`. The funny version of a story is in [Tell an anecdote](#b2-how-to-tell-an-anecdote). The same words help in a job interview, which is covered in [Have a job interview](#b2-how-to-have-a-job-interview).
 

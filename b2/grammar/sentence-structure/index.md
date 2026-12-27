@@ -7,7 +7,7 @@ html_theme.sidebar_secondary.remove:
 
 B2 sentences join clauses with connectors for conditions, contrasts, comparisons and the way something is done. Every connector sends the verb to a predictable place.
 
-This section holds the B2 connectors and the relative clauses with *wer* and *was* and this page shows the connectors by what they say and where the verb goes.
+The B2 connectors are grouped below by what they say and where the verb goes, with the relative clauses with *wer* and *was*.
 
 ## B2 connectors by meaning
 

@@ -7,7 +7,7 @@ html_theme.sidebar_secondary.remove:
 
 Reports, formal letters, news and lectures use a style of their own, built with nouns more than verbs.
 
-This section holds the five tools of that style and this page shows what they do to one statement.
+Five tools build that style, shown here on one statement.
 
 ## One statement, two styles
 

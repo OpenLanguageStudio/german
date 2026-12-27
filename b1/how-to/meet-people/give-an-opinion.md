@@ -14,7 +14,7 @@ myst:
 (b1-how-to-give-an-opinion)=
 # Give an opinion
 
-To give an opinion in German at B1, a clear opener and a reason are enough. A few set phrases do the first job and a few connectors do the second.
+When you give an opinion in German at B1, a clear opener and a reason are enough. A few set phrases do the first job and a few connectors do the second.
 
 [*Ich finde …*](#a1-how-to-say-what-you-think) {level}`A1` and *Ich glaube …* still work everywhere. The phrases here make a view sound considered. The opener decides where the verb goes and each reason has its own connector.
 

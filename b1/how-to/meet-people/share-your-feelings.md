@@ -14,7 +14,7 @@ myst:
 (b1-how-to-share-your-feelings)=
 # Share your feelings
 
-To talk about feelings in German, the feeling is named first. At B1 the reason is added too and for most feelings it needs a preposition.
+When you talk about feelings in German, you name the feeling first. At B1 you add the reason too. For most feelings it needs a preposition.
 
 [*Ich bin traurig*](#a1-how-to-say-how-you-feel) {level}`A1` and *Ich bin müde* name a feeling by itself. A feeling with a cause takes a [fixed preposition](#b1-grammar-verben-mit-praepositionen): *Ich freue mich auf* the weekend, *Ich habe Angst vor* the exam. When the cause has a verb of its own, the preposition stays but changes shape.
 

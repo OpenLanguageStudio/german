@@ -17,7 +17,7 @@ myst:
 
 A noun-verb phrase pairs a noun with a verb to say one thing, such as *eine Entscheidung treffen* (make a decision).
 
-In a {term}`noun-verb phrase` the noun carries the meaning and the verb adds little. English says "make a decision", but German takes *treffen* and never *machen*. English cannot predict the pair, so each phrase is learned as vocabulary. The [first noun-verb phrases](#b1-vocabulary-noun-verb-phrases-noun-verb-phrases-1) {level}`B1` and the B2 packs [2](#b2-vocabulary-noun-verb-phrases-noun-verb-phrases-2), [3](#b2-vocabulary-noun-verb-phrases-noun-verb-phrases-3) and [4](#b2-vocabulary-noun-verb-phrases-noun-verb-phrases-4) list them. This page shows how they behave. For example,
+In a {term}`noun-verb phrase` the noun carries the meaning and the verb adds little. English says "make a decision", but German takes *treffen* and never *machen*. English cannot predict the pair, so each phrase is learned as vocabulary. The [first noun-verb phrases](#b1-vocabulary-noun-verb-phrases-noun-verb-phrases-1) {level}`B1` and the B2 packs [2](#b2-vocabulary-noun-verb-phrases-noun-verb-phrases-2), [3](#b2-vocabulary-noun-verb-phrases-noun-verb-phrases-3) and [4](#b2-vocabulary-noun-verb-phrases-noun-verb-phrases-4) list them. For example,
 
 :::{ol-examples}
 :presenters: sam

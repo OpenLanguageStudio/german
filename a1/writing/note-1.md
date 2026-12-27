@@ -14,7 +14,7 @@ myst:
 (a1-writing-note-1)=
 # Leaving a note
 
-Leaving a note at home in German means answering two questions: where is the writer and when will they be back? A request or a piece of news can follow.
+When you leave a note at home in German, answer two questions: where are you and when will you be back? A request or a piece of news can follow.
 
 A *Zettel* (note) is for people who share a home: a family or flatmates. It uses *du* or *ihr* for two or more people. There is no fixed greeting: a name, *Hallo* or *Guten Morgen* is enough. The first name goes at the bottom, often after *Bis später!* The sentences are short and full. Clock times are exact, because the reader plans their own day with them ([Telling the time](#a1-how-to-tell-the-time-and-day)).
 

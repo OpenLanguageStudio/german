@@ -14,7 +14,7 @@ myst:
 (b2-how-to-report-what-others-said)=
 # Report what others said
 
-To report what others said in German, a speaker chooses a verb that matches how the speaker stands to the statement. A second choice is the form: the indicative in everyday talk, the Konjunktiv I in careful and written reporting. Hearsay has its own pair, *soll … haben* and *will … haben*.
+When you report what others said in German, you choose a verb that matches how you stand to the statement. A second choice is the form: the indicative in everyday talk, the Konjunktiv I in careful and written reporting.
 
 Passing on a simple message, *Er hat gesagt, dass …* and *Du sollst … zurückrufen*, is in [Take and pass on a message](#a2-how-to-take-and-pass-on-a-message) {level}`A2`. The forms of the Konjunktiv I are in [Indirect speech](#b2-grammar-indirekte-rede).
 

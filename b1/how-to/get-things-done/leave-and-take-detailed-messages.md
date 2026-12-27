@@ -14,7 +14,7 @@ myst:
 (b1-how-to-leave-and-take-detailed-messages)=
 # Leave and take detailed messages
 
-To leave a voicemail in German with several points, it helps to count them aloud and to say how to be reached. To take a phone message with several points, the listener repeats it back and checks it.
+When you leave a voicemail in German with several points, count them aloud and say how to reach you. When you take a phone message with several points, repeat it back and check it.
 
 A short message (*Hier ist die Mailbox von …*, *Bitte rufen Sie mich zurück*) is in [Make a phone call](#a1-how-to-make-a-phone-call) {level}`A1`. Passing a message on to someone else is in [Take and pass on a message](#a2-how-to-take-and-pass-on-a-message) {level}`A2`.
 

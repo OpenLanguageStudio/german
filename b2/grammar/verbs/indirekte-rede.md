@@ -17,7 +17,7 @@ myst:
 
 Indirect speech (*Indirekte Rede*) passes on what someone said, without saying that it is true. News, reports and formal writing mark it with the Konjunktiv I.
 
-The {term}`Konjunktiv I` tells the reader that the words belong to someone else. A journalist who writes *Der Minister sagt, er sei krank* reports a claim and does not vouch for it. In speech, people mostly use the indicative instead. This page covers both, starting with the written forms, as in the following example,
+The {term}`Konjunktiv I` tells the reader that the words belong to someone else. A journalist who writes *Der Minister sagt, er sei krank* reports a claim and does not vouch for it. In speech, people mostly use the indicative instead. Both appear below, starting with the written forms, as in the following example,
 
 :::{ol-examples}
 :presenters: emilia

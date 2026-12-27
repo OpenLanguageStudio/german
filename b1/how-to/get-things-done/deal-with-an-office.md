@@ -14,9 +14,9 @@ myst:
 (b1-how-to-deal-with-an-office)=
 # Deal with an office
 
-To deal with an office in German, three things are needed: finding out what is required, understanding the answer and following up later. The language of an office is formal and long and it often uses the passive. The aim here is to understand it and to answer in short, simple sentences.
+When you deal with an office in German, you have three jobs: find out what is required, understand the answer and follow up later. Office language is formal and often passive, so the aim is to understand it and reply in short, simple sentences.
 
-An office (*die Behörde*) is any public body: the immigration office, the registration office, the tax office. Everything on this page uses *Sie*.
+An office (*die Behörde*) is any public body: the immigration office, the registration office, the tax office. Use *Sie* throughout.
 
 ## Asking what's needed
 

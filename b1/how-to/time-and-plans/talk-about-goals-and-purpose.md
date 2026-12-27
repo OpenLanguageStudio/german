@@ -14,7 +14,7 @@ myst:
 (b1-how-to-talk-about-goals-and-purpose)=
 # Talk about goals and hopes
 
-To talk about goals in German, a few fixed phrases cover a goal, a hope and the steps in between. Most of them are followed by *zu* and an infinitive.
+A few fixed phrases cover a goal, a hope and the steps in between when you talk about goals in German. Most of them are followed by *zu* and an infinitive.
 
 The A1 phrases *Ich möchte …* and *Ich will …* are in [Talk about your plans](#a1-how-to-talk-about-your-plans) {level}`A1`. The purpose of an action (*um … zu*, *damit*) is in [Explain a choice](#a2-how-to-explain-a-choice) {level}`A2`.
 

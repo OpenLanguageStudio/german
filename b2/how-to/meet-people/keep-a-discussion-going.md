@@ -14,7 +14,7 @@ myst:
 (b2-how-to-keep-a-discussion-going)=
 # Keep a discussion going
 
-To keep a discussion going in German, a speaker needs six moves. They are gaining time, picking up a point, checking its meaning, bringing others in, steering back and summing up. Each move has a few fixed phrases.
+Six moves help you keep a discussion going in German, each with a few fixed phrases. They are gaining time, picking up a point, checking its meaning, bringing others in, steering back and summing up.
 
 Getting a turn and interrupting, *Darf ich kurz etwas dazu sagen?* and *Lass mich bitte ausreden*, are in [Join a discussion](#b1-how-to-join-a-discussion) {level}`B1`. Agreeing and disagreeing is in [Disagree politely](#b2-how-to-disagree-politely).
 

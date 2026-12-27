@@ -14,7 +14,7 @@ myst:
 (b2-how-to-take-part-in-a-meeting)=
 # Take part in a meeting
 
-To take part in a meeting in German, listening is not enough. Each person reports where their work stands, raises concerns, cuts in at the right moment and agrees who does what by when.
+Listening is not enough when you take part in a meeting in German. You report where your work stands, raise concerns, cut in at the right moment and agree who does what by when.
 
 Here the aim is to move the work along in a team meeting or a project call. Teams in Germany often say *du*, so the notes say where a form changes. The basics are in [Plan an activity together](#a2-how-to-plan-an-activity-together) {level}`A2` (*Wer kümmert sich um …?*) and [Join a discussion](#b1-how-to-join-a-discussion) {level}`B1` (*Darf ich Sie kurz unterbrechen?*).
 
