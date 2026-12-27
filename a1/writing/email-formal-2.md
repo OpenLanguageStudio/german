@@ -163,7 +163,7 @@ Lukas Berger
 :::{admonition} Common mistakes
 :class: caution
 
-- *Seit* with the wrong ending: *seit* takes the [dative](#a1-grammar-prepositions-dativ-praepositionen), so a plural time span ends in *-n*. It is *seit drei Tage**n***.
+- *\*seit drei Tage* → seit drei Tage**n**: *seit* takes the [dative](#a1-grammar-prepositions-dativ-praepositionen) so a plural time span ends in *-n*.
 :::
 
 ## Related articles

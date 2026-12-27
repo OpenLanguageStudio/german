@@ -28,7 +28,7 @@ To spell a name in German, the letters are said one by one. The speaker also nam
 
 ## Saying the letters
 
-Most consonants sound close to English. The vowels do not, and a few consonants catch English speakers out.
+Most consonants sound close to English. The vowels do not and a few consonants catch English speakers out.
 
 | Letter | Notes |
 |---|---|
@@ -44,7 +44,7 @@ Most consonants sound close to English. The vowels do not, and a few consonants 
 The four extra letters are *ä*, *ö* and *ü*, each a vowel with an umlaut, and *ß*, called *Eszett* (a sharp *s*).
 
 :::{culture-note}
-On the phone, Germans tie letters to first names: *A wie Anton*, *B wie Berta*, *S wie Samuel*. A newer standard (DIN 5009, revised in 2022) uses cities instead, such as *A wie Aachen* and *B wie Berlin*. Both are understood, and many people still use the old names.
+On the phone, Germans tie letters to first names: *A wie Anton*, *B wie Berta*, *S wie Samuel*. A newer standard (DIN 5009, revised in 2022) uses cities instead, such as *A wie Aachen* and *B wie Berlin*. Both are understood and many people still use the old names.
 :::
 
 :::{audio-examples}
@@ -261,18 +261,18 @@ Ja, genau. Doppel-T am Ende.
 :::{admonition} Key points
 :class: note
 
-- *Wie schreibt man das?* asks for a spelling, and *Ich buchstabiere* starts one.
-- German *E* sounds like English *A*, and *I* like English *E*. *W* is "vay", *V* is "fow", *Z* is "tset".
+- *Wie schreibt man das?* asks for a spelling and *Ich buchstabiere* starts one.
+- German *E* sounds like English *A* and *I* like English *E*. *W* is "vay", *V* is "fow", *Z* is "tset".
 - *Ä*, *ö*, *ü* and *ß* are letters of their own, so the spelling names them.
-- *Doppel-T* gives a double letter, and *T wie Theodor* makes a letter clear on the phone.
+- *Doppel-T* gives a double letter and *T wie Theodor* makes a letter clear on the phone.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Saying *E* and *I* with their English names: German *E* is "ay" and *I* is "ee". An English "ee" for *E* is heard as **I**.
-- Saying "double-u" for *W*: the German name is **"vay"**, and a German listener may not recognise "double-u" at all.
-- Leaving out the umlaut: *ü* is a letter of its own, so *Müller* is **M, Ü, Doppel-L, E, R**. Without *Ü* it becomes a different name.
+- *\*"ee" for E.* → **"ay"** for E: an English "ee" for *E* is heard as *I*.
+- *\*"double-u" for W.* → **"vay"** for W: a German listener may not recognise "double-u" at all.
+- *\*Muller: M, U, Doppel-L, E, R.* → Müller: M, **Ü**, Doppel-L, E, R: *ü* is a letter of its own.
 :::
 
 ## Related articles

@@ -28,7 +28,7 @@ The teens are built as in English: *dreizehn* is "three-ten", like *thirteen*. F
 
 ## Counting to a hundred
 
-To count in German, start with 0 to 12: each of these numbers is its own word. The teens add *zehn* to the unit, and most tens end in *-zig*.
+To count in German, start with 0 to 12: each of these numbers is its own word. The teens add *zehn* to the unit and most tens end in *-zig*.
 
 | Phrase | Notes |
 |---|---|
@@ -126,7 +126,7 @@ tausend
 | {stack}`zweitausend… \| two thousand …` | years from 2000 on go in thousands |
 | {stack}`… Euro … \| … euros …` | a price: *drei Euro fünfzig* is 3,50 € |
 
-Years in German are said in hundreds before 2000: 1985 is *neunzehnhundertfünfundachtzig* (nineteen hundred and eighty-five), where English says "nineteen eighty-five". From 2000 on, it is a thousand plus the rest: 2015 is *zweitausendfünfzehn*. Prices come up again in [Shop and pay](#a1-how-to-shop-and-pay), and more personal details in [Give your personal details](#a1-how-to-give-your-personal-details).
+Years in German are said in hundreds before 2000: 1985 is *neunzehnhundertfünfundachtzig* (nineteen hundred and eighty-five), where English says "nineteen eighty-five". From 2000 on, it is a thousand plus the rest: 2015 is *zweitausendfünfzehn*. Prices come up again in [Shop and pay](#a1-how-to-shop-and-pay) and more personal details in [Give your personal details](#a1-how-to-give-your-personal-details).
 
 :::{audio-examples}
 :track: a1/how-to/count-and-give-numbers-in-use
@@ -199,10 +199,10 @@ Das Brot kostet drei Euro fünfzig.
 :::{admonition} Common mistakes
 :class: caution
 
-- Putting the ten first: past twenty, the unit comes first, joined by *und*. It is **einundzwanzig**, not *zwanzigeins*.
-- Keeping the *s* of *eins*: inside a number *eins* becomes *ein*. It is **einundzwanzig**.
-- Keeping the full unit in 16 and 17: the teens drop letters. It is **sechzehn** and **siebzehn**.
-- Putting *in* before a year: a year stands alone or follows *im Jahr*. It is **2015** or **im Jahr 2015**.
+- *\*zwanzigeins.* → **einundzwanzig**: past twenty the unit comes first, joined by *und*.
+- *\*einsundzwanzig.* → **einundzwanzig**: inside a number *eins* becomes *ein*.
+- *\*sechszehn and siebenzehn.* → **sechzehn** and **siebzehn**: the teens drop letters.
+- *\*in 2015.* → **2015** or **im Jahr 2015**: a year stands alone or follows *im Jahr*.
 :::
 
 ## Related articles

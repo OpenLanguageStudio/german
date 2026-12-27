@@ -14,7 +14,7 @@ myst:
 (a1-how-to-introduce-yourself)=
 # Introduce yourself
 
-Introducing yourself in German takes a handful of short sentences: a name, where someone comes from, where they live, and sometimes age and languages. The same few questions then go back the other way.
+Introducing yourself in German is a few short sentences: a name, where someone comes from, where they live, and sometimes age and languages. The same few questions then go back the other way.
 
 Who is listening decides the questions. Adults met for the first time, staff in offices and shops, and new colleagues get the formal *Sie*. Friends, family, children and other people in a course get the informal *du*. The sentences about oneself stay the same either way. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers the choice in full.
 
@@ -104,7 +104,7 @@ Freut mich auch.
 
 ## Asking back
 
-Each question starts with a question word, *wie* (how), *woher* (where from) or *wo* (where), and the verb comes next. [Questions](#a1-grammar-sentence-structure-fragen) has the full set and the word order. With *Sie* the verb ends in *-en*, and with *du* it ends in *-st*.
+Each question starts with a question word, *wie* (how), *woher* (where from) or *wo* (where), and the verb comes next. [Questions](#a1-grammar-sentence-structure-fragen) has the full set and the word order. With *Sie* the verb ends in *-en* and with *du* it ends in *-st*.
 
 :::::{tab-set}
 
@@ -196,15 +196,15 @@ Ich wohne in Lichtenberg. Und du?
 - *Ich bin …* and *Ich heiße …* both give a name. *Ich komme aus …*, *Ich wohne in …* and *Ich spreche …* give the rest.
 - The questions start with *wie*, *woher* or *wo*, or simply *Und Sie?* or *Und du?*
 - *Sie* is for adults met for the first time, *du* for friends and people in a course. The sentences about yourself don't change.
-- *Freut mich* answers an introduction, and *Mich auch* answers *Freut mich*.
+- *Freut mich* answers an introduction and *Mich auch* answers *Freut mich*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Giving origin with *von*: where someone comes from takes *aus*. It is Ich komme **aus** England.
-- Asking about origin with *wo*: *wo* asks where someone is, *woher* where they come from, as [Questions](#a1-grammar-sentence-structure-fragen) shows. It is **Woher** kommst du?
-- Leaving out a country's article: a few countries keep it, such as *die Türkei* and *die Ukraine*. [Countries and languages](#a1-topics-countries-and-languages-index) gives each country with its article. It is Ich komme aus **der** Ukraine.
+- *\*Ich komme von England.* → Ich komme **aus** England: where you come from takes *aus*.
+- *\*Wo kommst du?* → **Woher** kommst du?: *wo* asks where someone is and [*woher*](#a1-grammar-sentence-structure-fragen) where they come from.
+- *\*Ich komme aus Ukraine.* → Ich komme aus **der** Ukraine: a few [countries](#a1-topics-countries-and-languages-index) keep their article, such as *die Türkei* and *die Ukraine*.
 :::
 
 ## Related articles

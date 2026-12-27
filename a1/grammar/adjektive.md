@@ -137,7 +137,7 @@ Das ist nicht schlecht.
 :::{admonition} Common mistakes
 :class: caution
 
-- Adding an ending after *sein*. After *sein* an adjective keeps its dictionary form: *Das Zimmer ist **groß**.*
+- *\*Das Zimmer ist großes.* → Das Zimmer ist **groß**: after *sein* an adjective keeps its dictionary form.
 :::
 
 ## Related articles

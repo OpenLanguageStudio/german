@@ -168,7 +168,7 @@ Meine Tochter spricht sehr gut Deutsch.
 
 ## Asking a learner
 
-People in a German course usually say *du* to each other, so the questions here use *du*. *Wie lange lernst du schon Deutsch?* is the usual question, with *schon* (already) after the verb. A compliment such as *Du sprichst aber gut Deutsch!* comes often too, and *Danke!* is enough as an answer. With *Sie*, only the verb ending and the word for "you" change: *Wie lange lernen Sie schon Deutsch?*
+People in a German course usually say *du* to each other, so the questions here use *du*. *Wie lange lernst du schon Deutsch?* is the usual question, with *schon* (already) after the verb. A compliment such as *Du sprichst aber gut Deutsch!* comes often too and *Danke!* is enough as an answer. With *Sie*, only the verb ending and the word for "you" change: *Wie lange lernen Sie schon Deutsch?*
 
 <!-- OL-W8 bent: du only here; learners say du in a course and the track is du only (Sam, flag #12, 2026-12-17) -->
 :::{ol-examples}
@@ -263,8 +263,8 @@ Du sprichst aber gut Deutsch!
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *studieren* for a language course: *studieren* is only for a degree at university. A learner in a course says Ich **lerne** Deutsch.
-- Using *für* and the past for "have been learning for": German uses [*seit*](#a1-grammar-prepositions-temporale-praepositionen) and the present. It is Ich **lerne seit** drei Monaten Deutsch.
+- *\*Ich studiere Deutsch.* → Ich **lerne** Deutsch: *studieren* is only for a degree at university so a learner in a course says *lernen*.
+- *\*Ich habe für drei Monate Deutsch gelernt.* → Ich **lerne seit** drei Monaten Deutsch: German uses [*seit*](#a1-grammar-prepositions-temporale-praepositionen) and the present for "have been learning for".
 :::
 
 ## Related articles

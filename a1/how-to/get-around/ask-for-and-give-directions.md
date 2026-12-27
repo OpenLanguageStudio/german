@@ -16,7 +16,7 @@ myst:
 
 Asking for directions in German takes *Entschuldigung* and one of two questions, *Wo ist …?* or *Wie komme ich zum …?* The answers come back in a handful of words: *geradeaus*, *links*, *rechts* and a landmark.
 
-Asking is the easy half. The answer arrives at full speed, often with a pointing hand, so the real skill is catching those few words and checking them back. Strangers in the street usually say *Sie* to each other. The one who helps gets a thank-you, and *Gern geschehen* is the usual reply.
+Asking is the easy half. The answer arrives at full speed, often with a pointing hand, so the real skill is catching those few words and checking them back. Strangers in the street usually say *Sie* to each other. The one who helps gets a thank-you and *Gern geschehen* is the usual reply.
 
 :::{admonition} When to use it
 :class: note
@@ -201,17 +201,17 @@ Bitte schön!
 :::{admonition} Key points
 :class: note
 
-- *Entschuldigung* opens the question. *Wo ist …?* names the place, and *Wie komme ich zum / zur …?* asks for the route.
+- *Entschuldigung* opens the question. *Wo ist …?* names the place and *Wie komme ich zum / zur …?* asks for the route.
 - The answers use *geradeaus*, *links* and *rechts*, usually with *Gehen Sie …* or *Nehmen Sie …*
-- *Ist das weit?* checks the distance, and *Wie bitte?* brings back a word that went past.
-- *Vielen Dank* closes, and *Gern geschehen* comes back.
+- *Ist das weit?* checks the distance and *Wie bitte?* brings back a word that went past.
+- *Vielen Dank* closes and *Gern geschehen* comes back.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Keeping the article of the dictionary form after *zu*: *zu* is one of the [dative prepositions](#a1-grammar-prepositions-dativ-praepositionen), so *der Bahnhof* becomes *zum Bahnhof*. It is Wie komme ich **zum** Bahnhof?
-- Translating "Excuse me" as *Entschuldigen Sie mich*: that asks to be excused, for example when leaving a table. A question to a stranger opens with **Entschuldigung** or **Entschuldigen Sie**.
+- *\*Wie komme ich zu der Bahnhof?* → Wie komme ich **zum** Bahnhof?: *zu* is one of the [dative prepositions](#a1-grammar-prepositions-dativ-praepositionen), so *der Bahnhof* becomes *zum Bahnhof*.
+- *\*Entschuldigen Sie mich.* → **Entschuldigung**: *Entschuldigen Sie mich* asks to be excused, so a question to a stranger opens with *Entschuldigung* or *Entschuldigen Sie*.
 :::
 
 ## Related articles

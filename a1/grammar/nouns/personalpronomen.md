@@ -28,7 +28,7 @@ German {term}`pronouns <pronoun>` change depending on their role in the sentence
 : I visit him.
 :::
 
-The two people swap roles, and their pronouns change with them. The one who visits is *er* or *ich*, and the one visited is *ihn* or *mich*. A1 uses three cases: the {term}`nominative <nominative case>`, the {term}`accusative <accusative case>` and the {term}`dative <dative case>`.
+The two people swap roles and their pronouns change with them. The one who visits is *er* or *ich* and the one visited is *ihn* or *mich*. A1 uses three cases: the {term}`nominative <nominative case>`, the {term}`accusative <accusative case>` and the {term}`dative <dative case>`.
 
 :::{admonition} Prerequisites
 :class: note
@@ -142,7 +142,7 @@ Die Jacke ist schön. Ich nehme sie.
 :::{subtitle} Personalpronomen im Dativ
 :::
 
-In the {term}`dative <dative case>`, *ich* and *du* become *mir* and *dir*. The third person takes the endings of the [dative article](#a1-grammar-cases-dativ). *Ihm* "him, it" ends like *dem* and *ihr* "her" like *der*. *Ihnen* "them" and the polite *Ihnen* end like the plural *den*. *Uns* and *euch* are the same as in the accusative. At A1 they come mostly in fixed phrases. *Wie geht es dir?* is the way to [say how someone feels](#a1-how-to-say-how-you-feel), and *Kannst du mir helfen?* is the way to [ask for help](#a1-how-to-ask-for-help-and-clarification). *Das gefällt mir* helps to [talk about likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes).
+In the {term}`dative <dative case>`, *ich* and *du* become *mir* and *dir*. The third person takes the endings of the [dative article](#a1-grammar-cases-dativ). *Ihm* "him, it" ends like *dem* and *ihr* "her" like *der*. *Ihnen* "them" and the polite *Ihnen* end like the plural *den*. *Uns* and *euch* are the same as in the accusative. At A1 they come mostly in fixed phrases. *Wie geht es dir?* is the way to [say how someone feels](#a1-how-to-say-how-you-feel) and *Kannst du mir helfen?* is the way to [ask for help](#a1-how-to-ask-for-help-and-clarification). *Das gefällt mir* helps to [talk about likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes).
 
 :::{audio-examples}
 :track: a1/grammar/personalpronomen-dativ
@@ -196,7 +196,7 @@ Das Essen schmeckt uns.
 :::{subtitle} she, they or you
 :::
 
-The same word has three meanings. Small *sie* is "she" or "they", and *Sie* with a capital letter is the polite "you", for one person or several. The verb ending separates "she" from the other two,
+The same word has three meanings. Small *sie* is "she" or "they" and *Sie* with a capital letter is the polite "you", for one person or several. The verb ending separates "she" from the other two,
 
 :::{ol-examples}
 :presenters: maria
@@ -207,7 +207,7 @@ The same word has three meanings. Small *sie* is "she" or "they", and *Sie* with
 : They live in Freiburg. / You live in Freiburg.
 :::
 
-"They" and the polite "you" take the same verb form. In writing only the capital letter tells them apart, and in speech only the situation. At the start of a sentence even the capital letter doesn't help. The polite *Sie* keeps its capital in every case: *Sie*, *Sie*, *Ihnen*. When to say *Sie* and when *du* is a [choice between du and Sie](#a1-how-to-choose-between-du-and-sie).
+"They" and the polite "you" take the same verb form. In writing only the capital letter tells them apart and in speech only the situation. At the start of a sentence even the capital letter doesn't help. The polite *Sie* keeps its capital in every case: *Sie*, *Sie*, *Ihnen*. When to say *Sie* and when *du* is a [choice between du and Sie](#a1-how-to-choose-between-du-and-sie).
 
 ## *man*
 

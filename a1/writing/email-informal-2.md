@@ -78,7 +78,7 @@ Max
 Deniz reads the email at work in the café. He writes back the same evening.
 :::
 
-Deniz says yes in his second sentence, right after the thanks. Then he answers each point of the invitation: the time, the extra guest and the food. *Ich bringe … mit* offers something for the party, and *Brauchst du noch etwas?* leaves the host room to ask for more.
+Deniz says yes in his second sentence, right after the thanks. Then he answers each point of the invitation: the time, the extra guest and the food. *Ich bringe … mit* offers something for the party and *Brauchst du noch etwas?* leaves the host room to ask for more.
 
 :::{audio-examples}
 :track: a1/writing/email-informal-2-reply
@@ -128,8 +128,8 @@ Deniz
 :::{admonition} Common mistakes
 :class: caution
 
-- The verb after the subject at the start: *Natürlich ich komme gern.* The verb comes second, before the subject: *Natürlich komme ich gern* (learn more in [Word order](#a1-grammar-sentence-structure-wortstellung)).
-- *Mitbringen* in one piece: *Ich mitbringe Kaffee.* In a sentence *mit* goes to the end: *Ich bringe Kaffee mit* (learn more in [Separable verbs](#a1-grammar-verbs-trennbare-verben)).
+- *\*Natürlich ich komme gern.* → Natürlich **komme ich** gern: the verb comes second before the subject, as [word order](#a1-grammar-sentence-structure-wortstellung) explains.
+- *\*Ich mitbringe Kaffee.* → Ich bringe Kaffee **mit**: *mit* goes to the end of the sentence, as [separable verbs](#a1-grammar-verbs-trennbare-verben) explain.
 :::
 
 ## Related articles

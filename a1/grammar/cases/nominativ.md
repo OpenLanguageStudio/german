@@ -40,7 +40,7 @@ The train, the woman and the child each do the action of their sentence, so each
 
 ## The case of the subject
 
-The nominative marks the {term}`subject`: the person or thing that does the action, or that the sentence is about. The verb ending agrees with the subject, so a {term}`plural` subject takes a plural verb: *Das Kind schläft*, *Die Kinder schlafen*. The subject does not have to come first. After a time word, the verb comes second and the subject follows it,
+The nominative marks the {term}`subject`: the person or thing that does the action or that the sentence is about. The verb ending agrees with the subject, so a {term}`plural` subject takes a plural verb: *Das Kind schläft*, *Die Kinder schlafen*. The subject does not have to come first. After a time word, the verb comes second and the subject follows it,
 
 :::{ol-examples}
 :presenters: tobias
@@ -52,7 +52,7 @@ and *der* still shows that the teacher is the one who comes. [Word order](#a1-gr
 
 ## After *sein* and *heißen*
 
-*Sein* "be" and *heißen* "be called" do not take an {term}`object`. They link the subject to another noun that names the same person or thing, and that noun is in the nominative too,
+*Sein* "be" and *heißen* "be called" do not take an {term}`object`. They link the subject to another noun that names the same person or thing and that noun is in the nominative too,
 
 :::{ol-examples}
 :presenters: tobias
@@ -66,7 +66,7 @@ Herr Weber ist {subj}`mein` Nachbar.
 : My friend is called Roman.
 :::
 
-so *der Bahnhof* and *mein Nachbar* keep the base form, and the name after *heißen* names the subject, *mein Freund*. A masculine noun after *sein* never takes the *-en* of the [accusative](#a1-grammar-cases-akkusativ).
+so *der Bahnhof* and *mein Nachbar* keep the base form and the name after *heißen* names the subject, *mein Freund*. A masculine noun after *sein* never takes the *-en* of the [accusative](#a1-grammar-cases-akkusativ).
 
 :::{audio-examples}
 :track: a1/grammar/nominativ
@@ -149,8 +149,8 @@ Mein Freund heißt Roman.
 :::{admonition} Common mistakes
 :class: caution
 
-- **Accusative after *sein*.** *Sein* and *heißen* link two names for the same thing, so both stay in the nominative. *Das ist **der** Bahnhof.*
-- **Verb not matched to a plural subject.** The verb ending follows the subject, also when the subject comes after the verb. *Heute komm**en** die Kinder.*
+- *\*Das ist den Bahnhof.* → Das ist **der** Bahnhof: *sein* and *heißen* link two names for the same thing, so both stay in the nominative.
+- *\*Heute kommt die Kinder.* → Heute komm**en** die Kinder: the verb ending follows the subject, also when the subject comes after the verb.
 :::
 
 ## Related articles

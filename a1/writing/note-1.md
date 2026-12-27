@@ -14,9 +14,9 @@ myst:
 (a1-writing-note-1)=
 # Leaving a note
 
-Leaving a note at home in German means answering two questions: where is the writer, and when will they be back? A request or a piece of news can follow.
+Leaving a note at home in German means answering two questions: where is the writer and when will they be back? A request or a piece of news can follow.
 
-A *Zettel* (note) is for people who share a home: a family or flatmates. It uses *du*, or *ihr* for two or more people. There is no fixed greeting: a name, *Hallo* or *Guten Morgen* is enough. The first name goes at the bottom, often after *Bis später!* The sentences are short and full. Clock times are exact, because the reader plans their own day with them ([Telling the time](#a1-how-to-tell-the-time-and-day)).
+A *Zettel* (note) is for people who share a home: a family or flatmates. It uses *du* or *ihr* for two or more people. There is no fixed greeting: a name, *Hallo* or *Guten Morgen* is enough. The first name goes at the bottom, often after *Bis später!* The sentences are short and full. Clock times are exact, because the reader plans their own day with them ([Telling the time](#a1-how-to-tell-the-time-and-day)).
 
 ## Building blocks
 
@@ -34,7 +34,7 @@ A *Zettel* (note) is for people who share a home: a family or flatmates. It uses
 Lina, Tobias and their daughter Lana live in Neukölln. One busy Friday, Lina and Tobias hardly see each other and talk through notes on the kitchen table.
 :::
 
-Each note says where the writer is and when they will be back, and the next note answers it. Tobias reports that the shopping is done before he says where he is going. The last note looks ahead to the next morning, so it says *morgen früh* (tomorrow morning).
+Each note says where the writer is and when they will be back and the next note answers it. Tobias reports that the shopping is done before he says where he is going. The last note looks ahead to the next morning, so it says *morgen früh* (tomorrow morning).
 
 :::{audio-examples}
 :track: a1/writing/note-1
@@ -75,7 +75,7 @@ Tobias
 :::{admonition} Key points
 :class: note
 
-- Where the writer is, and when they will be back.
+- Where the writer is and when they will be back.
 - *Ich bin um … Uhr zurück*: the present tense for later today.
 - No fixed greeting; the first name at the bottom.
 :::
@@ -83,8 +83,8 @@ Tobias
 :::{admonition} Common mistakes
 :class: caution
 
-- *Halb sieben* for half past seven. *Halb sieben* is half an hour before seven: 6:30. Half past seven is *halb acht* (learn more in [Telling the time](#a1-how-to-tell-the-time-and-day)).
-- *Abholen* in one piece: *Ich abhole Lana um halb sieben.* In a sentence *ab* goes to the end: *Ich hole Lana um halb sieben ab* (learn more in [Separable verbs](#a1-grammar-verbs-trennbare-verben)).
+- *\*Halb sieben* for half past seven → **halb acht**: *halb sieben* is 6:30, as [telling the time](#a1-how-to-tell-the-time-and-day) explains.
+- *\*Ich abhole Lana um halb sieben.* → Ich hole Lana um halb sieben **ab**: *ab* goes to the end, as [separable verbs](#a1-grammar-verbs-trennbare-verben) explain.
 :::
 
 ## Related articles

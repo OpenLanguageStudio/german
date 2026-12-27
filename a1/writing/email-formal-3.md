@@ -14,9 +14,9 @@ myst:
 (a1-writing-email-formal-3)=
 # Emailing your landlord
 
-A formal email to a landlord, the *Vermieter*, reports that something in the flat is broken, asks for a new key or asks for permission. It needs only a few fixed phrases.
+A formal email to a landlord, the *Vermieter*, reports that something in the flat is broken, asks for a new key or asks for permission. A few fixed phrases cover it.
 
-The email has three parts: where the flat is, what is broken and what should happen. Something is *kaputt* (broken), or it *funktioniert nicht* (doesn't work). Many landlords own several flats, so the address and the floor come first. The email uses *Sie* from the greeting to the sign-off. Even a landlord who is friendly in person usually gets *Sehr geehrter Herr …* or *Sehr geehrte Frau …*.
+The email has three parts: where the flat is, what is broken and what should happen. Something is *kaputt* (broken) or it *funktioniert nicht* (doesn't work). Many landlords own several flats, so the address and the floor come first. The email uses *Sie* from the greeting to the sign-off. Even a landlord who is friendly in person usually gets *Sehr geehrter Herr …* or *Sehr geehrte Frau …*.
 
 ## Building blocks
 
@@ -32,7 +32,7 @@ The email has three parts: where the flat is, what is broken and what should hap
 ## Example: The heating is broken
 
 :::{scene}
-Julia shares a flat in Wedding. One cold November morning the heating stops, and she writes to the landlord, Herr Braun.
+Julia shares a flat in Wedding. One cold November morning the heating stops and she writes to the landlord, Herr Braun.
 :::
 
 The *Betreff* names the problem, so Herr Braun knows what it is about before he opens the email. *Können Sie bitte jemanden schicken?* asks for one clear action. The times when Julia is at home save a second email.
@@ -172,8 +172,8 @@ Sarah Neumann
 :::{admonition} Common mistakes
 :class: caution
 
-- A past form with *seit*: English says "has been broken", so learners write *Seit gestern war die Heizung kaputt*. For something that is still broken, German uses the present tense: *Seit gestern ist die Heizung kaputt.*
-- A capital letter after the greeting: the greeting ends in a comma, so the first sentence starts in lower case: *ich wohne …*
+- *\*Seit gestern war die Heizung kaputt.* → Seit gestern **ist** die Heizung kaputt: something still broken takes the present tense.
+- *\*Sehr geehrte Frau Weber, Ich wohne …* → Sehr geehrte Frau Weber, **ich** wohne …: the greeting ends in a comma, so lower case follows.
 :::
 
 ## Related articles

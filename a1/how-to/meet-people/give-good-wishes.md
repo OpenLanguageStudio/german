@@ -14,7 +14,7 @@ myst:
 (a1-how-to-give-good-wishes)=
 # Give good wishes
 
-Good wishes in German are short set phrases, one for each occasion. *Schönes Wochenende!* ends a working week, and *Gute Besserung!* goes to someone who is ill.
+Good wishes in German are short set phrases, one for each occasion. *Schönes Wochenende!* ends a working week and *Gute Besserung!* goes to someone who is ill.
 
 A wish usually comes back. The other person thanks and returns it with *Danke, gleichfalls!* or *Danke, dir auch!* Only a wish that belongs to one person, such as a birthday wish or *Gute Besserung*, gets a plain *Danke* or *Vielen Dank* in return.
 
@@ -51,7 +51,7 @@ Ich wünsche {pronoun}`Ihnen` ein schönes Wochenende!
 : Have a nice evening!
 :::
 
-and a {term}`masculine` word takes *-en*: *der Abend* becomes *Schönen Abend!*, and *der Appetit* becomes *Guten Appetit!*
+and a {term}`masculine` word takes *-en*: *der Abend* becomes *Schönen Abend!* and *der Appetit* becomes *Guten Appetit!*
 
 :::{audio-examples}
 :track: a1/how-to/give-good-wishes
@@ -291,9 +291,9 @@ Danke, guten Rutsch!
 :::{admonition} Common mistakes
 :class: caution
 
-- Translating "happy birthday" word for word: German doesn't use *glücklich* in this wish. It is **Alles Gute** zum Geburtstag!
-- Wishing *gutes Glück*: German wishes luck as a quantity. It is **Viel** Glück!
-- Saying *Guten Rutsch!* after New Year: it is only for the days before. From midnight on it is **Frohes neues Jahr!**
+- *\*Glücklichen Geburtstag!* → **Alles Gute** zum Geburtstag!: German doesn't use *glücklich* in this wish.
+- *\*Gutes Glück!* → **Viel** Glück!: German wishes luck as a quantity.
+- *\*Guten Rutsch!* → **Frohes neues Jahr!**: *Guten Rutsch* is only for the days before New Year and from midnight on it is *Frohes neues Jahr*.
 :::
 
 ## Related articles

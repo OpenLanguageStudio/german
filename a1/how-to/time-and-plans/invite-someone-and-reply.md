@@ -14,7 +14,7 @@ myst:
 (a1-how-to-invite-someone-and-reply)=
 # Invite someone and reply
 
-An invitation in German is usually a question: *Hast du Lust?* or *Kommst du mit?* The reply is a quick *Gern!*, or *leider* with a reason.
+An invitation in German is usually a question: *Hast du Lust?* or *Kommst du mit?* The reply is a quick *Gern!* or *leider* with a reason.
 
 A yes can be one word. Saying no politely in German takes three parts: *leider* (unfortunately), a reason, and ideally another day. A bare *Nein* sounds as abrupt in German as it does in English, but the reason can be short: *Ich muss arbeiten.*
 
@@ -35,7 +35,7 @@ A yes can be one word. Saying no politely in German takes three parts: *leider* 
 | {stack}`Kommst du zum …? \| Will you come for …?` | *zum Kaffee*, *zum Essen* |
 | {stack}`Ich lade dich ein. \| I'm inviting you.` | in a café or restaurant it also means "my treat" |
 
-*Hast du Lust?* asks whether someone feels like doing something, and *auf* comes before the thing: *Hast du Lust auf einen Kaffee?* *Kommst du mit?* uses *mitkommen* (to come along), one of the [separable verbs](#a1-grammar-verbs-trennbare-verben), so *mit* goes to the end.
+*Hast du Lust?* asks whether someone feels like doing something. *auf* comes before the thing: *Hast du Lust auf einen Kaffee?* *Kommst du mit?* uses *mitkommen* (to come along), one of the [separable verbs](#a1-grammar-verbs-trennbare-verben), so *mit* goes to the end.
 
 Neighbours and colleagues often get *Sie*. The invitation changes only in its verb and its word for "you".
 
@@ -131,7 +131,7 @@ Kommt ihr am Freitag zu mir?
 | {stack}`Schade! \| What a shame!` | the inviter's reply to a no |
 | {stack}`Vielleicht ein anderes Mal? \| Maybe another time?` | keeps the invitation open |
 
-A yes is *Gern!* or *Gerne!*, and a question about the time or what to bring often follows. A no starts with *Leider kann ich nicht*, and a reason follows, often with *muss*. *Kann* and *muss* are [modal verbs](#a1-grammar-verbs-modalverben), so a second verb goes to the end. For example,
+A yes is *Gern!* or *Gerne!* and a question about the time or what to bring often follows. A no starts with *Leider kann ich nicht* and a reason follows, often with *muss*. *Kann* and *muss* are [modal verbs](#a1-grammar-verbs-modalverben), so a second verb goes to the end. For example,
 
 :::{ol-examples}
 :presenters: roman
@@ -139,7 +139,7 @@ Ich {verb}`muss` am Samstag früh {verb}`aufstehen`.
 : I have to get up early on Saturday.
 :::
 
-The inviter answers *Schade!*, and either side can then offer another day.
+The inviter answers *Schade!* and either side can then offer another day.
 
 :::{audio-examples}
 :track: a1/how-to/invite-someone-and-reply-decline
@@ -209,8 +209,8 @@ Bis Samstag!
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *für* after *Lust*: *Lust* takes *auf*. It is Hast du Lust **auf** einen Kaffee?
-- Keeping the subject next after *leider* at the start: the verb comes straight after *leider*, as [word order](#a1-grammar-sentence-structure-wortstellung) explains. It is Leider **kann ich** nicht.
+- *\*Hast du Lust für einen Kaffee?* → Hast du Lust **auf** einen Kaffee?: *Lust* takes *auf*.
+- *\*Leider ich kann nicht.* → Leider **kann ich** nicht: the verb comes straight after *leider*, as [word order](#a1-grammar-sentence-structure-wortstellung) explains.
 :::
 
 ## Related articles

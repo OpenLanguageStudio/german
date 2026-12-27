@@ -7,7 +7,7 @@ myst:
     description: "German modal verbs at A1: möchten, können, müssen, wollen, dürfen and sollen, how to conjugate them, and the second verb at the end of the sentence."
     keywords: "german modal verbs, möchten, können, müssen, wollen, dürfen, sollen"
     "property=og:title": "Modalverben: Modal verbs"
-    "property=og:description": "German modal verbs at A1: möchten, können, müssen, wollen, dürfen and sollen, their forms, and the second verb at the end of the sentence."
+    "property=og:description": "German modal verbs at A1: möchten, können, müssen, wollen, dürfen and sollen, how to conjugate them, and the second verb at the end of the sentence."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
@@ -17,7 +17,7 @@ myst:
 
 German modal verbs add a meaning to another verb: a wish, an ability, a need, a plan, a permission or an instruction. Six of them are among the most common verbs in everyday A1 German: *möchten*, *können*, *müssen*, *wollen*, *dürfen* and *sollen*.
 
-A {term}`modal verb` stands in second place in the sentence, and the other verb goes to the very end as an {term}`infinitive`,
+A {term}`modal verb` stands in second place in the sentence and the other verb goes to the very end as an {term}`infinitive`,
 
 :::{ol-examples}
 :presenters: arun
@@ -116,7 +116,7 @@ Ich möchte bitte bezahlen.
 :::{subtitle} can
 :::
 
-*Können* means "can". It says that someone is able to do something, or that something is possible. It is the verb to [say what someone can do](#a1-how-to-say-what-you-can-do), to [ask for help](#a1-how-to-ask-for-help-and-clarification) and to [make polite requests](#a1-how-to-make-and-answer-requests).
+*Können* means "can". It says that someone is able to do something or that something is possible. It is the verb to [say what someone can do](#a1-how-to-say-what-you-can-do), to [ask for help](#a1-how-to-ask-for-help-and-clarification) and to [make polite requests](#a1-how-to-make-and-answer-requests).
 
 :::{audio-examples}
 :track: a1/grammar/modalverben-can
@@ -218,7 +218,7 @@ Ich muss jetzt gehen.
 :::{subtitle} want
 :::
 
-*Wollen* means "want". It states a plan or a firm wish, and it is the verb to [talk about plans](#a1-how-to-talk-about-your-plans).
+*Wollen* means "want". It states a plan or a firm wish and it is the verb to [talk about plans](#a1-how-to-talk-about-your-plans).
 
 :::{important}
 Avoid *will* when ordering or asking for something. *Ich will einen Kaffee* sounds rude, like a child demanding. *Ich möchte einen Kaffee* is the polite form.
@@ -328,7 +328,7 @@ Hier darf man nicht parken.
 :::{subtitle} should
 :::
 
-*Sollen* means "should". It passes on what someone else wants: a doctor, a boss, a partner. *Soll ich …?* is the way to [offer help](#a1-how-to-offer-help), and *Sollen wir …?* is the way to [suggest something to do](#a1-how-to-suggest-something-to-do).
+*Sollen* means "should". It passes on what someone else wants: a doctor, a boss, a partner. *Soll ich …?* is the way to [offer help](#a1-how-to-offer-help) and *Sollen wir …?* is the way to [suggest something to do](#a1-how-to-suggest-something-to-do).
 
 :::{audio-examples}
 :track: a1/grammar/modalverben-should
@@ -380,7 +380,7 @@ Sollen wir am Sonntag angeln gehen?
 :class: note
 
 - *möchten* "would like", *können* "can", *müssen* "have to", *wollen* "want", *dürfen* "may", *sollen* "should".
-- The modal verb stands second, and the other verb goes to the end as an infinitive.
+- The modal verb stands second and the other verb goes to the end as an infinitive.
 - *ich* and *er*, *sie*, *es* share one form with no ending.
 :::
 

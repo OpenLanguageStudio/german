@@ -17,7 +17,7 @@ myst:
 
 Some German verbs begin with a short part such as *auf-* or *an-*: *aufstehen* "get up", *anrufen* "call". In a sentence, that part often moves to the end.
 
-The verb part is {term}`conjugated <conjugation>` as usual and stands second, and the {term}`prefix` goes to the very end. For example,
+The verb part is {term}`conjugated <conjugation>` as usual and stands second and the {term}`prefix` goes to the very end. For example,
 
 :::{ol-examples}
 :presenters: tobias
@@ -83,7 +83,7 @@ Ich rufe dich morgen an.
 
 ## After a modal verb
 
-After a [modal verb](#a1-grammar-verbs-modalverben), the separable verb stays in one piece. The modal verb stands second, and the separable verb goes to the end as an {term}`infinitive`,
+After a [modal verb](#a1-grammar-verbs-modalverben), the separable verb stays in one piece. The modal verb stands second and the separable verb goes to the end as an {term}`infinitive`,
 
 :::{ol-examples}
 :presenters: sam
@@ -140,7 +140,7 @@ Der Zug soll um zehn Uhr ankommen.
 :::{admonition} Key points
 :class: note
 
-- The verb part stands second, and the prefix goes to the end: *Ich stehe auf*.
+- The verb part stands second and the prefix goes to the end: *Ich stehe auf*.
 - After a modal verb, the separable verb stays whole at the end: *Ich muss aufstehen*.
 - The stress is on the prefix: *AUFstehen*, *ANrufen*.
 :::
@@ -148,8 +148,8 @@ Der Zug soll um zehn Uhr ankommen.
 :::{admonition} Common mistakes
 :class: caution
 
-- Prefix left on the verb. In a statement or a question, the verb part stands second and the prefix goes to the end: *Er **kauft** am Montag **ein**.*
-- Verb split after a modal verb. After a modal verb, the separable verb stays whole at the end: *Du kannst mich morgen **anrufen**.*
+- *\*Er einkauft am Montag.* → Er **kauft** am Montag **ein**: the verb part stands second and the prefix goes to the end.
+- *\*Du kannst mich morgen ruf an.* → Du kannst mich morgen **anrufen**: after a modal verb the separable verb stays whole at the end.
 :::
 
 ## Related articles

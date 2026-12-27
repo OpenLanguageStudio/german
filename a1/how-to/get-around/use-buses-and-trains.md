@@ -14,9 +14,9 @@ myst:
 (a1-how-to-use-buses-and-trains)=
 # Use buses and trains
 
-Taking the train in German, or the bus or the U-Bahn (underground), needs only a few short questions. *Wann fährt der nächste Zug?* asks for the time, and *Muss ich umsteigen?* asks about a change.
+Taking the train in German or the bus or the U-Bahn (underground), comes down to short questions. *Wann fährt der nächste Zug?* asks for the time and *Muss ich umsteigen?* asks about a change.
 
-A person who goes by bus, train or U-Bahn uses *fahren* (to go, to travel), not *gehen*, which is for going on foot. Buses stop at a *Haltestelle* (stop), and trains leave from a *Gleis* (platform). With those three words, most questions at a stop or a station can be asked and the answers understood.
+A person who goes by bus, train or U-Bahn uses *fahren* (to go, to travel), not *gehen*, which is for going on foot. Buses stop at a *Haltestelle* (stop) and trains leave from a *Gleis* (platform). With those three words, most questions at a stop or a station can be asked and the answers understood.
 
 :::{admonition} When to use it
 :class: note
@@ -189,9 +189,9 @@ Manchmal muss ich zweimal umsteigen.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *gehen* for a vehicle: English "go" covers both, but *gehen* means on foot. It is Ich **fahre** mit dem Bus.
-- Leaving out the article after *mit*: the vehicle keeps it, in the [dative](#a1-grammar-prepositions-dativ-praepositionen). It is Ich fahre mit **dem** Bus.
-- Keeping a separable verb in one piece: its first part goes to the end of the sentence. It is Ich **steige** in Frankfurt **um**.
+- *\*Ich gehe mit dem Bus.* → Ich **fahre** mit dem Bus: English "go" covers both, but *gehen* means on foot.
+- *\*Ich fahre mit Bus.* → Ich fahre mit **dem** Bus: the vehicle keeps its article after *mit*, in the [dative](#a1-grammar-prepositions-dativ-praepositionen).
+- *\*Ich umsteige in Frankfurt.* → Ich **steige** in Frankfurt **um**: the first part of a separable verb goes to the end of the sentence.
 :::
 
 ## Related articles

@@ -35,7 +35,7 @@ The first message checks that the friend is free, with *Was machst du am Samstag
 Roman wants to take photos at the Müggelsee early on Saturday. He knows that his friend Tobias often goes fishing there, so he writes to him.
 :::
 
-Roman's plan fits both of them: photos for him, fishing for Tobias. His answer about the meeting is a time and a place, and *Danach* adds breakfast in one word. Tobias offers to bring something, and Roman closes the plan with *Bis Samstag!*
+Roman's plan fits both of them: photos for him, fishing for Tobias. His answer about the meeting is a time and a place and *Danach* adds breakfast in one word. Tobias offers to bring something and Roman closes the plan with *Bis Samstag!*
 
 :::{audio-examples}
 :track: a1/writing/sms-informal-3
@@ -80,8 +80,8 @@ Nein danke, ich bringe Brötchen mit. Bis Samstag!
 :::{admonition} Common mistakes
 :class: caution
 
-- *Treffen* without *uns*: English says "when shall we meet?", so learners write *Wann treffen wir?* To meet each other, German adds *uns*: **Wann treffen wir uns?**
-- The subject before the verb after a time word: *Danach wir frühstücken.* In German the verb comes second, so the subject moves behind it: **Danach frühstücken wir.** (learn more in [Word order](#a1-grammar-sentence-structure-wortstellung))
+- *\*Wann treffen wir?* → Wann treffen wir **uns**?: English says "when shall we meet?" but to meet each other German adds *uns*.
+- *\*Danach wir frühstücken.* → Danach **frühstücken wir**: the verb comes second so the subject moves behind it, as [word order](#a1-grammar-sentence-structure-wortstellung) explains.
 :::
 
 ## Related articles

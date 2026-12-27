@@ -260,7 +260,7 @@ Vielleicht später, danke.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using the accusative after *helfen*: *helfen* takes the [dative](#a1-grammar-cases-dativ), as the [dative verbs](#a1-vocabulary-dative-verbs-1) do. It is Kann ich **dir** helfen? and Kann ich **Ihnen** helfen?
+- *\*Kann ich dich helfen?* → Kann ich **dir** helfen?: *helfen* takes the [dative](#a1-grammar-cases-dativ), as the [dative verbs](#a1-vocabulary-dative-verbs-1) do, so the formal form is *Ihnen*.
 :::
 
 ## Related articles

@@ -28,7 +28,7 @@ deniz: {article}`Diesen` Käse, bitte.
 : This cheese, please.
 :::
 
-Both words take their endings from the [definite article](#a1-grammar-articles-artikel). *Möchten* takes the [accusative](#a1-grammar-cases-akkusativ), and *Käse* is {term}`masculine` (*der Käse*). So *welchen* and *diesen* take *-en*, the ending of the masculine accusative *den*.
+Both words take their endings from the [definite article](#a1-grammar-articles-artikel). *Möchten* takes the [accusative](#a1-grammar-cases-akkusativ) and *Käse* is {term}`masculine` (*der Käse*). So *welchen* and *diesen* take *-en*, the ending of the masculine accusative *den*.
 
 :::{admonition} Prerequisites
 :class: note
@@ -40,7 +40,7 @@ Both words take their endings from the [definite article](#a1-grammar-articles-a
 :::{subtitle} this
 :::
 
-*Dieser* means "this", and *diese* in the {term}`plural` means "these". It singles out one thing, often while pointing or choosing, for example when [shopping and paying](#a1-how-to-shop-and-pay) or [shopping for clothes](#a1-how-to-shop-for-clothes).
+*Dieser* means "this" and *diese* in the {term}`plural` means "these". It singles out one thing, often while pointing or choosing, for example when [shopping and paying](#a1-how-to-shop-and-pay) or [shopping for clothes](#a1-how-to-shop-for-clothes).
 
 Each form of *dieser* copies the last letter of the [definite article](#a1-grammar-articles-artikel) in the same place. So it depends on the {term}`gender` and the case of the noun. The table sets each form beside the article it copies.
 
@@ -127,8 +127,8 @@ emilia: In diesem Haus.
 :::{admonition} Common mistakes
 :class: caution
 
-- Ending not matched to the noun's gender. The ending copies the noun's definite article: *die Straße*, so ***diese** Straße*.
-- Ending not matched to the case. A masculine noun in the {term}`accusative <accusative case>` takes *-en*, like *den*: *Ich nehme **diesen** Kuchen.*
+- *\*dieser Straße* → **diese** Straße: the ending copies the noun's definite article, as in *die Straße*.
+- *\*Ich nehme dieser Kuchen.* → Ich nehme **diesen** Kuchen: a masculine noun in the {term}`accusative <accusative case>` takes *-en*, like *den*.
 :::
 
 ## Related articles

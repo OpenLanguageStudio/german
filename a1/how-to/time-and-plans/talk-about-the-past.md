@@ -16,7 +16,7 @@ myst:
 
 *Wie war dein Wochenende?* comes up every Monday. Two short words, *war* and *hatte*, and one two-part form cover the answer.
 
-How something was takes one word: *Es war schön*, *Ich hatte frei*. What someone did takes two. A form of *haben* comes second, and a {term}`past participle`, the *ge-* form, comes at the end: *Ich habe Fußball gespielt*. That two-part past tense in German is the [Perfekt](#a1-grammar-tenses-perfekt).
+How something was takes one word: *Es war schön*, *Ich hatte frei*. What someone did takes two. A form of *haben* comes second and a {term}`past participle`, the *ge-* form, comes at the end: *Ich habe Fußball gespielt*. That two-part past tense in German is the [Perfekt](#a1-grammar-tenses-perfekt).
 
 :::{admonition} When to use it
 :class: note
@@ -35,7 +35,7 @@ How something was takes one word: *Es war schön*, *Ich hatte frei*. What someon
 | {stack}`Ich hatte … \| I had …` | *hatte* is the past of *habe*: *Ich hatte frei* |
 | {stack}`Warst du schon mal …? \| Have you ever been …?` | asks about a place |
 
-*War* (was) and *hatte* (had) are the past of *sein* and *haben*. German uses them where English uses "was" and "had", and the [Perfekt tense](#a1-grammar-tenses-perfekt) page has all their forms. For example,
+*War* (was) and *hatte* (had) are the past of *sein* and *haben*. German uses them where English uses "was" and "had" and the [Perfekt tense](#a1-grammar-tenses-perfekt) page has all their forms. For example,
 
 :::{ol-examples}
 :presenters: max
@@ -112,7 +112,7 @@ Warst du schon mal in Portugal?
 | {stack}`Ich bin … gefahren. \| I went …` | verbs of going take *bin* |
 | {stack}`Gestern habe ich … \| Yesterday I …` | after a time word, *habe* still comes second |
 
-*Was hast du gemacht?* asks about actions. *Habe* or *hast* stands second, and the *ge-* form goes to the end. [The past participle](#a1-grammar-tenses-partizip-ii) shows how these forms are built. Verbs of going somewhere, such as *gehen* and *fahren*, take *bin* or *bist* instead of *habe*. For example,
+*Was hast du gemacht?* asks about actions. *Habe* or *hast* stands second and the *ge-* form goes to the end. [The past participle](#a1-grammar-tenses-partizip-ii) shows how these forms are built. Verbs of going somewhere, such as *gehen* and *fahren*, take *bin* or *bist* instead of *habe*. For example,
 
 :::{ol-examples}
 :presenters: maria
@@ -190,9 +190,9 @@ Hast du gut geschlafen?
 :::{admonition} Common mistakes
 :class: caution
 
-- Putting the *ge-* form straight after *habe*: it goes last, as [word order](#a1-grammar-sentence-structure-wortstellung) explains. It is Ich habe Fußball **gespielt**.
-- Using *habe* with a verb of going: *fahren* and *gehen* take *bin*, as [the Perfekt tense](#a1-grammar-tenses-perfekt) explains. It is Ich **bin** nach Hause gefahren.
-- Translating "I have been" word for word: *sein* does not form its past with *habe*. It is Ich **war** in Berlin, or Ich **bin** in Berlin gewesen.
+- *\*Ich habe gespielt Fußball.* → Ich habe Fußball **gespielt**: the *ge-* form goes last, as [word order](#a1-grammar-sentence-structure-wortstellung) explains.
+- *\*Ich habe nach Hause gefahren.* → Ich **bin** nach Hause gefahren: *fahren* and *gehen* take *bin*, as [the Perfekt tense](#a1-grammar-tenses-perfekt) explains.
+- *\*Ich habe in Berlin gewesen.* → Ich **war** in Berlin or Ich **bin** in Berlin gewesen: *sein* does not form its past with *habe*.
 :::
 
 ## Related articles

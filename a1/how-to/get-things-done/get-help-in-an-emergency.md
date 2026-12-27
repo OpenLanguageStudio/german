@@ -14,7 +14,7 @@ myst:
 (a1-how-to-get-help-in-an-emergency)=
 # Get help in an emergency
 
-Emergency phrases in German are short. *Hilfe!* and *Rufen Sie einen Krankenwagen!* bring help, and a call to 112 brings an ambulance or the *Feuerwehr* (fire brigade).
+Emergency phrases in German are short. *Hilfe!* and *Rufen Sie einen Krankenwagen!* bring help and a call to 112 brings an ambulance or the *Feuerwehr* (fire brigade).
 
 In an emergency, short sentences are the right ones. A shout brings people, an instruction tells one person what to do, and on the phone the caller answers one question at a time. A loss or a theft is less urgent and goes to the *Polizei* (police).
 
@@ -120,7 +120,7 @@ Schnell, bitte!
 The emergency number is the *Notruf*. The call centre leads the call, so the caller answers each question with a short sentence and stays on the line.
 
 :::{culture-note}
-In Germany, 112 calls an ambulance or the fire brigade, and 110 calls the police. 112 also works from mobile phones across the European Union, and the call is free. The call centre usually asks where, what happened and how many people are hurt. It usually ends the call itself.
+In Germany, 112 calls an ambulance or the fire brigade, and 110 calls the police. 112 also works from mobile phones across the European Union and the call is free. The call centre usually asks where, what happened and how many people are hurt. It usually ends the call itself.
 :::
 
 :::{audio-examples}
@@ -263,7 +263,7 @@ Hier ist mein Pass.
 :::{admonition} Common mistakes
 :class: caution
 
-- Putting the past form next to *habe*, as in English: in the [Perfekt](#a1-grammar-tenses-perfekt) it goes to the end. It is Ich habe meinen Pass **verloren**.
+- *\*Ich habe verloren meinen Pass.* → Ich habe meinen Pass **verloren**: in the [Perfekt](#a1-grammar-tenses-perfekt) the past form goes to the end.
 :::
 
 ## Related articles

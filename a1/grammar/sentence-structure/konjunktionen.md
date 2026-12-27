@@ -41,7 +41,7 @@ Ich bleibe zu Hause, {conj}`denn` ich {verb}`bin` krank.
 
 ## Joining words
 
-*Und* and *oder* also join single words, and then they need no comma. *Aber* can join two adjectives, with a comma before it. For example,
+*Und* and *oder* also join single words and then they need no comma. *Aber* can join two adjectives, with a comma before it. For example,
 
 :::{ol-examples}
 :presenters: lana
@@ -134,8 +134,8 @@ Ich gehe ins Bett, denn es ist spät.
 :::{admonition} Common mistakes
 :class: caution
 
-- **Changing the word order after *denn*.** *Denn* takes no place in the sentence, so the verb after it still comes second. *\*…, denn ist es spät.* → …, denn **es ist** spät.
-- **Leaving out the comma before *aber* or *denn*.** A comma always comes before both. *\*Ich möchte kommen aber ich habe keine Zeit.* → Ich möchte kommen**,** aber ich habe keine Zeit.
+- *\*…, denn ist es spät.* → …, denn **es ist** spät: *denn* takes no place in the sentence, so the verb after it still comes second.
+- *\*Ich möchte kommen aber ich habe keine Zeit.* → Ich möchte kommen**,** aber ich habe keine Zeit: a comma always comes before both *aber* and *denn*.
 :::
 
 ## Related articles

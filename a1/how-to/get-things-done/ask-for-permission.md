@@ -14,7 +14,7 @@ myst:
 (a1-how-to-ask-for-permission)=
 # Ask for permission
 
-Asking for permission in German mostly takes one question, *Darf ich …?* (May I …?). Among friends, *Kann ich …?* is just as common.
+Asking for permission in German mostly starts with *Darf ich …?* (May I …?). Among friends, *Kann ich …?* is just as common.
 
 *Darf ich …?* asks the other person whether something is all right with them. *Darf man hier …?* asks about a rule: whether something is allowed in a place. Both use *dürfen*, a [modal verb](#a1-grammar-verbs-modalverben), so the verb for the action goes to the very end.
 
@@ -38,7 +38,7 @@ Asking for permission in German mostly takes one question, *Darf ich …?* (May 
 | {stack}`Kann ich …? \| Can I …?` | more casual; common in shops and at work too |
 | {stack}`Darf man hier …? \| Is it allowed to … here?` | asks about a rule, not about the person |
 
-The question opens with *darf*, and the action verb closes it:
+The question opens with *darf* and the action verb closes it:
 
 :::{ol-examples}
 :presenters: max
@@ -249,7 +249,7 @@ Hier darf man nicht telefonieren.
 :::{admonition} Common mistakes
 :class: caution
 
-- Keeping the action verb next to *darf*, as in English: with a [modal verb](#a1-grammar-verbs-modalverben) it goes to the end. It is Darf ich das Fenster **aufmachen**?
+- *\*Darf ich aufmachen das Fenster?* → Darf ich das Fenster **aufmachen**?: with a [modal verb](#a1-grammar-verbs-modalverben) the action verb goes to the end.
 :::
 
 ## Related articles

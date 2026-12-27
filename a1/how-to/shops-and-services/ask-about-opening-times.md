@@ -14,9 +14,9 @@ myst:
 (a1-how-to-ask-about-opening-times)=
 # Ask about opening times
 
-Asking about opening times in German takes one short question, in a shop, at a pharmacy or to a friend. The answer is almost always a clock time, or the news that a shop is closed on Sunday.
+Asking about opening times in German starts with a short question, in a shop, at a pharmacy or to a friend. The answer is almost always a clock time or the news that a shop is closed on Sunday.
 
-There are two ways to ask. *Wann haben Sie geöffnet?* asks about the hours. *Wann machen Sie auf?* asks about the moment the doors open, and *Wann machen Sie zu?* about the moment they close. Both work everywhere.
+There are two ways to ask. *Wann haben Sie geöffnet?* asks about the hours. *Wann machen Sie auf?* asks about the moment the doors open and *Wann machen Sie zu?* about the moment they close. Both work everywhere.
 
 :::{admonition} When to use it
 :class: note
@@ -111,7 +111,7 @@ Wann macht der Supermarkt auf?
 | {stack}`Ist … noch offen? \| Is … still open?` | later in the day |
 | {stack}`Ist … schon zu? \| Is … already closed?` | *zu* is the everyday word for closed |
 
-Between friends the questions use *du* or *ihr*, or simply name the place. *Offen* and *zu* are more common in speech than *geöffnet* and *geschlossen*.
+Between friends the questions use *du* or *ihr* or simply name the place. *Offen* and *zu* are more common in speech than *geöffnet* and *geschlossen*.
 
 :::{ol-examples}
 :presenters: lukas
@@ -255,7 +255,7 @@ Der Kiosk hat bis spät in die Nacht offen.
 :::{admonition} Key points
 :class: note
 
-- *Wann haben Sie geöffnet?* asks for the hours, and *Wann machen Sie auf?* or *zu?* for the moment.
+- *Wann haben Sie geöffnet?* asks for the hours and *Wann machen Sie auf?* or *zu?* for the moment.
 - Answers come as *von … bis …* or *um*, with *halb neun* meaning half past eight.
 - *Offen* and *zu* are the everyday words, *geöffnet* and *geschlossen* the ones on signs.
 - Many shops are closed on Sunday, so it is the day to ask about.
@@ -264,9 +264,9 @@ Der Kiosk hat bis spät in die Nacht offen.
 :::{admonition} Common mistakes
 :class: caution
 
-- Keeping *auf* next to *macht*: *aufmachen* is a [separable verb](#a1-grammar-verbs-trennbare-verben), so the *auf* goes to the end. It is Wann **macht** der Supermarkt **auf**?
-- Using *zu* for "to" in a span of time: opening times run *von … bis …*, as in [temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen). It is von neun **bis** achtzehn Uhr.
-- Hearing *halb neun* as 9.30, as British "half nine" would suggest: *halb* counts towards the next hour, so *halb neun* is **8.30**.
+- *\*Wann macht auf der Supermarkt?* → Wann **macht** der Supermarkt **auf**?: *aufmachen* is a [separable verb](#a1-grammar-verbs-trennbare-verben) so the *auf* goes to the end.
+- *\*Von neun zu achtzehn Uhr.* → Von neun **bis** achtzehn Uhr: opening times run *von … bis …*, as in [temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen).
+- *\*Wir öffnen um halb neun, also 9.30.* → Wir öffnen um halb neun, also **8.30**: *halb* counts towards the next hour.
 :::
 
 ## Related articles

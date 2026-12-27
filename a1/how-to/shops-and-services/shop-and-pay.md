@@ -16,7 +16,7 @@ myst:
 
 Shopping in German comes down to a short exchange: what something costs, how much is wanted, and how to pay. It sounds much the same at a market stall, a bakery or a supermarket till.
 
-Two people share the work, and who leads changes along the way. At the counter the customer asks about prices and orders, with *Ich hätte gern …* or *Ich nehme …*. At the till the staff ask the questions. The customer only has to answer them, mostly with a word or two.
+Two people share the work and who leads changes along the way. At the counter the customer asks about prices and orders, with *Ich hätte gern …* or *Ich nehme …*. At the till the staff ask the questions. The customer only has to answer them, mostly with a word or two.
 
 :::{admonition} When to use it
 :class: note
@@ -212,9 +212,9 @@ Schönen Tag noch!
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *kostet* for several things: the verb agrees with the thing. It is Was **kosten** die Äpfel?
-- Adding a word for "of" to a quantity: the thing follows the amount directly. It is ein Kilo **Äpfel**, not *ein Kilo von Äpfeln*.
-- Keeping *der* for the thing taken: it is in the [accusative](#a1-grammar-cases-akkusativ). It is Ich nehme **den** Käse.
+- *\*Was kostet die Äpfel?* → Was **kosten** die Äpfel?: the verb agrees with the thing, so several things take *kosten*.
+- *\*ein Kilo von Äpfeln* → ein Kilo **Äpfel**: the thing follows the amount directly with no word for "of".
+- *\*Ich nehme der Käse.* → Ich nehme **den** Käse: the thing taken is in the [accusative](#a1-grammar-cases-akkusativ).
 :::
 
 ## Related articles

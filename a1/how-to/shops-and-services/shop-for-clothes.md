@@ -16,7 +16,7 @@ myst:
 
 Shopping for clothes in German means asking for a size or a colour, trying something on, and saying whether it works. A friend's opinion usually comes into it too.
 
-Two {term}`verbs <verb>` do the judging. *Passen* says whether the size is right, and *stehen* says whether something looks good on someone. English splits "fit" and "suit" the same way. Both verbs name the person in the dative, *mir* or *dir*, like the [top dative verbs](#a1-vocabulary-dative-verbs-1).
+Two {term}`verbs <verb>` do the judging. *Passen* says whether the size is right and *stehen* says whether something looks good on someone. English splits "fit" and "suit" the same way. Both verbs name the person in the dative, *mir* or *dir*, like the [top dative verbs](#a1-vocabulary-dative-verbs-1).
 
 :::{admonition} When to use it
 :class: note
@@ -38,7 +38,7 @@ Two {term}`verbs <verb>` do the judging. *Passen* says whether the size is right
 | {stack}`… passt gut. \| … fits well.` | the size is right |
 | {stack}`Kann ich … umtauschen? \| Can I exchange …?` | usually with the receipt |
 
-An assistant often asks *Welche Größe haben Sie?*, and *Ich habe Größe …* answers. *Anprobieren* (to try on) is a [separable verb](#a1-grammar-verbs-trennbare-verben). After *kann ich* it stays in one piece at the end of the sentence.
+An assistant often asks *Welche Größe haben Sie?* and *Ich habe Größe …* answers. *Anprobieren* (to try on) is a [separable verb](#a1-grammar-verbs-trennbare-verben). After *kann ich* it stays in one piece at the end of the sentence.
 
 :::{ol-examples}
 :presenters: max
@@ -47,7 +47,7 @@ Kann ich die Jacke {verb}`anprobieren`?
 :::
 
 :::{culture-note}
-German shops often use numbers such as 36 or 38 for women's clothes, and letters such as M or L for many other things. Many shops let customers exchange clothes within a few weeks if they bring the receipt, but each shop sets its own rules.
+German shops often use numbers such as 36 or 38 for women's clothes and letters such as M or L for many other things. Many shops let customers exchange clothes within a few weeks if they bring the receipt, but each shop sets its own rules.
 :::
 
 :::{audio-examples}
@@ -201,16 +201,16 @@ Dann kaufe ich das Kleid.
 :class: note
 
 - *Haben Sie … auch in …?* asks for another colour or size.
-- *Kann ich das anprobieren?* asks to try it on, and *Wo ist die Kabine?* finds the changing room.
+- *Kann ich das anprobieren?* asks to try it on and *Wo ist die Kabine?* finds the changing room.
 - *Passen* is about the size, *stehen* about the look: *Das passt gut*, *Das steht dir gut*.
-- *Ich habe Größe L* gives a size, and *zu groß* or *zu klein* says it is wrong.
+- *Ich habe Größe L* gives a size and *zu groß* or *zu klein* says it is wrong.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Using the accusative with *stehen* or *passen*: both take the [dative](#a1-grammar-cases-dativ). It is Das steht **dir** gut.
-- Keeping *an* next to *probiere*: *anprobieren* is a [separable verb](#a1-grammar-verbs-trennbare-verben), so in a plain statement the *an* goes to the end. It is Ich probiere die Jacke **an**.
+- *\*Das steht dich gut.* → Das steht **dir** gut: *stehen* and *passen* both take the [dative](#a1-grammar-cases-dativ).
+- *\*Ich anprobiere die Jacke.* → Ich probiere die Jacke **an**: *anprobieren* is a [separable verb](#a1-grammar-verbs-trennbare-verben) so in a plain statement the *an* goes to the end.
 :::
 
 ## Related articles

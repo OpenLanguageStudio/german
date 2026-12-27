@@ -44,7 +44,7 @@ Du f{verb}`ä`hrst zu schnell.
 
 ## How to conjugate
 
-The ending depends on the person, and all four verbs below take the same endings. Only the stem vowel of *fahren*, *sprechen* and *sehen* changes, in the *du* and *er*, *sie*, *es* rows. The *wir* and *sie*, *Sie* forms are the same as the infinitive.
+The ending depends on the person and all four verbs below take the same endings. Only the stem vowel of *fahren*, *sprechen* and *sehen* changes, in the *du* and *er*, *sie*, *es* rows. The *wir* and *sie*, *Sie* forms are the same as the infinitive.
 
 | | lernen | fahren | sprechen | sehen |
 |---|---|---|---|---|
@@ -117,7 +117,7 @@ Hörst du die Musik?
 :::{subtitle} Unregelmäßige Verben
 :::
 
-Many irregular verbs change the vowel in their stem in the present tense. The change happens only in the *du* and *er*, *sie*, *es* forms. A1 has three such changes, and the most common irregular verbs are drilled in the [irregular verbs](#a1-vocabulary-irregular-verbs-1) pack. Other irregular verbs, such as *kommen* and *gehen*, are regular in the present and change only in the [past participle](#a1-grammar-tenses-partizip-ii).
+Many irregular verbs change the vowel in their stem in the present tense. The change happens only in the *du* and *er*, *sie*, *es* forms. A1 has three such changes and the most common irregular verbs are drilled in the [irregular verbs](#a1-vocabulary-irregular-verbs-1) pack. Other irregular verbs, such as *kommen* and *gehen*, are regular in the present and change only in the [past participle](#a1-grammar-tenses-partizip-ii).
 
 ### *a → ä*
 
