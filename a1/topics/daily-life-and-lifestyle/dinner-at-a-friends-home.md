@@ -18,7 +18,7 @@ myst:
 (a1-topics-dinner-at-a-friends-home)=
 # Dinner at a friend's home
 
-Deniz has invited his friend Max for dinner in his flat in Kreuzberg. Max arrives with a good appetite. Over soup and tea the two talk about food and plan the next time. It is a dinner at a friend's home.
+Deniz has invited his friend Max to dinner at his flat in Kreuzberg. Over soup and tea the two talk about food and plan their next Saturday.
 
 :::{audio-examples}
 :track: a1/topics/dinner-at-a-friends-home
@@ -30,8 +30,8 @@ Deniz has invited his friend Max for dinner in his flat in Kreuzberg. Max arrive
 
 max: Hallo, Deniz! Danke für die Einladung!
 : Hello, Deniz! Thanks for the invitation!
-deniz: Hey, Max! Komm rein. Die Jacke hängt hier an der Tür.
-: Hey, Max! Come in. The jacket goes here on the door.
+deniz: Hey, Max! Komm rein. Gib mir deine Jacke.
+: Hey, Max! Come in. Give me your jacket.
 max: Super. Hier riecht es gut! Was kochst du?
 : Great. It smells good here! What are you cooking?
 deniz: Heute gibt es Suppe, Salat und Brot.
@@ -69,7 +69,7 @@ deniz: Um zehn. Bring dein Skizzenbuch mit!
 - *Danke für die Einladung!* is the first thing a guest says at the door.
 - *Ich mag Suppe sehr! Aber ich mag keine Zwiebeln.* says a like and a dislike in two short sentences.
 - *Ich trinke lieber Tee.* states a preference politely without making a fuss.
-- *Wo sind die Teller?* is answered with two places: *im Schrank* and *auf dem Tisch*.
+- *Wo sind die Teller?* is answered with a place and a landmark: *im Schrank, neben dem Kühlschrank*.
 
 ## Related articles
 
