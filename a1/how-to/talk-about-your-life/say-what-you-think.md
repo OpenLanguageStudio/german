@@ -5,7 +5,7 @@ skills: [a1-talk-about-life]
 myst:
   html_meta:
     description: "How to say what you think in German: Wie findest du …?, Ich finde das gut, Das finde ich auch and Ich glaube, ja, with ihn, sie and es."
-    keywords: "giving an opinion in german, wie findest du, ich finde das gut, das finde ich auch, ich glaube, was meinst du"
+    keywords: "give an opinion in german, wie findest du, ich finde das gut, das finde ich auch, ich glaube, was meinst du"
     "property=og:title": "Say what you think"
     "property=og:description": "How to say what you think in German: Wie findest du …?, Ich finde das gut, Das finde ich auch and Ich glaube, ja, with ihn, sie and es."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a1-how-to-say-what-you-think)=
 # Say what you think
 
-Giving an opinion in German takes mostly one verb, *finden*. It gives the opinion, asks for one and agrees with one.
+When you give an opinion in German, you mostly use one verb: *finden*. It gives your opinion, asks for one and agrees with one.
 
 *Ich finde das gut* means "I think that's good", literally "I find that good". English uses *think* for an opinion and for a guess. German keeps them apart: *finden* gives an opinion about something experienced, such as a film, a flat or a photo. *Ich glaube* (I believe) makes a guess about a fact.
 
@@ -29,12 +29,12 @@ Giving an opinion in German takes mostly one verb, *finden*. It gives the opinio
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich finde das … \| I think that's …` | any describing word: *gut*, *schön*, *toll*, *langweilig* |
-| {stack}`Das finde ich … \| I think that's …` | the same, with *das* first; very common in speech |
-| {stack}`Ich finde ihn / sie / es … \| I think it's …` | *ihn*, *sie* or *es* stands for a thing already named |
-| {stack}`Ich finde, … \| I think …` | a whole sentence follows the comma |
-| {stack}`Ich finde das nicht so gut. \| I don't think that's very good.` | the soft no |
-| {stack}`Ich glaube, … \| I think …` | a guess about a fact, not a taste |
+| {stack}`Ich finde das … \| I think that's …` | Add any describing word: *gut*, *schön*, *toll*, *langweilig*. |
+| {stack}`Das finde ich … \| I think that's …` | Put *das* first. It is very common in speech. |
+| {stack}`Ich finde ihn / sie / es … \| I think it's …` | Use *ihn*, *sie* or *es* for a thing you already named. |
+| {stack}`Ich finde, … \| I think …` | Add a whole sentence after the comma. |
+| {stack}`Ich finde das nicht so gut. \| I don't think that's very good.` | It is the soft no. |
+| {stack}`Ich glaube, … \| I think …` | Use it for a guess about a fact, not a taste. |
 
 *Ich finde das gut* is the basic opinion. *Doof* (silly, rubbish) is common between friends. For a thing already named, a [pronoun in the accusative](#a1-grammar-pronouns-personalpronomen) takes its place after *finden*. It is *ihn* for a *der* word, *sie* for a *die* word and *es* for a *das* word,
 
@@ -117,14 +117,14 @@ Ich glaube nicht.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Wie finden Sie …? \| What do you think of …?` | asks about one thing, formal |
-| {stack}`Wie findest du …? \| What do you think of …?` | the same, informal |
-| {stack}`Was meinst du? / Was denkst du? \| What do you think?` | asks about a question or a plan |
-| {stack}`Das finde ich auch. \| I think so too.` | agrees with an opinion |
-| {stack}`Stimmt. / Genau. \| True. / Exactly.` | agrees; *Genau* is very common in speech |
-| {stack}`Ich auch. / Ich nicht. \| Me too. / I don't.` | the short answer to *Ich finde …* |
-| {stack}`Finde ich nicht. \| I don't think so.` | disagrees and stays friendly |
-| {stack}`Ich weiß nicht. \| I don't know.` | no opinion yet |
+| {stack}`Wie finden Sie …? \| What do you think of …?` | Ask about one thing in formal speech. |
+| {stack}`Wie findest du …? \| What do you think of …?` | Ask the same in informal speech. |
+| {stack}`Was meinst du? / Was denkst du? \| What do you think?` | Ask it about a question or a plan. |
+| {stack}`Das finde ich auch. \| I think so too.` | Say it to agree with an opinion. |
+| {stack}`Stimmt. / Genau. \| True. / Exactly.` | Say it to agree. *Genau* is very common in speech. |
+| {stack}`Ich auch. / Ich nicht. \| Me too. / I don't.` | Use it as the short answer to *Ich finde …*. |
+| {stack}`Finde ich nicht. \| I don't think so.` | Say it to disagree and stay friendly. |
+| {stack}`Ich weiß nicht. \| I don't know.` | Say it when you have no opinion yet. |
 
 *Wie findest du …?* asks about one thing: a film, a flat, a plan. *Was meinst du?* asks about a question that is still open and it often comes before the question itself,
 

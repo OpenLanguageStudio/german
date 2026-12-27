@@ -5,7 +5,7 @@ skills: [a1-time-and-plans]
 myst:
   html_meta:
     description: "How to talk about your plans in German: Was machst du am Wochenende?, Am Sonntag esse ich bei meiner Mutter, Ich würde gern … and Ich will …"
-    keywords: "talking about plans in german, future in german, was machst du am wochenende, hast du schon pläne, ich würde gern, ich will"
+    keywords: "plans in german, future in german, was machst du am wochenende, hast du schon pläne, ich würde gern, ich will"
     "property=og:title": "Talk about your plans"
     "property=og:description": "How to talk about your plans in German: Was machst du am Wochenende?, Am Sonntag esse ich bei meiner Mutter, Ich würde gern … and Ich will …"
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a1-how-to-talk-about-your-plans)=
 # Talk about your plans
 
-Talking about plans in German needs no new tense at first. The present tense and a time word are enough: *Morgen arbeite ich*.
+You need no new tense at first when you talk about plans in German. The present tense and a time word are enough: *Morgen arbeite ich*.
 
 A plan is either fixed or wished for. A fixed plan, with a day or a time attached, is the present tense, the same form used for every day. A plan that is only a wish takes *Ich würde gern …*, *Ich möchte …* or *Ich will …*. The main verb then goes to the end.
 
@@ -29,11 +29,11 @@ A plan is either fixed or wished for. A fixed plan, with a day or a time attache
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Was machst du am …? \| What are you doing on …?` | *Was machen Sie …?* with *Sie* |
-| {stack}`Hast du schon Pläne? \| Do you have any plans yet?` | *schon* here means "yet" |
-| {stack}`Am … arbeite ich. \| I'm working on …` | the time word first, the verb second |
-| {stack}`Vielleicht … \| Maybe …` | for a plan that isn't fixed; the verb follows straight after |
-| {stack}`Ich weiß noch nicht. \| I don't know yet.` | *noch nicht* means "not yet" |
+| {stack}`Was machst du am …? \| What are you doing on …?` | With *Sie* ask *Was machen Sie …?* |
+| {stack}`Hast du schon Pläne? \| Do you have any plans yet?` | *Schon* here means "yet". |
+| {stack}`Am … arbeite ich. \| I'm working on …` | Put the time word first and the verb second. |
+| {stack}`Vielleicht … \| Maybe …` | Use it for a plan that isn't fixed. The verb follows straight after. |
+| {stack}`Ich weiß noch nicht. \| I don't know yet.` | *Noch nicht* means "not yet". |
 
 *Was machst du am Wochenende?* and *Hast du schon Pläne?* ask about plans. English often puts a plan in the present: "I'm working tomorrow". German does the same: *Ich arbeite morgen*. The future in German has its own form with *werden*, but a plan with a day attached rarely needs it.
 
@@ -103,13 +103,13 @@ Ich habe noch keine Pläne.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich würde gern … \| I'd like to …` | a wish; the main verb goes to the end |
-| {stack}`Ich möchte … \| I'd like to …` | just as common |
-| {stack}`Ich will … \| I want to …` | a plan someone has decided on |
-| {stack}`Was würdest du gern machen? \| What would you like to do?` | asks about a wish |
-| {stack}`Was willst du … machen? \| What do you want to do …?` | asks about a plan |
+| {stack}`Ich würde gern … \| I'd like to …` | Use it for a wish. The main verb goes to the end. |
+| {stack}`Ich möchte … \| I'd like to …` | It is just as common. |
+| {stack}`Ich will … \| I want to …` | Use it for a plan you have decided on. |
+| {stack}`Was würdest du gern machen? \| What would you like to do?` | Ask it about a wish. |
+| {stack}`Was willst du … machen? \| What do you want to do …?` | Ask it about a plan. |
 
-*Ich würde gern …* is a fixed phrase for a wish, often one that isn't planned yet. *Ich will …* comes from *wollen* (to want), one of the [modal verbs](#a1-grammar-verbs-modalverben), and states a plan someone has decided on. In all three, the main verb goes to the end. For example,
+*Ich würde gern …* is a fixed phrase for a wish, often one that isn't planned yet. *Ich will …* comes from *wollen* (to want), one of the [modal verbs](#a1-grammar-verbs-modalverben), and states a plan you have decided on. In all three, the main verb goes to the end. For example,
 
 :::{ol-examples}
 :presenters: deniz
@@ -179,7 +179,7 @@ Was willst du am Wochenende machen?
 
 - A fixed plan is the present tense with a time word: *Morgen arbeite ich*.
 - After a time word at the start, the verb still comes second.
-- *Ich würde gern …* and *Ich möchte …* say a wish. *Ich will …* says a plan someone has decided on.
+- *Ich würde gern …* and *Ich möchte …* say a wish. *Ich will …* says a plan you have decided on.
 - After *würde gern*, *möchte* and *will*, the main verb goes to the end: *Ich würde gern nach Wien fahren*.
 - *Vielleicht* and *Ich weiß noch nicht* answer for a plan that isn't fixed.
 :::

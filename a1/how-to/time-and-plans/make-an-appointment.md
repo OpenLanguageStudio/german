@@ -5,7 +5,7 @@ skills: [a1-time-and-plans]
 myst:
   html_meta:
     description: "How to make an appointment in German: Ich möchte einen Termin machen and Passt Ihnen …? with a practice, Hast du Zeit? with a friend."
-    keywords: "making an appointment in german, ich möchte einen termin machen, hast du zeit, passt dir, auf wiederhören"
+    keywords: "make an appointment in german, ich möchte einen termin machen, hast du zeit, passt dir, auf wiederhören"
     "property=og:title": "Make an appointment"
     "property=og:description": "How to make an appointment in German: Ich möchte einen Termin machen and Passt Ihnen …? with a practice, Hast du Zeit? with a friend."
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (a1-how-to-make-an-appointment)=
 # Make an appointment
 
-Making an appointment in German takes a day, a time and a yes. Someone suggests a slot and the other person accepts it or offers another.
+When you make an appointment in German, you need a day, a time and a yes. One side suggests a slot and the other accepts it or offers another.
 
-Who the appointment is with decides the words. A doctor's practice or an office gets *Ich möchte einen Termin machen* (I'd like to make an appointment) and *Sie*. A friend gets *Hast du Zeit?*, with no need for *Termin*. Days take *am* and clock times take *um* either way: *am Dienstag um zehn*.
+Who you make the appointment with decides the words. With a doctor's practice or an office, use *Ich möchte einen Termin machen* (I'd like to make an appointment) and *Sie*. With a friend, say *Hast du Zeit?*, with no need for *Termin*. Days take *am* and clock times take *um* either way: *am Dienstag um zehn*.
 
 :::{admonition} When to use it
 :class: note
@@ -29,13 +29,13 @@ Who the appointment is with decides the words. A doctor's practice or an office 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich möchte einen Termin machen. \| I'd like to make an appointment.` | for a practice, an office or a hairdresser |
-| {stack}`Ich hätte gern einen Termin. \| I'd like an appointment.` | just as polite |
-| {stack}`Haben Sie am … einen Termin frei? \| Do you have an appointment free on …?` | asks about one day |
-| {stack}`… kann ich leider nicht. \| I can't do …, unfortunately.` | *leider* makes the no polite |
-| {stack}`Geht es auch …? \| Would … work too?` | offers another day or time |
-| {stack}`Das passt gut. \| That suits me.` | the yes |
-| {stack}`Auf Wiederhören! \| Goodbye!` | formal, on the phone |
+| {stack}`Ich möchte einen Termin machen. \| I'd like to make an appointment.` | Use it for a practice, an office or a hairdresser. |
+| {stack}`Ich hätte gern einen Termin. \| I'd like an appointment.` | It is just as polite. |
+| {stack}`Haben Sie am … einen Termin frei? \| Do you have an appointment free on …?` | Ask about one day. |
+| {stack}`… kann ich leider nicht. \| I can't do …, unfortunately.` | *Leider* makes the no polite. |
+| {stack}`Geht es auch …? \| Would … work too?` | Use it to offer another day or time. |
+| {stack}`Das passt gut. \| That suits me.` | Say it to accept. |
+| {stack}`Auf Wiederhören! \| Goodbye!` | Say it to end a formal phone call. |
 
 A no is polite with *leider* and another day or time. Repeating the slot at the end makes sure both sides wrote down the same one. A formal phone call ends with *Auf Wiederhören*, "until we hear each other again". For example,
 
@@ -155,11 +155,11 @@ Auf Wiederhören!
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Hast du am … Zeit? \| Are you free on …?` | the usual question between friends |
-| {stack}`Wann passt es dir? \| When suits you?` | lets the friend choose |
-| {stack}`Lieber … \| … would be better.` | offers another time: *Lieber um vier* |
-| {stack}`Treffen wir uns …? \| Shall we meet …?` | fixes the place: *am Eingang*, *vor dem Café* |
-| {stack}`Bis …! \| See you …!` | *Bis Samstag!*, *Bis dann!* |
+| {stack}`Hast du am … Zeit? \| Are you free on …?` | It is the usual question between friends. |
+| {stack}`Wann passt es dir? \| When suits you?` | Ask it to let your friend choose. |
+| {stack}`Lieber … \| … would be better.` | Use it to offer another time: *Lieber um vier*. |
+| {stack}`Treffen wir uns …? \| Shall we meet …?` | Use it to fix the place: *am Eingang*, *vor dem Café*. |
+| {stack}`Bis …! \| See you …!` | Say *Bis Samstag!* or *Bis dann!* |
 
 Between friends, the same questions take *du*. *Passt Ihnen …?* becomes *Passt dir …?*, both "Does … suit you?". The person asked is in the {term}`dative <dative case>`, so the words are *Ihnen* and *dir*, as [personal pronouns](#a1-grammar-pronouns-personalpronomen) shows.
 

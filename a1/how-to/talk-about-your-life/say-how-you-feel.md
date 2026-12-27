@@ -5,7 +5,7 @@ skills: [a1-talk-about-life]
 myst:
   html_meta:
     description: "How to say how you feel in German: Mir geht es gut, Ich bin müde, Ich habe Kopfschmerzen, Mein Kopf tut weh and Gute Besserung!"
-    keywords: "how are you in german, mir geht es gut, wie geht es ihnen, ich bin müde, ich habe kopfschmerzen, gute besserung"
+    keywords: "say how you feel in german, mir geht es gut, wie geht es ihnen, ich bin müde, ich habe kopfschmerzen, gute besserung"
     "property=og:title": "Say how you feel"
     "property=og:description": "How to say how you feel in German: Mir geht es gut, Ich bin müde, Ich habe Kopfschmerzen, Mein Kopf tut weh and Gute Besserung!"
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a1-how-to-say-how-you-feel)=
 # Say how you feel
 
-*Wie geht's?* is how are you in German and an honest answer often goes beyond *gut*. Moods, tiredness, illness and pain each have a short pattern of their own.
+When you say how you feel in German, an honest answer to *Wie geht's?* often goes beyond *gut*. Moods, tiredness, illness and pain each have a short pattern of their own.
 
 The everyday question and its answers are fixed phrases with *es geht* (it goes): *Wie geht es Ihnen?* asks and *Mir geht es gut* answers. A mood, an illness or a pain then takes *sein*, *haben* or *tut weh*, and English *I'm* does not always tell which one.
 
@@ -29,12 +29,12 @@ The everyday question and its answers are fixed phrases with *es geht* (it goes)
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Mir geht es gut. \| I'm fine.` | *Mir geht's gut* in speech |
-| {stack}`Sehr gut, danke. \| Very well, thanks.` | *Und Ihnen?* or *Und dir?* returns the question |
-| {stack}`Ganz gut. \| Pretty good.` | a little less than *gut* |
-| {stack}`Es geht. \| So-so.` | neither good nor bad |
-| {stack}`Nicht so gut. \| Not so good.` | the usual way to say *bad* |
-| {stack}`Was ist los? \| What's wrong?` | the question after a bad answer |
+| {stack}`Mir geht es gut. \| I'm fine.` | In speech you say *Mir geht's gut*. |
+| {stack}`Sehr gut, danke. \| Very well, thanks.` | Return the question with *Und Ihnen?* or *Und dir?* |
+| {stack}`Ganz gut. \| Pretty good.` | It is a little less than *gut*. |
+| {stack}`Es geht. \| So-so.` | Say it when you feel neither good nor bad. |
+| {stack}`Nicht so gut. \| Not so good.` | This is the usual way to say you feel bad. |
+| {stack}`Was ist los? \| What's wrong?` | Ask it after a bad answer. |
 
 *Wie geht es Ihnen?* is the formal question and *Wie geht's?* the everyday one. The answer turns *ich* into *mir*, the {term}`dative <dative case>` of *ich*: *Mir geht es gut*. [Personal pronouns](#a1-grammar-pronouns-personalpronomen) explains the form.
 
@@ -125,13 +125,13 @@ Bist du krank?
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich bin … \| I'm …` | *sein* with a mood or with illness: *müde*, *nervös*, *krank* |
-| {stack}`Ich bin erkältet. \| I have a cold.` | *sein*, where English says *have* |
-| {stack}`Ich habe …schmerzen. \| I have a …ache.` | always plural: *Kopfschmerzen*, *Halsschmerzen* |
-| {stack}`Ich habe Fieber / Hunger / Durst. \| I have a temperature / I'm hungry / I'm thirsty.` | *haben* and no article |
-| {stack}`Mein … tut weh. \| My … hurts.` | *tun weh* for more than one: *Meine Füße tun weh* |
-| {stack}`Mir ist kalt / warm. \| I'm cold / warm.` | *mir*, where English says *I'm* |
-| {stack}`Gute Besserung! \| Get well soon!` | the reply to anyone who is ill |
+| {stack}`Ich bin … \| I'm …` | Use *sein* with a mood or with illness: *müde*, *nervös*, *krank*. |
+| {stack}`Ich bin erkältet. \| I have a cold.` | Use *sein*, where English says *have*. |
+| {stack}`Ich habe …schmerzen. \| I have a …ache.` | The word is always plural: *Kopfschmerzen*, *Halsschmerzen*. |
+| {stack}`Ich habe Fieber / Hunger / Durst. \| I have a temperature / I'm hungry / I'm thirsty.` | Use *haben* and no article. |
+| {stack}`Mein … tut weh. \| My … hurts.` | Use *tun weh* for more than one: *Meine Füße tun weh*. |
+| {stack}`Mir ist kalt / warm. \| I'm cold / warm.` | Use *mir*, where English says *I'm*. |
+| {stack}`Gute Besserung! \| Get well soon!` | Say it to anyone who is ill. |
 
 English says *I'm* for almost every feeling: *I'm tired*, *I'm hungry*, *I'm cold*. German splits them. A mood takes *sein*, as in English. Hunger, a temperature and pain take *haben*. Feeling cold or warm takes *mir*,
 

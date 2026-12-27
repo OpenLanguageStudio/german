@@ -5,7 +5,7 @@ skills: [a1-time-and-plans]
 myst:
   html_meta:
     description: "How to suggest something to do in German: Wollen wir …?, Sollen wir …?, Lass uns …, Ich würde gern … and the replies Gute Idee! and Lieber …"
-    keywords: "making suggestions in german, let's in german, wollen wir, lass uns, ich würde gern, gute idee"
+    keywords: "suggest something to do in german, let's in german, wollen wir, lass uns, ich würde gern, gute idee"
     "property=og:title": "Suggest something to do"
     "property=og:description": "How to suggest something to do in German: Wollen wir …?, Sollen wir …?, Lass uns …, Ich würde gern … and the replies Gute Idee! and Lieber …"
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (a1-how-to-suggest-something-to-do)=
 # Suggest something to do
 
-Making suggestions in German usually means using *wir* or *uns*: *Wollen wir ins Kino gehen?* The other person agrees with *Gute Idee!* or offers something else with *lieber*.
+When you suggest something to do in German, you usually say *wir* or *uns*: *Wollen wir ins Kino gehen?* The other person agrees with *Gute Idee!* or offers something else with *lieber*.
 
-A suggestion includes the speaker, so most forms say "we" or "us". The softest way is a wish: *Ich würde gern an den Kanal gehen*. The other person can join in or not.
+A suggestion includes you, so most forms say "we" or "us". The softest way is a wish: *Ich würde gern an den Kanal gehen*. The other person can join in or not.
 
 :::{admonition} When to use it
 :class: note
@@ -29,13 +29,13 @@ A suggestion includes the speaker, so most forms say "we" or "us". The softest w
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Wollen wir …? \| Shall we …?` | the most common form; the main verb goes to the end |
-| {stack}`Sollen wir …? \| Shall we …?` | just as common; the main verb goes to the end |
-| {stack}`Gehen wir …? \| Shall we go …?` | the verb first, then *wir*; works with any verb |
-| {stack}`Lass uns … \| Let's …` | *uns* means "us" |
-| {stack}`Wie wäre es mit …? \| How about …?` | a fixed phrase, often *Wie wär's mit …?* in speech |
-| {stack}`Ich würde gern … \| I'd like to …` | a wish the other person can join |
-| {stack}`Hast du eine Idee? \| Do you have any ideas?` | asks the other person to suggest |
+| {stack}`Wollen wir …? \| Shall we …?` | It is the most common form. The main verb goes to the end. |
+| {stack}`Sollen wir …? \| Shall we …?` | It is just as common. The main verb goes to the end. |
+| {stack}`Gehen wir …? \| Shall we go …?` | Put the verb first, then *wir*. It works with any verb. |
+| {stack}`Lass uns … \| Let's …` | *Uns* means "us". |
+| {stack}`Wie wäre es mit …? \| How about …?` | It is a fixed phrase, often *Wie wär's mit …?* in speech. |
+| {stack}`Ich würde gern … \| I'd like to …` | Use it for a wish the other person can join. |
+| {stack}`Hast du eine Idee? \| Do you have any ideas?` | Ask it to get the other person's suggestion. |
 
 *Wollen wir …?* and *Sollen wir …?* use [modal verbs](#a1-grammar-verbs-modalverben), so the main verb goes to the end. *Gehen wir …?* puts the verb first, then *wir*, and works with any verb. *Lass uns …* is the closest to let's in German and its main verb goes to the end too. For example,
 
@@ -109,12 +109,12 @@ Treffen wir uns um zehn?
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Gute Idee! \| Good idea!` | the quickest yes |
-| {stack}`Warum nicht? \| Why not?` | a relaxed yes |
-| {stack}`Lieber … \| … instead.` | a short reply with no verb: *Lieber ins Kino* |
-| {stack}`Ich würde lieber … \| I'd rather …` | the full sentence; the main verb goes to the end |
-| {stack}`Lieber nicht. \| I'd rather not.` | a soft no |
-| {stack}`Ich habe keine Lust. \| I don't feel like it.` | direct; fine between close friends |
+| {stack}`Gute Idee! \| Good idea!` | It is the quickest yes. |
+| {stack}`Warum nicht? \| Why not?` | It is a relaxed yes. |
+| {stack}`Lieber … \| … instead.` | Use it as a short reply with no verb: *Lieber ins Kino*. |
+| {stack}`Ich würde lieber … \| I'd rather …` | Use it for the full sentence. The main verb goes to the end. |
+| {stack}`Lieber nicht. \| I'd rather not.` | It is a soft no. |
+| {stack}`Ich habe keine Lust. \| I don't feel like it.` | It is direct. Use it between close friends. |
 
 *Lieber* (rather) offers another plan. In a short reply it stands first with no verb at all. In a full sentence it comes after the verb: *Ich gehe lieber ins Kino* or *Ich würde lieber ins Kino gehen*. [Talk about likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes) covers the word. For example,
 

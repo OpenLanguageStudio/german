@@ -5,7 +5,7 @@ skills: [a1-talk-about-life]
 myst:
   html_meta:
     description: "How to describe a daily routine in German: Ich stehe um sechs auf, Zuerst mache ich Yoga, Um acht fahre ich zur Arbeit, with times and word order."
-    keywords: "daily routine in german, aufstehen, wann stehst du auf, um acht fahre ich, nach hause, separable verbs"
+    keywords: "describe your daily routine in german, aufstehen, wann stehst du auf, um acht fahre ich, nach hause, separable verbs"
     "property=og:title": "Describe a daily routine"
     "property=og:description": "How to describe a daily routine in German: Ich stehe um sechs auf, Zuerst mache ich Yoga, Um acht fahre ich zur Arbeit, with times and word order."
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (a1-how-to-describe-a-daily-routine)=
 # Describe a daily routine
 
-A daily routine in German is told in short steps. Each step starts with a time or an order word, such as *um acht* (at eight) or *dann* (then).
+When you describe your daily routine in German, you tell it in short steps. Each step starts with a time or an order word, such as *um acht* (at eight) or *dann* (then).
 
-A sentence can start with the time or with *dann*. The verb still comes second and the person moves behind it. Starting with the time is how a routine usually sounds, so most sentences on this page do it.
+A sentence can start with the time or with *dann*. The verb still comes second and the person moves behind it. Starting with the time is how a routine usually sounds, so start most of your sentences that way.
 
 :::{admonition} When to use it
 :class: note
@@ -28,12 +28,12 @@ A sentence can start with the time or with *dann*. The verb still comes second a
 
 | Phrase | Notes |
 |---|---|
-| {stack}`um sieben (Uhr) \| at seven (o'clock)` | *Uhr* is often left out |
-| {stack}`von neun bis fünf \| from nine to five` | working hours |
-| {stack}`morgens, mittags, abends \| in the mornings, at midday, in the evenings` | every day, as a habit |
-| {stack}`am Morgen, am Abend \| in the morning, in the evening` | one day or every day |
-| {stack}`am Samstag \| on Saturday` | days take *am* |
-| {stack}`nach Hause \| home` | going home; *zu Hause* is being at home |
+| {stack}`um sieben (Uhr) \| at seven (o'clock)` | You can leave out *Uhr*. |
+| {stack}`von neun bis fünf \| from nine to five` | Use it for working hours. |
+| {stack}`morgens, mittags, abends \| in the mornings, at midday, in the evenings` | Use it for something you do every day, as a habit. |
+| {stack}`am Morgen, am Abend \| in the morning, in the evening` | Use it for one particular day or for every day. |
+| {stack}`am Samstag \| on Saturday` | Days take *am*. |
+| {stack}`nach Hause \| home` | Use it when you go home. *Zu Hause* means you are at home. |
 
 [Tell the time and day](#a1-how-to-tell-the-time-and-day) has the clock times. Several routine verbs come apart: *aufstehen* (get up), *einkaufen* (do the shopping), *anrufen* (phone) and *fernsehen* (watch TV). The verb comes second and its first part goes to the end, as [Separable verbs](#a1-grammar-verbs-trennbare-verben) explains:
 
@@ -110,11 +110,11 @@ Mittags esse ich dann bei meiner Mutter.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`zuerst \| first` | the first step |
-| {stack}`dann \| then` | the most common link between steps |
-| {stack}`danach \| after that` | the step right after the one before |
-| {stack}`später \| later` | a step some time after |
-| {stack}`zum Schluss \| finally` | the last step |
+| {stack}`zuerst \| first` | Use it for your first step. |
+| {stack}`dann \| then` | It is the most common link between steps. |
+| {stack}`danach \| after that` | Use it for the step right after the one before. |
+| {stack}`später \| later` | Use it for a step some time later. |
+| {stack}`zum Schluss \| finally` | Use it for your last step. |
 
 Like a time, each word opens the sentence, and the verb comes straight after it:
 

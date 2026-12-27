@@ -5,7 +5,7 @@ skills: [a1-time-and-plans]
 myst:
   html_meta:
     description: "How to tell the time and day in German: Wie spät ist es?, Es ist halb vier, um sieben, am Montag, im Juli and am dritten Mai."
-    keywords: "telling the time in german, wie spät ist es, halb vier, am montag, dates in german"
+    keywords: "tell the time in german, wie spät ist es, halb vier, am montag, dates in german"
     "property=og:title": "Tell the time and day"
     "property=og:description": "How to tell the time and day in German: Wie spät ist es?, Es ist halb vier, um sieben, am Montag, im Juli and am dritten Mai."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a1-how-to-tell-the-time-and-day)=
 # Tell the time and day
 
-Telling the time in German starts with *Wie spät ist es?* The answer begins with *Es ist*.
+When you tell the time in German, you start with *Wie spät ist es?* The answer begins with *Es ist* and then gives the hour.
 
 Each kind of time takes its own small word in front. *Um* goes before a clock time, *am* before a day or a date, and *im* before a month or a season. These are the [temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen) and saying a time or a day is mostly a matter of choosing the right one.
 
@@ -29,13 +29,13 @@ Each kind of time takes its own small word in front. *Um* goes before a clock ti
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Wie spät ist es? \| What time is it?` | the usual question; *Wie viel Uhr ist es?* is just as common |
-| {stack}`Es ist … Uhr. \| It's … o'clock.` | *Uhr* only on the full hour |
-| {stack}`… nach … \| … past …` | *zehn nach sechs*, *Viertel nach acht* |
-| {stack}`… vor … \| … to …` | *zehn vor sechs*, *Viertel vor neun* |
-| {stack}`halb … \| half past …` | names the coming hour |
-| {stack}`Um wie viel Uhr …? \| At what time …?` | asks when something happens |
-| {stack}`um … \| at …` | before a clock time: *um sieben* |
+| {stack}`Wie spät ist es? \| What time is it?` | It is the usual question. *Wie viel Uhr ist es?* is just as common. |
+| {stack}`Es ist … Uhr. \| It's … o'clock.` | Say *Uhr* only on the full hour. |
+| {stack}`… nach … \| … past …` | Say *zehn nach sechs* or *Viertel nach acht*. |
+| {stack}`… vor … \| … to …` | Say *zehn vor sechs* or *Viertel vor neun*. |
+| {stack}`halb … \| half past …` | It names the coming hour. |
+| {stack}`Um wie viel Uhr …? \| At what time …?` | Ask it to find out when something happens. |
+| {stack}`um … \| at …` | Use it before a clock time: *um sieben*. |
 
 *Halb* names the hour that is coming, not the hour just gone. *Halb vier* is half an hour before four, so 3:30. For example,
 
@@ -114,10 +114,10 @@ Um eins essen wir bei Mama.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`am … \| on …` | before a day: *am Montag*, *am Wochenende* |
-| {stack}`im … \| in …` | before a month or a season: *im Juli*, *im Sommer* |
-| {stack}`von … bis … \| from … to …` | *von Montag bis Freitag* |
-| {stack}`Welcher Tag ist heute? \| What day is it today?` | the answer needs no *am*: *Heute ist Mittwoch* |
+| {stack}`am … \| on …` | Use it before a day: *am Montag*, *am Wochenende*. |
+| {stack}`im … \| in …` | Use it before a month or a season: *im Juli*, *im Sommer*. |
+| {stack}`von … bis … \| from … to …` | Use it for a range: *von Montag bis Freitag*. |
+| {stack}`Welcher Tag ist heute? \| What day is it today?` | The answer needs no *am*: *Heute ist Mittwoch*. |
 
 A day and a clock time often come together, the day first. For example,
 
@@ -187,9 +187,9 @@ Dates in German use an ordinal number, a number that puts things in order, such 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Der Wievielte ist heute? \| What's the date today?` | asks for the date |
-| {stack}`Heute ist der … \| Today is the …` | the ordinal ends in *-e*: *der dritte Mai* |
-| {stack}`am … \| on the …` | after *am* the ordinal ends in *-en*: *am dritten Mai* |
+| {stack}`Der Wievielte ist heute? \| What's the date today?` | Ask it to get the date. |
+| {stack}`Heute ist der … \| Today is the …` | The ordinal ends in *-e*: *der dritte Mai*. |
+| {stack}`am … \| on the …` | After *am* the ordinal ends in *-en*: *am dritten Mai*. |
 
 The same pattern gives a date of birth, as [Give your personal details](#a1-how-to-give-your-personal-details) shows. For example,
 

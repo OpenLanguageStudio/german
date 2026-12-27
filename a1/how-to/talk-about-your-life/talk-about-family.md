@@ -5,7 +5,7 @@ skills: [a1-talk-about-life]
 myst:
   html_meta:
     description: "How to talk about family in German: Ich habe einen Bruder, Mein Bruder heißt …, Hast du Kinder?, with haben, kein and mein."
-    keywords: "talking about family in german, hast du geschwister, ich habe einen bruder, hast du kinder, bist du verheiratet, meine familie"
+    keywords: "talk about your family in german, hast du geschwister, ich habe einen bruder, hast du kinder, bist du verheiratet, meine familie"
     "property=og:title": "Talk about family"
     "property=og:description": "How to talk about family in German: Ich habe einen Bruder, Mein Bruder heißt …, Hast du Kinder?, with haben, kein and mein."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a1-how-to-talk-about-family)=
 # Talk about family
 
-Talking about family in German needs a few words for people and two verbs, *haben* and *sein*. The usual questions are who is in the family, what they are called, how old they are and where they live.
+When you talk about your family in German, you need a few words for people and two verbs: *haben* and *sein*. The usual questions are who is in the family, what they are called, how old they are and where they live.
 
 *Haben* says who is in the family, as in *Ich habe einen Bruder*. *Mein* or *meine* (my) then picks out one person and the sentence goes on with the name, the age or the town. *Meine Familie* (my family) covers everyone at once.
 
@@ -29,13 +29,13 @@ Talking about family in German needs a few words for people and two verbs, *habe
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich habe einen … \| I have a …` | *einen* for a *der* word: *einen Bruder*, *einen Sohn* |
-| {stack}`Ich habe eine … \| I have a …` | *eine* for a *die* word: *eine Tochter* |
-| {stack}`Ich habe zwei Kinder. \| I have two children.` | a number needs no article |
-| {stack}`Ich habe keine Geschwister. \| I have no siblings.` | *kein* says there is nobody; *Geschwister* (siblings) is a plural word |
-| {stack}`Ich bin Einzelkind. \| I'm an only child.` | no article |
-| {stack}`Ich bin verheiratet. \| I'm married.` | *ledig* (single) is mostly a word for forms |
-| {stack}`Meine Familie ist … \| My family is …` | *klein*, *groß* |
+| {stack}`Ich habe einen … \| I have a …` | Use *einen* for a *der* word: *einen Bruder*, *einen Sohn*. |
+| {stack}`Ich habe eine … \| I have a …` | Use *eine* for a *die* word: *eine Tochter*. |
+| {stack}`Ich habe zwei Kinder. \| I have two children.` | A number needs no article. |
+| {stack}`Ich habe keine Geschwister. \| I have no siblings.` | *Kein* says there is nobody. *Geschwister* (siblings) is a plural word. |
+| {stack}`Ich bin Einzelkind. \| I'm an only child.` | Use no article. |
+| {stack}`Ich bin verheiratet. \| I'm married.` | *Ledig* (single) is mostly a word for forms. |
+| {stack}`Meine Familie ist … \| My family is …` | Add *klein* or *groß*. |
 
 *Haben* takes the [accusative](#a1-grammar-cases-akkusativ), so *ein* becomes *einen* before a *der* word and *kein* becomes *keinen*:
 
@@ -103,11 +103,11 @@ Ihr Sohn heißt Lukas.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Mein … heißt … \| My … is called …` | *mein* for a *der* or *das* word: *mein Bruder*, *mein Kind* |
-| {stack}`Meine … heißt … \| My … is called …` | *meine* for a *die* word: *meine Mutter* |
-| {stack}`Meine … wohnen in … \| My … live in …` | *meine* for a plural too: *meine Eltern* |
-| {stack}`Er ist … / Sie ist … \| He's … / She's …` | the age: *Sie ist vierundfünfzig* |
-| {stack}`Er arbeitet als … \| He works as a …` | the job, with no article |
+| {stack}`Mein … heißt … \| My … is called …` | Use *mein* for a *der* or *das* word: *mein Bruder*, *mein Kind*. |
+| {stack}`Meine … heißt … \| My … is called …` | Use *meine* for a *die* word: *meine Mutter*. |
+| {stack}`Meine … wohnen in … \| My … live in …` | Use *meine* for a plural too: *meine Eltern*. |
+| {stack}`Er ist … / Sie ist … \| He's … / She's …` | Add the age: *Sie ist vierundfünfzig*. |
+| {stack}`Er arbeitet als … \| He works as a …` | Add the job with no article. |
 
 *Mein* and *meine* both mean "my". The ending comes from the word that follows, never from the person who speaks, as [Possessive articles](#a1-grammar-articles-possessivartikel) shows:
 
