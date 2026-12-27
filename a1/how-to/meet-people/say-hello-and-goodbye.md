@@ -5,7 +5,7 @@ skills: [a1-meet-people]
 myst:
   html_meta:
     description: "How to say hello and goodbye in German: Hallo, Guten Tag, Tschüss and Auf Wiedersehen, by time of day and with Sie or du."
-    keywords: "german greetings, hello and goodbye in german, hallo, guten tag, tschüss, auf wiedersehen, wie geht's"
+    keywords: "say hello and goodbye, hallo, guten tag, tschüss, auf wiedersehen, wie geht's"
     "property=og:title": "Say hello and goodbye"
     "property=og:description": "How to say hello and goodbye in German: Hallo, Guten Tag, Tschüss and Auf Wiedersehen, by time of day and with Sie or du."
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (a1-how-to-say-hello-and-goodbye)=
 # Say hello and goodbye
 
-German greetings open almost every exchange, at a bakery counter as much as among friends. Hello and goodbye in German depend on two things: the time of day and whether the people say *Sie* or *du*.
+Greetings open almost every exchange in Germany, at a bakery counter as much as among friends. Which greeting you choose depends on the time of day and on whether you say *Sie* or *du*.
 
-*Guten Tag* and *Auf Wiedersehen* suit offices, doctors and first meetings, where people say *Sie*. *Hallo* and *Tschüss* suit friends and family and in shops and cafés they are heard with *Sie* too. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers that choice in full.
+Use *Guten Tag* and *Auf Wiedersehen* at offices, at doctors and at first meetings, where you say *Sie*. Use *Hallo* and *Tschüss* with friends and family. In shops and cafés you hear them with *Sie* too. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers that choice in full.
 
 :::{admonition} When to use it
 :class: note
@@ -33,15 +33,15 @@ German greetings open almost every exchange, at a bakery counter as much as amon
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Guten Morgen! \| Good morning!` | until about 10 or 11 |
-| {stack}`Guten Tag! \| Hello!` | the neutral daytime greeting, literally "good day" |
-| {stack}`Guten Abend! \| Good evening!` | from about 6 pm |
-| {stack}`Wie geht es Ihnen? \| How are you?` | often answered with *Danke, gut. Und Ihnen?* |
-| {stack}`Schönen Tag noch! \| Have a nice day!` | a wish on leaving; the reply is *Danke, gleichfalls!* (thanks, same to you) |
-| {stack}`Auf Wiedersehen! \| Goodbye!` | often shortened to *Wiedersehen!* |
-| {stack}`Auf Wiederhören! \| Goodbye!` | on the phone only: "until we hear each other again" |
+| {stack}`Guten Morgen! \| Good morning!` | Say it until about 10 or 11. |
+| {stack}`Guten Tag! \| Hello!` | It is the neutral daytime greeting, literally "good day". |
+| {stack}`Guten Abend! \| Good evening!` | Say it from about 6 pm. |
+| {stack}`Wie geht es Ihnen? \| How are you?` | Answer with *Danke, gut. Und Ihnen?* |
+| {stack}`Schönen Tag noch! \| Have a nice day!` | Say it as a wish when you leave. The reply is *Danke, gleichfalls!* (thanks, same to you). |
+| {stack}`Auf Wiedersehen! \| Goodbye!` | You can shorten it to *Wiedersehen!* |
+| {stack}`Auf Wiederhören! \| Goodbye!` | Say it on the phone only. It means "until we hear each other again". |
 
-With *Sie*, a greeting often adds *Herr* or *Frau* and the surname,
+With *Sie*, add *Herr* or *Frau* and the surname to a greeting,
 
 :::{ol-examples}
 :presenters: lana
@@ -55,7 +55,7 @@ Guten Tag, {noun}`Herr Mehta`!
 and the reply repeats the greeting.
 
 :::{culture-note}
-In a doctor's waiting room or a small lift, people often greet the whole room with *Guten Tag* and say *Wiedersehen* on the way out. In small shops, a hello and a goodbye to the staff are part of every visit.
+In a doctor's waiting room or a small lift, greet the whole room with *Guten Tag* and say *Wiedersehen* on the way out. In small shops, a hello and a goodbye to the staff are part of every visit.
 :::
 
 :::{audio-examples}
@@ -122,14 +122,14 @@ Auf Wiederhören!
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Hallo! \| Hello! / Hi!` | any time of day; in shops and cafés with *Sie* too |
-| {stack}`Morgen! \| Morning!` | short for *Guten Morgen* |
-| {stack}`Wie geht's? \| How are you?` | short for *Wie geht es dir?* |
-| {stack}`Na? \| Hi, how's things?` | on its own, between friends |
-| {stack}`Tschüss! \| Bye!` | the everyday goodbye; in shops with *Sie* too |
-| {stack}`Bis … ! \| See you …!` | with a time: *bis morgen*, *bis später*, *bis bald* |
-| {stack}`Mach's gut! \| Take care!` | a warm goodbye |
-| {stack}`Gute Nacht! \| Good night!` | when parting late at night or going to bed, with *Sie* too; never a greeting |
+| {stack}`Hallo! \| Hello! / Hi!` | Say it at any time of day. In shops and cafés you can use it with *Sie* too. |
+| {stack}`Morgen! \| Morning!` | It is short for *Guten Morgen*. |
+| {stack}`Wie geht's? \| How are you?` | It is short for *Wie geht es dir?* |
+| {stack}`Na? \| Hi, how's things?` | Say it on its own to a friend. |
+| {stack}`Tschüss! \| Bye!` | It is the everyday goodbye. In shops you can use it with *Sie* too. |
+| {stack}`Bis … ! \| See you …!` | Add a time: *bis morgen*, *bis später* or *bis bald*. |
+| {stack}`Mach's gut! \| Take care!` | Say it as a warm goodbye. |
+| {stack}`Gute Nacht! \| Good night!` | Say it late at night or when you go to bed, also with *Sie*. Never use it as a greeting. |
 
 :::{culture-note}
 *Moin* is the everyday greeting in the north of Germany, at any time of day. In the south and in Austria, people say *Grüß Gott* and *Servus*. In Berlin, *Hallo* and *Tschüss* cover most of the day.

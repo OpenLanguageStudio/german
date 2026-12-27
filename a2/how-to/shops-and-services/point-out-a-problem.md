@@ -5,7 +5,7 @@ skills: [a2-shops-and-services, a2-verbs]
 myst:
   html_meta:
     description: "How to point out a problem in German: Die Suppe ist kalt, … funktioniert nicht, Ich glaube, die Rechnung stimmt nicht, and Könnten Sie bitte …?"
-    keywords: "pointing out a problem in german, die suppe ist kalt, funktioniert nicht, da ist ein fehler, könnten sie bitte"
+    keywords: "point out a problem in german, die suppe ist kalt, funktioniert nicht, da ist ein fehler, könnten sie bitte"
     "property=og:title": "Point out a problem"
     "property=og:description": "How to point out a problem in German: Die Suppe ist kalt, … funktioniert nicht, Ich glaube, die Rechnung stimmt nicht, and Könnten Sie bitte …?"
     "property=og:type": "article"
@@ -14,25 +14,25 @@ myst:
 (a2-how-to-point-out-a-problem)=
 # Point out a problem
 
-Pointing out a problem in German, such as cold food, a broken light or a wrong bill, takes a calm description. A polite request for the fix follows.
+When you point out a problem in German, such as cold food, a broken light or a wrong bill, describe it calmly. Then ask politely for the fix.
 
-The two steps stay separate. First comes what is wrong, opened with *Entschuldigung*: *Die Suppe ist kalt* or *Die Heizung funktioniert nicht*. Then comes the request, in the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii), the same polite form as in any other request. Staff usually apologise and fix it straight away.
+Keep the two steps separate. First say what is wrong, opened with *Entschuldigung*: *Die Suppe ist kalt* or *Die Heizung funktioniert nicht*. Then make the request in the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii), the same polite form as in any other request. Staff usually apologise and fix it straight away.
 
 ## Saying what is wrong
 
-*Entschuldigung* gets attention and softens what follows. *Ich glaube* and *leider* soften a sentence further, above all about a bill. *Ich glaube, da ist ein Fehler* sounds friendlier than a flat statement.
+*Entschuldigung* gets attention and softens what follows. Add *Ich glaube* or *leider* to soften a sentence further, above all about a bill. *Ich glaube, da ist ein Fehler* sounds friendlier than a flat statement.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Entschuldigung, … \| Excuse me, …` | the opener; the problem follows |
-| {stack}`… ist kalt. \| … is cold.` | food or a drink: *Die Suppe ist kalt* |
-| {stack}`Das habe ich nicht bestellt. \| I didn't order that.` | the wrong dish |
-| {stack}`… funktioniert nicht. \| … isn't working.` | anything that should work; *geht nicht* is just as common in speech |
-| {stack}`… ist kaputt. \| … is broken.` | for something damaged |
-| {stack}`Es gibt kein … \| There's no …` | *kein* for something missing: *kein warmes Wasser* |
-| {stack}`Ich glaube, … stimmt nicht. \| I think … isn't right.` | the bill or the change; *stimmen* means "be correct" |
+| {stack}`Entschuldigung, … \| Excuse me, …` | Open with it, then name the problem. |
+| {stack}`… ist kalt. \| … is cold.` | Use it for food or a drink: *Die Suppe ist kalt*. |
+| {stack}`Das habe ich nicht bestellt. \| I didn't order that.` | Say it when the wrong dish arrives. |
+| {stack}`… funktioniert nicht. \| … isn't working.` | Use it for anything that should work. *Geht nicht* is just as common in speech. |
+| {stack}`… ist kaputt. \| … is broken.` | Use it for something damaged. |
+| {stack}`Es gibt kein … \| There's no …` | Use *kein* for something missing: *kein warmes Wasser*. |
+| {stack}`Ich glaube, … stimmt nicht. \| I think … isn't right.` | Say it about the bill or the change. *Stimmen* means "be correct". |
 
-After *Ich glaube*, the rest can follow as a {term}`main clause`. With *dass*, it becomes a [subordinate clause](#a2-grammar-sub-clauses-nebensatz-weil) and the verb goes to the end,
+After *Ich glaube*, you can follow with a {term}`main clause`. With *dass*, it becomes a [subordinate clause](#a2-grammar-sub-clauses-nebensatz-weil) and the verb goes to the end,
 
 :::{ol-examples}
 :presenters: max
@@ -110,17 +110,17 @@ Ich habe Ihnen fünfzig Euro gegeben.
 
 ## Asking for a fix
 
-*Könnten Sie bitte …?* asks for the fix, with the verb at the end. *Hätten Sie …?* asks whether something else is possible, such as another room.
+Ask for the fix with *Könnten Sie bitte …?* and put the verb at the end. Use *Hätten Sie …?* to ask whether something else is possible, such as another room.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Könnten Sie … bitte …? \| Could you … please?` | the polite request: *Könnten Sie das bitte reparieren?* |
-| {stack}`Könnten Sie … noch mal warm machen? \| Could you warm … up again?` | for cold food |
-| {stack}`Könnten Sie bitte jemanden schicken? \| Could you send someone, please?` | in a hotel; *jemand* becomes *jemanden* as the object |
-| {stack}`Könnten Sie … noch mal prüfen? \| Could you check … again?` | for the bill: *die Rechnung* |
-| {stack}`Hätten Sie vielleicht …? \| Would you have … perhaps?` | asks for something instead: *ein anderes Zimmer* |
-| {stack}`Wie lange dauert es noch? \| How much longer will it be?` | after a long wait |
-| {stack}`Kein Problem. \| No problem.` | the reply to an apology |
+| {stack}`Könnten Sie … bitte …? \| Could you … please?` | Use it for the polite request: *Könnten Sie das bitte reparieren?* |
+| {stack}`Könnten Sie … noch mal warm machen? \| Could you warm … up again?` | Say it when food is cold. |
+| {stack}`Könnten Sie bitte jemanden schicken? \| Could you send someone, please?` | Use it in a hotel. *Jemand* becomes *jemanden* as the object. |
+| {stack}`Könnten Sie … noch mal prüfen? \| Could you check … again?` | Use it for the bill: *die Rechnung*. |
+| {stack}`Hätten Sie vielleicht …? \| Would you have … perhaps?` | Ask for something instead: *ein anderes Zimmer*. |
+| {stack}`Wie lange dauert es noch? \| How much longer will it be?` | Ask it after a long wait. |
+| {stack}`Kein Problem. \| No problem.` | Say it when someone apologises to you. |
 
 *Jemand* takes an ending after a verb such as *schicken*: *jemanden*. More in [Indefinite pronouns](#a2-grammar-pronouns-pronomen-alles-etwas-nichts).
 
@@ -181,12 +181,12 @@ Staff usually begin with an apology and then say what happens next. Most replies
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Das tut mir leid. \| I'm sorry.` | the usual first reply |
-| {stack}`Ich sehe nach. \| I'll check.` | *nachsehen* is a separable verb |
-| {stack}`Ich bringe Ihnen … \| I'll bring you …` | the fix: *eine neue Suppe* |
-| {stack}`Sie haben recht. \| You're right.` | the staff member agrees |
-| {stack}`… geht aufs Haus. \| … is on the house.` | free, as an apology |
-| {stack}`Was genau …? \| What exactly …?` | a question for details |
+| {stack}`Das tut mir leid. \| I'm sorry.` | You usually hear it first. |
+| {stack}`Ich sehe nach. \| I'll check.` | *Nachsehen* is a separable verb. |
+| {stack}`Ich bringe Ihnen … \| I'll bring you …` | You hear it when staff offer a fix: *eine neue Suppe*. |
+| {stack}`Sie haben recht. \| You're right.` | You hear it when the staff member agrees with you. |
+| {stack}`… geht aufs Haus. \| … is on the house.` | It means you don't pay, as an apology. |
+| {stack}`Was genau …? \| What exactly …?` | Staff ask it when they want details. |
 
 :::{audio-examples}
 :track: a2/how-to/point-out-a-problem-staff
@@ -253,9 +253,9 @@ Ist jetzt alles in Ordnung?
 :::{admonition} Key points
 :class: note
 
-- Say what is wrong first, opened with *Entschuldigung*: *Die Suppe ist kalt*, *Die Heizung funktioniert nicht*.
+- Say what is wrong first. Open with *Entschuldigung*: *Die Suppe ist kalt*, *Die Heizung funktioniert nicht*.
 - *Ich glaube* softens a sentence about a bill: *Ich glaube, die Rechnung stimmt nicht*.
-- Then ask for the fix with *Könnten Sie bitte …?*
+- Then ask for the fix: *Könnten Sie bitte …?*
 - *Das tut mir leid* is the usual reply. *Kein Problem* answers it.
 :::
 

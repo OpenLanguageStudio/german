@@ -14,20 +14,20 @@ myst:
 (a2-how-to-ask-indirect-questions)=
 # Ask indirect questions
 
-Indirect questions in German put a question inside a polite frame, such as *Können Sie mir sagen, …?* or *Wissen Sie, ob …?* They are the usual way to ask a stranger, an office or a shop for information.
+Indirect questions in German put your question inside a polite frame, such as *Können Sie mir sagen, …?* or *Wissen Sie, ob …?* Use them to ask a stranger, an office or a shop for information.
 
-As in English, a frame makes a question softer. "Where is the post office?" becomes "Can you tell me where the post office is?" and the German works the same way. A stranger, a counter or a phone call gets *Sie*. Friends and family get *du* and a few frames of their own. The same word order also says what someone does not know: *Ich weiß nicht, ob …*.
+As in English, a frame makes a question softer. "Where is the post office?" becomes "Can you tell me where the post office is?" and the German works the same way. Use *Sie* with a stranger, at a counter and on a phone call. Use *du* with friends and family, who also have a few frames of their own. The same word order also says what you don't know: *Ich weiß nicht, ob …*.
 
 ## Asking strangers and staff
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Können Sie mir sagen, …? \| Can you tell me …?` | the most common frame |
-| {stack}`Wissen Sie, …? \| Do you know …?` | just as common |
-| {stack}`Wissen Sie zufällig, …? \| Do you happen to know …?` | *zufällig* makes it softer still; good with strangers in the street |
-| {stack}`Ich würde gern wissen, … \| I'd like to know …` | a statement, so it ends with a full stop; *würde* is the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii) |
-| {stack}`Ich wollte fragen, ob … \| I wanted to ask if …` | very common at counters and on the phone; *wollte* is the [past of *wollen*](#a2-grammar-verbs-modalverben-praeteritum) |
-| {stack}`Darf ich fragen, …? \| May I ask …?` | for a personal question |
+| {stack}`Können Sie mir sagen, …? \| Can you tell me …?` | Use it as your standard frame. |
+| {stack}`Wissen Sie, …? \| Do you know …?` | Just as common. Use either. |
+| {stack}`Wissen Sie zufällig, …? \| Do you happen to know …?` | *zufällig* makes it softer still. Use it with strangers in the street. |
+| {stack}`Ich würde gern wissen, … \| I'd like to know …` | It is a statement, so it ends with a full stop. *würde* is the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii). |
+| {stack}`Ich wollte fragen, ob … \| I wanted to ask if …` | Use it at counters and on the phone. *wollte* is the [past of *wollen*](#a2-grammar-verbs-modalverben-praeteritum). |
+| {stack}`Darf ich fragen, …? \| May I ask …?` | Use it before a personal question. |
 
 The frame comes first, then a comma, then the question. The question becomes a [subordinate clause](#a2-grammar-sub-clauses-nebensatz-weil), so its verb goes to the end. A question word such as *wo* or *wann* stays at the front of it. A yes/no question opens with *ob* "if, whether". Only the frame changes between the two registers:
 
@@ -118,12 +118,12 @@ Darf ich fragen, was Sie beruflich machen?
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Weißt du, …? \| Do you know …?` | the everyday frame with *du* |
-| {stack}`Kannst du mir sagen, …? \| Can you tell me …?` | as with *Sie*; only the verb and the pronoun change |
-| {stack}`Hast du eine Ahnung, …? \| Do you have any idea …?` | casual; *die Ahnung* means "idea, clue" |
-| {stack}`Weißt du noch, …? \| Do you remember …?` | *noch* turns "know" into "still know", so "remember" |
-| {stack}`Sag mal, … \| Tell me, …` | opens a question among friends: *Sag mal, weißt du, …?* |
-| {stack}`Kannst du mal nachschauen, ob …? \| Can you check if …?` | asks someone to find out; *mal* makes it casual |
+| {stack}`Weißt du, …? \| Do you know …?` | This is your everyday frame with *du*. |
+| {stack}`Kannst du mir sagen, …? \| Can you tell me …?` | It works as with *Sie*. Only the verb and the pronoun change. |
+| {stack}`Hast du eine Ahnung, …? \| Do you have any idea …?` | Use it in casual talk. *die Ahnung* means "idea, clue". |
+| {stack}`Weißt du noch, …? \| Do you remember …?` | *noch* turns "know" into "still know", so you get "remember". |
+| {stack}`Sag mal, … \| Tell me, …` | Open a question to a friend with it: *Sag mal, weißt du, …?* |
+| {stack}`Kannst du mal nachschauen, ob …? \| Can you check if …?` | Use it to ask someone to find out. *mal* makes it casual. |
 
 :::{audio-examples}
 :track: a2/how-to/ask-indirect-questions-informally
@@ -183,11 +183,11 @@ Kannst du mal nachschauen, wann der Film anfängt?
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich weiß nicht, … \| I don't know …` | a statement: it ends with a full stop |
-| {stack}`Ich weiß leider auch nicht, … \| I'm afraid I don't know … either` | the polite reply when someone asks and the answer is unknown |
-| {stack}`Ich bin nicht sicher, ob … \| I'm not sure if …` | for a guess that needs checking |
-| {stack}`Keine Ahnung, … \| No idea …` | short and casual: *Keine Ahnung, wo das ist.* |
-| {stack}`Ich frage mal, ob … \| I'll ask if …` | offers to find out; *mal* makes it casual |
+| {stack}`Ich weiß nicht, … \| I don't know …` | Say it when you can't answer. It is a statement, so it ends with a full stop. |
+| {stack}`Ich weiß leider auch nicht, … \| I'm afraid I don't know … either` | Say it as a polite reply when someone asks and you don't know. |
+| {stack}`Ich bin nicht sicher, ob … \| I'm not sure if …` | Use it for a guess that you need to check. |
+| {stack}`Keine Ahnung, … \| No idea …` | Keep it short and casual: *Keine Ahnung, wo das ist.* |
+| {stack}`Ich frage mal, ob … \| I'll ask if …` | Say it when you offer to find out. *mal* makes it casual. |
 
 The second part is a subordinate clause, so its verb goes to the end, as after *Können Sie mir sagen*. These frames say something rather than ask, so the sentence ends with a full stop.
 

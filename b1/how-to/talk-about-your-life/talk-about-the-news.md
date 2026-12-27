@@ -14,7 +14,7 @@ myst:
 (b1-how-to-talk-about-the-news)=
 # Talk about the news
 
-To talk about the news in German, the speaker passes on what happened, says where it came from and reacts. Three small jobs, each with its own phrases.
+When you talk about the news in German, you pass on what happened, say where it came from and react. Those are three small jobs, each with its own phrases.
 
 The talk about a news item has two sides. This page passes the news on and reacts to it. The discussion that often follows is [Join a discussion](#b1-how-to-join-a-discussion).
 

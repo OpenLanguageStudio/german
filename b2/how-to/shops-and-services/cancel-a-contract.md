@@ -14,7 +14,7 @@ myst:
 (b2-how-to-cancel-a-contract)=
 # Cancel a contract
 
-To cancel a contract in German, a customer says that the contract is ending and from when, then asks for it in writing. The same few steps work for a phone, internet, gym or electricity contract, on the phone or at the counter.
+When you cancel a contract in German, you say that the contract is ending and from when, then ask for it in writing. The same few steps work for a phone, internet, gym or electricity contract, on the phone or at the counter.
 
 The questions that come before a contract are in [Ask about a contract](#b2-how-to-ask-about-a-contract). Menus, waiting and asking for a confirmation by email are in [Call a service hotline](#b1-how-to-call-a-service-hotline) {level}`B1`. A written cancellation is in [Cancelling a contract](#b2-writing-email-formal-16).
 

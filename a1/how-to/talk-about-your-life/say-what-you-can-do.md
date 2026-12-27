@@ -5,7 +5,7 @@ skills: [a1-talk-about-life]
 myst:
   html_meta:
     description: "How to say what you can do in German: Ich kann gut schwimmen, Kannst du kochen?, ein bisschen, noch nicht, and the short Ich kann Deutsch."
-    keywords: "can in german, ich kann, kannst du, was kannst du gut, ein bisschen, noch nicht"
+    keywords: "say what you can do in german, ich kann, kannst du, was kannst du gut, ein bisschen, noch nicht"
     "property=og:title": "Say what you can do"
     "property=og:description": "How to say what you can do in German: Ich kann gut schwimmen, Kannst du kochen?, ein bisschen, noch nicht, and the short Ich kann Deutsch."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a1-how-to-say-what-you-can-do)=
 # Say what you can do
 
-Skills and abilities take one verb, *können*, the word for *can* in German. A few small words then say how well: *sehr gut*, *gut*, *ein bisschen*, or not at all.
+When you say what you can do in German, you use one verb: *können*, the word for *can*. A few small words then say how well: *sehr gut*, *gut*, *ein bisschen*, or not at all.
 
 *Ich kann* works like English *I can*: the skill follows in its base form. The difference is the place of that base form. It goes to the end of the sentence, after every other word, so *how well* stands just before it.
 
@@ -32,14 +32,14 @@ Skills and abilities take one verb, *können*, the word for *can* in German. A f
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich kann … \| I can …` | the skill goes to the end in its base form |
-| {stack}`Ich kann gut … / sehr gut … \| I'm good / very good at …` | how well stands just before the skill |
-| {stack}`Ich kann ein bisschen … \| I can … a little.` | modest, and very common |
-| {stack}`Ich kann nicht so gut … \| I'm not very good at …` | the soft no |
-| {stack}`Ich kann leider nicht … \| Unfortunately I can't …` | *leider* makes a no sound kinder |
-| {stack}`… kann noch nicht … \| … can't … yet.` | *noch nicht*: not yet |
-| {stack}`… kann schon … \| … can already …` | *schon*: already |
-| {stack}`Ich kann ein bisschen Arabisch. \| I speak a little Arabic.` | a language needs no *sprechen* |
+| {stack}`Ich kann … \| I can …` | Put the skill at the end in its base form. |
+| {stack}`Ich kann gut … / sehr gut … \| I'm good / very good at …` | Put how well just before the skill. |
+| {stack}`Ich kann ein bisschen … \| I can … a little.` | It sounds modest and is very common. |
+| {stack}`Ich kann nicht so gut … \| I'm not very good at …` | It is the soft no. |
+| {stack}`Ich kann leider nicht … \| Unfortunately I can't …` | *Leider* makes a no sound kinder. |
+| {stack}`… kann noch nicht … \| … can't … yet.` | Use *noch nicht* for not yet. |
+| {stack}`… kann schon … \| … can already …` | Use *schon* for already. |
+| {stack}`Ich kann ein bisschen Arabisch. \| I speak a little Arabic.` | For a language you don't need *sprechen*. |
 
 *Können* stands in second place and the skill closes the sentence. The forms are *ich kann*, *du kannst*, *er* or *sie kann*, *wir können* and *Sie können*. *Kann* has no ending after *er* and *sie*. [Modal verbs](#a1-grammar-verbs-modalverben) shows the pattern in full,
 
@@ -116,12 +116,12 @@ Und was kannst du gut?
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Können Sie …? \| Can you …?` | *können* first, the skill at the end, formal |
-| {stack}`Kannst du …? \| Can you …?` | the same, informal |
-| {stack}`Was können Sie gut? \| What are you good at?` | an open question, formal |
-| {stack}`Was kannst du gut? \| What are you good at?` | an open question, informal |
-| {stack}`Ja, sehr gut. / Ein bisschen. \| Yes, very well. / A little.` | a full answer; the skill isn't repeated |
-| {stack}`Nein, leider nicht. / Noch nicht. \| Unfortunately not. / Not yet.` | a polite no |
+| {stack}`Können Sie …? \| Can you …?` | Use it in formal speech. Put *können* first and the skill at the end. |
+| {stack}`Kannst du …? \| Can you …?` | Use it in informal speech. The pattern is the same. |
+| {stack}`Was können Sie gut? \| What are you good at?` | Ask it as an open question in formal speech. |
+| {stack}`Was kannst du gut? \| What are you good at?` | Ask it as an open question in informal speech. |
+| {stack}`Ja, sehr gut. / Ein bisschen. \| Yes, very well. / A little.` | Give a full answer. You don't repeat the skill. |
+| {stack}`Nein, leider nicht. / Noch nicht. \| Unfortunately not. / Not yet.` | Use it for a polite no. |
 
 A question puts the form of *können* first and the skill still goes to the end. *Was kannst du gut?* (What are you good at?) leaves the answer open. The answer to a yes/no question is often short, because the skill is already clear,
 

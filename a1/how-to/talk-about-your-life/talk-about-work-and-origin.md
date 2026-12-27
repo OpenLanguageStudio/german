@@ -5,7 +5,7 @@ skills: [a1-talk-about-life, a1-meet-people]
 myst:
   html_meta:
     description: "How to talk about work and origin in German: Ich bin Lehrerin, Ich arbeite bei …, Ich wohne seit … in …, and the questions in Sie and du."
-    keywords: "talking about work in german, was machst du beruflich, was sind sie von beruf, ich arbeite als, ich arbeite bei, wie lange wohnst du schon"
+    keywords: "talk about work, was machst du beruflich, was sind sie von beruf, ich arbeite als, ich arbeite bei, wie lange wohnst du schon"
     "property=og:title": "Talk about work and origin"
     "property=og:description": "How to talk about work and origin in German: Ich bin Lehrerin, Ich arbeite bei …, Ich wohne seit … in …, and the questions in Sie and du."
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (a1-how-to-talk-about-work-and-origin)=
 # Talk about work and origin
 
-Talking about work in German usually comes straight after the names. Then people ask where someone was born and how long they have lived here.
+In a first conversation, work usually comes up straight after names. Then people ask where you were born and how long you have lived here.
 
-A job needs only *Ich bin* or *Ich arbeite als* and with a company *Ich arbeite bei* names the employer. The country or city comes with *Ich komme aus …*, which the Introduce yourself page teaches. This page adds the words for a longer answer: where someone was born, where the family lives and how long they have been here.
+A job needs only *Ich bin* or *Ich arbeite als* and with a company *Ich arbeite bei* names the employer. You give the country or city with *Ich komme aus …* ([Introduce yourself](#a1-how-to-introduce-yourself) has it). Add more words for a longer answer: where you were born, where your family lives and how long you have been here.
 
 :::{admonition} When to use it
 :class: note
@@ -29,13 +29,13 @@ A job needs only *Ich bin* or *Ich arbeite als* and with a company *Ich arbeite 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich bin … \| I'm a …` | the job with no article: *Ich bin Fotograf* |
-| {stack}`Ich arbeite als … \| I work as a …` | again with no article |
-| {stack}`Ich bin von Beruf … \| I'm a … by profession.` | {bdg-light}`formal`, the answer to *Was sind Sie von Beruf?* |
-| {stack}`Ich arbeite bei … \| I work at …` | a company: *bei Siemens* |
-| {stack}`Ich arbeite in … \| I work in …` | a place: *in einem Café*, *in einer Praxis* |
-| {stack}`Ich arbeite an … \| I work at …` | a school or a university: *an einer Schule* |
-| {stack}`Ich studiere … \| I'm studying …` | the subject: *Ich studiere Informatik* |
+| {stack}`Ich bin … \| I'm a …` | Give the job with no article: *Ich bin Fotograf*. |
+| {stack}`Ich arbeite als … \| I work as a …` | Use no article here either. |
+| {stack}`Ich bin von Beruf … \| I'm a … by profession.` | {bdg-light}`formal` Use it to answer *Was sind Sie von Beruf?* |
+| {stack}`Ich arbeite bei … \| I work at …` | Use it for a company: *bei Siemens*. |
+| {stack}`Ich arbeite in … \| I work in …` | Use it for a place: *in einem Café*, *in einer Praxis*. |
+| {stack}`Ich arbeite an … \| I work at …` | Use it for a school or a university: *an einer Schule*. |
+| {stack}`Ich studiere … \| I'm studying …` | Add the subject: *Ich studiere Informatik*. |
 
 Most jobs have a female form ending in *-in*. A man is *Journalist* and a woman is *Journalistin*:
 
@@ -111,12 +111,12 @@ Er macht den ganzen Tag Kaffee.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich bin in … geboren. \| I was born in …` | *geboren* goes to the end |
-| {stack}`Ich komme ursprünglich aus … \| I'm originally from …` | after a move: *ursprünglich* means "originally" |
-| {stack}`Meine Familie wohnt in … \| My family lives in …` | *noch* adds "still": *wohnt noch in …* |
-| {stack}`Ich wohne seit … in … \| I've lived in … for …` | present tense, where English says *I've lived* |
-| {stack}`Ich lebe seit … in Deutschland. \| I've lived in Germany for …` | *leben* is common for a country |
-| {stack}`seit acht Jahren \| for eight years` | *Jahr* becomes *Jahren* and *Monat* becomes *Monaten* after *seit* |
+| {stack}`Ich bin in … geboren. \| I was born in …` | *Geboren* goes to the end. |
+| {stack}`Ich komme ursprünglich aus … \| I'm originally from …` | Use it after a move. *Ursprünglich* means "originally". |
+| {stack}`Meine Familie wohnt in … \| My family lives in …` | Add *noch* for "still": *wohnt noch in …*. |
+| {stack}`Ich wohne seit … in … \| I've lived in … for …` | Use the present tense, where English says *I've lived*. |
+| {stack}`Ich lebe seit … in Deutschland. \| I've lived in Germany for …` | *Leben* is common for a country. |
+| {stack}`seit acht Jahren \| for eight years` | *Jahr* becomes *Jahren* and *Monat* becomes *Monaten* after *seit*. |
 
 German uses the present tense for something that began in the past and is still going on. *Seit* gives the time and the verb stays in the present:
 

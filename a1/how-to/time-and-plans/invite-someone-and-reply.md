@@ -5,7 +5,7 @@ skills: [a1-time-and-plans]
 myst:
   html_meta:
     description: "How to invite someone and reply in German: Möchtest du …?, Hast du Lust?, Kommst du mit?, Gerne! and Leider kann ich nicht, with a kind way to say no."
-    keywords: "invitation in german, hast du lust, kommst du mit, leider kann ich nicht, saying no politely in german"
+    keywords: "invite someone in german, hast du lust, kommst du mit, leider kann ich nicht"
     "property=og:title": "Invite someone and reply"
     "property=og:description": "How to invite someone and reply in German: Möchtest du …?, Hast du Lust?, Kommst du mit?, Gerne! and Leider kann ich nicht, with a kind way to say no."
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (a1-how-to-invite-someone-and-reply)=
 # Invite someone and reply
 
-An invitation in German is usually a question: *Hast du Lust?* or *Kommst du mit?* The reply is a quick *Gern!* or *leider* with a reason.
+When you invite someone in German, you usually ask a question: *Hast du Lust?* or *Kommst du mit?* You answer with a quick *Gern!* or with *leider* and a reason.
 
-A yes can be one word. Saying no politely in German takes three parts: *leider* (unfortunately), a reason, and ideally another day. A bare *Nein* sounds as abrupt in German as it does in English, but the reason can be short: *Ich muss arbeiten.*
+A yes can be one word. To say no politely, give three parts: *leider* (unfortunately), a reason, and ideally another day. A bare *Nein* sounds as abrupt in German as it does in English, but the reason can be short: *Ich muss arbeiten.*
 
 :::{admonition} When to use it
 :class: note
@@ -29,15 +29,15 @@ A yes can be one word. Saying no politely in German takes three parts: *leider* 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Möchtest du …? \| Would you like to …?` | the politest invitation; the second verb goes to the end |
-| {stack}`Hast du Lust auf …? \| Do you fancy …?` | *Lust* is the wish to do something; *Hast du Lust?* also stands alone |
-| {stack}`Kommst du mit? \| Are you coming along?` | *mit* goes to the end |
-| {stack}`Kommst du zum …? \| Will you come for …?` | *zum Kaffee*, *zum Essen* |
-| {stack}`Ich lade dich ein. \| I'm inviting you.` | in a café or restaurant it also means "my treat" |
+| {stack}`Möchtest du …? \| Would you like to …?` | It is the politest invitation. The second verb goes to the end. |
+| {stack}`Hast du Lust auf …? \| Do you fancy …?` | *Lust* is the wish to do something. *Hast du Lust?* also stands alone. |
+| {stack}`Kommst du mit? \| Are you coming along?` | *Mit* goes to the end. |
+| {stack}`Kommst du zum …? \| Will you come for …?` | Add *zum Kaffee* or *zum Essen*. |
+| {stack}`Ich lade dich ein. \| I'm inviting you.` | In a café or restaurant it also means "my treat". |
 
 *Hast du Lust?* asks whether someone feels like doing something. *auf* comes before the thing: *Hast du Lust auf einen Kaffee?* *Kommst du mit?* uses *mitkommen* (to come along), one of the [separable verbs](#a1-grammar-verbs-trennbare-verben), so *mit* goes to the end.
 
-Neighbours and colleagues often get *Sie*. The invitation changes only in its verb and its word for "you".
+Use *Sie* with neighbours and colleagues. The invitation changes only in its verb and its word for "you".
 
 :::::{tab-set}
 
@@ -124,12 +124,12 @@ Kommt ihr am Freitag zu mir?
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Gern! / Gerne! \| I'd love to!` | both are everyday German |
-| {stack}`Vielen Dank für die Einladung! \| Thank you for the invitation!` | for a formal or written invitation |
-| {stack}`Ich würde gern kommen, aber … \| I'd love to come, but …` | a kind start to a no |
-| {stack}`Leider kann ich nicht. \| Unfortunately I can't.` | *leider* softens the no |
-| {stack}`Schade! \| What a shame!` | the inviter's reply to a no |
-| {stack}`Vielleicht ein anderes Mal? \| Maybe another time?` | keeps the invitation open |
+| {stack}`Gern! / Gerne! \| I'd love to!` | Both are everyday German. Use either. |
+| {stack}`Vielen Dank für die Einladung! \| Thank you for the invitation!` | Use it for a formal or written invitation. |
+| {stack}`Ich würde gern kommen, aber … \| I'd love to come, but …` | Use it as a kind start to a no. |
+| {stack}`Leider kann ich nicht. \| Unfortunately I can't.` | *Leider* softens the no. |
+| {stack}`Schade! \| What a shame!` | The person who invited you says it after a no. |
+| {stack}`Vielleicht ein anderes Mal? \| Maybe another time?` | Say it to keep the invitation open. |
 
 A yes is *Gern!* or *Gerne!* and a question about the time or what to bring often follows. A no starts with *Leider kann ich nicht* and a reason follows, often with *muss*. *Kann* and *muss* are [modal verbs](#a1-grammar-verbs-modalverben), so a second verb goes to the end. For example,
 

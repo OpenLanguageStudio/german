@@ -14,7 +14,7 @@ myst:
 (b2-how-to-disagree-politely)=
 # Disagree politely
 
-To disagree politely in German, the strength of the reaction is chosen first: full agreement, partial agreement, doubt or contradiction. Then a few fixed phrases and small words soften the edge, so that the other person stays willing to talk.
+When you disagree politely in German, you choose the strength of the reaction first: full agreement, partial agreement, doubt or contradiction. Then a few fixed phrases and small words soften the edge so the other person stays willing to talk.
 
 The basic lines, *Da stimme ich dir zu* and *Das sehe ich anders*, are in [Join a discussion](#b1-how-to-join-a-discussion) {level}`B1`. Building a case of one's own is in [Argue for and against](#b2-how-to-argue-for-and-against).
 

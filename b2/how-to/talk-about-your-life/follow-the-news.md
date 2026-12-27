@@ -14,7 +14,7 @@ myst:
 (b2-how-to-follow-the-news)=
 # Follow the news
 
-To follow the news in German at normal speed, a listener needs to know how a bulletin is built and which frames come back. A radio or TV bulletin runs on a set pattern: a time call, headlines, short items with their sources, and then the weather and traffic.
+A radio or TV bulletin runs on a set pattern: a time call, headlines, short items with their sources, and then the weather and traffic. To follow the news in German at normal speed, you need to know how a bulletin is built and which frames come back.
 
 This page is about understanding. The tracks are written as a presenter would read them and the notes explain each frame. Passing a story on and reacting to it, *In den Nachrichten kam, dass …* and *Laut …*, is in [Talk about the news](#b1-how-to-talk-about-the-news) {level}`B1`. All the stories here are invented.
 

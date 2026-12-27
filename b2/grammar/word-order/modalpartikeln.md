@@ -17,7 +17,7 @@ myst:
 
 German modal particles are small unstressed words that change the tone of a sentence, not its facts. Native speakers use them all the time in speech.
 
-A {term}`modal particle` shows what the speaker assumes: that something is known, that it is a surprise, or that a request is meant softly. English has no word class for this and English speakers tend to leave the words out and sound flat. Using too many sounds odd too, so the aim is a few in the right places. The English lines on this page give the tone, not a word-for-word translation. For example,
+A {term}`modal particle` shows what the speaker assumes: that something is known, that it is a surprise, or that a request is meant softly. English has no word class for this and English speakers tend to leave the words out and sound flat. Using too many sounds odd too, so the aim is a few in the right places. The English lines give the tone, not a word-for-word translation. For example,
 
 :::{ol-examples}
 :presenters: lukas

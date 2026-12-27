@@ -5,7 +5,7 @@ skills: [a1-shops-and-services]
 myst:
   html_meta:
     description: "How to book a room in German: Haben Sie noch ein Zimmer frei?, Einzelzimmer or Doppelzimmer, mit Frühstück, and Ich habe ein Zimmer reserviert."
-    keywords: "booking a hotel room in german, haben sie noch ein zimmer frei, einzelzimmer, doppelzimmer, mit frühstück, ich habe ein zimmer reserviert"
+    keywords: "book a hotel room in german, haben sie noch ein zimmer frei, einzelzimmer, doppelzimmer, mit frühstück, ich habe ein zimmer reserviert"
     "property=og:title": "Book a room"
     "property=og:description": "How to book a room in German: Haben Sie noch ein Zimmer frei?, Einzelzimmer or Doppelzimmer, mit Frühstück, and Ich habe ein Zimmer reserviert."
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (a1-how-to-book-a-room)=
 # Book a room
 
-Booking a hotel room in German starts with one question: *Haben Sie noch ein Zimmer frei?* At the reception desk, *Ich habe ein Zimmer reserviert* picks the booking up again.
+When you book a hotel room in German, start with one question: *Haben Sie noch ein Zimmer frei?* If you have already booked, say *Ich habe ein Zimmer reserviert* at the reception desk.
 
-The hotel needs a few facts before anything else: the nights, the number of people and the kind of room. Most of the questions on the phone ask for one of them. The two kinds of room are the *Einzelzimmer* (single room) and the *Doppelzimmer* (double room) and the price is usually given per night.
+The hotel needs a few facts from you before anything else: the nights, the number of people and the kind of room. Most of the questions on the phone ask for one of them. The two kinds of room are the *Einzelzimmer* (single room) and the *Doppelzimmer* (double room) and the price is usually given per night.
 
 :::{admonition} When to use it
 :class: note
@@ -28,14 +28,14 @@ The hotel needs a few facts before anything else: the nights, the number of peop
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Haben Sie noch ein Zimmer frei? \| Do you have a room available?` | *noch* means "still" |
-| {stack}`Ich hätte gern ein Einzelzimmer. \| I'd like a single room.` | or *ein Doppelzimmer*, a double room |
-| {stack}`für … Nächte \| for … nights` | *die Nacht*, plural *die Nächte* |
-| {stack}`Was kostet … pro Nacht? \| How much is … per night?` | the usual way to give a hotel price |
-| {stack}`Ist das mit Frühstück? \| Does that include breakfast?` | breakfast is not always in the price |
-| {stack}`Gibt es …? \| Is there …?` | what the hotel has: *WLAN*, *einen Parkplatz* |
+| {stack}`Haben Sie noch ein Zimmer frei? \| Do you have a room available?` | *Noch* means "still". |
+| {stack}`Ich hätte gern ein Einzelzimmer. \| I'd like a single room.` | Say *ein Doppelzimmer* for a double room. |
+| {stack}`für … Nächte \| for … nights` | Say how long you stay. *Die Nacht* has the plural *die Nächte*. |
+| {stack}`Was kostet … pro Nacht? \| How much is … per night?` | The usual way to ask a hotel price. |
+| {stack}`Ist das mit Frühstück? \| Does that include breakfast?` | Ask it because breakfast is not always in the price. |
+| {stack}`Gibt es …? \| Is there …?` | Use it to ask what the hotel has: *WLAN*, *einen Parkplatz*. |
 
-Questions about what a hotel has often start with [*Gibt es …?*](#a1-grammar-other-es-gibt). The dates come as days of the week or as a number of nights.
+Questions about what a hotel has often start with [*Gibt es …?*](#a1-grammar-other-es-gibt). Give the dates as days of the week or as a number of nights.
 
 :::{ol-examples}
 :presenters: roman
@@ -114,14 +114,14 @@ Gut, dann nehme ich die zwei Zimmer.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich habe ein Zimmer reserviert. \| I've booked a room.` | the first sentence at the desk |
-| {stack}`Auf den Namen … \| Under the name …` | the answer to *Auf welchen Namen?* |
-| {stack}`Wann gibt es Frühstück? \| When is breakfast?` | *es gibt* means "there is" |
-| {stack}`Bis wann …? \| Until when …?` | the last time for something, such as check-out |
-| {stack}`Kann ich … hier lassen? \| Can I leave … here?` | luggage before or after the stay |
-| {stack}`… geht nicht. \| … isn't working.` | a problem in the room: *Das WLAN geht nicht* |
+| {stack}`Ich habe ein Zimmer reserviert. \| I've booked a room.` | Say it first at the desk. |
+| {stack}`Auf den Namen … \| Under the name …` | Your answer to *Auf welchen Namen?* |
+| {stack}`Wann gibt es Frühstück? \| When is breakfast?` | *Es gibt* means "there is". |
+| {stack}`Bis wann …? \| Until when …?` | Use it to ask the last time for something, such as check-out. |
+| {stack}`Kann ich … hier lassen? \| Can I leave … here?` | Use it for luggage before or after your stay. |
+| {stack}`… geht nicht. \| … isn't working.` | Use it to report a problem in the room: *Das WLAN geht nicht*. |
 
-At the desk the guest speaks first, with the booking and the name. *Ich habe … reserviert* is in the [Perfekt](#a1-grammar-tenses-perfekt), so *reserviert* goes to the end.
+At the desk you speak first, with the booking and your name. *Ich habe … reserviert* is in the [Perfekt](#a1-grammar-tenses-perfekt), so *reserviert* goes to the end.
 
 :::{ol-examples}
 :presenters: emilia

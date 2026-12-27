@@ -5,7 +5,7 @@ skills: [a1-talk-about-life]
 myst:
   html_meta:
     description: "How to talk about likes and dislikes in German: Ich spiele gern Fußball, Ich mag Kaffee, Ich mag keinen Fisch, and the softer nicht so gern."
-    keywords: "likes and dislikes in german, ich mag, was machst du gern, magst du, nicht so gern, gern or mögen"
+    keywords: "talk about likes and dislikes in german, ich mag, was machst du gern, magst du, nicht so gern, gern or mögen"
     "property=og:title": "Talk about likes and dislikes"
     "property=og:description": "How to talk about likes and dislikes in German: Ich spiele gern Fußball, Ich mag Kaffee, Ich mag keinen Fisch, and the softer nicht so gern."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a1-how-to-talk-about-likes-and-dislikes)=
 # Talk about likes and dislikes
 
-Likes and dislikes in German come in two shapes. An activity takes the small word *gern* and a thing takes the verb *mögen*.
+When you talk about likes and dislikes in German, you choose between two shapes. An activity takes the small word *gern* and a thing takes the verb *mögen*.
 
 English uses *like* for both, so the step to learn is the choice: gern or mögen. A sentence with an activity verb, such as *spielen*, *kochen* or *reisen*, takes *gern*. A sentence about a thing, such as a food, a drink or a season, takes *ich mag* and the other forms of *mögen*.
 
@@ -32,12 +32,12 @@ English uses *like* for both, so the step to learn is the choice: gern or mögen
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich … gern. \| I like …ing.` | *gern* comes straight after the verb |
-| {stack}`Ich … sehr gern. \| I really like …ing.` | *sehr* makes it stronger |
-| {stack}`Ich … nicht so gern. \| I'm not so keen on …ing.` | the soft no, the one people use most |
-| {stack}`Ich … nicht gern. \| I don't like …ing.` | the plain no |
-| {stack}`Was machen Sie gern? \| What do you like doing?` | the hobby question, formal |
-| {stack}`Was machst du gern? \| What do you like doing?` | the hobby question, informal |
+| {stack}`Ich … gern. \| I like …ing.` | Put *gern* straight after the verb. |
+| {stack}`Ich … sehr gern. \| I really like …ing.` | *Sehr* makes it stronger. |
+| {stack}`Ich … nicht so gern. \| I'm not so keen on …ing.` | It is the soft no, the one people use most. |
+| {stack}`Ich … nicht gern. \| I don't like …ing.` | It is the plain no. |
+| {stack}`Was machen Sie gern? \| What do you like doing?` | Ask it as the hobby question in formal speech. |
+| {stack}`Was machst du gern? \| What do you like doing?` | Ask it as the hobby question in informal speech. |
 
 *Gern* has no English twin. It means something like "gladly", so *Ich koche gern* is literally "I cook gladly". The verb keeps its usual place and ending and *gern* follows it,
 
@@ -122,14 +122,14 @@ Was machst du am Wochenende gern?
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich mag … \| I like …` | a food, a drink, a season, a person |
-| {stack}`Ich mag … sehr. \| I really like …` | *sehr* goes after the thing |
-| {stack}`… mag ich nicht so. \| I'm not so keen on …` | the soft no; the thing often comes first |
-| {stack}`Ich mag keinen … \| I don't like …` | *kein* for a thing with no article |
-| {stack}`Ich mag den … nicht. \| I don't like the …` | *nicht* at the end after *der*, *die*, *das* |
-| {stack}`Mögen Sie …? \| Do you like …?` | the question, formal |
-| {stack}`Magst du …? \| Do you like …?` | the question, informal |
-| {stack}`Das gefällt mir. \| I like that.` | for something seen or heard: a picture, a song, a flat |
+| {stack}`Ich mag … \| I like …` | Use it for a food, a drink, a season or a person. |
+| {stack}`Ich mag … sehr. \| I really like …` | *Sehr* goes after the thing. |
+| {stack}`… mag ich nicht so. \| I'm not so keen on …` | It is the soft no. The thing often comes first. |
+| {stack}`Ich mag keinen … \| I don't like …` | Use *kein* for a thing with no article. |
+| {stack}`Ich mag den … nicht. \| I don't like the …` | Put *nicht* at the end after *der*, *die* or *das*. |
+| {stack}`Mögen Sie …? \| Do you like …?` | Ask the question in formal speech. |
+| {stack}`Magst du …? \| Do you like …?` | Ask the question in informal speech. |
+| {stack}`Das gefällt mir. \| I like that.` | Use it for something you see or hear: a picture, a song, a flat. |
 
 *Mögen* changes its vowel: *ich mag*, *du magst*, *er* or *sie mag*, *wir mögen*, *Sie mögen*. A thing with no article takes *kein* in the negative. A thing with *der*, *die* or *das* keeps it and takes *nicht* at the end. [Negation](#a1-grammar-sentence-structure-negation) explains where each one goes,
 
@@ -212,10 +212,10 @@ Gefällt dir das Bild?
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich … lieber … \| I prefer …ing …` | *lieber* takes the place of *gern* |
-| {stack}`Am liebsten … ich … \| Most of all I like …ing …` | names a favourite; the verb comes next |
-| {stack}`Trinken Sie lieber … oder …? \| Do you prefer … or …?` | asks for a choice, formal |
-| {stack}`Was machst du am liebsten? \| What do you like doing most?` | asks for a favourite |
+| {stack}`Ich … lieber … \| I prefer …ing …` | *Lieber* takes the place of *gern*. |
+| {stack}`Am liebsten … ich … \| Most of all I like …ing …` | Use it to name a favourite. The verb comes next. |
+| {stack}`Trinken Sie lieber … oder …? \| Do you prefer … or …?` | Ask for a choice in formal speech. |
+| {stack}`Was machst du am liebsten? \| What do you like doing most?` | Ask for a favourite. |
 
 *Lieber* (rather) and *am liebsten* (most of all) are the forms of *gern* that compare. *Lieber* stands where *gern* stands, straight after the verb. *Am liebsten* often opens the sentence and the verb then comes straight after it,
 
@@ -293,7 +293,7 @@ Zug oder Flugzeug? Lieber Zug!
 - An activity takes *gern* after the verb: *Ich spiele gern Fußball.* A thing takes *mögen*: *Ich mag Kaffee.*
 - *Nicht so gern* and *nicht so* are the soft way to say no.
 - A thing with no article takes *kein*: *Ich mag keinen Fisch.* With *der*, *die* or *das*, *nicht* goes at the end.
-- *Lieber* says what someone prefers and *am liebsten* names a favourite.
+- *Lieber* says what you prefer and *am liebsten* names a favourite.
 - *Was machen Sie gern?*, *Was machst du gern?* and *Magst du …?* are the questions.
 :::
 

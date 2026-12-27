@@ -5,7 +5,7 @@ skills: [a1-meet-people]
 myst:
   html_meta:
     description: "How to introduce yourself in German (sich vorstellen): name, origin, home and age with Ich bin, Ich heiße, Ich komme aus, in Sie and du."
-    keywords: "introducing yourself in german, ich bin, ich heiße, wie heißt du, woher kommst du, freut mich"
+    keywords: "introduce yourself in german, ich bin, ich heiße, wie heißt du, woher kommst du, freut mich"
     "property=og:title": "Introduce yourself"
     "property=og:description": "How to introduce yourself in German (sich vorstellen): name, origin, home and age with Ich bin, Ich heiße, Ich komme aus, in Sie and du."
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (a1-how-to-introduce-yourself)=
 # Introduce yourself
 
-Introducing yourself in German is a few short sentences: a name, where someone comes from, where they live, and sometimes age and languages. The same few questions then go back the other way.
+When you introduce yourself in German, you give your name, where you're from and where you live, and sometimes your age and your languages. Then you ask the same questions back.
 
-Who is listening decides the questions. Adults met for the first time, staff in offices and shops, and new colleagues get the formal *Sie*. Friends, family, children and other people in a course get the informal *du*. The sentences about oneself stay the same either way. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers the choice in full.
+Who you're talking to decides the questions. Use the formal *Sie* with adults you meet for the first time, with staff in offices and shops, and with new colleagues. Use the informal *du* with friends, family, children and the other people on your course. What you say about yourself stays the same either way. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers the choice in full.
 
 :::{admonition} When to use it
 :class: note
@@ -29,17 +29,17 @@ Who is listening decides the questions. Adults met for the first time, staff in 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich bin … \| I'm …` | the most common way to give a name |
-| {stack}`Ich heiße … \| My name is …` | just as common |
-| {stack}`Mein Name ist … \| My name is …` | {bdg-light}`formal`, rarer in speech |
-| {stack}`Ich komme aus … \| I'm from …` | a country or a city |
-| {stack}`Ich wohne in … \| I live in …` | a city or a district |
-| {stack}`Ich bin … Jahre alt. \| I'm … years old.` | *Jahre alt* is often left out |
-| {stack}`Ich spreche … \| I speak …` | languages |
-| {stack}`Freut mich! \| Nice to meet you!` | the reply to any introduction |
-| {stack}`Mich auch! \| Me too!` | the reply to *Freut mich* |
+| {stack}`Ich bin … \| I'm …` | The usual way to give your name. |
+| {stack}`Ich heiße … \| My name is …` | Just as common. Use either. |
+| {stack}`Mein Name ist … \| My name is …` | {bdg-light}`formal` You hear it at a desk or on the phone more than in conversation. |
+| {stack}`Ich komme aus … \| I'm from …` | Add a country or a city. |
+| {stack}`Ich wohne in … \| I live in …` | Add a city or a district. |
+| {stack}`Ich bin … Jahre alt. \| I'm … years old.` | You can leave out *Jahre alt*. |
+| {stack}`Ich spreche … \| I speak …` | Add the language, such as *Englisch* or *Arabisch*. |
+| {stack}`Freut mich! \| Nice to meet you!` | Say it when someone tells you their name. |
+| {stack}`Mich auch! \| Me too!` | Your answer when someone says *Freut mich* to you. |
 
-With *Sie*, people often add their surname and are then called *Frau Haddad* or *Herr Kaya*. With *du*, the first name is enough.
+With *Sie*, add your surname, and people will call you *Frau Haddad* or *Herr Kaya*. With *du*, your first name is enough.
 
 :::{culture-note}
 In formal settings Germans often give only their surname, *Ich heiße Haddad*, and shake hands at a first meeting.
@@ -104,7 +104,7 @@ Freut mich auch.
 
 ## Asking back
 
-Each question starts with a question word, *wie* (how), *woher* (where from) or *wo* (where), and the verb comes next. [Questions](#a1-grammar-sentence-structure-fragen) has the full set and the word order. With *Sie* the verb ends in *-en* and with *du* it ends in *-st*.
+Start each question with a question word: *wie* (how), *woher* (where from) or *wo* (where). Put the verb straight after it. [Questions](#a1-grammar-sentence-structure-fragen) has the full set and the word order. With *Sie* the verb ends in *-en* and with *du* it ends in *-st*.
 
 :::::{tab-set}
 
@@ -132,7 +132,7 @@ Wo {verb}`wohnst` du?
 
 :::::
 
-*Und Sie?* or *Und du?* turns the last question around without repeating it.
+To ask the same question back, say *Und Sie?* or *Und du?* You don't need to repeat the whole question.
 
 :::{audio-examples}
 :track: a1/how-to/introduce-yourself-informally
@@ -193,7 +193,7 @@ Ich wohne in Lichtenberg. Und du?
 :::{admonition} Key points
 :class: note
 
-- *Ich bin …* and *Ich heiße …* both give a name. *Ich komme aus …*, *Ich wohne in …* and *Ich spreche …* give the rest.
+- *Ich bin …* and *Ich heiße …* both give your name. *Ich komme aus …*, *Ich wohne in …* and *Ich spreche …* give the rest.
 - The questions start with *wie*, *woher* or *wo*, or simply *Und Sie?* or *Und du?*
 - *Sie* is for adults met for the first time, *du* for friends and people in a course. The sentences about yourself don't change.
 - *Freut mich* answers an introduction and *Mich auch* answers *Freut mich*.

@@ -5,7 +5,7 @@ skills: [b2-get-around, b2-verbs-and-mood]
 myst:
   html_meta:
     description: "How to contest a fine in German: Ich habe ein gültiges Abo, Der Automat war defekt, Ich lege Einspruch ein and Ich bitte Sie, den Fall noch einmal zu prüfen."
-    keywords: "contest a fine in german, einspruch einlegen, das erhöhte beförderungsentgelt, fahrkartenkontrolle, strafzettel, bußgeldbescheid"
+    keywords: "contest a fine, einspruch einlegen, das erhöhte beförderungsentgelt, fahrkartenkontrolle, strafzettel, bußgeldbescheid"
     "property=og:title": "Contest a fine"
     "property=og:description": "How to contest a fine in German: Ich habe ein gültiges Abo, Der Automat war defekt, Ich lege Einspruch ein and Ich bitte Sie, den Fall noch einmal zu prüfen."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (b2-how-to-contest-a-fine)=
 # Contest a fine
 
-To contest a fine in German, two steps get it right. First comes a calm explanation on the spot, then a written objection to the office in time. Without the written objection the fine stands. It applies to a ticket inspection on a bus or train, a parking ticket and a speeding notice.
+If you think a fine is wrong, explain calmly on the spot. Then send the office a written objection in time to stop the fine.
 
 Forms, deadlines and the office's own wording are in [Deal with an office](#b1-how-to-deal-with-an-office) {level}`B1`. A claim for money from a company is in [Claim compensation](#b2-how-to-claim-compensation).
 

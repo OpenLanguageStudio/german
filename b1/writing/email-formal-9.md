@@ -16,7 +16,7 @@ myst:
 
 A short job application email names the post, says who the writer is and why they fit, and ends with the wish for an interview. The CV goes in the attachment.
 
-The email makes five moves. It names the post and where the writer saw it. It says who the writer is now and gives one or two pieces of experience. It ends with why this job and the wish for an interview. A full German *Anschreiben* is longer and more formal. This page shows the short email that learners really need for a student job, a work placement or a part-time post. The verb *sich bewerben* is one of the [verbs with prepositions](#b1-grammar-verben-mit-praepositionen) and takes *um* with the accusative. The words for the field are in [Job applications](#a2-topics-job-applications-1) and the interview itself is in [Job interview](#a2-topics-job-interview).
+The email makes five moves. It names the post and where the writer saw it. It says who the writer is now and gives one or two pieces of experience. It ends with why this job and the wish for an interview. A full German *Anschreiben* is longer and more formal. The short email is what you need for a student job, a work placement or a part-time post. The verb *sich bewerben* is one of the [verbs with prepositions](#b1-grammar-verben-mit-praepositionen) and takes *um* with the accusative. The words for the field are in [Job applications](#a2-topics-job-applications-1) and the interview itself is in [Job interview](#a2-topics-job-interview).
 
 ## Building blocks
 

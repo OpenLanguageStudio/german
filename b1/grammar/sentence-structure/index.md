@@ -8,7 +8,7 @@ html_theme.sidebar_secondary.remove:
 
 B1 sentences join clauses with connectors for reasons, results, time and contrasts. Every connector sends the verb to one of three places.
 
-This section holds the B1 connectors and relative clauses and this page shows the connectors from A1 to B1 side by side.
+The connectors from A1 to B1 stand side by side below, with the B1 relative clauses.
 
 ## Where the verb goes after a connector
 

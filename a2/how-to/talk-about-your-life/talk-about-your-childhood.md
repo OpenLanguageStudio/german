@@ -5,7 +5,7 @@ skills: [a2-talk-about-life, a2-verbs]
 myst:
   html_meta:
     description: "How to talk about your childhood in German: Ich bin in … aufgewachsen, Als ich klein war, …, Ich durfte, ich musste and früher."
-    keywords: "talking about childhood in german, als ich klein war, aufgewachsen, früher, ich durfte, ich musste"
+    keywords: "talk about childhood in german, als ich klein war, aufgewachsen, früher, ich durfte, ich musste"
     "property=og:title": "Talk about your childhood"
     "property=og:description": "How to talk about your childhood in German: Ich bin in … aufgewachsen, Als ich klein war, …, Ich durfte, ich musste and früher."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a2-how-to-talk-about-your-childhood)=
 # Talk about your childhood
 
-Talking about childhood in German mixes three past forms. The Perfekt says what happened, *war* and *hatte* say how things were, and *durfte* or *musste* say what was allowed or required.
+When you talk about childhood in German, you mix three past forms. Use the Perfekt for what happened, *war* and *hatte* for how things were, and *durfte* or *musste* for what was allowed or required.
 
 Most childhood stories open with *Als ich klein war* "when I was little". [*Als*](#a2-grammar-sub-clauses-nebensatz-wenn) is the "when" for one time in the past that is over and the verb after it goes to the end. The past itself is the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1` with *war* and *hatte*, as on [Talk about the past](#a1-how-to-talk-about-the-past) {level}`A1`. Childhood adds the [modal verbs in the past](#a2-grammar-verbs-modalverben-praeteritum), because so much of it was about rules and wishes.
 
@@ -22,14 +22,14 @@ Most childhood stories open with *Als ich klein war* "when I was little". [*Als*
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich bin in … aufgewachsen. \| I grew up in …` | *aufwachsen* takes *bin* in the Perfekt |
-| {stack}`Als ich klein war, … \| When I was little, …` | the verb of the next clause comes straight after the comma: *…, haben wir …* |
-| {stack}`Als Kind … \| As a child …` | the short version, with no verb of its own |
-| {stack}`Wir haben in … gewohnt. \| We lived in …` | a home in the past, in the Perfekt |
-| {stack}`Wir hatten … \| We had …` | *hatte* rather than the Perfekt of *haben* |
-| {stack}`Ich war ein … Kind. \| I was a … child.` | *Kind* is neuter: *ein ruhiges Kind* |
-| {stack}`Wo bist du aufgewachsen? \| Where did you grow up?` | *Wo sind Sie aufgewachsen?* with *Sie* |
-| {stack}`Wie war deine Kindheit? \| What was your childhood like?` | *Wie war Ihre Kindheit?* with *Sie* |
+| {stack}`Ich bin in … aufgewachsen. \| I grew up in …` | Say where you grew up. *Aufwachsen* takes *bin* in the Perfekt. |
+| {stack}`Als ich klein war, … \| When I was little, …` | Open a story with it. The verb of the next clause comes straight after the comma: *…, haben wir …*. |
+| {stack}`Als Kind … \| As a child …` | Use it as the short version, with no verb of its own. |
+| {stack}`Wir haben in … gewohnt. \| We lived in …` | Use it for a home in the past. It is in the Perfekt. |
+| {stack}`Wir hatten … \| We had …` | Use *hatte* rather than the Perfekt of *haben*. |
+| {stack}`Ich war ein … Kind. \| I was a … child.` | Describe yourself. *Kind* is neuter: *ein ruhiges Kind*. |
+| {stack}`Wo bist du aufgewachsen? \| Where did you grow up?` | Ask it with *du*. With *Sie*, ask *Wo sind Sie aufgewachsen?* |
+| {stack}`Wie war deine Kindheit? \| What was your childhood like?` | Ask it with *du*. With *Sie*, ask *Wie war Ihre Kindheit?* |
 
 After a {term}`clause` with *als*, the {term}`main clause` starts with its verb. The *als* clause takes the first place in the sentence, so the verb that is normally second comes straight after the comma. For example,
 
@@ -97,13 +97,13 @@ Wie war deine Kindheit?
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich durfte … \| I was allowed to …` | *durfte nicht* is "wasn't allowed to" |
-| {stack}`Ich musste … \| I had to …` | a rule or a duty |
-| {stack}`Ich sollte … \| I was supposed to …` | what others wanted, often followed by *aber* |
-| {stack}`Ich konnte … \| I could …` | what a child was able to do |
-| {stack}`Ich wollte … werden. \| I wanted to be a …` | a dream job: *Ich wollte Pilot werden*, with no article |
-| {stack}`Ich mochte … \| I liked …` | a food, a person or a subject |
-| {stack}`Was wolltest du als Kind werden? \| What did you want to be as a child?` | *Was wollten Sie …?* with *Sie* |
+| {stack}`Ich durfte … \| I was allowed to …` | Say what you were allowed to do. *Durfte nicht* is "wasn't allowed to". |
+| {stack}`Ich musste … \| I had to …` | Use it for a rule or a duty. |
+| {stack}`Ich sollte … \| I was supposed to …` | Say what others wanted from you. *Aber* often follows. |
+| {stack}`Ich konnte … \| I could …` | Say what you were able to do as a child. |
+| {stack}`Ich wollte … werden. \| I wanted to be a …` | Name a dream job: *Ich wollte Pilot werden*. Use no article. |
+| {stack}`Ich mochte … \| I liked …` | Say what you liked: a food, a person or a subject. |
+| {stack}`Was wolltest du als Kind werden? \| What did you want to be as a child?` | Ask it with *du*. With *Sie*, ask *Was wollten Sie …?* |
 
 The modal verbs use their own past form, even in speech, where most verbs take the Perfekt. The second verb goes to the end, as in the present. For example,
 
@@ -168,12 +168,12 @@ Durftest du allein in die Stadt fahren?
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Früher …, heute … \| In the past …, today …` | after *früher* and *heute*, the verb comes next |
-| {stack}`Damals … \| Back then …` | points to a time already named |
-| {stack}`Immer wenn …, … \| Whenever …, …` | a thing that happened again and again takes *wenn*, not *als* |
-| {stack}`Jeden Sommer … \| Every summer …` | a habit; the verb comes next |
-| {stack}`Ich erinnere mich gut an … \| I remember … well.` | *sich erinnern an* takes the accusative |
-| {stack}`Mein Lieblings… war … \| My favourite … was …` | *Lieblings-* joins the noun: *mein Lieblingsplatz* |
+| {stack}`Früher …, heute … \| In the past …, today …` | Compare the past with today. After *früher* and *heute*, the verb comes next. |
+| {stack}`Damals … \| Back then …` | Use it to point to a time you already named. |
+| {stack}`Immer wenn …, … \| Whenever …, …` | Use it for something that happened again and again. It takes *wenn*, not *als*. |
+| {stack}`Jeden Sommer … \| Every summer …` | Use it for a habit. The verb comes next. |
+| {stack}`Ich erinnere mich gut an … \| I remember … well.` | Say it about a memory. *Sich erinnern an* takes the accusative. |
+| {stack}`Mein Lieblings… war … \| My favourite … was …` | Join *Lieblings-* to the noun: *mein Lieblingsplatz*. |
 
 *Als* is for one time, such as a day, a move or a childhood. *Immer wenn* is for something that happened many times. For example,
 
@@ -240,7 +240,7 @@ Was hast du als Kind am liebsten gemacht?
 :class: note
 
 - *Ich bin in … aufgewachsen* says where. *Als ich klein war, …* opens a story, and the verb of the next clause comes straight after the comma.
-- Talk about what happened in the Perfekt. Use *war* and *hatte* for how things were.
+- Use the Perfekt for what happened. Use *war* and *hatte* for how things were.
 - *Ich durfte*, *ich musste* and *ich wollte* are the past of the modal verbs, used in speech too.
 - *Früher* compares the past with *heute*. *Immer wenn* is for a thing that happened again and again.
 :::

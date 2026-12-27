@@ -5,7 +5,7 @@ skills: [b2-shops-and-services]
 myst:
   html_meta:
     description: "How to negotiate a price in German: Ist der Preis noch verhandelbar?, Ich würde Ihnen … bieten, Treffen wir uns in der Mitte? and Mein letztes Angebot ist …"
-    keywords: "negotiate a price in german, verhandlungsbasis, preisvorstellung, treffen wir uns in der mitte, mein letztes angebot, die ablöse"
+    keywords: "negotiate a price, verhandlungsbasis, preisvorstellung, treffen wir uns in der mitte, mein letztes angebot, die ablöse"
     "property=og:title": "Negotiate a price"
     "property=og:description": "How to negotiate a price in German: Ist der Preis noch verhandelbar?, Ich würde Ihnen … bieten, Treffen wir uns in der Mitte? and Mein letztes Angebot ist …"
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (b2-how-to-negotiate-a-price)=
 # Negotiate a price
 
-To negotiate a price in German, the talk moves in small, clear steps. A question opens it, then come an offer, a reason to push back, the middle, a limit and the close. It works for a second-hand camera, a flea-market table or a tradesperson's quote.
+When you negotiate a price, the talk moves in small, clear steps. A question opens it, then come an offer, a reason to push back, the middle ground, a limit and the close.
 
 A complaint that ends in money is in [Claim compensation](#b2-how-to-claim-compensation). Bargaining over a plan instead of a price is in [Negotiate a plan](#b2-how-to-negotiate-a-plan).
 

@@ -14,7 +14,7 @@ myst:
 (b2-how-to-decide-between-options)=
 # Decide between options
 
-To decide between options in German, the speaker thinks the choice through aloud. The options are set out and compared, the speaker says what the decision depends on, admits being torn and at the end announces the decision.
+When you decide between options in German, you think the choice through aloud. You set the options out and compare them, say what the decision depends on, admit being torn and at the end announce the decision.
 
 Two job offers, a move or a choice of course are typical cases. Explaining a choice that is already made is in [Explain a choice](#a2-how-to-explain-a-choice) {level}`A2`, with *Ich habe mich für … entschieden, weil …*. Asking others for advice is in [Give advice](#a2-how-to-give-advice) {level}`A2`. Agreeing a plan with other people is in [Negotiate a plan](#b2-how-to-negotiate-a-plan).
 

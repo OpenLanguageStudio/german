@@ -14,7 +14,7 @@ myst:
 (b2-how-to-argue-for-and-against)=
 # Argue for and against
 
-To argue in German, a speaker states a position, weighs arguments on both sides, concedes a point and draws a conclusion. Each step has fixed phrases that make the structure audible.
+When you argue in German, you state a position, weigh arguments on both sides, concede a point and draw a conclusion. Each step has fixed phrases that make the structure audible.
 
 A short opinion, *Meiner Meinung nach …* or *Ich bin der Meinung, dass …*, is in [Give an opinion](#b1-how-to-give-an-opinion) {level}`B1`. Getting a turn and reacting in a conversation is in [Join a discussion](#b1-how-to-join-a-discussion) {level}`B1`.
 

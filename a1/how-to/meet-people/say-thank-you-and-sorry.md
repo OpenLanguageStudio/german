@@ -5,7 +5,7 @@ skills: [a1-meet-people, a1-get-things-done]
 myst:
   html_meta:
     description: "How to say thank you and sorry in German: Danke, Vielen Dank, Entschuldigung and Tut mir leid, and the replies Bitte and Kein Problem."
-    keywords: "thank you in german, sorry in german, danke, bitte, entschuldigung, tut mir leid"
+    keywords: "thank you, sorry, danke, bitte, entschuldigung, tut mir leid"
     "property=og:title": "Say thank you and sorry"
     "property=og:description": "How to say thank you and sorry in German: Danke, Vielen Dank, Entschuldigung and Tut mir leid, and the replies Bitte and Kein Problem."
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (a1-how-to-say-thank-you-and-sorry)=
 # Say thank you and sorry
 
-Thank you in German is *Danke* and sorry in German is *Entschuldigung* or *Tut mir leid*. Each one has a short reply that comes back almost automatically.
+*Danke* means thank you and *Entschuldigung* or *Tut mir leid* means sorry. Each one gets a short reply that comes back almost automatically.
 
-Two of these words do two jobs. *Bitte* means "please" and it is also the usual reply to *Danke*, the German "you're welcome". *Entschuldigung* says sorry for something small and it also opens a question to a stranger. *Tut mir leid* is for real regret.
+Two of these words do two jobs. *Bitte* means "please" and it is also the usual reply to *Danke*, the German "you're welcome". *Entschuldigung* says sorry for something small and it also opens a question to a stranger. Use *Tut mir leid* for real regret.
 
 :::{admonition} When to use it
 :class: note
@@ -29,14 +29,14 @@ Two of these words do two jobs. *Bitte* means "please" and it is also the usual 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Danke! \| Thanks!` | the everyday thank-you, with anyone |
-| {stack}`Danke schön! / Vielen Dank! \| Thank you very much!` | a little warmer; *Vielen Dank* also ends many emails |
-| {stack}`Danke für … \| Thanks for …` | with a noun: *Danke für die Hilfe* (thanks for the help) |
-| {stack}`Bitte! / Bitte schön! \| You're welcome!` | the same word as "please" |
-| {stack}`Gern geschehen! \| My pleasure!` | often shortened to *Gern!* |
-| {stack}`Kein Problem! \| No problem!` | very common in speech, with *du* and *Sie* |
+| {stack}`Danke! \| Thanks!` | Use it with anyone, any day. |
+| {stack}`Danke schön! / Vielen Dank! \| Thank you very much!` | It sounds a little warmer. *Vielen Dank* also ends many emails. |
+| {stack}`Danke für … \| Thanks for …` | Add a noun, as in *Danke für die Hilfe* (thanks for the help). |
+| {stack}`Bitte! / Bitte schön! \| You're welcome!` | Say it as your reply to *Danke*. It is the same word as "please". |
+| {stack}`Gern geschehen! \| My pleasure!` | You can shorten it to *Gern!* |
+| {stack}`Kein Problem! \| No problem!` | You hear it all the time, with *du* and with *Sie*. |
 
-To say what the thanks are for, *für* and a noun follow *Danke* or *Vielen Dank*,
+To say what you are thanking someone for, add *für* and a noun after *Danke* or *Vielen Dank*,
 
 :::{ol-examples}
 :presenters: sam
@@ -99,16 +99,16 @@ Kein Problem!
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Entschuldigung! \| Sorry! / Excuse me!` | small things, and getting a stranger's attention |
-| {stack}`Entschuldigen Sie! / Entschuldige! \| Excuse me!` | *Entschuldigen Sie* with *Sie*, *Entschuldige* with *du* |
-| {stack}`Tut mir leid. \| I'm sorry.` | real regret; also *Es tut mir leid* |
-| {stack}`Das tut mir leid. \| I'm sorry to hear that.` | sympathy for bad news |
-| {stack}`Sorry! \| Sorry!` | {bdg-light}`colloquial`, common among younger people |
-| {stack}`Kein Problem. \| No problem.` | the most common reply |
-| {stack}`Macht nichts. \| Never mind.` | short for *Das macht nichts* (that doesn't matter) |
-| {stack}`Alles gut. / Schon gut. \| It's fine.` | {bdg-light}`colloquial`, very common in speech |
+| {stack}`Entschuldigung! \| Sorry! / Excuse me!` | Use it for small things and to get a stranger's attention. |
+| {stack}`Entschuldigen Sie! / Entschuldige! \| Excuse me!` | Say *Entschuldigen Sie* to someone you call *Sie* and *Entschuldige* to someone you call *du*. |
+| {stack}`Tut mir leid. \| I'm sorry.` | Use it for real regret. *Es tut mir leid* means the same. |
+| {stack}`Das tut mir leid. \| I'm sorry to hear that.` | Say it when someone tells you bad news. |
+| {stack}`Sorry! \| Sorry!` | {bdg-light}`colloquial` Younger people say it a lot. |
+| {stack}`Kein Problem. \| No problem.` | It is the most common reply to an apology. |
+| {stack}`Macht nichts. \| Never mind.` | It is short for *Das macht nichts* (that doesn't matter). |
+| {stack}`Alles gut. / Schon gut. \| It's fine.` | {bdg-light}`colloquial` You hear it all the time in speech. |
 
-To stop a stranger and ask something, *Entschuldigung* comes first, as [Make and answer requests](#a1-how-to-make-and-answer-requests) shows.
+To stop a stranger and ask something, start with *Entschuldigung*, as [Make and answer requests](#a1-how-to-make-and-answer-requests) shows.
 
 :::{audio-examples}
 :track: a1/how-to/say-thank-you-and-sorry-apologise

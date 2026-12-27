@@ -5,7 +5,7 @@ skills: [a1-get-things-done]
 myst:
   html_meta:
     description: "How to offer help in German: Kann ich Ihnen helfen?, Soll ich …?, Möchten Sie …? and the replies Ja, gern and Nein, danke."
-    keywords: "offering help in german, kann ich ihnen helfen, soll ich, möchten sie, ja gern, nein danke"
+    keywords: "offer help in german, kann ich ihnen helfen, soll ich, möchten sie, ja gern, nein danke"
     "property=og:title": "Offer help"
     "property=og:description": "How to offer help in German: Kann ich Ihnen helfen?, Soll ich …?, Möchten Sie …? and the replies Ja, gern and Nein, danke."
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (a1-how-to-offer-help)=
 # Offer help
 
-Offering help in German starts with *Kann ich Ihnen helfen?* For one particular job, *Soll ich …?* (Shall I …?) names it.
+When you offer help in German, start with *Kann ich Ihnen helfen?* To offer one particular job, use *Soll ich …?* (Shall I …?).
 
-An offer is either help with a job, such as a heavy bag, or a thing, such as a drink or a seat. Help is offered with *helfen* and *sollen*. Things are offered with *Möchten Sie …?*, the same polite *möchten* as in [ordering food and drink](#a1-how-to-order-food-and-drink).
+You can offer help with a job, such as a heavy bag, or offer a thing, such as a drink or a seat. For help, use *helfen* and *sollen*. For things, use *Möchten Sie …?*, the same polite *möchten* as in [ordering food and drink](#a1-how-to-order-food-and-drink).
 
 :::{admonition} When to use it
 :class: note
@@ -29,11 +29,11 @@ An offer is either help with a job, such as a heavy bag, or a thing, such as a d
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Kann ich Ihnen helfen? \| Can I help you?` | the usual offer to a stranger |
-| {stack}`Darf ich Ihnen helfen? \| May I help you?` | even more polite |
-| {stack}`Brauchen Sie Hilfe? \| Do you need help?` | direct and common, for example on stairs or at a station |
-| {stack}`Soll ich …? \| Shall I …?` | offers one particular job; the action verb goes to the end |
-| {stack}`Ich mache das. \| I'll do it.` | friendly; takes the job over |
+| {stack}`Kann ich Ihnen helfen? \| Can I help you?` | Say it to a stranger who might need a hand. |
+| {stack}`Darf ich Ihnen helfen? \| May I help you?` | Use it when you want to sound even more polite. |
+| {stack}`Brauchen Sie Hilfe? \| Do you need help?` | Direct and common. Use it on stairs or at a station. |
+| {stack}`Soll ich …? \| Shall I …?` | Name one particular job. Put the action verb at the end. |
+| {stack}`Ich mache das. \| I'll do it.` | Say it when you take the job over. It sounds friendly. |
 
 *Helfen* takes the [dative](#a1-grammar-cases-dativ), so "you" is *Ihnen* or *dir*. *Soll ich …?* uses *sollen*, a [modal verb](#a1-grammar-verbs-modalverben):
 
@@ -121,11 +121,11 @@ Ich mache das schon.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Möchten Sie …? \| Would you like …?` | the usual offer of food, a drink or a seat; with *du*: *Möchtest du …?* |
-| {stack}`Nehmen Sie doch …! \| Do have …!` | a warm invitation; *doch* makes it friendly, not an order |
-| {stack}`Noch etwas …? \| Some more …?` | offers more: *Noch etwas Tee?* |
-| {stack}`Hier, bitte. \| Here you are.` | handing something over |
-| {stack}`Bitte, nehmen Sie Platz. \| Please take a seat.` | offers a chair {bdg-light}`formal` |
+| {stack}`Möchten Sie …? \| Would you like …?` | Use it to offer food, a drink or a seat. With *du*, say *Möchtest du …?* |
+| {stack}`Nehmen Sie doch …! \| Do have …!` | A warm invitation. *Doch* makes it friendly, not an order. |
+| {stack}`Noch etwas …? \| Some more …?` | Offer more, as in *Noch etwas Tee?* |
+| {stack}`Hier, bitte. \| Here you are.` | Say it when you hand something over. |
+| {stack}`Bitte, nehmen Sie Platz. \| Please take a seat.` | {bdg-light}`formal` Use it to offer someone a chair. |
 
 *Nimm doch …!* and *Setz dich doch!* are the *du* forms of [the imperative](#a1-grammar-verbs-imperativ). With *doch* they sound like an invitation, the way a host speaks.
 
@@ -187,12 +187,12 @@ Das ist für Sie.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ja, gern. \| Yes, please.` | the usual yes to an offer |
-| {stack}`Ja, bitte. \| Yes, please.` | also common, above all for food and drink |
-| {stack}`Das ist sehr nett. \| That's very kind.` | thanks for an offer of help |
-| {stack}`Nein, danke. \| No, thank you.` | the polite no |
-| {stack}`Danke, es geht schon. \| Thanks, I can manage.` | declines help |
-| {stack}`Danke, ich bin satt. \| Thanks, I'm full.` | declines more food |
+| {stack}`Ja, gern. \| Yes, please.` | The usual yes to an offer. |
+| {stack}`Ja, bitte. \| Yes, please.` | Also common, above all for food and drink. |
+| {stack}`Das ist sehr nett. \| That's very kind.` | Say it to thank someone for an offer of help. |
+| {stack}`Nein, danke. \| No, thank you.` | The polite no. |
+| {stack}`Danke, es geht schon. \| Thanks, I can manage.` | Say it to decline help. |
+| {stack}`Danke, ich bin satt. \| Thanks, I'm full.` | Say it to decline more food. |
 
 :::{important}
 A bare *Danke* in reply to an offer often means "no, thanks". To accept, say *Ja, gern* or *Ja, bitte*. To decline clearly, say *Nein, danke*.

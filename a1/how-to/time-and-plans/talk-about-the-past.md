@@ -14,9 +14,9 @@ myst:
 (a1-how-to-talk-about-the-past)=
 # Talk about the past
 
-*Wie war dein Wochenende?* comes up every Monday. Two short words, *war* and *hatte*, and one two-part form cover the answer.
+*Wie war dein Wochenende?* comes up every Monday. Two short words, *war* and *hatte*, and one two-part form cover your answer.
 
-How something was takes one word: *Es war schön*, *Ich hatte frei*. What someone did takes two. A form of *haben* comes second and a {term}`past participle`, the *ge-* form, comes at the end: *Ich habe Fußball gespielt*. That two-part past tense in German is the [Perfekt](#a1-grammar-tenses-perfekt).
+To say how something was, use one word: *Es war schön*, *Ich hatte frei*. To say what you did, use two. A form of *haben* comes second and a {term}`past participle`, the *ge-* form, comes at the end: *Ich habe Fußball gespielt*. That two-part past tense in German is the [Perfekt](#a1-grammar-tenses-perfekt).
 
 :::{admonition} When to use it
 :class: note
@@ -29,11 +29,11 @@ How something was takes one word: *Es war schön*, *Ich hatte frei*. What someon
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Wie war dein Wochenende? \| How was your weekend?` | the Monday question; *Wie war Ihr Wochenende?* with *Sie* |
-| {stack}`Es war … \| It was …` | *war* is the past of *ist* |
-| {stack}`Ich war … \| I was …` | also says where someone was: *Ich war im Kino* |
-| {stack}`Ich hatte … \| I had …` | *hatte* is the past of *habe*: *Ich hatte frei* |
-| {stack}`Warst du schon mal …? \| Have you ever been …?` | asks about a place |
+| {stack}`Wie war dein Wochenende? \| How was your weekend?` | It is the Monday question. With *Sie* ask *Wie war Ihr Wochenende?* |
+| {stack}`Es war … \| It was …` | *War* is the past of *ist*. |
+| {stack}`Ich war … \| I was …` | Use it to say where you were too: *Ich war im Kino*. |
+| {stack}`Ich hatte … \| I had …` | *Hatte* is the past of *habe*: *Ich hatte frei*. |
+| {stack}`Warst du schon mal …? \| Have you ever been …?` | Ask it about a place. |
 
 *War* (was) and *hatte* (had) are the past of *sein* and *haben*. German uses them where English uses "was" and "had" and the [Perfekt tense](#a1-grammar-tenses-perfekt) page has all their forms. For example,
 
@@ -107,10 +107,10 @@ Warst du schon mal in Portugal?
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Was hast du gemacht? \| What did you do?` | the question for actions |
-| {stack}`Ich habe … gemacht. \| I did …` | *habe* second, the *ge-* form last |
-| {stack}`Ich bin … gefahren. \| I went …` | verbs of going take *bin* |
-| {stack}`Gestern habe ich … \| Yesterday I …` | after a time word, *habe* still comes second |
+| {stack}`Was hast du gemacht? \| What did you do?` | Ask it about actions. |
+| {stack}`Ich habe … gemacht. \| I did …` | Put *habe* second and the *ge-* form last. |
+| {stack}`Ich bin … gefahren. \| I went …` | Verbs of going take *bin*. |
+| {stack}`Gestern habe ich … \| Yesterday I …` | After a time word, *habe* still comes second. |
 
 *Was hast du gemacht?* asks about actions. *Habe* or *hast* stands second and the *ge-* form goes to the end. [The past participle](#a1-grammar-tenses-partizip-ii) shows how these forms are built. Verbs of going somewhere, such as *gehen* and *fahren*, take *bin* or *bist* instead of *habe*. For example,
 

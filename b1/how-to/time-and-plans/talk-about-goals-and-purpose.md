@@ -5,7 +5,7 @@ skills: [b1-time-and-plans, b1-verbs-and-infinitives]
 myst:
   html_meta:
     description: "How to talk about goals and hopes in German: Mein Ziel ist es, … zu …, Ich habe mir vorgenommen, … zu …, Ich träume davon, … zu … and Wenn alles klappt, …"
-    keywords: "talk about goals in german, ich habe mir vorgenommen, mein ziel ist es, ich habe vor, ich träume davon, wenn alles klappt"
+    keywords: "talk about goals, ich habe mir vorgenommen, mein ziel ist es, ich habe vor, ich träume davon, wenn alles klappt"
     "property=og:title": "Talk about goals and hopes"
     "property=og:description": "How to talk about goals and hopes in German: Mein Ziel ist es, … zu …, Ich habe mir vorgenommen, … zu …, Ich träume davon, … zu … and Wenn alles klappt, …"
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (b1-how-to-talk-about-goals-and-purpose)=
 # Talk about goals and hopes
 
-To talk about goals in German, a few fixed phrases cover a goal, a hope and the steps in between. Most of them are followed by *zu* and an infinitive.
+When you talk about goals, a few fixed phrases cover the goal itself, your hopes and the steps in between. Most of them are followed by *zu* and an infinitive.
 
 The A1 phrases *Ich möchte …* and *Ich will …* are in [Talk about your plans](#a1-how-to-talk-about-your-plans) {level}`A1`. The purpose of an action (*um … zu*, *damit*) is in [Explain a choice](#a2-how-to-explain-a-choice) {level}`A2`.
 

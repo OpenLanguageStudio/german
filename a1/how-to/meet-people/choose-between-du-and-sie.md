@@ -14,9 +14,9 @@ myst:
 (a1-how-to-choose-between-du-and-sie)=
 # Choose between du and Sie
 
-*Du* is the informal you in German, for friends, family and children. *Sie* is the formal you, for adults met for the first time, staff and officials.
+*Du* is the informal you in German. Use it with friends, family and children. Use *Sie*, the formal you, with adults you meet for the first time, with staff and with officials.
 
-Du or Sie is a choice about the relationship and it holds until someone changes it. With a new adult, *Sie* is the safe start. Once both sides agree, they switch to *du* and rarely go back. Saying *du* is called *duzen* and saying *Sie* is *siezen*. A learner who mixes them up is usually forgiven.
+Du or Sie is a choice about the relationship and it holds until someone changes it. With a new adult, *Sie* is the safe start. Once you both agree, switch to *du* and you rarely go back. Saying *du* is called *duzen* and saying *Sie* is *siezen*. If you mix them up, you are usually forgiven.
 
 :::{admonition} When to use it
 :class: note
@@ -34,9 +34,9 @@ A question changes in two places: the verb and the word for "you".
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Kommen Sie …? / Kommst du …? \| Are you coming …?` | the verb ends in *-en* with *Sie*, the same form as for *wir* (we), and in *-st* with *du* |
-| {stack}`Ihnen / dir \| (to) you` | after *Wie geht es …?*, *Danke, und …?* and *helfen* |
-| {stack}`Ihr … / dein … \| your …` | *Ihr* has a capital I, like *Sie* |
+| {stack}`Kommen Sie …? / Kommst du …? \| Are you coming …?` | With *Sie* the verb ends in *-en*, the same form as for *wir* (we). With *du* it ends in *-st*. |
+| {stack}`Ihnen / dir \| (to) you` | Use it after *Wie geht es …?*, *Danke, und …?* and *helfen*. |
+| {stack}`Ihr … / dein … \| your …` | Write *Ihr* with a capital I, like *Sie*. |
 
 :::::{tab-set}
 
@@ -181,12 +181,12 @@ Ist das dein Fahrrad?
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Wollen wir uns duzen? \| Shall we say du?` | the usual offer, often from the older or more senior person |
-| {stack}`Wir können uns gern duzen. \| We can say du, if you like.` | the same offer as a statement |
-| {stack}`Sag ruhig du. \| Feel free to say du.` | to someone who still says *Sie* |
-| {stack}`Ja, gern! \| Yes, gladly!` | the usual answer; a refusal is rare |
+| {stack}`Wollen wir uns duzen? \| Shall we say du?` | Use it to offer *du*. It often comes from the older or more senior person. |
+| {stack}`Wir können uns gern duzen. \| We can say du, if you like.` | Say it when you want to make the same offer as a statement. |
+| {stack}`Sag ruhig du. \| Feel free to say du.` | Say it to someone who still says *Sie* to you. |
+| {stack}`Ja, gern! \| Yes, gladly!` | Say it to accept. A refusal is rare. |
 
-Once *du* is agreed, first names replace *Herr* and *Frau*, and every verb changes with it.
+Once you agree on *du*, use first names instead of *Herr* and *Frau*. Every verb changes with it.
 
 :::{culture-note}
 Some workplaces, such as many Berlin start-ups, use *du* with everyone from the first day. In banks, offices and with older people, *Sie* is still the norm. Among students and young people, *du* is usual from the start.

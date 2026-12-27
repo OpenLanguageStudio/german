@@ -14,21 +14,21 @@ myst:
 (a2-how-to-give-advice)=
 # Give advice
 
-Giving advice in German mostly takes *Du solltest …* "you should" or *An deiner Stelle würde ich …* "if I were you, I'd". Both are softer than an order.
+When you are giving advice in German, say *Du solltest …* "you should" or *An deiner Stelle würde ich …* "if I were you, I'd". Both are softer than an order.
 
-*Sollte* and *würde* are forms of the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii), the verb forms for what is imagined rather than real. They do the same job as English "should" and "would". Who gets the advice decides the register. A doctor, a colleague or a stranger gets *Sie*. Friends and family get *du* and the advice can be more direct.
+*Sollte* and *würde* are forms of the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii), the verb forms for what is imagined rather than real. They do the same job as English "should" and "would". Who you advise decides the register. Use *Sie* with a doctor, a colleague or a stranger. Use *du* with friends and family. Your advice can be more direct.
 
 ## Asking for advice
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Was soll ich machen? \| What should I do?` | the plain question; *soll* asks what is best |
-| {stack}`Was würdest du an meiner Stelle machen? \| What would you do in my place?` | asks for a personal view; with *Sie*: *Was würden Sie …* |
-| {stack}`Hast du einen Tipp für …? \| Do you have a tip for …?` | *der Tipp* is everyday; *der Rat* sounds more serious |
-| {stack}`Kannst du mir einen Rat geben? \| Can you give me some advice?` | *ein Rat* is one piece of advice |
-| {stack}`Meinst du, ich sollte …? \| Do you think I should …?` | checks an idea of one's own |
-| {stack}`Soll ich … oder …? \| Should I … or …?` | a choice between two |
-| {stack}`Danke für den Tipp! \| Thanks for the tip!` | the usual thanks for advice |
+| {stack}`Was soll ich machen? \| What should I do?` | Ask it when you want to know what is best. |
+| {stack}`Was würdest du an meiner Stelle machen? \| What would you do in my place?` | Ask it for a personal view. With *Sie*, say *Was würden Sie …* |
+| {stack}`Hast du einen Tipp für …? \| Do you have a tip for …?` | *der Tipp* is everyday. *der Rat* sounds more serious. |
+| {stack}`Kannst du mir einen Rat geben? \| Can you give me some advice?` | *ein Rat* is one piece of advice. |
+| {stack}`Meinst du, ich sollte …? \| Do you think I should …?` | Use it to check an idea of your own. |
+| {stack}`Soll ich … oder …? \| Should I … or …?` | Use it when you choose between two things. |
+| {stack}`Danke für den Tipp! \| Thanks for the tip!` | Say it to thank someone for advice. |
 
 :::{audio-examples}
 :track: a2/how-to/give-advice-asking
@@ -91,12 +91,12 @@ Das habe ich schon versucht.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Sie sollten … \| You should …` | the usual advice; the action goes to the end |
-| {stack}`An Ihrer Stelle würde ich … \| If I were you, I'd …` | literally "in your place" |
-| {stack}`Ich würde … \| I'd …` | the same advice, shorter |
-| {stack}`Am besten … \| The best thing is to …` | the verb follows at once: *Am besten bleiben Sie …* |
-| {stack}`Es wäre besser, wenn … \| It would be better if …` | the verb goes to the end of the [*wenn* part](#a2-grammar-sub-clauses-nebensatz-wenn) |
-| {stack}`Sie sollten lieber nicht … \| You'd better not …` | a warning; *lieber* (rather) keeps it friendly |
+| {stack}`Sie sollten … \| You should …` | This is the usual advice. Put the action at the end. |
+| {stack}`An Ihrer Stelle würde ich … \| If I were you, I'd …` | It means "in your place", word for word. |
+| {stack}`Ich würde … \| I'd …` | Use it for the same advice, but shorter. |
+| {stack}`Am besten … \| The best thing is to …` | The verb follows at once: *Am besten bleiben Sie …* |
+| {stack}`Es wäre besser, wenn … \| It would be better if …` | Put the verb at the end of the [*wenn* part](#a2-grammar-sub-clauses-nebensatz-wenn). |
+| {stack}`Sie sollten lieber nicht … \| You'd better not …` | Use it as a warning. *lieber* (rather) keeps it friendly. |
 
 *Sollte* and *würde* are like the [modal verbs](#a1-grammar-verbs-modalverben) {level}`A1`. They stand second and the verb for the action goes to the very end. Only the verb form and the word for "you" change between the two registers:
 
@@ -187,14 +187,14 @@ Probieren Sie doch mal Tee mit Honig.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Du solltest … \| You should …` | the everyday advice with *du* |
-| {stack}`An deiner Stelle würde ich … \| If I were you, I'd …` | *deiner* for *du*, *Ihrer* for *Sie* |
-| {stack}`Warum … du nicht …? \| Why don't you …?` | a suggestion as a question: *Warum fragst du nicht …?* |
-| {stack}`… doch mal …! \| Just …!` | a friendly push; *doch mal* softens the order |
-| {stack}`Wie wäre es mit …? \| How about …?` | with a noun in the dative: *mit einem Spaziergang* |
-| {stack}`Du musst unbedingt …! \| You really must …!` | a strong tip, for something not to miss |
+| {stack}`Du solltest … \| You should …` | This is your everyday advice with *du*. |
+| {stack}`An deiner Stelle würde ich … \| If I were you, I'd …` | Say *deiner* for *du* and *Ihrer* for *Sie*. |
+| {stack}`Warum … du nicht …? \| Why don't you …?` | Use it to make a suggestion as a question: *Warum fragst du nicht …?* |
+| {stack}`… doch mal …! \| Just …!` | Use it as a friendly push. *doch mal* softens the order. |
+| {stack}`Wie wäre es mit …? \| How about …?` | Put a noun in the dative after it: *mit einem Spaziergang*. |
+| {stack}`Du musst unbedingt …! \| You really must …!` | Use it for a strong tip about something not to miss. |
 
-Between friends, advice is often an order made soft. *Doch mal* turns the [imperative](#a1-grammar-verbs-imperativ) {level}`A1` into a friendly push. *Du musst unbedingt …* is for a tip, such as a film or a café, not a warning,
+Between friends, you often give advice as an order made soft. *Doch mal* turns the [imperative](#a1-grammar-verbs-imperativ) {level}`A1` into a friendly push. *Du musst unbedingt …* is for a tip, such as a film or a café, not a warning,
 
 :::{ol-examples}
 :presenters: lina

@@ -5,7 +5,7 @@ skills: [a1-everyday-words, a1-meet-people]
 myst:
   html_meta:
     description: "How to count and give numbers in German: null to hundert, einundzwanzig with the unit first, phone numbers, and years such as 2015."
-    keywords: "german numbers, count in german, einundzwanzig, phone number, years in german"
+    keywords: "count in german, einundzwanzig, phone number, years in german"
     "property=og:title": "Count and give numbers"
     "property=og:description": "How to count and give numbers in German: null to hundert, einundzwanzig with the unit first, phone numbers, and years such as 2015."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a1-how-to-count-and-give-numbers)=
 # Count and give numbers
 
-German numbers up to a hundred come from about twenty words and one pattern. Ages, phone numbers, prices, bus numbers and years all use them.
+You can count to a hundred in German with about twenty words and one pattern. You use them for ages, phone numbers, prices, bus numbers and years.
 
 The teens are built as in English: *dreizehn* is "three-ten", like *thirteen*. From 21, English puts the ten first and German does not. *Dreiundzwanzig* is "three-and-twenty", where English says *twenty-three*.
 
@@ -28,19 +28,19 @@ The teens are built as in English: *dreizehn* is "three-ten", like *thirteen*. F
 
 ## Counting to a hundred
 
-To count in German, start with 0 to 12: each of these numbers is its own word. The teens add *zehn* to the unit and most tens end in *-zig*.
+To count in German, start with 0 to 12. Each of these numbers is its own word. The teens add *zehn* to the unit and most tens end in *-zig*.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`dreizehn \| 13` | *drei* + *zehn*; 14, 15, 18 and 19 work the same way |
-| {stack}`sechzehn \| 16` | the *s* of *sechs* drops |
-| {stack}`siebzehn \| 17` | the *-en* of *sieben* drops |
-| {stack}`zwanzig \| 20` | not built from *zwei* |
-| {stack}`dreißig \| 30` | the only ten that ends in *-ßig* |
-| {stack}`sechzig, siebzig \| 60, 70` | the same short forms as 16 and 17 |
-| {stack}`hundert \| 100` | also *einhundert*; both are common |
+| {stack}`dreizehn \| 13` | Join *drei* and *zehn*. The numbers 14, 15, 18 and 19 work the same way. |
+| {stack}`sechzehn \| 16` | Drop the *s* of *sechs*. |
+| {stack}`siebzehn \| 17` | Drop the *-en* of *sieben*. |
+| {stack}`zwanzig \| 20` | Don't build it from *zwei*. |
+| {stack}`dreißig \| 30` | It is the only ten that ends in *-ßig*. |
+| {stack}`sechzig, siebzig \| 60, 70` | They use the same short forms as 16 and 17. |
+| {stack}`hundert \| 100` | You can also say *einhundert*. Both are common. |
 
-Between the tens, the unit comes first, then *und*, then the ten, all written as one word,
+Between the tens, say the unit first, then *und*, then the ten, and write it all as one word,
 
 :::{ol-examples}
 :presenters: arun
@@ -120,11 +120,11 @@ tausend
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich bin … Jahre alt. \| I'm … years old.` | *Jahre alt* is often left out: *Ich bin einundvierzig.* |
-| {stack}`Meine Telefonnummer ist … \| My phone number is …` | digit by digit or in pairs |
-| {stack}`neunzehnhundert… \| nineteen hundred …` | years before 2000 go in hundreds |
-| {stack}`zweitausend… \| two thousand …` | years from 2000 on go in thousands |
-| {stack}`… Euro … \| … euros …` | a price: *drei Euro fünfzig* is 3,50 € |
+| {stack}`Ich bin … Jahre alt. \| I'm … years old.` | You can leave out *Jahre alt*: *Ich bin einundvierzig.* |
+| {stack}`Meine Telefonnummer ist … \| My phone number is …` | Say the digits one by one or in pairs. |
+| {stack}`neunzehnhundert… \| nineteen hundred …` | Say years before 2000 in hundreds. |
+| {stack}`zweitausend… \| two thousand …` | Say years from 2000 on in thousands. |
+| {stack}`… Euro … \| … euros …` | Use it for a price: *drei Euro fünfzig* is 3,50 €. |
 
 Years in German are said in hundreds before 2000: 1985 is *neunzehnhundertfünfundachtzig* (nineteen hundred and eighty-five), where English says "nineteen eighty-five". From 2000 on, it is a thousand plus the rest: 2015 is *zweitausendfünfzehn*. Prices come up again in [Shop and pay](#a1-how-to-shop-and-pay) and more personal details in [Give your personal details](#a1-how-to-give-your-personal-details).
 

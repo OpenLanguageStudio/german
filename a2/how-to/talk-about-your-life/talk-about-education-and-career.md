@@ -5,7 +5,7 @@ skills: [a2-talk-about-life, a2-everyday-words]
 myst:
   html_meta:
     description: "How to talk about your education and career in German: Ich habe … studiert, eine Ausbildung als …, Ich arbeite seit … als … and Vorher war ich …"
-    keywords: "talking about education in german, education and career in german, ausbildung, abitur, berufserfahrung"
+    keywords: "talk about education and career in german, ausbildung, abitur, berufserfahrung"
     "property=og:title": "Talk about education and career"
     "property=og:description": "How to talk about your education and career in German: Ich habe … studiert, eine Ausbildung als …, Ich arbeite seit … als … and Vorher war ich …"
     "property=og:type": "article"
@@ -14,24 +14,24 @@ myst:
 (a2-how-to-talk-about-education-and-career)=
 # Talk about education and career
 
-Talking about education and career in German is mostly the Perfekt, one step at a time. *Seit* with the present tense says what is still going on.
+When you talk about education and career in German, you tell each step in the Perfekt. Use *seit* with the present tense for what is still going on.
 
-[Talk about work and origin](#a1-how-to-talk-about-work-and-origin) {level}`A1` names the job. Here the job gets its story: the school, the training or the degree, and the jobs before. Each step is told in the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1`, often with a time, such as *nach dem Abitur*, *vor drei Jahren* or *zehn Jahre lang*.
+[Talk about work and origin](#a1-how-to-talk-about-work-and-origin) {level}`A1` names the job. Here you tell the story behind the job: your school, your training or degree, and your earlier jobs. Tell each step in the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1`, often with a time, such as *nach dem Abitur*, *vor drei Jahren* or *zehn Jahre lang*.
 
 ## School, training & studies
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich bin in … zur Schule gegangen. \| I went to school in …` | *zur Schule gehen* is the usual phrase for school years |
-| {stack}`Ich habe … Abitur gemacht. \| I did my Abitur …` | the final school exam that leads to university; *Abi* in speech |
-| {stack}`Ich habe eine Ausbildung als … gemacht. \| I trained as a …` | *als* + the job, with no article |
-| {stack}`Ich habe in … studiert. \| I studied in …` | the town or the university: *in Leipzig*, *an der TU* |
-| {stack}`Ich habe … studiert. \| I studied …` | the subject: *Medizin*, *Informatik*; *studieren* is only for university |
-| {stack}`Ich habe einen Abschluss in … \| I have a degree in …` | *Abschluss* is any finished qualification, from school or university |
-| {stack}`Ich habe ein Praktikum bei … gemacht. \| I did an internship at …` | *Praktikum* also means a work placement during school |
-| {stack}`Mein Lieblingsfach war … \| My favourite subject was …` | *Fach* is a school subject |
+| {stack}`Ich bin in … zur Schule gegangen. \| I went to school in …` | Use it for your school years. *Zur Schule gehen* is the usual phrase. |
+| {stack}`Ich habe … Abitur gemacht. \| I did my Abitur …` | Say it for the final school exam that leads to university. In speech it is *Abi*. |
+| {stack}`Ich habe eine Ausbildung als … gemacht. \| I trained as a …` | Add *als* and the job, with no article. |
+| {stack}`Ich habe in … studiert. \| I studied in …` | Add the town or the university: *in Leipzig*, *an der TU*. |
+| {stack}`Ich habe … studiert. \| I studied …` | Add the subject: *Medizin*, *Informatik*. *Studieren* is only for university. |
+| {stack}`Ich habe einen Abschluss in … \| I have a degree in …` | Use it for any finished qualification. *Abschluss* covers school and university. |
+| {stack}`Ich habe ein Praktikum bei … gemacht. \| I did an internship at …` | Use it for an internship. *Praktikum* also means a work placement during school. |
+| {stack}`Mein Lieblingsfach war … \| My favourite subject was …` | Use it for a school subject. *Fach* means "subject". |
 
-Talking about education in German needs the right verb. *Studieren* is only for university. Lessons at school, a trade and a language are *gelernt*. For example,
+Choose the right verb. *Studieren* is only for university. Say *gelernt* for lessons at school, a trade and a language. For example,
 
 :::{ol-examples}
 :presenters: emilia
@@ -98,15 +98,15 @@ Er macht gerade seinen Master.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich arbeite seit … als … \| I've been working as a … for …` | present tense with *seit*, where English says "have been" |
-| {stack}`Ich habe … Jahre als … gearbeitet. \| I worked as a … for … years.` | Perfekt for a job that is over; *lang* can follow: *zehn Jahre lang* |
-| {stack}`Vorher war ich … \| Before that I was …` | *war* + the job, with no article |
-| {stack}`Vor … Jahren habe ich bei … angefangen. \| … years ago I started at …` | [*vor*](#a2-grammar-prepositions-temporale-praepositionen) + dative: *vor drei Jahren* |
-| {stack}`Ich habe die Stelle gewechselt. \| I changed jobs.` | *Stelle* is a job at one employer |
-| {stack}`Ich habe viel Erfahrung mit … \| I have a lot of experience with …` | *Erfahrung mit* takes the dative: *mit großen Projekten* |
-| {stack}`Ich bin für … zuständig. \| I'm responsible for …` | the usual way to say what a job covers |
+| {stack}`Ich arbeite seit … als … \| I've been working as a … for …` | Use the present tense with *seit*, where English says "have been". |
+| {stack}`Ich habe … Jahre als … gearbeitet. \| I worked as a … for … years.` | Use the Perfekt for a job that is over. *Lang* can follow: *zehn Jahre lang*. |
+| {stack}`Vorher war ich … \| Before that I was …` | Add *war* and the job, with no article. |
+| {stack}`Vor … Jahren habe ich bei … angefangen. \| … years ago I started at …` | Use [*vor*](#a2-grammar-prepositions-temporale-praepositionen) with the dative: *vor drei Jahren*. |
+| {stack}`Ich habe die Stelle gewechselt. \| I changed jobs.` | Say it when you move to another employer. *Stelle* is a job at one employer. |
+| {stack}`Ich habe viel Erfahrung mit … \| I have a lot of experience with …` | Add what you did. *Erfahrung mit* takes the dative: *mit großen Projekten*. |
+| {stack}`Ich bin für … zuständig. \| I'm responsible for …` | Use it to say what your job covers. |
 
-*Berufserfahrung* "work experience" is told in two tenses. A job that is over goes into the Perfekt and the job of today goes into the present with *seit*. For example,
+You tell *Berufserfahrung* "work experience" in two tenses. Put a job that is over into the Perfekt and your job of today into the present with *seit*. For example,
 
 :::{ol-examples}
 :presenters: arun
@@ -265,7 +265,7 @@ Gefällt Ihnen Ihre Arbeit?
 :class: note
 
 - Each step that is over goes into the Perfekt: *Ich habe … studiert*, *Ich habe … gearbeitet*.
-- The job of today goes into the present with *seit*: *Ich arbeite seit drei Jahren als …*
+- Put your job of today into the present with *seit*: *Ich arbeite seit drei Jahren als …*
 - *Studieren* is only for university. Lessons at school, a trade and a language are *gelernt*.
 - After *als* and *war*, the job has no article: *eine Ausbildung als Bäcker*.
 :::

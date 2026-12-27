@@ -17,7 +17,7 @@ myst:
 
 Route prepositions say which way someone goes: through a park, over a bridge, past a church. A few countries need a preposition of their own too.
 
-[Dative prepositions](#a1-grammar-prepositions-dativ-praepositionen) {level}`A1` such as *zu*, *nach* and *aus* say where someone goes to or comes from. The prepositions on this page say what lies on the way. On a route, each one takes one case. For example,
+[Dative prepositions](#a1-grammar-prepositions-dativ-praepositionen) {level}`A1` such as *zu*, *nach* and *aus* say where someone goes to or comes from. Route prepositions say what lies on the way. On a route, each one takes one case. For example,
 
 :::{ol-examples}
 :presenters: roman

@@ -5,7 +5,7 @@ skills: [b2-get-around, b2-sentence-and-words]
 myst:
   html_meta:
     description: "How to understand regional speech in German: hab, nich, gibt's, Berlin ick and det, southern i and net, plus Ich bin den Dialekt nicht gewohnt."
-    keywords: "understand regional speech in german, german dialects, berlin dialect, gell, den dialekt nicht gewohnt"
+    keywords: "understand regional speech, german dialects, berlin dialect, gell, den dialekt nicht gewohnt"
     "property=og:title": "Understand regional speech"
     "property=og:description": "How to understand regional speech in German: hab, nich, gibt's, Berlin ick and det, southern i and net, plus Ich bin den Dialekt nicht gewohnt."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (b2-how-to-understand-regional-speech)=
 # Understand regional speech
 
-To understand regional speech in German, it helps to recognise a small set of features that turn up all over the country. Shortened forms are everywhere. A few sounds mark Berlin and the north and a few others the south. The forms on this page are for hearing. The standard German in the rest of the course is the form to speak and it is understood everywhere.
+Wherever you go in Germany, a small set of features turns up in everyday speech. Shortened forms are heard everywhere, while some sounds belong to Berlin and the north and others to the south.
 
 Greetings such as *Moin*, *Grüß Gott* and *Servus* are in [Say hello and goodbye](#a1-how-to-say-hello-and-goodbye) {level}`A1`. Words that differ by region are in the Topics pack [Austrian and Swiss words](#b1-topics-austrian-and-swiss-words-1) {level}`B1`.
 

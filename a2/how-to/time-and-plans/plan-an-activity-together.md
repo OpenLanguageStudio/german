@@ -14,23 +14,23 @@ myst:
 (a2-how-to-plan-an-activity-together)=
 # Plan an activity together
 
-To plan an activity together in German, people make suggestions and reply to each other's ideas. At the end they agree on a time, a place and who does what.
+When you plan an activity together in German, you make suggestions and reply to each other's ideas. At the end you agree on a time, a place and who does what.
 
-The first idea is covered in [Suggest something to do](#a1-how-to-suggest-something-to-do). Planning together goes further. A no comes with a reason and a new idea and the talk ends only when the time, the place and the tasks are clear. Between friends and classmates, the planning is done with *du*.
+The first idea is covered in [Suggest something to do](#a1-how-to-suggest-something-to-do). Planning together goes further. Give a reason and a new idea with a no and end the talk only when the time, the place and the tasks are clear. With friends and classmates, use *du*.
 
 ## Making a suggestion
 
-To make a suggestion in German that leaves room for other ideas, the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii) works best. *Wir könnten …* sounds like an idea, not a decision. After *wenn* and *dass*, the verb goes to the end, as in every [subordinate clause](#a2-grammar-sub-clauses-nebensatz-weil).
+To make a suggestion in German that leaves room for other ideas, use the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii). *Wir könnten …* sounds like an idea, not a decision. After *wenn* and *dass*, the verb goes to the end, as in every [subordinate clause](#a2-grammar-sub-clauses-nebensatz-weil).
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Wir könnten … \| We could …` | the softest suggestion; the main verb goes to the end |
-| {stack}`Ich hätte eine Idee: … \| I've got an idea: …` | announces a suggestion; *hätte* makes it modest |
-| {stack}`Was hältst du davon, wenn wir …? \| What would you say if we …?` | asks for an opinion on the idea |
-| {stack}`Wie wäre es, wenn wir …? \| How about if we …?` | *Wie wäre es mit …?* with a whole clause |
-| {stack}`Hättest du am … Zeit? \| Would you have time on …?` | softer than *Hast du …?* |
-| {stack}`Ich schlage vor, dass wir … \| I suggest that we …` | a clearer suggestion, for when nobody decides |
-| {stack}`Was meinst du? \| What do you think?` | gives the other person a turn |
+| {stack}`Wir könnten … \| We could …` | Use it for the softest suggestion. The main verb goes to the end. |
+| {stack}`Ich hätte eine Idee: … \| I've got an idea: …` | Say it before you suggest something. *Hätte* makes it modest. |
+| {stack}`Was hältst du davon, wenn wir …? \| What would you say if we …?` | Ask it when you want an opinion on the idea. |
+| {stack}`Wie wäre es, wenn wir …? \| How about if we …?` | Use it like *Wie wäre es mit …?* but with a whole clause. |
+| {stack}`Hättest du am … Zeit? \| Would you have time on …?` | Use it instead of *Hast du …?* to sound softer. |
+| {stack}`Ich schlage vor, dass wir … \| I suggest that we …` | Use it for a clearer suggestion when nobody decides. |
+| {stack}`Was meinst du? \| What do you think?` | Say it to give the other person a turn. |
 
 :::{ol-examples}
 :presenters: lukas
@@ -100,19 +100,19 @@ Oder wir gehen einfach in den Park.
 
 ## Replying to a suggestion
 
-A yes can be short. A no is polite with *leider*, a reason and a new idea, so the planning can go on.
+Keep a yes short. Make a no polite with *leider*, a reason and a new idea, so the planning can go on.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Gute Idee, das machen wir! \| Good idea, let's do that!` | the quickest full yes |
-| {stack}`Einverstanden. \| Agreed.` | with anyone; also *Okay, einverstanden* |
-| {stack}`Das passt mir gut. \| That suits me.` | for a day or a time |
-| {stack}`Am … kann ich leider nicht, weil … \| I can't on …, because …` | the day first, then the reason |
-| {stack}`Da habe ich schon etwas vor. \| I've already got plans then.` | *etwas vorhaben* means "have something planned" |
-| {stack}`Das ist mir zu … \| That's too … for me.` | a quick reason: *zu teuer*, *zu früh*, *zu weit* |
-| {stack}`Können wir nicht lieber …? \| Couldn't we … instead?` | offers another idea; *lieber* means "rather" |
-| {stack}`Und wie wäre es stattdessen mit …? \| And how about … instead?` | *stattdessen* means "instead" |
-| {stack}`Gute Idee, aber … \| Good idea, but …` | agrees with part of the plan, then changes the rest |
+| {stack}`Gute Idee, das machen wir! \| Good idea, let's do that!` | Say it for the quickest full yes. |
+| {stack}`Einverstanden. \| Agreed.` | Use it with anyone. You can also say *Okay, einverstanden*. |
+| {stack}`Das passt mir gut. \| That suits me.` | Say it about a day or a time. |
+| {stack}`Am … kann ich leider nicht, weil … \| I can't on …, because …` | Name the day first, then the reason. |
+| {stack}`Da habe ich schon etwas vor. \| I've already got plans then.` | Say it when you are busy. *Etwas vorhaben* means "have something planned". |
+| {stack}`Das ist mir zu … \| That's too … for me.` | Give a quick reason: *zu teuer*, *zu früh*, *zu weit*. |
+| {stack}`Können wir nicht lieber …? \| Couldn't we … instead?` | Offer another idea. *Lieber* means "rather". |
+| {stack}`Und wie wäre es stattdessen mit …? \| And how about … instead?` | Use it to offer another idea. *Stattdessen* means "instead". |
+| {stack}`Gute Idee, aber … \| Good idea, but …` | Use it to agree with part of the plan, then change the rest. |
 
 :::{audio-examples}
 :track: a2/how-to/plan-an-activity-together-reply
@@ -176,19 +176,19 @@ Gute Idee, aber ich kann erst ab drei.
 
 ## Settling the details
 
-A plan is finished when the time, the place and the tasks are clear. A short summary at the end checks that both people mean the same plan.
+A plan is finished when the time, the place and the tasks are clear. Finish with a short summary to check that you both mean the same plan.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Wann passt es dir am besten? \| When suits you best?` | lets the other person choose the time |
-| {stack}`Wo und wann treffen wir uns? \| Where and when shall we meet?` | the answer usually gives the time first, then the place: *um acht vor dem Kino* |
-| {stack}`Wer kümmert sich um …? \| Who's taking care of …?` | *sich kümmern um* is a [verb with a preposition](#a2-grammar-prepositions-verben-mit-praeposition) |
-| {stack}`Ich kümmere mich um … \| I'll take care of …` | the answer: one task each |
-| {stack}`Kannst du … übernehmen? \| Can you take care of …?` | *übernehmen* means "take on" a task |
-| {stack}`Ich besorge … \| I'll get …` | buying or bringing something: *die Getränke*, *das Geschenk* |
-| {stack}`Dann machen wir es so. \| Let's do it that way, then.` | closes the plan |
-| {stack}`Abgemacht! \| Deal!` | informal; seals the plan |
-| {stack}`Also noch mal: … \| So, once more: …` | sums up the plan before the goodbye |
+| {stack}`Wann passt es dir am besten? \| When suits you best?` | Ask it to let the other person choose the time. |
+| {stack}`Wo und wann treffen wir uns? \| Where and when shall we meet?` | Answer with the time first, then the place: *um acht vor dem Kino*. |
+| {stack}`Wer kümmert sich um …? \| Who's taking care of …?` | Ask it to share the tasks. *Sich kümmern um* is a [verb with a preposition](#a2-grammar-prepositions-verben-mit-praeposition). |
+| {stack}`Ich kümmere mich um … \| I'll take care of …` | Say it to take a task, so each of you has one. |
+| {stack}`Kannst du … übernehmen? \| Can you take care of …?` | Ask it to hand a task over. *Übernehmen* means "take on" a task. |
+| {stack}`Ich besorge … \| I'll get …` | Say it when you buy or bring something: *die Getränke*, *das Geschenk*. |
+| {stack}`Dann machen wir es so. \| Let's do it that way, then.` | Say it to close the plan. |
+| {stack}`Abgemacht! \| Deal!` | Say it among friends to seal the plan. |
+| {stack}`Also noch mal: … \| So, once more: …` | Say it to sum up the plan before you say goodbye. |
 
 :::{tip}
 Goethe A2 Sprechen Teil 3, the last part of the speaking exam, is about planning an activity together. The format can change, so check the current exam information. Candidates suggest, reply with reasons and finish with a plan both agree on.
@@ -265,7 +265,7 @@ Also noch mal: Du kaufst das Geschenk und ich schreibe die Karte.
 - *Wir könnten …*, *Was hältst du davon, wenn …?* and *Wie wäre es, wenn …?* suggest without pushing.
 - A no needs *leider*, a reason and a new idea: *Am Freitag kann ich leider nicht, weil … Können wir nicht lieber …?*
 - Settle the time, the place and the tasks: *Ich kümmere mich um …*
-- End with a summary of the plan, so both people know what was agreed: *Also noch mal: …*
+- End with a summary of the plan, so you both know what you agreed: *Also noch mal: …*
 :::
 
 :::{admonition} Common mistakes

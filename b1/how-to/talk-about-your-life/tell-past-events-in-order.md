@@ -14,7 +14,7 @@ myst:
 (b1-how-to-tell-past-events-in-order)=
 # Tell a story
 
-To tell a story in German, the scene is set in the Präteritum and each step follows in order. A few fixed phrases mark the turns, from the first line to the end.
+When you tell a story in German, you set the scene in the Präteritum and give each step in order. A few fixed phrases mark the turns from the first line to the end.
 
 In everyday speech, most verbs go in the Perfekt, as in [Talk about the past](#a1-how-to-talk-about-the-past) {level}`A1`. *War*, *hatte* and the modal verbs go in the Präteritum even there. A longer story, told or written, moves further into the [Präteritum](#b1-grammar-praeteritum). The scene and each step use everyday verbs such as *kam*, *ging*, *sah*, *stand* and *dachte*.
 

@@ -14,7 +14,7 @@ myst:
 (b2-how-to-negotiate-a-plan)=
 # Negotiate a plan
 
-To negotiate a plan in German, each side proposes, trades one thing for another and says yes on conditions. Doubts and limits are voiced too, until the plan is settled.
+When you negotiate a plan in German, each side proposes, trades one thing for another and says yes on conditions. Doubts and limits are voiced too, until the plan is settled.
 
 The situations are everyday ones: a joint holiday, who covers which days, who has the family at Christmas. The phrases here assume the people want different things and each gives something. The basics are in [Plan an activity together](#a2-how-to-plan-an-activity-together) {level}`A2` (*Wie wäre es, wenn wir …?*) and [Organise an event together](#b1-how-to-organise-an-event-together) {level}`B1` (*Lass uns einen Kompromiss finden*). Most of these talks are between friends, family or flatmates, so the phrases use *du*. With *Sie* they only change in the verb and the {term}`pronoun`.
 

@@ -5,7 +5,7 @@ skills: [a1-get-around, a1-cases]
 myst:
   html_meta:
     description: "How to say where things are in German: Wo ist …?, auf dem Tisch, im Kühlschrank, neben dem Café and in der Nähe, at home and in the street."
-    keywords: "saying where things are in german, wo ist, auf dem tisch, im kühlschrank, in der nähe, links, rechts"
+    keywords: "say where things are in german, wo ist, auf dem tisch, im kühlschrank, in der nähe, links, rechts"
     "property=og:title": "Say where things are"
     "property=og:description": "How to say where things are in German: Wo ist …?, auf dem Tisch, im Kühlschrank, neben dem Café and in der Nähe, at home and in the street."
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (a1-how-to-say-where-things-are)=
 # Say where things are
 
-Saying where things are in German starts with one question, *Wo ist …?* The answer is a short place phrase such as *auf dem Tisch*, *im Kühlschrank* or *in der Nähe*.
+To say where things are in German, start with one question, *Wo ist …?* You answer with a short place phrase such as *auf dem Tisch*, *im Kühlschrank* or *in der Nähe*.
 
-A place phrase is a small word for the position, such as *auf* (on) or *neben* (next to), and then the thing with its article. At A1 the phrases are best learned whole, as ready-made pieces. The answer is often the phrase alone, with no full sentence around it.
+A place phrase is a small word for the position, such as *auf* (on) or *neben* (next to), and then the thing with its article. Learn the phrases whole, as ready-made pieces. Your answer is often the phrase alone, with no full sentence around it.
 
 :::{admonition} When to use it
 :class: note
@@ -29,13 +29,13 @@ A place phrase is a small word for the position, such as *auf* (on) or *neben* (
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Wo ist …? / Wo sind …? \| Where is …? / Where are …?` | *sind* for more than one thing |
-| {stack}`auf dem … \| on the …` | *der Tisch* becomes *auf dem Tisch* |
-| {stack}`im … \| in the …` | *im* is short for *in dem*: *im Kühlschrank* |
-| {stack}`in der … \| in the …` | *die Küche* becomes *in der Küche* |
-| {stack}`unter dem … / neben dem … / hinter dem … \| under / next to / behind the …` | the same pattern with every position word |
-| {stack}`… liegt / hängt … \| … is lying / hanging …` | flat things *liegen* (lie), coats and pictures *hängen* (hang); *ist* always works |
-| {stack}`zu Hause \| at home` | a fixed phrase, no article |
+| {stack}`Wo ist …? / Wo sind …? \| Where is …? / Where are …?` | Use *sind* for more than one thing. |
+| {stack}`auf dem … \| on the …` | *Der Tisch* becomes *auf dem Tisch*. |
+| {stack}`im … \| in the …` | *Im* is short for *in dem*: *im Kühlschrank*. |
+| {stack}`in der … \| in the …` | *Die Küche* becomes *in der Küche*. |
+| {stack}`unter dem … / neben dem … / hinter dem … \| under / next to / behind the …` | Use the same pattern with every position word. |
+| {stack}`… liegt / hängt … \| … is lying / hanging …` | Say *liegen* (lie) for flat things and *hängen* (hang) for coats and pictures. *Ist* always works. |
+| {stack}`zu Hause \| at home` | It is a fixed phrase, so add no article. |
 
 After a position word, *der* and *das* become *dem*, and *die* becomes *der*. [Two-way prepositions](#a1-grammar-prepositions-wechselpraepositionen) explains why. *Der Tisch* is masculine and *die Tür* is feminine, so the key and the jacket are placed like this:
 
@@ -115,12 +115,12 @@ Nein, sie ist noch in der Schule.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`neben dem … / neben der … \| next to the …` | the same pattern as at home: *neben dem Café* |
-| {stack}`an der Ecke \| on the corner` | *die Ecke* becomes *der Ecke* |
-| {stack}`gegenüber \| opposite` | often at the end: *Die Apotheke ist gegenüber.* |
-| {stack}`Es gibt … in der Nähe. \| There's … nearby.` | says that something exists close by |
-| {stack}`links / rechts / hier / dort \| left / right / here / there` | no article at all |
-| {stack}`nicht weit \| not far` | the answer to *Ist das weit?* |
+| {stack}`neben dem … / neben der … \| next to the …` | Use the same pattern as at home: *neben dem Café*. |
+| {stack}`an der Ecke \| on the corner` | *Die Ecke* becomes *der Ecke*. |
+| {stack}`gegenüber \| opposite` | Put it at the end: *Die Apotheke ist gegenüber.* |
+| {stack}`Es gibt … in der Nähe. \| There's … nearby.` | Use it to say that something exists close by. |
+| {stack}`links / rechts / hier / dort \| left / right / here / there` | Add no article at all. |
+| {stack}`nicht weit \| not far` | Use it to answer *Ist das weit?* |
 
 The same place phrases place shops and stops. *Es gibt* (there is) says that a shop or a stop exists nearby and [*Es gibt*](#a1-grammar-other-es-gibt) covers it in full. Here a bakery is placed with *neben* and a pharmacy with *es gibt*:
 

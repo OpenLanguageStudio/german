@@ -5,7 +5,7 @@ skills: [a2-meet-people]
 myst:
   html_meta:
     description: "How to start and end a conversation in German: Ist hier noch frei?, Und selbst?, Ich muss leider los and Hat mich gefreut, for everyday small talk."
-    keywords: "small talk in german, start a conversation in german, end a conversation in german, keep a conversation going, german conversation starters"
+    keywords: "end a conversation in german, keep a conversation going, conversation starters in german"
     "property=og:title": "Start and end a conversation"
     "property=og:description": "How to start and end a conversation in German: Ist hier noch frei?, Und selbst?, Ich muss leider los and Hat mich gefreut, for everyday small talk."
     "property=og:type": "article"
@@ -14,25 +14,25 @@ myst:
 (a2-how-to-start-and-end-a-conversation)=
 # Start and end a conversation
 
-Small talk in German follows three steps: a first question, more questions that keep the talk going, and a polite way out with a reason.
+To start and end a conversation in German, take three steps: a first question, more questions, and a polite way out with a reason.
 
-The greeting is the same as in [Say hello and goodbye](#a1-how-to-say-hello-and-goodbye). The harder part is what comes after it. The easiest way to start a conversation in German is a question about something both people share: the place, the event or the weather. The other person can answer it at once. A conversation with a stranger starts with *Sie*.
+The greeting is the same as in [Say hello and goodbye](#a1-how-to-say-hello-and-goodbye). The harder part is what comes after it. The easiest way to start is a question about something you both share: the place, the event or the weather. The other person can answer it at once. Start a conversation with a stranger with *Sie*.
 
 ## Opening a conversation
 
-German conversation starters are usually short questions about the moment. A question that ends in *oder?* asks the other person to agree, so any answer already starts the conversation.
+Use conversation starters in German that are short questions about the moment. A question that ends in *oder?* asks the other person to agree, so any answer already starts the conversation.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ist hier noch frei? \| Is this seat free?` | the usual question before sitting down next to someone, at a table or on a bench |
-| {stack}`Schönes Wetter heute, oder? \| Nice weather today, isn't it?` | *oder?* at the end asks for agreement |
-| {stack}`Ganz schön voll hier, oder? \| Pretty full in here, isn't it?` | a remark about the place works the same way |
-| {stack}`Kennen wir uns nicht? \| Don't we know each other?` | when a face seems familiar |
-| {stack}`Lange nicht gesehen! \| Long time no see!` | to a friend or colleague after a long time |
-| {stack}`Na, wie war …? \| So, how was …?` | to a friend or colleague, about a weekend, a holiday or a trip |
-| {stack}`Was machst du denn hier? \| What are you doing here?` | surprise at meeting a friend somewhere; *denn* keeps it friendly |
+| {stack}`Ist hier noch frei? \| Is this seat free?` | Ask it before you sit down next to someone, at a table or on a bench. |
+| {stack}`Schönes Wetter heute, oder? \| Nice weather today, isn't it?` | *oder?* at the end asks for agreement. |
+| {stack}`Ganz schön voll hier, oder? \| Pretty full in here, isn't it?` | A remark about the place works the same way. |
+| {stack}`Kennen wir uns nicht? \| Don't we know each other?` | Say it when a face seems familiar. |
+| {stack}`Lange nicht gesehen! \| Long time no see!` | Say it to a friend or colleague after a long time. |
+| {stack}`Na, wie war …? \| So, how was …?` | Ask a friend or colleague about a weekend, a holiday or a trip. |
+| {stack}`Was machst du denn hier? \| What are you doing here?` | Say it when you meet a friend somewhere by surprise. *denn* keeps it friendly. |
 
-A question to the person takes *Sie* or *du*, as described in [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie). Only the verb ending and the {term}`pronoun` change.
+Use *Sie* or *du* when you ask the person, as described in [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie). Only the verb ending and the {term}`pronoun` change.
 
 :::::{tab-set}
 
@@ -131,18 +131,18 @@ Was machst du denn hier?
 
 ## Keeping a conversation going
 
-The simplest way to keep a conversation going is a short answer followed by a question back. Questions about how long and how much someone likes something are easy to answer and lead to more.
+To keep a conversation going, give a short answer and then ask a question back. Questions about how long and how much the other person likes something are easy to answer and lead to more.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Und selbst? \| And you?` | sends the same question back; works with *du* and *Sie* |
-| {stack}`Und bei dir? \| And how about you?` | the same, with *Und bei Ihnen?* for *Sie* |
-| {stack}`Ach so! \| Oh, I see!` | shows that the answer has been understood |
-| {stack}`Wie lange … schon …? \| How long have … ?` | the present tense with *schon*, where English uses the present perfect |
-| {stack}`Wie gefällt es … hier? \| How do … like it here?` | *Ihnen* with *Sie*, *dir* with *du* |
-| {stack}`Ich habe gehört, dass … \| I've heard that …` | brings up news about the other person |
-| {stack}`Und dann? \| And then what?` | asks for the rest of a story |
-| {stack}`Übrigens, … \| By the way, …` | moves the talk to a new topic; *eigentlich* in the question makes the change softer |
+| {stack}`Und selbst? \| And you?` | Use it to send the same question back. It works with *du* and *Sie*. |
+| {stack}`Und bei dir? \| And how about you?` | Use it the same way. With *Sie*, say *Und bei Ihnen?* |
+| {stack}`Ach so! \| Oh, I see!` | Say it to show that you understood the answer. |
+| {stack}`Wie lange … schon …? \| How long have … ?` | Use the present tense with *schon*, where English uses the present perfect. |
+| {stack}`Wie gefällt es … hier? \| How do … like it here?` | Say *Ihnen* with *Sie* and *dir* with *du*. |
+| {stack}`Ich habe gehört, dass … \| I've heard that …` | Use it to bring up news about the other person. |
+| {stack}`Und dann? \| And then what?` | Ask it to hear the rest of a story. |
+| {stack}`Übrigens, … \| By the way, …` | Use it to move the talk to a new topic. *eigentlich* in the question makes the change softer. |
 
 *Ich habe gehört, dass …* is followed by a [*dass* clause](#a2-grammar-sub-clauses-nebensatz-weil), so its verb goes to the end.
 
@@ -220,18 +220,18 @@ Und wie war das?
 
 ## Ending a conversation
 
-To end a conversation in German politely, people give a short reason to leave. Then they say something friendly about the talk or the next meeting. The goodbye comes last.
+To end a conversation in German politely, give a short reason to leave. Then say something friendly about the talk or the next meeting. The goodbye comes last.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich muss jetzt leider los. \| I'm afraid I have to go now.` | the most common way out; a short reason can follow |
-| {stack}`Ich will … nicht länger aufhalten. \| I won't keep you any longer.` | puts the other person's time first; *Sie* or *dich* in the gap |
-| {stack}`Es war schön, … kennenzulernen. \| It was nice to meet you.` | after a first meeting; *Sie* or *dich* in the gap |
-| {stack}`Hat mich gefreut! \| It was nice meeting you.` | short and very common, with *du* and *Sie* |
-| {stack}`Schön, dich mal wieder zu sehen! \| Nice to see you again!` | to a friend met again; *mal wieder* means "again, after a while" |
-| {stack}`Wir sehen uns! \| See you!` | informal, among colleagues too |
-| {stack}`Lass uns mal wieder was zusammen machen! \| Let's do something together again some time!` | informal; *mal* keeps it open, with no date |
-| {stack}`Melde dich mal! \| Get in touch!` | informal; *sich melden* means "get in touch" |
+| {stack}`Ich muss jetzt leider los. \| I'm afraid I have to go now.` | This is the most common way out. Add a short reason. |
+| {stack}`Ich will … nicht länger aufhalten. \| I won't keep you any longer.` | It puts the other person's time first. Put *Sie* or *dich* in the gap. |
+| {stack}`Es war schön, … kennenzulernen. \| It was nice to meet you.` | Say it after a first meeting. Put *Sie* or *dich* in the gap. |
+| {stack}`Hat mich gefreut! \| It was nice meeting you.` | Use it with *du* and *Sie*. It is short and very common. |
+| {stack}`Schön, dich mal wieder zu sehen! \| Nice to see you again!` | Say it to a friend you meet again. *mal wieder* means "again, after a while". |
+| {stack}`Wir sehen uns! \| See you!` | Use it with friends and colleagues. |
+| {stack}`Lass uns mal wieder was zusammen machen! \| Let's do something together again some time!` | Use it with friends. *mal* keeps it open, with no date. |
+| {stack}`Melde dich mal! \| Get in touch!` | Use it with friends. *sich melden* means "get in touch". |
 
 :::{audio-examples}
 :track: a2/how-to/start-and-end-a-conversation-end

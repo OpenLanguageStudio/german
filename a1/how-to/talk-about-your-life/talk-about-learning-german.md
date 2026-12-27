@@ -5,7 +5,7 @@ skills: [a1-talk-about-life]
 myst:
   html_meta:
     description: "How to talk about learning German: Ich lerne seit … Deutsch, Ich mache einen Deutschkurs, Mein Deutsch ist nicht so gut, and the questions people ask."
-    keywords: "talking about learning german, wie lange lernst du schon deutsch, ich lerne seit, ich mache einen deutschkurs, volkshochschule, mein deutsch ist nicht so gut"
+    keywords: "learning german, talk about learning german, wie lange lernst du schon deutsch, ich lerne seit, ich mache einen deutschkurs, volkshochschule, mein deutsch ist nicht so gut"
     "property=og:title": "Talk about learning German"
     "property=og:description": "How to talk about learning German: Ich lerne seit … Deutsch, Ich mache einen Deutschkurs, Mein Deutsch ist nicht so gut, and the questions people ask."
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (a1-how-to-talk-about-learning-german)=
 # Talk about learning German
 
-Talking about learning German comes up in almost every conversation a learner has. People ask how long, where and why, and how it is going.
+When you are learning German, almost every conversation turns to it. People ask how long, where and why, and how it is going.
 
-The answers use a few verbs that every learner knows: *lernen* (learn), *machen* (do), *sprechen* (speak) and *verstehen* (understand). How long takes *seit* with the present tense, as in *Ich lerne seit drei Monaten Deutsch*. A course takes *machen*, so a learner in a class says *Ich mache einen Deutschkurs*.
+The answers use a few verbs that every learner knows: *lernen* (learn), *machen* (do), *sprechen* (speak) and *verstehen* (understand). How long takes *seit* with the present tense, as in *Ich lerne seit drei Monaten Deutsch*. A course takes *machen*, so in a class you say *Ich mache einen Deutschkurs*.
 
 :::{admonition} When to use it
 :class: note
@@ -29,15 +29,15 @@ The answers use a few verbs that every learner knows: *lernen* (learn), *machen*
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich lerne seit … Deutsch. \| I've been learning German for …` | present tense, where English says *I've been learning* |
-| {stack}`Ich mache einen Deutschkurs. \| I'm doing a German course.` | a course takes *machen* |
-| {stack}`Ich lerne an der Volkshochschule. \| I'm learning at the adult education centre.` | often shortened to *VHS* |
-| {stack}`Ich habe … pro Woche Unterricht. \| I have lessons … a week.` | *zweimal*, *dreimal*; *der Unterricht* has no plural |
-| {stack}`Ich lerne mit einer App. \| I'm learning with an app.` | also *online*, *mit einem Buch* |
-| {stack}`Ich lerne Deutsch, denn … \| I'm learning German because …` | *denn* gives the reason, and the word order stays normal |
-| {stack}`Ich habe Deutsch in … gelernt. \| I learned German in …` | the past: *gelernt* goes to the end |
+| {stack}`Ich lerne seit … Deutsch. \| I've been learning German for …` | Use the present tense, where English says *I've been learning*. |
+| {stack}`Ich mache einen Deutschkurs. \| I'm doing a German course.` | Use *machen* for a course. |
+| {stack}`Ich lerne an der Volkshochschule. \| I'm learning at the adult education centre.` | People often shorten it to *VHS*. |
+| {stack}`Ich habe … pro Woche Unterricht. \| I have lessons … a week.` | Say *zweimal* or *dreimal*. *Der Unterricht* has no plural. |
+| {stack}`Ich lerne mit einer App. \| I'm learning with an app.` | You can also say *online* or *mit einem Buch*. |
+| {stack}`Ich lerne Deutsch, denn … \| I'm learning German because …` | *Denn* gives the reason. The word order stays normal. |
+| {stack}`Ich habe Deutsch in … gelernt. \| I learned German in …` | Use the past: *gelernt* goes to the end. |
 
-*Seit* works as it does for where someone lives in [Talk about work and origin](#a1-how-to-talk-about-work-and-origin). *Monat* becomes *Monaten* and *Jahr* becomes *Jahren* after it:
+*Seit* works as it does for where you live in [Talk about work and origin](#a1-how-to-talk-about-work-and-origin). *Monat* becomes *Monaten* and *Jahr* becomes *Jahren* after it:
 
 :::{ol-examples}
 :presenters: roman
@@ -104,13 +104,13 @@ Heute spreche ich bei der Arbeit Deutsch.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Mein Deutsch ist (nicht so) gut. \| My German is (not very) good.` | *nicht so* makes it softer than *nicht* |
-| {stack}`Ich verstehe viel. \| I understand a lot.` | also *fast alles* (almost everything) |
-| {stack}`Ich mache noch Fehler. \| I still make mistakes.` | *noch* means "still" |
-| {stack}`… ist schwer. \| … is difficult.` | *schwer* means "difficult" here, not "heavy" |
-| {stack}`Ich spreche … mit … \| I speak … with …` | which language with whom: *Arabisch mit meiner Tochter* |
+| {stack}`Mein Deutsch ist (nicht so) gut. \| My German is (not very) good.` | *Nicht so* is softer than *nicht*. |
+| {stack}`Ich verstehe viel. \| I understand a lot.` | You can also say *fast alles* (almost everything). |
+| {stack}`Ich mache noch Fehler. \| I still make mistakes.` | *Noch* means "still". |
+| {stack}`… ist schwer. \| … is difficult.` | *Schwer* means "difficult" here, not "heavy". |
+| {stack}`Ich spreche … mit … \| I speak … with …` | Say which language you use with whom: *Arabisch mit meiner Tochter*. |
 
-*Ich spreche nur ein bisschen Deutsch* asks people to speak slowly. It is taught in [Ask for help and clarification](#a1-how-to-ask-for-help-and-clarification).
+Say *Ich spreche nur ein bisschen Deutsch* to ask people to speak slowly. [Ask for help and clarification](#a1-how-to-ask-for-help-and-clarification) has more phrases for this.
 
 :::{audio-examples}
 :track: a1/how-to/talk-about-learning-german-progress

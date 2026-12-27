@@ -5,7 +5,7 @@ skills: [a1-get-things-done]
 myst:
   html_meta:
     description: "How to ask for clarification in German: Ich verstehe das nicht, Können Sie das bitte wiederholen?, Was bedeutet …? and Wie bitte?"
-    keywords: "asking for clarification in german, ich verstehe das nicht, wie bitte, was bedeutet, wiederholen, langsamer"
+    keywords: "ask for clarification, ich verstehe das nicht, wie bitte, was bedeutet, wiederholen, langsamer"
     "property=og:title": "Ask for help and clarification"
     "property=og:description": "How to ask for clarification in German: Ich verstehe das nicht, Können Sie das bitte wiederholen?, Was bedeutet …? and Wie bitte?"
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (a1-how-to-ask-for-help-and-clarification)=
 # Ask for help and clarification
 
-Asking for clarification in German keeps a conversation going when it runs too fast or a word is new. *Wie bitte?*, *Ich verstehe das nicht* and *Was bedeutet …?* cover most moments.
+When a conversation runs too fast or a word is new, ask for clarification. *Wie bitte?*, *Ich verstehe das nicht* and *Was bedeutet …?* cover most moments.
 
-A clear signal and a short request work better than nodding along, because a missed time or name only causes trouble later. Most people are glad to slow down once they know there is a problem.
+Don't nod along. A clear signal and a short request work better, because a missed time or name only causes trouble later. Most people are glad to slow down once they know you have a problem.
 
 :::{admonition} When to use it
 :class: note
@@ -29,14 +29,14 @@ A clear signal and a short request work better than nodding along, because a mis
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Wie bitte? \| Sorry? / Pardon?` | the quick, polite way to ask for a repeat |
-| {stack}`Entschuldigung, ich verstehe das nicht. \| Sorry, I don't understand.` | says clearly that something went wrong |
-| {stack}`Können Sie das bitte wiederholen? \| Could you repeat that, please?` | *wiederholen* goes to the end, after *können* |
-| {stack}`Können Sie bitte langsamer sprechen? \| Could you speak more slowly, please?` | *langsamer* means "more slowly" |
-| {stack}`Noch einmal, bitte. \| Once more, please.` | the shortest way; *noch mal* in everyday speech |
-| {stack}`Ich spreche nur ein bisschen Deutsch. \| I only speak a little German.` | tells the other person to go slowly |
+| {stack}`Wie bitte? \| Sorry? / Pardon?` | The quick, polite way to ask for a repeat. |
+| {stack}`Entschuldigung, ich verstehe das nicht. \| Sorry, I don't understand.` | Say it to show clearly that something went wrong. |
+| {stack}`Können Sie das bitte wiederholen? \| Could you repeat that, please?` | *Wiederholen* goes to the end, after *können*. |
+| {stack}`Können Sie bitte langsamer sprechen? \| Could you speak more slowly, please?` | *Langsamer* means "more slowly". |
+| {stack}`Noch einmal, bitte. \| Once more, please.` | The shortest way. In everyday speech, say *noch mal*. |
+| {stack}`Ich spreche nur ein bisschen Deutsch. \| I only speak a little German.` | Say it to tell the other person to go slowly. |
 
-Strangers and staff get the *Sie* form and friends get the *du* form with *noch mal* (again):
+Use the *Sie* form with strangers and staff. With friends, use the *du* form with *noch mal* (again):
 
 :::::{tab-set}
 
@@ -69,7 +69,7 @@ A bare *Was?* (What?) can sound blunt to a stranger, although friends use it all
 :::
 
 :::{culture-note}
-Many Germans, especially in big cities, switch to English as soon as they hear an accent. They mean it kindly. A learner who wants the practice can say *Lieber auf Deutsch, bitte* (German, please).
+Many Germans, especially in big cities, switch to English as soon as they hear an accent. They mean it kindly. If you want the practice, say *Lieber auf Deutsch, bitte* (German, please).
 :::
 
 :::{audio-examples}
@@ -130,10 +130,10 @@ Vielen Dank, jetzt verstehe ich es.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Was bedeutet …? \| What does … mean?` | the word goes at the end: *Was bedeutet Anmeldung?* |
-| {stack}`Wie sagt man … auf Deutsch? \| How do you say … in German?` | for a word from English or another language |
-| {stack}`Wie heißt das auf Deutsch? \| What's that called in German?` | pointing at a thing |
-| {stack}`Wie schreibt man das? \| How do you spell that?` | letters come back one by one, as in [Spell names and words aloud](#a1-how-to-spell-names-and-words-aloud) |
+| {stack}`Was bedeutet …? \| What does … mean?` | Put the word at the end, as in *Was bedeutet Anmeldung?* |
+| {stack}`Wie sagt man … auf Deutsch? \| How do you say … in German?` | Use it for a word from English or another language. |
+| {stack}`Wie heißt das auf Deutsch? \| What's that called in German?` | Use it while you point at a thing. |
+| {stack}`Wie schreibt man das? \| How do you spell that?` | Ask it to get the letters one by one, as in [Spell names and words aloud](#a1-how-to-spell-names-and-words-aloud). |
 
 *Bedeuten* is for words. For people, German uses *meinen*, as in a question to a stranger about what they mean,
 
@@ -198,10 +198,10 @@ Ah, jetzt verstehe ich.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Habe ich das richtig verstanden? \| Did I understand that correctly?` | followed by the point to check |
-| {stack}`Meinst du …? / Meinen Sie …? \| Do you mean …?` | offers a guess |
-| {stack}`Also …? \| So …?` | repeats back what came across, as a question |
-| {stack}`Genau? \| Right?` | {bdg-light}`informal` asks for a quick yes |
+| {stack}`Habe ich das richtig verstanden? \| Did I understand that correctly?` | Follow it with the point you want to check. |
+| {stack}`Meinst du …? / Meinen Sie …? \| Do you mean …?` | Use it to offer a guess. |
+| {stack}`Also …? \| So …?` | Repeat back what you understood, as a question. |
+| {stack}`Genau? \| Right?` | {bdg-light}`informal` Ask for a quick yes. |
 
 Between friends the questions get shorter and *noch mal* replaces *noch einmal*.
 

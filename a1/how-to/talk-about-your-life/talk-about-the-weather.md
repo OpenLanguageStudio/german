@@ -5,7 +5,7 @@ skills: [a1-talk-about-life]
 myst:
   html_meta:
     description: "How to talk about the weather in German: Wie ist das Wetter?, Es regnet, Es ist kalt and Es sind zwanzig Grad, with forecasts and seasons."
-    keywords: "weather in german, wie ist das wetter, es regnet, es ist kalt, es sind zwanzig grad, seasons in german"
+    keywords: "talk about the weather in german, weather in german, wie ist das wetter, es regnet, es ist kalt, es sind zwanzig grad, seasons in german"
     "property=og:title": "Talk about the weather"
     "property=og:description": "How to talk about the weather in German: Wie ist das Wetter?, Es regnet, Es ist kalt and Es sind zwanzig Grad, with forecasts and seasons."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a1-how-to-talk-about-the-weather)=
 # Talk about the weather
 
-Talking about the weather in German uses *Wie ist das Wetter?*, a few describing words and the temperature. Most sentences start with the small word *es*.
+When you talk about the weather in German, you use *Wie ist das Wetter?*, a few describing words and the temperature. Most sentences start with the small word *es*.
 
 *Wie ist das Wetter?* (What's the weather like?) opens most weather small talk, at a bus stop, on the stairs or on the phone. The answers use *es* where English uses *it*, so the patterns are close to English. The differences are in the verb.
 
@@ -29,11 +29,11 @@ Talking about the weather in German uses *Wie ist das Wetter?*, a few describing
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Wie ist das Wetter? \| What's the weather like?` | the usual question |
-| {stack}`Es regnet. / Es schneit. \| It's raining. / It's snowing.` | a weather verb with *es* |
-| {stack}`Es ist … \| It's …` | *kalt*, *warm*, *heiß*, *schön*, *sonnig*, *bewölkt*, *windig* |
-| {stack}`Die Sonne scheint. \| The sun is shining.` | the sun does the shining, so no *es* |
-| {stack}`Es sind … Grad. \| It's … degrees.` | *sind*, because the number is plural |
+| {stack}`Wie ist das Wetter? \| What's the weather like?` | It is the usual question. |
+| {stack}`Es regnet. / Es schneit. \| It's raining. / It's snowing.` | Use a weather verb with *es*. |
+| {stack}`Es ist … \| It's …` | Add *kalt*, *warm*, *heiß*, *schön*, *sonnig*, *bewölkt* or *windig*. |
+| {stack}`Die Sonne scheint. \| The sun is shining.` | The sun does the shining, so you don't use *es*. |
+| {stack}`Es sind … Grad. \| It's … degrees.` | Use *sind*, because the number is plural. |
 
 Weather verbs such as *regnen* (to rain) and *schneien* (to snow) take *es*, just as English takes *it*. German has no *-ing* form, so English *It's raining* is *Es regnet*, with no *ist*. Degrees take *sind*, because a number of degrees counts as more than one,
 
@@ -116,10 +116,10 @@ Es sind minus drei Grad.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Morgen … es … \| Tomorrow it's going to …` | the present tense with a time word |
-| {stack}`Am Samstag ist es … \| On Saturday it's going to be …` | *am* with a day |
-| {stack}`Hoffentlich … \| Hopefully …` | a wish about the weather |
-| {stack}`im Frühling, im Sommer, im Herbst, im Winter \| in spring, in summer, in autumn, in winter` | all four are *der* words and take *im* |
+| {stack}`Morgen … es … \| Tomorrow it's going to …` | Use the present tense with a time word. |
+| {stack}`Am Samstag ist es … \| On Saturday it's going to be …` | Use *am* with a day. |
+| {stack}`Hoffentlich … \| Hopefully …` | Use it for a wish about the weather. |
+| {stack}`im Frühling, im Sommer, im Herbst, im Winter \| in spring, in summer, in autumn, in winter` | All four are *der* words and take *im*. |
 
 A forecast needs no future tense. The present tense and a time word such as *morgen* say it, as they do for any [plan](#a1-how-to-talk-about-your-plans). The verb stays in second place, so after *morgen* comes the verb, and *es* follows it. [Word order](#a1-grammar-sentence-structure-wortstellung) explains why,
 

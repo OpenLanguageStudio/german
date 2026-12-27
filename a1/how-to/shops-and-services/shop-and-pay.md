@@ -5,7 +5,7 @@ skills: [a1-shops-and-services, a1-everyday-words]
 myst:
   html_meta:
     description: "How to shop and pay in German: ask prices with Was kostet …?, order with Ich hätte gern … and answer Bar oder mit Karte? at the till."
-    keywords: "shopping in german, was kostet, ich hätte gern, sonst noch etwas, bar oder mit karte"
+    keywords: "shop in german, was kostet, ich hätte gern, sonst noch etwas, bar oder mit karte"
     "property=og:title": "Shop and pay"
     "property=og:description": "How to shop and pay in German: ask prices with Was kostet …?, order with Ich hätte gern … and answer Bar oder mit Karte? at the till."
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (a1-how-to-shop-and-pay)=
 # Shop and pay
 
-Shopping in German comes down to a short exchange: what something costs, how much is wanted, and how to pay. It sounds much the same at a market stall, a bakery or a supermarket till.
+When you shop in German, the exchange is short: what something costs, how much you want and how to pay. It sounds much the same at a market stall, a bakery or a supermarket till.
 
-Two people share the work and who leads changes along the way. At the counter the customer asks about prices and orders, with *Ich hätte gern …* or *Ich nehme …*. At the till the staff ask the questions. The customer only has to answer them, mostly with a word or two.
+Who leads changes along the way. At the counter you ask about prices and order, with *Ich hätte gern …* or *Ich nehme …*. At the till the staff ask the questions. You only have to answer them, mostly with a word or two.
 
 :::{admonition} When to use it
 :class: note
@@ -29,15 +29,15 @@ Two people share the work and who leads changes along the way. At the counter th
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Was kostet …? \| How much is …?` | for one thing |
-| {stack}`Was kosten …? \| How much are …?` | for more than one |
-| {stack}`Ich hätte gern … \| I'd like …` | the polite way to ask for something |
-| {stack}`Ich möchte … \| I'd like …` | just as polite |
-| {stack}`Haben Sie …? \| Do you have …?` | for something not on display |
-| {stack}`Ich nehme … \| I'll take …` | once the choice is made |
-| {stack}`ein Kilo … / hundert Gramm … \| a kilo of … / a hundred grams of …` | the weight comes straight before the thing |
-| {stack}`Das ist alles. \| That's all.` | when nothing else is needed |
-| {stack}`Kann ich mit Karte zahlen? \| Can I pay by card?` | worth asking at a market stall |
+| {stack}`Was kostet …? \| How much is …?` | Use it for one thing. |
+| {stack}`Was kosten …? \| How much are …?` | Use it for more than one. |
+| {stack}`Ich hätte gern … \| I'd like …` | The polite way to ask for something. |
+| {stack}`Ich möchte … \| I'd like …` | Just as polite. |
+| {stack}`Haben Sie …? \| Do you have …?` | Use it for something not on display. |
+| {stack}`Ich nehme … \| I'll take …` | Say it once you've made your choice. |
+| {stack}`ein Kilo … / hundert Gramm … \| a kilo of … / a hundred grams of …` | Put the weight straight before the thing. |
+| {stack}`Das ist alles. \| That's all.` | Say it when you need nothing else. |
+| {stack}`Kann ich mit Karte zahlen? \| Can I pay by card?` | It's worth asking at a market stall. |
 
 *Was kostet* asks about one thing and *Was kosten* about several, because the verb agrees with the thing. A quantity takes no word for "of".
 
@@ -125,12 +125,12 @@ Nein, danke, ich habe eine Tüte.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Was darf es sein? \| What can I get you?` | the first question at a counter |
-| {stack}`Sonst noch etwas? \| Anything else?` | answered with *Das ist alles* when nothing else is needed |
-| {stack}`Das macht … \| That comes to …` | the total |
-| {stack}`Bar oder mit Karte? \| Cash or card?` | answered with *Bar, bitte* or *Mit Karte, bitte* |
-| {stack}`Brauchen Sie eine Tüte? \| Do you need a bag?` | bags usually cost a few cents |
-| {stack}`Möchten Sie den Kassenbon? \| Would you like the receipt?` | *der Kassenbon* is the till receipt |
+| {stack}`Was darf es sein? \| What can I get you?` | The first question you hear at a counter. |
+| {stack}`Sonst noch etwas? \| Anything else?` | Answer with *Das ist alles* when you need nothing else. |
+| {stack}`Das macht … \| That comes to …` | You hear it when you get the total. |
+| {stack}`Bar oder mit Karte? \| Cash or card?` | Answer with *Bar, bitte* or *Mit Karte, bitte*. |
+| {stack}`Brauchen Sie eine Tüte? \| Do you need a bag?` | Bags usually cost a few cents. |
+| {stack}`Möchten Sie den Kassenbon? \| Would you like the receipt?` | *Der Kassenbon* is the till receipt. |
 
 At the till the staff speak first. Their questions come in much the same order everywhere, from *Sonst noch etwas?* to *Bar oder mit Karte?* A price is read as *sechs Euro zehn*, much as English reads "six ten". [Count and give numbers](#a1-how-to-count-and-give-numbers) has the words for prices.
 

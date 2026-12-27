@@ -14,7 +14,7 @@ myst:
 (b2-how-to-give-a-talk)=
 # Give a talk
 
-To give a talk in German, the speaker frames a question, guides the audience through the parts and backs the points with figures. A conclusion and the audience's questions close it.
+When you give a talk in German, you frame a question, guide the audience through the parts and back the points with figures. A conclusion and the audience's questions close it.
 
 At B2 the talk holds an argument together, with clear signals for where it goes. The basic frame is in [Give a short presentation](#b1-how-to-give-a-short-presentation) {level}`B1`: *Mein Thema ist …*, *Jetzt komme ich zu …* and *Haben Sie noch Fragen?* This page builds on it for a longer, more argued talk. Putting both sides of a question is in [Argue for and against](#b2-how-to-argue-for-and-against) and the listener's side is in [Follow a lecture](#b2-how-to-follow-a-lecture).
 

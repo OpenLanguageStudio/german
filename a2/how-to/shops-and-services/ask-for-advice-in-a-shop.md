@@ -5,7 +5,7 @@ skills: [a2-shops-and-services, a2-adjectives-and-pronouns]
 myst:
   html_meta:
     description: "How to ask for advice in a shop in German: Ich suche etwas für …, Können Sie mir … empfehlen? and the assistant's question Was für ein … suchen Sie?"
-    keywords: "asking for advice in a shop in german, können sie mir etwas empfehlen, was für ein, ich suche etwas, sich beraten lassen"
+    keywords: "ask for advice in a shop in german, können sie mir etwas empfehlen, was für ein, ich suche etwas, sich beraten lassen"
     "property=og:title": "Ask for advice in shops"
     "property=og:description": "How to ask for advice in a shop in German: Ich suche etwas für …, Können Sie mir … empfehlen? and the assistant's question Was für ein … suchen Sie?"
     "property=og:type": "article"
@@ -14,22 +14,22 @@ myst:
 (a2-how-to-ask-for-advice-in-a-shop)=
 # Ask for advice in shops
 
-Asking for advice in a shop in German starts with the need, not the product. A sentence such as *Ich suche etwas für die Arbeit* is enough to begin.
+When you ask for advice in a shop in German, start with what you need, not with the product. A sentence such as *Ich suche etwas für die Arbeit* is enough to begin.
 
-The customer says what the thing is for, who it is for and what it may cost. The assistant asks questions to narrow the choice. The last step is usually a comparison of two models. To be advised in a shop is *sich beraten lassen* and staff in most shops use *Sie*.
+Say what the thing is for, who it is for and what it may cost. The assistant asks questions to narrow the choice. The last step is usually a comparison of two models. To be advised in a shop is *sich beraten lassen* and staff in most shops use *Sie*.
 
 ## Describing what is needed
 
-The first sentence names a use or a person. *Ich suche etwas* leaves the product open for the assistant to suggest.
+Your first sentence names a use or a person. With *Ich suche etwas* you leave the product open for the assistant to suggest.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich suche etwas für … \| I'm looking for something for …` | a person or a use: *für meine Frau*, *für die Arbeit* |
-| {stack}`Ich suche ein Geschenk für … \| I'm looking for a present for …` | *das Geschenk* is "the present" |
-| {stack}`Ich brauche … \| I need …` | when the kind of thing is already clear |
-| {stack}`Es sollte … sein. \| It should be …` | what matters most: *leicht*, *einfach*, *nicht zu teuer* |
-| {stack}`Es darf höchstens … kosten. \| It can cost … at most.` | the budget; *höchstens* means "at most" |
-| {stack}`Ich kenne mich mit … nicht aus. \| I don't know much about …` | asks for more help; *sich auskennen* is a [reflexive verb](#a2-grammar-verbs-reflexive-verben) |
+| {stack}`Ich suche etwas für … \| I'm looking for something for …` | Name a person or a use: *für meine Frau*, *für die Arbeit*. |
+| {stack}`Ich suche ein Geschenk für … \| I'm looking for a present for …` | Use it when you want to buy a gift. *Das Geschenk* is "the present". |
+| {stack}`Ich brauche … \| I need …` | Use it when you already know the kind of thing. |
+| {stack}`Es sollte … sein. \| It should be …` | Say what matters most to you: *leicht*, *einfach*, *nicht zu teuer*. |
+| {stack}`Es darf höchstens … kosten. \| It can cost … at most.` | Say your budget. *Höchstens* means "at most". |
+| {stack}`Ich kenne mich mit … nicht aus. \| I don't know much about …` | Say it when you want more help. *Sich auskennen* is a [reflexive verb](#a2-grammar-verbs-reflexive-verben). |
 
 A thing described with an adjective takes the [adjective endings](#a2-grammar-adjectives-adjektivendungen) after *ein*. *Suchen* and *brauchen* take the accusative, so a {term}`masculine` noun such as *Laptop* has *einen* and the adjective ends in *-en*,
 
@@ -103,17 +103,17 @@ Ich kenne mich mit Kameras nicht so gut aus.
 
 ## Asking for a recommendation
 
-*Können Sie mir etwas empfehlen?* is the usual question, with the thing in place of *etwas*. *Was würden Sie mir empfehlen?* uses the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii) and is even softer. Between two models, the [comparative](#a2-grammar-adjectives-komparativ-superlativ) asks which one is better for the need.
+Ask *Können Sie mir etwas empfehlen?* and put the thing in place of *etwas*. *Was würden Sie mir empfehlen?* uses the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii) and is even softer. Between two models, use the [comparative](#a2-grammar-adjectives-komparativ-superlativ) to ask which one suits you better.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Können Sie mir … empfehlen? \| Can you recommend …?` | *empfehlen* goes to the end; *mir* means "to me" |
-| {stack}`Was würden Sie mir empfehlen? \| What would you recommend?` | the softest way to ask |
-| {stack}`Was ist der Unterschied zwischen …? \| What's the difference between …?` | for two models side by side: *zwischen den beiden* |
-| {stack}`Welches ist …? \| Which one is …?` | with a comparative: *Welches ist leichter?*; *welcher* takes the gender of the thing |
-| {stack}`Haben Sie auch etwas Günstigeres? \| Do you have anything cheaper?` | *günstig* is the polite word for "cheap" |
-| {stack}`Kann ich das mal ausprobieren? \| Can I try it out?` | *mal* makes the question light and friendly |
-| {stack}`Ich überlege es mir noch. \| I'll think about it.` | leaves the shop without buying, politely |
+| {stack}`Können Sie mir … empfehlen? \| Can you recommend …?` | Put the thing in the middle. *Empfehlen* goes to the end, and *mir* means "to me". |
+| {stack}`Was würden Sie mir empfehlen? \| What would you recommend?` | This is the softest way to ask. |
+| {stack}`Was ist der Unterschied zwischen …? \| What's the difference between …?` | Ask it about two models side by side: *zwischen den beiden*. |
+| {stack}`Welches ist …? \| Which one is …?` | Add a comparative: *Welches ist leichter?* *Welcher* takes the gender of the thing. |
+| {stack}`Haben Sie auch etwas Günstigeres? \| Do you have anything cheaper?` | Use *günstig* as the polite word for "cheap". |
+| {stack}`Kann ich das mal ausprobieren? \| Can I try it out?` | *Mal* makes the question light and friendly. |
+| {stack}`Ich überlege es mir noch. \| I'll think about it.` | Say it when you leave the shop without buying. |
 
 :::{audio-examples}
 :track: a2/how-to/ask-for-advice-in-a-shop-recommendation
@@ -174,16 +174,16 @@ Danke für die Beratung!
 
 ## Understanding staff
 
-The assistant's questions narrow the choice: the kind of thing, the use, the person, the budget. [*Was für ein …?*](#a2-grammar-pronouns-interrogativartikel-was-fuer-welche) asks for the kind of thing.
+The assistant's questions narrow the choice: the kind of thing, the use, the person, the budget. [*Was für ein …?*](#a2-grammar-pronouns-interrogativartikel-was-fuer-welche) asks what kind of thing you want.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Kann ich Ihnen helfen? \| Can I help you?` | *Danke, ich schaue mich nur um* says no help is needed yet |
-| {stack}`Was für ein … suchen Sie? \| What kind of … are you looking for?` | answered with an adjective: *einen leichten* |
-| {stack}`Wofür brauchen Sie …? \| What do you need … for?` | asks the use; answered with *für*: *für die Arbeit* |
-| {stack}`Für wen ist …? \| Who is … for?` | asks the person: *für meine Frau* |
-| {stack}`Wie viel möchten Sie ausgeben? \| How much would you like to spend?` | the budget |
-| {stack}`… ist sehr beliebt. \| … is very popular.` | the most common recommendation |
+| {stack}`Kann ich Ihnen helfen? \| Can I help you?` | If you don't need help yet, answer *Danke, ich schaue mich nur um*. |
+| {stack}`Was für ein … suchen Sie? \| What kind of … are you looking for?` | Answer with an adjective: *einen leichten*. |
+| {stack}`Wofür brauchen Sie …? \| What do you need … for?` | The assistant asks about the use. Answer with *für*: *für die Arbeit*. |
+| {stack}`Für wen ist …? \| Who is … for?` | The assistant asks about the person. Answer *für meine Frau*. |
+| {stack}`Wie viel möchten Sie ausgeben? \| How much would you like to spend?` | The assistant asks about your budget. |
+| {stack}`… ist sehr beliebt. \| … is very popular.` | You hear it when the assistant recommends something. |
 
 *Was für ein* takes the ending that *ein* would have in the sentence. *Suchen* takes the accusative and *Laptop* is masculine, so the question has *einen*, and the answer repeats it,
 
@@ -268,11 +268,11 @@ Haben Sie noch Fragen?
 :::{admonition} Key points
 :class: note
 
-- Start with the need: *Ich suche etwas für …* or *Ich brauche …*, then say what the thing must be like with *Es sollte … sein*.
-- *Können Sie mir … empfehlen?* and *Was würden Sie mir empfehlen?* ask for a recommendation.
-- A comparative helps to choose between two models: *Welches ist leichter?*
-- *Was für ein …?* asks for the kind of thing. The answer usually has an adjective: *einen leichten Laptop*.
-- *Ich überlege es mir noch* is a polite way to leave without buying.
+- Start with what you need: *Ich suche etwas für …* or *Ich brauche …*. Then say what the thing must be like with *Es sollte … sein*.
+- Ask for a recommendation with *Können Sie mir … empfehlen?* or *Was würden Sie mir empfehlen?*
+- Use a comparative to choose between two models: *Welches ist leichter?*
+- *Was für ein …?* asks what kind of thing you want. Answer with an adjective: *einen leichten Laptop*.
+- Say *Ich überlege es mir noch* to leave politely without buying.
 :::
 
 :::{admonition} Common mistakes

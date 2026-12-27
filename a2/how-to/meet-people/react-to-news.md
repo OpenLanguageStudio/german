@@ -14,25 +14,25 @@ myst:
 (a2-how-to-react-to-news)=
 # React to news
 
-To react to news in German, a short first reaction comes before anything else. A question that asks for more then keeps the other person talking.
+When you react to news in German, give a short first reaction before anything else. Then ask for more, so the other person keeps talking.
 
-Most news is shared between friends, family and colleagues who say *du*, so most phrases here use *du*. With *Sie*, the word for "you" and the verb ending change, as the tabs in the first section show. The first reaction is often one or two words. A longer reaction names the news in a [*dass* clause](#a2-grammar-sub-clauses-nebensatz-weil), with the verb at the end.
+Most news is shared between friends, family and colleagues who say *du*, so most phrases here use *du*. With *Sie*, the word for "you" and the verb ending change, as the tabs in the first section show. Keep your first reaction to one or two words. For a longer reaction, name the news in a [*dass* clause](#a2-grammar-sub-clauses-nebensatz-weil), with the verb at the end.
 
 ## Reacting to good news
 
-Good news in German gets a warm, quick reaction. *Das freut mich* is the most personal one: the news itself makes the speaker glad. For a new job or a passed exam, *Herzlichen Glückwunsch!* from [Give good wishes](#a1-how-to-give-good-wishes) fits too.
+Good news in German gets a warm, quick reaction from you. *Das freut mich* is the most personal reaction: the news itself makes you glad. For a new job or a passed exam, *Herzlichen Glückwunsch!* from [Give good wishes](#a1-how-to-give-good-wishes) fits too.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Wie schön! \| How lovely!` | short and warm, for any good news |
-| {stack}`Das ist ja toll! \| That's great!` | *ja* adds surprise and warmth |
-| {stack}`Super! / Klasse! \| Great!` | informal, very common |
-| {stack}`Das freut mich! \| I'm glad!` | *das* is the news, and it makes *mich* glad |
-| {stack}`Ich freue mich für dich! \| I'm happy for you!` | the [reflexive verb](#a2-grammar-verbs-reflexive-verben) *sich freuen* with *für* |
-| {stack}`Glückwunsch! \| Congratulations!` | short for *Herzlichen Glückwunsch*; *zu* names the reason |
-| {stack}`Schön, dass …! \| I'm so glad that …!` | the *dass* clause names the news |
-| {stack}`Das hast du dir verdient! \| You've earned it!` | after a success at work, at school or in sport |
-| {stack}`Das müssen wir feiern! \| We have to celebrate that!` | for big news between friends |
+| {stack}`Wie schön! \| How lovely!` | Say it to any good news. It is short and warm. |
+| {stack}`Das ist ja toll! \| That's great!` | *ja* adds surprise and warmth. |
+| {stack}`Super! / Klasse! \| Great!` | Use it with friends. It is very common. |
+| {stack}`Das freut mich! \| I'm glad!` | *das* is the news, and it makes *mich* glad. |
+| {stack}`Ich freue mich für dich! \| I'm happy for you!` | Use the [reflexive verb](#a2-grammar-verbs-reflexive-verben) *sich freuen* with *für*. |
+| {stack}`Glückwunsch! \| Congratulations!` | It is short for *Herzlichen Glückwunsch*. *zu* names the reason. |
+| {stack}`Schön, dass …! \| I'm so glad that …!` | The *dass* clause names the news. |
+| {stack}`Das hast du dir verdient! \| You've earned it!` | Say it after a success at work, at school or in sport. |
+| {stack}`Das müssen wir feiern! \| We have to celebrate that!` | Say it to friends after big news. |
 
 :::::{tab-set}
 
@@ -131,20 +131,20 @@ Darauf müssen wir anstoßen!
 
 ## Reacting to bad news
 
-The first reaction to bad news in German shows sympathy. *Das tut mir leid* is the most common one, as in [Say thank you and sorry](#a1-how-to-say-thank-you-and-sorry). The other reactions match how serious the news is.
+Bad news in German first gets sympathy from you. *Das tut mir leid* is the most common reaction, as in [Say thank you and sorry](#a1-how-to-say-thank-you-and-sorry). Choose the other reactions to match how serious the news is.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Oh nein! \| Oh no!` | the first reaction, for any bad news |
-| {stack}`So ein Pech! \| What bad luck!` | for small bad luck: a missed train, a lost key |
-| {stack}`Das ist ja ärgerlich! \| That's annoying!` | for a plan that went wrong |
-| {stack}`Wie schrecklich! \| How awful!` | for serious news: an accident, an illness |
+| {stack}`Oh nein! \| Oh no!` | Say it first, to any bad news. |
+| {stack}`So ein Pech! \| What bad luck!` | Say it for small bad luck, such as a missed train or a lost key. |
+| {stack}`Das ist ja ärgerlich! \| That's annoying!` | Say it when a plan went wrong. |
+| {stack}`Wie schrecklich! \| How awful!` | Say it for serious news, such as an accident or an illness. |
 | {stack}`Schade, dass … \| What a shame that …` | the *dass* clause names the news |
-| {stack}`Ich hoffe, dass … \| I hope that …` | a wish for what comes next |
-| {stack}`Das wird schon wieder. \| It'll be all right.` | comfort after an illness or a setback |
-| {stack}`Kopf hoch! \| Chin up!` | informal; literally "head up" |
-| {stack}`Mist! \| Damn!` | {bdg-light}`colloquial`, for annoying news, not for sad news |
-| {stack}`Kann ich irgendwas für dich tun? \| Can I do anything for you?` | an offer of help after serious news |
+| {stack}`Ich hoffe, dass … \| I hope that …` | Use it to wish for what comes next. |
+| {stack}`Das wird schon wieder. \| It'll be all right.` | Say it to comfort someone after an illness or a setback. |
+| {stack}`Kopf hoch! \| Chin up!` | Use it with friends. It means "head up", word for word. |
+| {stack}`Mist! \| Damn!` | {bdg-light}`colloquial` Say it to annoying news, not to sad news. |
+| {stack}`Kann ich irgendwas für dich tun? \| Can I do anything for you?` | Offer help with it after serious news. |
 
 :::{audio-examples}
 :track: a2/how-to/react-to-news-bad-news
@@ -214,20 +214,20 @@ Sag Bescheid, wenn du Hilfe brauchst.
 
 ## Showing surprise and asking for more
 
-Surprise and a question after it show real interest. A question about the details or about how the person feels now, invites the whole story.
+Surprise and a question after it show that you are interested. Ask about the details or about how the person feels now. This invites the whole story.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Wirklich? \| Really?` | with anyone, for good or bad news |
-| {stack}`Echt? \| Really?` | informal, very common among friends |
-| {stack}`Im Ernst? \| Seriously?` | stronger surprise |
-| {stack}`Das gibt's doch nicht! \| No way!` | literally "that doesn't exist"; for good or bad news |
-| {stack}`Das hätte ich nicht gedacht! \| I'd never have thought that!` | *hätte* is the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii) of *haben* |
-| {stack}`Erzähl mal! \| Tell me about it!` | invites the whole story; *mal* makes it friendly |
-| {stack}`Wie ist das passiert? \| How did that happen?` | for an accident or a surprise |
-| {stack}`Seit wann weißt du das? \| How long have you known?` | the present tense with *seit* |
-| {stack}`Und wie geht es dir jetzt? \| And how are you now?` | after bad news |
-| {stack}`Wann ist es denn so weit? \| When's the big day?` | for something still to come: a wedding, a baby, a move |
+| {stack}`Wirklich? \| Really?` | Say it to anyone, to good or bad news. |
+| {stack}`Echt? \| Really?` | Use it with friends. It is very common. |
+| {stack}`Im Ernst? \| Seriously?` | Use it to show stronger surprise. |
+| {stack}`Das gibt's doch nicht! \| No way!` | It means "that doesn't exist", word for word. Say it to good or bad news. |
+| {stack}`Das hätte ich nicht gedacht! \| I'd never have thought that!` | *hätte* is the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii) of *haben*. |
+| {stack}`Erzähl mal! \| Tell me about it!` | Say it to invite the whole story. *mal* makes it friendly. |
+| {stack}`Wie ist das passiert? \| How did that happen?` | Ask it after an accident or a surprise. |
+| {stack}`Seit wann weißt du das? \| How long have you known?` | Use the present tense with *seit*. |
+| {stack}`Und wie geht es dir jetzt? \| And how are you now?` | Ask it after bad news. |
+| {stack}`Wann ist es denn so weit? \| When's the big day?` | Ask it about something still to come, such as a wedding, a baby or a move. |
 
 :::{audio-examples}
 :track: a2/how-to/react-to-news-surprise

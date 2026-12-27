@@ -5,7 +5,7 @@ skills: [a1-get-things-done]
 myst:
   html_meta:
     description: "How to get help in an emergency in German: Hilfe!, Rufen Sie einen Krankenwagen!, a call to 112, and Mein … ist weg at the police."
-    keywords: "emergency phrases in german, hilfe, rufen sie einen krankenwagen, polizei, feuerwehr, notruf"
+    keywords: "help in an emergency, hilfe, rufen sie einen krankenwagen, polizei, feuerwehr, notruf"
     "property=og:title": "Get help in an emergency"
     "property=og:description": "How to get help in an emergency in German: Hilfe!, Rufen Sie einen Krankenwagen!, a call to 112, and Mein … ist weg at the police."
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (a1-how-to-get-help-in-an-emergency)=
 # Get help in an emergency
 
-Emergency phrases in German are short. *Hilfe!* and *Rufen Sie einen Krankenwagen!* bring help and a call to 112 brings an ambulance or the *Feuerwehr* (fire brigade).
+In an emergency, keep it short: *Hilfe!* or *Rufen Sie einen Krankenwagen!* A call to 112 brings an ambulance or the *Feuerwehr* (fire brigade).
 
-In an emergency, short sentences are the right ones. A shout brings people, an instruction tells one person what to do, and on the phone the caller answers one question at a time. A loss or a theft is less urgent and goes to the *Polizei* (police).
+Use short sentences. A shout brings people, an instruction tells one person what to do, and on the phone you answer one question at a time. A loss or a theft is less urgent and goes to the *Polizei* (police).
 
 :::{admonition} When to use it
 :class: note
@@ -29,13 +29,13 @@ In an emergency, short sentences are the right ones. A shout brings people, an i
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Hilfe! \| Help!` | the shout for help |
-| {stack}`Rufen Sie einen Krankenwagen! \| Call an ambulance!` | an instruction with *Sie*; *bitte* makes it polite |
-| {stack}`Rufen Sie die Polizei! \| Call the police!` | for a crime or an accident |
-| {stack}`Rufen Sie die Feuerwehr! \| Call the fire brigade!` | for a fire |
-| {stack}`Ich brauche einen Arzt. \| I need a doctor.` | *Wir brauchen …* for a group |
-| {stack}`Es brennt! \| There's a fire!` | the usual shout; *Feuer!* is understood too |
-| {stack}`Vorsicht! \| Look out!` | warns of danger |
+| {stack}`Hilfe! \| Help!` | The shout for help. |
+| {stack}`Rufen Sie einen Krankenwagen! \| Call an ambulance!` | Give one person this instruction. *Bitte* makes it polite. |
+| {stack}`Rufen Sie die Polizei! \| Call the police!` | Use it for a crime or an accident. |
+| {stack}`Rufen Sie die Feuerwehr! \| Call the fire brigade!` | Use it for a fire. |
+| {stack}`Ich brauche einen Arzt. \| I need a doctor.` | Say *Wir brauchen …* for a group. |
+| {stack}`Es brennt! \| There's a fire!` | The usual shout. *Feuer!* is understood too. |
+| {stack}`Vorsicht! \| Look out!` | Shout it to warn of danger. |
 
 The instruction is the *Sie* form of [the imperative](#a1-grammar-verbs-imperativ): the verb first, then *Sie*. It works best aimed at one person, so that nobody waits for someone else to do it:
 
@@ -109,15 +109,15 @@ Schnell, bitte!
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Hier ist … \| This is …` | the caller's name first, as in any call |
-| {stack}`Wo ist der Notfall? \| Where is the emergency?` | the first question from the call centre |
-| {stack}`Ich bin in der … \| I'm in …` | the street and the house number: *in der Hauptstraße 20* |
-| {stack}`Was ist passiert? \| What happened?` | the next question: what happened |
-| {stack}`… ist verletzt. \| … is hurt.` | *verletzt* means "hurt" or "injured" |
-| {stack}`Wie viele Personen? \| How many people?` | how many people are hurt |
-| {stack}`Bitte kommen Sie schnell! \| Please come quickly!` | asks for help to come fast |
+| {stack}`Hier ist … \| This is …` | Give your name first, as in any call. |
+| {stack}`Wo ist der Notfall? \| Where is the emergency?` | You hear it first from the call centre. |
+| {stack}`Ich bin in der … \| I'm in …` | Give the street and the house number: *in der Hauptstraße 20*. |
+| {stack}`Was ist passiert? \| What happened?` | You hear it next. Say what happened. |
+| {stack}`… ist verletzt. \| … is hurt.` | *Verletzt* means "hurt" or "injured". |
+| {stack}`Wie viele Personen? \| How many people?` | You hear it when the call centre asks how many people are hurt. |
+| {stack}`Bitte kommen Sie schnell! \| Please come quickly!` | Say it to ask for help to come fast. |
 
-The emergency number is the *Notruf*. The call centre leads the call, so the caller answers each question with a short sentence and stays on the line.
+The emergency number is the *Notruf*. The call centre leads the call, so you answer each question with a short sentence and stay on the line.
 
 :::{culture-note}
 In Germany, 112 calls an ambulance or the fire brigade, and 110 calls the police. 112 also works from mobile phones across the European Union and the call is free. The call centre usually asks where, what happened and how many people are hurt. It usually ends the call itself.
@@ -181,11 +181,11 @@ Ja, ich bleibe hier.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Wo ist hier die Polizei? \| Where's the police station?` | asks the way to the police |
-| {stack}`Mein … ist weg. \| My … is gone.` | the simplest way to report a loss or a theft |
-| {stack}`Ich habe … verloren. \| I've lost …` | for a loss |
-| {stack}`Jemand hat … gestohlen. \| Someone has stolen …` | for a theft |
-| {stack}`Das war … \| That was …` | when and where it happened: *Das war gestern, am Bahnhof.* |
+| {stack}`Wo ist hier die Polizei? \| Where's the police station?` | Use it to ask the way to the police. |
+| {stack}`Mein … ist weg. \| My … is gone.` | The simplest way to report a loss or a theft. |
+| {stack}`Ich habe … verloren. \| I've lost …` | Use it for a loss. |
+| {stack}`Jemand hat … gestohlen. \| Someone has stolen …` | Use it for a theft. |
+| {stack}`Das war … \| That was …` | Say when and where it happened, as in *Das war gestern, am Bahnhof.* |
 
 *Verloren* and *gestohlen* are past forms of *verlieren* and *stehlen*, as in the [Perfekt](#a1-grammar-tenses-perfekt), so they go to the end. The lost thing is in the [accusative](#a1-grammar-cases-akkusativ), so a masculine word changes its article,
 

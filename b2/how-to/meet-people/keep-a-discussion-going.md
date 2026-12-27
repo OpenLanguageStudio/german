@@ -5,7 +5,7 @@ skills: [b2-meet-people]
 myst:
   html_meta:
     description: "How to keep a discussion going in German: Wie soll ich sagen …, Wenn ich Sie richtig verstanden habe …, Wir kommen vom Thema ab and Fassen wir kurz zusammen."
-    keywords: "keep a discussion going in german, wie soll ich sagen, wenn ich sie richtig verstanden habe, worauf wollen sie hinaus, wir kommen vom thema ab, fassen wir kurz zusammen, zurück zur eigentlichen frage"
+    keywords: "keep a discussion going, wie soll ich sagen, wenn ich sie richtig verstanden habe, worauf wollen sie hinaus, wir kommen vom thema ab, fassen wir kurz zusammen, zurück zur eigentlichen frage"
     "property=og:title": "Keep a discussion going"
     "property=og:description": "How to keep a discussion going in German: Wie soll ich sagen …, Wenn ich Sie richtig verstanden habe …, Wir kommen vom Thema ab and Fassen wir kurz zusammen."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (b2-how-to-keep-a-discussion-going)=
 # Keep a discussion going
 
-To keep a discussion going in German, a speaker needs six moves. They are gaining time, picking up a point, checking its meaning, bringing others in, steering back and summing up. Each move has a few fixed phrases.
+Six moves keep a discussion going, each with a few fixed phrases. They are gaining time, picking up a point, checking its meaning, bringing others in, steering back and summing up.
 
 Getting a turn and interrupting, *Darf ich kurz etwas dazu sagen?* and *Lass mich bitte ausreden*, are in [Join a discussion](#b1-how-to-join-a-discussion) {level}`B1`. Agreeing and disagreeing is in [Disagree politely](#b2-how-to-disagree-politely).
 

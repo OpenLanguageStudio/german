@@ -5,7 +5,7 @@ skills: [b2-get-around, b2-verbs-and-mood]
 myst:
   html_meta:
     description: "How to deal with an accident in German: Wir sollten die Daten austauschen, Sie sind mir hinten aufgefahren and Ich hatte Vorfahrt."
-    keywords: "deal with an accident in german, unfallstelle absichern, warndreieck aufstellen, ich hatte vorfahrt, der europäische unfallbericht, daten austauschen"
+    keywords: "deal with an accident, unfallstelle absichern, warndreieck aufstellen, ich hatte vorfahrt, der europäische unfallbericht, daten austauschen"
     "property=og:title": "Deal with an accident"
     "property=og:description": "How to deal with an accident in German: Wir sollten die Daten austauschen, Sie sind mir hinten aufgefahren and Ich hatte Vorfahrt."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (b2-how-to-deal-with-an-accident)=
 # Deal with an accident
 
-To deal with an accident in German, the steps come in order. The scene is secured and details are exchanged. Then each side says exactly what happened, describes the damage and leaves the question of fault open. This page is for a minor accident with a car or a bike, where nobody is badly hurt.
+After a minor accident, secure the scene and exchange details first. Then say what happened and describe the damage, but leave the question of fault open.
 
 Asking whether someone is hurt and calling for help are in [Get help in an emergency](#a1-how-to-get-help-in-an-emergency) {level}`A1`. The report to the police or an insurer is in [Report an incident](#b1-how-to-report-an-incident) {level}`B1`.
 
