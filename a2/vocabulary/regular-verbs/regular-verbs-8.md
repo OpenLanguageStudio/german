@@ -1,18 +1,18 @@
 ---
-target-title: "Regelmäßige Verben: 71 bis 80"
+target-title: "Häufige Verben: 71 bis 80"
 tags: [regular verb, Perfekt]
 skills: [a2-verbs]
 myst:
   html_meta:
-    description: "How to use the regular verbs 71 to 80 in German: schaffen, hoffen, verlieren and seven more, each with its Präteritum and Perfekt forms."
-    keywords: "regular verbs, german verbs, present tense, perfekt, past participle, schaffen, hoffen, verlieren, ändern, wählen"
-    "property=og:title": "Regular verbs: 71 to 80"
-    "property=og:description": "How to use the regular verbs 71 to 80 in German: schaffen, hoffen, verlieren and seven more, each with its Präteritum and Perfekt forms."
+    description: "How to use the common verbs 71 to 80 in German: schaffen, hoffen, verlieren and seven more, each with its Präteritum and Perfekt forms."
+    keywords: "common verbs, german verbs, present tense, perfekt, past participle, schaffen, hoffen, verlieren, ändern, wählen"
+    "property=og:title": "Common verbs: 71 to 80"
+    "property=og:description": "How to use the common verbs 71 to 80 in German: schaffen, hoffen, verlieren and seven more, each with its Präteritum and Perfekt forms."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a2-vocabulary-regular-verbs-regular-verbs-8)=
-# Regular verbs: 71 to 80
+# Common verbs: 71 to 80
 
 ## The words
 

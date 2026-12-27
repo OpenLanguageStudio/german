@@ -1,18 +1,18 @@
 ---
-target-title: "Regelmäßige Verben: 51 bis 60"
+target-title: "Häufige Verben: 51 bis 60"
 tags: [regular verb, Perfekt]
 skills: [a1-verbs]
 myst:
   html_meta:
-    description: "How to use the regular verbs 51 to 60 in German: lachen, besuchen, fliegen and seven more, each with its Präteritum and Perfekt forms."
-    keywords: "regular verbs, german verbs, present tense, perfekt, past participle, besuchen, reisen"
-    "property=og:title": "Regular verbs: 51 to 60"
-    "property=og:description": "How to use the regular verbs 51 to 60 in German: lachen, besuchen, fliegen and seven more, each with its Präteritum and Perfekt forms."
+    description: "How to use the common verbs 51 to 60 in German: lachen, besuchen, fliegen and seven more, each with its Präteritum and Perfekt forms."
+    keywords: "common verbs, german verbs, present tense, perfekt, past participle, besuchen, reisen"
+    "property=og:title": "Common verbs: 51 to 60"
+    "property=og:description": "How to use the common verbs 51 to 60 in German: lachen, besuchen, fliegen and seven more, each with its Präteritum and Perfekt forms."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-vocabulary-regular-verbs-6)=
-# Regular verbs: 51 to 60
+# Common verbs: 51 to 60
 
 ## The words
 

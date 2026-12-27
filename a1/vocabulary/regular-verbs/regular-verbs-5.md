@@ -1,18 +1,18 @@
 ---
-target-title: "Regelmäßige Verben: 41 bis 50"
+target-title: "Häufige Verben: 41 bis 50"
 tags: [regular verb, Perfekt]
 skills: [a1-verbs]
 myst:
   html_meta:
-    description: "How to use the regular verbs 41 to 50 in German: erklären, kriegen, benutzen and seven more, each with its Präteritum and Perfekt forms."
-    keywords: "regular verbs, german verbs, present tense, perfekt, past participle, wohnen, bezahlen"
-    "property=og:title": "Regular verbs: 41 to 50"
-    "property=og:description": "How to use the regular verbs 41 to 50 in German: erklären, kriegen, benutzen and seven more, each with its Präteritum and Perfekt forms."
+    description: "How to use the common verbs 41 to 50 in German: erklären, kriegen, benutzen and seven more, each with its Präteritum and Perfekt forms."
+    keywords: "common verbs, german verbs, present tense, perfekt, past participle, wohnen, bezahlen"
+    "property=og:title": "Common verbs: 41 to 50"
+    "property=og:description": "How to use the common verbs 41 to 50 in German: erklären, kriegen, benutzen and seven more, each with its Präteritum and Perfekt forms."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-vocabulary-regular-verbs-5)=
-# Regular verbs: 41 to 50
+# Common verbs: 41 to 50
 
 ## The words
 

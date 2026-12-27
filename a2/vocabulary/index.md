@@ -24,11 +24,11 @@ adjectives/index
 ::::{grid} 1 1 2 2
 :gutter: 3
 
-:::{grid-item-card} Regular verbs
+:::{grid-item-card} Common verbs
 :link: regular-verbs/index
 :link-type: doc
 
-The most common regular verbs, ten to a pack.
+The most common verbs, ten to a pack.
 :::
 
 :::{grid-item-card} Irregular verbs

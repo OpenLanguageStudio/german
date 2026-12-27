@@ -1,18 +1,18 @@
 ---
-target-title: "Regelmäßige Verben: 21 bis 30"
+target-title: "Häufige Verben: 21 bis 30"
 tags: [regular verb, Perfekt]
 skills: [a1-verbs]
 myst:
   html_meta:
-    description: "How to use the regular verbs 21 to 30 in German: verstehen, kennen, glauben and seven more, each with its Präteritum and Perfekt forms."
-    keywords: "regular verbs, german verbs, present tense, perfekt, past participle, verstehen, kaufen"
-    "property=og:title": "Regular verbs: 21 to 30"
-    "property=og:description": "How to use the regular verbs 21 to 30 in German: verstehen, kennen, glauben and seven more, each with its Präteritum and Perfekt forms."
+    description: "How to use the common verbs 21 to 30 in German: verstehen, kennen, glauben and seven more, each with its Präteritum and Perfekt forms."
+    keywords: "common verbs, german verbs, present tense, perfekt, past participle, verstehen, kaufen"
+    "property=og:title": "Common verbs: 21 to 30"
+    "property=og:description": "How to use the common verbs 21 to 30 in German: verstehen, kennen, glauben and seven more, each with its Präteritum and Perfekt forms."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-vocabulary-regular-verbs-3)=
-# Regular verbs: 21 to 30
+# Common verbs: 21 to 30
 
 ## The words
 

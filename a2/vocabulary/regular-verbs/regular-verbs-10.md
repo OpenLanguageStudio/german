@@ -1,18 +1,18 @@
 ---
-target-title: "Regelmäßige Verben: 91 bis 100"
+target-title: "Häufige Verben: 91 bis 100"
 tags: [regular verb, Perfekt]
 skills: [a2-verbs]
 myst:
   html_meta:
-    description: "How to use the regular verbs 91 to 100 in German: beenden, verdienen, prüfen and seven more, each with its Präteritum and Perfekt forms."
-    keywords: "regular verbs, german verbs, present tense, perfekt, past participle, verdienen, prüfen, organisieren, verpassen, studieren"
-    "property=og:title": "Regular verbs: 91 to 100"
-    "property=og:description": "How to use the regular verbs 91 to 100 in German: beenden, verdienen, prüfen and seven more, each with its Präteritum and Perfekt forms."
+    description: "How to use the common verbs 91 to 100 in German: beenden, verdienen, prüfen and seven more, each with its Präteritum and Perfekt forms."
+    keywords: "common verbs, german verbs, present tense, perfekt, past participle, verdienen, prüfen, organisieren, verpassen, studieren"
+    "property=og:title": "Common verbs: 91 to 100"
+    "property=og:description": "How to use the common verbs 91 to 100 in German: beenden, verdienen, prüfen and seven more, each with its Präteritum and Perfekt forms."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a2-vocabulary-regular-verbs-regular-verbs-10)=
-# Regular verbs: 91 to 100
+# Common verbs: 91 to 100
 
 ## The words
 

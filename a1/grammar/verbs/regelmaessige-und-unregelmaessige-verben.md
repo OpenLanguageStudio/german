@@ -60,7 +60,7 @@ The ending depends on the person, and all four verbs below take the same endings
 :::{subtitle} Regelmäßige Verben
 :::
 
-Most German verbs are regular: *wohnen*, *machen*, *kaufen*, *spielen*. The most common ones are drilled in the [regular verbs](#a1-vocabulary-regular-verbs-1) pack. Two groups change the ending a little so that it is easy to hear. A stem that ends in *-t*, *-d* or a consonant plus *-n* adds an *e* before *-st* and *-t*: *du arbeitest*, *er arbeitet*, *es regnet*. A stem that ends in an *s* sound adds only *-t* for *du*: *du heißt*.
+Most German verbs are regular: *wohnen*, *machen*, *kaufen*, *spielen*. The most common ones are drilled in the [common verbs](#a1-vocabulary-regular-verbs-1) pack. Two groups change the ending a little so that it is easy to hear. A stem that ends in *-t*, *-d* or a consonant plus *-n* adds an *e* before *-st* and *-t*: *du arbeitest*, *er arbeitet*, *es regnet*. A stem that ends in an *s* sound adds only *-t* for *du*: *du heißt*.
 
 :::{audio-examples}
 :track: a1/grammar/regelmassige-verben

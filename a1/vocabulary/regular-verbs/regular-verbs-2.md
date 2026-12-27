@@ -1,18 +1,18 @@
 ---
-target-title: "Regelmäßige Verben: 11 bis 20"
+target-title: "Häufige Verben: 11 bis 20"
 tags: [regular verb, Perfekt]
 skills: [a1-verbs]
 myst:
   html_meta:
-    description: "How to use the regular verbs 11 to 20 in German: spielen, liegen, stellen and seven more, each with its Präteritum and Perfekt forms."
-    keywords: "regular verbs, german verbs, present tense, perfekt, past participle, spielen, brauchen"
-    "property=og:title": "Regular verbs: 11 to 20"
-    "property=og:description": "How to use the regular verbs 11 to 20 in German: spielen, liegen, stellen and seven more, each with its Präteritum and Perfekt forms."
+    description: "How to use the common verbs 11 to 20 in German: spielen, liegen, stellen and seven more, each with its Präteritum and Perfekt forms."
+    keywords: "common verbs, german verbs, present tense, perfekt, past participle, spielen, brauchen"
+    "property=og:title": "Common verbs: 11 to 20"
+    "property=og:description": "How to use the common verbs 11 to 20 in German: spielen, liegen, stellen and seven more, each with its Präteritum and Perfekt forms."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-vocabulary-regular-verbs-2)=
-# Regular verbs: 11 to 20
+# Common verbs: 11 to 20
 
 ## The words
 
