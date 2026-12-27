@@ -14,9 +14,9 @@ myst:
 (a1-how-to-spell-names-and-words-aloud)=
 # Spell names and words aloud
 
-Names get spelled aloud at reception desks and on the phone, often twice. The German alphabet has the same 26 letters as English, plus four of its own, and several letters have different names.
+You often have to spell your name aloud at reception desks and on the phone, sometimes twice. The German alphabet has the same 26 letters as English, plus four of its own, and several letters have different names.
 
-To spell a name in German, the letters are said one by one. The speaker also names what one letter cannot show: a double letter or an {term}`umlaut` (the two dots on *ä*, *ö* and *ü*). The question that starts it all is *Wie schreibt man das?* (how is that written?).
+To spell a name in German, say the letters one by one. Also name what one letter cannot show: a double letter or an {term}`umlaut` (the two dots on *ä*, *ö* and *ü*). The question that starts it all is *Wie schreibt man das?* (how is that written?).
 
 :::{admonition} When to use it
 :class: note
@@ -28,7 +28,7 @@ To spell a name in German, the letters are said one by one. The speaker also nam
 
 ## Saying the letters
 
-Most consonants sound close to English. The vowels do not and a few consonants catch English speakers out.
+Most consonants sound close to English. The vowels do not. A few consonants catch English speakers out.
 
 | Letter | Notes |
 |---|---|
@@ -108,13 +108,13 @@ Z wie Zacharias
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Wie schreibt man das? \| How do you spell that?` | the everyday question; *man* means "one", so it asks "how does one write that?" |
-| {stack}`Wie schreibt man …? \| How do you spell …?` | with the word itself: *Wie schreibt man Schmitt?* |
-| {stack}`Können Sie das bitte buchstabieren? \| Can you spell that, please?` | {bdg-light}`formal`; with *du*: *Kannst du das buchstabieren?* |
-| {stack}`Mit … oder mit …? \| With … or with …?` | checks one letter: *Mit D oder mit T?* |
-| {stack}`Ist das richtig: …? \| Is that right: …?` | reads the spelling back |
+| {stack}`Wie schreibt man das? \| How do you spell that?` | Ask it in everyday talk. *Man* means "one", so it asks "how does one write that?" |
+| {stack}`Wie schreibt man …? \| How do you spell …?` | Add the word itself: *Wie schreibt man Schmitt?* |
+| {stack}`Können Sie das bitte buchstabieren? \| Can you spell that, please?` | {bdg-light}`formal` With *du*, say *Kannst du das buchstabieren?* |
+| {stack}`Mit … oder mit …? \| With … or with …?` | Use it to check one letter: *Mit D oder mit T?* |
+| {stack}`Ist das richtig: …? \| Is that right: …?` | Say it to read the spelling back. |
 
-When the letters come too fast, *Noch einmal, bitte* and *Etwas langsamer, bitte* ask the speaker to [repeat or slow down](#a1-how-to-ask-for-help-and-clarification).
+When the letters come too fast, *Noch einmal, bitte* and *Etwas langsamer, bitte* ask the other person to [repeat or slow down](#a1-how-to-ask-for-help-and-clarification).
 
 :::{audio-examples}
 :track: a1/how-to/spell-names-and-words-aloud-questions
@@ -177,13 +177,13 @@ Ich wiederhole: L, E, H, M, A, Doppel-N.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich buchstabiere: … \| I'll spell it: …` | then the letters, one by one |
-| {stack}`Doppel-… \| double …` | two of the same letter: *Doppel-T*, *Doppel-S*, *Doppel-N* |
-| {stack}`mit Ü \| with Ü` | an umlaut changes the name: *Müller* is not *Muller* |
-| {stack}`… wie … \| … as in …` | a word for a letter that is easy to mishear: *T wie Theodor* |
-| {stack}`ohne … \| without …` | a letter that is not there: *ohne D* |
+| {stack}`Ich buchstabiere: … \| I'll spell it: …` | Follow it with the letters, one by one. |
+| {stack}`Doppel-… \| double …` | Use it for two of the same letter: *Doppel-T*, *Doppel-S*, *Doppel-N*. |
+| {stack}`mit Ü \| with Ü` | Say it for an umlaut, because it changes the name: *Müller* is not *Muller*. |
+| {stack}`… wie … \| … as in …` | Use a word for a letter that is easy to mishear: *T wie Theodor*. |
+| {stack}`ohne … \| without …` | Use it for a letter that is not there: *ohne D*. |
 
-A double letter is *Doppel-* and the letter, said as one item,
+For a double letter, say *Doppel-* and the letter as one item,
 
 :::{ol-examples}
 :presenters: tobias

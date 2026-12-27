@@ -5,7 +5,7 @@ skills: [a1-get-around]
 myst:
   html_meta:
     description: "How to ask for and give directions in German: Entschuldigung, wo ist …?, Wie komme ich zum Bahnhof?, and the answers geradeaus, links and rechts."
-    keywords: "asking for directions in german, wie komme ich zum, wo ist, geradeaus, links, rechts, gern geschehen"
+    keywords: "ask for directions in german, wie komme ich zum, wo ist, geradeaus, links, rechts, gern geschehen"
     "property=og:title": "Ask for and give directions"
     "property=og:description": "How to ask for and give directions in German: Entschuldigung, wo ist …?, Wie komme ich zum Bahnhof?, and the answers geradeaus, links and rechts."
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (a1-how-to-ask-for-and-give-directions)=
 # Ask for and give directions
 
-Asking for directions in German takes *Entschuldigung* and one of two questions, *Wo ist …?* or *Wie komme ich zum …?* The answers come back in a handful of words: *geradeaus*, *links*, *rechts* and a landmark.
+To ask for directions in German, start with *Entschuldigung* and one of two questions, *Wo ist …?* or *Wie komme ich zum …?* You get the answer in a handful of words: *geradeaus*, *links*, *rechts* and a landmark.
 
-Asking is the easy half. The answer arrives at full speed, often with a pointing hand, so the real skill is catching those few words and checking them back. Strangers in the street usually say *Sie* to each other. The one who helps gets a thank-you and *Gern geschehen* is the usual reply.
+Asking is the easy half. The answer arrives at full speed, often with a pointing hand, so the real skill is catching those few words and checking them back. Say *Sie* to strangers in the street. Thank the person who helps you. The usual reply is *Gern geschehen*.
 
 :::{admonition} When to use it
 :class: note
@@ -28,14 +28,14 @@ Asking is the easy half. The answer arrives at full speed, often with a pointing
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Entschuldigung, wo ist …? \| Excuse me, where is …?` | the opener for a stranger; *Entschuldigen Sie* is a little more formal |
-| {stack}`Wie komme ich zum …? \| How do I get to …?` | *zum* before a *der* or *das* word: *zum Bahnhof* |
-| {stack}`Wie komme ich zur …? \| How do I get to …?` | *zur* before a *die* word: *zur Post* |
-| {stack}`Ich suche … \| I'm looking for …` | for a street, an address or a shop |
-| {stack}`Gibt es hier …? \| Is there … here?` | for any shop or stop nearby |
-| {stack}`Ist das weit von hier? \| Is that far from here?` | the answer usually comes in minutes on foot |
-| {stack}`Wie bitte? … oder …? \| Sorry? … or …?` | brings back the word that went past |
-| {stack}`Vielen Dank für Ihre Hilfe! \| Thank you very much for your help!` | ends the conversation |
+| {stack}`Entschuldigung, wo ist …? \| Excuse me, where is …?` | Use it to open with a stranger. *Entschuldigen Sie* is a little more formal. |
+| {stack}`Wie komme ich zum …? \| How do I get to …?` | Use *zum* before a *der* or *das* word: *zum Bahnhof*. |
+| {stack}`Wie komme ich zur …? \| How do I get to …?` | Use *zur* before a *die* word: *zur Post*. |
+| {stack}`Ich suche … \| I'm looking for …` | Use it for a street, an address or a shop. |
+| {stack}`Gibt es hier …? \| Is there … here?` | Use it to ask about any shop or stop nearby. |
+| {stack}`Ist das weit von hier? \| Is that far from here?` | Expect the answer in minutes on foot. |
+| {stack}`Wie bitte? … oder …? \| Sorry? … or …?` | Say it to bring back the word that went past you. |
+| {stack}`Vielen Dank für Ihre Hilfe! \| Thank you very much for your help!` | Say it to end the conversation. |
 
 *Wo ist …?* names the place. *Wie komme ich …?* asks for the route. With a place, *zu* (to) joins the article, so *zu dem* becomes *zum* and *zu der* becomes *zur*. [Dative prepositions](#a1-grammar-prepositions-dativ-praepositionen) has the full set.
 
@@ -115,13 +115,13 @@ Danke schön!
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Gehen Sie geradeaus. \| Go straight ahead.` | the verb first, then *Sie* |
-| {stack}`Gehen Sie … links / rechts. \| Turn left / right ….` | *an der Ampel* (at the lights), *an der Kreuzung* (at the crossroads) |
-| {stack}`Nehmen Sie die erste Straße … \| Take the first street …` | *erste*, *zweite* and *dritte* count the streets |
-| {stack}`… ist dort drüben. \| … is over there.` | usually with a pointing hand |
-| {stack}`… Minuten zu Fuß \| … minutes on foot` | the usual answer to *Ist das weit?* |
-| {stack}`Nehmen Sie den Bus. \| Take the bus.` | when it is too far to walk |
-| {stack}`Gern geschehen! \| You're welcome!` | the reply to a thank-you |
+| {stack}`Gehen Sie geradeaus. \| Go straight ahead.` | You hear the verb first, then *Sie*. |
+| {stack}`Gehen Sie … links / rechts. \| Turn left / right ….` | Listen for *an der Ampel* (at the lights) and *an der Kreuzung* (at the crossroads). |
+| {stack}`Nehmen Sie die erste Straße … \| Take the first street …` | Listen for *erste*, *zweite* and *dritte*. They count the streets. |
+| {stack}`… ist dort drüben. \| … is over there.` | You usually get a pointing hand with it. |
+| {stack}`… Minuten zu Fuß \| … minutes on foot` | It is the usual answer to *Ist das weit?* |
+| {stack}`Nehmen Sie den Bus. \| Take the bus.` | You hear it when it is too far to walk. |
+| {stack}`Gern geschehen! \| You're welcome!` | Say it as your reply to a thank-you. |
 
 Directions are instructions, so the {term}`verb` comes first, followed by *Sie*. This is the formal form of [the imperative](#a1-grammar-verbs-imperativ). Many people say *Sie gehen …* instead, with *Sie* first, and it means the same:
 

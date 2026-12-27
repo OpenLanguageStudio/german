@@ -14,9 +14,9 @@ myst:
 (a1-how-to-give-good-wishes)=
 # Give good wishes
 
-Good wishes in German are short set phrases, one for each occasion. *Schönes Wochenende!* ends a working week and *Gute Besserung!* goes to someone who is ill.
+Good wishes in German are short set phrases, one for each occasion. Say *Schönes Wochenende!* to end a working week and *Gute Besserung!* to someone who is ill.
 
-A wish usually comes back. The other person thanks and returns it with *Danke, gleichfalls!* or *Danke, dir auch!* Only a wish that belongs to one person, such as a birthday wish or *Gute Besserung*, gets a plain *Danke* or *Vielen Dank* in return.
+A wish usually comes back. When someone wishes you something, thank them and return it with *Danke, gleichfalls!* or *Danke, dir auch!* Answer a wish that belongs to one person, such as a birthday wish or *Gute Besserung*, with a plain *Danke* or *Vielen Dank*.
 
 :::{admonition} When to use it
 :class: note
@@ -30,15 +30,15 @@ A wish usually comes back. The other person thanks and returns it with *Danke, g
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich wünsche Ihnen … \| I wish you …` | the full, polite form; with *du*: *Ich wünsche dir …* |
-| {stack}`Schönes Wochenende! \| Have a nice weekend!` | the Friday goodbye |
-| {stack}`Schönen Abend noch! \| Have a nice evening!` | also *Schönen Tag noch!* |
-| {stack}`Viel Spaß! \| Have fun!` | *Viel Spaß beim …* names the activity: *Viel Spaß beim Kochen!* |
-| {stack}`Viel Glück! \| Good luck!` | *Viel Erfolg!* is the usual wish for work or an exam |
-| {stack}`Gute Besserung! \| Get well soon!` | to someone who is ill |
-| {stack}`Gute Reise! \| Have a good trip!` | before a journey |
-| {stack}`Guten Appetit! \| Enjoy your meal!` | before eating, to everyone at the table |
-| {stack}`Viele Grüße an …! \| Say hello to … for me!` | a greeting to pass on |
+| {stack}`Ich wünsche Ihnen … \| I wish you …` | This is the full, polite form. With *du*, say *Ich wünsche dir …* |
+| {stack}`Schönes Wochenende! \| Have a nice weekend!` | Say it as a goodbye on Friday. |
+| {stack}`Schönen Abend noch! \| Have a nice evening!` | You can also say *Schönen Tag noch!* |
+| {stack}`Viel Spaß! \| Have fun!` | Add *beim …* to name the activity: *Viel Spaß beim Kochen!* |
+| {stack}`Viel Glück! \| Good luck!` | For work or an exam, say *Viel Erfolg!* |
+| {stack}`Gute Besserung! \| Get well soon!` | Say it to someone who is ill. |
+| {stack}`Gute Reise! \| Have a good trip!` | Say it before someone travels. |
+| {stack}`Guten Appetit! \| Enjoy your meal!` | Say it before you eat, to everyone at the table. |
+| {stack}`Viele Grüße an …! \| Say hello to … for me!` | Use it to send your greetings to someone who isn't there. |
 
 The short wishes leave out *Ich wünsche dir* or *Ich wünsche Ihnen* (I wish you), so the wish is in the [accusative](#a1-grammar-cases-akkusativ),
 
@@ -120,13 +120,13 @@ Schlaf gut!
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Alles Gute zum Geburtstag! \| Happy birthday!` | the most common birthday wish |
-| {stack}`Herzlichen Glückwunsch! \| Congratulations!` | for a birthday, an exam, a new job |
-| {stack}`Frohe Weihnachten! \| Merry Christmas!` | also *Fröhliche Weihnachten!*; *Frohe Ostern!* at Easter |
-| {stack}`Guten Rutsch! \| Happy New Year!` | only in the days before New Year |
-| {stack}`Frohes neues Jahr! \| Happy New Year!` | from midnight on, and into January |
+| {stack}`Alles Gute zum Geburtstag! \| Happy birthday!` | It is the most common birthday wish. |
+| {stack}`Herzlichen Glückwunsch! \| Congratulations!` | Say it for a birthday, an exam or a new job. |
+| {stack}`Frohe Weihnachten! \| Merry Christmas!` | You can also say *Fröhliche Weihnachten!* At Easter, say *Frohe Ostern!* |
+| {stack}`Guten Rutsch! \| Happy New Year!` | Say it only in the days before New Year. |
+| {stack}`Frohes neues Jahr! \| Happy New Year!` | Say it from midnight on and into January. |
 
-Happy birthday in German is *Alles Gute zum Geburtstag!* or *Herzlichen Glückwunsch!* The birthday person says *Danke!* or *Vielen Dank!* [Birthday card](#a1-writing-postcard-2) shows the same wishes in a card. *Guten Rutsch!* means "a good slide" into the New Year.
+Happy birthday in German is *Alles Gute zum Geburtstag!* or *Herzlichen Glückwunsch!* When it's your birthday, answer *Danke!* or *Vielen Dank!* [Birthday card](#a1-writing-postcard-2) shows the same wishes in a card. *Guten Rutsch!* means "a good slide" into the New Year.
 
 :::{culture-note}
 Many Germans believe it brings bad luck to wish someone a happy birthday before the day. Cards, wishes and presents wait for the birthday itself. At a party the evening before, guests often wait until midnight.
@@ -190,12 +190,12 @@ Prost Neujahr!
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Danke, gleichfalls! \| Thanks, you too!` | works with *du* and *Sie*; *Danke, ebenfalls!* means the same |
-| {stack}`Danke, … auch! \| Thanks, you too!` | *Ihnen* with *Sie*, *dir* with *du*, *euch* to a group |
-| {stack}`Vielen Dank! \| Thank you very much!` | for a wish only one person gets |
-| {stack}`Danke, mache ich! \| Thanks, I will!` | the reply to *Viele Grüße an …!* |
+| {stack}`Danke, gleichfalls! \| Thanks, you too!` | It works with *du* and with *Sie*. *Danke, ebenfalls!* means the same. |
+| {stack}`Danke, … auch! \| Thanks, you too!` | Say *Ihnen* to someone you call *Sie*, *dir* to someone you call *du* and *euch* to a group. |
+| {stack}`Vielen Dank! \| Thank you very much!` | Use it for a wish that only you get. |
+| {stack}`Danke, mache ich! \| Thanks, I will!` | Say it when someone sends greetings through you. |
 
-The reply sends the wish back to the person who gave it. *Danke, gleichfalls!* works with anyone. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers the choice between the other two.
+Your reply sends the wish back to the person who gave it. *Danke, gleichfalls!* works with anyone. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers the choice between the other two.
 
 :::::{tab-set}
 

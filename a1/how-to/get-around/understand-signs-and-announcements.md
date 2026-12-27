@@ -14,9 +14,9 @@ myst:
 (a1-how-to-understand-signs-and-announcements)=
 # Understand signs and announcements
 
-German signs and announcements say very little: a word or two on a door, one fixed sentence on a station platform. Understanding them means catching a few key words.
+German signs and announcements say very little: a word or two on a door, one fixed sentence on a station platform. To understand them, you only need to catch a few key words.
 
-These phrases are for reading and listening, not for saying. Nobody expects a learner to produce *Zurückbleiben, bitte!* (stand back, please), only to step back when they hear it. The useful skill is spotting the one word that carries the message, such as the platform number or *verboten* (not allowed). The rest can go by.
+These phrases are for reading and listening, not for saying. Nobody expects you to say *Zurückbleiben, bitte!* (stand back, please). You only step back when you hear it. Spot the one word that carries the message, such as the platform number or *verboten* (not allowed). Let the rest go by.
 
 :::{admonition} When to use it
 :class: note
@@ -29,12 +29,12 @@ These phrases are for reading and listening, not for saying. Nobody expects a le
 
 | Phrase | Notes |
 |---|---|
-| {stack}`geöffnet / geschlossen \| open / closed` | in speech also *auf* and *zu* |
-| {stack}`drücken / ziehen \| push / pull` | on doors, often with *Bitte* |
-| {stack}`Eingang / Ausgang \| entrance / exit` | *Notausgang* is the emergency exit |
-| {stack}`… verboten \| no …` | *Rauchen verboten*, no smoking |
-| {stack}`außer Betrieb \| out of order` | on lifts and machines |
-| {stack}`Nur für … \| … only` | *Nur für Personal*, staff only |
+| {stack}`geöffnet / geschlossen \| open / closed` | In speech you also hear *auf* and *zu*. |
+| {stack}`drücken / ziehen \| push / pull` | You see them on doors, often with *Bitte*. |
+| {stack}`Eingang / Ausgang \| entrance / exit` | *Notausgang* is the emergency exit. |
+| {stack}`… verboten \| no …` | *Rauchen verboten* means no smoking. |
+| {stack}`außer Betrieb \| out of order` | You see it on lifts and machines. |
+| {stack}`Nur für … \| … only` | *Nur für Personal* means staff only. |
 
 Signs leave out the articles and often the verb. An instruction is *Bitte* with the verb at the end, in its {term}`infinitive` (the form in the dictionary):
 
@@ -116,14 +116,14 @@ Heute im Angebot: Äpfel, ein Kilo für zwei Euro.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Gleis … \| platform …` | *Gleis fünf* is platform five |
-| {stack}`… Minuten Verspätung \| … minutes late` | *Verspätung* is a delay |
-| {stack}`… fällt aus. \| … is cancelled.` | *Der Zug fällt aus* |
-| {stack}`Abfahrt / Ankunft \| departure / arrival` | with a time: *Abfahrt neun Uhr zwölf* |
-| {stack}`Nächster Halt: … \| Next stop: …` | on trains and buses |
-| {stack}`Zurückbleiben, bitte! \| Stand back, please!` | the doors are about to close |
+| {stack}`Gleis … \| platform …` | *Gleis fünf* is platform five. |
+| {stack}`… Minuten Verspätung \| … minutes late` | *Verspätung* is a delay. |
+| {stack}`… fällt aus. \| … is cancelled.` | Listen for *Der Zug fällt aus*. |
+| {stack}`Abfahrt / Ankunft \| departure / arrival` | Listen for a time with it: *Abfahrt neun Uhr zwölf*. |
+| {stack}`Nächster Halt: … \| Next stop: …` | You hear it on trains and buses. |
+| {stack}`Zurückbleiben, bitte! \| Stand back, please!` | You hear it when the doors are about to close. |
 
-Station announcements repeat one pattern with new numbers. The words to catch are the place, *Gleis* with its number, and *Verspätung* with its minutes. *Ausfallen* (to be cancelled) is a [separable verb](#a1-grammar-verbs-trennbare-verben), so its *aus* comes at the end:
+Station announcements repeat one pattern with new numbers. Listen for the place, *Gleis* with its number, and *Verspätung* with its minutes. *Ausfallen* (to be cancelled) is a [separable verb](#a1-grammar-verbs-trennbare-verben), so its *aus* comes at the end:
 
 :::{ol-examples}
 :presenters: sarah

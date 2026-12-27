@@ -5,7 +5,7 @@ skills: [a1-get-around]
 myst:
   html_meta:
     description: "How to buy a ticket in German: Ich hätte gern eine Fahrkarte nach Hamburg, einfach or hin und zurück, Was kostet das? and Kann ich mit Karte zahlen?"
-    keywords: "buying a train ticket in german, eine fahrkarte nach, hin und zurück, einfach, was kostet das, mit karte zahlen"
+    keywords: "buy a train ticket in german, eine fahrkarte nach, hin und zurück, einfach, was kostet das, mit karte zahlen"
     "property=og:title": "Buy a ticket"
     "property=og:description": "How to buy a ticket in German: Ich hätte gern eine Fahrkarte nach Hamburg, einfach or hin und zurück, Was kostet das? and Kann ich mit Karte zahlen?"
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (a1-how-to-buy-a-ticket)=
 # Buy a ticket
 
-Buying a train ticket in German starts with the destination: *Ich hätte gern eine Fahrkarte nach Hamburg.* The questions that follow are about one way or return, the day, the price and how to pay.
+To buy a train ticket in German, start with your destination: *Ich hätte gern eine Fahrkarte nach Hamburg.* The questions that follow are about one way or return, the day, the price and how to pay.
 
-At a counter the conversation keeps the same order almost every time. The person selling asks *Einfach oder hin und zurück?* (one way or return?) and then when. The price comes next and the ticket last. Knowing the order makes each question easier to catch. Machines and apps usually ask similar questions on a screen.
+At a counter the conversation keeps the same order almost every time. The seller asks *Einfach oder hin und zurück?* (one way or return?) and then when. The price comes next and the ticket last. Once you know the order, each question is easier to catch. Machines and apps ask similar questions on a screen.
 
 :::{admonition} When to use it
 :class: note
@@ -29,15 +29,15 @@ At a counter the conversation keeps the same order almost every time. The person
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich hätte gern eine Fahrkarte nach … \| I'd like a ticket to …` | the most common polite way to ask |
-| {stack}`Ich möchte eine Fahrkarte nach … \| I'd like a ticket to …` | just as polite |
-| {stack}`Eine Fahrkarte nach …, bitte. \| A ticket to …, please.` | the shortest way; *Ticket* works just as well |
-| {stack}`einfach / hin und zurück \| one way / return` | the first question back |
-| {stack}`Ich möchte einen Platz reservieren. \| I'd like to reserve a seat.` | for long-distance trains; *Platz* is a seat |
-| {stack}`Was kostet …? \| How much is …?` | the price comes in euros: *hundertvierzig Euro* |
-| {stack}`Kann ich mit Karte zahlen? \| Can I pay by card?` | *bar zahlen* is to pay cash |
-| {stack}`eine Tageskarte / einen Einzelfahrschein \| a day ticket / a single ticket` | in town: rides for one day, or one journey in one direction |
-| {stack}`das Deutschlandticket \| the Germany ticket` | a monthly subscription for local and regional transport; price and terms can change, so check the current offer |
+| {stack}`Ich hätte gern eine Fahrkarte nach … \| I'd like a ticket to …` | Use it as the most common polite way to ask. |
+| {stack}`Ich möchte eine Fahrkarte nach … \| I'd like a ticket to …` | It is just as polite. |
+| {stack}`Eine Fahrkarte nach …, bitte. \| A ticket to …, please.` | Use it for the shortest way to ask. *Ticket* works just as well. |
+| {stack}`einfach / hin und zurück \| one way / return` | Expect it as the first question back. |
+| {stack}`Ich möchte einen Platz reservieren. \| I'd like to reserve a seat.` | Say it for long-distance trains. *Platz* is a seat. |
+| {stack}`Was kostet …? \| How much is …?` | Expect the price in euros: *hundertvierzig Euro*. |
+| {stack}`Kann ich mit Karte zahlen? \| Can I pay by card?` | *Bar zahlen* means to pay cash. |
+| {stack}`eine Tageskarte / einen Einzelfahrschein \| a day ticket / a single ticket` | In town, ask for rides for one day or for one journey in one direction. |
+| {stack}`das Deutschlandticket \| the Germany ticket` | It is a monthly subscription for local and regional transport. Price and terms can change, so check the current offer. |
 
 *Haben*, *möchten* and the short order with *bitte* take the [accusative](#a1-grammar-cases-akkusativ). *Der Fahrschein* is masculine, so its article changes, while *die Fahrkarte* stays the same:
 
@@ -120,14 +120,14 @@ Vielen Dank.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Wohin möchten Sie fahren? \| Where would you like to go?` | the answer is the town: *Nach Hamburg.* |
-| {stack}`Einfach oder hin und zurück? \| One way or return?` | asked almost every time |
-| {stack}`Wann möchten Sie fahren? \| When would you like to travel?` | the answer is a day or a time |
-| {stack}`Am Fenster oder am Gang? \| By the window or on the aisle?` | after a seat reservation |
-| {stack}`Erste oder zweite Klasse? \| First or second class?` | on long-distance trains |
-| {stack}`Bar oder mit Karte? \| Cash or card?` | how to pay |
+| {stack}`Wohin möchten Sie fahren? \| Where would you like to go?` | Answer with the town: *Nach Hamburg.* |
+| {stack}`Einfach oder hin und zurück? \| One way or return?` | You hear it almost every time. |
+| {stack}`Wann möchten Sie fahren? \| When would you like to travel?` | Answer with a day or a time. |
+| {stack}`Am Fenster oder am Gang? \| By the window or on the aisle?` | You hear it after you reserve a seat. |
+| {stack}`Erste oder zweite Klasse? \| First or second class?` | You hear it on long-distance trains. |
+| {stack}`Bar oder mit Karte? \| Cash or card?` | You hear it when it is time to pay. |
 
-Counter staff say *Sie*. Their questions often leave out the verb and give two choices with *oder*. The answer can then be one word from the question: *Am Fenster, bitte.*
+Counter staff say *Sie* to you. Their questions often leave out the verb and give two choices with *oder*. You can answer with one word from the question: *Am Fenster, bitte.*
 
 :::{audio-examples}
 :track: a1/how-to/buy-a-ticket-staff

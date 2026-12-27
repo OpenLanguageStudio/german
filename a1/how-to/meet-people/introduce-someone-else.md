@@ -14,9 +14,9 @@ myst:
 (a1-how-to-introduce-someone-else)=
 # Introduce someone else
 
-Two words introduce someone in German: *Das ist …*, followed by a name. A sentence or two with *er* (he) or *sie* (she) then says where the person comes from and what they do.
+When you introduce someone in German, say *Das ist …* and the name. Then add a sentence or two with *er* (he) or *sie* (she) about where the person comes from and what they do.
 
-The sentences of a self-introduction carry over with one change. After *er* and *sie*, [the verb ends in *-t*](#a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben). For example, *ich heiße* becomes *er heißt*, *ich komme aus* becomes *sie kommt aus*, and *ich wohne in* becomes *er wohnt in*. *Das ist* stays the same for a man, a woman or a child. For two or more people it becomes *Das sind*.
+The sentences you use to introduce yourself carry over with one change. After *er* and *sie*, [the verb ends in *-t*](#a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben). For example, *ich heiße* becomes *er heißt*, *ich komme aus* becomes *sie kommt aus*, and *ich wohne in* becomes *er wohnt in*. *Das ist* stays the same for a man, a woman or a child. For two or more people it becomes *Das sind*.
 
 :::{admonition} When to use it
 :class: note
@@ -29,12 +29,12 @@ The sentences of a self-introduction carry over with one change. After *er* and 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Darf ich vorstellen? \| May I introduce …?` | {bdg-light}`formal`, said just before the name |
-| {stack}`Das ist … \| This is …` | one person, a man, a woman or a child |
-| {stack}`Das sind … \| These are …` | two or more people |
-| {stack}`Wer ist das? \| Who is that?` | the question an introduction answers |
+| {stack}`Darf ich vorstellen? \| May I introduce …?` | {bdg-light}`formal` Say it just before you give the name. |
+| {stack}`Das ist … \| This is …` | Use it for one person, whether a man, a woman or a child. |
+| {stack}`Das sind … \| These are …` | Use it for two or more people. |
+| {stack}`Wer ist das? \| Who is that?` | Ask it when you want to know who someone is. |
 
-At work, an introduction names the person with *Herr* or *Frau* and often gives their role. *Mein* becomes *meine* before a woman and before two or more people, as [Possessive articles](#a1-grammar-articles-possessivartikel) explains,
+At work, call the person *Herr* or *Frau* and often add their role. *Mein* becomes *meine* before a woman and before two or more people, as [Possessive articles](#a1-grammar-articles-possessivartikel) explains,
 
 :::{ol-examples}
 :presenters: tobias
@@ -106,12 +106,12 @@ Wer ist das auf dem Foto?
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Er heißt … / Sie heißt … \| His name is … / Her name is …` | the same form as *du heißt* |
-| {stack}`Er kommt aus … \| He's from …` | a country or a city |
-| {stack}`Sie wohnt in … \| She lives in …` | a city or a district |
-| {stack}`Er ist … \| He's a …` | a job takes no *ein* or *eine*: *Er ist Grafikdesigner* |
-| {stack}`Sie studiert … \| She's studying …` | a subject at university |
-| {stack}`Er spricht … \| He speaks …` | *sprechen* changes its vowel: *er spricht* |
+| {stack}`Er heißt … / Sie heißt … \| His name is … / Her name is …` | The verb has the same form as *du heißt*. |
+| {stack}`Er kommt aus … \| He's from …` | Add a country or a city. |
+| {stack}`Sie wohnt in … \| She lives in …` | Add a city or a district. |
+| {stack}`Er ist … \| He's a …` | Leave out *ein* and *eine* before a job: *Er ist Grafikdesigner*. |
+| {stack}`Sie studiert … \| She's studying …` | Add the subject they study at university. |
+| {stack}`Er spricht … \| He speaks …` | Remember that *sprechen* changes its vowel: *er spricht*. |
 
 Among friends, first names are enough. [Talk about family](#a1-how-to-talk-about-family) has the words for parents, brothers and sisters.
 

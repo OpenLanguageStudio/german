@@ -14,9 +14,9 @@ myst:
 (a1-how-to-give-your-personal-details)=
 # Give your personal details
 
-Doctors, language schools and the citizens' office ask for the same personal details in German: name, address, phone number and date of birth. Often there is a form to fill in as well.
+Doctors, language schools and the citizens' office ask you for the same personal details in German: name, address, phone number and date of birth. Often you fill in a form as well.
 
-These questions come from staff and officials, so they use *Sie*. The answers can be short: the detail alone is enough. The form asks for the same details in writing, with a few words of its own.
+These questions come from staff and officials, so they use *Sie* with you. Keep your answers short, because the detail alone is enough. The form asks for the same details in writing, with a few words of its own.
 
 :::{admonition} When to use it
 :class: note
@@ -30,13 +30,13 @@ These questions come from staff and officials, so they use *Sie*. The answers ca
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Wie ist Ihr …? \| What's your …?` | with a *der* or *das* word: *Ihr Name* |
-| {stack}`Wie ist Ihre …? \| What's your …?` | with a *die* word: *Ihre Adresse*, *Ihre Telefonnummer* |
-| {stack}`Wann sind Sie geboren? \| When were you born?` | asks for the date of birth |
-| {stack}`Wo sind Sie geboren? \| Where were you born?` | asks for the place of birth |
-| {stack}`Was sind Sie von Beruf? \| What do you do for a living?` | asks for the job |
-| {stack}`Sind Sie verheiratet? \| Are you married?` | asks for the *Familienstand* (marital status) |
-| {stack}`Füllen Sie bitte … aus. \| Please fill in …` | *aus* goes to the end: *Füllen Sie bitte das Formular aus* |
+| {stack}`Wie ist Ihr …? \| What's your …?` | Use it with a *der* or *das* word: *Ihr Name*. |
+| {stack}`Wie ist Ihre …? \| What's your …?` | Use it with a *die* word: *Ihre Adresse*, *Ihre Telefonnummer*. |
+| {stack}`Wann sind Sie geboren? \| When were you born?` | You hear it when staff want your date of birth. |
+| {stack}`Wo sind Sie geboren? \| Where were you born?` | You hear it when staff want your place of birth. |
+| {stack}`Was sind Sie von Beruf? \| What do you do for a living?` | You hear it when staff want to know your job. |
+| {stack}`Sind Sie verheiratet? \| Are you married?` | You hear it when staff want your *Familienstand* (marital status). |
+| {stack}`Füllen Sie bitte … aus. \| Please fill in …` | Put *aus* at the end: *Füllen Sie bitte das Formular aus*. |
 
 *Ihr* (your) changes with the word it goes with, as [Possessive articles](#a1-grammar-articles-possessivartikel) explains,
 
@@ -115,17 +115,17 @@ Danke. Nehmen Sie bitte Platz.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Mein Name ist … \| My name is …` | the whole name; the name alone is enough too |
-| {stack}`Mein Vorname ist … \| My first name is …` | *Nachname* and *Familienname* both mean surname |
-| {stack}`Ich wohne in der …straße … \| I live at … Street …` | *in der* before the street; the number comes after it |
-| {stack}`Die Postleitzahl ist … \| The postcode is …` | five digits, before the town: *12045 Berlin* |
-| {stack}`Meine Telefonnummer ist … \| My phone number is …` | read digit by digit, as [Count and give numbers](#a1-how-to-count-and-give-numbers) shows |
-| {stack}`… Punkt … at … \| … dot … at …` | in an email address; *at* is said as in English |
-| {stack}`Ich bin am … geboren. \| I was born on …` | *am* and an ordinal number, as in [Tell the time and day](#a1-how-to-tell-the-time-and-day) |
-| {stack}`Ich bin in … geboren. \| I was born in …` | the town or the country |
-| {stack}`Ich bin ledig. / Ich bin verheiratet. \| I'm single. / I'm married.` | the answer to *Sind Sie verheiratet?* |
+| {stack}`Mein Name ist … \| My name is …` | Give your whole name. The name alone is enough too. |
+| {stack}`Mein Vorname ist … \| My first name is …` | *Nachname* and *Familienname* both mean surname. |
+| {stack}`Ich wohne in der …straße … \| I live at … Street …` | Say *in der* before the street and put the number after it. |
+| {stack}`Die Postleitzahl ist … \| The postcode is …` | Say five digits before the town: *12045 Berlin*. |
+| {stack}`Meine Telefonnummer ist … \| My phone number is …` | Read it digit by digit, as [Count and give numbers](#a1-how-to-count-and-give-numbers) shows. |
+| {stack}`… Punkt … at … \| … dot … at …` | Use it in an email address. Say *at* as in English. |
+| {stack}`Ich bin am … geboren. \| I was born on …` | Use *am* and an ordinal number, as in [Tell the time and day](#a1-how-to-tell-the-time-and-day). |
+| {stack}`Ich bin in … geboren. \| I was born in …` | Add the town or the country. |
+| {stack}`Ich bin ledig. / Ich bin verheiratet. \| I'm single. / I'm married.` | Use it to answer *Sind Sie verheiratet?* |
 
-An address is the street, then the house number. A street ending in *-straße* takes *in der*,
+Give your address as the street, then the house number. A street ending in *-straße* takes *in der*,
 
 :::{ol-examples}
 :presenters: max
@@ -133,7 +133,7 @@ Ich wohne {prep}`in der` Weserstraße zwölf.
 : I live at Weserstraße 12.
 :::
 
-and the *Postleitzahl* (postcode) comes before the town. A name often has to be spelled, as [Spell names and words aloud](#a1-how-to-spell-names-and-words-aloud) shows.
+and the *Postleitzahl* (postcode) comes before the town. You often have to spell your name, as [Spell names and words aloud](#a1-how-to-spell-names-and-words-aloud) shows.
 
 :::{audio-examples}
 :track: a1/how-to/give-your-personal-details
@@ -197,18 +197,18 @@ Ich bin ledig.
 
 ## Filling in a form
 
-To fill in a form in German (*ein Formular ausfüllen*), the same details are needed, under the form's own headings.
+To fill in a form in German (*ein Formular ausfüllen*), you give the same details under the form's own headings.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`das Formular ausfüllen \| to fill in the form` | *aus* goes to the end: *Ich fülle das Formular aus* |
-| {stack}`ankreuzen \| to tick` | for a box on the form; *an* goes to the end too |
-| {stack}`unterschreiben \| to sign` | stays together: *Ich unterschreibe hier* |
-| {stack}`die Unterschrift \| the signature` | usually at the bottom, with the date |
-| {stack}`der Familienname \| the surname` | on forms also *Nachname* or *Name* |
-| {stack}`das Geburtsdatum \| the date of birth` | written as numbers: 04.03.1996 |
-| {stack}`der Geburtsort \| the place of birth` | the town |
-| {stack}`der Familienstand \| marital status` | *ledig*, *verheiratet* or *geschieden* (divorced) |
+| {stack}`das Formular ausfüllen \| to fill in the form` | Put *aus* at the end: *Ich fülle das Formular aus*. |
+| {stack}`ankreuzen \| to tick` | Use it for a box on the form. *An* goes to the end too. |
+| {stack}`unterschreiben \| to sign` | Keep it in one piece: *Ich unterschreibe hier*. |
+| {stack}`die Unterschrift \| the signature` | You put it at the bottom, usually with the date. |
+| {stack}`der Familienname \| the surname` | On forms you also see *Nachname* or *Name*. |
+| {stack}`das Geburtsdatum \| the date of birth` | Write it as numbers: 04.03.1996. |
+| {stack}`der Geburtsort \| the place of birth` | Give the town. |
+| {stack}`der Familienstand \| marital status` | Write *ledig*, *verheiratet* or *geschieden* (divorced). |
 
 *Ausfüllen* and *ankreuzen* are [separable verbs](#a1-grammar-verbs-trennbare-verben): in a sentence, the first part goes to the end,
 

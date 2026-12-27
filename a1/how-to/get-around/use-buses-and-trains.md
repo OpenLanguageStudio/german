@@ -5,7 +5,7 @@ skills: [a1-get-around]
 myst:
   html_meta:
     description: "How to use buses and trains in German: Wann fährt der nächste Zug?, Von welchem Gleis?, Muss ich umsteigen? and mit dem Bus fahren."
-    keywords: "taking the train in german, wann fährt der nächste zug, muss ich umsteigen, mit dem bus, haltestelle, gleis"
+    keywords: "take the train in german, wann fährt der nächste zug, muss ich umsteigen, mit dem bus, haltestelle, gleis"
     "property=og:title": "Use buses and trains"
     "property=og:description": "How to use buses and trains in German: Wann fährt der nächste Zug?, Von welchem Gleis?, Muss ich umsteigen? and mit dem Bus fahren."
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (a1-how-to-use-buses-and-trains)=
 # Use buses and trains
 
-Taking the train in German or the bus or the U-Bahn (underground), comes down to short questions. *Wann fährt der nächste Zug?* asks for the time and *Muss ich umsteigen?* asks about a change.
+To take the train in German, the bus or the U-Bahn (underground) you need only a few short questions. *Wann fährt der nächste Zug?* asks for the time and *Muss ich umsteigen?* asks about a change.
 
-A person who goes by bus, train or U-Bahn uses *fahren* (to go, to travel), not *gehen*, which is for going on foot. Buses stop at a *Haltestelle* (stop) and trains leave from a *Gleis* (platform). With those three words, most questions at a stop or a station can be asked and the answers understood.
+When you go by bus, train or U-Bahn, use *fahren* (to go, to travel), not *gehen*, which is for going on foot. Buses stop at a *Haltestelle* (stop) and trains leave from a *Gleis* (platform). With those three words, you can ask most questions at a stop or a station and understand the answers.
 
 :::{admonition} When to use it
 :class: note
@@ -29,14 +29,14 @@ A person who goes by bus, train or U-Bahn uses *fahren* (to go, to travel), not 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Entschuldigung, wann fährt der nächste Zug nach …? \| Excuse me, when is the next train to …?` | *nach* before a town or a country |
-| {stack}`Von welchem Gleis? \| From which platform?` | the answer is a number: *Gleis sieben* |
-| {stack}`Welcher Bus fährt zum …? \| Which bus goes to …?` | *zum* or *zur* before a place in town |
-| {stack}`Ist das der Zug nach …? \| Is this the train to …?` | a quick check before getting on |
-| {stack}`Muss ich umsteigen? \| Do I have to change?` | *umsteigen* is to change trains or buses |
-| {stack}`Wo muss ich aussteigen? \| Where do I have to get off?` | *einsteigen* is to get on |
-| {stack}`Wie lange dauert die Fahrt? \| How long does the journey take?` | the answer comes in minutes or hours |
-| {stack}`Hat der Zug Verspätung? \| Is the train late?` | *Verspätung* is a delay |
+| {stack}`Entschuldigung, wann fährt der nächste Zug nach …? \| Excuse me, when is the next train to …?` | Use *nach* before a town or a country. |
+| {stack}`Von welchem Gleis? \| From which platform?` | Expect a number as the answer: *Gleis sieben*. |
+| {stack}`Welcher Bus fährt zum …? \| Which bus goes to …?` | Use *zum* or *zur* before a place in town. |
+| {stack}`Ist das der Zug nach …? \| Is this the train to …?` | Use it as a quick check before you get on. |
+| {stack}`Muss ich umsteigen? \| Do I have to change?` | *Umsteigen* means to change trains or buses. |
+| {stack}`Wo muss ich aussteigen? \| Where do I have to get off?` | *Einsteigen* means to get on. |
+| {stack}`Wie lange dauert die Fahrt? \| How long does the journey take?` | Expect the answer in minutes or hours. |
+| {stack}`Hat der Zug Verspätung? \| Is the train late?` | *Verspätung* is a delay. |
 
 *Umsteigen* and *aussteigen* are [separable verbs](#a1-grammar-verbs-trennbare-verben). After *muss*, they stay whole at the end. In a statement, they split, and the first part (*um*, *aus*) goes to the end of the sentence:
 
@@ -111,10 +111,10 @@ Ist hier noch frei?
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich fahre mit dem … \| I go by …` | a *der* or *das* vehicle: *mit dem Bus*, *mit dem Fahrrad* |
-| {stack}`Ich fahre mit der … \| I go by …` | a *die* vehicle: *mit der U-Bahn*, *mit der Straßenbahn* |
-| {stack}`… fahren \| to go by …` | without *mit*, no article: *Fahrrad fahren*, *Zug fahren* |
-| {stack}`zu Fuß gehen \| to walk` | *zu Fuß* (on foot) goes with *gehen* |
+| {stack}`Ich fahre mit dem … \| I go by …` | Use it for a *der* or *das* vehicle: *mit dem Bus*, *mit dem Fahrrad*. |
+| {stack}`Ich fahre mit der … \| I go by …` | Use it for a *die* vehicle: *mit der U-Bahn*, *mit der Straßenbahn*. |
+| {stack}`… fahren \| to go by …` | Leave out *mit* and the article: *Fahrrad fahren*, *Zug fahren*. |
+| {stack}`zu Fuß gehen \| to walk` | Say *zu Fuß* (on foot) with *gehen*. |
 
 After *mit* (by, with), *der* and *das* become *dem*, and *die* becomes *der*. [Dative prepositions](#a1-grammar-prepositions-dativ-praepositionen) explains the change. *Das Fahrrad* and *die U-Bahn* change like this:
 
