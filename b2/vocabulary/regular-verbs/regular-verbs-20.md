@@ -5,7 +5,7 @@ skills: [b2-words]
 myst:
   html_meta:
     description: "How to use the common verbs 191 to 200 in German: schätzen, lauten, verfolgen and seven more, each with its Perfekt and Präteritum forms."
-    keywords: "common verbs, regelmäßige Verben, german verbs, b2, formal verbs, präteritum, perfekt, schätzen, lauten, verfolgen, lügen, stören, beschließen"
+    keywords: "common verbs, häufige Verben, german verbs, b2, formal verbs, präteritum, perfekt, schätzen, lauten, verfolgen, lügen, stören, beschließen"
     "property=og:title": "Common verbs: 191 to 200"
     "property=og:description": "How to use the common verbs 191 to 200 in German: schätzen, lauten, verfolgen and seven more, each with its Perfekt and Präteritum forms."
     "property=og:type": "article"

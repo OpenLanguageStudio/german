@@ -5,7 +5,7 @@ skills: [b1-tenses-and-passive, b1-words]
 myst:
   html_meta:
     description: "How to use the common verbs 141 to 150 in German: zerstören, beobachten, eröffnen and seven more, each with its Präteritum and Perfekt forms."
-    keywords: "common verbs, regelmäßige Verben, german verbs, präteritum, perfekt, past participle, zerstören, beobachten, eröffnen, stammen, verlangen"
+    keywords: "common verbs, häufige Verben, german verbs, präteritum, perfekt, past participle, zerstören, beobachten, eröffnen, stammen, verlangen"
     "property=og:title": "Common verbs: 141 to 150"
     "property=og:description": "How to use the common verbs 141 to 150 in German: zerstören, beobachten, eröffnen and seven more, each with its Präteritum and Perfekt forms."
     "property=og:type": "article"

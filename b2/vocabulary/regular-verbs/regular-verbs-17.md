@@ -5,7 +5,7 @@ skills: [b2-words]
 myst:
   html_meta:
     description: "How to use the common verbs 161 to 170 in German: äußern, erscheinen, dienen and seven more, each with its Perfekt and Präteritum forms."
-    keywords: "common verbs, regelmäßige Verben, german verbs, b2, formal verbs, präteritum, perfekt, äußern, erscheinen, dienen, erfolgen, besitzen, beziehen"
+    keywords: "common verbs, häufige Verben, german verbs, b2, formal verbs, präteritum, perfekt, äußern, erscheinen, dienen, erfolgen, besitzen, beziehen"
     "property=og:title": "Common verbs: 161 to 170"
     "property=og:description": "How to use the common verbs 161 to 170 in German: äußern, erscheinen, dienen and seven more, each with its Perfekt and Präteritum forms."
     "property=og:type": "article"

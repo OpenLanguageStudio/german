@@ -5,7 +5,7 @@ skills: [b1-tenses-and-passive, b1-words]
 myst:
   html_meta:
     description: "How to use the common verbs 131 to 140 in German: kämpfen, entwickeln, regeln and seven more, each with its Präteritum and Perfekt forms."
-    keywords: "common verbs, regelmäßige Verben, german verbs, präteritum, perfekt, past participle, kämpfen, entwickeln, regeln, retten, unterscheiden"
+    keywords: "common verbs, häufige Verben, german verbs, präteritum, perfekt, past participle, kämpfen, entwickeln, regeln, retten, unterscheiden"
     "property=og:title": "Common verbs: 131 to 140"
     "property=og:description": "How to use the common verbs 131 to 140 in German: kämpfen, entwickeln, regeln and seven more, each with its Präteritum and Perfekt forms."
     "property=og:type": "article"

@@ -5,7 +5,7 @@ skills: [b2-words]
 myst:
   html_meta:
     description: "How to use the common verbs 171 to 180 in German: gelangen, betreiben, steuern and seven more, each with its Perfekt and Präteritum forms."
-    keywords: "common verbs, regelmäßige Verben, german verbs, b2, formal verbs, präteritum, perfekt, gelangen, betreiben, steuern, ermöglichen, zwingen, bezeichnen"
+    keywords: "common verbs, häufige Verben, german verbs, b2, formal verbs, präteritum, perfekt, gelangen, betreiben, steuern, ermöglichen, zwingen, bezeichnen"
     "property=og:title": "Common verbs: 171 to 180"
     "property=og:description": "How to use the common verbs 171 to 180 in German: gelangen, betreiben, steuern and seven more, each with its Perfekt and Präteritum forms."
     "property=og:type": "article"
