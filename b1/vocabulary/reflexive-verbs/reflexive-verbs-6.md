@@ -118,7 +118,7 @@ Erkundigt ihr euch vor der Reise nach dem Wetter?
 : Do you ask about the weather before the trip?
 
 Ich habe mich beim Amt erkundigt, und es ist ganz einfach.
-: I asked at the office, and it's quite simple.
+: I asked at the office and it's quite simple.
 
 Er erkundigte sich höflich nach dem Weg.
 : He politely asked the way.
@@ -139,7 +139,7 @@ Strengt ihr euch genug an?
 : Are you making enough of an effort?
 
 Ich habe mich sehr angestrengt, und es hat sich gelohnt.
-: I made a great effort, and it was worth it.
+: I made a great effort and it was worth it.
 
 Sie strengte sich an und schaffte die Prüfung.
 : She made an effort and passed the exam.

@@ -59,7 +59,7 @@ myst:
 :tags: health, daily routine
 
 Ich bin Krankenschwester und gesundes Leben ist mir wichtig.
-: I'm a nurse, and a healthy life is important to me.
+: I'm a nurse and a healthy life is important to me.
 
 Gute Ernährung beginnt in der Küche.
 : Good nutrition starts in the kitchen.

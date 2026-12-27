@@ -181,7 +181,7 @@ Ich habe die Lampe schon zurückgeschickt.
 : I've already sent the lamp back.
 
 Gestern schickte ich das Paket zurück, und heute war es schon da.
-: Yesterday I sent the parcel back, and today it had already arrived.
+: Yesterday I sent the parcel back and today it had already arrived.
 
 Die Rückgabe ist bei diesem Shop kostenlos.
 : Returns are free at this shop.

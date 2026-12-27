@@ -17,7 +17,7 @@ myst:
 
 German relative clauses can refer to more than a noun. At B1, they refer to *alles* and *etwas*, to a place, to a whole statement and to a noun's owner.
 
-A2 taught the [relative clause](#a2-grammar-sub-clauses-relativsaetze) {level}`A2` with *der*, *die* and *das*, which describes a noun. The same rules apply here. The verb goes to the end, and commas set the {term}`clause` off. This page adds the relative words *was*, *wo*, *wo(r)-*, *dessen* and *deren*. For example,
+A2 taught the [relative clause](#a2-grammar-sub-clauses-relativsaetze) {level}`A2` with *der*, *die* and *das*, which describes a noun. The same rules apply here. The verb goes to the end and commas set the {term}`clause` off. This page adds the relative words *was*, *wo*, *wo(r)-*, *dessen* and *deren*. For example,
 
 :::{ol-examples}
 :presenters: lana
@@ -314,14 +314,14 @@ After *alles*, *nichts*, *das Beste* and a whole statement, the relative word is
 - *Was* refers to *alles*, *etwas*, *nichts*, *vieles*, to *das* with a superlative and to a whole statement.
 - *Wo* refers to a place and replaces a preposition with *der*, *die* or *das*.
 - After *was*-words, a relative clause with a preposition uses *wo(r)-*: *worüber*, *womit*.
-- *Dessen* and *deren* mean "whose", and the noun after them has no article.
+- *Dessen* and *deren* mean "whose" and the noun after them has no article.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- **Using *das* after *alles* or *nichts*.** These words have no gender to refer to. *\*Das ist alles, das ich weiß* → Das ist alles, **was** ich weiß.
-- **Putting an article after *dessen* or *deren*.** The relative pronoun already stands for the article. *\*Der Mann, dessen der Hund bellt* → Der Mann, dessen Hund bellt.
+- *\*Das ist alles, das ich weiß.* → Das ist alles, **was** ich weiß: *alles* and *nichts* have no gender to refer to.
+- *\*Der Mann, dessen der Hund bellt* → Der Mann, dessen Hund bellt: the relative pronoun already stands for the article.
 :::
 
 ## Related articles

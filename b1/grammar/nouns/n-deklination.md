@@ -36,7 +36,7 @@ Ich kenne den Kolleg{noun}`en` gut.
 
 ## Choosing the ending
 
-Only the singular changes, and the ending depends on how the noun ends. A noun that ends in *-e* adds *-n*, and a noun that ends in a consonant adds *-en*. In the genitive there is no extra *-s*. The {term}`plural` of these nouns already ends in *-n* or *-en*, so it never changes with the case.
+Only the singular changes and the ending depends on how the noun ends. A noun that ends in *-e* adds *-n* and a noun that ends in a consonant adds *-en*. In the genitive there is no extra *-s*. The {term}`plural` of these nouns already ends in *-n* or *-en*, so it never changes with the case.
 
 | | *der Kollege* | *der Mensch* | *der Student* |
 |---|---|---|---|
@@ -45,7 +45,7 @@ Only the singular changes, and the ending depends on how the noun ends. A noun t
 | Dative | **dem Kollegen** | **dem Menschen** | **dem Studenten** |
 | Genitive | **des Kollegen** | **des Menschen** | **des Studenten** |
 
-*Der Zeuge* "the witness" and *der Polizist* "the police officer" are both n-nouns, and both come up when [reporting an incident](#b1-how-to-report-an-incident),
+*Der Zeuge* "the witness" and *der Polizist* "the police officer" are both n-nouns. Both come up when [reporting an incident](#b1-how-to-report-an-incident),
 
 :::{ol-examples}
 :presenters: tobias
@@ -111,7 +111,7 @@ Der Polizist fragt den Zeugen.
 
 ## Spotting n-nouns
 
-Three groups of nouns follow the pattern. The first group is {term}`masculine` nouns for people and animals that end in *-e*, such as *der Kollege*, *der Kunde*, *der Junge* and *der Löwe*. The second is a few short masculine nouns, such as *der Mensch*, *der Herr*, *der Nachbar* and *der Bauer*. The third is international nouns for people. They end in *-ant*, *-ent*, *-ist*, *-oge* or *-at*, such as *der Praktikant*, *der Student*, *der Tourist*, *der Biologe* and *der Kandidat*. Most of the third group are people's jobs and roles, and *der Fotograf* belongs to it as well.
+Three groups of nouns follow the pattern. The first group is {term}`masculine` nouns for people and animals that end in *-e*, such as *der Kollege*, *der Kunde*, *der Junge* and *der Löwe*. The second is a few short masculine nouns, such as *der Mensch*, *der Herr*, *der Nachbar* and *der Bauer*. The third is international nouns for people. They end in *-ant*, *-ent*, *-ist*, *-oge* or *-at*, such as *der Praktikant*, *der Student*, *der Tourist*, *der Biologe* and *der Kandidat*. Most of the third group are people's jobs and roles and *der Fotograf* belongs to it as well.
 
 :::{tip}
 A dictionary shows an n-noun with *-en, -en* after it (or *-n, -n*): *der Student, -en, -en*. The first ending is the one for the accusative, the dative and the genitive, and the second is the plural.
@@ -177,7 +177,7 @@ Das ist die Kamera des Fotografen.
 :::{subtitle} Mr & name
 :::
 
-*Herr* and *Name* are special because each one has a form of its own. *Herr* takes only *-n* in the singular, but its plural is *Herren*. *Name* takes *-n* in the accusative and the dative, and *-ns* in the genitive,
+*Herr* and *Name* are special because each one has a form of its own. *Herr* takes only *-n* in the singular, but its plural is *Herren*. *Name* takes *-n* in the accusative and the dative and *-ns* in the genitive,
 
 :::{ol-examples}
 :presenters: roman
@@ -243,14 +243,14 @@ A few masculine nouns end in *-(e)n* in every case except the nominative singula
 
 - The n-declension adds *-n* after *-e* and *-en* after a consonant, in the accusative, the dative and the genitive singular.
 - Three groups follow it: people in *-e*, short nouns (*Mensch*, *Herr*, *Nachbar*, *Bauer*) and international nouns in *-ant*, *-ent*, *-ist*, *-oge*, *-at*.
-- *Herr* takes *-n* (*Herrn*), and *Name* takes *-ns* in the genitive (*des Namens*).
+- *Herr* takes *-n* (*Herrn*) and *Name* takes *-ns* in the genitive (*des Namens*).
 - A dictionary marks these nouns with *-en, -en*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- **Leaving the noun unchanged after *den* or *dem*.** The masculine accusative and dative of an n-noun take an ending. *\*Ich kenne den Kollege* → Ich kenne den Kolleg**en**.
+- *\*Ich kenne den Kollege.* → Ich kenne den Kolleg**en**: the masculine accusative and dative of an n-noun take an ending.
 :::
 
 ## Related articles

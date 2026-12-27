@@ -131,7 +131,7 @@ Er erzählt, dass seine Schwester bald die „Matura“ macht.
 : He tells me that his sister will soon take her "Matura".
 
 Der Geldautomat heißt hier „Bankomat“, und ich hebe Geld ab.
-: Here the cash machine is called a "Bankomat", and I take out some money.
+: Here the cash machine is called a "Bankomat" and I take out some money.
 
 Am nächsten Tag fahre ich nach Zürich.
 : The next day I travel to Zurich.

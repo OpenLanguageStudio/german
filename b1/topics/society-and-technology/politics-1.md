@@ -93,7 +93,7 @@ Vor der Wahl hängen überall Plakate von den Parteien.
 : Before the election there are posters of the parties everywhere.
 
 Jede Partei hat ein Programm, und jedes Programm verspricht viel.
-: Every party has a programme, and every programme promises a lot.
+: Every party has a programme and every programme promises a lot.
 
 In Deutschland gibt es viele Parteien, nicht nur zwei große.
 : In Germany there are many parties, not just two big ones.
@@ -117,22 +117,22 @@ Oft haben zwei oder drei Parteien zusammen die Mehrheit.
 : Often two or three parties together have the majority.
 
 Dann regieren sie gemeinsam, und das nennt man eine Koalition.
-: Then they govern together, and that is called a coalition.
+: Then they govern together and that is called a coalition.
 
 Die Regierung schlägt ein Gesetz vor, und das Parlament stimmt darüber ab.
-: The government proposes a law, and parliament votes on it.
+: The government proposes a law and parliament votes on it.
 
 Bei der Abstimmung zählt die Mehrheit.
 : In the vote the majority counts.
 
 Ein Gesetz ist ein Gesetz, und alle müssen sich daran halten.
-: A law is a law, and everybody has to keep to it.
+: A law is a law and everybody has to keep to it.
 
 Das Parlament hat gestern ein neues Gesetz beschlossen.
 : Parliament passed a new law yesterday.
 
 Ich habe darüber in der Zeitung gelesen, und meine Frau hat mir dabei geholfen.
-: I read about it in the newspaper, and my wife helped me with it.
+: I read about it in the newspaper and my wife helped me with it.
 
 Eine Reform ändert ein Gesetz oder ein System, damit es besser wird.
 : A reform changes a law or a system so that it gets better.
@@ -156,7 +156,7 @@ Letzten Samstag haben tausend Menschen vor dem Rathaus demonstriert.
 : Last Saturday a thousand people demonstrated in front of the town hall.
 
 Der Protest war friedlich, und die Polizei hat nur zugesehen.
-: The protest was peaceful, and the police just watched.
+: The protest was peaceful and the police just watched.
 
 Eine Versammlung auf der Straße muss man vorher bei der Polizei anmelden.
 : An assembly on the street has to be registered with the police beforehand.
@@ -168,7 +168,7 @@ Im Stadtteil gibt es jeden Monat eine Versammlung für die Bewohner.
 : In the district there is an assembly for the residents every month.
 
 Dort darf auch ich zuhören, und manchmal darf ich sogar etwas sagen.
-: I may listen there too, and sometimes I'm even allowed to say something.
+: I may listen there too and sometimes I'm even allowed to say something.
 
 Der Bürgermeister leitet die Versammlung und beantwortet die Fragen.
 : The mayor chairs the assembly and answers the questions.

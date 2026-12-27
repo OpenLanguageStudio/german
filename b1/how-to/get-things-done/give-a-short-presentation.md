@@ -20,7 +20,7 @@ Giving an opinion on a point is in [Give an opinion](#b1-how-to-give-an-opinion)
 
 ## Opening and outline
 
-A short talk opens with the topic, then says how many parts it has. *Mein Thema ist …* is the standard opening. *Meine Präsentation hat drei Teile* tells the audience what to expect. The parts are then named with *Zuerst*, *Dann* and *Zum Schluss*, the step words from [Follow instructions](#a2-how-to-follow-instructions) {level}`A2`. *Die Folie* (the slide) is the word for each page of the talk. *Auf dieser Folie sehen Sie …* points to it, and *Jetzt komme ich zu …* moves to the next point.
+A short talk opens with the topic, then says how many parts it has. *Mein Thema ist …* is the standard opening. *Meine Präsentation hat drei Teile* tells the audience what to expect. The parts are then named with *Zuerst*, *Dann* and *Zum Schluss*, the step words from [Follow instructions](#a2-how-to-follow-instructions) {level}`A2`. *Die Folie* (the slide) is the word for each page of the talk. *Auf dieser Folie sehen Sie …* points to it and *Jetzt komme ich zu …* moves to the next point.
 
 An audience gets *Sie*. In a team of colleagues who say *du*, the talk can use *ihr* and *euch* instead: *Auf dieser Folie seht ihr …*.
 
@@ -252,7 +252,7 @@ Dann bedanke ich mich noch einmal.
 
 ## Feedback on someone's talk
 
-After a talk, the listeners say what they liked and ask one question. *Ihr Vortrag war sehr interessant, vor allem …* names the best part. *Ich habe eine Frage zu …* introduces the question, and *zu* takes the {term}`dative case`: *zu Ihrem zweiten Punkt*.
+After a talk, the listeners say what they liked and ask one question. *Ihr Vortrag war sehr interessant, vor allem …* names the best part. *Ich habe eine Frage zu …* introduces the question and *zu* takes the {term}`dative case`: *zu Ihrem zweiten Punkt*.
 
 | Phrase | Notes |
 |---|---|
@@ -326,7 +326,7 @@ Das war sehr hilfreich, danke.
 :class: note
 
 - *Mein Thema ist …* opens. *Meine Präsentation hat drei Teile* gives the outline.
-- *Auf dieser Folie sehen Sie …* points to a slide, and *Jetzt komme ich zu …* moves on.
+- *Auf dieser Folie sehen Sie …* points to a slide and *Jetzt komme ich zu …* moves on.
 - *Ich habe selbst die Erfahrung gemacht, dass …* brings in experience. *Ein Vorteil ist, … Ein Nachteil ist, …* compares.
 - *Vielen Dank für Ihre Aufmerksamkeit* closes. *Haben Sie noch Fragen?* opens the questions.
 - With *du*, the talk changes to *ihr*: *Auf dieser Folie seht ihr …*
@@ -335,7 +335,7 @@ Das war sehr hilfreich, danke.
 :::{admonition} Common mistakes
 :class: caution
 
-- Putting the {term}`infinitive` too early: after a {term}`modal verb` such as *möchte*, it goes to the end. It is *Heute möchte ich Ihnen mein Thema **vorstellen***, never *Ich möchte Ihnen vorstellen mein Thema*.
+- *\*Ich möchte Ihnen vorstellen mein Thema.* → Ich möchte Ihnen mein Thema **vorstellen**: after a {term}`modal verb` such as *möchte*, the {term}`infinitive` goes to the end.
 :::
 
 ## Related articles

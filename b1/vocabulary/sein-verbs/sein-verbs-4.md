@@ -108,7 +108,7 @@ Ich folge dir gleich, ich muss nur noch das Stativ holen.
 : I'll follow you in a moment, I just have to get the tripod.
 
 Folgst du mir, oder soll ich langsamer gehen?
-: Are you following me, or should I walk more slowly?
+: Are you following me or should I walk more slowly?
 
 Er folgt dem Wanderweg bis zum Gipfel.
 : He follows the hiking trail up to the summit.
@@ -186,7 +186,7 @@ Die Miete steigt jedes Jahr.
 : The rent goes up every year.
 
 Die Preise steigen, und das Gehalt bleibt gleich.
-: Prices are rising, and the salary stays the same.
+: Prices are rising and the salary stays the same.
 
 Steigt ihr morgen mit auf den Gipfel?
 : Are you coming up to the summit tomorrow?

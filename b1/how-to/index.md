@@ -8,7 +8,7 @@ html_theme.sidebar_secondary.remove:
 (b1-how-to-index)=
 # How to
 
-Each page covers one everyday task for when things get longer or don't go to plan, such as making a complaint or telling a story. The tasks are grouped by what they help with, and any page can be read first.
+Each page covers one everyday task for when things get longer or don't go to plan, such as making a complaint or telling a story. The tasks are grouped by what they help with and any page can be read first.
 
 ```{toctree}
 :maxdepth: 1
@@ -57,7 +57,7 @@ Travel trouble, airport announcements and detailed directions.
 :link: time-and-plans/index
 :link-type: doc
 
-Organising an event together, and goals and hopes.
+Organising an event together and goals and hopes.
 :::
 
 :::{grid-item-card} Get things done

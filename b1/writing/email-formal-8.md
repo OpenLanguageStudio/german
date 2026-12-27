@@ -16,7 +16,7 @@ myst:
 
 A follow-up email keeps a process moving: it confirms what was agreed, sends what was asked for or asks again. Each one is short and has a single purpose.
 
-These are the emails that come after a phone call or a visit. The *Betreff* line already says what the email is about, and the email itself says it once more in the first sentence. A2 [Asking for information](#a2-writing-email-formal-7) starts the exchange; a confirmation email or a reminder follows it. The visit to the office itself is in [Deal with an office](#b1-how-to-deal-with-an-office). *Anbei* is the usual German word for "attached" in an email. The register is formal: *Sehr geehrte Damen und Herren* or the person's name, *Sie* and *Mit freundlichen Grüßen*.
+These are the emails that come after a phone call or a visit. The *Betreff* line already says what the email is about. The email itself says it once more in the first sentence. A2 [Asking for information](#a2-writing-email-formal-7) starts the exchange; a confirmation email or a reminder follows it. The visit to the office itself is in [Deal with an office](#b1-how-to-deal-with-an-office). *Anbei* is the usual German word for "attached" in an email. The register is formal: *Sehr geehrte Damen und Herren* or the person's name, *Sie* and *Mit freundlichen Grüßen*.
 
 ## Building blocks
 
@@ -31,7 +31,7 @@ These are the emails that come after a phone call or a visit. The *Betreff* line
 ## Example: Confirming an appointment
 
 :::{scene}
-Lina is the senior nurse at Sarah Neumann's practice in Steglitz. She arranged a maintenance visit for the ECG machine by phone, and now she confirms it by email.
+Lina is the senior nurse at Sarah Neumann's practice in Steglitz. She arranged a maintenance visit for the ECG machine by phone and now she confirms it by email.
 :::
 
 Lina starts with the phone call and confirms the date in the same sentence. Then she asks one question, because patients are booked that day and she needs to plan. One purpose, one question: the technician can answer in two lines.
@@ -62,7 +62,7 @@ Praxis Dr. Neumann, Steglitz
 
 : As discussed by phone, you are coming to our practice on Tuesday, 12 January, to service the ECG machine. I hereby confirm the appointment.
 
-: Could you please let me know roughly when you will arrive? We have many patients on that day, and I would like to plan the times so that the machine is free.
+: Could you please let me know roughly when you will arrive? We have many patients on that day and I would like to plan the times so that the machine is free.
 
 : Many thanks and best regards,
 : Lina Haddad
@@ -139,7 +139,7 @@ Roman Petrenko
 
 : Dear Ms Albers,
 
-: Three weeks ago I sent you the invoice for my photo series about the Berlin lakes. Unfortunately I haven't had an answer to this day, and the invoice has not been paid yet. Perhaps it got left lying in the office.
+: Three weeks ago I sent you the invoice for my photo series about the Berlin lakes. Unfortunately I haven't had an answer to this day and the invoice has not been paid yet. Perhaps it got left lying in the office.
 
 : Attached I'm sending you the invoice once more. Could you please let me know when I can expect the payment? I ask for your reply by 20 January.
 
@@ -152,7 +152,7 @@ Roman Petrenko
 :::{admonition} Key points
 :class: note
 
-- One purpose per email, and the *Betreff* line says it.
+- One purpose per email and the *Betreff* line says it.
 - *Hiermit*, *Anbei* and *Wie telefonisch besprochen* open the email in a formal way.
 - One clear question at the end keeps the answer short.
 :::
@@ -160,8 +160,8 @@ Roman Petrenko
 :::{admonition} Common mistakes
 :class: caution
 
-- *ich* before the verb after *Wie telefonisch besprochen,*: *Wie telefonisch besprochen, ich sende Ihnen …*. The comma closes a short opening, and the verb comes next: *Wie telefonisch besprochen, sende ich Ihnen …*.
-- The same with *Anbei*: *Anbei ich sende Ihnen …*. *Anbei* takes the first place, so the verb is second: *Anbei sende ich Ihnen …*.
+- *\*Wie telefonisch besprochen, ich sende Ihnen …* → Wie telefonisch besprochen, **sende ich** Ihnen …: the comma closes a short opening and the verb comes next.
+- *\*Anbei ich sende Ihnen …* → Anbei **sende ich** Ihnen …: *anbei* takes the first place, so the verb is second.
 :::
 
 ## Related articles

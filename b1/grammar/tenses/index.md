@@ -9,7 +9,7 @@ At B1, the past gets two more forms, and the future and the passive get their ow
 
 ## The past on one timeline
 
-German has three tenses for what is over. They differ in how they are built and where they are used. The Perfekt and the Präteritum tell the same event, and the Plusquamperfekt looks further back. In a story, the Präteritum and the Plusquamperfekt stand side by side,
+German has three tenses for what is over. They differ in how they are built and where they are used. The Perfekt and the Präteritum tell the same event and the Plusquamperfekt looks further back. In a story, the Präteritum and the Plusquamperfekt stand side by side,
 
 :::{ol-examples}
 :presenters: roman

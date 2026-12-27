@@ -58,7 +58,7 @@ maria: Nein, Sie können sie per Post schicken. Bitte schreiben Sie das Aktenzei
 sam: Dann bitte ich morgen meinen Chef um die Bescheinigung und schicke sie Ende der Woche ab.
 : Then tomorrow I'll ask my boss for the certificate and send it off at the end of the week.
 maria: Genau. Danach wird Ihr Antrag geprüft, und das dauert einige Wochen.
-: Exactly. After that your application will be examined, and that takes a few weeks.
+: Exactly. After that your application will be examined and that takes a few weeks.
 
 sam: Darf ich später nachfragen, wie weit mein Antrag ist?
 : May I ask later how far my application has got?

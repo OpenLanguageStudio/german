@@ -40,7 +40,7 @@ roman: Danke, Frau Neumann. Ich habe Ihre Bestellung gefunden. Was ist das Probl
 : Thank you, Ms Neumann. I've found your order. What's the problem?
 
 sarah: Das Sofa ist zwei Wochen zu spät gekommen, und jetzt hat es einen langen Kratzer an der Seite.
-: The sofa came two weeks late, and now it has a long scratch on the side.
+: The sofa came two weeks late and now it has a long scratch on the side.
 sarah: Ich habe keine Antwort bekommen, obwohl ich schon letzte Woche eine E-Mail geschrieben habe.
 : I haven't had an answer, although I already wrote an email last week.
 roman: Das tut mir sehr leid. Ich sehe Ihre E-Mail hier, sie wurde leider nicht bearbeitet.
@@ -49,7 +49,7 @@ roman: Das tut mir sehr leid. Ich sehe Ihre E-Mail hier, sie wurde leider nicht 
 roman: Wir können Ihnen zehn Prozent Rabatt anbieten.
 : We can offer you ten percent off.
 sarah: Das reicht mir leider nicht. Das ist schon das zweite Mal, dass ich mich melde, und ich erwarte, dass Sie mir ein neues Sofa liefern.
-: I'm afraid that isn't enough for me. This is already the second time I've been in touch, and I expect you to deliver a new sofa.
+: I'm afraid that isn't enough for me. This is already the second time I've been in touch and I expect you to deliver a new sofa.
 sarah: Das kann doch nicht sein, nach zwei Wochen Warten!
 : This can't be right, after two weeks of waiting!
 
@@ -72,10 +72,10 @@ roman: Das stimmt genau. Wir kümmern uns darum, Frau Neumann. Auf Wiederhören!
 
 ## What to listen for
 
-- *Ich rufe wegen einer Lieferung an* gives the reason for the call, and the customer number follows at once.
+- *Ich rufe wegen einer Lieferung an* gives the reason for the call. The customer number follows at once.
 - *Das reicht mir leider nicht.* turns down the offer calmly and politely, without raising her voice.
 - *Das ist schon das zweite Mal, dass ich mich melde* shows that the first request failed, and *ich erwarte, dass …* says what she now expects.
-- *Können Sie mir bitte eine Vorgangsnummer geben?* secures the case number, and reading it back at the end checks that it is right.
+- *Können Sie mir bitte eine Vorgangsnummer geben?* secures the case number. Reading it back at the end checks that it is right.
 
 ## Related articles
 

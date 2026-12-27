@@ -33,7 +33,7 @@ The email has four moves: what the writer has seen or read, what it is about, wh
 Arun is in Maria's book club. He has just finished a novel by an Indian writer in a German translation and writes to recommend it to her.
 :::
 
-Arun says what he has read and tells the plot in the present tense, with a relative clause for the grandmother. *Besonders beeindruckt hat mich* gives his own view, and *weil* gives the reason the book suits Maria. A joke about his articles keeps the email friendly.
+Arun says what he has read and tells the plot in the present tense, with a relative clause for the grandmother. *Besonders beeindruckt hat mich* gives his own view and *weil* gives the reason the book suits Maria. A joke about his articles keeps the email friendly.
 
 :::{audio-examples}
 :track: b1/writing/email-informal-8
@@ -79,8 +79,8 @@ Arun
 :::{admonition} Common mistakes
 :class: caution
 
-- The plot in the {term}`Perfekt`: learners often switch to the past in German. A written plot summary uses the present, as in English: *Die Großmutter kommt 1947 in die Stadt.*
-- The verb in the wrong place in a relative clause: *eine Familie, die wohnt in einem Haus* is wrong. In the [relative clause](#b1-grammar-relativsaetze) the verb stands last: *eine Familie, die in einem Haus wohnt.*
+- *\*Die Großmutter kam 1947 in die Stadt.* → Die Großmutter **kommt** 1947 in die Stadt: a plot summary uses the present.
+- *\*eine Familie, die wohnt in einem Haus* → eine Familie, die in einem Haus **wohnt**: in the [relative clause](#b1-grammar-relativsaetze) the verb stands last.
 :::
 
 ## Related articles

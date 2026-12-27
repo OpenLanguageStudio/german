@@ -59,7 +59,7 @@ Julia
 
 : You won't believe what happened at Tina's wedding on Saturday!
 
-: When we arrived at the restaurant at seven, the DJ wasn't there. He had fallen ill and nobody had a replacement. The guests sat quietly at the tables for almost an hour and I was so nervous that I could hardly eat anything. Then my brother Lukas got up, fetched his laptop and plugged it into the speakers. He played dance music from his playlists, and after ten minutes the whole room was dancing. We didn't go home until two. In the end everything went well after all.
+: When we arrived at the restaurant at seven, the DJ wasn't there. He had fallen ill and nobody had a replacement. The guests sat quietly at the tables for almost an hour and I was so nervous that I could hardly eat anything. Then my brother Lukas got up, fetched his laptop and plugged it into the speakers. He played dance music from his playlists and after ten minutes the whole room was dancing. We didn't go home until two. In the end everything went well after all.
 
 : I'll have to tell you the details next time. Are you free for a coffee next week?
 
@@ -80,8 +80,8 @@ Julia
 :::{admonition} Common mistakes
 :class: caution
 
-- *Wenn* for one event in the past: *Wenn wir ankamen* is wrong for a single evening. One past event takes *als*, as in [time clauses](#b1-grammar-temporal-nebensaetze): *Als wir ankamen, …*
-- The verb in the wrong place after *dass*: *Ich war so müde, dass ich bin eingeschlafen.* In the clause with *dass* the verb stands last: *Ich war so müde, dass ich eingeschlafen bin.*
+- *\*Wenn wir ankamen, …* → **Als** wir ankamen, …: one past event takes *als*, as in [time clauses](#b1-grammar-temporal-nebensaetze).
+- *\*Ich war so müde, dass ich bin eingeschlafen.* → Ich war so müde, dass ich eingeschlafen **bin**: in the clause with *dass* the verb stands last.
 :::
 
 ## Related articles

@@ -55,7 +55,7 @@ Wie sieht es bei dir aus? Gefällt dir die Ausbildung in Hamburg? Ich hoffe, dic
 Dein Deniz
 : Dear Jonas,
 
-: Sorry I haven't been in touch for so long! A lot has happened with me. I'm now head barista at the café on the Landwehrkanal. At the weekend I skate on the Tempelhofer Feld as always. I'm also still saving for my own café, and I've already found the corner in Kreuzberg!
+: Sorry I haven't been in touch for so long! A lot has happened with me. I'm now head barista at the café on the Landwehrkanal. At the weekend I skate on the Tempelhofer Feld as always. I'm also still saving for my own café and I've already found the corner in Kreuzberg!
 
 : I plan to open in two years. I'll invite you to the opening, of course. My sister Elif has already corrected this email. If you still find a mistake, it's her fault.
 
@@ -78,8 +78,8 @@ Dein Deniz
 :::{admonition} Common mistakes
 :class: caution
 
-- *Zu* after a {term}`modal verb`: *Ich will dich zu besuchen* is wrong. A modal verb takes the bare infinitive: *Ich will dich besuchen.* After *hoffen* and *vorhaben*, the infinitive takes *zu*, as in [zu + infinitive](#b1-grammar-infinitiv-mit-zu): *Ich hoffe, dich zu besuchen.*
-- *gelassen* at the end of the apology: *Ich habe nichts von mir hören gelassen* is wrong. With another verb, *lassen* stays an infinitive: *… habe hören lassen*, as in [lassen](#b1-grammar-lassen-infinitiv).
+- *\*Ich will dich zu besuchen.* → Ich will dich **besuchen**: a {term}`modal verb` takes the bare [infinitive](#b1-grammar-infinitiv-mit-zu).
+- *\*Ich habe nichts von mir hören gelassen.* → Ich habe nichts von mir hören **lassen**: with another verb, *lassen* stays an infinitive, as in [lassen](#b1-grammar-lassen-infinitiv).
 :::
 
 ## Related articles

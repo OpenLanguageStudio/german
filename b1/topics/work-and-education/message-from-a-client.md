@@ -45,7 +45,7 @@ lukas: Moment, ich schreibe mit. Ist das alles?
 tobias: Nein, noch etwas: Bitte rufen Sie mich noch vor Freitag zurück.
 : No, one more thing: please call me back before Friday.
 lukas: Wie ist Ihre Nummer, und wie schreibt sich Ihr Name?
-: What is your number, and how is your name spelled?
+: What is your number and how is your name spelled?
 tobias: Weber, W wie Wilhelm, E, B wie Berta, E, R. Die Nummer ist null drei null, zwei drei eins zwei fünf, eins neun sechs.
 : Weber, W for Wilhelm, E, B for Berta, E, R. The number is oh three oh, two three one two five, one nine six.
 lukas: Danke. Ich fasse noch mal zusammen: Der Platz war am Samstag doppelt gebucht, die App hat zweimal abgebucht, Sie möchten fünfundzwanzig Euro zurück, und Sie möchten vor Freitag einen Rückruf unter null drei null, zwei drei eins zwei fünf, eins neun sechs.

@@ -173,10 +173,10 @@ Mein Sohn widerspricht mir gern, nur um zu diskutieren.
 : My son likes to contradict me just to argue.
 
 Meine Schüler widersprechen mir manchmal, und das ist gut so.
-: My pupils sometimes contradict me, and that's a good thing.
+: My pupils sometimes contradict me and that's a good thing.
 
 Widersprecht ihr mir, oder seid ihr einverstanden?
-: Are you contradicting me, or do you agree?
+: Are you contradicting me or do you agree?
 
 Niemand hat dem Vorschlag widersprochen.
 : Nobody objected to the proposal.

@@ -20,7 +20,7 @@ The talk about a news item has two sides. This page passes the news on and react
 
 ## Passing on the news
 
-The first phrase brings the news up, and the source says how far it can be trusted. *Laut* names a source. *Angeblich* tells the listener that the speaker is not sure the report is true.
+The first phrase brings the news up and the source says how far it can be trusted. *Laut* names a source. *Angeblich* tells the listener that the speaker is not sure the report is true.
 
 | Phrase | Notes |
 |---|---|
@@ -234,7 +234,7 @@ Das ist wirklich eine große Neuigkeit.
 :class: note
 
 - *Hast du mitbekommen, dass …?* and *In den Nachrichten kam, dass …* bring a news item up.
-- *Laut …* names the source, and *Angeblich …* says the speaker is not sure it is true.
+- *Laut …* names the source and *Angeblich …* says the speaker is not sure it is true.
 - Reports use *wurde* or *wurden* with a participle: *Das Museum wurde eröffnet.*
 - *Das betrifft uns alle.* and *Mal sehen, was daraus wird.* react to what it means.
 :::

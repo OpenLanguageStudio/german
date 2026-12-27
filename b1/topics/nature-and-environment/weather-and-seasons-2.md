@@ -196,13 +196,13 @@ Letzten Sommer stieg die Temperatur auf achtunddreißig Grad.
 : Last summer the temperature rose to thirty-eight degrees.
 
 In der Nacht blitzte und donnerte es und der Sturm wurde stärker.
-: In the night there was lightning and thunder, and the storm got stronger.
+: In the night there was lightning and thunder and the storm got stronger.
 
 Wer den Wetterbericht kennt, kann seinen Tag besser planen.
 : Whoever knows the weather report can plan their day better.
 
 Wie warm wird es morgen und wann sinkt die Temperatur?
-: How warm will it be tomorrow, and when will the temperature fall?
+: How warm will it be tomorrow and when will the temperature fall?
 
 Bei Wärme und Sonne ist das Tempelhofer Feld voll.
 : In warmth and sunshine Tempelhofer Feld is full.

@@ -40,14 +40,14 @@ tobias: Die Anlage erzeugt im Jahr etwa fünfzigtausend Kilowattstunden. Das ist
 arun: Und was kostet das alles?
 : And what does all that cost?
 tobias: Dazu komme ich gleich. Die Kosten liegen bei rund neunzigtausend Euro, und die Anlage hat sich nach zwölf Jahren bezahlt gemacht.
-: I'll come to that in a moment. The costs are around ninety thousand euros, and the system has paid for itself after twelve years.
+: I'll come to that in a moment. The costs are around ninety thousand euros and the system has paid for itself after twelve years.
 
 tobias: Ich habe so etwas schon einmal gemacht, vor drei Jahren an einer Schule in Spandau.
 : I've done something like this before, three years ago at a school in Spandau.
 tobias: Damals haben wir das Dach zu spät geprüft, und deshalb mussten wir den Plan ändern.
-: Back then we checked the roof too late, and so we had to change the plan.
+: Back then we checked the roof too late and so we had to change the plan.
 tobias: Diesmal haben wir das Dach schon im Herbst geprüft, und es gab keine Probleme.
-: This time we already checked the roof in the autumn, and there were no problems.
+: This time we already checked the roof in the autumn and there were no problems.
 
 tobias: Jetzt zu den Vor- und Nachteilen. Ein Vorteil ist, dass die Schule viel Geld bei der Stromrechnung spart.
 : Now to the pros and cons. One advantage is that the school saves a lot of money on its electricity bill.

@@ -36,7 +36,7 @@ Das schlafend{adj}`e` Kind hat kein Fieber.
 :::{subtitle} Present participle
 :::
 
-The Partizip I is the infinitive with *-d*: *schlafen* becomes *schlafend*, *lächeln* becomes *lächelnd*. It says that the noun is doing the action now. *Die wartenden Patienten* are the patients who are waiting. The ending follows the article, as with any adjective. *Das schlafende Kind* takes *-e* after *das*, and *ein schlafendes Kind* takes *-es* after *ein*. The {term}`plural` with no article takes *-e*. A symptom is often described this way, for example when you [describe symptoms](#b1-how-to-describe-symptoms) to a doctor,
+The Partizip I is the infinitive with *-d*: *schlafen* becomes *schlafend*, *lächeln* becomes *lächelnd*. It says that the noun is doing the action now. *Die wartenden Patienten* are the patients who are waiting. The ending follows the article, as with any adjective. *Das schlafende Kind* takes *-e* after *das* and *ein schlafendes Kind* takes *-es* after *ein*. The {term}`plural` with no article takes *-e*. A symptom is often described this way, for example when you [describe symptoms](#b1-how-to-describe-symptoms) to a doctor,
 
 :::{ol-examples}
 :presenters: sarah
@@ -105,7 +105,7 @@ Wir danken den wartenden Patienten.
 :::{subtitle} Past participle
 :::
 
-The Partizip II is formed as in the [Perfekt](#a1-grammar-tenses-partizip-ii) {level}`A1`, and before a noun it takes the adjective endings in the same way. It says that something has been done to the noun. *Die geschlossene Tür* is the door that somebody has closed, and *ein gebrauchtes Auto* is a car that somebody has used. For example,
+The Partizip II is formed as in the [Perfekt](#a1-grammar-tenses-partizip-ii) {level}`A1`. Before a noun it takes the adjective endings in the same way. It says that something has been done to the noun. *Die geschlossene Tür* is the door that somebody has closed and *ein gebrauchtes Auto* is a car that somebody has used. For example,
 
 :::{ol-examples}
 :presenters: roman
@@ -187,7 +187,7 @@ The two participles say different things about the same verb. The Partizip I is 
 ## Summary
 
 :::{important}
-A participle before a noun is declined like any adjective. The Partizip I says it is happening, and the Partizip II says it is done.
+A participle before a noun is declined like any adjective. The Partizip I says it is happening and the Partizip II says it is done.
 :::
 
 :::{admonition} Key points
@@ -202,8 +202,8 @@ A participle before a noun is declined like any adjective. The Partizip I says i
 :::{admonition} Common mistakes
 :class: caution
 
-- **Adding *ge-* to the Partizip I.** The *ge-* belongs to the Partizip II. *\*Das geweinende Kind* → das weinende Kind.
-- **Using the Partizip I for something done to the noun.** The Partizip I cannot say "stolen", because the phone does not steal. *\*Das stehlende Handy* → das gestohlene Handy.
+- *\*Das geweinende Kind* → das **weinende** Kind: the *ge-* belongs to the Partizip II, not the Partizip I.
+- *\*Das stehlende Handy* → das **gestohlene** Handy: the Partizip I cannot say "stolen", because the phone does not steal.
 :::
 
 ## Related articles

@@ -293,7 +293,7 @@ Gut, dann machen wir es so.
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving the verb in second place after *klären*: *wer, wann, wo* and *ob* start a {term}`subordinate clause`, so the verb goes to the end. It is *Wir müssen noch klären, wer das Essen **mitbringt***.
+- *\*…, wer bringt das Essen mit.* → …, wer das Essen **mitbringt**: *wer* starts a {term}`subordinate clause`, so the verb goes last.
 :::
 
 ## Related articles

@@ -16,7 +16,7 @@ myst:
 (b1-topics-lost-passport-in-portugal)=
 # Lost passport in Portugal
 
-Max and Julia are having coffee at the weekend. Julia asks about his backpacking trip to Portugal, and Max tells the story of the day he lost his passport in Lisbon.
+Max and Julia are having coffee at the weekend. Julia asks about his backpacking trip to Portugal and Max tells the story of the day he lost his passport in Lisbon.
 
 :::{audio-examples}
 :track: b1/topics/lost-passport-in-portugal
@@ -36,21 +36,21 @@ max: Zuerst habe ich eingecheckt, dann bin ich in die Stadt gegangen. Als ich ab
 emilia: Oh nein! Und dann?
 : Oh no! And then?
 max: Nachdem ich den ganzen Rucksack ausgeleert hatte, wusste ich: Der Pass ist wirklich weg. Ich war müde, und ich hatte Panik.
-: After I had emptied the whole backpack, I knew: the passport is really gone. I was tired, and I was in a panic.
+: After I had emptied the whole backpack, I knew: the passport is really gone. I was tired and I was in a panic.
 emilia: Was hast du dann gemacht?
 : What did you do then?
 
 max: Beim Frühstück habe ich es einer Frau im Hostel erzählt. Sie hieß Inês, und sie hat gleich bei der Botschaft für mich angerufen.
-: At breakfast I told a woman at the hostel. Her name was Inês, and she called the embassy for me straight away.
+: At breakfast I told a woman at the hostel. Her name was Inês and she called the embassy for me straight away.
 emilia: Echt? Das war aber nett.
 : Really? That was kind of her.
 max: Ja! Wir sind zusammen hingefahren, und ich habe einen provisorischen Reiseausweis bekommen.
-: Yes! We went there together, and I got a temporary travel document.
+: Yes! We went there together and I got a temporary travel document.
 
 emilia: Und dann musstest du nach Hause fliegen?
 : And then you had to fly home?
 max: Nein, ich durfte bleiben. Inês hat mir ihre Stadt gezeigt, und ich bin noch zwei Wochen geblieben.
-: No, I was allowed to stay. Inês showed me her city, and I stayed for two more weeks.
+: No, I was allowed to stay. Inês showed me her city and I stayed for two more weeks.
 max: Den Pass habe ich nie wiedergesehen. Und trotzdem war es der beste Urlaub meines Lebens.
 : I never saw the passport again. And still it was the best holiday of my life.
 

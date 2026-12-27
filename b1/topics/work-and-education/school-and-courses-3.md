@@ -72,7 +72,7 @@ In Mathe bin ich nicht gut, deshalb nehme ich Nachhilfe.
 : I'm not good at maths, so I take extra lessons.
 
 Meine Nachhilfe ist eine Studentin von der Uni, und sie kommt zweimal in der Woche.
-: My tutor is a university student, and she comes twice a week.
+: My tutor is a university student and she comes twice a week.
 
 Nachhilfe kostet Geld, aber sie hilft mir wirklich.
 : Tutoring costs money, but it really helps me.

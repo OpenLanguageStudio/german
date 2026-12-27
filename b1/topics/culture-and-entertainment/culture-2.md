@@ -100,7 +100,7 @@ Die Musik war laut, aber sehr schön.
 : The music was loud, but very beautiful.
 
 Das Orchester saß vor der Bühne, und man hat es kaum gesehen.
-: The orchestra sat in front of the stage, and you could hardly see it.
+: The orchestra sat in front of the stage and you could hardly see it.
 
 Ein Orchester hat oft über achtzig Musiker.
 : An orchestra often has over eighty musicians.

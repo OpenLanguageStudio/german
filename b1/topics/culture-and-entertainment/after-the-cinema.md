@@ -38,7 +38,7 @@ sam: Und dann? Gibt sie auf?
 sarah: Nein. In der Mitte organisiert sie ein großes Brotfest, damit das ganze Dorf mitmacht.
 : No. In the middle she organizes a big bread festival so that the whole village joins in.
 sarah: Ihr Bruder hilft ihr dabei. Er hat Angst vor Hühnern, und davon gibt es im Dorf genug.
-: Her brother helps her. He is afraid of chickens, and there are plenty of those in the village.
+: Her brother helps her. He is afraid of chickens and there are plenty of those in the village.
 sam: Und am Ende? Rettet sie die Bäckerei?
 : And in the end? Does she save the bakery?
 sarah: Ich will nicht zu viel verraten. Aber das Ende ist ziemlich überraschend.

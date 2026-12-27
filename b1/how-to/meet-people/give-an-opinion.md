@@ -14,9 +14,9 @@ myst:
 (b1-how-to-give-an-opinion)=
 # Give an opinion
 
-To give an opinion in German at B1, a clear opener and a reason are enough. A few set phrases do the first job, and a few connectors do the second.
+To give an opinion in German at B1, a clear opener and a reason are enough. A few set phrases do the first job and a few connectors do the second.
 
-[*Ich finde …*](#a1-how-to-say-what-you-think) {level}`A1` and *Ich glaube …* still work everywhere. The phrases here make a view sound considered. The opener decides where the verb goes, and each reason has its own connector.
+[*Ich finde …*](#a1-how-to-say-what-you-think) {level}`A1` and *Ich glaube …* still work everywhere. The phrases here make a view sound considered. The opener decides where the verb goes and each reason has its own connector.
 
 ## Stating a view
 
@@ -107,7 +107,7 @@ Ich sehe das so: Eine Stadt gehört nicht den Autos.
 
 ## Giving the reasons
 
-An opinion is stronger with a reason. [*Weil*, *denn* and *deshalb*](#a2-how-to-explain-a-choice) {level}`A2` still work. B1 adds [clauses of reason](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv-reason) for a reason the listener already knows, and a way to list several reasons.
+An opinion is stronger with a reason. [*Weil*, *denn* and *deshalb*](#a2-how-to-explain-a-choice) {level}`A2` still work. B1 adds [clauses of reason](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv-reason) for a reason the listener already knows. A way to list several reasons.
 
 | Phrase | Notes |
 |---|---|
@@ -189,7 +189,7 @@ Zum einen arbeite ich gern, zum anderen brauche ich Zeit für meine Familie.
 
 ## Weighing both sides
 
-A balanced opinion names the other side before it decides. *Einerseits … andererseits* is one of the [two-part connectors](#b1-grammar-zweiteilige-konnektoren), and each part opens a main clause. *Obwohl* adds a doubt without changing the view.
+A balanced opinion names the other side before it decides. *Einerseits … andererseits* is one of the [two-part connectors](#b1-grammar-zweiteilige-konnektoren) and each part opens a main clause. *Obwohl* adds a doubt without changing the view.
 
 | Phrase | Notes |
 |---|---|
@@ -278,8 +278,8 @@ Obwohl die Reise zwei Tage dauert, fliege ich nie.
 :::{admonition} Common mistakes
 :class: caution
 
-- Keeping the English order after *Meiner Meinung nach* ("In my opinion it is …"): the opener fills the first place, so the verb comes next. It is Meiner Meinung nach **ist** es zu teuer.
-- Using *trotzdem* like *obwohl*: [*obwohl*](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv-concession) opens a clause with the verb at the end, but *trotzdem* is followed by the verb. It is Ich finde ihn gut, **obwohl** er zu lang **ist**, or Er ist zu lang. **Trotzdem** finde ich ihn gut.
+- *\*Meiner Meinung nach es ist zu teuer.* → Meiner Meinung nach **ist** es zu teuer: the opener fills the first place, so the verb comes next.
+- *\*Ich finde ihn gut, trotzdem er zu lang ist.* → Ich finde ihn gut, **obwohl** er zu lang **ist**, or Er ist zu lang. **Trotzdem** finde ich ihn gut: [*obwohl*](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv-concession) opens a clause with the verb at the end, but *trotzdem* is followed by the verb.
 :::
 
 ## Related articles

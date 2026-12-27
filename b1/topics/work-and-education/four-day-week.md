@@ -53,7 +53,7 @@ deniz: Entschuldigt, ich bringe euch die Cappuccini. Darf ich mal kurz was dazu 
 max: Klar, immer. Was denkst du?
 : Of course, anytime. What do you think?
 deniz: Meiner Meinung nach ist das keine Frage von Büro oder Krankenhaus. Bei uns im Café arbeiten alle sechs Tage, und die Hälfte ist ständig müde.
-: In my opinion it's not a question of office or hospital. In our café everyone works six days, and half of them are tired all the time.
+: In my opinion it's not a question of office or hospital. In our café everyone works six days and half of them are tired all the time.
 roman: Aber ein Café kann montags nicht zumachen, oder?
 : But a café can't close on Mondays, can it?
 deniz: Doch, ich glaube schon. Viele machen das. Und die Gäste kommen dann an den anderen Tagen.

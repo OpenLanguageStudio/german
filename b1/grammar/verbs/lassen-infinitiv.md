@@ -17,7 +17,7 @@ myst:
 
 The *lassen* + infinitive pattern says that someone has something done or lets someone do something. The second verb goes to the end without *zu*, as after a modal verb.
 
-*Lassen* works like a [modal verb](#a1-grammar-verbs-modalverben): it stands in second position, and the other verb goes to the end as a bare {term}`infinitive`. It has two meanings, "have something done" and "let someone do something". Which one is meant shows in the sentence, as in the following example,
+*Lassen* works like a [modal verb](#a1-grammar-verbs-modalverben): it stands in second position and the other verb goes to the end as a bare {term}`infinitive`. It has two meanings, "have something done" and "let someone do something". Which one is meant shows in the sentence, as in the following example,
 
 :::{ol-examples}
 :presenters: deniz
@@ -187,7 +187,7 @@ Sie lassen mich nie bis zum Ende erzählen.
 :::{subtitle} „lassen“ im Perfekt
 :::
 
-In the {term}`Perfekt`, *lassen* with another verb behaves like a modal verb. Both verbs stand at the end as infinitives, and *lassen* comes last. Some speakers say *gelassen* here too, but *lassen* is the standard form. When *lassen* has no second verb, the {term}`past participle` *gelassen* is the only form. For example,
+In the {term}`Perfekt`, *lassen* with another verb behaves like a modal verb. Both verbs stand at the end as infinitives and *lassen* comes last. Some speakers say *gelassen* here too, but *lassen* is the standard form. When *lassen* has no second verb, the {term}`past participle` *gelassen* is the only form. For example,
 
 :::{ol-examples}
 :presenters: arun
@@ -268,7 +268,7 @@ After *lassen*, the infinitive has no *zu*. In the Perfekt, *lassen* also stays 
 :::{admonition} Common mistakes
 :class: caution
 
-- **Putting *zu* before the second verb.** *Lassen* takes the bare infinitive. *\*Ich lasse das Auto zu reparieren* → Ich lasse das Auto **reparieren**.
+- *\*Ich lasse das Auto zu reparieren.* → Ich lasse das Auto **reparieren**: *lassen* takes the bare infinitive, without *zu*.
 :::
 
 ## Related articles

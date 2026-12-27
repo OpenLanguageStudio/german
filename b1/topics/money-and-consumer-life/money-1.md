@@ -199,7 +199,7 @@ Letzten Monat habe ich hundert Euro zurückgezahlt.
 : Last month I paid back a hundred euros.
 
 Meine Schwester hat mir früher Geld geliehen, und ich habe es ihr zurückgezahlt.
-: My sister used to lend me money, and I paid it back to her.
+: My sister used to lend me money and I paid it back to her.
 
 Zum Glück habe ich keine Schulden bei Freunden.
 : Luckily I don't owe my friends any money.

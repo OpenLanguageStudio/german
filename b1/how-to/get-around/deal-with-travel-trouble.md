@@ -14,9 +14,9 @@ myst:
 (b1-how-to-deal-with-travel-trouble)=
 # Deal with travel trouble
 
-When there is travel trouble in German, three things matter: what happened, what can be done now and what the traveller is owed.
+When there is travel trouble in German, you need three answers: what happened, what can be done now and what the traveller is owed.
 
-A missed connection, a cancelled flight, lost luggage and a breakdown all follow the same pattern, at a counter or on the phone. First the facts, then the options, then the paper that proves it. [Understand delays and changes](#a2-how-to-understand-delays-and-changes) {level}`A2` covers the announcement. Here the traveller has to act on it. Staff use *Sie*, and so does the traveller.
+A missed connection, a cancelled flight, lost luggage and a breakdown all follow the same pattern, at a counter or on the phone. First the facts, then the options, then the paper that proves it. [Understand delays and changes](#a2-how-to-understand-delays-and-changes) {level}`A2` covers the announcement. Here the traveller has to act on it. Staff use *Sie* and so does the traveller.
 
 ## Explaining what went wrong
 

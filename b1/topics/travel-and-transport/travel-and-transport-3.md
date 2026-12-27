@@ -64,7 +64,7 @@ Im Februar fliegen Sam und ich nach Sydney.
 : In February Sam and I are flying to Sydney.
 
 Die Reise ist lang, und wir müssen viel planen.
-: The journey is long, and we have to plan a lot.
+: The journey is long and we have to plan a lot.
 
 Zuerst waren wir im Reisebüro in Steglitz.
 : First we went to the travel agency in Steglitz.
@@ -112,7 +112,7 @@ Die Landung ist am frühen Morgen.
 : The landing is early in the morning.
 
 Dann kommt die Grenzkontrolle, und der Zoll schaut in unsere Koffer.
-: Then comes the border control, and customs looks in our suitcases.
+: Then comes the border control and customs looks in our suitcases.
 
 Über die Grenze darf man kein frisches Obst mitbringen.
 : You aren't allowed to bring fresh fruit across the border.

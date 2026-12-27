@@ -72,7 +72,7 @@ Meine Qualifikation musste erst anerkannt werden.
 : My qualification first had to be recognised.
 
 Das hat drei Jahre gedauert, und fast alles war Papierkram.
-: That took three years, and almost all of it was paperwork.
+: That took three years and almost all of it was paperwork.
 
 Zuerst musste ich herausfinden, welche Behörde für mich zuständig ist.
 : First I had to find out which authority was responsible for me.
@@ -84,7 +84,7 @@ Das Landesamt für Gesundheit war nicht dasselbe Amt wie das Bürgeramt.
 : The State Office for Health was not the same office as the citizens' office.
 
 In Berlin gibt es sehr viele Ämter, und jedes hat seine eigenen Vorschriften.
-: There are very many offices in Berlin, and each has its own regulations.
+: There are very many offices in Berlin and each has its own regulations.
 
 Eine Vorschrift ist oft streng, aber meistens gibt es einen Grund dafür.
 : A regulation is often strict, but there is usually a reason for it.
@@ -96,7 +96,7 @@ Den Antrag musste ich auf Deutsch ausfüllen.
 : I had to fill in the application in German.
 
 Das Formular war lang, und ich habe zwei Abende dafür gebraucht.
-: The form was long, and I needed two evenings for it.
+: The form was long and I needed two evenings for it.
 
 Ich habe alle Unterlagen eingereicht, aber ein Dokument hat gefehlt.
 : I handed in all the documents, but one document was missing.
@@ -129,7 +129,7 @@ Ich habe mir die Fristen in meinen Kalender geschrieben, mit roter Farbe.
 : I wrote the deadlines in my calendar, in red.
 
 Einmal habe ich die Frist um einen Tag verpasst, und ich habe fast geweint.
-: Once I missed the deadline by one day, and I almost cried.
+: Once I missed the deadline by one day and I almost cried.
 
 Die Beamtin war aber freundlich und hat die Frist verlängert.
 : But the official was friendly and extended the deadline.
@@ -150,7 +150,7 @@ Man lehnt einen Antrag ab, wenn Unterlagen fehlen oder die Frist vorbei ist.
 : An application is rejected if documents are missing or the deadline has passed.
 
 Ich habe dann einen zweiten Antrag eingereicht, und der wurde genehmigt.
-: Then I submitted a second application, and that one was approved.
+: Then I submitted a second application and that one was approved.
 
 Die Genehmigung kam mit der Post, in einem großen grauen Umschlag.
 : The approval came in the post, in a big grey envelope.
@@ -192,7 +192,7 @@ Ein fester Wohnsitz ist fast immer erforderlich.
 : A fixed place of residence is almost always required.
 
 Mein Wohnsitz war damals in Neukölln, und das musste ich beim Amt melden.
-: My place of residence was in Neukölln at that time, and I had to report that to the office.
+: My place of residence was in Neukölln at that time and I had to report that to the office.
 
 Wenn man umzieht, ändert sich der Wohnsitz, und das Amt will es wissen.
 : When you move, your place of residence changes, and the office wants to know.

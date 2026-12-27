@@ -134,7 +134,7 @@ In Berlin werden jedes Jahr sehr viele Fahrräder gestohlen.
 : In Berlin a great many bikes are stolen every year.
 
 Eine Freundin von mir hat ihr Rad vor dem Bahnhof angeschlossen, und trotzdem war es weg.
-: A friend of mine locked her bike in front of the station, and it was gone all the same.
+: A friend of mine locked her bike in front of the station. It was gone all the same.
 
 Ein Verbrecher ist jemand, der eine schwere Straftat begeht.
 : A criminal is someone who commits a serious crime.
@@ -197,7 +197,7 @@ Meine Mutter wohnt zwei Straßen weiter und hat sich sehr erschrocken.
 : My mother lives two streets away and was very shocked.
 
 Sie sagt: Ein Dieb schläft nie, und du solltest immer abschließen.
-: She says: a thief never sleeps, and you should always lock up.
+: She says: a thief never sleeps and you should always lock up.
 
 Wenn man etwas beobachtet, soll man es der Polizei melden.
 : If you observe something, you should tell the police.

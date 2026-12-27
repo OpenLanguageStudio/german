@@ -208,7 +208,7 @@ Das ist mein großer Traum.
 
 ## Steps on the way
 
-A goal needs steps. *Dafür muss ich noch …* names what is missing. *Als Nächstes will ich …* gives the next step, and *Bis dahin …* describes the time before the goal is reached.
+A goal needs steps. *Dafür muss ich noch …* names what is missing. *Als Nächstes will ich …* gives the next step and *Bis dahin …* describes the time before the goal is reached.
 
 | Phrase | Notes |
 |---|---|
@@ -284,8 +284,8 @@ Zuerst muss ich mein Zeugnis abwarten.
 :::{admonition} Common mistakes
 :class: caution
 
-- Adding *zu* after a {term}`modal verb`: a modal takes a bare infinitive. It is *Ich will studieren*, never *Ich will zu studieren*.
-- Leaving out *zu* after *vorhaben*: *vorhaben* takes the [*zu* infinitive](#b1-grammar-infinitiv-mit-zu). It is *Ich habe vor, im Sommer **zu** heiraten*, never *Ich habe vor, im Sommer heiraten*.
+- *\*Ich will zu studieren.* → Ich will **studieren**: a {term}`modal verb` takes a bare infinitive.
+- *\*Ich habe vor, im Sommer heiraten.* → Ich habe vor, im Sommer **zu** heiraten: *vorhaben* takes the [*zu* infinitive](#b1-grammar-infinitiv-mit-zu).
 :::
 
 ## Related articles
