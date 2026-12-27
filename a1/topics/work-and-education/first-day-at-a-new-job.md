@@ -18,12 +18,12 @@ myst:
 (a1-topics-first-day-at-a-new-job)=
 # First day at work
 
-It is Lukas's first day at work: his first morning as a working student at Anpfiff, a startup in Friedrichshain. Sam, the developer at the next desk, shows him his place. The two find out what each of them does.
+It is Lukas's first day at work as a working student at Anpfiff, a startup in Friedrichshain. Sam, the developer at the next desk, shows him his place.
 
 :::{audio-examples}
 :track: a1/topics/first-day-at-a-new-job
 :title: Der erste Tag im neuen Job
-:title-en: First day at a new job
+:title-en: First day at work
 :mode: dialogue
 :presenters: lukas, sam
 :tags: work, introductions
@@ -67,7 +67,7 @@ sam: Ja, bitte! Mit Milch.
 ## What to listen for
 
 - *Ja, aber sag bitte du.* offers the informal form to someone who started with *Sie*.
-- *Ich arbeite als Entwickler.* and *Ich studiere Informatik.* give a job and a degree in the same simple pattern.
+- *Ich arbeite als Entwickler.* and *Ich studiere Informatik.* say what each of them does and studies, both without an article.
 - *Darf ich hier meine Jacke lassen?* and *Darf man hier Musik hören?* ask permission first for a thing and then about a rule.
 - *Ja, aber nur leise.* is a yes with a limit.
 
