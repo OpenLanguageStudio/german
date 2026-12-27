@@ -4,7 +4,7 @@ tags: [celebrations]
 myst:
   html_meta:
     description: "German words for religion and holidays, from die Toleranz to der Rosenmontag, and the facts behind the citizenship test questions on religion and holidays."
-    keywords: "citizenship test, religion, holidays, Religion und Feiertage, Toleranz, Kirchensteuer, Religionsunterricht, Adventszeit, Rosenmontag, Ostern, Pfingsten"
+    keywords: "religion, holidays, Religion und Feiertage, Toleranz, Kirchensteuer, Religionsunterricht, Adventszeit, Rosenmontag, Ostern, Pfingsten"
     "property=og:title": "Religion and holidays"
     "property=og:description": "German words for religion and holidays, from die Toleranz to der Rosenmontag, and the facts behind the citizenship test questions on religion and holidays."
     "property=og:type": "article"
@@ -119,7 +119,7 @@ An Weihnachten feiern viele Familien zusammen.
 Ein Brauch zu Weihnachten: Die Menschen schmücken einen Tannenbaum. Man sagt auch Weihnachtsbaum.
 : A custom at Christmas: people decorate a Christmas tree. It is also called a Weihnachtsbaum.
 
-Bei meiner Mutter steht der Tannenbaum im Wohnzimmer, und sie hängt immer ihre alten Kugeln auf.
+Bei meiner Mutter steht der Tannenbaum im Wohnzimmer und sie hängt immer ihre alten Kugeln auf.
 : At my mother's, the Christmas tree stands in the living room, and she always hangs up her old baubles.
 
 Am Rosenmontag tragen viele Menschen bunte Kostüme und Masken.

@@ -4,7 +4,7 @@ tags: [politics]
 myst:
   html_meta:
     description: "German words for the flag, the eagle and the anthem, and the facts behind the state symbol questions of the citizenship test."
-    keywords: "citizenship test, symbols, Flagge, schwarz-rot-gold, Bundesadler, Wappen, Nationalhymne, Bundesverdienstkreuz, Bundesrepublik Deutschland"
+    keywords: "symbols, Flagge, schwarz-rot-gold, Bundesadler, Wappen, Nationalhymne, Bundesverdienstkreuz, Bundesrepublik Deutschland"
     "property=og:title": "Flag, anthem and symbols"
     "property=og:description": "German words for the flag, the eagle and the anthem, and the facts behind the state symbol questions of the citizenship test."
     "property=og:type": "article"
@@ -103,7 +103,7 @@ Das ist das Wappen der Bundesrepublik.
 Im Plenarsaal des Bundestages hängt der Bundesadler an der Wand.
 : In the plenary hall of the Bundestag the Bundesadler hangs on the wall.
 
-Er ist sehr groß, und man sieht ihn bei jeder Sitzung.
+Er ist sehr groß und man sieht ihn bei jeder Sitzung.
 : It is very big and you see it at every session.
 
 Dort hängen weder die Fahne der Stadt Berlin noch der Reichsadler noch die Reichskrone.
@@ -118,7 +118,7 @@ Das ist die dritte Strophe vom Deutschlandlied.
 „Völker, hört die Signale“ und „Freude schöner Götterfunken“ sind nicht die Hymne.
 : “Völker, hört die Signale” and “Freude schöner Götterfunken” are not the anthem.
 
-Bei Länderspielen im Fußball höre ich die Hymne oft, und viele Leute singen mit.
+Bei Länderspielen im Fußball höre ich die Hymne oft und viele Leute singen mit.
 : At football internationals I often hear the anthem and many people sing along.
 
 Das Bundesverdienstkreuz ist ein Orden für besondere Leistungen.
@@ -130,7 +130,7 @@ Wer in der Politik, in der Wirtschaft, in der Kultur, im geistigen Leben oder im
 Der Bundespräsident verleiht das Bundesverdienstkreuz.
 : The Federal President awards the Bundesverdienstkreuz.
 
-Der Bundesadler ist kein Orden, und den Titel „Held der DDR“ gibt es heute nicht mehr.
+Der Bundesadler ist kein Orden und den Titel „Held der DDR“ gibt es heute nicht mehr.
 : The Bundesadler is not an order and the title “Hero of the GDR” no longer exists today.
 :::
 

@@ -4,7 +4,7 @@ tags: [family]
 myst:
   html_meta:
     description: "German words for family and marriage, from die Familie to die Scheidung, and the facts behind the citizenship test questions on family and marriage."
-    keywords: "citizenship test, family, marriage, Familie, Ehe, Standesamt, volljährig, Trennungsjahr, Scheidung, Anwalt"
+    keywords: "family, marriage, Familie, Ehe, Standesamt, volljährig, Trennungsjahr, Scheidung, Anwalt"
     "property=og:title": "Family and marriage"
     "property=og:description": "German words for family and marriage, from die Familie to die Scheidung, and the facts behind the citizenship test questions on family and marriage."
     "property=og:type": "article"
@@ -66,7 +66,7 @@ In Deutschland ist man mit 18 Jahren volljährig.
 Wer volljährig ist, entscheidet selbst, wo und mit wem er lebt.
 : Anyone who is of age decides for themselves where and with whom they live.
 
-Meine Stieftochter Lana ist erst 16. Sie ist noch nicht volljährig, und wir entscheiden vieles zusammen.
+Meine Stieftochter Lana ist erst 16. Sie ist noch nicht volljährig und wir entscheiden vieles zusammen.
 : My stepdaughter Lana is only 16. She is not yet of age and we decide many things together.
 
 Stell dir vor: Eine junge Frau ist 22 und lebt mit ihrem Freund zusammen.

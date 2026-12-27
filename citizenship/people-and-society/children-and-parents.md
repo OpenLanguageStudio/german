@@ -4,7 +4,7 @@ tags: [family]
 myst:
   html_meta:
     description: "German words for children and parents, from die Schwangerschaft to das Jugendamt, and the facts behind the citizenship test questions on children and parents."
-    keywords: "citizenship test, children, parents, Mutterschutz, Elterngeld, Erziehung, Jugendamt, Kindergarten, strafmündig"
+    keywords: "children, parents, Mutterschutz, Elterngeld, Erziehung, Jugendamt, Kindergarten, strafmündig"
     "property=og:title": "Children and parents"
     "property=og:description": "German words for children and parents, from die Schwangerschaft to das Jugendamt, and the facts behind the citizenship test questions on children and parents."
     "property=og:type": "article"

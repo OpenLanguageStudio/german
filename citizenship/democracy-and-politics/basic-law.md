@@ -4,7 +4,7 @@ tags: [politics]
 myst:
   html_meta:
     description: "German words for the Basic Law, from die Würde to die Zwangsarbeit, and the facts behind the Basic Law questions of the citizenship test."
-    keywords: "citizenship test, Basic Law, Grundgesetz, Verfassung, Artikel 1, Würde, Geldstrafe, Todesstrafe, Zwangsarbeit, Grundrecht"
+    keywords: "Basic Law, Grundgesetz, Verfassung, Artikel 1, Würde, Geldstrafe, Todesstrafe, Zwangsarbeit, Grundrecht"
     "property=og:title": "Basic Law"
     "property=og:description": "German words for the Basic Law, from die Würde to die Zwangsarbeit, and the facts behind the Basic Law questions of the citizenship test."
     "property=og:type": "article"

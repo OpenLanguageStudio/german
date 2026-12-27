@@ -36,7 +36,7 @@ lukas: Und hinten hat der Reifen keine Luft mehr.
 
 tobias: Moment, ich sehe mal nach.
 : One moment, I'll have a look.
-tobias: Also, die Bremsen sind sehr alt. Ich kann sie reparieren, und den Reifen auch.
+tobias: Also, die Bremsen sind sehr alt. Ich kann sie reparieren und den Reifen auch.
 : Right, the brakes are very old. I can repair them and the tyre too.
 lukas: Was kostet das ungefähr?
 : Roughly how much will that cost?

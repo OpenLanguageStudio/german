@@ -58,7 +58,7 @@ emilia: Klar. Manchmal kochen wir am Abend zusammen. Nur sonntagmittags bin ich 
 : Sure. Sometimes we cook together in the evening. Only on Sunday lunchtimes I'm never here: I eat at my mother's then.
 deniz: Das klingt gut. Ich hätte großes Interesse an dem Zimmer.
 : That sounds good. I'd be very interested in the room.
-emilia: Schön! Ich spreche noch mit den anderen, und ich melde mich bis Mittwoch.
+emilia: Schön! Ich spreche noch mit den anderen und ich melde mich bis Mittwoch.
 : Great! I'll talk to the others and I'll get back to you by Wednesday.
 deniz: Super, danke! Bis dann!
 : Great, thanks! See you!

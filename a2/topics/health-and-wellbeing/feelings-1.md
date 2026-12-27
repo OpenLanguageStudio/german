@@ -77,7 +77,7 @@ Manche Kinder haben Angst vor der Spritze.
 Ein kleiner Junge hat heute laut geweint.
 : A little boy cried loudly today.
 
-Er hat fünf Minuten geweint, und dann hat er wieder gelacht.
+Er hat fünf Minuten geweint und dann hat er wieder gelacht.
 : He cried for five minutes and then he was laughing again.
 
 Ich habe keine Angst vor Blut.
@@ -164,7 +164,7 @@ Aber ich rege mich eben schnell auf.
 Über kleine Dinge habe ich mich früher mehr aufgeregt.
 : I used to get more worked up about little things.
 
-Am Abend war alles wieder gut, und Lana hatte wieder gute Laune.
+Am Abend war alles wieder gut und Lana hatte wieder gute Laune.
 : By the evening everything was fine again and Lana was in a good mood again.
 
 Bei schlechter Laune hilft ein Stück Kuchen von Maria.
@@ -203,7 +203,7 @@ Am Anfang in Berlin war ich oft traurig.
 Dieses Gefühl kenne ich noch gut.
 : I still know that feeling well.
 
-Heute ist Berlin mein Zuhause, und das ist ein schönes Gefühl.
+Heute ist Berlin mein Zuhause und das ist ein schönes Gefühl.
 : Today Berlin is my home and that's a lovely feeling.
 
 Ich bin froh, dass ich hier so gute Freunde habe.

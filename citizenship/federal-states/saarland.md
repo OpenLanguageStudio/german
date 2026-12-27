@@ -4,7 +4,7 @@ tags: [regions, politics]
 myst:
   html_meta:
     description: "German words for the state of Saarland, from das Saarland to der Landtag, and the facts behind the citizenship test questions on Saarland."
-    keywords: "citizenship test, Saarland, Saarbrücken, Löwe, Adler, Kreuz, Landtag, Landkreis, Landeszentrale für politische Bildung"
+    keywords: "Saarland, Saarbrücken, Löwe, Adler, Kreuz, Landtag, Landkreis, Landeszentrale für politische Bildung"
     "property=og:title": "Saarland"
     "property=og:description": "German words for the state of Saarland, from das Saarland to der Landtag, and the facts behind the citizenship test questions on Saarland."
     "property=og:type": "article"

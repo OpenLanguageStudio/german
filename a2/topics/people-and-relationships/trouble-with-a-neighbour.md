@@ -32,7 +32,7 @@ max: Guten Tag, Herr Schmitt. Ja, natürlich. Es geht um gestern Abend, oder?
 : Hello, Mr Schmitt. Yes, of course. It's about last night, isn't it?
 tobias: Genau. Es war sehr laut bei Ihnen, bis zwei Uhr nachts.
 : Exactly. It was very loud at your place, until two in the morning.
-max: Es tut mir wirklich leid, dass es so laut war. Wir hatten einen Spieleabend, und es ist spät geworden.
+max: Es tut mir wirklich leid, dass es so laut war. Wir hatten einen Spieleabend und es ist spät geworden.
 : I'm really sorry it was so loud. We had a board-game evening and it got late.
 
 tobias: Ich musste heute um vier aufstehen. Samstags gehe ich immer angeln.

@@ -4,7 +4,7 @@ tags: [regions, politics]
 myst:
   html_meta:
     description: "German words for the state of Berlin, from der Stadtstaat to der Regierende Bürgermeister, and the facts behind the citizenship test questions on Berlin."
-    keywords: "citizenship test, Berlin, Stadtstaat, Abgeordnetenhaus, Senat, Regierende Bürgermeister, Bezirk, Landeszentrale für politische Bildung"
+    keywords: "Berlin, Stadtstaat, Abgeordnetenhaus, Senat, Regierende Bürgermeister, Bezirk, Landeszentrale für politische Bildung"
     "property=og:title": "Berlin"
     "property=og:description": "German words for the state of Berlin, from der Stadtstaat to der Regierende Bürgermeister, and the facts behind the citizenship test questions on Berlin."
     "property=og:type": "article"
@@ -104,7 +104,7 @@ Jeder Bezirk hat eine Bezirksverordnetenversammlung.
 Bei dieser Kommunalwahl darf man in Berlin schon mit 16 Jahren wählen.
 : In this local election you can already vote in Berlin at 16.
 
-Ich wohne in Kreuzberg, und mit 16 habe ich zum ersten Mal gewählt.
+Ich wohne in Kreuzberg und mit 16 habe ich zum ersten Mal gewählt.
 : I live in Kreuzberg and I voted for the first time at 16.
 
 Wer sich über Politik informieren möchte, geht zur Landeszentrale für politische Bildung.

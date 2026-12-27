@@ -4,7 +4,7 @@ tags: [history, politics]
 myst:
   html_meta:
     description: "German words for European unification, from der Frieden to das Europäische Parlament, and the facts behind the EU questions of the citizenship test."
-    keywords: "citizenship test, European unification, europäische Einigung, Europäische Union, Römischen Verträge, EWG, Europawahl, Europäische Parlament, Straßburg, Verdun"
+    keywords: "European unification, europäische Einigung, Europäische Union, Römischen Verträge, EWG, Europawahl, Europäische Parlament, Straßburg, Verdun"
     "property=og:title": "European unification"
     "property=og:description": "German words for European unification, from der Frieden to das Europäische Parlament, and the facts behind the EU questions of the citizenship test."
     "property=og:type": "article"

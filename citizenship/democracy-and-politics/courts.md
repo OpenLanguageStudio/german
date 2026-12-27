@@ -4,7 +4,7 @@ tags: [politics]
 myst:
   html_meta:
     description: "German words for courts, from der Richter to das Bundesverfassungsgericht, and the facts behind the court and law questions of the citizenship test."
-    keywords: "citizenship test, courts, Gericht, Bundesverfassungsgericht, Richter, Schöffe, Rechtsanwalt, Prozess, Anklage, Urteil"
+    keywords: "courts, Gericht, Bundesverfassungsgericht, Richter, Schöffe, Rechtsanwalt, Prozess, Anklage, Urteil"
     "property=og:title": "Courts and the law"
     "property=og:description": "German words for courts, from der Richter to das Bundesverfassungsgericht, and the facts behind the court and law questions of the citizenship test."
     "property=og:type": "article"

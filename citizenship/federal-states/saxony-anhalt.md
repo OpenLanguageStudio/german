@@ -4,7 +4,7 @@ tags: [regions, politics]
 myst:
   html_meta:
     description: "German words for the state of Saxony-Anhalt, from der Bär to die Landeszentrale, and the facts behind the citizenship test questions on Saxony-Anhalt."
-    keywords: "citizenship test, Sachsen-Anhalt, Magdeburg, Bär, Mauer, Landtag, Börde, Kommunalwahl, Landeszentrale für politische Bildung"
+    keywords: "Sachsen-Anhalt, Magdeburg, Bär, Mauer, Landtag, Börde, Kommunalwahl, Landeszentrale für politische Bildung"
     "property=og:title": "Sachsen-Anhalt"
     "property=og:description": "German words for the state of Saxony-Anhalt, from der Bär to die Landeszentrale, and the facts behind the citizenship test questions on Saxony-Anhalt."
     "property=og:type": "article"

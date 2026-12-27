@@ -4,7 +4,7 @@ tags: [history, politics]
 myst:
   html_meta:
     description: "German words for East Germany, from die Planwirtschaft to die Mauer, and the facts behind the GDR questions of the citizenship test."
-    keywords: "citizenship test, East Germany, GDR, DDR, SED, Planwirtschaft, Warschauer Pakt, Eiserner Vorhang, Stasi, Mauer, Volksaufstand, Vertragsarbeiter"
+    keywords: "East Germany, GDR, DDR, SED, Planwirtschaft, Warschauer Pakt, Eiserner Vorhang, Stasi, Mauer, Volksaufstand, Vertragsarbeiter"
     "property=og:title": "East Germany (GDR)"
     "property=og:description": "German words for East Germany, from die Planwirtschaft to die Mauer, and the facts behind the GDR questions of the citizenship test."
     "property=og:type": "article"

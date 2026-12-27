@@ -88,7 +88,7 @@ Ohne mein Wörterbuch bin ich nie aus dem Haus gegangen.
 Am Nachmittag saß ich oft in der Bibliothek.
 : In the afternoons I often sat in the library.
 
-In der Bibliothek war es ruhig, und die Bücher waren kostenlos.
+In der Bibliothek war es ruhig und die Bücher waren kostenlos.
 : The library was quiet and the books were free.
 
 Für viele Studenten ist die Bibliothek wie ein zweites Zuhause.
@@ -169,7 +169,7 @@ Wie spricht man dieses Wort aus?
 Das Wort Eichhörnchen kann fast niemand richtig aussprechen.
 : Almost nobody can pronounce the word Eichhörnchen properly.
 
-Ich spreche es langsam aus, und alle sprechen es nach.
+Ich spreche es langsam aus und alle sprechen es nach.
 : I say it slowly and everyone repeats it after me.
 
 Meine Freundin Lina hat in meinem Kurs Deutsch gelernt.

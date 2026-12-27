@@ -5,7 +5,7 @@ skills: [a2-get-things-done]
 myst:
   html_meta:
     description: "A2 writing: asking for advice in a forum in German. Hat jemand Erfahrung mit, Kennt jemand, Danke im Voraus, and the reply Ich hatte das gleiche Problem."
-    keywords: "german, a2, writing, forum post, hat jemand erfahrung, danke im voraus, kennt jemand"
+    keywords: "a2, writing, forum post, hat jemand erfahrung, danke im voraus, kennt jemand"
     "property=og:title": "Asking for advice online"
     "property=og:description": "A2 writing: asking for advice in a forum in German. Hat jemand Erfahrung mit, Kennt jemand, Danke im Voraus, and the reply Ich hatte das gleiche Problem."
     "property=og:type": "article"

@@ -42,7 +42,7 @@ arun: Um das Turnier am Samstag. Es fängt eine Stunde früher an, schon um neun
 arun: Und ich wollte fragen, ob Jonas ein zweites Schachbrett mitbringen kann.
 : And I wanted to ask if Jonas can bring a second chessboard.
 
-lukas: Also: Samstag um neun, und ein zweites Schachbrett. Soll er Sie zurückrufen?
+lukas: Also: Samstag um neun und ein zweites Schachbrett. Soll er Sie zurückrufen?
 : So: Saturday at nine and a second chessboard. Should he call you back?
 arun: Ja, bitte, heute noch. Er hat meine Nummer.
 : Yes, please, today if possible. He has my number.
@@ -66,7 +66,7 @@ lukas: Du sollst ihn heute noch zurückrufen. Bis später!
 ## What to listen for
 
 - *Kann ich etwas ausrichten?* is the offer that turns a missed call into a message.
-- *Also: Samstag um neun, und ein zweites Schachbrett.* reads the message back, so nothing is lost before Jonas hears it.
+- *Also: Samstag um neun und ein zweites Schachbrett.* reads the message back, so nothing is lost before Jonas hears it.
 - *Er hat gesagt, dass das Turnier am Samstag schon um neun anfängt.* passes on what the caller said, starting with who said it.
 - *Du sollst ihn heute noch zurückrufen.* passes on what the caller wants Jonas to do.
 

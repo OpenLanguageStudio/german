@@ -5,7 +5,7 @@ tags: [demonstrative article, question word]
 myst:
   html_meta:
     description: "German dieser and welcher at A1: this and which, their shared endings in every case, and how a question with welcher gets an answer with dieser."
-    keywords: "dieser diese dieses, this, which, demonstrativartikel"
+    keywords: "dieser diese dieses, this, which"
     "property=og:title": "dieser & welcher: this & which"
     "property=og:description": "German dieser and welcher at A1: this and which, their shared endings in every case, and how a question with welcher gets an answer with dieser."
     "property=og:type": "article"

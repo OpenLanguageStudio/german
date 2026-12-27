@@ -4,7 +4,7 @@ tags: [history, politics]
 myst:
   html_meta:
     description: "German words for the Nazi dictatorship, from der Nationalsozialismus to der Widerstand, and the facts behind the 1933 to 1945 questions of the citizenship test."
-    keywords: "citizenship test, Nazi dictatorship, NS-Diktatur, Nationalsozialismus, Reichskanzler, Diktatur, Pressezensur, Holocaust, Novemberpogrome, Widerstand, Stauffenberg"
+    keywords: "Nazi dictatorship, NS-Diktatur, Nationalsozialismus, Reichskanzler, Diktatur, Pressezensur, Holocaust, Novemberpogrome, Widerstand, Stauffenberg"
     "property=og:title": "Nazi dictatorship"
     "property=og:description": "German words for the Nazi dictatorship, from der Nationalsozialismus to der Widerstand, and the facts behind the 1933 to 1945 questions of the citizenship test."
     "property=og:type": "article"

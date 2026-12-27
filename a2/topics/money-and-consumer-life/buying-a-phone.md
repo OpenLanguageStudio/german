@@ -44,7 +44,7 @@ lina: Was ist der Unterschied zwischen den beiden?
 : What's the difference between the two?
 deniz: Das schwarze ist etwas teurer, aber die Kamera ist viel besser.
 : The black one is a bit more expensive, but the camera is much better.
-deniz: Das blaue ist billiger, und der Akku ist genauso gut.
+deniz: Das blaue ist billiger und der Akku ist genauso gut.
 : The blue one is cheaper and the battery is just as good.
 
 lina: Welches ist leichter? Ich nehme das Handy auch zum Laufen mit.
@@ -67,7 +67,7 @@ lina: Super, danke für die Beratung!
 ## What to listen for
 
 - *Der Akku sollte lange halten.* names her main need before any model comes up, so the assistant can choose for her.
-- *Das blaue ist billiger, und der Akku ist genauso gut.* compares the two models on price and battery in one breath.
+- *Das blaue ist billiger und der Akku ist genauso gut.* compares the two models on price and battery in one breath.
 - *Welches ist leichter?* asks for the one comparison Lina cares about and the answer adds a second one with *nicht so groß wie*.
 - *Hm, das blaue gefällt mir besser.* decides with a personal taste, the soft way to choose between two things.
 

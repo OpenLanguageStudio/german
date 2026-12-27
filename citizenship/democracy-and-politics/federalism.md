@@ -4,7 +4,7 @@ tags: [politics]
 myst:
   html_meta:
     description: "German words for Bund, Länder and Kommunen, from das Bundesland to der Bundesrat, and the facts behind the federalism questions of the citizenship test."
-    keywords: "citizenship test, federalism, Föderalismus, Bundesland, Bundesrat, Landtag, Ministerpräsident, Kommune, Schulpolitik, Grundgesetz"
+    keywords: "federalism, Föderalismus, Bundesland, Bundesrat, Landtag, Ministerpräsident, Kommune, Schulpolitik, Grundgesetz"
     "property=og:title": "Federalism"
     "property=og:description": "German words for Bund, Länder and Kommunen, from das Bundesland to der Bundesrat, and the facts behind the federalism questions of the citizenship test."
     "property=og:type": "article"
@@ -63,7 +63,7 @@ Deutschland ist in Bund, Länder und Kommunen gegliedert.
 Diese Ordnung heißt Föderalismus.
 : This order is called federalism.
 
-Ich bin in Sachsen zur Schule gegangen. Lana geht in Berlin aufs Gymnasium, und vieles ist anders.
+Ich bin in Sachsen zur Schule gegangen. Lana geht in Berlin aufs Gymnasium und vieles ist anders.
 : I went to school in Saxony. Lana goes to a Gymnasium in Berlin and a lot is different.
 
 Jedes Bundesland hat eine eigene Regierung. Das ist die Landesregierung.

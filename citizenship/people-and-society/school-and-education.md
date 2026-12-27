@@ -4,7 +4,7 @@ tags: [languages and learning]
 myst:
   html_meta:
     description: "German words for school, from die Schulpflicht to die Volkshochschule, and the facts behind the citizenship test questions on school and education."
-    keywords: "citizenship test, school, education, Schulpflicht, Anwesenheitspflicht, Abitur, Abendgymnasium, Volkshochschule, Weiterbildung"
+    keywords: "school, education, Schulpflicht, Anwesenheitspflicht, Abitur, Abendgymnasium, Volkshochschule, Weiterbildung"
     "property=og:title": "School and education"
     "property=og:description": "German words for school, from die Schulpflicht to die Volkshochschule, and the facts behind the citizenship test questions on school and education."
     "property=og:type": "article"

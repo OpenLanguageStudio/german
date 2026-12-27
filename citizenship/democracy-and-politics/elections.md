@@ -4,7 +4,7 @@ tags: [politics]
 myst:
   html_meta:
     description: "German words for elections, from die Erststimme to die Fünf-Prozent-Hürde, and the facts behind the election questions of the citizenship test."
-    keywords: "citizenship test, elections, Wahlen, Bundestagswahl, Erststimme, Zweitstimme, Fünf-Prozent-Hürde, Wahlrecht, Briefwahl, Koalition, Fraktion"
+    keywords: "elections, Wahlen, Bundestagswahl, Erststimme, Zweitstimme, Fünf-Prozent-Hürde, Wahlrecht, Briefwahl, Koalition, Fraktion"
     "property=og:title": "Elections"
     "property=og:description": "German words for elections, from die Erststimme to die Fünf-Prozent-Hürde, and the facts behind the election questions of the citizenship test."
     "property=og:type": "article"
@@ -80,7 +80,7 @@ Wer wählen darf, hat das aktive Wahlrecht.
 Die Wahlen in Deutschland sind frei, gleich und geheim.
 : Elections in Germany are free, equal and secret.
 
-Die Wahl ist frei: Niemand darf mich zwingen, und ich entscheide selbst, ob und wen ich wähle.
+Die Wahl ist frei: Niemand darf mich zwingen und ich entscheide selbst, ob und wen ich wähle.
 : The election is free: nobody may force me and I decide for myself whether and whom I vote for.
 
 Die Wahl ist geheim: Niemand sieht, wo ich mein Kreuz mache.

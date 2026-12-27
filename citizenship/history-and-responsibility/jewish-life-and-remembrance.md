@@ -4,7 +4,7 @@ tags: [history, politics]
 myst:
   html_meta:
     description: "German words for Jewish life and remembrance, from die Synagoge to der Stolperstein, and the facts behind the questions of the citizenship test."
-    keywords: "citizenship test, Jewish life and remembrance, jüdisches Leben, Synagoge, Gedenktag, Stolperstein, Kniefall, Antisemitismus, Verantwortung, Holocaustleugnung, Israel"
+    keywords: "Jewish life and remembrance, jüdisches Leben, Synagoge, Gedenktag, Stolperstein, Kniefall, Antisemitismus, Verantwortung, Holocaustleugnung, Israel"
     "property=og:title": "Jewish life and remembrance"
     "property=og:description": "German words for Jewish life and remembrance, from die Synagoge to der Stolperstein, and the facts behind the questions of the citizenship test."
     "property=og:type": "article"

@@ -4,7 +4,7 @@ tags: [travel, politics]
 myst:
   html_meta:
     description: "German words for Germany in Europe, from das Nachbarland to der Euro, and the facts behind the Europe questions of the citizenship test."
-    keywords: "citizenship test, Germany in Europe, Deutschland in Europa, Nachbarländer, Österreich, Mitgliedstaaten, Europaflagge, Schengener Abkommen, Passkontrolle, Euro, Bargeld"
+    keywords: "Germany in Europe, Deutschland in Europa, Nachbarländer, Österreich, Mitgliedstaaten, Europaflagge, Schengener Abkommen, Passkontrolle, Euro, Bargeld"
     "property=og:title": "Germany in Europe"
     "property=og:description": "German words for Germany in Europe, from das Nachbarland to der Euro, and the facts behind the Europe questions of the citizenship test."
     "property=og:type": "article"

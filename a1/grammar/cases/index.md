@@ -2,7 +2,7 @@
 myst:
   html_meta:
     description: "German cases at A1: what a case is, why German needs cases, and how the article changes in the nominative, accusative and dative."
-    keywords: "kasus, german cases, nominative, accusative, dative"
+    keywords: "kasus, nominative, accusative, dative"
 html_theme.sidebar_secondary.remove:
 ---
 

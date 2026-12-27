@@ -4,7 +4,7 @@ tags: [formal]
 myst:
   html_meta:
     description: "German words for offices and everyday law, from das Einwohnermeldeamt to die Muttersprache, and the facts behind the citizenship test questions on them."
-    keywords: "citizenship test, offices, everyday law, Einwohnermeldeamt, Polizei, Widerspruch, Einspruch, Steuerbescheid, reklamieren, Führerschein"
+    keywords: "offices, everyday law, Einwohnermeldeamt, Polizei, Widerspruch, Einspruch, Steuerbescheid, reklamieren, Führerschein"
     "property=og:title": "Offices and everyday law"
     "property=og:description": "German words for offices and everyday law, from das Einwohnermeldeamt to die Muttersprache, and the facts behind the citizenship test questions on them."
     "property=og:type": "article"
@@ -115,7 +115,7 @@ Man muss schnell handeln: Meistens hat man nur einen Monat Zeit.
 Nicht nur bei Ämtern kann etwas schiefgehen, auch im Laden.
 : Things can go wrong not only at offices, but also in a shop.
 
-Ich habe einen Fernseher gekauft, und zu Hause war er kaputt.
+Ich habe einen Fernseher gekauft und zu Hause war er kaputt.
 : I bought a television and at home it was broken.
 
 Da kann man den Fernseher reklamieren.

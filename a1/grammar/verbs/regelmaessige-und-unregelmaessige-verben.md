@@ -5,7 +5,7 @@ tags: [regular verb, irregular verb, present tense]
 myst:
   html_meta:
     description: "German regular and irregular verbs at A1: the present tense endings, and the vowel changes a to ä, e to i and e to ie in the du and er forms."
-    keywords: "german regular verbs, german irregular verbs, present tense, verb endings, fahren fährt, sprechen spricht, sehen sieht"
+    keywords: "present tense"
     "property=og:title": "Regelmäßige & unregelmäßige Verben: Regular & irregular verbs"
     "property=og:description": "German regular and irregular verbs at A1: the present tense endings, and the vowel changes a to ä, e to i and e to ie in the du and er forms."
     "property=og:type": "article"

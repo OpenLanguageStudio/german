@@ -5,7 +5,7 @@ tags: [separable verb, sentence bracket]
 myst:
   html_meta:
     description: "German separable verbs at A1: why aufstehen becomes Ich stehe auf, and why the verb stays whole after a modal verb."
-    keywords: "german separable verbs, trennbare verben, aufstehen, anrufen, einkaufen, prefix"
+    keywords: "trennbare verben, aufstehen, anrufen, einkaufen, prefix"
     "property=og:title": "Trennbare Verben: Separable verbs"
     "property=og:description": "German separable verbs at A1: why aufstehen becomes Ich stehe auf, and why the verb stays whole after a modal verb."
     "property=og:type": "article"

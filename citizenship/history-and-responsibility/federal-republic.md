@@ -4,7 +4,7 @@ tags: [history, work]
 myst:
   html_meta:
     description: "German words for the early Federal Republic, from die Gründung to das Wirtschaftswunder, and the facts behind its citizenship test questions."
-    keywords: "citizenship test, early Federal Republic, Bundesrepublik, Gründung, Adenauer, Wirtschaftswunder, Gastarbeiter, Anwerbeabkommen, Ostverträge, Willy Brandt"
+    keywords: "early Federal Republic, Bundesrepublik, Gründung, Adenauer, Wirtschaftswunder, Gastarbeiter, Anwerbeabkommen, Ostverträge, Willy Brandt"
     "property=og:title": "The early Federal Republic"
     "property=og:description": "German words for the early Federal Republic, from die Gründung to das Wirtschaftswunder, and the facts behind its citizenship test questions."
     "property=og:type": "article"

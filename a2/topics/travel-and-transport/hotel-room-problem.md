@@ -37,7 +37,7 @@ sam: Die Dusche ist kalt. Es gibt kein warmes Wasser.
 
 deniz: Kein warmes Wasser? Hm, das ist komisch.
 : No hot water? Hmm, that's strange.
-sam: Und ich kann das Fenster nicht zumachen. Es ist ziemlich laut im Zimmer, und kalt.
+sam: Und ich kann das Fenster nicht zumachen. Es ist ziemlich laut im Zimmer und kalt.
 : And I can't close the window. It's quite noisy in the room and cold.
 deniz: Einen Moment, bitte, ich sehe nach.
 : One moment, please, I'll check.

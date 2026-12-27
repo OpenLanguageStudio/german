@@ -4,7 +4,7 @@ tags: [politics]
 myst:
   html_meta:
     description: "German words for political parties, from die Union to die Ampelkoalition, and the facts behind the party questions of the citizenship test."
-    keywords: "citizenship test, parties, Parteien, CDU, CSU, SPD, FDP, Ampelkoalition, verfassungswidrig, Verbot, Fraktion"
+    keywords: "parties, Parteien, CDU, CSU, SPD, FDP, Ampelkoalition, verfassungswidrig, Verbot, Fraktion"
     "property=og:title": "Political parties"
     "property=og:description": "German words for political parties, from die Union to die Ampelkoalition, and the facts behind the party questions of the citizenship test."
     "property=og:type": "article"

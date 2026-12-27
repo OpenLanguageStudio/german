@@ -4,7 +4,7 @@ tags: [history, politics]
 myst:
   html_meta:
     description: "German words for 1989 and 1990, from die Montagsdemonstration to die Wiedervereinigung, and the facts behind the unity questions of the citizenship test."
-    keywords: "citizenship test, peaceful revolution and unity, Montagsdemonstration, Wende, Maueröffnung, Wiedervereinigung, Beitritt, Tag der Deutschen Einheit, Helmut Kohl, Bundesländer"
+    keywords: "peaceful revolution and unity, Montagsdemonstration, Wende, Maueröffnung, Wiedervereinigung, Beitritt, Tag der Deutschen Einheit, Helmut Kohl, Bundesländer"
     "property=og:title": "Peaceful revolution and unity"
     "property=og:description": "German words for 1989 and 1990, from die Montagsdemonstration to die Wiedervereinigung, and the facts behind the unity questions of the citizenship test."
     "property=og:type": "article"

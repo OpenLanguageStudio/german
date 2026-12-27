@@ -57,7 +57,7 @@ myst:
 Ich studiere Informatik an der TU und mache gerade meinen Master.
 : I study computer science at the TU and I'm doing my master's at the moment.
 
-Nächstes Jahr bin ich fertig, und dann brauche ich einen richtigen Job.
+Nächstes Jahr bin ich fertig und dann brauche ich einen richtigen Job.
 : Next year I'll be finished and then I need a proper job.
 
 Im Moment arbeite ich als Werkstudent bei Anpfiff.
@@ -90,7 +90,7 @@ Die Stelle ist perfekt für mich.
 In der Anzeige steht: Wir suchen Bewerber mit guten Englischkenntnissen.
 : The advert says: we're looking for applicants with good English.
 
-Meine Kenntnisse in Englisch sind gut, und Polnisch verstehe ich auch.
+Meine Kenntnisse in Englisch sind gut und Polnisch verstehe ich auch.
 : My English is good and I understand Polish too.
 
 Zwei Jahre Erfahrung als Werkstudent habe ich auch schon.

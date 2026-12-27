@@ -4,7 +4,7 @@ tags: [work]
 myst:
   html_meta:
     description: "German words for work and the economy, from die Wirtschaft to die Gaststättenerlaubnis, and the facts behind the citizenship test questions on work."
-    keywords: "citizenship test, work, economy, Arbeit, Wirtschaft, soziale Marktwirtschaft, Gewerkschaft, Betriebsrat, Kündigungsfrist, Arbeitsgericht, Gaststättenerlaubnis"
+    keywords: "work, economy, Arbeit, Wirtschaft, soziale Marktwirtschaft, Gewerkschaft, Betriebsrat, Kündigungsfrist, Arbeitsgericht, Gaststättenerlaubnis"
     "property=og:title": "Work and the economy"
     "property=og:description": "German words for work and the economy, from die Wirtschaft to die Gaststättenerlaubnis, and the facts behind the citizenship test questions on work."
     "property=og:type": "article"
@@ -87,7 +87,7 @@ Nur wenige Menschen sind selbstständig.
 Ich bin angestellt, bei einer Firma in Adlershof.
 : I am employed, at a company in Adlershof.
 
-Mein Arbeitgeber bezahlt mir jeden Monat ein Gehalt, und ich verdiene gut.
+Mein Arbeitgeber bezahlt mir jeden Monat ein Gehalt und ich verdiene gut.
 : My employer pays me a salary every month and I earn well.
 
 Man hat die besten Chancen auf einen gut bezahlten Arbeitsplatz, wenn man gut ausgebildet ist.
@@ -126,7 +126,7 @@ Wer seinen Arbeitsvertrag beenden will, muss kündigen.
 Dabei muss man die Kündigungsfrist beachten.
 : In doing so, you have to respect the notice period.
 
-Eine Frau bekommt ein Kind, und ihr Chef weiß das. Das darf nicht der Grund für eine Kündigung sein.
+Eine Frau bekommt ein Kind und ihr Chef weiß das. Das darf nicht der Grund für eine Kündigung sein.
 : A woman is having a child and her boss knows it. That must not be the reason for a dismissal.
 
 Manchmal kündigt ein Chef zu Unrecht. Eine solche Kündigung ist ungerecht.

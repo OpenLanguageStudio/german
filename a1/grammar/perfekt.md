@@ -5,7 +5,7 @@ tags: [Perfekt, past participle, Präteritum]
 myst:
   html_meta:
     description: "The German Perfekt at A1: the spoken past with haben or sein and the past participle, and war and hatte, the spoken past of sein and haben."
-    keywords: "german perfekt, past tense, spoken past, haben, sein, war, hatte, past participle"
+    keywords: "past tense, haben, sein, war, hatte, past participle"
     "property=og:title": "Perfekt: Perfekt tense"
     "property=og:description": "The German Perfekt at A1: the spoken past with haben or sein and the past participle, and war and hatte, the spoken past of sein and haben."
     "property=og:type": "article"

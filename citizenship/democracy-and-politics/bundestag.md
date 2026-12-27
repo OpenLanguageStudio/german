@@ -4,7 +4,7 @@ tags: [politics]
 myst:
   html_meta:
     description: "German words for the Bundestag, from das Parlament to die Opposition, and the facts behind the Bundestag questions of the citizenship test."
-    keywords: "citizenship test, Bundestag, Parlament, Abgeordnete, Opposition, Fraktion, Bundestagspräsident, Reichstagsgebäude, Gesetz, Kabinett"
+    keywords: "Bundestag, Parlament, Abgeordnete, Opposition, Fraktion, Bundestagspräsident, Reichstagsgebäude, Gesetz, Kabinett"
     "property=og:title": "Bundestag"
     "property=og:description": "German words for the Bundestag, from das Parlament to die Opposition, and the facts behind the Bundestag questions of the citizenship test."
     "property=og:type": "article"

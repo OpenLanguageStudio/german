@@ -33,16 +33,16 @@ roman: Nicht wirklich. Ich hatte eine furchtbare Woche.
 : Not really. I've had a terrible week.
 emilia: Oh nein! Erzähl mal, was ist passiert?
 : Oh no! Tell me, what happened?
-roman: Am Samstag war ich am Müggelsee, und meine Kamera ist ins Wasser gefallen.
+roman: Am Samstag war ich am Müggelsee und meine Kamera ist ins Wasser gefallen.
 : On Saturday I was at the Müggelsee and my camera fell into the water.
 
 emilia: Im Ernst? Doch nicht die alte Kamera von deinem Opa?
 : Seriously? Not your grandfather's old camera?
-roman: Nein, zum Glück nicht. Aber meine beste, und der Film war noch drin.
+roman: Nein, zum Glück nicht. Aber meine beste und der Film war noch drin.
 : No, luckily not. But my best one and the film was still inside.
 emilia: So ein Pech! Wie ist das passiert?
 : What bad luck! How did that happen?
-roman: Der Stein war nass, und ich bin gefallen. Mir geht's gut, aber die Kamera ist kaputt.
+roman: Der Stein war nass und ich bin gefallen. Mir geht's gut, aber die Kamera ist kaputt.
 : The stone was wet and I fell. I'm fine, but the camera is broken.
 
 emilia: Das tut mir leid. Und nächste Woche fahren wir doch nach Wien.

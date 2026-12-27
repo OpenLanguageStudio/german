@@ -4,7 +4,7 @@ tags: [regions, politics]
 myst:
   html_meta:
     description: "German words for the state of North Rhine-Westphalia, from die Welle to die Rose, and the facts behind the citizenship test questions on North Rhine-Westphalia."
-    keywords: "citizenship test, Nordrhein-Westfalen, Düsseldorf, Welle, Pferd, Rose, Landtag, Landkreis, Landeszentrale für politische Bildung"
+    keywords: "Nordrhein-Westfalen, Düsseldorf, Welle, Pferd, Rose, Landtag, Landkreis, Landeszentrale für politische Bildung"
     "property=og:title": "Nordrhein-Westfalen"
     "property=og:description": "German words for the state of North Rhine-Westphalia, from die Welle to die Rose, and the facts behind the citizenship test questions on North Rhine-Westphalia."
     "property=og:type": "article"
@@ -60,7 +60,7 @@ Es liegt im Westen von Deutschland.
 Es grenzt an die Niederlande und an Belgien.
 : It borders the Netherlands and Belgium.
 
-Hier fließt der Rhein, und hier liegt das Ruhrgebiet.
+Hier fließt der Rhein und hier liegt das Ruhrgebiet.
 : The Rhine flows here and the Ruhr area is here.
 
 Nordrhein-Westfalen hat die meisten Einwohner von allen Bundesländern.

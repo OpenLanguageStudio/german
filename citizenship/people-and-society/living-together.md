@@ -4,7 +4,7 @@ tags: [home]
 myst:
   html_meta:
     description: "German words for living together, from der Nachbar to die Gleichbehandlung, and the facts behind the citizenship test questions on living together."
-    keywords: "citizenship test, living together, Zusammenleben, Einwohner, Hausordnung, Nachtruhe, Ehrenamt, Diskriminierung, Gleichbehandlung, Nachbar"
+    keywords: "living together, Zusammenleben, Einwohner, Hausordnung, Nachtruhe, Ehrenamt, Diskriminierung, Gleichbehandlung, Nachbar"
     "property=og:title": "Living together"
     "property=og:description": "German words for living together, from der Nachbar to die Gleichbehandlung, and the facts behind the citizenship test questions on living together."
     "property=og:type": "article"

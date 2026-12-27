@@ -4,7 +4,7 @@ tags: [regions, politics]
 myst:
   html_meta:
     description: "German words for the state of Lower Saxony, from das Pferd to der Ministerpräsident, and the facts behind the citizenship test questions on Niedersachsen."
-    keywords: "citizenship test, Niedersachsen, Lower Saxony, Hannover, Landtag, Ministerpräsident, Pferd, Ammerland, Landkreis, Landeszentrale für politische Bildung"
+    keywords: "Niedersachsen, Lower Saxony, Hannover, Landtag, Ministerpräsident, Pferd, Ammerland, Landkreis, Landeszentrale für politische Bildung"
     "property=og:title": "Lower Saxony"
     "property=og:description": "German words for the state of Lower Saxony, from das Pferd to der Ministerpräsident, and the facts behind the citizenship test questions on Niedersachsen."
     "property=og:type": "article"
@@ -53,7 +53,7 @@ myst:
 Niedersachsen liegt im Nordwesten von Deutschland.
 : Lower Saxony lies in the north-west of Germany.
 
-Im Norden liegt die Nordsee, und im Westen ist die Grenze zu den Niederlanden.
+Im Norden liegt die Nordsee und im Westen ist die Grenze zu den Niederlanden.
 : In the north is the North Sea and in the west is the border with the Netherlands.
 
 Mitten in Niedersachsen liegt das Bundesland Bremen.

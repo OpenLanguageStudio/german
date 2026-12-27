@@ -4,7 +4,7 @@ tags: [regions, politics]
 myst:
   html_meta:
     description: "German words for the state of Saxony, from der Freistaat to die Landeszentrale, and the facts behind the citizenship test questions on Saxony."
-    keywords: "citizenship test, Sachsen, Freistaat, Dresden, Rautenkranz, Landtag, Vogtlandkreis, Kommunalwahl, Landeszentrale für politische Bildung"
+    keywords: "Sachsen, Freistaat, Dresden, Rautenkranz, Landtag, Vogtlandkreis, Kommunalwahl, Landeszentrale für politische Bildung"
     "property=og:title": "Sachsen"
     "property=og:description": "German words for the state of Saxony, from der Freistaat to die Landeszentrale, and the facts behind the citizenship test questions on Saxony."
     "property=og:type": "article"

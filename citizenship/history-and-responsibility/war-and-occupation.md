@@ -4,7 +4,7 @@ tags: [history]
 myst:
   html_meta:
     description: "German words for war and occupation, from der Weltkrieg to die Luftbrücke, and the facts behind the 1945 and Berlin questions of the citizenship test."
-    keywords: "citizenship test, war and occupation, Krieg und Besatzung, Weltkrieg, Kapitulation, Besatzungszone, Alliierte, Luftbrücke, Berlin-Blockade"
+    keywords: "war and occupation, Krieg und Besatzung, Weltkrieg, Kapitulation, Besatzungszone, Alliierte, Luftbrücke, Berlin-Blockade"
     "property=og:title": "War and occupation"
     "property=og:description": "German words for war and occupation, from der Weltkrieg to die Luftbrücke, and the facts behind the 1945 and Berlin questions of the citizenship test."
     "property=og:type": "article"
@@ -107,7 +107,7 @@ Im Süden lag die amerikanische Zone, im Südwesten die französische Zone.
 Die Hauptstadt Berlin lag mitten in der sowjetischen Zone.
 : The capital Berlin lay in the middle of the Soviet zone.
 
-Auch Berlin teilten die Alliierten auf, und zwar in vier Sektoren.
+Auch Berlin teilten die Alliierten auf und zwar in vier Sektoren.
 : The Allies also divided Berlin, into four sectors.
 
 Aus den drei westlichen Sektoren wurde West-Berlin.

@@ -52,7 +52,7 @@ sam: Okay. Wie komme ich zu Gate D zwölf?
 : Okay. How do I get to Gate D twelve?
 max: Hier geradeaus und dann rechts. Das sind ungefähr zehn Minuten zu Fuß.
 : Straight on here and then right. It's about ten minutes on foot.
-sam: Habe ich das richtig verstanden: D zwölf, und jetzt eine Stunde später?
+sam: Habe ich das richtig verstanden: D zwölf und jetzt eine Stunde später?
 : Did I get that right: D twelve and an hour later now?
 max: Richtig. Guten Flug und frohe Weihnachten!
 : Right. Have a good flight and merry Christmas!
@@ -65,7 +65,7 @@ sam: Danke, Ihnen auch!
 - *Ich habe die Durchsage nicht ganz verstanden.* is a simple, honest way to ask about an announcement that went past.
 - *Leider ja, circa eine Stunde.* gives the delay with *circa*, the word announcements use for "about".
 - *Erreiche ich meinen Anschluss in Doha noch?* is the question every passenger with a change asks after a delay.
-- *Habe ich das richtig verstanden: D zwölf, und jetzt eine Stunde später?* checks the gate and the time before he walks off.
+- *Habe ich das richtig verstanden: D zwölf und jetzt eine Stunde später?* checks the gate and the time before he walks off.
 
 ## Related articles
 

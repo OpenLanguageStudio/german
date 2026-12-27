@@ -56,7 +56,7 @@ myst:
 Meine Schwester Elif hat am Samstag Geburtstag.
 : My sister Elif has her birthday on Saturday.
 
-Sie wird zwanzig, und das wollen wir groß feiern.
+Sie wird zwanzig und das wollen wir groß feiern.
 : She's turning twenty and we want to celebrate in a big way.
 
 Wir planen eine Überraschung für sie.
@@ -128,7 +128,7 @@ Um acht kommen die Gäste.
 Alle warten ganz leise im Dunkeln.
 : Everyone waits very quietly in the dark.
 
-Dann kommt Elif nach Hause, und wir rufen: Überraschung!
+Dann kommt Elif nach Hause und wir rufen: Überraschung!
 : Then Elif comes home and we shout: surprise!
 
 Wir wollen sie wirklich überraschen.

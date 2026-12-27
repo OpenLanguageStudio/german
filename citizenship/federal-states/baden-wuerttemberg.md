@@ -4,7 +4,7 @@ tags: [regions, politics]
 myst:
   html_meta:
     description: "German words for the state of Baden-Württemberg, from der Löwe to der Landtag, and the facts behind the citizenship test questions on Baden-Württemberg."
-    keywords: "citizenship test, Baden-Württemberg, Löwe, Hirsch, Greif, Landtag, Landkreis, Stuttgart, Landeszentrale für politische Bildung"
+    keywords: "Baden-Württemberg, Löwe, Hirsch, Greif, Landtag, Landkreis, Stuttgart, Landeszentrale für politische Bildung"
     "property=og:title": "Baden-Württemberg"
     "property=og:description": "German words for the state of Baden-Württemberg, from der Löwe to der Landtag, and the facts behind the citizenship test questions on Baden-Württemberg."
     "property=og:type": "article"
@@ -117,7 +117,7 @@ Einen Außenminister hat Baden-Württemberg nicht. Die Außenpolitik macht der B
 Zu Weihnachten esse ich bei meinen Eltern Maultaschen.
 : At Christmas I eat Maultaschen with my parents.
 
-Meine Mutter macht die besten Maultaschen, und ich vermisse sie in Berlin.
+Meine Mutter macht die besten Maultaschen und ich vermisse sie in Berlin.
 : My mother makes the best Maultaschen and I miss them in Berlin.
 
 Wer sich über Politik informieren möchte, geht zur Landeszentrale für politische Bildung.

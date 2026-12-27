@@ -5,7 +5,7 @@ skills: [a1-get-things-done]
 myst:
   html_meta:
     description: "A1 writing: formal emails to a landlord in German. Report something broken or a lost key, ask for permission, and say where the flat is."
-    keywords: "german, a1, writing, email to a landlord, formal email, vermieter, kaputt, funktioniert nicht, jemanden schicken"
+    keywords: "a1, writing, email to a landlord, formal email, vermieter, kaputt, funktioniert nicht, jemanden schicken"
     "property=og:title": "Emailing your landlord"
     "property=og:description": "A1 writing: formal emails to a landlord in German. Report something broken or a lost key, ask for permission, and say where the flat is."
     "property=og:type": "article"

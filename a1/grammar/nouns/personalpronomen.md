@@ -5,7 +5,7 @@ tags: [pronoun]
 myst:
   html_meta:
     description: "German personal pronouns at A1: ich, du, er, sie, es, wir, ihr, sie and Sie in the nominative, accusative and dative, plus the pronoun man."
-    keywords: "german personal pronouns, ich du er sie es, mich dich, mir dir, Sie, man"
+    keywords: "ich du er sie es, mich dich, Sie, man"
     "property=og:title": "Personalpronomen: Personal pronouns"
     "property=og:description": "German personal pronouns at A1: ich, du, er, sie, es, wir, ihr, sie and Sie in the nominative, accusative and dative, plus the pronoun man."
     "property=og:type": "article"

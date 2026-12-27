@@ -4,7 +4,7 @@ tags: [politics]
 myst:
   html_meta:
     description: "German words for the separation of powers, from die Legislative to der Richter, and the facts behind the state power questions of the citizenship test."
-    keywords: "citizenship test, separation of powers, Gewaltenteilung, Legislative, Exekutive, Judikative, Richter, Verfassungsorgane, Bundestag, Bundesrat"
+    keywords: "separation of powers, Gewaltenteilung, Legislative, Exekutive, Judikative, Richter, Verfassungsorgane, Bundestag, Bundesrat"
     "property=og:title": "Separation of powers"
     "property=og:description": "German words for the separation of powers, from die Legislative to der Richter, and the facts behind the state power questions of the citizenship test."
     "property=og:type": "article"

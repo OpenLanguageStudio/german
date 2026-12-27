@@ -5,7 +5,7 @@ tags: [nominative case]
 myst:
   html_meta:
     description: "The German nominative at A1: the base form of a noun and its article, the case of the subject, and the case on both sides of sein and heißen."
-    keywords: "nominativ, nominative, subject, der die das, sein, heißen"
+    keywords: "nominativ, nominative, subject, sein, heißen"
     "property=og:title": "Nominativ: Nominative case"
     "property=og:description": "The German nominative at A1: the base form of a noun and its article, the case of the subject, and the case on both sides of sein and heißen."
     "property=og:type": "article"

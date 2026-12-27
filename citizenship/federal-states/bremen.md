@@ -4,7 +4,7 @@ tags: [regions, politics]
 myst:
   html_meta:
     description: "German words for the state of Bremen, from der Schlüssel to der Präsident des Senats, and the facts behind the citizenship test questions on Bremen."
-    keywords: "citizenship test, Bremen, Bremerhaven, Stadtstaat, Bürgerschaft, Senat, Präsident des Senats, Schlüssel, Hemelingen, Landeszentrale für politische Bildung"
+    keywords: "Bremen, Bremerhaven, Stadtstaat, Bürgerschaft, Senat, Präsident des Senats, Schlüssel, Hemelingen, Landeszentrale für politische Bildung"
     "property=og:title": "Bremen"
     "property=og:description": "German words for the state of Bremen, from der Schlüssel to der Präsident des Senats, and the facts behind the citizenship test questions on Bremen."
     "property=og:type": "article"
@@ -104,7 +104,7 @@ Einen Senator für Außenbeziehungen hat Bremen nicht. Die Außenpolitik macht d
 Hemelingen ist ein Stadtteil von Bremen.
 : Hemelingen is a part of the city of Bremen.
 
-Meine Tante wohnt in Hemelingen, und ich besuche sie oft.
+Meine Tante wohnt in Hemelingen und ich besuche sie oft.
 : My aunt lives in Hemelingen and I often visit her.
 
 Wer sich über Politik informieren möchte, geht zur Landeszentrale für politische Bildung.

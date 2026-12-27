@@ -4,7 +4,7 @@ tags: [regions, politics]
 myst:
   html_meta:
     description: "German words for the state of Hamburg, from die Hansestadt to der Erste Bürgermeister, and the facts behind the citizenship test questions on Hamburg."
-    keywords: "citizenship test, Hamburg, Hansestadt, Stadtstaat, Bürgerschaft, Senat, Erste Bürgermeister, Bezirk, Altona, Bezirksversammlung, Landeszentrale für politische Bildung"
+    keywords: "Hamburg, Hansestadt, Stadtstaat, Bürgerschaft, Senat, Erste Bürgermeister, Bezirk, Altona, Bezirksversammlung, Landeszentrale für politische Bildung"
     "property=og:title": "Hamburg"
     "property=og:description": "German words for the state of Hamburg, from die Hansestadt to der Erste Bürgermeister, and the facts behind the citizenship test questions on Hamburg."
     "property=og:type": "article"
@@ -56,7 +56,7 @@ Hamburg liegt im Norden von Deutschland, an der Elbe.
 Das Bundesland Hamburg liegt zwischen Schleswig-Holstein und Niedersachsen.
 : The federal state of Hamburg lies between Schleswig-Holstein and Lower Saxony.
 
-Der Zug fährt in Hamburg ein, und ich sehe schon den großen Hafen.
+Der Zug fährt in Hamburg ein und ich sehe schon den großen Hafen.
 : The train is pulling into Hamburg and I can already see the big harbour.
 
 Der offizielle Name ist Freie und Hansestadt Hamburg.

@@ -110,7 +110,7 @@ Wir haben leider keine Spülmaschine.
 Also spülen wir das Geschirr mit der Hand.
 : So we wash the dishes by hand.
 
-Einer spült, und der andere trocknet ab.
+Einer spült und der andere trocknet ab.
 : One person washes up and the other dries.
 
 Ich trockne lieber ab, weil das Wasser oft so heiß ist.
@@ -119,7 +119,7 @@ Ich trockne lieber ab, weil das Wasser oft so heiß ist.
 Gestern habe ich das ganze Geschirr abgetrocknet.
 : Yesterday I dried all the dishes.
 
-Trocknest du heute ab, oder soll ich?
+Trocknest du heute ab oder soll ich?
 : Are you drying today or shall I?
 
 Mit einer Spülmaschine wäre alles viel einfacher.
@@ -233,7 +233,7 @@ Am Samstag putzen wir zusammen das Bad.
 Ich finde, dass ein sauberes Bad wichtig ist.
 : I think a clean bathroom is important.
 
-Danach kochen wir Pasta, und der Haushalt ist für heute fertig.
+Danach kochen wir Pasta und der Haushalt ist für heute fertig.
 : Afterwards we cook pasta and the housework is done for today.
 :::
 

@@ -4,7 +4,7 @@ tags: [regions, politics]
 myst:
   html_meta:
     description: "German words for the state of Bavaria, from der Freistaat to die Landeszentrale, and the facts behind the citizenship test questions on Bavaria."
-    keywords: "citizenship test, Bayern, Freistaat, München, Raute, Löwe, Landtag, Altötting, Kommunalwahl, Landeszentrale für politische Bildungsarbeit"
+    keywords: "Bayern, Freistaat, München, Raute, Löwe, Landtag, Altötting, Kommunalwahl, Landeszentrale für politische Bildungsarbeit"
     "property=og:title": "Bayern"
     "property=og:description": "German words for the state of Bavaria, from der Freistaat to die Landeszentrale, and the facts behind the citizenship test questions on Bavaria."
     "property=og:type": "article"
@@ -93,7 +93,7 @@ Beim großen Wappen halten zwei goldene Löwen den Schild.
 Die Landesflagge von Bayern ist weiß und blau.
 : Bavaria's state flag is white and blue.
 
-Das sind zwei Streifen, oder es sind die weißen und blauen Rauten.
+Das sind zwei Streifen oder es sind die weißen und blauen Rauten.
 : These are two stripes or the white and blue diamonds.
 
 Das Parlament von Bayern heißt Landtag.
@@ -117,7 +117,7 @@ Altötting ist ein Landkreis in Bayern.
 Bei der Kommunalwahl darf man in Bayern erst mit 18 Jahren wählen.
 : In the local election you can only vote in Bavaria from the age of 18.
 
-Ich schaue die Bundesliga, und am Wochenende ist ein Spiel in München.
+Ich schaue die Bundesliga und am Wochenende ist ein Spiel in München.
 : I watch the Bundesliga and at the weekend there is a match in Munich.
 
 Wer sich über Politik informieren möchte, geht zur Bayerischen Landeszentrale für politische Bildungsarbeit.

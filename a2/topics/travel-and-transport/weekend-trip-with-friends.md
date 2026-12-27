@@ -40,7 +40,7 @@ emilia: Wirklich? Mit dem Zug dauert es ungefähr dreieinhalb Stunden. Und mit d
 : Really? By train it takes about three and a half hours. And by car?
 roman: Hm, mit dem Auto gut drei Stunden. Das ist nicht viel schneller.
 : Hmm, by car a good three hours. That isn't much quicker.
-emilia: Und der Zug ist billiger und viel entspannter. Ich kann lesen, und du kannst schlafen.
+emilia: Und der Zug ist billiger und viel entspannter. Ich kann lesen und du kannst schlafen.
 : And the train is cheaper and much more relaxing. I can read and you can sleep.
 roman: Na gut, einverstanden.
 : All right, agreed.
@@ -58,7 +58,7 @@ emilia: Typisch Roman! Okay, die Ferienwohnung.
 
 emilia: Wer kümmert sich um die Fahrkarten?
 : Who's taking care of the tickets?
-roman: Ich besorge die Fahrkarten, und du buchst die Ferienwohnung, ja?
+roman: Ich besorge die Fahrkarten und du buchst die Ferienwohnung, ja?
 : I'll get the tickets and you book the holiday flat, okay?
 emilia: Abgemacht! Also noch mal: Samstag früh mit dem Zug nach Rügen.
 : Deal! So, once more: Saturday morning by train to Rügen.

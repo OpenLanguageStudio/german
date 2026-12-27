@@ -4,7 +4,7 @@ tags: [politics]
 myst:
   html_meta:
     description: "German words for the local council, from die Gemeinde to die Bürgerinitiative, and the facts behind the local government questions of the citizenship test."
-    keywords: "citizenship test, local government, Gemeinde, Bürgermeister, Ordnungsamt, Bürgerinitiative, Verwaltung, Kindergeld, Rathaus"
+    keywords: "local government, Gemeinde, Bürgermeister, Ordnungsamt, Bürgerinitiative, Verwaltung, Kindergeld, Rathaus"
     "property=og:title": "Local government and authorities"
     "property=og:description": "German words for the local council, from die Gemeinde to die Bürgerinitiative, and the facts behind the local government questions of the citizenship test."
     "property=og:type": "article"
@@ -80,7 +80,7 @@ Zur Verwaltung der Gemeinde gehört das Ordnungsamt.
 Das Pfarramt gehört zur Kirche.
 : The parish office belongs to the church.
 
-Das Finanzamt gehört zum Land, und das Auswärtige Amt gehört zum Bund.
+Das Finanzamt gehört zum Land und das Auswärtige Amt gehört zum Bund.
 : The tax office belongs to the federal state and the Foreign Office belongs to the federation.
 
 Meine Mutter arbeitet im Bürgeramt. Sie sagt: „Wir sind für die Menschen in der Gemeinde da.“
@@ -107,7 +107,7 @@ Er versorgt die Einwohner auch nicht kostenlos mit Zeitungen.
 Manchmal will die Gemeinde eine Buslinie abschaffen.
 : Sometimes the Gemeinde wants to abolish a bus line.
 
-Dann kann ich mich an einer Bürgerinitiative beteiligen, oder ich gründe selbst eine Initiative.
+Dann kann ich mich an einer Bürgerinitiative beteiligen oder ich gründe selbst eine Initiative.
 : Then I can take part in a citizens' initiative or I found one myself.
 
 Eine Bürgerinitiative setzt sich für die Erhaltung der Buslinie ein.
@@ -119,7 +119,7 @@ Ein Sportverein oder ein Brief an das Forstamt hilft nicht.
 Das Finanzamt ist auch nicht zuständig. Ein Steuerzahler hat kein Recht auf eine Buslinie.
 : The tax office is not responsible either. A taxpayer has no right to a bus line.
 
-Meine Nachbarn haben eine Bürgerinitiative gegründet, und der Bus fährt noch.
+Meine Nachbarn haben eine Bürgerinitiative gegründet und der Bus fährt noch.
 : My neighbours founded a citizens' initiative and the bus is still running.
 :::
 

@@ -4,7 +4,7 @@ tags: [regions, politics]
 myst:
   html_meta:
     description: "German words for Schleswig-Holstein, from der Löwe to der Landesbeauftragte, and the facts behind the citizenship test questions."
-    keywords: "citizenship test, Schleswig-Holstein, Kiel, Landtag, Ministerpräsident, Löwe, Nesselblatt, Nordfriesland, Landesbeauftragte für politische Bildung"
+    keywords: "Schleswig-Holstein, Kiel, Landtag, Ministerpräsident, Löwe, Nesselblatt, Nordfriesland, Landesbeauftragte für politische Bildung"
     "property=og:title": "Schleswig-Holstein"
     "property=og:description": "German words for Schleswig-Holstein, from der Löwe to der Landesbeauftragte, and the facts behind the citizenship test questions."
     "property=og:type": "article"

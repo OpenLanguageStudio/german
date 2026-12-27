@@ -5,7 +5,7 @@ tags: [irregular verb, present tense]
 myst:
   html_meta:
     description: "German sein and haben at A1: how to conjugate the two most common German verbs, and the phrases where German says haben and English says be."
-    keywords: "german verbs, german sein, german haben, to be, to have, ich bin, ich habe, conjugation, Hunger haben"
+    keywords: "german verbs, to be, to have, ich bin, ich habe"
     "property=og:title": "sein & haben: The verbs sein and haben"
     "property=og:description": "German sein and haben at A1: how to conjugate the two most common German verbs, and the phrases where German says haben and English says be."
     "property=og:type": "article"
