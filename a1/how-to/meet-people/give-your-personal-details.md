@@ -5,7 +5,7 @@ skills: [a1-meet-people]
 myst:
   html_meta:
     description: "How to give your personal details in German: Wie ist Ihre Adresse?, Wann sind Sie geboren?, and filling in a form with ausfüllen and unterschreiben."
-    keywords: "personal details in german, wie ist ihre adresse, wann sind sie geboren, postleitzahl, fill in a form in german, formular ausfüllen"
+    keywords: "personal details, wie ist ihre adresse, wann sind sie geboren, postleitzahl, fill in a form in german, formular ausfüllen"
     "property=og:title": "Give your personal details"
     "property=og:description": "How to give your personal details in German: Wie ist Ihre Adresse?, Wann sind Sie geboren?, and filling in a form with ausfüllen and unterschreiben."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a1-how-to-give-your-personal-details)=
 # Give your personal details
 
-Doctors, language schools and the citizens' office ask you for the same personal details in German: name, address, phone number and date of birth. Often you fill in a form as well.
+Doctors, language schools and the citizens' office all ask for the same personal details: name, address, phone number and date of birth. Often you fill in a form as well.
 
 These questions come from staff and officials, so they use *Sie* with you. Keep your answers short, because the detail alone is enough. The form asks for the same details in writing, with a few words of its own.
 

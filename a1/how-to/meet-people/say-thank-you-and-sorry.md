@@ -5,7 +5,7 @@ skills: [a1-meet-people, a1-get-things-done]
 myst:
   html_meta:
     description: "How to say thank you and sorry in German: Danke, Vielen Dank, Entschuldigung and Tut mir leid, and the replies Bitte and Kein Problem."
-    keywords: "thank you in german, sorry in german, danke, bitte, entschuldigung, tut mir leid"
+    keywords: "thank you, sorry, danke, bitte, entschuldigung, tut mir leid"
     "property=og:title": "Say thank you and sorry"
     "property=og:description": "How to say thank you and sorry in German: Danke, Vielen Dank, Entschuldigung and Tut mir leid, and the replies Bitte and Kein Problem."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a1-how-to-say-thank-you-and-sorry)=
 # Say thank you and sorry
 
-Say *Danke* for thank you in German. Say *Entschuldigung* or *Tut mir leid* for sorry in German. Each one gets a short reply that comes back almost automatically.
+*Danke* means thank you and *Entschuldigung* or *Tut mir leid* means sorry. Each one gets a short reply that comes back almost automatically.
 
 Two of these words do two jobs. *Bitte* means "please" and it is also the usual reply to *Danke*, the German "you're welcome". *Entschuldigung* says sorry for something small and it also opens a question to a stranger. Use *Tut mir leid* for real regret.
 

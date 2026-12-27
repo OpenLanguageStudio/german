@@ -5,7 +5,7 @@ skills: [a2-get-around]
 myst:
   html_meta:
     description: "How to understand delays and changes in German: Verspätung, a new platform, Der Zug endet heute in …, replacement buses and the questions to ask after."
-    keywords: "train delay in german, verspätung, gleiswechsel, ersatzverkehr, anschluss verpasst, zug endet heute"
+    keywords: "train delay, verspätung, gleiswechsel, ersatzverkehr, anschluss verpasst, zug endet heute"
     "property=og:title": "Understand delays and changes"
     "property=og:description": "How to understand delays and changes in German: Verspätung, a new platform, Der Zug endet heute in …, replacement buses and the questions to ask after."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a2-how-to-understand-delays-and-changes)=
 # Understand delays and changes
 
-When you hear a train delay in German, the announcement says what has changed and often why. A late train, a new platform, a train that ends early and a bus instead of a train each have their own set phrase.
+A train delay announcement says what has changed and often why. A late train, a new platform, a train that ends early and a bus instead of a train each have their own set phrase.
 
 [Understand signs and announcements](#a1-how-to-understand-signs-and-announcements) {level}`A1` covers the basic words: *Gleis*, *Verspätung* and *fällt aus*. A change of plan adds a little more. The announcement names the train, says what is different today, gives a reason and ends with an apology. Listen for the change and for what you must do now. You can let the rest go past.
 

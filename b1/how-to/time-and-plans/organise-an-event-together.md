@@ -5,7 +5,7 @@ skills: [b1-time-and-plans, b1-clauses]
 myst:
   html_meta:
     description: "How to organise an event together in German: Wir müssen noch klären, …, entweder … oder …, Lass uns einen Kompromiss finden and Dann sind wir uns also einig."
-    keywords: "organise an event in german, wir müssen noch klären, entweder oder, einen kompromiss finden, was spricht dagegen"
+    keywords: "organise an event, wir müssen noch klären, entweder oder, einen kompromiss finden, was spricht dagegen"
     "property=og:title": "Organise an event together"
     "property=og:description": "How to organise an event together in German: Wir müssen noch klären, …, entweder … oder …, Lass uns einen Kompromiss finden and Dann sind wir uns also einig."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (b1-how-to-organise-an-event-together)=
 # Organise an event together
 
-A group has to settle several points when you organise an event in German: the date, the place, the food and who does what. The talk follows a pattern of listing what is open, weighing options, objecting with a reason and agreeing on a compromise.
+When you organise an event together, the group has to settle the date, the place, the food and who does what. The talk follows a pattern: list what is open, weigh the options, object with a reason and agree on a compromise.
 
 Making a first suggestion (*Wir könnten …*, *Wie wäre es, wenn …?*) is in [Plan an activity together](#a2-how-to-plan-an-activity-together) {level}`A2`.
 

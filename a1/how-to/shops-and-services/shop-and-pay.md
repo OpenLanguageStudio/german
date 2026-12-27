@@ -37,7 +37,7 @@ Who leads changes along the way. At the counter you ask about prices and order, 
 | {stack}`Ich nehme … \| I'll take …` | Say it once you've made your choice. |
 | {stack}`ein Kilo … / hundert Gramm … \| a kilo of … / a hundred grams of …` | Put the weight straight before the thing. |
 | {stack}`Das ist alles. \| That's all.` | Say it when you need nothing else. |
-| {stack}`Kann ich mit Karte zahlen? \| Can I pay by card?` | Worth asking at a market stall. |
+| {stack}`Kann ich mit Karte zahlen? \| Can I pay by card?` | It's worth asking at a market stall. |
 
 *Was kostet* asks about one thing and *Was kosten* about several, because the verb agrees with the thing. A quantity takes no word for "of".
 

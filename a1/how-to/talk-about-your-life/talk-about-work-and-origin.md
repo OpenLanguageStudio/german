@@ -5,7 +5,7 @@ skills: [a1-talk-about-life, a1-meet-people]
 myst:
   html_meta:
     description: "How to talk about work and origin in German: Ich bin Lehrerin, Ich arbeite bei …, Ich wohne seit … in …, and the questions in Sie and du."
-    keywords: "talk about work in german, was machst du beruflich, was sind sie von beruf, ich arbeite als, ich arbeite bei, wie lange wohnst du schon"
+    keywords: "talk about work, was machst du beruflich, was sind sie von beruf, ich arbeite als, ich arbeite bei, wie lange wohnst du schon"
     "property=og:title": "Talk about work and origin"
     "property=og:description": "How to talk about work and origin in German: Ich bin Lehrerin, Ich arbeite bei …, Ich wohne seit … in …, and the questions in Sie and du."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a1-how-to-talk-about-work-and-origin)=
 # Talk about work and origin
 
-When you talk about work in German, it usually comes straight after the names. Then people ask where you were born and how long you have lived here.
+In a first conversation, work usually comes up straight after names. Then people ask where you were born and how long you have lived here.
 
 A job needs only *Ich bin* or *Ich arbeite als* and with a company *Ich arbeite bei* names the employer. You give the country or city with *Ich komme aus …* ([Introduce yourself](#a1-how-to-introduce-yourself) has it). Add more words for a longer answer: where you were born, where your family lives and how long you have been here.
 

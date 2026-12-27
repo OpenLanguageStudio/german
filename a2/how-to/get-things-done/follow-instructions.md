@@ -5,7 +5,7 @@ skills: [a2-get-things-done, a2-clauses]
 myst:
   html_meta:
     description: "How to follow instructions in German: the steps with zuerst and dann, warnings such as Pass auf, dass … and Vorsicht!, and questions that check the next step."
-    keywords: "following instructions in german, zuerst dann, pass auf dass, vorsicht, auf keinen fall, recipe in german"
+    keywords: "follow instructions, zuerst dann, pass auf dass, vorsicht, auf keinen fall, recipe in german"
     "property=og:title": "Follow instructions"
     "property=og:description": "How to follow instructions in German: the steps with zuerst and dann, warnings such as Pass auf, dass … and Vorsicht!, and questions that check the next step."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a2-how-to-follow-instructions)=
 # Follow instructions
 
-When you are following instructions in German, for a recipe, a machine or a task, you catch each step and each warning in between. A few questions let you check the next step before it goes wrong.
+When you follow instructions for a recipe, a machine or a task, listen for each step and each warning in between. A few questions let you check the next step before it goes wrong.
 
 Spoken instructions come as an order in the [imperative](#a1-grammar-verbs-imperativ) {level}`A1`, such as *Rühr um!*, or as a plain statement, such as *Du rührst um*. Both give the same step. Written instructions are different. A recipe in German or a manual often leaves out the person and puts the verb at the end in its basic form. You will hear people read these aloud just as they are written.
 

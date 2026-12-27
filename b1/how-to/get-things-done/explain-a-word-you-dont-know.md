@@ -5,7 +5,7 @@ skills: [b1-get-things-done, b1-clauses]
 myst:
   html_meta:
     description: "How to explain a missing word in German: Mir fällt das Wort nicht ein, Das ist so ein Ding, mit dem man … and Weißt du, was ich meine?"
-    keywords: "explain a missing word in german, mir fällt das wort nicht ein, das ist so ein ding, das ist so eine art, weißt du was ich meine, wie heißt das noch mal"
+    keywords: "explain a missing word, mir fällt das wort nicht ein, das ist so ein ding, das ist so eine art, weißt du was ich meine, wie heißt das noch mal"
     "property=og:title": "Explain a missing word"
     "property=og:description": "How to explain a missing word in German: Mir fällt das Wort nicht ein, Das ist so ein Ding, mit dem man … and Weißt du, was ich meine?"
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (b1-how-to-explain-a-word-you-dont-know)=
 # Explain a missing word
 
-When a word escapes you, the trick to explain a missing word in German is to keep talking. Say that the word is missing, describe the thing and check that the other person has understood.
+When a word escapes you, keep talking. Say that the word is missing, describe the thing and check that the other person has understood.
 
 Asking what a word means or how to say it is in [Ask for help and clarification](#a1-how-to-ask-for-help-and-clarification) {level}`A1`.
 

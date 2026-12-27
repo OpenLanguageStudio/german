@@ -5,7 +5,7 @@ skills: [b2-get-things-done, b2-formal-style]
 myst:
   html_meta:
     description: "How to take part in a meeting in German: Ich würde gern kurz über den aktuellen Stand berichten, Darf ich da kurz einhaken? and Bis wann kann das erledigt sein?"
-    keywords: "take part in a meeting in german, über den aktuellen stand berichten, wir liegen im zeitplan, darf ich da kurz einhaken, auf die nächste besprechung vertagen, bis wann kann das erledigt sein"
+    keywords: "take part in a meeting, über den aktuellen stand berichten, wir liegen im zeitplan, darf ich da kurz einhaken, auf die nächste besprechung vertagen, bis wann kann das erledigt sein"
     "property=og:title": "Take part in a meeting"
     "property=og:description": "How to take part in a meeting in German: Ich würde gern kurz über den aktuellen Stand berichten, Darf ich da kurz einhaken? and Bis wann kann das erledigt sein?"
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (b2-how-to-take-part-in-a-meeting)=
 # Take part in a meeting
 
-Listening is not enough when you take part in a meeting in German. You report where your work stands, raise concerns, cut in at the right moment and agree who does what by when.
+In a meeting, listening is not enough. You report where your work stands, raise concerns, cut in at the right moment and agree who does what by when.
 
 Here the aim is to move the work along in a team meeting or a project call. Teams in Germany often say *du*, so the notes say where a form changes. The basics are in [Plan an activity together](#a2-how-to-plan-an-activity-together) {level}`A2` (*Wer kümmert sich um …?*) and [Join a discussion](#b1-how-to-join-a-discussion) {level}`B1` (*Darf ich Sie kurz unterbrechen?*).
 

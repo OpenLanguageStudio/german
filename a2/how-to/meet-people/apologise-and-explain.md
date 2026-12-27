@@ -189,7 +189,7 @@ After the reason, a promise or an offer shows that you mean it. Between friends,
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Das kommt nicht wieder vor. \| It won't happen again.` | Make this promise at work. |
+| {stack}`Das kommt nicht wieder vor. \| It won't happen again.` | Add it at work when you apologise for a mistake. |
 | {stack}`Beim nächsten Mal … \| Next time …` | Use it to promise something for the future. The verb comes straight after it. |
 | {stack}`Ich mache es wieder gut. \| I'll make it up to you.` | *wiedergutmachen* means "make good again". |
 | {stack}`Kann ich das irgendwie wiedergutmachen? \| Can I make up for it somehow?` | Use it to let the other person choose. |

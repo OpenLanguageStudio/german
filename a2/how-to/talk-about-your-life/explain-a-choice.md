@@ -163,7 +163,7 @@ Lana möchte im Sommer ein Praktikum in der Praxis machen, um den Beruf kennenzu
 
 | Phrase | Notes |
 |---|---|
-| {stack}`…, aber … \| …, but …` | Use it as the simplest way to name what speaks against your choice. |
+| {stack}`…, aber … \| …, but …` | It's the simplest way to say what speaks against your choice. |
 | {stack}`… ist …er, aber … \| … is …er, but …` | [Compare](#a2-grammar-adjectives-komparativ-superlativ) the options: *teurer, aber schöner*. |
 | {stack}`… Trotzdem … \| … Even so, …` | Use [*trotzdem*](#a2-grammar-sub-clauses-konnektoren) when your choice still stands. The verb comes straight after it. |
 | {stack}`Eigentlich wollte ich …, aber … \| Actually I wanted to …, but …` | Use it to explain a plan that changed. |

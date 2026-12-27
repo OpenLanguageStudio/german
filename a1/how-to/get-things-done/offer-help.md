@@ -14,7 +14,7 @@ myst:
 (a1-how-to-offer-help)=
 # Offer help
 
-When you offer help in German, start with *Kann ich Ihnen helfen?* For one particular job, *Soll ich …?* (Shall I …?) names it.
+When you offer help in German, start with *Kann ich Ihnen helfen?* To offer one particular job, use *Soll ich …?* (Shall I …?).
 
 You can offer help with a job, such as a heavy bag, or offer a thing, such as a drink or a seat. For help, use *helfen* and *sollen*. For things, use *Möchten Sie …?*, the same polite *möchten* as in [ordering food and drink](#a1-how-to-order-food-and-drink).
 

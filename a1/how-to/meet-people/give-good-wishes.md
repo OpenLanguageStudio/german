@@ -192,7 +192,7 @@ Prost Neujahr!
 |---|---|
 | {stack}`Danke, gleichfalls! \| Thanks, you too!` | It works with *du* and with *Sie*. *Danke, ebenfalls!* means the same. |
 | {stack}`Danke, … auch! \| Thanks, you too!` | Say *Ihnen* to someone you call *Sie*, *dir* to someone you call *du* and *euch* to a group. |
-| {stack}`Vielen Dank! \| Thank you very much!` | Use it for a wish that only you get. |
+| {stack}`Vielen Dank! \| Thank you very much!` | Say it to a wish you can't return, such as *Gute Besserung*. |
 | {stack}`Danke, mache ich! \| Thanks, I will!` | Say it when someone sends greetings through you. |
 
 Your reply sends the wish back to the person who gave it. *Danke, gleichfalls!* works with anyone. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers the choice between the other two.

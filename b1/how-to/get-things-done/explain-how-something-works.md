@@ -14,7 +14,7 @@ myst:
 (b1-how-to-explain-how-something-works)=
 # Explain how something works
 
-When you explain how something works in German, give three things: the steps, the warnings and a check that the other person has followed. It suits showing a new colleague an app or a new tenant the heating.
+When you explain how something works in German, give three things: the steps, the warnings and a check that the other person has followed. You might show a new colleague an app or a new tenant the heating.
 
 Following instructions is in [Follow instructions](#a2-how-to-follow-instructions) {level}`A2`, including *Zuerst*, *Dann* and *Danach*. This page is about giving them. The phrases here use *du*, as between colleagues. With *Sie*, the verb endings change and the rest stays the same.
 

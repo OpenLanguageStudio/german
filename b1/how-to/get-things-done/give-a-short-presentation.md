@@ -5,7 +5,7 @@ skills: [b1-get-things-done]
 myst:
   html_meta:
     description: "How to give a short presentation in German: Mein Thema ist …, Auf dieser Folie sehen Sie …, Ein Vorteil ist … and Haben Sie noch Fragen?"
-    keywords: "give a presentation in german, mein thema ist, auf dieser folie sehen sie, ein vorteil ist, vielen dank für ihre aufmerksamkeit, haben sie noch fragen"
+    keywords: "short presentation in german, mein thema ist, auf dieser folie sehen sie, ein vorteil ist, vielen dank für ihre aufmerksamkeit, haben sie noch fragen"
     "property=og:title": "Give a short presentation"
     "property=og:description": "How to give a short presentation in German: Mein Thema ist …, Auf dieser Folie sehen Sie …, Ein Vorteil ist … and Haben Sie noch Fragen?"
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (b1-how-to-give-a-short-presentation)=
 # Give a short presentation
 
-A few fixed phrases carry the whole talk when you give a presentation in German. They are the opening, the outline, the points, the close and the questions. A talk of a few minutes needs nothing more.
+A short presentation in German runs on a few fixed phrases for the opening, the outline, the points, the close and the questions. For a talk of a few minutes, you need nothing more.
 
 Giving an opinion on a point is in [Give an opinion](#b1-how-to-give-an-opinion). Reacting in a discussion afterwards is in [Join a discussion](#b1-how-to-join-a-discussion).
 

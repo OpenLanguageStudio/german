@@ -5,7 +5,7 @@ skills: [b1-talk-about-life, b1-verbs-and-infinitives]
 myst:
   html_meta:
     description: "How to talk about imagined situations in German: Was würdest du machen, wenn …?, Wenn ich … hätte, Das wäre ein Traum and Wenn ich das gewusst hätte, …"
-    keywords: "talk about imagined situations in german, was würdest du machen wenn, wenn ich hätte würde ich, das wäre ein traum, wenn ich das gewusst hätte, ich hätte anrufen sollen"
+    keywords: "talk about imagined situations, was würdest du machen wenn, wenn ich hätte würde ich, das wäre ein traum, wenn ich das gewusst hätte, ich hätte anrufen sollen"
     "property=og:title": "Talk about imagined situations"
     "property=og:description": "How to talk about imagined situations in German: Was würdest du machen, wenn …?, Wenn ich … hätte, Das wäre ein Traum and Wenn ich das gewusst hätte, …"
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (b1-how-to-talk-about-imagined-situations)=
 # Talk about imagined situations
 
-One form does the work when you talk about imagined situations in German: the Konjunktiv II. It describes what would be and what would have been.
+When you talk about imagined situations, you need one form: the Konjunktiv II. It describes what would be and what would have been.
 
 At A2, *würde*, *hätte*, *wäre*, *könnte* and *sollte* make requests, wishes and advice, as in [Give advice](#a2-how-to-give-advice) {level}`A2`. B1 uses the same forms for a daydream (*Wenn ich … hätte, würde ich …*) and for a regret about the past (*Wenn ich das gewusst hätte, …*). The [Konjunktiv II](#b1-grammar-konjunktiv-ii) explains the forms and [Konjunktiv II at A2](#a2-grammar-verbs-konjunktiv-ii) {level}`A2` has the basics.
 

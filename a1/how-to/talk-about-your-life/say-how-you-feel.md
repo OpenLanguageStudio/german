@@ -5,7 +5,7 @@ skills: [a1-talk-about-life]
 myst:
   html_meta:
     description: "How to say how you feel in German: Mir geht es gut, Ich bin müde, Ich habe Kopfschmerzen, Mein Kopf tut weh and Gute Besserung!"
-    keywords: "say how you feel in german, mir geht es gut, wie geht es ihnen, ich bin müde, ich habe kopfschmerzen, gute besserung"
+    keywords: "say how you feel, mir geht es gut, wie geht es ihnen, ich bin müde, ich habe kopfschmerzen, gute besserung"
     "property=og:title": "Say how you feel"
     "property=og:description": "How to say how you feel in German: Mir geht es gut, Ich bin müde, Ich habe Kopfschmerzen, Mein Kopf tut weh and Gute Besserung!"
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a1-how-to-say-how-you-feel)=
 # Say how you feel
 
-When you say how you feel in German, an honest answer to *Wie geht's?* often goes beyond *gut*. Moods, tiredness, illness and pain each have a short pattern of their own.
+An honest answer to *Wie geht's?* often goes beyond *gut*. Moods, tiredness, illness and pain each have a short pattern of their own.
 
 The everyday question and its answers are fixed phrases with *es geht* (it goes): *Wie geht es Ihnen?* asks and *Mir geht es gut* answers. A mood, an illness or a pain then takes *sein*, *haben* or *tut weh*, and English *I'm* does not always tell which one.
 

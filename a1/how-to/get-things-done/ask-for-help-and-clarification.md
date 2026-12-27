@@ -5,7 +5,7 @@ skills: [a1-get-things-done]
 myst:
   html_meta:
     description: "How to ask for clarification in German: Ich verstehe das nicht, Können Sie das bitte wiederholen?, Was bedeutet …? and Wie bitte?"
-    keywords: "ask for clarification in german, ich verstehe das nicht, wie bitte, was bedeutet, wiederholen, langsamer"
+    keywords: "ask for clarification, ich verstehe das nicht, wie bitte, was bedeutet, wiederholen, langsamer"
     "property=og:title": "Ask for help and clarification"
     "property=og:description": "How to ask for clarification in German: Ich verstehe das nicht, Können Sie das bitte wiederholen?, Was bedeutet …? and Wie bitte?"
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a1-how-to-ask-for-help-and-clarification)=
 # Ask for help and clarification
 
-When a German conversation runs too fast or a word is new, ask for clarification in German. *Wie bitte?*, *Ich verstehe das nicht* and *Was bedeutet …?* cover most moments.
+When a conversation runs too fast or a word is new, ask for clarification. *Wie bitte?*, *Ich verstehe das nicht* and *Was bedeutet …?* cover most moments.
 
 Don't nod along. A clear signal and a short request work better, because a missed time or name only causes trouble later. Most people are glad to slow down once they know you have a problem.
 

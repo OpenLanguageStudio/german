@@ -5,7 +5,7 @@ skills: [a1-get-things-done]
 myst:
   html_meta:
     description: "How to get help in an emergency in German: Hilfe!, Rufen Sie einen Krankenwagen!, a call to 112, and Mein … ist weg at the police."
-    keywords: "help in an emergency in german, hilfe, rufen sie einen krankenwagen, polizei, feuerwehr, notruf"
+    keywords: "help in an emergency, hilfe, rufen sie einen krankenwagen, polizei, feuerwehr, notruf"
     "property=og:title": "Get help in an emergency"
     "property=og:description": "How to get help in an emergency in German: Hilfe!, Rufen Sie einen Krankenwagen!, a call to 112, and Mein … ist weg at the police."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a1-how-to-get-help-in-an-emergency)=
 # Get help in an emergency
 
-When you need help in an emergency in German, keep it short. *Hilfe!* and *Rufen Sie einen Krankenwagen!* bring help and a call to 112 brings an ambulance or the *Feuerwehr* (fire brigade).
+In an emergency, keep it short: *Hilfe!* or *Rufen Sie einen Krankenwagen!* A call to 112 brings an ambulance or the *Feuerwehr* (fire brigade).
 
 Use short sentences. A shout brings people, an instruction tells one person what to do, and on the phone you answer one question at a time. A loss or a theft is less urgent and goes to the *Polizei* (police).
 

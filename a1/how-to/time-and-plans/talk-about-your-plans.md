@@ -5,7 +5,7 @@ skills: [a1-time-and-plans]
 myst:
   html_meta:
     description: "How to talk about your plans in German: Was machst du am Wochenende?, Am Sonntag esse ich bei meiner Mutter, Ich würde gern … and Ich will …"
-    keywords: "plans in german, future in german, was machst du am wochenende, hast du schon pläne, ich würde gern, ich will"
+    keywords: "talk about your plans, future in german, was machst du am wochenende, hast du schon pläne, ich würde gern, ich will"
     "property=og:title": "Talk about your plans"
     "property=og:description": "How to talk about your plans in German: Was machst du am Wochenende?, Am Sonntag esse ich bei meiner Mutter, Ich würde gern … and Ich will …"
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a1-how-to-talk-about-your-plans)=
 # Talk about your plans
 
-You need no new tense at first when you talk about plans in German. The present tense and a time word are enough: *Morgen arbeite ich*.
+For plans, you don't need a new tense at first. The present tense and a time word are enough: *Morgen arbeite ich*.
 
 A plan is either fixed or wished for. A fixed plan, with a day or a time attached, is the present tense, the same form used for every day. A plan that is only a wish takes *Ich würde gern …*, *Ich möchte …* or *Ich will …*. The main verb then goes to the end.
 

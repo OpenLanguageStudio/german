@@ -5,7 +5,7 @@ skills: [a2-get-around]
 myst:
   html_meta:
     description: "How to ask at a tourist office in German: Ich hätte gern einen Stadtplan, Können Sie mir … empfehlen? and Was kann man hier machen?"
-    keywords: "tourist office in german, touristeninformation, stadtplan, können sie mir empfehlen, was kann man hier machen, stadtführung"
+    keywords: "tourist office, touristeninformation, stadtplan, können sie mir empfehlen, was kann man hier machen, stadtführung"
     "property=og:title": "Ask at the tourist office"
     "property=og:description": "How to ask at a tourist office in German: Ich hätte gern einen Stadtplan, Können Sie mir … empfehlen? and Was kann man hier machen?"
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a2-how-to-ask-at-the-tourist-office)=
 # Ask at the tourist office
 
-At a tourist office in German, you ask for a map, for ideas, and for times and prices. *Können Sie mir … empfehlen?* and *Was kann man hier machen?* get most of the answers.
+At a tourist office, you ask for a map, for ideas, and for times and prices. *Können Sie mir … empfehlen?* and *Was kann man hier machen?* get most of the answers.
 
 The staff know the town, so ask an open question. Say how long you are staying and what you like. You get better tips than if you ask for a list. Most questions are about a *Stadtführung* (a guided tour of the town), a museum or a trip nearby. Ask when it starts, how long it takes and what it costs. You and the staff say *Sie* to each other.
 
@@ -115,7 +115,7 @@ Vielen Dank, das hilft mir sehr.
 | Phrase | Notes |
 |---|---|
 | {stack}`Wofür interessieren Sie sich? \| What are you interested in?` | *sich interessieren für*, a [verb with a preposition](#a2-grammar-prepositions-verben-mit-praeposition) |
-| {stack}`Wie lange bleiben Sie? \| How long are you staying?` | Your answer decides the tips. |
+| {stack}`Wie lange bleiben Sie? \| How long are you staying?` | Staff ask it so they can suggest the right things. |
 | {stack}`Am besten … \| It's best to …` | The staff give a tip with it. The verb comes straight after it. |
 | {stack}`… ist kostenlos. \| … is free.` | *kostenlos* means "free of charge". |
 | {stack}`Es gibt nur noch … \| There are only … left.` | *nur noch* means "only … left". |

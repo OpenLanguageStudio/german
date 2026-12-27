@@ -5,7 +5,7 @@ skills: [a1-shops-and-services]
 myst:
   html_meta:
     description: "How to pay the bill in German: Wir würden gern zahlen, Zusammen oder getrennt? and Stimmt so, with the tip and paying by card or phone."
-    keywords: "pay the bill in german, wir würden gern zahlen, zusammen oder getrennt, stimmt so, tipping in germany, pay by card"
+    keywords: "pay the bill, wir würden gern zahlen, zusammen oder getrennt, stimmt so, tipping in germany, pay by card"
     "property=og:title": "Pay the bill"
     "property=og:description": "How to pay the bill in German: Wir würden gern zahlen, Zusammen oder getrennt? and Stimmt so, with the tip and paying by card or phone."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a1-how-to-pay-the-bill)=
 # Pay the bill
 
-When you pay the bill in German, in a café or a restaurant, say *Zahlen, bitte* first and then give a few short answers.
+In a café or a restaurant, say *Zahlen, bitte* when you want to pay the bill. Then a few short answers settle the rest.
 
 You ask for the bill and the staff usually take the money at the table. Two questions follow in most places: whether you pay together or separately and whether by cash or card. You don't usually leave the tip on the table. It goes into the amount you name while paying.
 
@@ -125,8 +125,8 @@ Das Essen war sehr gut, danke.
 | {stack}`Machen Sie … \| Make it …` | Name the total with the tip: *Machen Sie fünfundzwanzig*. |
 | {stack}`…, bitte. \| …, please.` | The same, shorter: *Fünfundzwanzig, bitte*. |
 | {stack}`Stimmt so. \| Keep the change.` | Say it to make all the change the tip. |
-| {stack}`Bar, bitte. / Mit Karte, bitte. \| Cash, please. / By card, please.` | Your answers to *Bar oder mit Karte?* |
-| {stack}`Kann ich mit Karte zahlen? \| Can I pay by card?` | Worth asking in a small café. |
+| {stack}`Bar, bitte. / Mit Karte, bitte. \| Cash, please. / By card, please.` | Answer *Bar oder mit Karte?* with one of these. |
+| {stack}`Kann ich mit Karte zahlen? \| Can I pay by card?` | It's worth asking in a small café. |
 | {stack}`Kann ich mit dem Handy zahlen? \| Can I pay with my phone?` | *Das Handy* is the mobile phone. |
 | {stack}`Kann ich eine Quittung haben? \| Can I have a receipt?` | Ask for one if you need a receipt for work. |
 

@@ -5,7 +5,7 @@ skills: [a1-get-around]
 myst:
   html_meta:
     description: "How to use buses and trains in German: Wann fährt der nächste Zug?, Von welchem Gleis?, Muss ich umsteigen? and mit dem Bus fahren."
-    keywords: "take the train in german, wann fährt der nächste zug, muss ich umsteigen, mit dem bus, haltestelle, gleis"
+    keywords: "use buses and trains, wann fährt der nächste zug, muss ich umsteigen, mit dem bus, haltestelle, gleis"
     "property=og:title": "Use buses and trains"
     "property=og:description": "How to use buses and trains in German: Wann fährt der nächste Zug?, Von welchem Gleis?, Muss ich umsteigen? and mit dem Bus fahren."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a1-how-to-use-buses-and-trains)=
 # Use buses and trains
 
-To take the train in German, the bus or the U-Bahn (underground) you need only a few short questions. *Wann fährt der nächste Zug?* asks for the time and *Muss ich umsteigen?* asks about a change.
+For the train, the bus or the U-Bahn (underground), you need only a few short questions. *Wann fährt der nächste Zug?* asks for the time and *Muss ich umsteigen?* asks about a change.
 
 When you go by bus, train or U-Bahn, use *fahren* (to go, to travel), not *gehen*, which is for going on foot. Buses stop at a *Haltestelle* (stop) and trains leave from a *Gleis* (platform). With those three words, you can ask most questions at a stop or a station and understand the answers.
 

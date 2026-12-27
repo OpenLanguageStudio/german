@@ -14,7 +14,7 @@ myst:
 (a2-how-to-describe-people)=
 # Describe people
 
-To describe people in German, how they look and what they are like, use *sein* or *haben* with an adjective. A third pattern lets you pick one person out of a group.
+When you describe people in German, you say how they look and what they are like with *sein* or *haben* and an adjective. A third pattern lets you pick one person out of a group.
 
 After *sein*, an adjective has no ending. Before a noun it always has one and descriptions are full of nouns with adjectives: hair, eyes, a person. So when you describe people, you use the [adjective endings](#a2-grammar-adjectives-adjektivendungen) most. For example,
 

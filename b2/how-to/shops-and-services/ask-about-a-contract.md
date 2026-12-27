@@ -5,7 +5,7 @@ skills: [b2-shops-and-services, b2-verbs-and-mood]
 myst:
   html_meta:
     description: "How to ask about a contract in German: Wie lange ist die Mindestlaufzeit?, Wie lang ist die Kündigungsfrist? and Verstehe ich das richtig, dass …?"
-    keywords: "ask about a contract in german, mindestlaufzeit, kündigungsfrist, im preis inbegriffen, widerrufsrecht, in ruhe durchlesen"
+    keywords: "ask about a contract, mindestlaufzeit, kündigungsfrist, im preis inbegriffen, widerrufsrecht, in ruhe durchlesen"
     "property=og:title": "Ask about a contract"
     "property=og:description": "How to ask about a contract in German: Wie lange ist die Mindestlaufzeit?, Wie lang ist die Kündigungsfrist? and Verstehe ich das richtig, dass …?"
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (b2-how-to-ask-about-a-contract)=
 # Ask about a contract
 
-A handful of exact questions cover most of it when you ask about a contract in German. They ask how long it runs, how it ends, what it costs in the end and what happens if something changes.
+Before you sign a contract, a handful of exact questions cover most of it. Ask how long it runs, how it ends, what it costs in the end and what happens if something changes.
 
 The rent questions that come first, *Wie hoch sind die Nebenkosten?* and *die Kaution*, are in [View a flat](#a2-how-to-view-a-flat) {level}`A2`. Ending a contract is in [Cancel a contract](#b2-how-to-cancel-a-contract). A written version of the questions is in [Questions about a contract](#b2-writing-email-formal-14).
 

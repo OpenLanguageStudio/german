@@ -122,7 +122,7 @@ Ich glaube nicht.
 | {stack}`Was meinst du? / Was denkst du? \| What do you think?` | Ask it about a question or a plan. |
 | {stack}`Das finde ich auch. \| I think so too.` | Say it to agree with an opinion. |
 | {stack}`Stimmt. / Genau. \| True. / Exactly.` | Say it to agree. *Genau* is very common in speech. |
-| {stack}`Ich auch. / Ich nicht. \| Me too. / I don't.` | Use it as the short answer to *Ich finde …*. |
+| {stack}`Ich auch. / Ich nicht. \| Me too. / I don't.` | Say it to agree or disagree with *Ich finde …* in two words. |
 | {stack}`Finde ich nicht. \| I don't think so.` | Say it to disagree and stay friendly. |
 | {stack}`Ich weiß nicht. \| I don't know.` | Say it when you have no opinion yet. |
 

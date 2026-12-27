@@ -5,7 +5,7 @@ skills: [a1-meet-people]
 myst:
   html_meta:
     description: "How to say hello and goodbye in German: Hallo, Guten Tag, Tschüss and Auf Wiedersehen, by time of day and with Sie or du."
-    keywords: "hello and goodbye in german, hallo, guten tag, tschüss, auf wiedersehen, wie geht's"
+    keywords: "say hello and goodbye, hallo, guten tag, tschüss, auf wiedersehen, wie geht's"
     "property=og:title": "Say hello and goodbye"
     "property=og:description": "How to say hello and goodbye in German: Hallo, Guten Tag, Tschüss and Auf Wiedersehen, by time of day and with Sie or du."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a1-how-to-say-hello-and-goodbye)=
 # Say hello and goodbye
 
-Greetings open almost every exchange in Germany, at a bakery counter as much as among friends. To say hello and goodbye in German, you choose by the time of day and by whether you say *Sie* or *du*.
+Greetings open almost every exchange in Germany, at a bakery counter as much as among friends. Which greeting you choose depends on the time of day and on whether you say *Sie* or *du*.
 
 Use *Guten Tag* and *Auf Wiedersehen* at offices, at doctors and at first meetings, where you say *Sie*. Use *Hallo* and *Tschüss* with friends and family. In shops and cafés you hear them with *Sie* too. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers that choice in full.
 

@@ -14,7 +14,7 @@ myst:
 (a1-how-to-order-food-and-drink)=
 # Order food and drink
 
-When you order food in German, in a café or a restaurant, use polite phrases. *Ich hätte gern …* and *Ich möchte …* work everywhere.
+Two polite phrases, *Ich hätte gern …* and *Ich möchte …*, are all you need to order food in German. They work in any café or restaurant.
 
 The staff ask most of the questions, so ordering is mostly answering them. The questions usually come in the same order: something to drink, something to eat, whether it tastes good, whether anything else is wanted. Restaurants use *Sie*. In many cafés, above all with regulars and young people, staff say *du*, and the questions change only in their endings.
 
@@ -36,7 +36,7 @@ The staff ask most of the questions, so ordering is mostly answering them. The q
 | {stack}`Für mich …, bitte. \| … for me, please.` | Use it when you order at a table of several. |
 | {stack}`Ich nehme … \| I'll have …` | More direct. Use it once you've made your choice. |
 | {stack}`Noch ein …, bitte. \| Another …, please.` | Use it for a second drink of the same kind: *Noch ein Bier, bitte*. |
-| {stack}`Noch mal das Gleiche, bitte. \| The same again, please.` | Use it for a second round for the table. |
+| {stack}`Noch mal das Gleiche, bitte. \| The same again, please.` | Say it to order another round of the same. |
 | {stack}`Zum Mitnehmen. / Für hier. \| To take away. / To have here.` | Say it in cafés and bakeries. |
 
 *Haben*, *möchten* and *nehmen* all take the [accusative](#a1-grammar-cases-akkusativ), and so does the short order with *bitte*. A {term}`masculine` dish or drink changes its article. *Der Kaffee* becomes *einen Kaffee* and *der Fisch* becomes *den Fisch*.
