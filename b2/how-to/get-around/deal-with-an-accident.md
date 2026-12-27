@@ -20,7 +20,7 @@ Asking whether someone is hurt and calling for help are in [Get help in an emerg
 
 ## First steps
 
-The first step is to make the place safe. *Die Unfallstelle absichern* covers everything done for that, and *das Warndreieck aufstellen* is the most important part on a road. The triangle goes at a safe distance behind the car. *Ich möchte die Polizei hinzuziehen* asks for the police to come, for example when the drivers disagree or there is any doubt.
+The first step is to make the place safe. *Die Unfallstelle absichern* covers everything done for that and *das Warndreieck aufstellen* is the most important part on a road. The triangle goes at a safe distance behind the car. *Ich möchte die Polizei hinzuziehen* asks for the police to come, for example when the drivers disagree or there is any doubt.
 
 | Phrase | Notes |
 |---|---|
@@ -78,7 +78,7 @@ Ich möchte die Polizei hinzuziehen, bevor wir die Autos bewegen.
 
 ## Exchanging details
 
-Both sides need the same information: names, addresses, plates and the insurance. *Wir sollten die Daten austauschen* starts it, and *Bei welcher Versicherung sind Sie?* asks for the company. A photo of each other's documents and the plates saves a lot of writing.
+Both sides need the same information: names, addresses, plates and the insurance. *Wir sollten die Daten austauschen* starts it and *Bei welcher Versicherung sind Sie?* asks for the company. A photo of each other's documents and the plates saves a lot of writing.
 
 | Phrase | Notes |
 |---|---|
@@ -109,7 +109,7 @@ Bei welcher Versicherung sind Sie?
 : Which insurance are you with?
 
 Bei welcher Versicherung sind Sie und wie lautet die Nummer?
-: Which insurance are you with, and what's the number?
+: Which insurance are you with and what's the number?
 
 Bei welcher Versicherung ist das Auto versichert?
 : Which insurance is the car insured with?
@@ -132,7 +132,7 @@ Hier sind meine Daten und mein Versicherungsnachweis.
 
 ## What happened
 
-Short, factual sentences work best. Each one names what a vehicle did, and *Vorfahrt* says who had the right of way. *Von rechts kommend* and *von links kommend* give the direction.
+Short, factual sentences work best. Each one names what a vehicle did and *Vorfahrt* says who had the right of way. *Von rechts kommend* and *von links kommend* give the direction.
 
 | Phrase | Notes |
 |---|---|

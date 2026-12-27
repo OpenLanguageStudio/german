@@ -4,7 +4,7 @@ tags: [regions, politics]
 myst:
   html_meta:
     description: "German words for Mecklenburg-Western Pomerania, from der Greif to Schwerin, and the facts behind the citizenship test questions on the state."
-    keywords: "citizenship test, Mecklenburg-Vorpommern, Mecklenburg-Western Pomerania, Schwerin, Landtag, Ministerpräsident, Greif, Stierkopf, Mecklenburgische Seenplatte, Landeszentrale für politische Bildung"
+    keywords: "Mecklenburg-Vorpommern, Mecklenburg-Western Pomerania, Schwerin, Landtag, Ministerpräsident, Greif, Stierkopf, Mecklenburgische Seenplatte, Landeszentrale für politische Bildung"
     "property=og:title": "Mecklenburg-Western Pomerania"
     "property=og:description": "German words for Mecklenburg-Western Pomerania, from der Greif to Schwerin, and the facts behind the citizenship test questions on the state."
     "property=og:type": "article"
@@ -55,8 +55,8 @@ myst:
 Mecklenburg-Vorpommern liegt im Nordosten von Deutschland.
 : Mecklenburg-Western Pomerania lies in the north-east of Germany.
 
-Im Norden liegt die Ostsee, und im Osten grenzt das Land an Polen.
-: In the north is the Baltic Sea, and in the east the state borders on Poland.
+Im Norden liegt die Ostsee und im Osten grenzt das Land an Polen.
+: In the north is the Baltic Sea and in the east the state borders on Poland.
 
 Es ist ein Bundesland mit sehr vielen Seen.
 : It is a federal state with a great many lakes.
@@ -119,7 +119,6 @@ Dort gibt es Bücher, Broschüren und Kurse, oft kostenlos.
 : There are books, brochures and courses there, often free of charge.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

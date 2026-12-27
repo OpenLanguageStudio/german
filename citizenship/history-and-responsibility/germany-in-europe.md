@@ -4,7 +4,7 @@ tags: [travel, politics]
 myst:
   html_meta:
     description: "German words for Germany in Europe, from das Nachbarland to der Euro, and the facts behind the Europe questions of the citizenship test."
-    keywords: "citizenship test, Germany in Europe, Deutschland in Europa, Nachbarländer, Österreich, Mitgliedstaaten, Europaflagge, Schengener Abkommen, Passkontrolle, Euro, Bargeld"
+    keywords: "Germany in Europe, Deutschland in Europa, Nachbarländer, Österreich, Mitgliedstaaten, Europaflagge, Schengener Abkommen, Passkontrolle, Euro, Bargeld"
     "property=og:title": "Germany in Europe"
     "property=og:description": "German words for Germany in Europe, from das Nachbarland to der Euro, and the facts behind the Europe questions of the citizenship test."
     "property=og:type": "article"
@@ -139,7 +139,6 @@ Mit meinem Bargeld kann ich jetzt in vielen Ländern bezahlen.
 : With my cash I can now pay in many countries.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

@@ -12,7 +12,6 @@ myst:
     author: "Open Language - German"
 ---
 (b2-vocabulary-sein-verbs-sein-verbs-6)=
-<!-- OL-S1 bent: the series title names its rule, Verbs with sein, and the rank suffix makes it six words -->
 # Verbs with *sein*: 51 to 60
 
 ## The words
@@ -263,8 +262,8 @@ Die Woche vergeht schneller, wenn ich viel zu tun habe.
 Der Schmerz vergeht bald.
 : The pain will pass soon.
 
-Die Jahre vergehen, und wir sehen uns kaum noch.
-: The years pass, and we hardly see each other any more.
+Die Jahre vergehen und wir sehen uns kaum noch.
+: The years pass and we hardly see each other any more.
 
 Vergehen eure Wochenenden auch immer so schnell?
 : Do your weekends also always pass so quickly?

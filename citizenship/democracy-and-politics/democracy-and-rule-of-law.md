@@ -4,7 +4,7 @@ tags: [politics]
 myst:
   html_meta:
     description: "German words for democracy and the rule of law, from die Republik to die Volkssouveränität, and the facts behind the state questions of the citizenship test."
-    keywords: "citizenship test, democracy, rule of law, Demokratie, Rechtsstaat, Republik, Bundesstaat, Sozialstaat, Volkssouveränität, Staatsgewalt, Artikel 20"
+    keywords: "democracy, rule of law, Demokratie, Rechtsstaat, Republik, Bundesstaat, Sozialstaat, Volkssouveränität, Staatsgewalt, Artikel 20"
     "property=og:title": "Democracy and rule of law"
     "property=og:description": "German words for democracy and the rule of law, from die Republik to die Volkssouveränität, and the facts behind the state questions of the citizenship test."
     "property=og:type": "article"
@@ -67,8 +67,8 @@ In einer Republik herrscht kein König und keine Königin. Auch ein Fürstentum 
 Deutschland ist eine Demokratie, keine Monarchie und keine Diktatur.
 : Germany is a democracy, not a monarchy and not a dictatorship.
 
-In einer Diktatur herrscht eine Person oder eine kleine Gruppe, und das Volk darf nicht entscheiden.
-: In a dictatorship one person or a small group rules, and the people may not decide.
+In einer Diktatur herrscht eine Person oder eine kleine Gruppe und das Volk darf nicht entscheiden.
+: In a dictatorship one person or a small group rules and the people may not decide.
 
 Deutschland ist ein Bundesstaat.
 : Germany is a federal state.
@@ -112,8 +112,8 @@ Die Gesetze beschließt das Parlament, nicht die Gerichte.
 Das heißt: Die Staatsgewalt geht vom Volk aus, nicht vom König, nicht vom Bundesverfassungsgericht und nicht von Interessenverbänden.
 : That means: state power comes from the people, not from a king, not from the Federal Constitutional Court and not from interest groups.
 
-Das Volk wählt das Parlament, und die Regierung bekommt ihre Macht vom Parlament.
-: The people elect parliament, and the government gets its power from parliament.
+Das Volk wählt das Parlament und die Regierung bekommt ihre Macht vom Parlament.
+: The people elect parliament and the government gets its power from parliament.
 
 Ich darf noch nicht bei der Bundestagswahl wählen, aber ich darf meine Meinung sagen.
 : I am not yet allowed to vote in the federal election, but I may say my opinion.
@@ -134,7 +134,6 @@ Eine Privatpolizei darf niemanden einfach verhaften.
 : A private police force may not simply arrest anyone.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

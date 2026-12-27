@@ -35,7 +35,7 @@ The noun phrase after these prepositions is in the genitive, so the article and 
 :::{subtitle} because of & despite
 :::
 
-*Wegen* means "because of" and gives a reason. *Trotz* means "despite" and gives a reason that did not stop something. The phrase can stand at the start of the sentence, and then the verb comes second, or after the verb. *Wegen* is also the word for [travel trouble](#b1-how-to-deal-with-travel-trouble), where something is late or cancelled,
+*Wegen* means "because of" and gives a reason. *Trotz* means "despite" and gives a reason that did not stop something. The phrase can stand at the start of the sentence. Then the verb comes second or after the verb. *Wegen* is also the word for [travel trouble](#b1-how-to-deal-with-travel-trouble), where something is late or cancelled,
 
 :::{ol-examples}
 :presenters: max
@@ -116,7 +116,7 @@ Trotz dem Regen gehen wir zum Markt.
 :::{subtitle} during & within
 :::
 
-*Während* means "during" and names the time in which something happens. *Innerhalb* means "within" and names a span of time, with something happening before it ends. *Innerhalb* also names a place, "inside". Time prepositions from [A1](#a1-grammar-prepositions-temporale-praepositionen) {level}`A1` such as *seit* and *vor* take the dative, and these two take the genitive,
+*Während* means "during" and names the time in which something happens. *Innerhalb* means "within" and names a span of time, with something happening before it ends. *Innerhalb* also names a place, "inside". Time prepositions from [A1](#a1-grammar-prepositions-temporale-praepositionen) {level}`A1` such as *seit* and *vor* take the dative and these two take the genitive,
 
 :::{ol-examples}
 :presenters: emilia

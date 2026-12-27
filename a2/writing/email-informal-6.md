@@ -80,7 +80,7 @@ Arun
 :::{admonition} Common mistakes
 :class: caution
 
-- *Haben* with *umziehen*: *Wir haben umgezogen* is wrong. A move from one place to another takes *sein* in the Perfekt: *Wir sind umgezogen* (learn more in [Past participle](#a1-grammar-tenses-partizip-ii)).
+- *\*Wir haben umgezogen.* → Wir **sind** umgezogen: a move from one place to another takes *sein* in the Perfekt (learn more in [Past participle](#a1-grammar-tenses-partizip-ii)).
 :::
 
 ## Related articles

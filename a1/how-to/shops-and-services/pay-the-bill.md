@@ -14,9 +14,9 @@ myst:
 (a1-how-to-pay-the-bill)=
 # Pay the bill
 
-Paying the bill in German, in a café or a restaurant, takes one polite request and a few short answers.
+Paying the bill in German, in a café or a restaurant, starts with *Zahlen, bitte* and ends with a few short answers.
 
-Guests ask for the bill, and the staff usually take the money at the table. Two questions follow in most places: whether the table pays together or separately, and whether by cash or card. The tip is usually not left on the table. It goes into the amount the guest names while paying.
+Guests ask for the bill and the staff usually take the money at the table. Two questions follow in most places: whether the table pays together or separately and whether by cash or card. The tip is usually not left on the table. It goes into the amount the guest names while paying.
 
 :::{admonition} When to use it
 :class: note
@@ -39,7 +39,7 @@ Guests ask for the bill, and the staff usually take the money at the table. Two 
 | {stack}`Ich zahle … \| I'm paying for …` | when paying separately, each person names what they had |
 | {stack}`Ich lade dich ein. \| It's on me.` | paying for a friend; with *Sie*: *Ich lade Sie ein* |
 
-*Wir würden gern zahlen* has the same shape as *Ich würde gern … nehmen* when [ordering](#a1-how-to-order-food-and-drink). *Würden gern* comes first, and the verb goes to the end. *Zahlen* and *bezahlen* both mean "to pay", and both are common here.
+*Wir würden gern zahlen* has the same shape as *Ich würde gern … nehmen* when [ordering](#a1-how-to-order-food-and-drink). *Würden gern* comes first and the verb goes to the end. *Zahlen* and *bezahlen* both mean "to pay" and both are common here.
 
 :::{ol-examples}
 :presenters: arun
@@ -130,7 +130,7 @@ Das Essen war sehr gut, danke.
 | {stack}`Kann ich mit dem Handy zahlen? \| Can I pay with my phone?` | *das Handy* is the mobile phone |
 | {stack}`Kann ich eine Quittung haben? \| Can I have a receipt?` | a receipt for work |
 
-The guest names the total with the tip, and the staff take that amount. For a bill of €23.80, *Machen Sie fünfundzwanzig* means "take 25 euros". With a card the guest names the total before paying, so the server can type it in. Many places let guests pay by card or by phone now, but some small cafés and bars still take cash only.
+The guest names the total with the tip and the staff take that amount. For a bill of €23.80, *Machen Sie fünfundzwanzig* means "take 25 euros". With a card the guest names the total before paying, so the server can type it in. Many places let guests pay by card or by phone now, but some small cafés and bars still take cash only.
 
 :::{ol-examples}
 :presenters: sam
@@ -277,7 +277,7 @@ Einen schönen Abend noch!
 :::{admonition} Common mistakes
 :class: caution
 
-- Saying *Stimmt so* to agree with the total: it means "keep the change", so the server keeps all of it. To get change back, name the total you want to pay: **Machen Sie fünfundzwanzig**.
+- *\*Stimmt so.* → **Machen Sie fünfundzwanzig**: *Stimmt so* means "keep the change", so name the total you want to pay to get change back.
 :::
 
 ## Related articles

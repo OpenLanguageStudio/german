@@ -281,9 +281,9 @@ Learn every verb with its preposition and its case: *warten auf* with the accusa
 :::{admonition} Common mistakes
 :class: caution
 
-- **Translating the preposition from English.** The German verb has its own preposition. *\*Ich warte für den Bus* → Ich warte **auf** den Bus.
-- **Splitting the question word.** German never leaves the preposition at the end of a question. *\*Was wartest du auf?* → **Worauf** wartest du?
-- **Using *da-* for a person.** *Darauf* and *dafür* point back to things only. *\*Ich warte darauf* (Julia) → Ich warte **auf sie**.
+- *\*Ich warte für den Bus.* → Ich warte **auf** den Bus: the German verb has its own preposition.
+- *\*Was wartest du auf?* → **Worauf** wartest du?: German never leaves the preposition at the end of a question.
+- *\*Ich warte darauf* (Julia). → Ich warte **auf sie**: *darauf* and *dafür* point back to things only.
 :::
 
 ## Related articles

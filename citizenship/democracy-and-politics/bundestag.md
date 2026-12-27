@@ -4,7 +4,7 @@ tags: [politics]
 myst:
   html_meta:
     description: "German words for the Bundestag, from das Parlament to die Opposition, and the facts behind the Bundestag questions of the citizenship test."
-    keywords: "citizenship test, Bundestag, Parlament, Abgeordnete, Opposition, Fraktion, Bundestagspräsident, Reichstagsgebäude, Gesetz, Kabinett"
+    keywords: "Bundestag, Parlament, Abgeordnete, Opposition, Fraktion, Bundestagspräsident, Reichstagsgebäude, Gesetz, Kabinett"
     "property=og:title": "Bundestag"
     "property=og:description": "German words for the Bundestag, from das Parlament to die Opposition, and the facts behind the Bundestag questions of the citizenship test."
     "property=og:type": "article"
@@ -125,7 +125,6 @@ Ich bin nicht in der Politik, aber ich sehe den Bundestag fast jede Woche durch 
 : I am not in politics, but I see the Bundestag through my camera almost every week.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

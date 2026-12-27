@@ -77,7 +77,7 @@ John kommt aus den USA und spricht Englisch.
 : John is from the USA and speaks English.
 
 Er ist Amerikaner, seine Frau ist auch Amerikanerin.
-: He's American, and his wife is American too.
+: He's American and his wife is American too.
 
 Viele Deutsche reisen in die USA.
 : Many Germans travel to the USA.
@@ -104,7 +104,7 @@ In Belize sprechen viele Menschen Englisch und Spanisch.
 : In Belize many people speak English and Spanish.
 
 David ist Belizer, seine Frau ist Belizerin.
-: David is Belizean, and his wife is Belizean.
+: David is Belizean and his wife is Belizean.
 
 Carlos kommt aus Honduras. Er ist Honduraner.
 : Carlos is from Honduras. He's Honduran.
@@ -128,31 +128,31 @@ Viele Deutsche reisen nach Costa Rica.
 : Many Germans travel to Costa Rica.
 
 Andrea ist Costa-Ricanerin, ihr Bruder ist Costa-Ricaner.
-: Andrea is Costa Rican, and her brother is Costa Rican.
+: Andrea is Costa Rican and her brother is Costa Rican.
 
 Panama liegt zwischen Costa Rica und Kolumbien.
 : Panama is between Costa Rica and Colombia.
 
 Miguel ist Panamaer, seine Frau ist Panamaerin.
-: Miguel is Panamanian, and his wife is Panamanian.
+: Miguel is Panamanian and his wife is Panamanian.
 
 Kuba ist eine Insel. Dort spricht man Spanisch.
 : Cuba is an island. People speak Spanish there.
 
 Yolanda ist Kubanerin, ihr Mann ist Kubaner.
-: Yolanda is Cuban, and her husband is Cuban.
+: Yolanda is Cuban and her husband is Cuban.
 
 Jean kommt aus Haiti und spricht Kreolisch und Französisch.
 : Jean is from Haiti and speaks Creole and French.
 
 Er ist Haitianer, seine Mutter ist auch Haitianerin.
-: He's Haitian, and his mother is Haitian too.
+: He's Haitian and his mother is Haitian too.
 
 Rosa kommt aus der Dominikanischen Republik.
 : Rosa is from the Dominican Republic.
 
 Sie ist Dominikanerin, ihr Freund ist Dominikaner.
-: She's Dominican, and her boyfriend is Dominican.
+: She's Dominican and her boyfriend is Dominican.
 
 Im Winter reisen viele Deutsche in die Dominikanische Republik.
 : In winter many Germans travel to the Dominican Republic.
@@ -170,7 +170,7 @@ Auf Jamaika spricht man Englisch.
 : In Jamaica people speak English.
 
 Michael ist Jamaikaner, seine Frau ist Jamaikanerin.
-: Michael is Jamaican, and his wife is Jamaican.
+: Michael is Jamaican and his wife is Jamaican.
 
 Kevin kommt von den Bahamas. Er ist Bahamaer.
 : Kevin is from the Bahamas. He's Bahamian.
@@ -209,7 +209,7 @@ Seine Schwester ist Vincenterin.
 : His sister is Vincentian.
 
 Paul ist Grenader, seine Frau ist Grenaderin.
-: Paul is Grenadian, and his wife is Grenadian.
+: Paul is Grenadian and his wife is Grenadian.
 
 Sie leben auf Grenada und sprechen Englisch.
 : They live in Grenada and speak English.

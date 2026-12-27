@@ -126,7 +126,7 @@ Ich glaube nicht.
 | {stack}`Finde ich nicht. \| I don't think so.` | disagrees and stays friendly |
 | {stack}`Ich weiß nicht. \| I don't know.` | no opinion yet |
 
-*Wie findest du …?* asks about one thing: a film, a flat, a plan. *Was meinst du?* asks about a question that is still open, and it often comes before the question itself,
+*Wie findest du …?* asks about one thing: a film, a flat, a plan. *Was meinst du?* asks about a question that is still open and it often comes before the question itself,
 
 :::{ol-examples}
 :presenters: lana
@@ -205,7 +205,7 @@ Ja, gute Idee!
 :::{admonition} Key points
 :class: note
 
-- *Ich finde das gut* gives an opinion, and *Wie findest du …?* asks for one.
+- *Ich finde das gut* gives an opinion and *Wie findest du …?* asks for one.
 - A thing already named becomes *ihn*, *sie* or *es* after *finden*: *Ich finde ihn interessant.*
 - *Ich glaube* makes a guess about a fact: *Ich glaube, es regnet morgen.*
 - *Das finde ich auch*, *Stimmt* and *Genau* agree. *Ich nicht* and *Finde ich nicht* disagree.
@@ -215,9 +215,9 @@ Ja, gute Idee!
 :::{admonition} Common mistakes
 :class: caution
 
-- Asking "How do you like …?" with *mögen*: a question about an opinion takes *finden*. It is **Wie findest du** das Foto?
-- Keeping *er* after *finden*: a *der* word after *finden* is in the accusative, so the [pronoun](#a1-grammar-pronouns-personalpronomen) is *ihn*. It is Ich finde **ihn** super.
-- Translating "I think so" word for word: German says it with *glauben*. It is **Ich glaube schon** or **Ich glaube, ja**.
+- *\*Wie magst du das Foto?* → **Wie findest du** das Foto?: a question about an opinion takes *finden* and not *mögen*.
+- *\*Ich finde er super.* → Ich finde **ihn** super: a *der* word after *finden* is in the accusative so the [pronoun](#a1-grammar-pronouns-personalpronomen) is *ihn*.
+- *\*Ich denke so.* → **Ich glaube schon** or **Ich glaube, ja**: German says "I think so" with *glauben* and not word for word.
 :::
 
 ## Related articles

@@ -14,13 +14,13 @@ myst:
 (b1-how-to-share-your-feelings)=
 # Share your feelings
 
-To talk about feelings in German, the feeling is named first. At B1 the reason is added too, and for most feelings it needs a preposition.
+To talk about feelings in German, the feeling is named first. At B1 the reason is added too and for most feelings it needs a preposition.
 
 [*Ich bin traurig*](#a1-how-to-say-how-you-feel) {level}`A1` and *Ich bin müde* name a feeling by itself. A feeling with a cause takes a [fixed preposition](#b1-grammar-verben-mit-praepositionen): *Ich freue mich auf* the weekend, *Ich habe Angst vor* the exam. When the cause has a verb of its own, the preposition stays but changes shape.
 
 ## Naming a feeling
 
-Each feeling has its own preposition, and the preposition decides the case. *Auf* and *um* take the [accusative](#a1-grammar-cases-akkusativ). *Vor* and *von* take the [dative](#a1-grammar-cases-dativ).
+Each feeling has its own preposition and the preposition decides the case. *Auf* and *um* take the [accusative](#a1-grammar-cases-akkusativ). *Vor* and *von* take the [dative](#a1-grammar-cases-dativ).
 
 | Phrase | Notes |
 |---|---|
@@ -89,7 +89,7 @@ Ich bin stolz auf die Ausstellung.
 
 ## Saying what causes it
 
-When the cause has a verb of its own, the preposition moves into a small word in the {term}`main clause`, and the cause follows. The small word is *da-*, or *dar-* before a vowel: *auf* becomes *darauf*, *über* becomes *darüber*, *vor* becomes *davor*. The small words are explained in [Verbs with prepositions](#b1-grammar-verben-mit-praepositionen).
+When the cause has a verb of its own, the preposition moves into a small word in the {term}`main clause`, and the cause follows. The small word is *da-* or *dar-* before a vowel: *auf* becomes *darauf*, *über* becomes *darüber*, *vor* becomes *davor*. The small words are explained in [Verbs with prepositions](#b1-grammar-verben-mit-praepositionen).
 
 Two kinds of cause can follow. If the same person feels and acts, it is [*zu* + infinitive](#b1-grammar-infinitiv-mit-zu). If the cause is another person or event, *dass* introduces it, with the verb at the end.
 
@@ -259,8 +259,8 @@ Du musst das nicht allein schaffen.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *sein* for *Angst*, as English does ("I am afraid"): German says *haben*. It is Ich **habe** Angst vor dem Test.
-- Leaving out *da(r)-* before *zu* or *dass*: the preposition needs the small word. It is Ich freue mich **darauf**, dich zu sehen, not *Ich freue mich auf, dich zu sehen*.
+- *\*Ich bin Angst vor dem Test.* → Ich **habe** Angst vor dem Test: German says *haben* where English says "I am afraid".
+- *\*Ich freue mich auf, dich zu sehen.* → Ich freue mich **darauf**, dich zu sehen: the preposition needs the small word *da(r)-* before *zu* or *dass*.
 :::
 
 ## Related articles

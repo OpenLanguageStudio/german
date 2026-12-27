@@ -14,7 +14,7 @@ myst:
 (b1-writing-email-formal-10)=
 # Making a complaint
 
-A complaint email says what went wrong, what the writer wants done and by when. It stays factual and polite, and it ends with a date for the answer.
+A complaint email says what went wrong, what the writer wants done and by when. It stays factual and polite and it ends with a date for the answer.
 
 The email makes four moves in order. First, what the writer bought or booked, and when. Second, what is wrong, stated as a fact. Third, what the writer has already done. Fourth, what the writer expects, with a date. The register is the same as in the [A1 repair email](#a1-writing-email-formal-3): *Sehr geehrte Damen und Herren*, *Sie* and *Mit freundlichen Grüßen*. A German complaint email is firm but never angry, with no exclamation marks and no insults. A complaint email is the written side of [Make a complaint](#b1-how-to-make-a-complaint). A faulty item taken back to a shop is [Return a faulty item](#b1-how-to-return-a-faulty-item). To say what the writer has already tried, a [clause with *obwohl*](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv-concession) fits well.
 
@@ -98,7 +98,7 @@ Tobias Schmitt
 
 : Dear Sir or Madam,
 
-: From 12 to 19 July I rented a holiday flat on the Baltic Sea from you with my family. Unfortunately I found that the flat was not as you had described it. There was no sea view, and the shower was broken. It was not repaired even after I pointed it out.
+: From 12 to 19 July I rented a holiday flat on the Baltic Sea from you with my family. Unfortunately I found that the flat was not as you had described it. There was no sea view and the shower was broken. It was not repaired even after I pointed it out.
 
 : Also, nobody ever answered at your hotline. I therefore ask you to refund part of the price. I expect your reply by 5 August.
 
@@ -158,8 +158,8 @@ Maria Berger
 :::{admonition} Common mistakes
 :class: caution
 
-- The *zu* in the wrong place with a {term}`separable verb`: *Ich bitte Sie, mir das Geld zurück zu zahlen*. The *zu* goes inside the verb: *zurückzuzahlen*, *vorbeizuschicken* (learn the rule in [*zu* and the infinitive](#b1-grammar-infinitiv-mit-zu)).
-- The verb in second place after *dass*: *Leider musste ich feststellen, dass der Stift funktioniert nicht mehr*. In a *dass* clause the verb goes to the end: *dass der Stift nicht mehr funktioniert*.
+- *\*Ich bitte Sie, mir das Geld zurück zu zahlen.* → Ich bitte Sie, mir das Geld **zurückzuzahlen**: the [*zu*](#b1-grammar-infinitiv-mit-zu) goes inside a {term}`separable verb`.
+- *\*…, dass der Stift funktioniert nicht mehr.* → …, dass der Stift nicht mehr **funktioniert**: a *dass* clause sends the verb last.
 :::
 
 ## Related articles
@@ -173,4 +173,3 @@ b1-topics-broken-heating
 b1-topics-damaged-delivery
 :::
 
-<!-- OL-S44 bent: the B1 Formal Writing album needs three formal emails per theme, as on A1 and A2 (Lex, 2026-12-21, b1-decisions.md) -->

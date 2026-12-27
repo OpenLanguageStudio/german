@@ -14,7 +14,6 @@ myst:
 (b2-vocabulary-noun-verb-phrases-noun-verb-phrases-2)=
 # Verbs with nouns: 11 to 20
 
-<!-- OL-S1 bent: the series title, Verbs with nouns, is three words, and the rank range makes it six -->
 
 ## The words
 

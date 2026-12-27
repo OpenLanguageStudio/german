@@ -70,7 +70,7 @@ Verbs that take an object in the dative.
 :link: adjectives/index
 :link-type: doc
 
-The most common adjectives, and the colours.
+The most common adjectives and the colours.
 :::
 
 :::{grid-item-card} Prepositions

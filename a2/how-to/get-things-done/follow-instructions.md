@@ -16,7 +16,7 @@ myst:
 
 Following instructions in German, for a recipe, a machine or a task at work, means catching each step and each warning in between. A few questions check the next step before it goes wrong.
 
-Spoken instructions come as an order in the [imperative](#a1-grammar-verbs-imperativ) {level}`A1`, such as *Rühr um!*, or as a plain statement, such as *Du rührst um*. Both give the same step. Written instructions are different. A recipe in German or a manual often leaves out the person, and the verb goes to the end in its basic form. People read these aloud just as they are written.
+Spoken instructions come as an order in the [imperative](#a1-grammar-verbs-imperativ) {level}`A1`, such as *Rühr um!*, or as a plain statement, such as *Du rührst um*. Both give the same step. Written instructions are different. A recipe in German or a manual often leaves out the person and the verb goes to the end in its basic form. People read these aloud just as they are written.
 
 ## Catching the steps
 
@@ -272,7 +272,7 @@ Und wenn es nicht funktioniert?
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *wann* for "when" in a step: *wann* asks a question, and "when" in a step is *wenn*, as [*wenn* & *als*](#a2-grammar-sub-clauses-nebensatz-wenn) explains. It is **Wenn** die Lampe grün ist, drücken Sie hier.
+- *\*Wann die Lampe grün ist, drücken Sie hier.* → **Wenn** die Lampe grün ist, drücken Sie hier: *wann* asks a question, a step takes [*wenn*](#a2-grammar-sub-clauses-nebensatz-wenn).
 :::
 
 ## Related articles

@@ -69,7 +69,7 @@ A subordinate clause can also open the sentence. Then the whole clause takes the
 *Weil* means "because" and gives a reason. It answers the question *warum?* "why?". It is the everyday word to [give reasons](#a2-how-to-explain-a-choice), in speech and in writing. [*Denn*](#a1-grammar-sentence-structure-konjunktionen) {level}`A1` also means "because", but it leaves the word order as it is. After *weil*, the verb goes to the end.
 
 :::{note}
-In casual speech, many Germans say *weil* with the verb in second place, after a short pause. In writing, and whenever in doubt, the verb goes to the end.
+In casual speech, many Germans say *weil* with the verb in second place, after a short pause. In writing the verb always goes to the end. Do the same whenever in doubt.
 :::
 
 :::{audio-examples}
@@ -326,9 +326,9 @@ In a subordinate clause, the conjugated verb goes to the end.
 :::{admonition} Common mistakes
 :class: caution
 
-- **Putting the {term}`subject` first after a subordinate clause.** The verb of the main clause comes straight after the comma. *\*Weil es regnet, wir bleiben zu Hause* → Weil es regnet, **bleiben wir** zu Hause.
-- **Keeping question word order in an indirect question.** The verb goes to the end, as in any subordinate clause. *\*Wissen Sie, wo ist der Bahnhof?* → Wissen Sie, wo der Bahnhof **ist**?
-- **Using *wenn* for "if" in an indirect question.** *Wenn* is for conditions. *\*Weißt du, wenn er kommt?* → Weißt du, **ob** er kommt?
+- *\*Weil es regnet, wir bleiben zu Hause.* → Weil es regnet, **bleiben wir** zu Hause: the verb of the main clause comes straight after the comma.
+- *\*Wissen Sie, wo ist der Bahnhof?* → Wissen Sie, wo der Bahnhof **ist**?: the verb goes to the end, as in any subordinate clause.
+- *\*Weißt du, wenn er kommt?* → Weißt du, **ob** er kommt?: *wenn* is for conditions, but "if" in an indirect question is *ob*.
 :::
 
 ## Related articles

@@ -40,7 +40,7 @@ Reisende nach Kassel {verb}`steigen` bitte in Göttingen {verb}`um`.
 :::
 
 :::{culture-note}
-Delays are common on German long-distance trains, and the reason given is often vague: *Verzögerungen im Betriebsablauf* (delays in operations). The Deutsche Bahn app often shows a change, such as a *Gleiswechsel* (platform change), before the announcement does. After a long delay, an announcement may say *Die Zugbindung ist aufgehoben*: a ticket for one train is then valid on others. The rules change, so ask the staff.
+Delays are common on German long-distance trains and the reason given is often vague: *Verzögerungen im Betriebsablauf* (delays in operations). The Deutsche Bahn app often shows a change, such as a *Gleiswechsel* (platform change), before the announcement does. After a long delay, an announcement may say *Die Zugbindung ist aufgehoben*: a ticket for one train is then valid on others. The rules change, so ask the staff.
 :::
 
 :::{audio-examples}
@@ -206,7 +206,7 @@ Vielen Dank, das ist sehr nett.
 :::{admonition} Common mistakes
 :class: caution
 
-- Saying a train *ist spät*, as in English "is late": in German a train has a delay. It is Der Zug **hat** zehn Minuten Verspätung.
+- *\*Der Zug ist spät.* → Der Zug **hat** zehn Minuten Verspätung: in German a train has a delay.
 :::
 
 ## Related articles

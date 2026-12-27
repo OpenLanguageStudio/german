@@ -5,7 +5,7 @@ skills: [a2-get-things-done]
 myst:
   html_meta:
     description: "A2 writing: asking for advice in a forum in German. Hat jemand Erfahrung mit, Kennt jemand, Danke im Voraus, and the reply Ich hatte das gleiche Problem."
-    keywords: "german, a2, writing, forum post, hat jemand erfahrung, danke im voraus, kennt jemand"
+    keywords: "a2, writing, forum post, hat jemand erfahrung, danke im voraus, kennt jemand"
     "property=og:title": "Asking for advice online"
     "property=og:description": "A2 writing: asking for advice in a forum in German. Hat jemand Erfahrung mit, Kennt jemand, Danke im Voraus, and the reply Ich hatte das gleiche Problem."
     "property=og:type": "article"
@@ -34,7 +34,7 @@ Most forums and neighbourhood apps use *du*, even between people who have never 
 Sam cycles to work along the canal every day. For a week his bike has been making a strange noise, so he asks in a Berlin cycling forum.
 :::
 
-Sam's post says what is wrong and since when, then asks two clear questions. Tobias answers from his own experience, and Deniz gives a name and a tip. Sam's last message closes the thread and says what worked, which helps the next reader too.
+Sam's post says what is wrong and since when, then asks two clear questions. Tobias answers from his own experience. Deniz gives a name and a tip. Sam's last message closes the thread and says what worked, which helps the next reader too.
 
 :::{audio-examples}
 :track: a2/writing/post-2
@@ -59,7 +59,7 @@ Ich kenne eine gute Werkstatt in der Schloßstraße in Steglitz. Die sind schnel
 
 sam:
 Danke euch für die Tipps! Ich habe die Bremsen geputzt, jetzt ist es schon leiser. Am Samstag gehe ich trotzdem in die Werkstatt.
-: Thanks for the tips, everyone! I cleaned the brakes, and now it's already quieter. I'm still going to the repair shop on Saturday.
+: Thanks for the tips, everyone! I cleaned the brakes and now it's already quieter. I'm still going to the repair shop on Saturday.
 :::
 
 ## Summary
@@ -75,7 +75,7 @@ Danke euch für die Tipps! Ich habe die Bremsen geputzt, jetzt ist es schon leis
 :::{admonition} Common mistakes
 :class: caution
 
-- A past tense with *seit*: English says "has been making a noise", so learners write *Mein Fahrrad hat seit einer Woche ein Geräusch gemacht*. For something that is still going on, German uses the present tense: *Mein Fahrrad macht seit einer Woche ein Geräusch.*
+- *\*Mein Fahrrad hat seit einer Woche ein Geräusch gemacht.* → Mein Fahrrad **macht** seit einer Woche ein Geräusch: something still going on takes the present tense.
 :::
 
 ## Related articles

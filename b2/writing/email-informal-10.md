@@ -34,7 +34,7 @@ Many German offices use *du* between colleagues and *Sie* to the boss. The regis
 Tobias plans solar systems for schools and offices. Before two weeks away he hands his three projects over to his colleague Anna.
 :::
 
-Tobias puts the urgent point first and says when to check it. A customer's words come in Konjunktiv I (*er melde sich*, *die Pläne seien …*). *Während* contrasts the two projects, and *wende dich bitte an Arun* says who knows more.
+Tobias puts the urgent point first and says when to check it. A customer's words come in Konjunktiv I (*er melde sich*, *die Pläne seien …*). *Während* contrasts the two projects and *wende dich bitte an Arun* says who knows more.
 
 :::{audio-examples}
 :track: b2/writing/email-informal-10
@@ -143,7 +143,7 @@ Max
 :::{admonition} Common mistakes
 :class: caution
 
-- The wrong case after *sich wenden an*: *Wende dich an mir.* The verb takes the {term}`accusative case`, so it is *an mich* (and *an Arun*, *an uns*).
+- *\*Wende dich an mir.* → Wende dich an **mich**: *sich wenden an* takes the {term}`accusative case`, so it is also *an Arun* and *an uns*.
 :::
 
 ## Related articles

@@ -15,9 +15,9 @@ myst:
 (b2-grammar-infinitivkonnektoren)=
 # Infinitive connectors
 
-Infinitive connectors join a clause to a *zu* + infinitive group. *Ohne* means "without", and *(an)statt* means "instead of".
+Infinitive connectors join a clause to a *zu* + infinitive group. *Ohne* means "without" and *(an)statt* means "instead of".
 
-*Um … zu* is taught in [purpose clauses](#a2-grammar-sub-clauses-finalsaetze) {level}`A2`, and *zu* + infinitive in [infinitive with zu](#b1-grammar-infinitiv-mit-zu) {level}`B1`. At B2, *ohne* and *(an)statt* take *zu* in the same way. Each also has a partner with *dass* for a clause with a different {term}`subject`. For example,
+*Um … zu* is taught in [purpose clauses](#a2-grammar-sub-clauses-finalsaetze) {level}`A2` and *zu* + infinitive in [infinitive with zu](#b1-grammar-infinitiv-mit-zu) {level}`B1`. At B2, *ohne* and *(an)statt* take *zu* in the same way. Each also has a partner with *dass* for a clause with a different {term}`subject`. For example,
 
 :::{ol-examples}
 :presenters: lana
@@ -36,7 +36,7 @@ Ich gehe aus dem Haus, {conj}`ohne` zu {verb}`frühstücken`.
 :::{subtitle} without doing
 :::
 
-*Ohne … zu* says that something happens without a second action. Both actions have the same subject. The {term}`infinitive` comes at the end of its group, and a comma separates the group from the {term}`main clause`. With a {term}`separable verb`, *zu* stands inside the verb: *ohne aufzuräumen*. If the second clause has a different subject, *ohne dass* takes its place. It starts a {term}`subordinate clause` with the verb at the end. To say how something is done *with* a step, see [clauses of manner](#b2-grammar-modalsaetze),
+*Ohne … zu* says that something happens without a second action. Both actions have the same subject. The {term}`infinitive` comes at the end of its group and a comma separates the group from the {term}`main clause`. With a {term}`separable verb`, *zu* stands inside the verb: *ohne aufzuräumen*. If the second clause has a different subject, *ohne dass* takes its place. It starts a {term}`subordinate clause` with the verb at the end. To say how something is done *with* a step, see [clauses of manner](#b2-grammar-modalsaetze),
 
 :::{ol-examples}
 :presenters: lana
@@ -96,7 +96,7 @@ Du hast mir geholfen, ohne dass ich fragen musste.
 :::{subtitle} instead of doing
 :::
 
-*Statt* and *anstatt* mean the same, and *statt* is shorter. *(An)statt … zu* names what someone does instead of another action, with the same subject. The infinitive group comes first or second. If the subjects differ, *(an)statt dass* takes its place, with the verb at the end,
+*Statt* and *anstatt* mean the same and *statt* is shorter. *(An)statt … zu* names what someone does instead of another action, with the same subject. The infinitive group comes first or second. If the subjects differ, *(an)statt dass* takes its place, with the verb at the end,
 
 :::{ol-examples}
 :presenters: deniz
@@ -156,7 +156,7 @@ Anstatt dass ihr kocht, lade ich euch zum Essen ein.
 :::{subtitle} … gesehen zu haben
 :::
 
-The past infinitive says that an action came before the main verb. It is the {term}`past participle` + *haben* or *sein*, and *zu* stands before the auxiliary: *gesehen zu haben*, *gegangen zu sein*. It works after *ohne* and *(an)statt*, and after verbs and adjectives such as *behaupten*, *glauben*, *froh sein* and *stolz sein*,
+The past infinitive says that an action came before the main verb. It is the {term}`past participle` + *haben* or *sein* and *zu* stands before the auxiliary: *gesehen zu haben*, *gegangen zu sein*. It works after *ohne* and *(an)statt* and after verbs and adjectives such as *behaupten*, *glauben*, *froh sein* and *stolz sein*,
 
 :::{ol-examples}
 :presenters: lana
@@ -228,7 +228,7 @@ Ich bin müde, ohne viel gearbeitet zu haben.
 :::{admonition} Common mistakes
 :class: caution
 
-- **Using *ohne … zu* when the subjects differ.** The *zu* group needs the subject of the main clause. *Es vergeht kein Tag, ohne zu klingeln* → Es vergeht kein Tag, **ohne dass** mein Handy klingelt.
+- *\*Es vergeht kein Tag, ohne zu klingeln.* → Es vergeht kein Tag, **ohne dass** mein Handy klingelt: different subjects take *ohne dass*.
 :::
 
 ## Related articles

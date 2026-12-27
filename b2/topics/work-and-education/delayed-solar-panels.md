@@ -37,7 +37,7 @@ arun: Gut. Gehen wir sie der Reihe nach durch. Was passiert, wenn wir einfach ab
 : Good. Let's go through them one by one. What happens if we simply wait?
 
 tobias: Dann bauen wir nach den Ferien und die Schule muss die Bauarbeiten während des Unterrichts aushalten. Der Lärm wäre ein echtes Problem.
-: Then we build after the holidays, and the school has to put up with the building work during lessons. The noise would be a real problem.
+: Then we build after the holidays and the school has to put up with the building work during lessons. The noise would be a real problem.
 arun: Das möchte ich nicht. Ich habe da noch Bedenken: Die Schüler arbeiten, während wir auf dem Dach stehen.
 : I don't want that. I still have reservations: the pupils are working while we are standing on the roof.
 tobias: Genau. Der zweite Weg: Ein anderer Lieferant hätte die Module in zwei Wochen, dafür kosten sie etwa zehn Prozent mehr.
@@ -54,7 +54,7 @@ tobias: Verstanden. Der dritte Weg wäre, in zwei Etappen zu bauen. Die Hälfte 
 arun: Das klingt vernünftig, aber ich schwanke noch. Während die erste Lösung billig, aber unruhig ist, wäre diese Lösung ruhig, aber das Dach hätte zunächst nur halbe Leistung.
 : That sounds sensible, but I'm still wavering. Whereas the first solution is cheap but noisy, this solution would be quiet, but the roof would at first have only half the output.
 tobias: Stimmt, das ist der Nachteil. Dafür bleibt der Preis gleich und wir haben weder Lärm im Unterricht noch einen unsicheren Lieferanten.
-: True, that is the drawback. In return the price stays the same, and we have neither noise during lessons nor an uncertain supplier.
+: True, that is the drawback. In return the price stays the same and we have neither noise during lessons nor an uncertain supplier.
 arun: Das ist ein Argument. Den Ausschlag gibt für mich, dass auf dem Schuldach bis zum Herbst wenigstens die Hälfte der Anlage Strom erzeugt.
 : That is an argument. What tips it for me is that by the autumn at least half of the system on the school roof is producing electricity.
 tobias: Dann wäre mein Vorschlag, dass wir in zwei Etappen bauen und die zweite Hälfte in den Herbstferien aufs Dach kommt.

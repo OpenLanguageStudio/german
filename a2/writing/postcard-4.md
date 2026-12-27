@@ -16,7 +16,7 @@ myst:
 
 A congratulations card for a wedding or a new baby names the occasion, shares the joy and sends a wish for the future.
 
-The card goes to two people, so both names come first, each with its own greeting: *Liebe Anna, lieber Paul*. After that the card says *euch* and *eure*, the forms for two or more people that replace *dich* and *deine*. The occasion follows *Herzlichen Glückwunsch* with *zu*: *zur Hochzeit*, *zur Geburt von …*. *Wir freuen uns mit euch* shares the joy, and *Alles Liebe für …* sends the wish. A [birthday card](#a1-writing-postcard-2) has its own fixed wishes. A wedding card is also a good place for one personal line.
+The card goes to two people, so both names come first, each with its own greeting: *Liebe Anna, lieber Paul*. After that the card says *euch* and *eure*, the forms for two or more people that replace *dich* and *deine*. The occasion follows *Herzlichen Glückwunsch* with *zu*: *zur Hochzeit*, *zur Geburt von …*. *Wir freuen uns mit euch* shares the joy. *Alles Liebe für …* sends the wish. A [birthday card](#a1-writing-postcard-2) has its own fixed wishes. A wedding card is also a good place for one personal line.
 
 ## Building blocks
 
@@ -115,7 +115,7 @@ Euer Roman
 :::{admonition} Common mistakes
 :class: caution
 
-- *Für* or *auf* after *Glückwunsch*: English says "congratulations on", but German uses *zu*: *Herzlichen Glückwunsch zur Hochzeit*, not *für die Hochzeit*.
+- *\*Herzlichen Glückwunsch für die Hochzeit.* → Herzlichen Glückwunsch **zur** Hochzeit: English says "congratulations on", but German uses *zu*.
 :::
 
 ## Related articles

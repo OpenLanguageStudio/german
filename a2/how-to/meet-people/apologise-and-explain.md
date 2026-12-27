@@ -41,7 +41,7 @@ Entschuldigung, dass ich {adv}`zu spät` bin.
 :::
 
 :::{culture-note}
-Being on time matters at work, at the doctor's and for official appointments. Between friends, a few minutes late is usually fine. Many people send a short message when they will be more than about ten minutes late.
+Being late is a problem at work, at the doctor's and for official appointments. Between friends, a few minutes late is usually fine. Many people send a short message when they will be more than about ten minutes late.
 :::
 
 :::{audio-examples}
@@ -268,8 +268,8 @@ Ich schicke dir die Fotos heute Abend, versprochen.
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out *zu* in "I'm late": arriving after the agreed time is *zu spät*. It is **Entschuldigung, dass ich zu spät bin**.
-- Leaving the verb in second place after *weil*: many Germans do this in casual speech. Careful speech and writing put the verb of a [*weil* clause](#a2-grammar-sub-clauses-nebensatz-weil) at the end. It is **Ich bin zu spät, weil der Bus nicht gekommen ist**.
+- *\*Entschuldigung, dass ich spät bin.* → Entschuldigung, dass ich **zu spät** bin: late is *zu spät*.
+- *\*Ich bin zu spät, weil der Bus ist nicht gekommen.* → Ich bin zu spät, weil der Bus nicht gekommen **ist**: [*weil*](#a2-grammar-sub-clauses-nebensatz-weil) sends the verb last.
 :::
 
 ## Related articles

@@ -123,8 +123,8 @@ Der Sänger singt, die anderen spielen Gitarre und Schlagzeug.
 Der Sänger von der Band ist ein echter Star.
 : The band's singer is a real star.
 
-Ein Star ist sehr berühmt, und alle kennen ihn.
-: A star is very famous, and everyone knows him.
+Ein Star ist sehr berühmt und alle kennen ihn.
+: A star is very famous and everyone knows him.
 
 Viele Stars wohnen in Los Angeles.
 : Lots of stars live in Los Angeles.

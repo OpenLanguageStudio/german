@@ -4,7 +4,7 @@ tags: [politics]
 myst:
   html_meta:
     description: "German words for the separation of powers, from die Legislative to der Richter, and the facts behind the state power questions of the citizenship test."
-    keywords: "citizenship test, separation of powers, Gewaltenteilung, Legislative, Exekutive, Judikative, Richter, Verfassungsorgane, Bundestag, Bundesrat"
+    keywords: "separation of powers, Gewaltenteilung, Legislative, Exekutive, Judikative, Richter, Verfassungsorgane, Bundestag, Bundesrat"
     "property=og:title": "Separation of powers"
     "property=og:description": "German words for the separation of powers, from die Legislative to der Richter, and the facts behind the state power questions of the citizenship test."
     "property=og:type": "article"
@@ -128,7 +128,6 @@ Eine Bürgerversammlung ist kein Verfassungsorgan.
 : A citizens' assembly is not a constitutional organ.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

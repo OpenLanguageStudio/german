@@ -104,7 +104,7 @@ Maria Berger
 
 : Dear Sir or Madam,
 
-: I'm a teacher at a school in Berlin and I'm planning a class trip to the Baltic Sea. We are twenty-four young people and two adults, and we'd like to stay from the fifteenth to the eighteenth of June.
+: I'm a teacher at a school in Berlin and I'm planning a class trip to the Baltic Sea. We are twenty-four young people and two adults and we'd like to stay from the fifteenth to the eighteenth of June.
 
 : Do you still have rooms free at that time? How much is one night with breakfast? Is there a discount for school classes? I'd also like to know whether you offer packed lunches for day trips.
 
@@ -120,7 +120,7 @@ Maria Berger
 Sarah swims at her local pool before work. Now she would like to train with a group, so she writes to a swimming club in Steglitz.
 :::
 
-Sarah tells the club what she can already do, so they know which group fits her. *Seit vielen Jahren* with the present tense says she still swims. A *Probetraining* is a trial session, and many clubs offer one before anyone joins.
+Sarah tells the club what she can already do, so they know which group fits her. *Seit vielen Jahren* with the present tense says she still swims. A *Probetraining* is a trial session. Many clubs offer one before anyone joins.
 
 :::{audio-examples}
 :track: a2/writing/email-formal-7-club
@@ -170,8 +170,8 @@ Sarah Neumann
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out *mich*: *sich interessieren* is a [reflexive verb](#a2-grammar-verbs-reflexive-verben), so it is *Ich interessiere mich für …*, never *Ich interessiere für …*.
-- *Wenn* for English "if" in a question: *Ich möchte wissen, wenn …* is wrong. A yes/no question after *wissen* takes *ob*: *Ich möchte wissen, ob Sie Zimmer frei haben.*
+- *\*Ich interessiere für …* → Ich interessiere **mich** für …: *sich interessieren* is a [reflexive verb](#a2-grammar-verbs-reflexive-verben) and needs *mich*.
+- *\*Ich möchte wissen, wenn Sie Zimmer frei haben.* → Ich möchte wissen, **ob** Sie Zimmer frei haben: a yes/no question after *wissen* takes *ob*.
 :::
 
 ## Related articles
@@ -181,4 +181,3 @@ a2-how-to-ask-at-the-tourist-office
 a1-writing-email-formal-5
 :::
 
-<!-- OL-S44 bent: the A2 Formal Writing album needs three formal emails per theme, as on A1 (Lex, 2026-12-14, a2-decisions.md) -->

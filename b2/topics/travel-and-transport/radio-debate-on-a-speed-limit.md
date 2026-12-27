@@ -40,11 +40,11 @@ tobias: Hinzu kommt, dass der Verkehr bei gleichmäßiger Geschwindigkeit ruhige
 emilia: Herr Lehmann, Sie sehen das anders.
 : Mr Lehmann, you see it differently.
 max: Ja, ganz anders. Auf einem großen Teil der Strecken gilt doch längst ein Tempolimit. Auf den freien Abschnitten fahren die meisten ohnehin mit Augenmaß und die Unfallursache ist selten die Geschwindigkeit allein.
-: Yes, quite differently. On a large part of the routes a speed limit already applies. On the open stretches most people drive sensibly anyway, and the cause of an accident is rarely speed alone.
+: Yes, quite differently. On a large part of the routes a speed limit already applies. On the open stretches most people drive sensibly anyway and the cause of an accident is rarely speed alone.
 max: Man darf nicht vergessen, dass Freiheit auch zum Autofahren gehört. Wer sich an die Richtgeschwindigkeit hält, tut schon genug.
 : You must not forget that freedom is part of driving too. Anyone who keeps to the recommended speed is already doing enough.
 tobias: Da muss ich Ihnen widersprechen. Die Richtgeschwindigkeit ist nur eine Empfehlung und viele fahren deutlich schneller.
-: I have to contradict you there. The recommended speed is only a recommendation, and many drive considerably faster.
+: I have to contradict you there. The recommended speed is only a recommendation and many drive considerably faster.
 max: Woher wissen Sie, dass es viele sind? Kann man das so verallgemeinern?
 : How do you know there are many? Can you generalise like that?
 tobias: Das ist ein berechtigter Einwand. Eine Studie hat gezeigt, dass es auf freien Abschnitten durchaus häufig vorkommt, aber ich gebe zu, dass die Zahlen je nach Strecke stark schwanken.
@@ -79,13 +79,13 @@ tobias: Unterm Strich überwiegen für mich die Vorteile, weil ein Tempolimit Le
 max: Für mich zählt am Ende, dass man Verantwortung nicht per Schild verordnen kann. Aber ich sehe, dass die Frage nicht einfach ist.
 : For me what counts in the end is that you can't order responsibility by sign. But I see that the question is not simple.
 emilia: Vielen Dank, Ihnen beiden. Eine Frage bleibt offen und sie wird uns noch beschäftigen. Nach der Musik sprechen wir über Radwege.
-: Thank you both. One question remains open, and it will keep us busy. After the music we will talk about cycle paths.
+: Thank you both. One question remains open and it will keep us busy. After the music we will talk about cycle paths.
 :::
 
 ## What to listen for
 
 - *Ich vertrete die Ansicht, dass …* states a position, and *Dafür spricht, dass …* adds the first reason for it.
-- *Da muss ich Ihnen widersprechen.* disagrees politely, and *Das ist ein berechtigter Einwand.* accepts a fair objection.
+- *Da muss ich Ihnen widersprechen.* disagrees politely and *Das ist ein berechtigter Einwand.* accepts a fair objection.
 - *Wir kommen vom Thema ab. Zurück zur eigentlichen Frage: …* is how the host steers a debate back.
 - *Fassen wir kurz zusammen: …* marks where the speakers agree and where they don't.
 

@@ -40,7 +40,7 @@ All three nouns are {term}`direct objects <direct object>`. *Kaffee* is masculin
 
 ## Only the masculine changes
 
-A masculine article in the accusative ends in *-en*. *Der* becomes *den*, and *ein*, *kein* and the [possessive articles](#a1-grammar-articles-possessivartikel) add *-en*,
+A masculine article in the accusative ends in *-en*. *Der* becomes *den* and *ein*, *kein* and the [possessive articles](#a1-grammar-articles-possessivartikel) add *-en*,
 
 :::{ol-examples}
 :presenters: sarah
@@ -74,7 +74,7 @@ A noun in the accusative does not have to come after the verb,
 because the article *den* already shows the case.
 
 :::{tip}
-Finding the direct {term}`object` of a sentence is grammar analysis, and a conversation leaves no time for it. Native speakers never do it: they have heard each verb with its case so often that a wrong case simply sounds wrong. Learners get there the same way, by learning each verb together with its case, starting with the [top accusative verbs](#a1-vocabulary-accusative-verbs-1).
+Finding the direct {term}`object` of a sentence is grammar analysis and a conversation leaves no time for it. Native speakers never do it: they have heard each verb with its case so often that a wrong case simply sounds wrong. Learners get there the same way, by learning each verb together with its case, starting with the [top accusative verbs](#a1-vocabulary-accusative-verbs-1).
 :::
 
 ## Prepositions with the accusative
@@ -93,7 +93,7 @@ Ich komme ohne mein{akk}`en` Mann.
 : I'm coming without my husband.
 :::
 
-just as it does after a verb. The [accusative prepositions](#a1-vocabulary-accusative-prepositions-1) are also drilled in a vocabulary pack, and [Accusative prepositions](#a1-grammar-prepositions-akkusativ-praepositionen) has more on each one.
+just as it does after a verb. The [accusative prepositions](#a1-vocabulary-accusative-prepositions-1) are also drilled in a vocabulary pack and [Accusative prepositions](#a1-grammar-prepositions-akkusativ-praepositionen) has more on each one.
 
 :::{audio-examples}
 :track: a1/grammar/akkusativ
@@ -176,8 +176,8 @@ Ich komme ohne meinen Mann.
 :::{admonition} Common mistakes
 :class: caution
 
-- **Masculine object without *-en*.** A masculine direct object takes *den*, *einen*, *keinen* or *meinen*, not the nominative form. *Ich habe **einen** Bruder.*
-- **Nominative after *für* or *ohne*.** These prepositions always take the accusative, so a masculine noun after them takes *-en*. *Das ist für **den** Lehrer.*
+- *\*Ich habe ein Bruder.* → Ich habe **einen** Bruder: a masculine direct object takes *den*, *einen*, *keinen* or *meinen*, not the nominative form.
+- *\*Das ist für der Lehrer.* → Das ist für **den** Lehrer: *für* and *ohne* always take the accusative, so a masculine noun after them takes *-en*.
 :::
 
 ## Related articles

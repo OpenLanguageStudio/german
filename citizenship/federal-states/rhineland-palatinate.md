@@ -4,7 +4,7 @@ tags: [regions, politics]
 myst:
   html_meta:
     description: "German words for the state of Rhineland-Palatinate, from das Kreuz to der Landtag, and the facts behind the citizenship test questions on Rhineland-Palatinate."
-    keywords: "citizenship test, Rheinland-Pfalz, Mainz, Kreuz, Rad, Löwe, Weinblatt, Landtag, Westerwaldkreis, Landeszentrale für politische Bildung"
+    keywords: "Rheinland-Pfalz, Mainz, Kreuz, Rad, Löwe, Weinblatt, Landtag, Westerwaldkreis, Landeszentrale für politische Bildung"
     "property=og:title": "Rheinland-Pfalz"
     "property=og:description": "German words for the state of Rhineland-Palatinate, from das Kreuz to der Landtag, and the facts behind the citizenship test questions on Rhineland-Palatinate."
     "property=og:type": "article"
@@ -61,8 +61,8 @@ Es liegt im Westen und im Südwesten von Deutschland.
 Es grenzt an Frankreich, Luxemburg und Belgien.
 : It borders France, Luxembourg and Belgium.
 
-Hier fließen der Rhein und die Mosel, und hier wächst viel Wein.
-: The Rhine and the Moselle flow here, and a lot of wine grows here.
+Hier fließen der Rhein und die Mosel und hier wächst viel Wein.
+: The Rhine and the Moselle flow here and a lot of wine grows here.
 
 Die Landeshauptstadt von Rheinland-Pfalz ist Mainz.
 : The state capital of Rhineland-Palatinate is Mainz.
@@ -122,7 +122,6 @@ Dort gibt es Bücher, Broschüren und Kurse, oft kostenlos.
 : There are books, brochures and courses there, often free of charge.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

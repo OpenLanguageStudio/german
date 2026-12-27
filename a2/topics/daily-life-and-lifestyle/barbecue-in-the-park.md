@@ -16,7 +16,7 @@ myst:
 (a2-topics-barbecue-in-the-park)=
 # Barbecue in the park
 
-Deniz and Max are drawing together at the café on the Landwehrkanal on a sunny Saturday morning. Deniz wants to get their friends together for a barbecue in the park next weekend, and the two of them plan it.
+Deniz and Max are drawing together at the café on the Landwehrkanal on a sunny Saturday morning. Deniz wants to get their friends together for a barbecue in the park next weekend and the two of them plan it.
 
 :::{audio-examples}
 :track: a2/topics/barbecue-in-the-park

@@ -75,7 +75,7 @@ Auf der Fahrbahn daneben fahren die Autos.
 : The cars drive on the carriageway next to it.
 
 Ein Auto ist ein Fahrzeug, ein Fahrrad auch.
-: A car is a vehicle, and so is a bicycle.
+: A car is a vehicle and so is a bicycle.
 
 Am Morgen ist die Geschwindigkeit der Autos hoch.
 : In the morning the cars' speed is high.

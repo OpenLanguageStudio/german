@@ -32,10 +32,10 @@ The email uses *du* from the first line to the last, with *dir*, *dich* and *dei
 ## Example: Asking about a trip
 
 :::{scene}
-Julia is in Vienna for a week. She travelled there by night train for her travel column, and her friend Roman writes to her from Berlin.
+Julia is in Vienna for a week. She travelled there by night train for her travel column and her friend Roman writes to her from Berlin.
 :::
 
-Roman asks four short questions before he says anything about himself, so Julia has plenty to answer. His own news takes four sentences. *Vielleicht* (maybe) suggests a plan without pushing, and *Schreib mir bald!* asks for a reply. The *Betreff* (email heading) is a short question, like a headline.
+Roman asks four short questions before he says anything about himself, so Julia has plenty to answer. His own news takes four sentences. *Vielleicht* (maybe) suggests a plan without pushing and *Schreib mir bald!* asks for a reply. The *Betreff* (email heading) is a short question, like a headline.
 
 :::{audio-examples}
 :track: a1/writing/email-informal-1
@@ -85,9 +85,9 @@ Roman
 :::{admonition} Common mistakes
 :class: caution
 
-- The wrong greeting ending: *Lieber Julia*. The ending follows the friend: *Liebe Julia*, *Lieber Roman*.
-- A capital letter after the greeting: the greeting ends in a comma, so the first sentence starts in lower case: *wie geht es dir?*
-- *Sie* forms in an email to a friend: *Wie geht es Ihnen?* belongs to a formal email. To a friend it is *Wie geht es dir?*
+- *\*Lieber Julia* → **Liebe** Julia: the ending follows the friend, so it is *Liebe Julia* and *Lieber Roman*.
+- *\*Hallo Julia, Wie geht es dir?* → Hallo Julia, **wie** geht es dir?: the greeting ends in a comma, so lower case follows.
+- *\*Wie geht es Ihnen?* → Wie geht es **dir**?: *Ihnen* belongs to a formal email and a friend gets *dir*.
 :::
 
 ## Related articles

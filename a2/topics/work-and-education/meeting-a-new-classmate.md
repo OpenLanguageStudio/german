@@ -48,8 +48,8 @@ sam: Ich komme aus Sydney und arbeite als Softwareentwickler bei einem Start-up 
 : I'm from Sydney and I work as a software developer at a startup in Friedrichshain.
 arun: Ach so! Und warum lernst du Deutsch?
 : Oh, I see! And why are you learning German?
-sam: Meine Frau ist Berlinerin, und beim Fußball will ich alles verstehen. Und du?
-: My wife is from Berlin, and I want to understand everything at football. And you?
+sam: Meine Frau ist Berlinerin und beim Fußball will ich alles verstehen. Und du?
+: My wife is from Berlin and I want to understand everything at football. And you?
 arun: Ich möchte mit meinen Kollegen Deutsch sprechen, nicht nur Englisch.
 : I'd like to speak German with my colleagues, not just English.
 

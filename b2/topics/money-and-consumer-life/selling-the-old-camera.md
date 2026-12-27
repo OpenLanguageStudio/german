@@ -16,7 +16,7 @@ myst:
 (b2-topics-selling-the-old-camera)=
 # Selling the old camera
 
-A buyer who answered Roman's online ad comes to his flat to look at his used digital camera. She finds a scratch and a worn battery, and the two of them go back and forth, haggling over a used camera, until they agree.
+A buyer who answered Roman's online ad comes to his flat to look at his used digital camera. She finds a scratch and a worn battery and the two of them go back and forth, haggling over a used camera, until they agree.
 
 :::{audio-examples}
 :track: b2/topics/selling-the-old-camera
@@ -48,7 +48,7 @@ roman: Genau, VB. Was ist denn Ihre Preisvorstellung?
 maria: Ich würde Ihnen hundertfünfzig Euro bieten. Bei dem Kratzer und dem Akku ist das fair.
 : I would offer you a hundred and fifty euros. With the scratch and the battery that is fair.
 roman: Hundertfünfzig? Die Kamera ist erst vier Jahre alt und sie hat noch nie Probleme gemacht. Ich dachte an zweihundertdreißig.
-: A hundred and fifty? The camera is only four years old, and it has never given any trouble. I was thinking of two hundred and thirty.
+: A hundred and fifty? The camera is only four years old and it has never given any trouble. I was thinking of two hundred and thirty.
 maria: Das ist mir bei einem Gerät mit Kratzer zu viel. Ein neuer Akku kostet auch noch dreißig Euro, da müssen Sie mir schon etwas entgegenkommen.
 : That's too much for me with a device that has a scratch. A new battery also costs another thirty euros, so you'll have to meet me halfway.
 roman: Der Akku ist nicht kaputt, er hält nur nicht mehr ganz so lange. Wäre zweihundertzehn für Sie in Ordnung?

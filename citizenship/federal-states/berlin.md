@@ -4,7 +4,7 @@ tags: [regions, politics]
 myst:
   html_meta:
     description: "German words for the state of Berlin, from der Stadtstaat to der Regierende Bürgermeister, and the facts behind the citizenship test questions on Berlin."
-    keywords: "citizenship test, Berlin, Stadtstaat, Abgeordnetenhaus, Senat, Regierende Bürgermeister, Bezirk, Landeszentrale für politische Bildung"
+    keywords: "Berlin, Stadtstaat, Abgeordnetenhaus, Senat, Regierende Bürgermeister, Bezirk, Landeszentrale für politische Bildung"
     "property=og:title": "Berlin"
     "property=og:description": "German words for the state of Berlin, from der Stadtstaat to der Regierende Bürgermeister, and the facts behind the citizenship test questions on Berlin."
     "property=og:type": "article"
@@ -72,7 +72,7 @@ Die Landesflagge von Berlin ist weiß und rot.
 : Berlin's state flag is white and red.
 
 Oben und unten ist ein roter Streifen, in der Mitte ist der Bär auf Weiß.
-: There is a red stripe at the top and the bottom, and in the middle the bear on white.
+: There is a red stripe at the top and the bottom and in the middle the bear on white.
 
 Das Parlament von Berlin heißt Abgeordnetenhaus.
 : Berlin's parliament is called the House of Representatives.
@@ -104,8 +104,8 @@ Jeder Bezirk hat eine Bezirksverordnetenversammlung.
 Bei dieser Kommunalwahl darf man in Berlin schon mit 16 Jahren wählen.
 : In this local election you can already vote in Berlin at 16.
 
-Ich wohne in Kreuzberg, und mit 16 habe ich zum ersten Mal gewählt.
-: I live in Kreuzberg, and I voted for the first time at 16.
+Ich wohne in Kreuzberg und mit 16 habe ich zum ersten Mal gewählt.
+: I live in Kreuzberg and I voted for the first time at 16.
 
 Wer sich über Politik informieren möchte, geht zur Landeszentrale für politische Bildung.
 : Anyone who wants to find out about politics goes to the state centre for civic education.
@@ -114,7 +114,6 @@ Dort gibt es Bücher, Broschüren und Kurse, oft kostenlos.
 : There are books, brochures and courses there, often free of charge.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

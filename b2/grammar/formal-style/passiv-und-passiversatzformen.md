@@ -17,7 +17,7 @@ myst:
 
 Passive alternatives: formal German says what is done, must be done or can be done without naming who does it. *Werden* is only the first way.
 
-The *werden*-{term}`passive <passive voice>` is B1, and this page starts from it. It adds the passive with no {term}`subject` and the form for the earlier past. Then it turns to the forms that avoid *werden*: *sein* + *zu*, *sich lassen* and adjectives with *-bar*. They are the passive alternatives, or *Passiversatzformen*, and they are common in rules, forms, contracts and reports, as in the following example,
+The *werden*-{term}`passive <passive voice>` is B1 and this page starts from it. It adds the passive with no {term}`subject` and the form for the earlier past. Then it turns to the forms that avoid *werden*: *sein* + *zu*, *sich lassen* and adjectives with *-bar*. They are the passive alternatives or *Passiversatzformen* and they are common in rules, forms, contracts and reports, as in the following example,
 
 :::{ol-examples}
 :presenters: tobias
@@ -36,7 +36,7 @@ Hier {verb}`wird` nicht {verb}`geraucht`.
 :::{subtitle} Passiv ohne Subjekt
 :::
 
-A German passive sentence can have no subject. When a verb has no {term}`accusative case` {term}`object`, the passive has nothing to make a subject. The verb stays in the third person {term}`singular`: *Am Samstag wird gefeiert*. The sentence says that something is done and that the doer does not matter. This is common for rules (*Hier wird nicht geraucht*) and for general statements (*Im Büro wird viel gearbeitet*). A {term}`dative case` object stays in the dative: *Dem Gast wird geholfen*. If nothing else stands first, *es* takes position 1 (*Es wird getanzt*) and drops out when another word comes first. It is a placeholder and not a subject, and [*es* as a placeholder](#b2-grammar-das-wort-es) explains it. A time or place word often fills position 1 instead,
+A German passive sentence can have no subject. When a verb has no {term}`accusative case` {term}`object`, the passive has nothing to make a subject. The verb stays in the third person {term}`singular`: *Am Samstag wird gefeiert*. The sentence says that something is done and that the doer does not matter. This is common for rules (*Hier wird nicht geraucht*) and for general statements (*Im Büro wird viel gearbeitet*). A {term}`dative case` object stays in the dative: *Dem Gast wird geholfen*. If nothing else stands first, *es* takes position 1 (*Es wird getanzt*) and drops out when another word comes first. It is a placeholder and not a subject and [*es* as a placeholder](#b2-grammar-das-wort-es) explains it. A time or place word often fills position 1 instead,
 
 :::{ol-examples}
 :presenters: tobias
@@ -162,7 +162,7 @@ Er sagte, dass der Vertrag schon unterschrieben worden war.
 :::{subtitle} „sein“ + „zu“ + Infinitiv
 :::
 
-*Sein* + *zu* + {term}`infinitive` says that something must be done or can be done. Context decides which. *Der Antrag ist bis Freitag einzureichen* means "must", and *Das Problem ist leicht zu lösen* means "can". With *nicht*, the meaning is usually "cannot": *Das ist nicht zu schaffen*. In a {term}`separable verb`, *zu* stands between the {term}`prefix` and the verb, written as one word: *einzureichen*. The form is typical of rules, forms and contracts, the kind of text people read when they [ask about a contract](#b2-how-to-ask-about-a-contract) or [contest a fine](#b2-how-to-contest-a-fine),
+*Sein* + *zu* + {term}`infinitive` says that something must be done or can be done. Context decides which. *Der Antrag ist bis Freitag einzureichen* means "must" and *Das Problem ist leicht zu lösen* means "can". With *nicht*, the meaning is usually "cannot": *Das ist nicht zu schaffen*. In a {term}`separable verb`, *zu* stands between the {term}`prefix` and the verb, written as one word: *einzureichen*. The form is typical of rules, forms and contracts, the kind of text people read when they [ask about a contract](#b2-how-to-ask-about-a-contract) or [contest a fine](#b2-how-to-contest-a-fine),
 
 :::{ol-examples}
 :presenters: tobias
@@ -219,7 +219,7 @@ Die Rechnung ist innerhalb von 14 Tagen zu bezahlen.
 :::{subtitle} „sich lassen“ + Infinitiv
 :::
 
-*Sich lassen* + infinitive says that something can be done. The subject is the thing that is done, and *sich* refers back to it,
+*Sich lassen* + infinitive says that something can be done. The subject is the thing that is done and *sich* refers back to it,
 
 :::{ol-examples}
 :presenters: arun
@@ -278,7 +278,7 @@ Das ließ sich nicht ändern.
 :::{subtitle} Adjektive auf „-bar“ & „-lich“
 :::
 
-An adjective with the {term}`suffix` *-bar* or *-lich* can say that something can be done. *Lösbar* means "can be solved", and *erklärlich* means "can be explained". B1 introduces [*-bar* in word formation](#b1-grammar-nouns-wortbildung). It attaches to the {term}`verb stem` of a verb with an object, so *lösen* gives *lösbar*,
+An adjective with the {term}`suffix` *-bar* or *-lich* can say that something can be done. *Lösbar* means "can be solved" and *erklärlich* means "can be explained". B1 introduces [*-bar* in word formation](#b1-grammar-nouns-wortbildung). It attaches to the {term}`verb stem` of a verb with an object, so *lösen* gives *lösbar*,
 
 :::{ol-examples}
 :presenters: arun
@@ -286,7 +286,7 @@ Das Problem {verb}`ist` {adj}`lösbar`.
 : The problem can be solved.
 :::
 
-The ending *-lich* is rarer in this meaning, and many of its adjectives are set words (*verständlich*, *unvermeidlich*). *Un-* gives the opposite: *unlösbar*, *unerklärlich*. The adjective is short and states a property, so it fits reports and technical texts.
+The ending *-lich* is rarer in this meaning and many of its adjectives are set words (*verständlich*, *unvermeidlich*). *Un-* gives the opposite: *unlösbar*, *unerklärlich*. The adjective is short and states a property, so it fits reports and technical texts.
 
 :::{audio-examples}
 :track: b2/grammar/passiv-und-passiversatzformen-bar
@@ -348,13 +348,13 @@ For a state after an action, use the [state passive](#b2-grammar-zustandspassiv)
 ## Summary
 
 :::{important}
-*Sein* + *zu* can mean "must" or "can", and the context decides. *Sich lassen* and *-bar* only mean "can".
+*Sein* + *zu* can mean "must" or "can" and the context decides. *Sich lassen* and *-bar* only mean "can".
 :::
 
 :::{admonition} Key points
 :class: note
 
-- Passive with no subject: *Hier wird nicht geraucht*. The verb stays in the third person singular, and *es* is a placeholder in position 1.
+- Passive with no subject: *Hier wird nicht geraucht*. The verb stays in the third person singular and *es* is a placeholder in position 1.
 - Plusquamperfekt: *war* + past participle + *worden*.
 - *Sein* + *zu* + infinitive: must or can, in rules, forms and contracts.
 - *Sich lassen* + infinitive: can be done, neutral in style.

@@ -4,7 +4,7 @@ tags: [history, politics]
 myst:
   html_meta:
     description: "German words for European unification, from der Frieden to das Europäische Parlament, and the facts behind the EU questions of the citizenship test."
-    keywords: "citizenship test, European unification, europäische Einigung, Europäische Union, Römischen Verträge, EWG, Europawahl, Europäische Parlament, Straßburg, Verdun"
+    keywords: "European unification, europäische Einigung, Europäische Union, Römischen Verträge, EWG, Europawahl, Europäische Parlament, Straßburg, Verdun"
     "property=og:title": "European unification"
     "property=og:description": "German words for European unification, from der Frieden to das Europäische Parlament, and the facts behind the EU questions of the citizenship test."
     "property=og:type": "article"
@@ -144,7 +144,6 @@ Ich sage ihnen: Die EU ist ein Projekt für den Frieden.
 : I tell them: the EU is a project for peace.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

@@ -4,7 +4,7 @@ tags: [family]
 myst:
   html_meta:
     description: "German words for family and marriage, from die Familie to die Scheidung, and the facts behind the citizenship test questions on family and marriage."
-    keywords: "citizenship test, family, marriage, Familie, Ehe, Standesamt, volljährig, Trennungsjahr, Scheidung, Anwalt"
+    keywords: "family, marriage, Familie, Ehe, Standesamt, volljährig, Trennungsjahr, Scheidung, Anwalt"
     "property=og:title": "Family and marriage"
     "property=og:description": "German words for family and marriage, from die Familie to die Scheidung, and the facts behind the citizenship test questions on family and marriage."
     "property=og:type": "article"
@@ -66,8 +66,8 @@ In Deutschland ist man mit 18 Jahren volljährig.
 Wer volljährig ist, entscheidet selbst, wo und mit wem er lebt.
 : Anyone who is of age decides for themselves where and with whom they live.
 
-Meine Stieftochter Lana ist erst 16. Sie ist noch nicht volljährig, und wir entscheiden vieles zusammen.
-: My stepdaughter Lana is only 16. She is not yet of age, and we decide many things together.
+Meine Stieftochter Lana ist erst 16. Sie ist noch nicht volljährig und wir entscheiden vieles zusammen.
+: My stepdaughter Lana is only 16. She is not yet of age and we decide many things together.
 
 Stell dir vor: Eine junge Frau ist 22 und lebt mit ihrem Freund zusammen.
 : Imagine: a young woman is 22 and lives with her boyfriend.
@@ -88,7 +88,7 @@ Geschiedene Menschen dürfen mit einem neuen Partner zusammenleben oder wieder h
 : Divorced people may live with a new partner or marry again.
 
 Auch eine Alleinerziehende mit Kindern ist eine Familie, ebenso ein alleinerziehender Vater mit zwei Töchtern.
-: A single mother with children is also a family, and so is a single father with two daughters.
+: A single mother with children is also a family and so is a single father with two daughters.
 
 Kinder unter 14 Jahren schützt das Gesetz besonders.
 : The law protects children under 14 in a special way.
@@ -136,7 +136,6 @@ Mein Kollege ist geschieden. Er hat mir erzählt, wie wichtig der Anwalt war.
 : My colleague is divorced. He told me how important the lawyer was.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

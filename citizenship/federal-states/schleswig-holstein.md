@@ -4,7 +4,7 @@ tags: [regions, politics]
 myst:
   html_meta:
     description: "German words for Schleswig-Holstein, from der Löwe to der Landesbeauftragte, and the facts behind the citizenship test questions."
-    keywords: "citizenship test, Schleswig-Holstein, Kiel, Landtag, Ministerpräsident, Löwe, Nesselblatt, Nordfriesland, Landesbeauftragte für politische Bildung"
+    keywords: "Schleswig-Holstein, Kiel, Landtag, Ministerpräsident, Löwe, Nesselblatt, Nordfriesland, Landesbeauftragte für politische Bildung"
     "property=og:title": "Schleswig-Holstein"
     "property=og:description": "German words for Schleswig-Holstein, from der Löwe to der Landesbeauftragte, and the facts behind the citizenship test questions."
     "property=og:type": "article"
@@ -118,7 +118,6 @@ Schleswig-Holstein hat also zwei Meere und viele schöne Orte zum Fotografieren.
 : So Schleswig-Holstein has two seas and many beautiful places to photograph.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

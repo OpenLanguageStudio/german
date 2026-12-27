@@ -97,7 +97,7 @@ Sie hat vergessen, dass sie im letzten Jahr auch einen Mieter über sich hatte, 
 : She has forgotten that last year she also had a tenant above her who was loud.
 
 In jedem Haus gilt eine Hausordnung und darin stehen auch die Ruhezeiten.
-: In every building there are house rules, and the quiet hours are in them as well.
+: In every building there are house rules and the quiet hours are in them as well.
 
 Während der Ruhezeit sollte man weder bohren noch laut Musik hören.
 : During the quiet hours you should neither drill nor play loud music.
@@ -118,7 +118,7 @@ Am Ende war die Erhöhung berechtigt, aber ich wusste wenigstens, warum ich zahl
 : In the end the rise was justified, but at least I knew why I was paying.
 
 Im Frühjahr kommt jedes Jahr die Nebenkostenabrechnung und ich schaue mir immer jede Zeile an.
-: Every spring the service-charge statement arrives, and I always look at every line.
+: Every spring the service-charge statement arrives and I always look at every line.
 
 Wenn die Nebenkostenabrechnung eine Nachzahlung verlangt, frage ich nach den Belegen.
 : If the service-charge statement demands an additional payment, I ask for the receipts.
@@ -139,19 +139,19 @@ Ich habe die Wohnung beim Einzug nicht renoviert, aber ich habe alles fotografie
 : I didn't renovate the flat when I moved in, but I photographed everything.
 
 Als Fotograf dokumentiere ich gern und ein Foto mit Datum ist ein gutes Beweismittel.
-: As a photographer I like to document things, and a photo with a date is good evidence.
+: As a photographer I like to document things and a photo with a date is good evidence.
 
 Vor der Renovierung sollte man mit dem Eigentümer klären, welche Farben erlaubt sind.
 : Before the renovation you should clarify with the owner which colours are allowed.
 
 Für meinen Flur habe ich ein helles Grau gewählt und die Hausverwaltung hatte nichts dagegen.
-: For my hallway I chose a light grey, and the property management had nothing against it.
+: For my hallway I chose a light grey and the property management had nothing against it.
 
 Im Sommer war ich zwei Monate unterwegs und habe meine Wohnung untervermietet.
 : In the summer I was away for two months and sublet my flat.
 
 Einen Untermieter darf man nur mit Erlaubnis aufnehmen und die muss man vorher einholen.
-: You may only take in a subtenant with permission, and you have to get it beforehand.
+: You may only take in a subtenant with permission and you have to get it beforehand.
 
 Mein Untermieter war ein Freund, der nur Bücher und einen Wecker mitgebracht hat.
 : My subtenant was a friend who brought nothing but books and an alarm clock.
@@ -166,10 +166,10 @@ Die Kündigungsfrist für Mieter beträgt in der Regel drei Monate.
 : The notice period for tenants is generally three months.
 
 Eine Kündigung muss schriftlich erfolgen und unterschrieben sein, am besten schickt man sie per Einschreiben.
-: A notice has to be in writing and signed, and it is best sent by registered post.
+: A notice has to be in writing and signed and it is best sent by registered post.
 
 Beim Auszug gibt es die Wohnungsübergabe und dabei wird ein Protokoll geschrieben.
-: When you move out there is the handover of the flat, and a record is written up.
+: When you move out there is the handover of the flat and a record is written up.
 
 In das Protokoll gehören alle Mängel, die schon vorher da waren.
 : All the defects that were already there beforehand belong in the record.
@@ -178,7 +178,7 @@ Wenn bei der Wohnungsübergabe Schäden auffallen, muss man klären, wer dafür 
 : If damage is noticed at the handover of the flat, you have to clarify who is liable for it.
 
 Normale Abnutzung gehört zum Wohnen und dafür muss kein Mieter etwas bezahlen.
-: Normal wear and tear is part of living somewhere, and no tenant has to pay for it.
+: Normal wear and tear is part of living somewhere and no tenant has to pay for it.
 
 Beschädigt hat man etwas erst dann, wenn es über die normale Nutzung hinausgeht.
 : You have only damaged something once it goes beyond normal use.
@@ -205,7 +205,7 @@ Wenn die Hausverwaltung den Schimmel beseitigt hat, streiche ich den Schrank noc
 : Once the property management has removed the mould, I'll paint the cupboard again.
 
 Dann ist wieder alles in Ordnung und die Dunkelkammer darf bleiben, wo sie ist.
-: Then everything is fine again, and the darkroom can stay where it is.
+: Then everything is fine again and the darkroom can stay where it is.
 :::
 
 ## Related articles

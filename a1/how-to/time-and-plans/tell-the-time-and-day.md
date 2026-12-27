@@ -16,7 +16,7 @@ myst:
 
 Telling the time in German starts with *Wie spät ist es?* The answer begins with *Es ist*.
 
-Each kind of time takes its own small word in front. *Um* goes before a clock time, *am* before a day or a date, and *im* before a month or a season. These are the [temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen), and saying a time or a day is mostly a matter of choosing the right one.
+Each kind of time takes its own small word in front. *Um* goes before a clock time, *am* before a day or a date, and *im* before a month or a season. These are the [temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen) and saying a time or a day is mostly a matter of choosing the right one.
 
 :::{admonition} When to use it
 :class: note
@@ -46,7 +46,7 @@ Es ist {adv}`halb` vier.
 :::
 
 :::{important}
-English counts the half hour from the hour just gone, and British speakers say "half three" for 3:30. German *halb drei* is 2:30. Check the hour twice before an appointment.
+English counts the half hour from the hour just gone and British speakers say "half three" for 3:30. German *halb drei* is 2:30. Check the hour twice before an appointment.
 :::
 
 Timetables, cinemas and shops use the 24-hour clock, so a film starts *um zwanzig Uhr*. In conversation most people say *um acht*.
@@ -255,7 +255,7 @@ Heute ist der einunddreißigste Dezember.
 :::{admonition} Key points
 :class: note
 
-- *Wie spät ist es?* asks the time, and *Es ist …* answers. *Nach* is "past" and *vor* is "to".
+- *Wie spät ist es?* asks the time and *Es ist …* answers. *Nach* is "past" and *vor* is "to".
 - *Halb vier* is 3:30: *halb* names the coming hour.
 - *Um* goes before a clock time, *am* before a day or a date, *im* before a month or a season.
 - A date uses an ordinal number: *Heute ist der dritte Mai*, *am dritten Mai*.
@@ -264,10 +264,10 @@ Heute ist der einunddreißigste Dezember.
 :::{admonition} Common mistakes
 :class: caution
 
-- Reading *halb* as English "half past": *halb* names the coming hour. 4:30 is **halb fünf**.
-- Asking for the time word for word from English: *Was ist die Zeit?* is not German. The question is **Wie spät ist es?**
-- Using *in* before a month: months take [*im*](#a1-grammar-prepositions-temporale-praepositionen). It is **im** Juli.
-- Keeping the ordinal ending after *am*: it becomes *-en*. It is am dritte**n** Mai.
+- *\*Halb vier* for 4:30 → **halb fünf**: *halb* names the coming hour.
+- *\*Was ist die Zeit?* → **Wie spät ist es?**: the English wording is not German.
+- *\*in Juli* → **im** Juli: months take [*im*](#a1-grammar-prepositions-temporale-praepositionen).
+- *\*am dritte Mai* → am dritte**n** Mai: the ordinal ending becomes *-en* after *am*.
 :::
 
 ## Related articles

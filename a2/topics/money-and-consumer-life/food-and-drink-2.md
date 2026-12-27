@@ -135,8 +135,8 @@ Die Zitrone ist sauer.
 Meine Tochter isst Zitronen einfach so, das finde ich verrückt.
 : My daughter eats lemons just like that, I think that's crazy.
 
-Am Sonntag bringt mir Maria Kuchen, und ich bringe ihr Weinblätter.
-: On Sunday Maria brings me cake, and I bring her vine leaves.
+Am Sonntag bringt mir Maria Kuchen und ich bringe ihr Weinblätter.
+: On Sunday Maria brings me cake and I bring her vine leaves.
 
 Ihr Kuchen ist süß, meine Weinblätter sind sauer.
 : Her cake is sweet, my vine leaves are sour.

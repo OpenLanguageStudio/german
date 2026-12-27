@@ -17,7 +17,7 @@ myst:
 (b2-topics-public-meeting-on-a-solar-park)=
 # Meeting about the solar park
 
-At a public meeting in the south of Berlin, Arun gives a short talk on a planned solar park on farmland. His friends are in the audience: Maria worries about the fields and the wildlife, and Sam asks about the costs.
+At a public meeting in the south of Berlin, Arun gives a short talk on a planned solar park on farmland. His friends are in the audience: Maria worries about the fields and the wildlife and Sam asks about the costs.
 
 :::{audio-examples}
 :track: b2/topics/public-meeting-on-a-solar-park
@@ -56,7 +56,7 @@ arun: Man darf nicht vergessen, dass wir einen Streifen für Wildbienen planen. 
 : One must not forget that we are planning a strip for wild bees. In addition, experts first examine which animals live there.
 
 sam: Ich hätte eine Frage zu den Kosten. Wer bezahlt den Park und was haben wir als Anwohner davon?
-: I have a question about the costs. Who pays for the park, and what do we residents get out of it?
+: I have a question about the costs. Who pays for the park and what do we residents get out of it?
 arun: Die Firma trägt die Baukosten. Das Land Berlin kann außerdem mit Steuereinnahmen rechnen.
 : The company bears the construction costs. The state of Berlin can also count on tax revenue.
 sam: Und der Strompreis für uns? Wird der billiger? Auf meiner Rechnung sehe ich bisher keinen Unterschied.
@@ -79,7 +79,7 @@ arun: Abschließend möchte ich festhalten: Der Park bringt sauberen Strom und e
 maria: Ich danke dir für die ehrlichen Antworten. Überzeugt bin ich aber noch nicht. Unterm Strich fehlt mir ein verbindlicher Plan für die Tiere.
 : Thank you for the honest answers. But I am not convinced yet. Bottom line, I am missing a binding plan for the animals.
 arun: Das kann ich verstehen. Wir schreiben die Maßnahmen in den Vertrag und du darfst gern prüfen, ob wir sie einhalten.
-: I can understand that. We will write the measures into the contract, and you are welcome to check whether we keep to them.
+: I can understand that. We will write the measures into the contract and you are welcome to check whether we keep to them.
 maria: Dann komme ich zum nächsten Treffen wieder. Aber nur, wenn ich den Plan vorher lesen kann.
 : Then I will come to the next meeting again. But only if I can read the plan beforehand.
 arun: Selbstverständlich. Ich schicke ihn dir vor dem Treffen zu.
@@ -90,7 +90,7 @@ arun: Selbstverständlich. Ich schicke ihn dir vor dem Treffen zu.
 
 - *Ich möchte heute der Frage nachgehen, ob …* opens the talk with the question it will answer, and *Zunächst … anschließend …* gives the order.
 - *Dagegen spricht, … Dafür spricht, …* answers Maria's worry by weighing both sides.
-- *Darf ich die Frage kurz zurückstellen?* puts one question aside, and *Da bin ich ehrlich gesagt überfragt* admits what Arun does not know.
+- *Darf ich die Frage kurz zurückstellen?* puts one question aside and *Da bin ich ehrlich gesagt überfragt* admits what Arun does not know.
 
 ## Related articles
 

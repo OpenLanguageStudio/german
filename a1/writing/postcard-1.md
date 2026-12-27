@@ -16,7 +16,7 @@ myst:
 
 A holiday postcard in German follows a fixed order: greetings from the place, the weather, the days, one highlight and a small promise.
 
-A postcard, the *Postkarte*, has room for six or seven lines, so every sentence has one job. *Viele Grüße aus …!* always comes first. The {term}`present tense` tells what the writer does every day of the *Urlaub* (holiday). One past form, *war*, covers a day that is already over. A holiday postcard to a friend or to family uses *du*, and *Bis bald und liebe Grüße* closes it.
+A postcard, the *Postkarte*, has room for six or seven lines, so every sentence has one job. *Viele Grüße aus …!* always comes first. The {term}`present tense` tells what the writer does every day of the *Urlaub* (holiday). One past form, *war*, covers a day that is already over. A holiday postcard to a friend or to family uses *du* and *Bis bald und liebe Grüße* closes it.
 
 ## Building blocks
 
@@ -81,8 +81,8 @@ Max
 :::{admonition} Common mistakes
 :class: caution
 
-- *Von* for the place: English says "greetings from Lisbon", so learners write *Viele Grüße von Lissabon*. For a town or a country, German uses *aus*: **Viele Grüße aus Lissabon!**
-- *Mit* next to the verb: *mitbringen* is a {term}`separable verb`, so *mit* goes to the end. Not *Ich mitbringe dir Kaffee*, but **Ich bringe dir Kaffee mit.** (learn more in [Separable verbs](#a1-grammar-verbs-trennbare-verben))
+- *\*Viele Grüße von Lissabon* → Viele Grüße **aus** Lissabon!: for a town or a country German uses *aus*.
+- *\*Ich mitbringe dir Kaffee.* → Ich bringe dir Kaffee **mit**: *mitbringen* is a {term}`separable verb` so *mit* goes to the end, as [separable verbs](#a1-grammar-verbs-trennbare-verben) explain.
 :::
 
 ## Related articles

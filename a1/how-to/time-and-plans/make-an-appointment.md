@@ -14,7 +14,7 @@ myst:
 (a1-how-to-make-an-appointment)=
 # Make an appointment
 
-Making an appointment in German takes a day, a time and a yes. Someone suggests a slot, and the other person accepts it or offers another.
+Making an appointment in German takes a day, a time and a yes. Someone suggests a slot and the other person accepts it or offers another.
 
 Who the appointment is with decides the words. A doctor's practice or an office gets *Ich möchte einen Termin machen* (I'd like to make an appointment) and *Sie*. A friend gets *Hast du Zeit?*, with no need for *Termin*. Days take *am* and clock times take *um* either way: *am Dienstag um zehn*.
 
@@ -101,7 +101,7 @@ Guten Morgen, ich habe um halb neun einen Termin.
 
 ## Understanding practice staff
 
-The practice asks for a name, a day and a time, always with *Sie*. Often it offers a slot straight away, and a yes is enough.
+The practice asks for a name, a day and a time, always with *Sie*. Often it offers a slot straight away and a yes is enough.
 
 :::{audio-examples}
 :track: a1/how-to/make-an-appointment-practice
@@ -262,8 +262,8 @@ Bis dann!
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *du* after *passt*: the person asked is in the dative, as [personal pronouns](#a1-grammar-pronouns-personalpronomen) shows. It is Passt **dir** Montag? and Passt **Ihnen** Montag?
-- Reading *halb neun* as 9:30: *halb* names the coming hour, as [Tell the time and day](#a1-how-to-tell-the-time-and-day) explains. It is **8:30**.
+- *\*Passt du Montag?* → Passt **dir** Montag? and Passt **Ihnen** Montag?: the person asked is in the dative, as [personal pronouns](#a1-grammar-pronouns-personalpronomen) shows.
+- *\*Halb neun* read as 9:30 → **8:30**: *halb* names the coming hour, as [Tell the time and day](#a1-how-to-tell-the-time-and-day) explains.
 :::
 
 ## Related articles

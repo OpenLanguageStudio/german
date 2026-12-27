@@ -66,7 +66,7 @@ Im Kabinett sitzen die Minister und die Ministerinnen.
 : The ministers sit in the cabinet.
 
 Das Kabinett leitet nicht der Bundespräsident und auch nicht der Bundestagspräsident.
-: The cabinet is not led by the federal president, and not by the president of the Bundestag either.
+: The cabinet is not led by the federal president and not by the president of the Bundestag either.
 
 Den Bundeskanzler wählt der Bundestag. Das Volk wählt ihn nicht direkt.
 : The Bundestag elects the federal chancellor. The people do not elect him directly.
@@ -138,7 +138,6 @@ Die Bundeswehr ist nicht die Polizei und kein Hafen.
 : The Bundeswehr is not the police and not a harbour.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

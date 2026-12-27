@@ -240,15 +240,15 @@ Ich lerne gern, weil ich {pronoun}`mich` für Biologie interessiere.
 - A reflexive pronoun stands for the same person as the subject: *ich wasche mich*.
 - The {term}`accusative <accusative case>` forms are *mich*, *dich*, *sich*, *uns*, *euch*, *sich*.
 - With a thing or a part of the body, the pronoun is in the {term}`dative <dative case>`: *mir*, *dir*, *sich*, *uns*, *euch*, *sich*.
-- The pronoun goes straight after the conjugated verb, or after a subject pronoun that follows it.
+- The pronoun goes straight after the conjugated verb or after a subject pronoun that follows it.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- **Leaving out the pronoun.** English has no "-self" with "be happy" or "hurry", but German needs the pronoun. *\*Ich freue auf den Urlaub* → Ich freue **mich** auf den Urlaub.
-- **Using *sich* for every person.** *Sich* is only for *er*, *sie*, *es*, *sie* and *Sie*. *\*Ich freue sich* → Ich freue **mich**.
-- **Using the accusative with a part of the body.** With *die Zähne* or *die Hände*, the pronoun is dative. *\*Ich putze mich die Zähne* → Ich putze **mir** die Zähne.
+- *\*Ich freue auf den Urlaub.* → Ich freue **mich** auf den Urlaub: English has no "-self" with "be happy" or "hurry", but German needs the pronoun.
+- *\*Ich freue sich.* → Ich freue **mich**: *sich* is only for *er*, *sie*, *es*, *sie* and *Sie*.
+- *\*Ich putze mich die Zähne.* → Ich putze **mir** die Zähne: with *die Zähne* or *die Hände* the pronoun is dative.
 :::
 
 ## Related articles

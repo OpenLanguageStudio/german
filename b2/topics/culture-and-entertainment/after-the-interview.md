@@ -78,7 +78,7 @@ maria: Gut. Ich korrigiere dir die Kommas.
 
 - *Er sagt, die Stadt wolle … Er müsse …* passes on his words in the subjunctive of reported speech.
 - *Ich habe ihn gefragt, ob er … müsse.* reports a question with ob.
-- *Der Kulturdezernent soll gesagt haben …* passes on hearsay, and *Er will … geplant haben* marks a claim Julia doubts.
+- *Der Kulturdezernent soll gesagt haben …* passes on hearsay and *Er will … geplant haben* marks a claim Julia doubts.
 - *Ich gebe nur wieder, was …* separates what he said from what Julia thinks.
 
 ## Related articles

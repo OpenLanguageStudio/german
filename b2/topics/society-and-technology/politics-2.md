@@ -55,10 +55,10 @@ myst:
 :tags: politics
 
 Ich unterrichte seit fast dreißig Jahren Geschichte und die Frage, wie ein Land regiert wird, kommt in jedem Kurs vor.
-: I have been teaching history for almost thirty years, and the question of how a country is governed comes up in every course.
+: I have been teaching history for almost thirty years and the question of how a country is governed comes up in every course.
 
 Der Bundestag sitzt in Berlin und seine Abgeordneten werden vom Volk gewählt.
-: The Bundestag sits in Berlin, and its members are elected by the people.
+: The Bundestag sits in Berlin and its members are elected by the people.
 
 Viele Abgeordnete vertreten einen Wahlkreis, aber im Bundestag sind sie nur ihrem Gewissen verpflichtet.
 : Many members of parliament represent a constituency, but in the Bundestag they are bound only by their conscience.
@@ -70,7 +70,7 @@ Mit der ersten wählen sie eine Person, mit der zweiten eine Partei.
 : With the first they choose a person, with the second a party.
 
 Vor einer Wahl beginnt der Wahlkampf und überall hängen Plakate.
-: Before an election the election campaign begins, and posters hang everywhere.
+: Before an election the election campaign begins and posters hang everywhere.
 
 Im Wahlkampf versprechen die Parteien oft mehr, als sie später halten können.
 : In the campaign the parties often promise more than they can keep later.
@@ -88,22 +88,22 @@ Der Bundeskanzler wird vom Bundestag gewählt, nicht direkt vom Volk.
 : The federal chancellor is elected by the Bundestag, not directly by the people.
 
 Er schlägt die Minister vor und der Bundespräsident ernennt sie.
-: He proposes the ministers, and the federal president appoints them.
+: He proposes the ministers and the federal president appoints them.
 
 Jeder Minister leitet einen eigenen Bereich, zum Beispiel Verkehr oder Bildung.
 : Every minister heads an area of their own, for example transport or education.
 
 Ein Gesetz braucht im Bundestag eine Mehrheit und oft muss auch der Bundesrat zustimmen.
-: A law needs a majority in the Bundestag, and often the Bundesrat also has to agree.
+: A law needs a majority in the Bundestag and often the Bundesrat also has to agree.
 
 Deutschland hat sechzehn Bundesländer und jedes hat eigene Zuständigkeiten, zum Beispiel für die Schulen.
-: Germany has sixteen federal states, and each has responsibilities of its own, for example for schools.
+: Germany has sixteen federal states and each has responsibilities of its own, for example for schools.
 
 Als Lehrerin muss ich das oft erklären, denn jedes Bundesland hat eigene Schulgesetze.
 : As a teacher I often have to explain that, because every federal state has its own school laws.
 
 Noch näher am Alltag ist die Gemeinde und sie entscheidet zum Beispiel über Kindergärten und Straßen.
-: Even closer to everyday life is the municipality, and it decides, for example, about kindergartens and streets.
+: Even closer to everyday life is the municipality and it decides, for example, about kindergartens and streets.
 
 Dort gibt es einen Stadtrat oder Gemeinderat, den die Einwohner alle paar Jahre wählen.
 : There is a city council or local council there, which the residents elect every few years.
@@ -154,7 +154,7 @@ Das Bezirksamt hat den Park jahrelang verwaltet, bis ein Verein ihn übernommen 
 : The district office managed the park for years until an association took it over.
 
 Der Stadtrat hat den Antrag der Bürgerinitiative abgelehnt und die Bürger haben protestiert.
-: The city council rejected the application of the citizens' initiative, and the citizens protested.
+: The city council rejected the application of the citizens' initiative and the citizens protested.
 
 Zum Glück hat die Mehrheit später doch zugestimmt.
 : Luckily the majority agreed after all later.
@@ -196,16 +196,16 @@ Als meine Tochter Julia zum ersten Mal wählen durfte, sind wir zusammen zum Wah
 : When my daughter Julia was allowed to vote for the first time, we went to the polling station together.
 
 Mein Sohn Lukas hat damals gesagt, eine einzelne Stimme zähle nicht, und ich habe ihm vorgerechnet, wie knapp manche Wahlen ausgehen.
-: My son Lukas said at the time that a single vote doesn't count, and I showed him by calculation how close some elections are.
+: My son Lukas said at the time that a single vote doesn't count and I showed him by calculation how close some elections are.
 
 Gerade bei Kommunalwahlen können wenige Stimmen entscheiden.
 : Especially in local elections a few votes can decide.
 
 Im Buchclub fragt mich Arun oft nach politischen Fachwörtern und ich erkläre sie ihm gern.
-: In the book club Arun often asks me about political technical terms, and I'm glad to explain them to him.
+: In the book club Arun often asks me about political technical terms and I'm glad to explain them to him.
 
 Denn wer die Wörter kennt, kann mitreden und das ist der Anfang jeder Beteiligung.
-: Because whoever knows the words can join the conversation, and that is the start of any participation.
+: Because whoever knows the words can join the conversation and that is the start of any participation.
 
 :::
 

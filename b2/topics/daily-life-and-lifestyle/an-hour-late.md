@@ -78,7 +78,7 @@ emilia: Mach das. Meine Kolumne beginnt dann mit einem kleinen Umweg.
 ## What to listen for
 
 - *Er muss verschlafen haben.* and *Das kann er nicht verschlafen haben.* are a sure guess and its denial about the past.
-- *Er wird sein Handy vergessen haben.* guesses with *wird … haben*, and *Das würde erklären, warum …* links a guess to what is seen.
+- *Er wird sein Handy vergessen haben.* guesses with *wird … haben* and *Das würde erklären, warum …* links a guess to what is seen.
 - *Es sieht ganz so aus, als hätte …* and *Das hätte zur Folge, dass …* add a doubtful cause and a consequence.
 
 ## Related articles

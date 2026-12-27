@@ -17,7 +17,7 @@ myst:
 
 The state passive says what is the case after an action is finished. It is built with *sein* and the past participle.
 
-The {term}`state passive` looks at the result, not at the action. *Die Tür wird geschlossen* says that someone is closing the door now. *Die Tür ist geschlossen* (the state passive) says that the door is shut, whoever shut it and whenever it happened. The *werden*-{term}`passive <passive voice>` is B1, and this page is about the *sein*-form, as in the following example,
+The {term}`state passive` looks at the result, not at the action. *Die Tür wird geschlossen* says that someone is closing the door now. *Die Tür ist geschlossen* (the state passive) says that the door is shut, whoever shut it and whenever it happened. The *werden*-{term}`passive <passive voice>` is B1 and this page is about the *sein*-form, as in the following example,
 
 :::{ol-examples}
 :presenters: lina
@@ -36,7 +36,7 @@ Die Tür {verb}`ist` {verb}`geschlossen`.
 :::{subtitle} Zustandspassiv im Präsens
 :::
 
-The state passive is *sein* + {term}`past participle`, with the participle at the end of the sentence. Only verbs that can have an {term}`object` form it, because only those have a passive: *schließen*, *operieren*, *einladen*, *informieren*. A verb such as *kommen* has none. The person who did the action is mostly not named, and a phrase with *von* is rare. The state passive is common in reports of facts, such as a report after an accident,
+The state passive is *sein* + {term}`past participle`, with the participle at the end of the sentence. Only verbs that can have an {term}`object` form it, because only those have a passive: *schließen*, *operieren*, *einladen*, *informieren*. A verb such as *kommen* has none. The person who did the action is mostly not named and a phrase with *von* is rare. The state passive is common in reports of facts, such as a report after an accident,
 
 :::{ol-examples}
 :presenters: lina
@@ -158,7 +158,7 @@ Der Patient war schon versorgt, als ich kam.
 :::{subtitle} Zustandspassiv mit Modalverben
 :::
 
-A {term}`modal verb` takes *sein* at the end, after the participle: *Der Bericht muss bis Montag erledigt sein*. The sentence says what has to be the case by a deadline, or what is wanted. With *müssen* and *können*, the same pattern can also be a guess, as in [guesses & claims](#b2-grammar-verbs-subjektive-modalverben-assumptions), and so can *dürfte* from the [Konjunktiv II](#b1-grammar-konjunktiv-ii-guesses). Context shows which meaning is meant,
+A {term}`modal verb` takes *sein* at the end, after the participle: *Der Bericht muss bis Montag erledigt sein*. The sentence says what has to be the case by a deadline or what is wanted. With *müssen* and *können*, the same pattern can also be a guess, as in [guesses & claims](#b2-grammar-verbs-subjektive-modalverben-assumptions), and so can *dürfte* from the [Konjunktiv II](#b1-grammar-konjunktiv-ii-guesses). Context shows which meaning is meant,
 
 :::{ol-examples}
 :presenters: lina
@@ -212,16 +212,16 @@ Der Antrag dürfte längst bearbeitet sein.
 
 ## Action or result: telling them apart
 
-The *werden*-passive describes the action, and the state passive describes the result. The test is the question: is something happening, or is something finished? *Das Zimmer wird gereinigt* means that someone is cleaning it now, so nobody can go in yet. *Das Zimmer ist gereinigt* means that the room is ready. The past of the action is *wurde gereinigt*, and the past of the result is *war gereinigt*. A time word that points to the process (*gerade*, *jetzt*, *noch*) goes with *werden*, and a word such as *schon* or *bereits* goes with *sein*. The {term}`Perfekt` of the *werden*-passive is *ist gereinigt worden*, which names the action again. It is covered with the [passive](#b1-grammar-passiv) at B1.
+The *werden*-passive describes the action and the state passive describes the result. The test is the question: is something happening or is something finished? *Das Zimmer wird gereinigt* means that someone is cleaning it now, so nobody can go in yet. *Das Zimmer ist gereinigt* means that the room is ready. The past of the action is *wurde gereinigt* and the past of the result is *war gereinigt*. A time word that points to the process (*gerade*, *jetzt*, *noch*) goes with *werden*, and a word such as *schon* or *bereits* goes with *sein*. The {term}`Perfekt` of the *werden*-passive is *ist gereinigt worden*, which names the action again. It is covered with the [passive](#b1-grammar-passiv) at B1.
 
 ## State passive or Perfekt
 
-*Ist* + participle is also the Perfekt of verbs that take *sein*: *Er ist gekommen*. The two look the same, and the verb tells them apart. *Ist gekommen* is an active sentence, because *kommen* has no passive: the person came. *Ist geöffnet* is a state, because *öffnen* has a passive: someone opened the shop, and it is open now. A test is to ask whether the {term}`subject` did the action (*Er ist gekommen*) or the action was done to it (*Das Geschäft ist geöffnet*).
+*Ist* + participle is also the Perfekt of verbs that take *sein*: *Er ist gekommen*. The two look the same and the verb tells them apart. *Ist gekommen* is an active sentence, because *kommen* has no passive: the person came. *Ist geöffnet* is a state, because *öffnen* has a passive: someone opened the shop and it is open now. A test is to ask whether the {term}`subject` did the action (*Er ist gekommen*) or the action was done to it (*Das Geschäft ist geöffnet*).
 
 ## Summary
 
 :::{important}
-The *werden*-passive names the action, and the state passive names the result. *Die Tür wird geschlossen* is happening now, and *Die Tür ist geschlossen* is the state afterwards.
+The *werden*-passive names the action and the state passive names the result. *Die Tür wird geschlossen* is happening now and *Die Tür ist geschlossen* is the state afterwards.
 :::
 
 :::{admonition} Key points
@@ -231,13 +231,13 @@ The *werden*-passive names the action, and the state passive names the result. *
 - Past: *war* + past participle. Modal verb: modal verb + participle + *sein*.
 - The person who did the action is mostly not named.
 - Action: *werden*. Result: *sein*. *Schon* and *bereits* point to the result.
-- *Ist* + participle is the state passive when the verb has a passive (*öffnen*), and the Perfekt when it does not (*kommen*).
+- *Ist* + participle is the state passive when the verb has a passive (*öffnen*) and the Perfekt when it does not (*kommen*).
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- **Using *werden* for a result.** *Die Praxis wird geschlossen* says that someone is closing it now. For a practice that is shut, say *Die Praxis **ist** geschlossen*.
+- *\*Die Praxis wird geschlossen.* → Die Praxis **ist** geschlossen: *wird geschlossen* says that someone is closing it now, while *ist geschlossen* names the shut state.
 :::
 
 ## Related articles

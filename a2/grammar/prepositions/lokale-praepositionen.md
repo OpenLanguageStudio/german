@@ -31,7 +31,7 @@ Du gehst {prep}`an` {dativ}`der` Kirche {prep}`vorbei`.
 : You walk past the church.
 :::
 
-*Über* takes the [accusative](#a1-grammar-cases-akkusativ) {level}`A1` when it describes a way, and *an … vorbei* always takes the [dative](#a1-grammar-cases-dativ) {level}`A1`. These are the words to [describe a route](#a2-how-to-describe-a-route).
+*Über* takes the [accusative](#a1-grammar-cases-akkusativ) {level}`A1` when it describes a way. *An … vorbei* always takes the [dative](#a1-grammar-cases-dativ) {level}`A1`. These are the words to [describe a route](#a2-how-to-describe-a-route).
 
 :::{admonition} Prerequisites
 :class: note
@@ -273,8 +273,8 @@ Ich fahre nach Italien.
 :::{admonition} Common mistakes
 :class: caution
 
-- ***Nach* before a country with an article.** *Nach* is for countries with no article: *Wir fahren **in die** Schweiz.*
-- **Dative after *durch*.** *Durch* always takes the accusative: *Ich gehe durch **den** Park.*
+- *\*Wir fahren nach die Schweiz.* → Wir fahren **in die** Schweiz: *nach* is for countries with no article.
+- *\*Ich gehe durch dem Park.* → Ich gehe durch **den** Park: *durch* always takes the accusative.
 :::
 
 ## Related articles

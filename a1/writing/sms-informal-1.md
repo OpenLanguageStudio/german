@@ -14,9 +14,9 @@ myst:
 (a1-writing-sms-informal-1)=
 # Cancelling plans
 
-Cancelling plans by text message in German takes three short moves: say sorry, give the reason and suggest a new day.
+Cancelling plans by text message in German comes down to saying sorry, giving the reason and suggesting a new day.
 
-A text message between friends uses *du* and has no formal greeting and no sign-off. *Hallo* and the friend's name are enough. The sentences are short, but they are full sentences. *Es tut mir leid, aber …* softens the news before it comes. A new day shows that the plan still matters. The friend's reply usually wishes something good and accepts the new plan.
+A text message between friends uses *du* and has no formal greeting and no sign-off. *Hallo* and the friend's name are enough. The sentences are short, but they are full sentences. *Es tut mir leid, aber …* softens the news before it comes. A new day shows that the friend still wants to meet. The friend's reply usually wishes something good and accepts the new plan.
 
 ## Building blocks
 
@@ -34,7 +34,7 @@ A text message between friends uses *du* and has no formal greeting and no sign-
 Julia and Roman want to see a film tonight. In the afternoon Julia gets a fever and writes to him.
 :::
 
-Julia's first message holds all three moves. Roman answers with a good wish and an offer of help, and the two agree on a new day in two more messages.
+Julia's first message holds all three moves. Roman answers with a good wish and an offer of help and the two agree on a new day in two more messages.
 
 :::{audio-examples}
 :track: a1/writing/sms-informal-1
@@ -75,7 +75,7 @@ Mittwoch passt. Ich kaufe die Karten. Schlaf gut!
 :::{admonition} Common mistakes
 :class: caution
 
-- *Nicht* before the time: *Ich kann nicht heute Abend kommen* means "not tonight, but another evening". To cancel, *nicht* comes after the time: *Ich kann heute Abend nicht kommen* (learn more in [Negation](#a1-grammar-sentence-structure-negation)).
+- *\*Ich kann nicht heute Abend kommen.* → Ich kann heute Abend **nicht** kommen: *nicht* comes after the time to cancel, as [negation](#a1-grammar-sentence-structure-negation) explains.
 :::
 
 ## Related articles

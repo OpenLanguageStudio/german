@@ -17,7 +17,7 @@ myst:
 
 The *zu* infinitive is a second verb at the end of a clause with *zu* in front of it. It finishes the thought of a verb, an adjective or a noun.
 
-The {term}`infinitive` with *zu* completes a sentence that is not complete without it. *Ich habe vergessen, …* needs to say what was forgotten. *Zu* stands right before the infinitive, and a comma usually separates a *zu* group of more than one word. At A2, *zu* came with [*um … zu*](#a2-grammar-sub-clauses-finalsaetze), where a {term}`separable verb` takes *zu* inside it, as in *anzurufen*. Here *zu* follows a verb, an adjective or a noun. For example,
+The {term}`infinitive` with *zu* completes a sentence that is not complete without it. *Ich habe vergessen, …* needs to say what was forgotten. *Zu* stands right before the infinitive and a comma usually separates a *zu* group of more than one word. At A2, *zu* came with [*um … zu*](#a2-grammar-sub-clauses-finalsaetze), where a {term}`separable verb` takes *zu* inside it, as in *anzurufen*. Here *zu* follows a verb, an adjective or a noun. For example,
 
 :::{ol-examples}
 :presenters: lukas
@@ -36,7 +36,7 @@ Ich habe versucht, dich {verb}`anzurufen`.
 :::{subtitle} Nach Verben
 :::
 
-Many verbs are followed by *zu* and an infinitive, for example *versuchen*, *anfangen*, *aufhören*, *vergessen*, *hoffen* and *planen*. They are among the verbs people use to [talk about goals and purpose](#b1-how-to-talk-about-goals-and-purpose). The first verb keeps its normal endings, and the *zu* group goes to the end,
+Many verbs are followed by *zu* and an infinitive, for example *versuchen*, *anfangen*, *aufhören*, *vergessen*, *hoffen* and *planen*. They are among the verbs people use to [talk about goals and purpose](#b1-how-to-talk-about-goals-and-purpose). The first verb keeps its normal endings and the *zu* group goes to the end,
 
 :::{ol-examples}
 :presenters: lukas
@@ -334,7 +334,7 @@ A *dass*-clause is also possible with the same subject, but it sounds heavier.
 :::{admonition} Key points
 :class: note
 
-- *zu* stands directly before the infinitive, and a comma usually separates a longer *zu* group.
+- *zu* stands directly before the infinitive and a comma usually separates a longer *zu* group.
 - *zu* + infinitive follows verbs (*versuchen*, *anfangen*, *vergessen*), adjectives with *sein* (*Es ist wichtig, …*) and nouns (*Lust*, *Zeit*, *Angst*).
 - *Nicht brauchen … zu* = *nicht müssen*. *Nur brauchen … zu* = one thing is enough.
 - Same subject: *zu* + infinitive. Different subject: a *dass*-clause.
@@ -343,8 +343,8 @@ A *dass*-clause is also possible with the same subject, but it sounds heavier.
 :::{admonition} Common mistakes
 :class: caution
 
-- **Putting *zu* after a modal verb.** A modal verb takes the infinitive without *zu*. *\*Ich muss zu gehen* → Ich muss **gehen**.
-- **Leaving *zu* out after verbs such as *versuchen* and *anfangen*.** These verbs need it. *\*Ich versuche dich anrufen* → Ich versuche, dich **anzurufen**.
+- *\*Ich muss zu gehen.* → Ich muss **gehen**: a modal verb takes the infinitive without *zu*.
+- *\*Ich versuche dich anrufen.* → Ich versuche, dich **anzurufen**: verbs such as *versuchen* and *anfangen* need *zu*.
 :::
 
 ## Related articles

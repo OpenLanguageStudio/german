@@ -32,10 +32,10 @@ Things that are over go in the [Perfekt](#a1-grammar-tenses-perfekt), the past t
 ## Example: Saturday on Tempelhofer Feld
 
 :::{scene}
-Deniz spent Saturday skating and drawing on Tempelhofer Feld. In the evening he posts a drawing and a few lines, and his friends Max and Lukas comment.
+Deniz spent Saturday skating and drawing on Tempelhofer Feld. In the evening he posts a drawing and a few lines and his friends Max and Lukas comment.
 :::
 
-Deniz's post gives one Perfekt sentence to each part of the day and ends with how it was. Max's comment brings news of his own day and a question, and Deniz answers the question in one line. Lukas, who taught Deniz to skate, asks about a trick in the Perfekt too.
+Deniz's post gives one Perfekt sentence to each part of the day and ends with how it was. Max's comment brings news of his own day and a question and Deniz answers the question in one line. Lukas, who taught Deniz to skate, asks about a trick in the Perfekt too.
 
 :::{audio-examples}
 :track: a1/writing/post-1
@@ -80,8 +80,8 @@ Ja, endlich! Aber ich bin oft hingefallen. Danke für deine Tipps, Lukas!
 :::{admonition} Common mistakes
 :class: caution
 
-- *Haben* with a verb of movement or a fall: *Ich habe oft hingefallen.* English says "I have fallen", but *fahren*, *gehen* and *fallen* take *sein*: **Ich bin oft hingefallen.** (learn more in [Perfekt](#a1-grammar-tenses-perfekt))
-- The {term}`participle <past participle>` in the middle: English says "I drew on the grass", so learners write *Ich habe gezeichnet im Gras.* The participle goes to the end: **Ich habe im Gras gezeichnet.**
+- *\*Ich habe oft hingefallen.* → Ich **bin** oft hingefallen: *fahren*, *gehen* and *fallen* take *sein*, as [Perfekt](#a1-grammar-tenses-perfekt) explains.
+- *\*Ich habe gezeichnet im Gras.* → Ich habe im Gras **gezeichnet**: the {term}`participle <past participle>` goes to the end.
 :::
 
 ## Related articles

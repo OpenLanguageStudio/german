@@ -17,7 +17,7 @@ myst:
 (a2-topics-room-in-a-shared-flat)=
 # Room in a shared flat
 
-Deniz is looking for a room in a shared flat. Lukas has told him about a free room in his sister Julia's flat in Wedding, and Julia shows Deniz round and asks him about himself.
+Deniz is looking for a room in a shared flat. Lukas has told him about a free room in his sister Julia's flat in Wedding. Julia shows Deniz round and asks him about himself.
 
 :::{audio-examples}
 :track: a2/topics/room-in-a-shared-flat
@@ -50,7 +50,7 @@ deniz: Nach dem Abi habe ich ein Semester Architektur studiert. Aber Kaffee mach
 emilia: Super, dann gibt es hier endlich guten Kaffee! Wir haben aber ein paar Regeln.
 : Great, then there'll finally be good coffee here! But we do have a few rules.
 emilia: Es gibt einen Putzplan, jede Woche putzt jemand anderes das Bad. Und wir trennen den Müll.
-: There's a cleaning rota, and every week someone else cleans the bathroom. And we sort the rubbish.
+: There's a cleaning rota and every week someone else cleans the bathroom. And we sort the rubbish.
 
 deniz: Kein Problem. Darf man hier im Flur ein Skateboard abstellen?
 : No problem. Is it all right to leave a skateboard here in the hall?
@@ -58,8 +58,8 @@ emilia: Klar. Manchmal kochen wir am Abend zusammen. Nur sonntagmittags bin ich 
 : Sure. Sometimes we cook together in the evening. Only on Sunday lunchtimes I'm never here: I eat at my mother's then.
 deniz: Das klingt gut. Ich hätte großes Interesse an dem Zimmer.
 : That sounds good. I'd be very interested in the room.
-emilia: Schön! Ich spreche noch mit den anderen, und ich melde mich bis Mittwoch.
-: Great! I'll talk to the others, and I'll get back to you by Wednesday.
+emilia: Schön! Ich spreche noch mit den anderen und ich melde mich bis Mittwoch.
+: Great! I'll talk to the others and I'll get back to you by Wednesday.
 deniz: Super, danke! Bis dann!
 : Great, thanks! See you!
 :::

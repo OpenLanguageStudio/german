@@ -4,7 +4,7 @@ tags: [politics]
 myst:
   html_meta:
     description: "German words for courts, from der Richter to das Bundesverfassungsgericht, and the facts behind the court and law questions of the citizenship test."
-    keywords: "citizenship test, courts, Gericht, Bundesverfassungsgericht, Richter, Schöffe, Rechtsanwalt, Prozess, Anklage, Urteil"
+    keywords: "courts, Gericht, Bundesverfassungsgericht, Richter, Schöffe, Rechtsanwalt, Prozess, Anklage, Urteil"
     "property=og:title": "Courts and the law"
     "property=og:description": "German words for courts, from der Richter to das Bundesverfassungsgericht, and the facts behind the court and law questions of the citizenship test."
     "property=og:type": "article"
@@ -130,7 +130,6 @@ Meine Patientin fragt: „Brauche ich einen Rechtsanwalt?“ Ich sage: „Ja, er
 : A patient asks: “Do I need a lawyer?” I say: “Yes, he advises you.”
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

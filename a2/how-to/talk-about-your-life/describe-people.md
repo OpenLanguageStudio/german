@@ -16,7 +16,7 @@ myst:
 
 Describing people in German, how they look and what they are like, rests on *sein* and *haben* with an adjective. A third pattern picks one person out of a group.
 
-After *sein*, an adjective has no ending. Before a noun it always has one, and descriptions are full of nouns with adjectives: hair, eyes, a person. So describing people is where the [adjective endings](#a2-grammar-adjectives-adjektivendungen) are used most. For example,
+After *sein*, an adjective has no ending. Before a noun it always has one and descriptions are full of nouns with adjectives: hair, eyes, a person. So describing people is where the [adjective endings](#a2-grammar-adjectives-adjektivendungen) are used most. For example,
 
 :::{ol-examples}
 :presenters: lana
@@ -40,7 +40,7 @@ Meine Mama hat lang{adj}`e`, dunkl{adj}`e` Haare.
 | {stack}`Er / Sie sieht … aus. \| He / She looks …` | *aussehen* is [separable](#a1-grammar-verbs-trennbare-verben) {level}`A1`: *Sie sieht jünger aus* |
 | {stack}`Wie sieht er / sie aus? \| What does he / she look like?` | the question takes *wie*, where English says "what" |
 
-*Wie sieht er aus?* is the question for anyone who has to find a stranger, at a station or in a café. *Bart* is {term}`masculine`, and *haben* takes the [accusative](#a1-grammar-cases-akkusativ) {level}`A1`, so after *einen* the ending is *-en*. For example,
+*Wie sieht er aus?* is the question for anyone who has to find a stranger, at a station or in a café. *Bart* is {term}`masculine` and *haben* takes the [accusative](#a1-grammar-cases-akkusativ) {level}`A1`, so after *einen* the ending is *-en*. For example,
 
 :::{ol-examples}
 :presenters: lana
@@ -202,7 +202,7 @@ Was für ein Mensch ist dein Chef?
 | {stack}`Siehst du den Mann mit …? \| Do you see the man with …?` | *sehen* takes the accusative: *den Mann* |
 | {stack}`Welcher? / Welche? \| Which one?` | *welcher* for a man, *welche* for a woman |
 
-*Der Mann mit der Brille* names a person by one thing about them. A [relative clause](#a2-grammar-sub-clauses-relativsaetze) names them by what they do, like "who" in English. Its {term}`pronoun` is *der* for a man and *die* for a woman, and the verb goes to the end. For example,
+*Der Mann mit der Brille* names a person by one thing about them. A [relative clause](#a2-grammar-sub-clauses-relativsaetze) names them by what they do, like "who" in English. Its {term}`pronoun` is *der* for a man and *die* for a woman and the verb goes to the end. For example,
 
 :::{ol-examples}
 :presenters: deniz
@@ -279,9 +279,9 @@ Nein, der neben ihm, mit der Mütze.
 :::{admonition} Common mistakes
 :class: caution
 
-- Asking about looks with *was*: English says "what", German says *wie*. It is **Wie** sieht er aus?
-- Using a {term}`plural` for glasses: *Brille* is one thing in German. It is Er trägt **eine Brille**.
-- Leaving out the ending before a noun: an adjective before a noun always takes an [adjective ending](#a2-grammar-adjectives-adjektivendungen). It is Sie hat **lange** Haare.
+- *\*Was sieht er aus?* → **Wie** sieht er aus?: English says "what", German says *wie*.
+- *\*Er trägt Brillen.* → Er trägt **eine Brille**: *Brille* is one thing in German, not a {term}`plural`.
+- *\*Sie hat lang Haare.* → Sie hat **lange** Haare: an adjective before a noun always takes an [adjective ending](#a2-grammar-adjectives-adjektivendungen).
 :::
 
 ## Related articles

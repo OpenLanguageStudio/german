@@ -2,7 +2,7 @@
 myst:
   html_meta:
     description: "A1 German how-tos: one everyday task per page, from greetings and introductions to ordering food, asking the way and talking about the past."
-    keywords: "german, a1, how to, curriculum, introducing yourself, greetings, ordering food, asking directions, beginner german"
+    keywords: "a1, how to, greetings"
 html_theme.sidebar_secondary.remove:
 ---
 (a1-how-to-index)=

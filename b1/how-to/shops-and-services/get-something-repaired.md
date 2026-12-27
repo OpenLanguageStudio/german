@@ -20,7 +20,7 @@ A repair shop, a caretaker who comes to the flat and a bike mechanic all work th
 
 ## Describing the fault
 
-*Lassen* with another verb means "to have something done". The thing that is repaired comes after *lassen*, and the second verb stands at the end. This is covered in [*lassen* and the infinitive](#b1-grammar-lassen-infinitiv-kausativ). The fault itself is described with what it does and since when. *Seit* with the present tense is the same as in [Point out a problem](#a2-how-to-point-out-a-problem) {level}`A2`.
+*Lassen* with another verb means "to have something done". The thing that is repaired comes after *lassen* and the second verb stands at the end. This is covered in [*lassen* and the infinitive](#b1-grammar-lassen-infinitiv-kausativ). The fault itself is described with what it does and since when. *Seit* with the present tense is the same as in [Point out a problem](#a2-how-to-point-out-a-problem) {level}`A2`.
 
 | Phrase | Notes |
 |---|---|
@@ -104,7 +104,7 @@ Ich hänge sehr an dieser Kamera.
 
 ## Asking about cost and time
 
-A repair price is asked in the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii) {level}`A2`, because the repair has not happened yet: *Was würde das ungefähr kosten?* *Der Kostenvoranschlag* is a written estimate. A repairer may give one before the work starts, sometimes for a fee. *Lohnt sich die Reparatur noch?* asks whether it is worth it, and it is a fair question for an old or cheap item.
+A repair price is asked in the [Konjunktiv II](#a2-grammar-verbs-konjunktiv-ii) {level}`A2`, because the repair has not happened yet: *Was würde das ungefähr kosten?* *Der Kostenvoranschlag* is a written estimate. A repairer may give one before the work starts, sometimes for a fee. *Lohnt sich die Reparatur noch?* asks whether it is worth it. It is a fair question for an old or cheap item.
 
 | Phrase | Notes |
 |---|---|
@@ -179,7 +179,7 @@ Ich warte gern auf das Ersatzteil.
 
 ## Understanding the repairer
 
-A repairer says what has to be done, using the [passive](#b1-grammar-passiv). The sentence starts from the thing being worked on, and who does the work is left out. *Muss ausgetauscht werden* is the passive with *müssen*. *Das Ersatzteil wird bestellt* is the plain passive. Both are common in a workshop. The repairer's verdict, whether it is worth it, is *Das lohnt sich nicht mehr*.
+A repairer says what has to be done, using the [passive](#b1-grammar-passiv). The sentence starts from the thing being worked on and who does the work is left out. *Muss ausgetauscht werden* is the passive with *müssen*. *Das Ersatzteil wird bestellt* is the plain passive. Both are common in a workshop. The repairer's verdict, whether it is worth it, is *Das lohnt sich nicht mehr*.
 
 | Phrase | Notes |
 |---|---|
@@ -269,7 +269,7 @@ Auf die Reparatur gebe ich ein halbes Jahr Garantie.
 :::{admonition} Common mistakes
 :class: caution
 
-- Saying *Ich repariere mein Handy* for a repair done by someone else: that means the speaker does the work. For work done by someone else it is *Ich **lasse** mein Handy **reparieren***.
+- *\*Ich repariere mein Handy.* → Ich **lasse** mein Handy **reparieren**: the first sentence means the speaker does the work and *lassen* says someone else does it.
 :::
 
 ## Related articles

@@ -56,8 +56,8 @@ myst:
 Meine Schwester Elif hat am Samstag Geburtstag.
 : My sister Elif has her birthday on Saturday.
 
-Sie wird zwanzig, und das wollen wir groß feiern.
-: She's turning twenty, and we want to celebrate in a big way.
+Sie wird zwanzig und das wollen wir groß feiern.
+: She's turning twenty and we want to celebrate in a big way.
 
 Wir planen eine Überraschung für sie.
 : We're planning a surprise for her.
@@ -128,8 +128,8 @@ Um acht kommen die Gäste.
 Alle warten ganz leise im Dunkeln.
 : Everyone waits very quietly in the dark.
 
-Dann kommt Elif nach Hause, und wir rufen: Überraschung!
-: Then Elif comes home, and we shout: surprise!
+Dann kommt Elif nach Hause und wir rufen: Überraschung!
+: Then Elif comes home and we shout: surprise!
 
 Wir wollen sie wirklich überraschen.
 : We really want to surprise her.
@@ -192,7 +192,7 @@ Dort mache ich Kaffee für alle Gäste.
 : There I make coffee for all the guests.
 
 In meiner Familie feiern wir gern und oft.
-: In my family we like to celebrate, and we do it often.
+: In my family we like to celebrate and we do it often.
 
 Jedes Fest ist bei uns laut und voll.
 : Every celebration at our place is loud and full.

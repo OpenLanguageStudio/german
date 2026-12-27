@@ -4,7 +4,7 @@ tags: [politics]
 myst:
   html_meta:
     description: "German words for elections, from die Erststimme to die Fünf-Prozent-Hürde, and the facts behind the election questions of the citizenship test."
-    keywords: "citizenship test, elections, Wahlen, Bundestagswahl, Erststimme, Zweitstimme, Fünf-Prozent-Hürde, Wahlrecht, Briefwahl, Koalition, Fraktion"
+    keywords: "elections, Wahlen, Bundestagswahl, Erststimme, Zweitstimme, Fünf-Prozent-Hürde, Wahlrecht, Briefwahl, Koalition, Fraktion"
     "property=og:title": "Elections"
     "property=og:description": "German words for elections, from die Erststimme to die Fünf-Prozent-Hürde, and the facts behind the election questions of the citizenship test."
     "property=og:type": "article"
@@ -80,8 +80,8 @@ Wer wählen darf, hat das aktive Wahlrecht.
 Die Wahlen in Deutschland sind frei, gleich und geheim.
 : Elections in Germany are free, equal and secret.
 
-Die Wahl ist frei: Niemand darf mich zwingen, und ich entscheide selbst, ob und wen ich wähle.
-: The election is free: nobody may force me, and I decide for myself whether and whom I vote for.
+Die Wahl ist frei: Niemand darf mich zwingen und ich entscheide selbst, ob und wen ich wähle.
+: The election is free: nobody may force me and I decide for myself whether and whom I vote for.
 
 Die Wahl ist geheim: Niemand sieht, wo ich mein Kreuz mache.
 : The election is secret: nobody sees where I put my cross.
@@ -156,7 +156,6 @@ Ich war schon dreimal Wahlhelferin, im Wahllokal in unserer Schule.
 : I have already been an election volunteer three times, at the polling station in our school.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

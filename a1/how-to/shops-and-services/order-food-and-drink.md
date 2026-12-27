@@ -14,7 +14,7 @@ myst:
 (a1-how-to-order-food-and-drink)=
 # Order food and drink
 
-Ordering food in German, in a café or a restaurant, takes only a few polite phrases. *Ich hätte gern …* and *Ich möchte …* work everywhere.
+Ordering food in German, in a café or a restaurant, runs on polite phrases. *Ich hätte gern …* and *Ich möchte …* work everywhere.
 
 The staff ask most of the questions, so ordering is mostly answering them. The questions usually come in the same order: something to drink, something to eat, whether it tastes good, whether anything else is wanted. Restaurants use *Sie*. In many cafés, above all with regulars and young people, staff say *du*, and the questions change only in their endings.
 
@@ -39,7 +39,7 @@ The staff ask most of the questions, so ordering is mostly answering them. The q
 | {stack}`Noch mal das Gleiche, bitte. \| The same again, please.` | a second round for the table |
 | {stack}`Zum Mitnehmen. / Für hier. \| To take away. / To have here.` | in cafés and bakeries |
 
-*Haben*, *möchten* and *nehmen* all take the [accusative](#a1-grammar-cases-akkusativ), and so does the short order with *bitte*. A {term}`masculine` dish or drink changes its article. *Der Kaffee* becomes *einen Kaffee*, and *der Fisch* becomes *den Fisch*.
+*Haben*, *möchten* and *nehmen* all take the [accusative](#a1-grammar-cases-akkusativ), and so does the short order with *bitte*. A {term}`masculine` dish or drink changes its article. *Der Kaffee* becomes *einen Kaffee* and *der Fisch* becomes *den Fisch*.
 
 :::{ol-examples}
 :presenters: sam
@@ -329,8 +329,8 @@ Zum Mitnehmen oder für hier?
 :::{admonition} Common mistakes
 :class: caution
 
-- Keeping *der* for a masculine dish: the dish ordered is in the [accusative](#a1-grammar-cases-akkusativ). It is **Einen** Kaffee, bitte and Ich nehme **den** Fisch.
-- Asking for *das Menü*: it usually means a set meal. The list of dishes is **die Speisekarte**.
+- *\*Ich nehme der Fisch.* → Ich nehme **den** Fisch: the dish ordered is in the [accusative](#a1-grammar-cases-akkusativ) as in *Einen Kaffee, bitte*.
+- *\*Ich möchte das Menü, bitte.* → Ich möchte **die Speisekarte**, bitte: *das Menü* usually means a set meal and the list of dishes is *die Speisekarte*.
 :::
 
 ## Related articles

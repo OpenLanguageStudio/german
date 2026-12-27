@@ -7,7 +7,7 @@ html_theme.sidebar_secondary.remove:
 
 B2 sentences join clauses with connectors for conditions, contrasts, comparisons and the way something is done. Every connector sends the verb to a predictable place.
 
-This section holds the B2 connectors and the relative clauses with *wer* and *was*, and this page shows the connectors by what they say and where the verb goes.
+This section holds the B2 connectors and the relative clauses with *wer* and *was* and this page shows the connectors by what they say and where the verb goes.
 
 ## B2 connectors by meaning
 
@@ -37,7 +37,7 @@ The positions of the A1 to B1 connectors are on the [B1 overview](#b1-grammar-se
 - Condition: *falls*, *sofern* and *vorausgesetzt, dass* send the verb to the end. *Es sei denn* keeps main-clause order. Without a connector, the verb comes first.
 - Contrast: *während* and *wohingegen* send the verb to the end. *Dagegen*, *hingegen* and *jedoch* keep it in second place.
 - Manner and comparison: *indem*, *dadurch, dass*, *als* and *wie* send the verb to the end. *Als* alone for an unreal comparison keeps it in second place.
-- *Ohne* and *(an)statt* take a *zu* group for the same subject, and *dass* for another.
+- *Ohne* and *(an)statt* take a *zu* group for the same subject and *dass* for another.
 :::
 
 ```{toctree}

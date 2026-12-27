@@ -16,7 +16,7 @@ myst:
 (a2-topics-trouble-with-a-neighbour)=
 # Trouble with a neighbour
 
-It is Saturday lunchtime in Neukölln. Max had friends round for a board-game evening last night, and now his neighbour Tobias Schmitt from the flat below is at his door.
+It is Saturday lunchtime in Neukölln. Max had friends round for a board-game evening last night and now his neighbour Tobias Schmitt from the flat below is at his door.
 
 :::{audio-examples}
 :track: a2/topics/trouble-with-a-neighbour
@@ -32,8 +32,8 @@ max: Guten Tag, Herr Schmitt. Ja, natürlich. Es geht um gestern Abend, oder?
 : Hello, Mr Schmitt. Yes, of course. It's about last night, isn't it?
 tobias: Genau. Es war sehr laut bei Ihnen, bis zwei Uhr nachts.
 : Exactly. It was very loud at your place, until two in the morning.
-max: Es tut mir wirklich leid, dass es so laut war. Wir hatten einen Spieleabend, und es ist spät geworden.
-: I'm really sorry it was so loud. We had a board-game evening, and it got late.
+max: Es tut mir wirklich leid, dass es so laut war. Wir hatten einen Spieleabend und es ist spät geworden.
+: I'm really sorry it was so loud. We had a board-game evening and it got late.
 
 tobias: Ich musste heute um vier aufstehen. Samstags gehe ich immer angeln.
 : I had to get up at four today. I always go fishing on Saturdays.
@@ -65,7 +65,7 @@ tobias: Mal sehen. Schönes Wochenende, Herr Lehmann.
 
 - *Es tut mir wirklich leid, dass es so laut war.* names what happened and says sorry in the same line.
 - *Das war wirklich keine Absicht.* says it was not on purpose.
-- *Das kommt nicht wieder vor.* is the promise, and Max adds what he will do next time.
+- *Das kommt nicht wieder vor.* is the promise and Max adds what he will do next time.
 - *Kann ich das irgendwie wiedergutmachen?* offers to make up for it and lets Tobias choose.
 
 ## Related articles

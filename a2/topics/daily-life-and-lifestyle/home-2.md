@@ -84,8 +84,8 @@ Heute wohne ich mit Lina und Lana in Neukölln.
 Unser Haus hat fünf Stockwerke.
 : Our building has five floors.
 
-Wir wohnen im dritten Stock, und einen Aufzug gibt es nicht.
-: We live on the third floor, and there's no lift.
+Wir wohnen im dritten Stock und einen Aufzug gibt es nicht.
+: We live on the third floor and there's no lift.
 
 Im Erdgeschoss ist eine Bäckerei.
 : There's a bakery on the ground floor.

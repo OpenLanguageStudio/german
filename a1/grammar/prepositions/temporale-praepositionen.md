@@ -43,7 +43,7 @@ Es regnet {prep}`im` April.
 :::{subtitle} at, on & in
 :::
 
-*Um* means "at" and goes with a clock time: *um neun Uhr*, *um halb acht*. *Am* means "on" and goes with a day, a date or a part of the day: *am Montag*, *am ersten Mai*, *am Abend*. It is also used in *am Wochenende* "at the weekend". *Im* means "in" and goes with a month or a season: *im Januar*, *im Sommer*. *Am* is short for *an dem*, and *im* is short for *in dem*. The words *heute*, *morgen* and *jetzt* need no preposition. The clock times and the days are the way to [tell the time and day](#a1-how-to-tell-the-time-and-day) and to [make an appointment](#a1-how-to-make-an-appointment).
+*Um* means "at" and goes with a clock time: *um neun Uhr*, *um halb acht*. *Am* means "on" and goes with a day, a date or a part of the day: *am Montag*, *am ersten Mai*, *am Abend*. It is also used in *am Wochenende* "at the weekend". *Im* means "in" and goes with a month or a season: *im Januar*, *im Sommer*. *Am* is short for *an dem* and *im* is short for *in dem*. The words *heute*, *morgen* and *jetzt* need no preposition. The clock times and the days are the way to [tell the time and day](#a1-how-to-tell-the-time-and-day) and to [make an appointment](#a1-how-to-make-an-appointment).
 
 :::{audio-examples}
 :track: a1/grammar/temporale-praepositionen
@@ -231,9 +231,9 @@ Nach dem Urlaub habe ich viel Arbeit.
 :::{admonition} Common mistakes
 :class: caution
 
-- **Preposition not matched to the kind of time.** A clock time takes *um*, a day *am*, a month or a season *im*: *Wir kommen **am** Freitag*, *Sie hat **im** Juni Urlaub*.
-- **Past tense with *seit*.** A time that still goes on takes the present tense: *Ich **lerne** seit einem Jahr Deutsch*.
-- **{term}`Accusative <accusative case>` after *seit*, *vor* or *nach*.** All three take the dative: *Ich trinke Tee **nach der** Arbeit*.
+- *\*Wir kommen im Freitag.* → Wir kommen **am** Freitag: a day takes *am*, while a clock time takes *um* and a month takes *im*.
+- *\*Ich habe seit einem Jahr Deutsch gelernt.* → Ich **lerne** seit einem Jahr Deutsch: a time that still goes on takes the present tense.
+- *\*Ich trinke Tee nach die Arbeit.* → Ich trinke Tee nach **der** Arbeit: *seit*, *vor* and *nach* all take the dative, never the {term}`accusative <accusative case>`.
 :::
 
 ## Related articles

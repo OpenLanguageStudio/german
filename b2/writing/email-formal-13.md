@@ -32,7 +32,7 @@ The letter goes with the CV as a PDF or as the body of the email. It has five mo
 ## Example: First job after a degree
 
 :::{scene}
-Lukas finishes his master's in computer science and applies to a solar energy company in Adlershof. The advert asks for a salary expectation, and the letter goes to the HR contact (this leads to [Interview for a first job](#b2-topics-interview-for-a-first-job)).
+Lukas finishes his master's in computer science and applies to a solar energy company in Adlershof. The advert asks for a salary expectation and the letter goes to the HR contact (this leads to [Interview for a first job](#b2-topics-interview-for-a-first-job)).
 :::
 
 Lukas gives evidence for this post: his working-student job and what it taught him. The sentences do not all start with *Ich*. The salary comes last, because the advert asks for it.
@@ -82,7 +82,7 @@ Lukas Berger
 Julia, a culture journalist with a travel column about slow travel, applies to a foundation for a writing grant. The book she wants to write is about night trains.
 :::
 
-A grant letter has no salary, so the plan and the time frame take that place. Julia's evidence is her column and her reportage, and the reason for this foundation is what it funds.
+A grant letter has no salary, so the plan and the time frame take that place. Julia's evidence is her column and her reportage and the reason for this foundation is what it funds.
 
 :::{audio-examples}
 :track: b2/writing/email-formal-13-grant
@@ -129,7 +129,7 @@ Julia Berger
 Roman, a freelance photographer, applies to a Volkshochschule to teach photography as a course leader. Like most course leaders there, he would teach on a fee basis, alongside his freelance work.
 :::
 
-Roman says what he has done and why he wants to teach, in a few plain sentences. The {term}`relative clause` about the workshop gives evidence, and *neben* shows that the two jobs fit together.
+Roman says what he has done and why he wants to teach, in a few plain sentences. The {term}`relative clause` about the workshop gives evidence and *neben* shows that the two jobs fit together.
 
 :::{audio-examples}
 :track: b2/writing/email-formal-13-course
@@ -162,7 +162,7 @@ Roman Petrenko
 
 : For more than ten years I have been working as a self-employed photographer in Berlin. In doing so I was able to gain experience in portrait and landscape photography. The landscape work that I do at sunrise at lakes and in forests is especially important to me. Last year I also gave a workshop on analogue photography in which the participants developed their first films themselves. In doing so I learned to explain complicated things simply. My aim is that every participant photographs independently by the end of the course.
 
-: What particularly appeals to me about this post is that I can pass on my knowledge. I like explaining how a picture comes about, and I see how quickly beginners make progress. I could start with you on 1 February at the earliest, for example with one evening course a week.
+: What particularly appeals to me about this post is that I can pass on my knowledge. I like explaining how a picture comes about and I see how quickly beginners make progress. I could start with you on 1 February at the earliest, for example with one evening course a week.
 
 : Attached I'm sending you my references and some sample photos. I would be very glad of an invitation to a conversation.
 
@@ -183,8 +183,8 @@ Roman Petrenko
 :::{admonition} Common mistakes
 :class: caution
 
-- Repeating the CV line by line. The letter picks what fits this post and says what the writer learned from it.
-- Starting every sentence with *Ich*. German can put time or a link word first: *Seit 2023 arbeite ich …*, *Dabei konnte ich …*. The verb then comes second, as in [word order in the sentence](#b2-grammar-wortstellung-im-satz).
+- *\*Ich habe … Ich habe … Ich habe …* → **Seit 2023** arbeite ich …: a time or link word can come first. The verb then comes second, as in [word order in the sentence](#b2-grammar-wortstellung-im-satz).
+- *\*The CV repeated line by line.* → One pick that fits this post: the letter says what the writer learned from it.
 :::
 
 ## Related articles
@@ -195,4 +195,3 @@ b2-grammar-nominalisierung
 b2-grammar-nomen-verb-verbindungen
 :::
 
-<!-- OL-S44 bent: the B2 Formal Writing album needs three formal emails per theme, as on A1, A2 and B1 (Lex, 2026-12-23, b2-decisions.md) -->

@@ -193,7 +193,7 @@ Er sagt dann, dass er die Melodie der Sprache schon ganz gut versteht.
 : Then he says that he already understands the melody of the language quite well.
 
 Ein Begriff aus der Familie ist „Habibi“ und er hat im Deutschen keine genaue Entsprechung.
-: One term from the family is “habibi”, and it has no exact equivalent in German.
+: One term from the family is “habibi” and it has no exact equivalent in German.
 
 Die Bedeutung hängt davon ab, wer es sagt und in welchem Ton.
 : The meaning depends on who says it and in what tone.

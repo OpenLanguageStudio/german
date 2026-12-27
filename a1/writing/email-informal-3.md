@@ -32,10 +32,10 @@ In a *Tandem*, two people teach each other their languages. A tandem partner is 
 ## Example: A tandem in Polish
 
 :::{scene}
-Lukas understands Polish well, but he hardly speaks it. On a tandem website he finds an ad from someone from Poland who is learning German, and he writes a first email.
+Lukas understands Polish well, but he hardly speaks it. On a tandem website he finds an ad from someone from Poland who is learning German and he writes a first email.
 :::
 
-The first two sentences say why Lukas is writing, so the partner sees the point at once. The facts about Polish come last, because they lead straight to the questions. *Und du?* hands the conversation over, and the questions give the partner an easy start to a reply.
+The first two sentences say why Lukas is writing, so the partner sees the point at once. The facts about Polish come last, because they lead straight to the questions. *Und du?* hands the conversation over and the questions give the partner an easy start to a reply.
 
 :::{audio-examples}
 :track: a1/writing/email-informal-3
@@ -86,15 +86,15 @@ Lukas
 :class: note
 
 - Why the email is written, then name, home, job, free time and the language.
-- One fact per sentence, and a question back at the end.
-- *Du* from the start, and *Hallo* when the name is not known.
+- One fact per sentence and a question back at the end.
+- *Du* from the start and *Hallo* when the name is not known.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *Gern* before the verb: *Ich gern koche.* *Gern* comes after the verb: *Ich koche gern* (learn more in [Talking about likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes)).
-- The subject before the verb after a time phrase: *In meiner Freizeit ich spiele Fußball.* The verb comes second: *In meiner Freizeit spiele ich Fußball* (learn more in [Word order](#a1-grammar-sentence-structure-wortstellung)).
+- *\*Ich gern koche.* → Ich koche **gern**: *gern* comes after the verb, as [talking about likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes) explains.
+- *\*In meiner Freizeit ich spiele Fußball.* → In meiner Freizeit **spiele ich** Fußball: the verb comes second, as [word order](#a1-grammar-sentence-structure-wortstellung) explains.
 :::
 
 ## Related articles

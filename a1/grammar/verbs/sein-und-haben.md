@@ -5,7 +5,7 @@ tags: [irregular verb, present tense]
 myst:
   html_meta:
     description: "German sein and haben at A1: how to conjugate the two most common German verbs, and the phrases where German says haben and English says be."
-    keywords: "german verbs, german sein, german haben, to be, to have, ich bin, ich habe, conjugation, Hunger haben"
+    keywords: "german verbs, to be, to have, ich bin, ich habe"
     "property=og:title": "sein & haben: The verbs sein and haben"
     "property=og:description": "German sein and haben at A1: how to conjugate the two most common German verbs, and the phrases where German says haben and English says be."
     "property=og:type": "article"
@@ -15,7 +15,7 @@ myst:
 (a1-grammar-verbs-sein-und-haben)=
 # *sein* & *haben*
 
-*Sein* means "be" and *haben* means "have". They are the two most common German verbs, and almost every first sentence needs one of them.
+*Sein* means "be" and *haben* means "have". They are the two most common German verbs and almost every first sentence needs one of them.
 
 Both are {term}`irregular verbs <irregular verb>`, so their forms do not follow the usual pattern and are learned one by one. *Sein* says who or what someone or something is. For example,
 
@@ -25,7 +25,7 @@ Ich {verb}`bin` Lehrerin.
 : I'm a teacher.
 :::
 
-*Haben* says what someone has, and it also appears in phrases where English uses "be",
+*Haben* says what someone has and it also appears in phrases where English uses "be",
 
 :::{ol-examples}
 :presenters: sam
@@ -116,7 +116,7 @@ Wo ist der Bahnhof?
 *Haben* means "have". It says what someone owns or has in their life, such as a family, a pet or an appointment. It is the verb to [talk about family](#a1-how-to-talk-about-family) and to [make an appointment](#a1-how-to-make-an-appointment).
 
 :::{important}
-German uses *haben* for hunger, thirst and free time. *Ich habe Hunger* means "I'm hungry", and *Ich bin Hunger* is wrong. *Durst haben* "be thirsty" and *Zeit haben* "be free" also take *haben*.
+German uses *haben* for hunger, thirst and free time. *Ich habe Hunger* means "I'm hungry" and *Ich bin Hunger* is wrong. *Durst haben* "be thirsty" and *Zeit haben* "be free" also take *haben*.
 :::
 
 :::{audio-examples}

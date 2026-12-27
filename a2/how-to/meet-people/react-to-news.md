@@ -214,7 +214,7 @@ Sag Bescheid, wenn du Hilfe brauchst.
 
 ## Showing surprise and asking for more
 
-Surprise and a question after it show real interest. A question about the details, or about how the person feels now, invites the whole story.
+Surprise and a question after it show real interest. A question about the details or about how the person feels now, invites the whole story.
 
 | Phrase | Notes |
 |---|---|
@@ -308,8 +308,8 @@ Und was machst du jetzt?
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *Entschuldigung* for sympathy: *Entschuldigung* apologises for something the speaker did, as [Say thank you and sorry](#a1-how-to-say-thank-you-and-sorry) explains. Sympathy with bad news is **Das tut mir leid**.
-- Leaving the verb in second place after *dass*: the verb of a *dass* clause goes to the end. It is **Schön, dass du die Stelle bekommen hast**.
+- *\*Entschuldigung.* → **Das tut mir leid**: *Entschuldigung* apologises for your own act, while [sympathy](#a1-how-to-say-thank-you-and-sorry) needs *leid*.
+- *\*Schön, dass du hast die Stelle bekommen.* → Schön, dass du die Stelle bekommen **hast**: the verb of a *dass* clause goes to the end.
 :::
 
 ## Related articles

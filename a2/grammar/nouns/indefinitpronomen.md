@@ -17,7 +17,7 @@ myst:
 
 German indefinite pronouns stand for people and things without naming them: someone, no one, something, nothing, everything, some.
 
-An indefinite pronoun stands for a person or a thing that is not named, or for part of a group. *Jemand* and *niemand* are for people. *Etwas*, *nichts* and *alles* are for things. *Einige*, *ein paar* and *manche* are for part of a group. For example,
+An indefinite pronoun stands for a person or a thing that is not named or for part of a group. *Jemand* and *niemand* are for people. *Etwas*, *nichts* and *alles* are for things. *Einige*, *ein paar* and *manche* are for part of a group. For example,
 
 :::{ol-examples}
 :presenters: lukas
@@ -31,7 +31,7 @@ Ich habe {pronoun}`nichts` gehört.
 : I didn't hear anything.
 :::
 
-*Jemand* is a person no one has named, and *nichts* is no thing at all. Some of these words change with the case, as *jemand* does. Others, such as *nichts*, never change.
+*Jemand* is a person no one has named. *Nichts* is no thing at all. Some of these words change with the case, as *jemand* does. Others, such as *nichts*, never change.
 
 :::{admonition} Prerequisites
 :class: note
@@ -315,9 +315,9 @@ Manche verstehen das nicht.
 :::{admonition} Common mistakes
 :class: caution
 
-- **Writing the adjective after *etwas* or *nichts* as an adjective.** It is a noun, with a capital letter and *-es*. *\*nichts besonders* → nichts **Besonderes**.
-- **Using *-es* after *alles*.** After *alles* the ending is *-e*. *\*Alles Gutes zum Geburtstag* → Alles **Gute** zum Geburtstag.
-- **Using the accusative form after *mit*.** *Mit* takes the dative, so *jemand* ends in *-em*. *\*mit jemanden* → mit jemand**em**.
+- *\*nichts besonders.* → nichts **Besonderes**: the adjective after *etwas* or *nichts* is a noun, with a capital letter and *-es*.
+- *\*Alles Gutes zum Geburtstag.* → Alles **Gute** zum Geburtstag: after *alles* the ending is *-e*.
+- *\*mit jemanden.* → mit jemand**em**: *mit* takes the dative, so *jemand* ends in *-em*.
 :::
 
 ## Related articles

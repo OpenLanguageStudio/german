@@ -16,7 +16,7 @@ myst:
 
 Sharing out tasks in a work or study chat means saying who does what, by when and who checks it.
 
-Colleagues in many German workplaces use *du*, and startups almost always do. Messages are short, one job each. *Bis* + a day gives the deadline: *bis Donnerstag*. *Bevor* and *sobald* put the steps in order, as in [time clauses](#b1-grammar-temporal-nebensaetze), and the verb goes to the end: *Ich melde mich, sobald es läuft*. The last message settles the job. The spoken version of planning together is [Organise an event together](#b1-how-to-organise-an-event-together). For a chat between friends, see [Planning in a group chat](#a2-writing-sms-informal-5).
+Colleagues in many German workplaces use *du* and startups almost always do. Messages are short, one job each. *Bis* + a day gives the deadline: *bis Donnerstag*. *Bevor* and *sobald* put the steps in order, as in [time clauses](#b1-grammar-temporal-nebensaetze), and the verb goes to the end: *Ich melde mich, sobald es läuft*. The last message settles the job. The spoken version of planning together is [Organise an event together](#b1-how-to-organise-an-event-together). For a chat between friends, see [Planning in a group chat](#a2-writing-sms-informal-5).
 
 ## Building blocks
 
@@ -34,7 +34,7 @@ Colleagues in many German workplaces use *du*, and startups almost always do. Me
 Sam and Lukas work at Anpfiff, a startup with an app for booking football pitches. On Friday they show a new feature to three football clubs, so they share out the work in the chat.
 :::
 
-Sam and Lukas settle who does what in the first messages. Lukas takes the slides with *Ich übernehme* and asks *Bis wann*. Lukas finds a bug. Sam promises to get back to him *sobald* it works, then fixes it. At the end Lukas puts the slides in the folder, and Sam checks them and answers *Passt so!*
+Sam and Lukas settle who does what in the first messages. Lukas takes the slides with *Ich übernehme* and asks *Bis wann*. Lukas finds a bug. Sam promises to get back to him *sobald* it works, then fixes it. At the end Lukas puts the slides in the folder and Sam checks them and answers *Passt so!*
 
 :::{audio-examples}
 :track: b1/writing/sms-informal-6
@@ -103,8 +103,8 @@ Passt so! Bis Freitag.
 :::{admonition} Common mistakes
 :class: caution
 
-- *Übernehmen* is not a {term}`separable verb`: *Ich nehme die Folien über* is wrong. The verb stays in one piece: *Ich übernehme die Folien.*
-- The verb in the wrong place after *bevor* or *sobald*: *Ich melde mich, sobald läuft es* is wrong. These are conjunctions that send the verb to the end, as in [time clauses](#b1-grammar-temporal-nebensaetze): *sobald es läuft*.
+- *\*Ich nehme die Folien über.* → Ich **übernehme** die Folien: *übernehmen* is not a {term}`separable verb`, so it stays in one piece.
+- *\*Ich melde mich, sobald läuft es.* → Ich melde mich, sobald es **läuft**: *bevor* and *sobald* send the verb to the end, as in [time clauses](#b1-grammar-temporal-nebensaetze).
 :::
 
 ## Related articles

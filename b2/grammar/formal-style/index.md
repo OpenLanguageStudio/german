@@ -7,7 +7,7 @@ html_theme.sidebar_secondary.remove:
 
 Reports, formal letters, news and lectures use a style of their own, built with nouns more than verbs.
 
-This section holds the five tools of that style, and this page shows what they do to one statement.
+This section holds the five tools of that style and this page shows what they do to one statement.
 
 ## One statement, two styles
 
@@ -34,7 +34,7 @@ Each tool has a page of its own.
 :class: note
 
 - Formal style says the same thing as speech with nouns where speech has verbs.
-- Nouns replace clauses, and genitive prepositions replace connectors.
+- Nouns replace clauses and genitive prepositions replace connectors.
 - Noun-verb phrases put the meaning in a noun. Passive alternatives keep the doer out of the sentence.
 - Participle phrases put a description before the noun, in place of a relative clause.
 - Speech and messages to friends stay verbal.

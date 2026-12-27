@@ -27,7 +27,7 @@ Before reading this article, make sure you are comfortable with:
 
 ## Checking in at reception
 
-The first sentence at the desk is the appointment time, or that there is no appointment. A new patient also hands over the health insurance card.
+The first sentence at the desk is the appointment time or that there is no appointment. A new patient also hands over the health insurance card.
 
 | Phrase | Notes |
 |---|---|
@@ -91,7 +91,7 @@ Brauche ich einen neuen Termin?
 
 ## Describing the problem
 
-*Seit* gives how long a problem has lasted. It takes the dative, and the verb stays in the [present tense](#a1-grammar-prepositions-temporale-praepositionen) where English says "have had",
+*Seit* gives how long a problem has lasted. It takes the dative and the verb stays in the [present tense](#a1-grammar-prepositions-temporale-praepositionen) where English says "have had",
 
 :::{ol-examples}
 :presenters: tobias
@@ -277,7 +277,7 @@ Gute Besserung!
 :::{admonition} Common mistakes
 :class: caution
 
-- Using the Perfekt with *seit*: German keeps the [present tense](#a1-grammar-prepositions-temporale-praepositionen) for something that still goes on. It is **Ich habe seit drei Tagen Fieber**, not *Ich habe seit drei Tagen Fieber gehabt*.
+- *\*Ich habe seit drei Tagen Fieber gehabt.* → Ich habe seit drei Tagen **Fieber**: German keeps the [present tense](#a1-grammar-prepositions-temporale-praepositionen) for something that still goes on.
 :::
 
 ## Related articles

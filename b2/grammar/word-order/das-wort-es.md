@@ -39,7 +39,7 @@ The word *es* as a placeholder fills a place in the sentence without a meaning o
 :::{subtitle} „es“ im Vorfeld
 :::
 
-German needs something before the verb in a statement. When the {term}`subject` is new and nothing else wants to come first, *es* fills position 1. The real subject stays behind the verb, and the verb agrees with it. Once another word takes position 1, *es* is gone. The same *es* fills position 1 in a passive with no subject, which is on [Passive & its alternatives](#b2-grammar-passiv-und-passiversatzformen). The order after position 1 is on [Middle field & first position](#b2-grammar-wortstellung-im-satz). For example,
+German needs something before the verb in a statement. When the {term}`subject` is new and nothing else wants to come first, *es* fills position 1. The real subject stays behind the verb and the verb agrees with it. Once another word takes position 1, *es* is gone. The same *es* fills position 1 in a passive with no subject, which is on [Passive & its alternatives](#b2-grammar-passiv-und-passiversatzformen). The order after position 1 is on [Middle field & first position](#b2-grammar-wortstellung-im-satz). For example,
 
 :::{ol-examples}
 :presenters: sarah
@@ -283,8 +283,8 @@ Uns fehlt es an Zeit.
 :::{admonition} Common mistakes
 :class: caution
 
-- **Keeping the placeholder when another word comes first.** *\*Gestern kamen es viele Gäste* → Gestern kamen viele Gäste. *Es* only holds position 1.
-- **Dropping a fixed *es*.** *\*Heute handelt sich um einen Fehler* → Heute handelt **es** sich um einen Fehler.
+- *\*Gestern kamen es viele Gäste.* → Gestern kamen viele Gäste: *es* only holds position 1, so it drops when another word comes first.
+- *\*Heute handelt sich um einen Fehler.* → Heute handelt **es** sich um einen Fehler: this *es* is fixed and never drops.
 :::
 
 ## Related articles

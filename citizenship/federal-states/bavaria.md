@@ -4,7 +4,7 @@ tags: [regions, politics]
 myst:
   html_meta:
     description: "German words for the state of Bavaria, from der Freistaat to die Landeszentrale, and the facts behind the citizenship test questions on Bavaria."
-    keywords: "citizenship test, Bayern, Freistaat, München, Raute, Löwe, Landtag, Altötting, Kommunalwahl, Landeszentrale für politische Bildungsarbeit"
+    keywords: "Bayern, Freistaat, München, Raute, Löwe, Landtag, Altötting, Kommunalwahl, Landeszentrale für politische Bildungsarbeit"
     "property=og:title": "Bayern"
     "property=og:description": "German words for the state of Bavaria, from der Freistaat to die Landeszentrale, and the facts behind the citizenship test questions on Bavaria."
     "property=og:type": "article"
@@ -93,8 +93,8 @@ Beim großen Wappen halten zwei goldene Löwen den Schild.
 Die Landesflagge von Bayern ist weiß und blau.
 : Bavaria's state flag is white and blue.
 
-Das sind zwei Streifen, oder es sind die weißen und blauen Rauten.
-: These are two stripes, or the white and blue diamonds.
+Das sind zwei Streifen oder es sind die weißen und blauen Rauten.
+: These are two stripes or the white and blue diamonds.
 
 Das Parlament von Bayern heißt Landtag.
 : Bavaria's parliament is called the Landtag.
@@ -117,8 +117,8 @@ Altötting ist ein Landkreis in Bayern.
 Bei der Kommunalwahl darf man in Bayern erst mit 18 Jahren wählen.
 : In the local election you can only vote in Bavaria from the age of 18.
 
-Ich schaue die Bundesliga, und am Wochenende ist ein Spiel in München.
-: I watch the Bundesliga, and at the weekend there is a match in Munich.
+Ich schaue die Bundesliga und am Wochenende ist ein Spiel in München.
+: I watch the Bundesliga and at the weekend there is a match in Munich.
 
 Wer sich über Politik informieren möchte, geht zur Bayerischen Landeszentrale für politische Bildungsarbeit.
 : Anyone who wants to find out about politics goes to the Bavarian state centre for civic education.
@@ -127,7 +127,6 @@ Dort gibt es Bücher, Broschüren und Kurse, oft kostenlos.
 : There are books, brochures and courses there, often free of charge.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

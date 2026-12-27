@@ -81,7 +81,7 @@ Roman Petrenko
 Lukas wants to live closer to his university and finds an ad for a room in Frau Schmidt's flat in Charlottenburg. Her ad uses *Sie*, so his answer does too.
 :::
 
-Lukas will live with Frau Schmidt, so she wants a flatmate as well as a tenant. Three short sentences say who he is, and one says he is quiet. Most ads for rooms in shared flats use *du*. The writer of the ad sets the register, and the answer keeps it.
+Lukas will live with Frau Schmidt, so she wants a flatmate as well as a tenant. Three short sentences say who he is and one says he is quiet. Most ads for rooms in shared flats use *du*. The writer of the ad sets the register and the answer keeps it.
 
 :::{audio-examples}
 :track: a1/writing/email-formal-4-room
@@ -182,8 +182,8 @@ Lina Haddad
 :::{admonition} Common mistakes
 :class: caution
 
-- *Ich will* for "I would like": *wollen* means "want", so *Ich will die Wohnung sehen* sounds like a demand. A [modal verb](#a1-grammar-verbs-modalverben) question asks politely: *Kann ich die Wohnung am Samstag sehen?*
-- The person as the subject of *gefallen*: with *gefallen*, the thing liked is the subject and the person is in the [dative](#a1-grammar-cases-dativ). It is *Die Wohnung gefällt mir*, not *Ich gefalle die Wohnung*.
+- *\*Ich will die Wohnung sehen.* → **Kann ich** die Wohnung am Samstag sehen?: *wollen* sounds like a demand and a [modal verb](#a1-grammar-verbs-modalverben) question is polite.
+- *\*Ich gefalle die Wohnung.* → Die Wohnung gefällt **mir**: with *gefallen* the thing liked is the subject and the person is in the [dative](#a1-grammar-cases-dativ).
 :::
 
 ## Related articles
@@ -193,4 +193,3 @@ a1-how-to-describe-your-home
 a1-how-to-make-and-answer-requests
 :::
 
-<!-- OL-S44 bent: the A1 Formal Writing album needs three formal emails per theme (Sam, 2026-12-09) -->

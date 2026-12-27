@@ -8,7 +8,7 @@ html_theme.sidebar_secondary.remove:
 
 B1 sentences join clauses with connectors for reasons, results, time and contrasts. Every connector sends the verb to one of three places.
 
-This section holds the B1 connectors and relative clauses, and this page shows the connectors from A1 to B1 side by side.
+This section holds the B1 connectors and relative clauses and this page shows the connectors from A1 to B1 side by side.
 
 ## Where the verb goes after a connector
 
@@ -38,7 +38,7 @@ Ich bleibe zu Hause, {conj}`weil` ich krank {verb}`bin`.
 : I'm staying at home because I'm ill.
 :::
 
-Position 0 is taught in [conjunctions](#a1-grammar-sentence-structure-konjunktionen) {level}`A1`, and *sondern* in [two-part connectors](#b1-grammar-zweiteilige-konnektoren). Position 1 is taught in [*deshalb* & *trotzdem*](#a2-grammar-sub-clauses-konnektoren) {level}`A2` and in [reason, result & concession](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv). The verb at the end is taught in [*weil* clauses](#a2-grammar-sub-clauses-nebensatz-weil) {level}`A2` and in [time clauses](#b1-grammar-temporal-nebensaetze).
+Position 0 is taught in [conjunctions](#a1-grammar-sentence-structure-konjunktionen) {level}`A1` and *sondern* in [two-part connectors](#b1-grammar-zweiteilige-konnektoren). Position 1 is taught in [*deshalb* & *trotzdem*](#a2-grammar-sub-clauses-konnektoren) {level}`A2` and in [reason, result & concession](#b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv). The verb at the end is taught in [*weil* clauses](#a2-grammar-sub-clauses-nebensatz-weil) {level}`A2` and in [time clauses](#b1-grammar-temporal-nebensaetze).
 
 ## Summary
 

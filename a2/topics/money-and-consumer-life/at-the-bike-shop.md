@@ -36,8 +36,8 @@ lukas: Und hinten hat der Reifen keine Luft mehr.
 
 tobias: Moment, ich sehe mal nach.
 : One moment, I'll have a look.
-tobias: Also, die Bremsen sind sehr alt. Ich kann sie reparieren, und den Reifen auch.
-: Right, the brakes are very old. I can repair them, and the tyre too.
+tobias: Also, die Bremsen sind sehr alt. Ich kann sie reparieren und den Reifen auch.
+: Right, the brakes are very old. I can repair them and the tyre too.
 lukas: Was kostet das ungefähr?
 : Roughly how much will that cost?
 tobias: Ungefähr achtzig Euro.
@@ -69,8 +69,8 @@ tobias: Gern. Bis morgen!
 
 - *Die Bremsen funktionieren nicht richtig.* names the problem in one calm sentence, before any question about the price.
 - *Wofür brauchen Sie das Rad denn?* narrows the choice: what the bike is for decides between a repair and a new one.
-- *Was würden Sie mir empfehlen?* hands the decision to the expert, and the answer comes with a reason and a price.
-- *Könnten Sie es heute noch reparieren?* asks for the fix, and *Heute leider nicht* says no with a new time straight after it.
+- *Was würden Sie mir empfehlen?* hands the decision to the expert and the answer comes with a reason and a price.
+- *Könnten Sie es heute noch reparieren?* asks for the fix and *Heute leider nicht* says no with a new time straight after it.
 
 ## Related articles
 

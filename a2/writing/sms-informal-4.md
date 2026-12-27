@@ -16,7 +16,7 @@ myst:
 
 A text message about running late says how late, why and what the other person can do in the meantime.
 
-The message goes out before the meeting time, not after it. *Ich bin spät dran* is the everyday way to say "I'm running late". *Ich schaffe es nicht pünktlich* says the writer won't be on time. The reason is short: a train that stops, as in [Understand delays and changes](#a2-how-to-understand-delays-and-changes), or work that took longer. Then comes the useful part: how many minutes, and what the other person can do until then. The reply usually says that it's fine, and it may move the meeting point.
+The message goes out before the meeting time, not after it. *Ich bin spät dran* is the everyday way to say "I'm running late". *Ich schaffe es nicht pünktlich* says the writer won't be on time. The reason is short: a train that stops, as in [Understand delays and changes](#a2-how-to-understand-delays-and-changes) or work that took longer. Then comes the useful part: how many minutes and what the other person can do until then. The reply usually says that it's fine. It may move the meeting point.
 
 ## Building blocks
 
@@ -34,7 +34,7 @@ The message goes out before the meeting time, not after it. *Ich bin spät dran*
 Deniz and Max want to sketch together at the natural history museum on Saturday at ten. At a quarter to ten, Deniz is stuck in the U-Bahn.
 :::
 
-Deniz writes before ten, and his first message holds the delay, the reason and the result. He gives Max something to do, and Max answers with a new meeting point, so the plan still works.
+Deniz writes before ten. His first message holds the delay, the reason and the result. He gives Max something to do. Max answers with a new meeting point, so the plan still works.
 
 :::{audio-examples}
 :track: a2/writing/sms-informal-4
@@ -83,7 +83,7 @@ Kein Stress. Ich zeichne schon mal den Kopf!
 :::{admonition} Common mistakes
 :class: caution
 
-- *Ich bin spät* for "I'm late": German needs more words. *Ich bin spät dran* says the writer is running late, and *Ich komme zu spät* says they will arrive too late.
+- *\*Ich bin spät.* → Ich bin spät **dran**: German needs more words. *Ich komme zu spät* says they will arrive too late.
 :::
 
 ## Related articles

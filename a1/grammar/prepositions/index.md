@@ -3,7 +3,7 @@ menu_hidden: true
 myst:
   html_meta:
     description: "German prepositions at A1: what a preposition does, and which prepositions take the accusative, the dative or either case."
-    keywords: "german prepositions, präpositionen, accusative, dative, two-way prepositions"
+    keywords: "accusative, dative, two-way prepositions"
 html_theme.sidebar_secondary.remove:
 ---
 (a1-grammar-prepositions-index)=

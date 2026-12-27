@@ -4,7 +4,7 @@ tags: [money, work]
 myst:
   html_meta:
     description: "German words for social security and taxes, from die Sozialversicherung to die Umsatzsteuer, and the facts behind the citizenship test questions on them."
-    keywords: "citizenship test, social security, taxes, Sozialversicherung, Sozialabgaben, Krankenversicherung, Pflegeversicherung, Lohnsteuer, Umsatzsteuer, Gehaltsabrechnung"
+    keywords: "social security, taxes, Sozialversicherung, Sozialabgaben, Krankenversicherung, Pflegeversicherung, Lohnsteuer, Umsatzsteuer, Gehaltsabrechnung"
     "property=og:title": "Social security and taxes"
     "property=og:description": "German words for social security and taxes, from die Sozialversicherung to die Umsatzsteuer, and the facts behind the citizenship test questions on them."
     "property=og:type": "article"
@@ -93,8 +93,8 @@ Ich bin fest angestellt und muss mich um nichts kümmern.
 Meine erste Gehaltsabrechnung in Deutschland habe ich lange gelesen.
 : I read my first payslip in Germany for a long time.
 
-Da stand ganz oben mein Gehalt, und darunter standen viele Abzüge.
-: At the top was my salary, and below it were many deductions.
+Da stand ganz oben mein Gehalt und darunter standen viele Abzüge.
+: At the top was my salary and below it were many deductions.
 
 Arbeitgeber und Arbeitnehmer zahlen die Sozialversicherung zusammen, meistens je die Hälfte.
 : Employers and employees pay the social insurance together, mostly half each.
@@ -133,7 +133,6 @@ Die gesetzliche Sozialversicherung gibt den Menschen soziale Sicherheit.
 : The statutory social insurance gives people social security.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

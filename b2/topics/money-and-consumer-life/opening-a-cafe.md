@@ -28,7 +28,7 @@ On a Saturday morning at the café on the Landwehrkanal, Deniz tells Max over th
 :tags: money, work
 
 deniz: Du, ich muss dir etwas erzählen. Ich habe diese Woche einen kleinen Laden in Kreuzberg gesehen und seitdem komme ich nicht mehr davon los.
-: Listen, I have to tell you something. This week I saw a small shop in Kreuzberg, and I haven't been able to let go of it since.
+: Listen, I have to tell you something. This week I saw a small shop in Kreuzberg and I haven't been able to let go of it since.
 max: Echt? Zeig mal! Ist das die Ecke, von der du seit Jahren redest?
 : Really? Show me! Is that the corner you've been talking about for years?
 deniz: Genau die. Aber jetzt stehe ich vor der Entscheidung, ob ich es wirklich wage.

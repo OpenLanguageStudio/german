@@ -16,7 +16,7 @@ myst:
 (b2-topics-before-signing-the-lease)=
 # Before signing the lease
 
-In Kreuzberg, Deniz looks at a small empty shop that could become his café. The owner shows him round, and he asks detailed questions about the lease before he decides anything.
+In Kreuzberg, Deniz looks at a small empty shop that could become his café. The owner shows him round and he asks detailed questions about the lease before he decides anything.
 
 :::{audio-examples}
 :track: b2/topics/before-signing-the-lease
@@ -46,7 +46,7 @@ maria: Ja, um jeweils ein Jahr, wenn niemand rechtzeitig kündigt. Die Kündigun
 deniz: Steht im Vertrag, wie die Miete steigt?
 : Does the contract say how the rent rises?
 maria: Ja. Die Miete ist bis zum Dritten eines Monats zu zahlen und alle zwei Jahre steigt sie um einen festen Betrag. Das nennt man Staffelmiete.
-: Yes. The rent is to be paid by the third of the month, and every two years it rises by a fixed amount. That is called a graduated rent.
+: Yes. The rent is to be paid by the third of the month and every two years it rises by a fixed amount. That is called a graduated rent.
 deniz: Dann kann ich schon heute ausrechnen, was ich in vier Jahren zahle. Das gefällt mir. Und die Kaution?
 : Then I can already work out today what I'll be paying in four years. I like that. And the deposit?
 maria: Drei Monatsmieten. Sie bekommen sie nach dem Auszug zurück, sobald alles geprüft ist.

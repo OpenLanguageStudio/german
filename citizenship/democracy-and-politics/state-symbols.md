@@ -4,7 +4,7 @@ tags: [politics]
 myst:
   html_meta:
     description: "German words for the flag, the eagle and the anthem, and the facts behind the state symbol questions of the citizenship test."
-    keywords: "citizenship test, symbols, Flagge, schwarz-rot-gold, Bundesadler, Wappen, Nationalhymne, Bundesverdienstkreuz, Bundesrepublik Deutschland"
+    keywords: "symbols, Flagge, schwarz-rot-gold, Bundesadler, Wappen, Nationalhymne, Bundesverdienstkreuz, Bundesrepublik Deutschland"
     "property=og:title": "Flag, anthem and symbols"
     "property=og:description": "German words for the flag, the eagle and the anthem, and the facts behind the state symbol questions of the citizenship test."
     "property=og:type": "article"
@@ -103,8 +103,8 @@ Das ist das Wappen der Bundesrepublik.
 Im Plenarsaal des Bundestages hängt der Bundesadler an der Wand.
 : In the plenary hall of the Bundestag the Bundesadler hangs on the wall.
 
-Er ist sehr groß, und man sieht ihn bei jeder Sitzung.
-: It is very big, and you see it at every session.
+Er ist sehr groß und man sieht ihn bei jeder Sitzung.
+: It is very big and you see it at every session.
 
 Dort hängen weder die Fahne der Stadt Berlin noch der Reichsadler noch die Reichskrone.
 : Neither the flag of the city of Berlin nor the Reichsadler nor the imperial crown hangs there.
@@ -118,8 +118,8 @@ Das ist die dritte Strophe vom Deutschlandlied.
 „Völker, hört die Signale“ und „Freude schöner Götterfunken“ sind nicht die Hymne.
 : “Völker, hört die Signale” and “Freude schöner Götterfunken” are not the anthem.
 
-Bei Länderspielen im Fußball höre ich die Hymne oft, und viele Leute singen mit.
-: At football internationals I often hear the anthem, and many people sing along.
+Bei Länderspielen im Fußball höre ich die Hymne oft und viele Leute singen mit.
+: At football internationals I often hear the anthem and many people sing along.
 
 Das Bundesverdienstkreuz ist ein Orden für besondere Leistungen.
 : The Bundesverdienstkreuz is an order for special achievements.
@@ -130,11 +130,10 @@ Wer in der Politik, in der Wirtschaft, in der Kultur, im geistigen Leben oder im
 Der Bundespräsident verleiht das Bundesverdienstkreuz.
 : The Federal President awards the Bundesverdienstkreuz.
 
-Der Bundesadler ist kein Orden, und den Titel „Held der DDR“ gibt es heute nicht mehr.
-: The Bundesadler is not an order, and the title “Hero of the GDR” no longer exists today.
+Der Bundesadler ist kein Orden und den Titel „Held der DDR“ gibt es heute nicht mehr.
+: The Bundesadler is not an order and the title “Hero of the GDR” no longer exists today.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

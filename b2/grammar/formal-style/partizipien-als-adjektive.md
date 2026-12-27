@@ -17,7 +17,7 @@ myst:
 
 Extended participle phrases put a whole description between the article and the noun. Formal German uses them to say a lot in a few words.
 
-In [participles as adjectives](#b1-grammar-partizip-als-adjektiv) {level}`B1` a participle stood alone before a noun: *das schlafende Kind*. In formal German the participle brings its own words along, as in *die seit Jahren steigenden Preise* (the prices that have been rising for years). This is an {term}`extended participle phrase`, and it says what a {term}`relative clause` says in a shorter form. For example,
+In [participles as adjectives](#b1-grammar-partizip-als-adjektiv) {level}`B1` a participle stood alone before a noun: *das schlafende Kind*. In formal German the participle brings its own words along, as in *die seit Jahren steigenden Preise* (the prices that have been rising for years). This is an {term}`extended participle phrase` and it says what a {term}`relative clause` says in a shorter form. For example,
 
 :::{ol-examples}
 :presenters: arun
@@ -33,7 +33,7 @@ Du kennst die seit Jahren steigend{adj}`en` Preise.
 
 ## Building the phrase
 
-Everything that belongs to the participle goes between the article and the participle: *die* + *seit Jahren* + *steigenden* + *Preise*. The participle takes the adjective ending and the noun comes last. The Partizip I (with *-d*) names an action that is going on, as in *die steigenden Preise*. The Partizip II names an action that is done, and it often has a *von* phrase for the doer: *das vom Chef beschriebene Problem*,
+Everything that belongs to the participle goes between the article and the participle: *die* + *seit Jahren* + *steigenden* + *Preise*. The participle takes the adjective ending and the noun comes last. The Partizip I (with *-d*) names an action that is going on, as in *die steigenden Preise*. The Partizip II names an action that is done and it often has a *von* phrase for the doer: *das vom Chef beschriebene Problem*,
 
 :::{ol-examples}
 :presenters: arun
@@ -169,7 +169,7 @@ Kennen Sie das neben dem Studio liegende Café?
 :::{subtitle} to be done
 :::
 
-*Zu* before a Partizip I gives a passive meaning with "must" or "can". It is the attribute form of *sein* + *zu*, which [Passive & its alternatives](#b2-grammar-passiv-und-passiversatzformen-sein-zu) teaches. It works only with verbs that have an object. *Die zu lösende Aufgabe* is the task that must be solved or can be solved, and the context shows which. *Zu* stands directly before the participle. A {term}`separable verb` has it inside, as in *das auszufüllende Formular*,
+*Zu* before a Partizip I gives a passive meaning with "must" or "can". It is the attribute form of *sein* + *zu*, which [Passive & its alternatives](#b2-grammar-passiv-und-passiversatzformen-sein-zu) teaches. It works only with verbs that have an object. *Die zu lösende Aufgabe* is the task that must be solved or can be solved and the context shows which. *Zu* stands directly before the participle. A {term}`separable verb` has it inside, as in *das auszufüllende Formular*,
 
 :::{ol-examples}
 :presenters: arun
@@ -233,7 +233,7 @@ An extended participle phrase puts the participle's own words between the articl
 :::{admonition} Key points
 :class: note
 
-- Everything that belongs to the participle stands between the article and the participle, and the noun comes last.
+- Everything that belongs to the participle stands between the article and the participle and the noun comes last.
 - Partizip I names an action that is going on. Partizip II names an action that is done.
 - To read a long phrase, find the article, jump to the noun, and read back from the participle.
 - Each phrase can become a relative clause: *das an der Wand hängende Bild* is *das Bild, das an der Wand hängt*.

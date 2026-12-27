@@ -1,20 +1,18 @@
 ---
-target-title: "Adjektive: Wörter für Möglichkeit und Notwendigkeit"
+target-title: "Adjektive: möglich und notwendig"
 tags: [adjective, formal]
 skills: [b2-words]
 myst:
   html_meta:
     description: "Ten German adjectives for what is possible and necessary, from erforderlich and freiwillig to unvermeidlich and verpflichtend, each with a short example."
     keywords: "german adjectives, possible, necessary, erforderlich, freiwillig, unmöglich, denkbar, zwingend, fraglich, machbar, unvermeidlich, ausgeschlossen, verpflichtend, compulsory, voluntary, feasible"
-    "property=og:title": "Adjectives: words for possible and necessary"
+    "property=og:title": "Adjectives: possible and necessary"
     "property=og:description": "Ten German adjectives for what is possible and necessary, from erforderlich and freiwillig to unvermeidlich and verpflichtend, each with a short example."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (b2-vocabulary-adjectives-adjectives-19)=
-# Adjectives: words for possible and necessary
-
-<!-- OL-S1 bent: the manifest title, Adjectives: words for possible and necessary, is six words and the two meanings need both -->
+# Adjectives: possible and necessary
 
 ## The words
 
@@ -35,7 +33,7 @@ myst:
 :track: b2/vocabulary/adjectives-19
 :display: inline
 :presenters: sarah
-:title: Adjektive: Wörter für Möglichkeit und Notwendigkeit
+:title: Adjektive: möglich und notwendig
 :title-en: Adjectives: Words for possible and necessary
 :tags: adjective, formal
 

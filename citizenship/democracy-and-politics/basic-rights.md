@@ -4,7 +4,7 @@ tags: [politics]
 myst:
   html_meta:
     description: "German words for basic rights, from die Meinungsfreiheit to das Briefgeheimnis, and the facts behind the basic rights questions of the citizenship test."
-    keywords: "citizenship test, basic rights, Grundrechte, Meinungsfreiheit, Pressefreiheit, Glaubensfreiheit, Versammlungsfreiheit, Asyl, Freizügigkeit, Gleichbehandlung, Briefgeheimnis"
+    keywords: "basic rights, Grundrechte, Meinungsfreiheit, Pressefreiheit, Glaubensfreiheit, Versammlungsfreiheit, Asyl, Freizügigkeit, Gleichbehandlung, Briefgeheimnis"
     "property=og:title": "Basic rights"
     "property=og:description": "German words for basic rights, from die Meinungsfreiheit to das Briefgeheimnis, and the facts behind the basic rights questions of the citizenship test."
     "property=og:type": "article"
@@ -106,8 +106,8 @@ Die Versammlungsfreiheit erlaubt Demonstrationen.
 Wer auf der Straße demonstrieren will, muss die Demonstration vorher anmelden.
 : Anyone who wants to demonstrate in the street has to register the demonstration beforehand.
 
-Man darf nicht überall und jederzeit demonstrieren. Aber Demonstrationen sind nicht verboten, und man braucht dafür keinen Verein.
-: You may not demonstrate everywhere and at any time. But demonstrations are not forbidden, and you do not need an association for them.
+Man darf nicht überall und jederzeit demonstrieren. Aber Demonstrationen sind nicht verboten und man braucht dafür keinen Verein.
+: You may not demonstrate everywhere and at any time. But demonstrations are not forbidden and you do not need an association for them.
 
 Manchmal gehe ich selbst zu einer Demonstration in Berlin. Die Organisatoren melden sie vorher an.
 : Sometimes I go to a demonstration in Berlin myself. The organisers register it beforehand.
@@ -139,11 +139,10 @@ Einen Brief an eine andere Person darf man nicht öffnen. Das schützt das Brief
 In Deutschland sind Staat und Religionsgemeinschaften getrennt.
 : In Germany, state and religious communities are separate.
 
-Die Religionsgemeinschaften bilden nicht den Staat, und der Staat ist nicht von ihnen abhängig.
-: The religious communities do not form the state, and the state does not depend on them.
+Die Religionsgemeinschaften bilden nicht den Staat und der Staat ist nicht von ihnen abhängig.
+: The religious communities do not form the state and the state does not depend on them.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

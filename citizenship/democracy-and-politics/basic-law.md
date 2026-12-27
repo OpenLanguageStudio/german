@@ -4,7 +4,7 @@ tags: [politics]
 myst:
   html_meta:
     description: "German words for the Basic Law, from die Würde to die Zwangsarbeit, and the facts behind the Basic Law questions of the citizenship test."
-    keywords: "citizenship test, Basic Law, Grundgesetz, Verfassung, Artikel 1, Würde, Geldstrafe, Todesstrafe, Zwangsarbeit, Grundrecht"
+    keywords: "Basic Law, Grundgesetz, Verfassung, Artikel 1, Würde, Geldstrafe, Todesstrafe, Zwangsarbeit, Grundrecht"
     "property=og:title": "Basic Law"
     "property=og:description": "German words for the Basic Law, from die Würde to die Zwangsarbeit, and the facts behind the Basic Law questions of the citizenship test."
     "property=og:type": "article"
@@ -134,7 +134,6 @@ Ich komme aus Indien, aber das Grundgesetz schützt auch mich: Meine Würde ist 
 : I come from India, but the Basic Law protects me too: my dignity is inviolable.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

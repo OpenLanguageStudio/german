@@ -64,7 +64,7 @@ emilia: Schon gut. Sie war sehr lecker!
 
 ## What to listen for
 
-- *Das habe ich nicht bestellt.* says what is wrong in four words, and the waiter's question follows at once.
+- *Das habe ich nicht bestellt.* says what is wrong in four words and the waiter's question follows at once.
 - *Das geht aufs Haus.* is the restaurant's way of saying sorry: the drink costs nothing.
 - *Ich glaube, die Rechnung stimmt nicht.* softens the bill problem with *Ich glaube* before Julia says exactly what is wrong.
 - *Kein Problem, das kann passieren.* accepts the apology, so the meal ends on a friendly note.

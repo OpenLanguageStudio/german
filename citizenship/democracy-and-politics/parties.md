@@ -4,7 +4,7 @@ tags: [politics]
 myst:
   html_meta:
     description: "German words for political parties, from die Union to die Ampelkoalition, and the facts behind the party questions of the citizenship test."
-    keywords: "citizenship test, parties, Parteien, CDU, CSU, SPD, FDP, Ampelkoalition, verfassungswidrig, Verbot, Fraktion"
+    keywords: "parties, Parteien, CDU, CSU, SPD, FDP, Ampelkoalition, verfassungswidrig, Verbot, Fraktion"
     "property=og:title": "Political parties"
     "property=og:description": "German words for political parties, from die Union to die Ampelkoalition, and the facts behind the party questions of the citizenship test."
     "property=og:type": "article"
@@ -134,7 +134,6 @@ Nur das Bundesverfassungsgericht kann eine Partei verbieten.
 : Only the Federal Constitutional Court can ban a party.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

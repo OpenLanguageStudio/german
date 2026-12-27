@@ -15,7 +15,7 @@ myst:
 (b1-grammar-komparativ-superlativ)=
 # Comparatives before a noun
 
-A comparative before a noun takes the same ending as any other adjective, as in *ein schnellerer Zug*. The superlative after *mein* works the same way, and *mehr* and *weniger* are the two comparatives that never take an ending.
+A comparative before a noun takes the same ending as any other adjective, as in *ein schnellerer Zug*. The superlative after *mein* works the same way and *mehr* and *weniger* are the two comparatives that never take an ending.
 
 At A2 the {term}`superlative` already stands before a noun, after *der*. Here the {term}`comparative` stands before a noun too: it keeps its *-er* and the ending from the [adjective endings](#a2-grammar-adjectives-adjektivendungen) {level}`A2` comes on top. So *ein schnellerer Zug* "a faster train" has *-er* twice. Choosing between two options is where this form is needed most, for example when [organising an event together](#b1-how-to-organise-an-event-together),
 
@@ -127,7 +127,7 @@ Das ist ein teureres Hotel.
 :::{subtitle} Superlativ nach Possessivartikeln
 :::
 
-At A2 the superlative before a noun follows *der*, *die* or *das*. It follows a {term}`possessive article` just as well, and then it takes the endings of [*ein*](#a2-grammar-adjectives-adjektivendungen) {level}`A2`. For example,
+At A2 the superlative before a noun follows *der*, *die* or *das*. It follows a {term}`possessive article` just as well and then it takes the endings of [*ein*](#a2-grammar-adjectives-adjektivendungen) {level}`A2`. For example,
 
 :::{ol-examples}
 :presenters: max
@@ -287,13 +287,13 @@ Wir haben weniger Platz als früher.
 
 - A comparative before a noun is the *-er* form plus the ending the article calls for: *der schnellere Zug*, *ein schnellerer Zug*, *schnellere Züge*.
 - After a [possessive article](#a1-grammar-articles-possessivartikel) {level}`A1`, a superlative takes the endings of *ein*: *mein bester Freund*, *meine beste Freundin*.
-- *Mehr* and *weniger* have no ending, and an adjective after them takes the endings it has with no article: *mehr frisches Gemüse*.
+- *Mehr* and *weniger* have no ending and an adjective after them takes the endings it has with no article: *mehr frisches Gemüse*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- **Leaving out the ending after *-er*.** The *-er* belongs to the comparative, and the adjective ending comes after it. *Ein schneller Zug* is "a fast train", and "a faster train" is ein schnell**erer** Zug.
+- *\*Ein schneller Zug* for "a faster train" → ein schnell**erer** Zug: the *-er* belongs to the comparative and the adjective ending comes after it.
 :::
 
 ## Related articles

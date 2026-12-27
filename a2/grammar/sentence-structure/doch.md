@@ -17,7 +17,7 @@ myst:
 
 German *doch* is a yes that answers a negative question or a negative statement. It says the opposite of the negative.
 
-German has three answers to a yes/no question, where English has two. *Ja* says yes to a positive question, and *nein* says no to any question. A third word says yes against a negative, a question or statement with *nicht*, *kein*, *nie* or *niemand*. That word is *doch*. For example,
+German has three answers to a yes/no question, where English has two. *Ja* says yes to a positive question. *Nein* says no to any question. A third word says yes against a negative, a question or statement with *nicht*, *kein*, *nie* or *niemand*. That word is *doch*. For example,
 
 :::{ol-examples}
 :mode: dialogue
@@ -38,7 +38,7 @@ lina: {adv}`Doch`, ich komme.
 
 ## Answers to a negative question
 
-After a negative question, *doch* means yes. The answer no is still *nein*, as after any question. The sentence after *doch* is positive, and the sentence after *nein* keeps the negative.
+After a negative question, *doch* means yes. The answer no is still *nein*, as after any question. The sentence after *doch* is positive. The sentence after *nein* keeps the negative.
 
 | Question | Yes | No |
 |---|---|---|
@@ -159,7 +159,7 @@ To say yes to a negative question or statement, answer with *doch*. A bare *ja* 
 :::{admonition} Common mistakes
 :class: caution
 
-- **Answering a negative question with *ja*.** A bare *ja* can be misunderstood, so yes is *doch*. *Kommst du nicht? \*Ja.* → **Doch**, ich komme.
+- *\*Kommst du nicht? Ja.* → Kommst du nicht? **Doch**, ich komme: a bare *ja* can be misunderstood, so yes to a negative question is *doch*.
 :::
 
 ## Related articles

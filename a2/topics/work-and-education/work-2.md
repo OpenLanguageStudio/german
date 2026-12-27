@@ -175,8 +175,8 @@ Hast du die Aufgabe für Herrn Mehta schon erledigt?
 Ja, das habe ich gestern erledigt.
 : Yes, I did that yesterday.
 
-Manchmal ist eine Woche sehr voll, und ich muss viel erledigen.
-: Sometimes a week is very full, and I have a lot to get done.
+Manchmal ist eine Woche sehr voll und ich muss viel erledigen.
+: Sometimes a week is very full and I have a lot to get done.
 
 Dann mache ich Überstunden.
 : Then I work overtime.
@@ -223,8 +223,8 @@ Wir haben schon fast alles vorbereitet.
 Die Bänke für das Fest baue ich selbst.
 : I'm building the benches for the party myself.
 
-Um halb sechs ist Feierabend, und ich fahre mit der S-Bahn nach Hause.
-: At half past five the working day is over, and I take the S-Bahn home.
+Um halb sechs ist Feierabend und ich fahre mit der S-Bahn nach Hause.
+: At half past five the working day is over and I take the S-Bahn home.
 :::
 
 ## Related articles

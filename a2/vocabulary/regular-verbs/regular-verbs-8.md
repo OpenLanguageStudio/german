@@ -115,8 +115,8 @@ Ich rufe ein Taxi.
 Rufst du bitte die Kinder?
 : Can you call the children, please?
 
-Deniz ruft meinen Namen, und der Kaffee ist fertig.
-: Deniz calls my name, and the coffee is ready.
+Deniz ruft meinen Namen und der Kaffee ist fertig.
+: Deniz calls my name and the coffee is ready.
 
 Wir rufen sofort einen Krankenwagen.
 : We'll call an ambulance right away.

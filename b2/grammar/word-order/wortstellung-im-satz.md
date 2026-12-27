@@ -17,7 +17,7 @@ myst:
 
 In a German main clause the middle field, the part between the two verb parts, follows a favourite order. The part before the verb is chosen to link back or to stress. This page covers both.
 
-At A1 the verb took second place and a second verb part went to the end, which made a {term}`sentence bracket`. At B2 the interest is in everything inside the bracket, the {term}`middle field` (*Mittelfeld*). Its order is a strong tendency, not a law: the part with the news goes late, and a stressed part can break the pattern. The part before the verb is the *Vorfeld*, which holds exactly one element. For example,
+At A1 the verb took second place and a second verb part went to the end, which made a {term}`sentence bracket`. At B2 the interest is in everything inside the bracket, the {term}`middle field` (*Mittelfeld*). Its order is a strong tendency, not a law: the part with the news goes late and a stressed part can break the pattern. The part before the verb is the *Vorfeld*, which holds exactly one element. For example,
 
 :::{ol-examples}
 :presenters: tobias
@@ -36,7 +36,7 @@ Ich habe gestern {adv}`wegen der Verspätung` lange am Bahnhof gewartet.
 :::{subtitle} Temporal, kausal, modal, lokal
 :::
 
-The middle field tends to run in the order time, reason, manner, place, which learners remember as *TeKaMoLo*. The place of *nicht* is a separate matter, taught on [negation](#a1-grammar-sentence-structure-negation) {level}`A1`. Only the parts that are there take part, so *heute* and *im Büro* keep their order even when reason and manner are missing. A part can move to the front for a reason, and then the order after it stays as it was. For example,
+The middle field tends to run in the order time, reason, manner, place, which learners remember as *TeKaMoLo*. The place of *nicht* is a separate matter, taught on [negation](#a1-grammar-sentence-structure-negation) {level}`A1`. Only the parts that are there take part, so *heute* and *im Büro* keep their order even when reason and manner are missing. A part can move to the front for a reason and then the order after it stays as it was. For example,
 
 :::{ol-examples}
 :presenters: tobias
@@ -270,7 +270,7 @@ Gestern hat die Schule einen neuen Direktor ernannt.
 :::{subtitle} Vorfeld: Anknüpfung & Betonung
 :::
 
-First position holds one element. The subject stands there when nothing else is chosen. A time word, a place or a link word such as *deshalb* or *dort* often goes there to tie the sentence to the one before. An object goes there to be stressed, and then the subject follows the verb. Subject first and object first are both correct. The middle field keeps its order after either. The word *es* has a job of its own in position 1, which is on [*es* as a placeholder](#b2-grammar-das-wort-es). For example,
+First position holds one element. The subject stands there when nothing else is chosen. A time word, a place or a link word such as *deshalb* or *dort* often goes there to tie the sentence to the one before. An object goes there to be stressed and then the subject follows the verb. Subject first and object first are both correct. The middle field keeps its order after either. The word *es* has a job of its own in position 1, which is on [*es* as a placeholder](#b2-grammar-das-wort-es). For example,
 
 :::{ol-examples}
 :presenters: emilia
@@ -328,7 +328,7 @@ Zum Glück hat der Redakteur zugestimmt.
 ## Summary
 
 :::{important}
-The middle field runs from the known to the new, and position 1 is chosen: *Gestern hat **ihn** der Chef angerufen*.
+The middle field runs from the known to the new and position 1 is chosen: *Gestern hat **ihn** der Chef angerufen*.
 :::
 
 :::{admonition} Key points

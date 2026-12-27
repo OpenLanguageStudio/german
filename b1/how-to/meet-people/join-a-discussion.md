@@ -14,13 +14,13 @@ myst:
 (b1-how-to-join-a-discussion)=
 # Join a discussion
 
-To join a discussion in German, three things matter: getting a turn, agreeing or disagreeing politely, and keeping the talk on track. Short fixed phrases do all three.
+To join a discussion in German, you have three jobs: getting a turn, agreeing or disagreeing politely, and keeping the talk on track. Short fixed phrases do all three.
 
 A discussion mixes more than one view, so it is also a place where the register shows. At work and in a course many people say *Sie*. Among friends it is *du*. Where the two differ, the phrases below come in both forms. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) {level}`A1` explains which to use. The view itself is [Give an opinion](#b1-how-to-give-an-opinion).
 
 ## Getting a turn
 
-A turn is asked for before it is taken. The question comes first, and the point follows.
+A turn is asked for before it is taken. The question comes first and the point follows.
 
 | Phrase | Notes |
 |---|---|
@@ -276,7 +276,7 @@ Wir sind ein bisschen vom Thema abgekommen.
 :class: note
 
 - Ask for a turn before taking it: *Darf ich kurz etwas dazu sagen?* With *Sie*, *Darf ich Sie kurz unterbrechen?* and *Lassen Sie mich bitte ausreden*.
-- *Da stimme ich dir / Ihnen zu* is the clearest yes, and *Da bin ich anderer Meinung* is the most direct no.
+- *Da stimme ich dir / Ihnen zu* is the clearest yes and *Da bin ich anderer Meinung* is the most direct no.
 - *Das stimmt zwar, aber …* grants a point before the limit. A direct *Das sehe ich anders* is normal in German.
 - *Wie siehst du das?* brings someone in. *Um noch mal auf … zurückzukommen* returns to an earlier point.
 :::
@@ -284,7 +284,7 @@ Wir sind ein bisschen vom Thema abgekommen.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using the accusative with *zustimmen*: the verb takes the [dative](#a1-grammar-cases-dativ). It is Ich stimme **dir** zu, not *Ich stimme dich zu*.
+- *\*Ich stimme dich zu.* → Ich stimme **dir** zu: *zustimmen* takes the [dative](#a1-grammar-cases-dativ).
 :::
 
 ## Related articles

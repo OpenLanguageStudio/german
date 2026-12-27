@@ -12,7 +12,6 @@ myst:
     author: "Open Language - German"
 ---
 (a2-vocabulary-prepositional-verbs-prepositional-verbs-3)=
-<!-- OL-S1 bent: the series title, Verbs with prepositions, is four words, and the rank suffix makes it six -->
 # Verbs with prepositions: 21 to 30
 
 ## The words

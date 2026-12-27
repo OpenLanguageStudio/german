@@ -80,7 +80,7 @@ Darin stehen der Preis, die Reisedaten und die Unterbringung.
 Manchmal ist die Unterbringung im Nachbarhaus und nicht im Hauptgebäude.
 : Sometimes the accommodation is in the neighbouring building and not in the main building.
 Bei Halbpension gibt es Frühstück und Abendessen, das Mittagessen zahlt man selbst.
-: With half board there is breakfast and dinner, and you pay for lunch yourself.
+: With half board there is breakfast and dinner and you pay for lunch yourself.
 Bei Vollpension sind alle drei Mahlzeiten im Preis enthalten.
 : With full board all three meals are included in the price.
 Ich habe schon einmal Halbpension gebucht, weil ich mittags lieber auf eigene Faust esse.
@@ -128,7 +128,7 @@ Nach der Reise schreibt man dem Reiseveranstalter und nennt eine Frist für die 
 Ein Anspruch auf Minderung verjährt nicht sofort, aber man sollte nicht zu lange warten.
 : A claim to a reduction doesn't lapse at once, but you shouldn't wait too long.
 Der Familie hat nach dem Urlaub ein Teil des Preises zugestanden und der Veranstalter hat das anerkannt.
-: After the holiday the family was entitled to part of the price, and the operator acknowledged that.
+: After the holiday the family was entitled to part of the price and the operator acknowledged that.
 Häufig zahlt der Veranstalter einen Teil des Preises als Rückerstattung zurück.
 : The operator often pays part of the price back as a refund.
 Die Rückerstattung kommt meistens auf das Konto, von dem man bezahlt hat.
@@ -144,7 +144,7 @@ Bei einer Pauschalreise haftet der Veranstalter für Fehler der Hotels, mit dene
 Das unterscheidet sie von einer Reise, die man Stück für Stück selbst bucht.
 : That sets it apart from a trip you book bit by bit yourself.
 Sam fliegt zu Weihnachten nach Sydney und diesen Flug hat er einzeln gebucht.
-: Sam is flying to Sydney for Christmas, and he booked that flight separately.
+: Sam is flying to Sydney for Christmas and he booked that flight separately.
 Das ist keine Pauschalreise, also gilt für ihn auch nicht das Reiserecht für Pauschalreisen.
 : That isn't a package holiday, so the law on package holidays doesn't apply to him either.
 Wenn der Flug ausfällt, hat er Rechte, aber sie sind anders geregelt.
@@ -160,7 +160,7 @@ Wenn der Prospekt Ruhe und Meerblick verspricht, will man genau das auch bekomme
 Hat der Veranstalter das nicht gehalten, entspricht die Reise nicht dem Vertrag.
 : If the operator hasn't kept that, the trip doesn't correspond to the contract.
 Ein Zimmer hat der Beschreibung im Prospekt einmal nicht entsprochen und ich habe es sofort gemeldet.
-: Once a room didn't match the description in the brochure, and I reported it immediately.
+: Once a room didn't match the description in the brochure and I reported it immediately.
 Ein Urlauber, dem ein Zimmer ohne Meerblick zugewiesen wurde, hat das Recht auf Minderung.
 : A holidaymaker who was assigned a room without a sea view has the right to a reduction.
 Bei Halbpension wiederum dürfen Getränke extra kosten, wenn der Vertrag nichts anderes sagt.

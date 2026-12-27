@@ -14,9 +14,9 @@ myst:
 (b2-writing-email-formal-16)=
 # Cancelling a contract
 
-Cancelling a contract by email is short and factual. The email names the contract and the date, and it asks for a written confirmation.
+Cancelling a contract by email is short and factual. The email names the contract and the date and it asks for a written confirmation.
 
-The email says which contract is meant, with the customer number, and from when it ends. It asks for a confirmation in writing, and where a direct debit exists, it withdraws that too. An ordinary cancellation on time needs no reason. *Gebrauch machen von* is a [noun-verb phrase](#b2-grammar-nomen-verb-verbindungen), and *widerrufen* ("withdraw") belongs to formal German. The spoken side is [Cancel a contract](#b2-how-to-cancel-a-contract), and the same goal at the counter is [Cancelling the gym](#b2-topics-cancelling-the-gym). Asking before signing is [Questions about a contract](#b2-writing-email-formal-14). The shorter B1 follow-up emails are in [Confirming and following up](#b1-writing-email-formal-8).
+The email says which contract is meant, with the customer number, and from when it ends. It asks for a confirmation in writing and where a direct debit exists, it withdraws that too. An ordinary cancellation on time needs no reason. *Gebrauch machen von* is a [noun-verb phrase](#b2-grammar-nomen-verb-verbindungen) and *widerrufen* ("withdraw") belongs to formal German. The spoken side is [Cancel a contract](#b2-how-to-cancel-a-contract) and the same goal at the counter is [Cancelling the gym](#b2-topics-cancelling-the-gym). Asking before signing is [Questions about a contract](#b2-writing-email-formal-14). The shorter B1 follow-up emails are in [Confirming and following up](#b1-writing-email-formal-8).
 
 ## Building blocks
 
@@ -74,7 +74,7 @@ Sam Hall
 ## Example: A gym after a move
 
 :::{scene}
-Arun and his wife have moved to another part of Berlin, and the gym has no branch there. Arun cancels on time.
+Arun and his wife have moved to another part of Berlin and the gym has no branch there. Arun cancels on time.
 :::
 
 Arun cancels on time, so he writes *fristgerecht* and a date. He mentions the move as a polite reason, but he claims no special right. *Nach Ablauf der Mindestlaufzeit* is a nominal phrase for when the contract ends.
@@ -92,7 +92,7 @@ Betreff: Kündigung meines Vertrags Nr. 20931
 
 Sehr geehrte Damen und Herren,
 
-hiermit kündige ich meinen Vertrag (Kundennummer 20931) fristgerecht zum 30. Juni, nach Ablauf der Mindestlaufzeit. Meine Frau und ich sind in einen anderen Stadtteil umgezogen, und Sie haben dort leider keine Filiale.
+hiermit kündige ich meinen Vertrag (Kundennummer 20931) fristgerecht zum 30. Juni, nach Ablauf der Mindestlaufzeit. Meine Frau und ich sind in einen anderen Stadtteil umgezogen und Sie haben dort leider keine Filiale.
 
 Bitte bestätigen Sie mir die Kündigung schriftlich und nennen Sie mir das Datum, an dem der Vertrag endet.
 
@@ -104,7 +104,7 @@ Arun Mehta
 
 : Dear Sir or Madam,
 
-: I hereby cancel my contract (customer number 20931) on time, with effect from 30 June, after the end of the minimum term. My wife and I have moved to another part of the city, and unfortunately you have no branch there.
+: I hereby cancel my contract (customer number 20931) on time, with effect from 30 June, after the end of the minimum term. My wife and I have moved to another part of the city and unfortunately you have no branch there.
 
 : Please confirm the cancellation to me in writing and tell me the date on which the contract ends.
 
@@ -117,7 +117,7 @@ Arun Mehta
 ## Example: A newspaper subscription
 
 :::{scene}
-Maria cancels her printed newspaper. She reads it online now, and she withdraws the direct debit on the same date.
+Maria cancels her printed newspaper. She reads it online now and she withdraws the direct debit on the same date.
 :::
 
 Maria quotes the deadline from the contract, *Die Kündigung ist bis zum … einzureichen*. That is a [passive alternative](#b2-grammar-passiv-und-passiversatzformen) with *sein + zu*. The direct debit is withdrawn in a separate sentence, with the date in it.
@@ -160,13 +160,13 @@ Maria Berger
 
 - Name the contract and the date: *Kundennummer …*, *fristgerecht zum …*
 - An ordinary cancellation on time needs no reason. A special right needs a reason, such as *aufgrund der Preiserhöhung*.
-- Withdraw the direct debit in the same email, and ask for a written confirmation.
+- Withdraw the direct debit in the same email and ask for a written confirmation.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- A cancellation without a customer number or a date: the provider cannot match the email to a contract or tell when it ends. Give both, as in *Kundennummer 20931* and *zum 30. Juni*.
+- *\*Hiermit kündige ich.* → Hiermit kündige ich **zum 30. Juni**, Kundennummer **20931**: without a number or date the provider cannot match the email to a contract.
 :::
 
 ## Related articles
@@ -177,4 +177,3 @@ b2-writing-email-formal-14
 b2-grammar-nomen-verb-verbindungen
 :::
 
-<!-- OL-S44 bent: the B2 Formal Writing album needs three formal emails per theme, as on A1, A2 and B1 (Lex, 2026-12-23, b2-decisions.md) -->

@@ -17,7 +17,7 @@ myst:
 
 The Plusquamperfekt is the past before the past. It says that something had already happened when another past event took place.
 
-It is built like the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1`, with the Präteritum of the helper verb. *Haben* becomes *hatte* and *sein* becomes *war*, and the {term}`past participle` stands at the end. The choice between *haben* and *sein* is the same as in the Perfekt. For example,
+It is built like the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1`, with the Präteritum of the helper verb. *Haben* becomes *hatte* and *sein* becomes *war* and the {term}`past participle` stands at the end. The choice between *haben* and *sein* is the same as in the Perfekt. For example,
 
 :::{ol-examples}
 :presenters: tobias
@@ -102,7 +102,7 @@ Ich hatte das Regal selbst gebaut.
 
 ## The earlier past in a story
 
-The Plusquamperfekt makes sense next to another past event. The story itself is told in the [Präteritum](#b1-grammar-praeteritum), and the Plusquamperfekt goes one step back. Words such as *schon*, *vorher* and *davor* often mark the earlier event. To [tell past events in order](#b1-how-to-tell-past-events-in-order), the earlier event gets the Plusquamperfekt even when it comes second in the text,
+The Plusquamperfekt makes sense next to another past event. The story itself is told in the [Präteritum](#b1-grammar-praeteritum) and the Plusquamperfekt goes one step back. Words such as *schon*, *vorher* and *davor* often mark the earlier event. To [tell past events in order](#b1-how-to-tell-past-events-in-order), the earlier event gets the Plusquamperfekt even when it comes second in the text,
 
 :::{ol-examples}
 :presenters: roman
@@ -171,7 +171,7 @@ Wir kamen ins Kino. Unsere Freunde waren schon gegangen.
 ## Summary
 
 :::{important}
-Use the Plusquamperfekt only next to a second past event. Tell the story in the Präteritum, and use *hatte* or *war* for what came before.
+Use the Plusquamperfekt only next to a second past event. Tell the story in the Präteritum and use *hatte* or *war* for what came before.
 :::
 
 :::{admonition} Key points

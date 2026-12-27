@@ -14,7 +14,6 @@ myst:
 (b2-vocabulary-prepositional-verbs-prepositional-verbs-8)=
 # Verbs with prepositions: 71 to 80
 
-<!-- OL-S1 bent: the series title, Verbs with prepositions, is four words, and the rank suffix makes it six -->
 
 ## The words
 

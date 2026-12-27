@@ -4,7 +4,7 @@ tags: [history]
 myst:
   html_meta:
     description: "German words for war and occupation, from der Weltkrieg to die Luftbrücke, and the facts behind the 1945 and Berlin questions of the citizenship test."
-    keywords: "citizenship test, war and occupation, Krieg und Besatzung, Weltkrieg, Kapitulation, Besatzungszone, Alliierte, Luftbrücke, Berlin-Blockade"
+    keywords: "war and occupation, Krieg und Besatzung, Weltkrieg, Kapitulation, Besatzungszone, Alliierte, Luftbrücke, Berlin-Blockade"
     "property=og:title": "War and occupation"
     "property=og:description": "German words for war and occupation, from der Weltkrieg to die Luftbrücke, and the facts behind the 1945 and Berlin questions of the citizenship test."
     "property=og:type": "article"
@@ -107,7 +107,7 @@ Im Süden lag die amerikanische Zone, im Südwesten die französische Zone.
 Die Hauptstadt Berlin lag mitten in der sowjetischen Zone.
 : The capital Berlin lay in the middle of the Soviet zone.
 
-Auch Berlin teilten die Alliierten auf, und zwar in vier Sektoren.
+Auch Berlin teilten die Alliierten auf und zwar in vier Sektoren.
 : The Allies also divided Berlin, into four sectors.
 
 Aus den drei westlichen Sektoren wurde West-Berlin.
@@ -132,13 +132,12 @@ Auf dem Tempelhofer Feld habe ich oft fotografiert. Dort landeten 1948 die Rosin
 : I have often taken photos at Tempelhofer Feld. That is where the "raisin bombers" landed in 1948.
 
 Die Versorgung aus der Luft funktionierte und die Sowjetunion hob die Blockade auf.
-: The supply by air worked, and the Soviet Union lifted the blockade.
+: The supply by air worked and the Soviet Union lifted the blockade.
 
 Danach entstanden aus den Westzonen die Bundesrepublik und aus der sowjetischen Zone die DDR.
 : After that the Federal Republic arose from the western zones and the GDR from the Soviet zone.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

@@ -83,8 +83,8 @@ Ohne Herausforderungen entwickelt man sich nicht.
 Ich habe mich in den letzten Jahren sehr entwickelt.
 : I've developed a lot over the last few years.
 
-Mit fünf bin ich nach Berlin gekommen, und ich habe viel erlebt.
-: I came to Berlin when I was five, and I've experienced a lot.
+Mit fünf bin ich nach Berlin gekommen und ich habe viel erlebt.
+: I came to Berlin when I was five and I've experienced a lot.
 
 An die lange Reise erinnere ich mich nur in Bruchstücken.
 : I only remember the long journey in pieces.
@@ -156,7 +156,7 @@ Manchmal träume ich auch von einer langen Reise ohne Plan.
 : Sometimes I also dream of a long trip with no plan.
 
 Ich habe mir vorgenommen, nach dem Abitur ein Jahr zu reisen, oder wenigstens einen Monat.
-: I've resolved to travel for a year after my Abitur, or at least for a month.
+: I've resolved to travel for a year after my Abitur or at least for a month.
 
 Papa findet das schwierig, meine Mutter findet es mutig.
 : Papa finds that difficult, my mother finds it brave.
@@ -197,8 +197,8 @@ Die Fotos aus Neukölln sind meine liebsten.
 Eines Tages will ich eine Ausstellung machen, das ist mein heimlicher Wunsch.
 : One day I want to put on an exhibition, that's my secret wish.
 
-Und bis dahin lerne ich weiter, und ich hoffe auf das Beste.
-: And until then I keep studying, and I'm hoping for the best.
+Und bis dahin lerne ich weiter und ich hoffe auf das Beste.
+: And until then I keep studying and I'm hoping for the best.
 
 Ein Abenteuer beginnt oft mit einer kleinen Entscheidung.
 : An adventure often begins with a small decision.

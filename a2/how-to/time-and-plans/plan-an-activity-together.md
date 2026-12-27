@@ -16,7 +16,7 @@ myst:
 
 To plan an activity together in German, people make suggestions and reply to each other's ideas. At the end they agree on a time, a place and who does what.
 
-The first idea is covered in [Suggest something to do](#a1-how-to-suggest-something-to-do). Planning together goes further. A no comes with a reason and a new idea, and the talk ends only when the time, the place and the tasks are clear. Between friends and classmates, the planning is done with *du*.
+The first idea is covered in [Suggest something to do](#a1-how-to-suggest-something-to-do). Planning together goes further. A no comes with a reason and a new idea and the talk ends only when the time, the place and the tasks are clear. Between friends and classmates, the planning is done with *du*.
 
 ## Making a suggestion
 
@@ -271,7 +271,7 @@ Also noch mal: Du kaufst das Geschenk und ich schreibe die Karte.
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving the verb in second place after *wenn* or *dass*: the verb goes to the end. It is **Was hältst du davon, wenn wir ins Kino gehen?**
+- *\*Was hältst du davon, wenn wir gehen ins Kino?* → Was hältst du davon, wenn wir ins Kino **gehen**?: after *wenn* the verb goes last.
 :::
 
 ## Related articles

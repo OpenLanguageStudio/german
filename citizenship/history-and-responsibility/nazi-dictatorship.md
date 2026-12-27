@@ -4,7 +4,7 @@ tags: [history, politics]
 myst:
   html_meta:
     description: "German words for the Nazi dictatorship, from der Nationalsozialismus to der Widerstand, and the facts behind the 1933 to 1945 questions of the citizenship test."
-    keywords: "citizenship test, Nazi dictatorship, NS-Diktatur, Nationalsozialismus, Reichskanzler, Diktatur, Pressezensur, Holocaust, Novemberpogrome, Widerstand, Stauffenberg"
+    keywords: "Nazi dictatorship, NS-Diktatur, Nationalsozialismus, Reichskanzler, Diktatur, Pressezensur, Holocaust, Novemberpogrome, Widerstand, Stauffenberg"
     "property=og:title": "Nazi dictatorship"
     "property=og:description": "German words for the Nazi dictatorship, from der Nationalsozialismus to der Widerstand, and the facts behind the 1933 to 1945 questions of the citizenship test."
     "property=og:type": "article"
@@ -156,7 +156,6 @@ Meine Klasse besucht jedes Jahr eine Gedenkstätte. Wir erinnern uns an die Opfe
 : My class visits a memorial site every year. We remember the victims.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

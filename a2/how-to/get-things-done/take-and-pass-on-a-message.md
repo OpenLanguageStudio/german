@@ -126,7 +126,7 @@ Ich richte es ihm aus.
 | {stack}`Du sollst … zurückrufen. \| … wants you to call back.` | *sollen* passes on what someone else wants; with *Sie*: *Sie sollen …* |
 | {stack}`Schöne Grüße von …! \| … says hello!` | *Er lässt dich grüßen* means the same |
 
-A message passed on changes its person. *Ich* in the caller's words becomes *er* or *sie*, and the verb changes with it. [*Sollen*](#a1-grammar-verbs-modalverben) {level}`A1` says that the wish comes from someone else, not from the speaker,
+A message passed on changes its person. *Ich* in the caller's words becomes *er* or *sie* and the verb changes with it. [*Sollen*](#a1-grammar-verbs-modalverben) {level}`A1` says that the wish comes from someone else, not from the speaker,
 
 :::{ol-examples}
 :presenters: maria
@@ -205,7 +205,7 @@ Ich habe alles aufgeschrieben. Der Zettel liegt auf dem Tisch.
 :::{admonition} Common mistakes
 :class: caution
 
-- Translating "take a message" word for word: German offers to pass something on. It is **Kann ich etwas ausrichten?**
+- *\*Kann ich eine Nachricht nehmen?* → **Kann ich etwas ausrichten?**: German offers to pass something on.
 :::
 
 ## Related articles

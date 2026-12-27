@@ -81,7 +81,7 @@ Dort sprechen viele Menschen Tok Pisin und Englisch.
 : Many people there speak Tok Pisin and English.
 
 John ist Papua-Neuguineer, seine Frau ist Papua-Neuguineerin.
-: John is Papua New Guinean, and his wife is Papua New Guinean.
+: John is Papua New Guinean and his wife is Papua New Guinean.
 
 Die Salomonen sind ein Land mit vielen Inseln.
 : The Solomon Islands are a country with many islands.
@@ -90,13 +90,13 @@ Auf den Salomonen spricht man Pijin und Englisch.
 : In the Solomon Islands people speak Pijin and English.
 
 Peter ist Salomoner, seine Kollegin ist Salomonerin.
-: Peter is a Solomon Islander, and his colleague is a Solomon Islander.
+: Peter is a Solomon Islander and his colleague is a Solomon Islander.
 
 Marie kommt aus Vanuatu und spricht Bislama und Englisch.
 : Marie is from Vanuatu and speaks Bislama and English.
 
 Sie ist Vanuatuerin, ihr Bruder ist auch Vanuatuer.
-: She's Ni-Vanuatu, and her brother is Ni-Vanuatu too.
+: She's Ni-Vanuatu and her brother is Ni-Vanuatu too.
 
 Viele Touristen reisen nach Fidschi.
 : Many tourists travel to Fiji.
@@ -126,7 +126,7 @@ Tuvalu ist ein sehr kleines Land.
 : Tuvalu is a very small country.
 
 Mele ist Tuvaluerin, ihr Mann ist Tuvaluer.
-: Mele is Tuvaluan, and her husband is Tuvaluan.
+: Mele is Tuvaluan and her husband is Tuvaluan.
 
 Zu Hause sprechen sie Tuvaluisch.
 : At home they speak Tuvaluan.
@@ -135,7 +135,7 @@ Teuea kommt aus Kiribati. Er ist Kiribatier.
 : Teuea is from Kiribati. He's I-Kiribati.
 
 Er spricht Kiribatisch, seine Mutter ist auch Kiribatierin.
-: He speaks Gilbertese, and his mother is I-Kiribati too.
+: He speaks Gilbertese and his mother is I-Kiribati too.
 
 Anna kommt von den Marshallinseln. Sie ist Marshallerin.
 : Anna is from the Marshall Islands. She's Marshallese.
@@ -147,7 +147,7 @@ Die Marshallinseln und Mikronesien sind Nachbarn.
 : The Marshall Islands and Micronesia are neighbours.
 
 Tom ist Mikronesier, seine Frau ist Mikronesierin.
-: Tom is Micronesian, and his wife is Micronesian.
+: Tom is Micronesian and his wife is Micronesian.
 
 Sie kommen aus Mikronesien und sprechen Englisch.
 : They're from Micronesia and speak English.

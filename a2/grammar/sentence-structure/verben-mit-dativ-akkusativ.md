@@ -15,7 +15,7 @@ myst:
 (a2-grammar-cases-verben-mit-dativ-akkusativ)=
 # Sentences with two objects
 
-Verbs such as *geben* and *zeigen* take two objects, one in the dative and one in the accusative. German word order puts the two in a set order, and pronouns change it.
+Verbs such as *geben* and *zeigen* take two objects, one in the dative and one in the accusative. German word order puts the two in a set order. Pronouns change it.
 
 With *erklären* "explain", the {term}`dative <dative case>` object is usually a person and the {term}`accusative <accusative case>` object a thing. Their order depends on one question: is each {term}`object` a noun or a {term}`pronoun`? For example,
 
@@ -109,7 +109,7 @@ Wir wünschen dem Paar alles Gute.
 
 ## Order of a pronoun and a noun
 
-When one object is a pronoun and the other a noun, the pronoun comes first, whatever its case. So a dative pronoun comes before an accusative noun, and an accusative pronoun before a dative noun. Pronoun before noun is the rule.
+When one object is a pronoun and the other a noun, the pronoun comes first, whatever its case. So a dative pronoun comes before an accusative noun. An accusative pronoun comes before a dative noun. Pronoun before noun is the rule.
 
 :::{audio-examples}
 :track: a2/grammar/verben-mit-dativ-akkusativ-pronoun-and-noun
@@ -238,7 +238,7 @@ Kannst du es mir leihen?
 ## Summary
 
 :::{important}
-A pronoun comes before a noun. Two nouns take the dative first, and two pronouns take the accusative first.
+A pronoun comes before a noun. Two nouns take the dative first. Two pronouns take the accusative first.
 :::
 
 :::{admonition} Key points
@@ -253,8 +253,8 @@ A pronoun comes before a noun. Two nouns take the dative first, and two pronouns
 :::{admonition} Common mistakes
 :class: caution
 
-- **Keeping the noun order when the accusative becomes a pronoun.** The pronoun moves in front of the noun. *\*Ich gebe dem Kind es* → Ich gebe **es** dem Kind.
-- **Putting the dative first with two pronouns.** Two pronouns take the accusative first. *\*Ich gebe ihm es* → Ich gebe **es ihm**.
+- *\*Ich gebe dem Kind es.* → Ich gebe **es** dem Kind: a pronoun moves in front of the noun.
+- *\*Ich gebe ihm es.* → Ich gebe **es ihm**: two pronouns take the accusative first.
 :::
 
 ## Related articles

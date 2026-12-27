@@ -64,19 +64,19 @@ Meine Geschäftsidee ist einfach: guter Kaffee, ein paar Kuchen und genug Platz 
 : My business idea is simple: good coffee, a few cakes and enough space to draw.
 
 Für die Gründung brauche ich vor allem Geld und das habe ich noch nicht komplett.
-: For the founding I mainly need money, and I don't have all of it yet.
+: For the founding I mainly need money and I don't have all of it yet.
 
 Meine Ersparnisse reichen für die Kaffeemaschine, aber nicht für den Umbau.
 : My savings are enough for the coffee machine, but not for the conversion.
 
 Ein Teil davon ist mein Eigenkapital und je mehr ich davon habe, desto besser sind meine Chancen bei der Bank.
-: Part of it is my own capital, and the more of it I have, the better my chances at the bank.
+: Part of it is my own capital and the more of it I have, the better my chances at the bank.
 
 Ein Darlehen bekommt man meist nur, wenn man selbst auch etwas einbringt.
 : You usually only get a loan if you put something in yourself, too.
 
-Ein Darlehen muss man in monatlichen Raten zurückzahlen, und zwar mit Zinsen.
-: You have to pay a loan back in monthly instalments, and with interest.
+Ein Darlehen muss man in monatlichen Raten zurückzahlen und zwar mit Zinsen.
+: You have to pay a loan back in monthly instalments and with interest.
 
 Ich habe ausgerechnet, wie hoch eine Rate sein dürfte, ohne dass ich Sorgen bekomme.
 : I have worked out how high an instalment could be without me getting worried.
@@ -94,7 +94,7 @@ Ohne Rücklage müsste ich mich verschulden, sobald etwas Unerwartetes passiert.
 : Without a reserve I would have to get into debt as soon as something unexpected happens.
 
 Ich habe mich noch nie richtig verschuldet und ich will auch nicht damit anfangen.
-: I have never really got into debt, and I don't want to start now.
+: I have never really got into debt and I don't want to start now.
 
 Wer sich einmal hoch verschuldet hat, braucht viele Jahre, um wieder ruhig zu schlafen.
 : Anyone who has once got deep into debt needs many years to sleep peacefully again.
@@ -127,7 +127,7 @@ Mein Budget für die ersten Monate besteht aus Miete, Kaffeebohnen, Strom und ei
 : My budget for the first months consists of rent, coffee beans, electricity and a small wage for me.
 
 Das Budget ist knapp und wenn der Umsatz ausbleibt, wird es schnell eng.
-: The budget is tight, and if the turnover fails to appear, things get tight quickly.
+: The budget is tight and if the turnover fails to appear, things get tight quickly.
 
 Die Selbstständigkeit klingt nach Freiheit, bringt aber auch viel Verantwortung mit sich.
 : Self-employment sounds like freedom, but it also brings a lot of responsibility.
@@ -154,7 +154,7 @@ Er hat sein Darlehen früher als geplant zurückgezahlt, weil es gut lief.
 : He paid back his loan earlier than planned, because things were going well.
 
 Ein Bekannter von ihm hat seinen Umbau komplett über ein Darlehen finanziert und es hat sich leider nicht gelohnt.
-: An acquaintance of his financed his whole conversion with a loan, and unfortunately it did not pay off.
+: An acquaintance of his financed his whole conversion with a loan and unfortunately it did not pay off.
 
 Ob sich die Selbstständigkeit lohnt, hängt davon ab, wie viele Gäste jeden Tag kommen.
 : Whether self-employment is worth it depends on how many guests come every day.
@@ -205,7 +205,7 @@ Heute habe ich zumindest ein Budget, eine Rücklage und eine Geschäftsidee, die
 : Today I at least have a budget, a reserve and a business idea that won't leave my head.
 
 Am Ende zählt, ob ich nachts ruhig schlafen kann, und im Moment kann ich es.
-: In the end what counts is whether I can sleep peacefully at night, and at the moment I can.
+: In the end what counts is whether I can sleep peacefully at night and at the moment I can.
 :::
 
 ## Related articles

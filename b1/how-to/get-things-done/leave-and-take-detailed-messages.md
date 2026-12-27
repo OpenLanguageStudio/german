@@ -96,7 +96,7 @@ Vielen Dank und auf Wiederhören.
 
 ## Taking a detailed message
 
-The person taking the message has one job: to get every point right. A short repeat at the end is the check. *Ich wiederhole kurz: …* leads into it, and *Habe ich das richtig notiert: …?* asks for a yes. *Habe ich alles?* asks whether anything is missing.
+The person taking the message has one job: to get every point right. A short repeat at the end is the check. *Ich wiederhole kurz: …* leads into it and *Habe ich das richtig notiert: …?* asks for a yes. *Habe ich alles?* asks whether anything is missing.
 
 Asking *Wie schreibt man das?* for a name is in [Spell names and words aloud](#a1-how-to-spell-names-and-words-aloud) {level}`A1`. Passing the message on afterwards is in [Take and pass on a message](#a2-how-to-take-and-pass-on-a-message) {level}`A2`.
 

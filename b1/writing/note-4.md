@@ -16,7 +16,7 @@ myst:
 
 A note with instructions is for someone who is in the writer's flat while the writer is out. It says where things are, what to do and what to do if something goes wrong.
 
-The note follows a fixed order: where things are, what to do, when, what if, and how to reach the writer. A friend or a family member gets *du*, a tradesperson gets *Sie*. To say what needs doing without saying who does it, German uses [the passive](#b1-grammar-passiv) with *müssen*. For the case that something goes wrong, *falls* is taught in [Explain how something works](#b1-how-to-explain-how-something-works). Following such steps is [Follow instructions](#a2-how-to-follow-instructions), and the neighbours' side of notes is [Notes for the neighbours](#a2-writing-note-3).
+The note follows a fixed order: where things are, what to do, when, what if, and how to reach the writer. A friend or a family member gets *du*, a tradesperson gets *Sie*. To say what needs doing without saying who does it, German uses [the passive](#b1-grammar-passiv) with *müssen*. For the case that something goes wrong, *falls* is taught in [Explain how something works](#b1-how-to-explain-how-something-works). Following such steps is [Follow instructions](#a2-how-to-follow-instructions) and the neighbours' side of notes is [Notes for the neighbours](#a2-writing-note-3).
 
 ## Building blocks
 
@@ -100,7 +100,7 @@ Sarah Neumann
 
 : Thank you for coming today! We are both at work all day. The key is with our neighbour, Mr Wolf, on the ground floor.
 
-: In the bathroom the tap is dripping, and the seal has to be replaced. The tap in the kitchen also still has to be repaired.
+: In the bathroom the tap is dripping and the seal has to be replaced. The tap in the kitchen also still has to be repaired.
 
 : Please make sure that the new parquet floor in the hall doesn't get wet. Please keep the door to the garden shut. Afterwards please hand the key back to Mr Wolf.
 
@@ -123,8 +123,8 @@ Sarah Neumann
 :::{admonition} Common mistakes
 :class: caution
 
-- The *zu* missing after *Vergiss nicht,*: *Vergiss nicht, die Pflanzen gießen*. The [infinitive group](#b1-grammar-infinitiv-mit-zu) needs *zu*: *Vergiss nicht, die Pflanzen zu gießen*.
-- *Muss reparieren* instead of *muss repariert werden*: *Der Hahn muss reparieren* says the tap has to repair something. When the tap is the thing that gets fixed, the passive is needed: *Der Hahn muss repariert werden*.
+- *\*Vergiss nicht, die Pflanzen gießen.* → Vergiss nicht, die Pflanzen **zu** gießen: the [infinitive group](#b1-grammar-infinitiv-mit-zu) needs *zu*.
+- *\*Der Hahn muss reparieren.* → Der Hahn muss **repariert werden**: the tap gets fixed, so it needs the passive.
 :::
 
 ## Related articles

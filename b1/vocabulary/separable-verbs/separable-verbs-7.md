@@ -181,7 +181,7 @@ Sprecht ihr die Gäste auf Englisch an?
 Meine Frau hat mich auf den Fehler angesprochen.
 : My wife raised the mistake with me.
 
-Sie sprach mich auf Deutsch an, und ich antwortete auf Englisch.
+Sie sprach mich auf Deutsch an und ich antwortete auf Englisch.
 : She spoke to me in German and I answered in English.
 
 Ich stelle den Wecker auf sechs Uhr ein.

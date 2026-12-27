@@ -55,7 +55,7 @@ myst:
 :tags: travel, leisure
 
 Ich bin Fotograf und mache die Fotos für eine Reisekolumne.
-: I'm a photographer, and I take the photos for a travel column.
+: I'm a photographer and I take the photos for a travel column.
 
 Deshalb verreise ich oft.
 : That's why I often go away.

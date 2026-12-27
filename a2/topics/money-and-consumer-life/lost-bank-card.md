@@ -33,8 +33,8 @@ maria: Guten Morgen. Entschuldigung, der Automat draußen hat meine Karte nicht 
 : Good morning. Excuse me, the machine outside didn't give my card back.
 sam: Oh, das tut mir leid. Was ist passiert?
 : Oh, I'm sorry. What happened?
-maria: Ich wollte hundert Euro abheben. Ich habe die PIN eingegeben, und dann war die Karte weg.
-: I wanted to take out a hundred euros. I entered my PIN, and then the card was gone.
+maria: Ich wollte hundert Euro abheben. Ich habe die PIN eingegeben und dann war die Karte weg.
+: I wanted to take out a hundred euros. I entered my PIN and then the card was gone.
 
 sam: Ach so. Manchmal ist der Chip kaputt. Haben Sie einen Ausweis dabei?
 : I see. Sometimes the chip is broken. Do you have ID with you?
@@ -42,8 +42,8 @@ maria: Ja, hier, bitte.
 : Yes, here you are.
 sam: Danke, Frau Berger. Die Karte im Automaten kann ich Ihnen leider nicht zurückgeben.
 : Thank you, Mrs Berger. I'm afraid I can't give you back the card in the machine.
-sam: Ich sperre die alte Karte, und Sie bekommen eine neue.
-: I'll block the old card, and you'll get a new one.
+sam: Ich sperre die alte Karte und Sie bekommen eine neue.
+: I'll block the old card and you'll get a new one.
 
 maria: Gut. Wann bekomme ich die neue Karte?
 : Fine. When will I get the new card?
@@ -67,7 +67,7 @@ sam: Gern geschehen. Einen schönen Tag noch!
 ## What to listen for
 
 - *Entschuldigung, der Automat draußen hat meine Karte nicht zurückgegeben.* is the whole problem in one calm sentence, opened with *Entschuldigung*.
-- *Ich sperre die alte Karte, und Sie bekommen eine neue.* is the bank's fix: the clerk says what happens next before Maria has to ask.
+- *Ich sperre die alte Karte und Sie bekommen eine neue.* is the bank's fix: the clerk says what happens next before Maria has to ask.
 - *Und wie bekomme ich bis dahin Geld?* is the practical question that a week without a card raises.
 
 ## Related articles

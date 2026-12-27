@@ -15,7 +15,7 @@ myst:
 (b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv)=
 # Reason, result & concession
 
-German connectors give a reason, a result or a "despite". Some send the verb to the end of their clause, and others keep it in second place.
+German connectors give a reason, a result or a "despite". Some send the verb to the end of their clause. Others keep it in second place.
 
 At B1, speakers give a reason, name the result of it and say that something happens in spite of it. A2 taught [*weil* clauses](#a2-grammar-sub-clauses-nebensatz-weil) for a reason and [*deshalb* & *trotzdem*](#a2-grammar-sub-clauses-konnektoren) for a result and "anyway". This page adds the connectors that [give an opinion with reasons](#b1-how-to-give-an-opinion) more naturally. They are *da* and *nämlich* for reasons, *daher*, *also* and *sodass* for results, and *obwohl* for "although". For example,
 
@@ -249,7 +249,7 @@ Er hat viel geübt, daher spielt er so gut.
 :::{subtitle} so that & so … that
 :::
 
-*Sodass* means "so that" in the sense of a result: the first clause happens, and the result follows from it. *Sodass* is usually written as one word, and the verb of its clause goes to the end. It always comes second. For example,
+*Sodass* means "so that" in the sense of a result: the first clause happens and the result follows from it. *Sodass* is usually written as one word and the verb of its clause goes to the end. It always comes second. For example,
 
 :::{ol-examples}
 :presenters: tobias
@@ -257,7 +257,7 @@ Der Regen war sehr stark, {conj}`sodass` wir nicht draußen {verb}`essen konnten
 : The rain was very heavy, so we couldn't eat outside.
 :::
 
-*So … dass* means "so … that" and says how strong something was. *So* goes in the main clause in front of an {term}`adjective` or an {term}`adverb`, and *dass* starts the clause that gives the result. For example,
+*So … dass* means "so … that" and says how strong something was. *So* goes in the main clause in front of an {term}`adjective` or an {term}`adverb` and *dass* starts the clause that gives the result. For example,
 
 :::{ol-examples}
 :presenters: tobias
@@ -315,14 +315,14 @@ Der Tisch ist so schwer, dass wir ihn zu zweit tragen müssen.
 (b1-grammar-sentence-structure-kausal-konsekutiv-konzessiv-concession)=
 ## Saying "despite"
 
-A concession says that something happens although the opposite was expected. *Obwohl* starts a subordinate clause, and *trotzdem* is the connector that [A2](#a2-grammar-sub-clauses-konnektoren) taught. The two mean almost the same, but they work differently in the sentence.
+A concession says that something happens although the opposite was expected. *Obwohl* starts a subordinate clause and *trotzdem* is the connector that [A2](#a2-grammar-sub-clauses-konnektoren) taught. The two mean almost the same, but they work differently in the sentence.
 
 ### *obwohl*
 
 :::{subtitle} although
 :::
 
-*Obwohl* means "although". Its verb goes to the end, and the clause can stand first or second. When it stands first, the main clause that follows starts with its verb. *Obwohl* is a common way to [complain](#b1-how-to-make-a-complaint) about something that should have worked. For example,
+*Obwohl* means "although". Its verb goes to the end and the clause can stand first or second. When it stands first, the main clause that follows starts with its verb. *Obwohl* is a common way to [complain](#b1-how-to-make-a-complaint) about something that should have worked. For example,
 
 :::{ol-examples}
 :presenters: lana
@@ -401,13 +401,13 @@ With a noun instead of a clause, German uses the preposition *trotz*, which take
 ## Summary
 
 :::{important}
-After *obwohl* the verb goes to the end, and after *trotzdem*, *daher* and *also* it comes straight after the connector.
+After *obwohl* the verb goes to the end and after *trotzdem*, *daher* and *also* it comes straight after the connector.
 :::
 
 :::{admonition} Key points
 :class: note
 
-- *Da* gives a reason the listener knows, and its clause is often first. *Weil* gives the new reason.
+- *Da* gives a reason the listener knows and its clause is often first. *Weil* gives the new reason.
 - *Nämlich* adds a reason after a statement and is never in first place.
 - *Daher* and *also* give a result and take first place, so the verb comes next.
 - *Sodass* and *so … dass* give a result in a subordinate clause, with the verb at the end.
@@ -417,9 +417,9 @@ After *obwohl* the verb goes to the end, and after *trotzdem*, *daher* and *also
 :::{admonition} Common mistakes
 :class: caution
 
-- **Keeping the verb in second place after *obwohl*.** *Obwohl* starts a subordinate clause. *\*Obwohl ich bin müde* → Obwohl ich müde **bin**.
-- **Putting the subject before the verb after *trotzdem*.** *Trotzdem* takes the first place of a main clause, so the verb comes next. *\*Trotzdem ich mache meine Hausaufgaben* → Trotzdem **mache ich** meine Hausaufgaben.
-- **Starting a sentence with *nämlich*.** It stands after the verb. *\*Nämlich ich habe Gäste* → Ich habe **nämlich** Gäste.
+- *\*Obwohl ich bin müde* → Obwohl ich müde **bin**: *obwohl* starts a subordinate clause, so the verb goes to the end.
+- *\*Trotzdem ich mache meine Hausaufgaben* → Trotzdem **mache ich** meine Hausaufgaben: *trotzdem* takes the first place of a main clause, so the verb comes next.
+- *\*Nämlich ich habe Gäste* → Ich habe **nämlich** Gäste: *nämlich* stands after the verb, never at the start.
 :::
 
 ## Related articles

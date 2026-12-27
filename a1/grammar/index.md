@@ -3,7 +3,7 @@ menu_hidden: true
 myst:
   html_meta:
     description: "A complete A1 German grammar reference covering nouns, articles, adjectives, verbs, the Perfekt, sentence building, cases, prepositions and other patterns."
-    keywords: "german, german grammar, a1, beginner german, verbs, word order, articles, cases, prepositions"
+    keywords: "a1, verbs, word order, articles, cases, prepositions"
 html_theme.sidebar_secondary.remove:
 ---
 (a1-grammar-index)=
@@ -47,7 +47,7 @@ Gender, plurals and the personal pronouns *ich*, *du*, *er*, *sie*.
 :link: adjektive
 :link-type: doc
 
-Adjectives after *sein*, and the words *sehr*, *zu* and *nicht*.
+Adjectives after *sein* and the words *sehr*, *zu* and *nicht*.
 :::
 
 :::{grid-item-card} Verbs
@@ -75,7 +75,7 @@ Word order, questions, negation and conjunctions.
 :link: cases/index
 :link-type: doc
 
-What a case is, and the nominative, accusative and dative.
+What a case is and the nominative, accusative and dative.
 :::
 
 :::{grid-item-card} Prepositions

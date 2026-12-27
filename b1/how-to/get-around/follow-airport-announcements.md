@@ -14,9 +14,9 @@ myst:
 (b1-how-to-follow-airport-announcements)=
 # Follow airport announcements
 
-Airport announcements in German come at normal speed and over noise. A traveller catches what matters: the flight, the gate and the time.
+Airport announcements in German come at normal speed and over noise. A traveller catches only the key words: the flight, the gate and the time.
 
-Announcements use a fixed set of sentences, and the same words come back every time. [Understand signs and announcements](#a1-how-to-understand-signs-and-announcements) {level}`A1` covers the basic station announcement, and [Understand delays and changes](#a2-how-to-understand-delays-and-changes) {level}`A2` adds delays. This page goes on to the calls at the gate, on board and at the baggage belt. The phrases below are written as the announcer says them. The listening job is the same in each: flight number, gate or place, time.
+Announcements use a fixed set of sentences and the same words come back every time. [Understand signs and announcements](#a1-how-to-understand-signs-and-announcements) {level}`A1` covers the basic station announcement and [Understand delays and changes](#a2-how-to-understand-delays-and-changes) {level}`A2` adds delays. This page goes on to the calls at the gate, on board and at the baggage belt. The phrases below are written as the announcer says them. The listening job is the same in each: flight number, gate or place, time.
 
 ## At the gate
 

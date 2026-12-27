@@ -63,19 +63,19 @@ In Brasilien spricht man Portugiesisch.
 : In Brazil people speak Portuguese.
 
 Pedro ist Brasilianer, seine Frau ist auch Brasilianerin.
-: Pedro is Brazilian, and his wife is Brazilian too.
+: Pedro is Brazilian and his wife is Brazilian too.
 
 Martín kommt aus Argentinien und spricht Spanisch.
 : Martín is from Argentina and speaks Spanish.
 
 Er ist Argentinier, seine Freundin ist auch Argentinierin.
-: He's Argentinian, and his girlfriend is Argentinian too.
+: He's Argentinian and his girlfriend is Argentinian too.
 
 Uruguay ist ein kleines Land neben Argentinien.
 : Uruguay is a small country next to Argentina.
 
 Mateo ist Uruguayer, seine Frau ist Uruguayerin.
-: Mateo is Uruguayan, and his wife is Uruguayan.
+: Mateo is Uruguayan and his wife is Uruguayan.
 
 Camila ist Chilenin und lebt in Berlin.
 : Camila is Chilean and lives in Berlin.
@@ -93,19 +93,19 @@ In Bolivien sprechen auch viele Menschen Quechua.
 : In Bolivia many people speak Quechua too.
 
 Luis ist Bolivianer, seine Schwester ist Bolivianerin.
-: Luis is Bolivian, and his sister is Bolivian.
+: Luis is Bolivian and his sister is Bolivian.
 
 Diego und Valeria kommen aus Ecuador.
 : Diego and Valeria are from Ecuador.
 
 Er ist Ecuadorianer, sie ist Ecuadorianerin.
-: He's Ecuadorian, and she's Ecuadorian.
+: He's Ecuadorian and she's Ecuadorian.
 
 Viele Touristen reisen nach Kolumbien.
 : Many tourists travel to Colombia.
 
 Andrés ist Kolumbianer, seine Kollegin ist Kolumbianerin.
-: Andrés is Colombian, and his colleague is Colombian.
+: Andrés is Colombian and his colleague is Colombian.
 
 Daniela kommt aus Venezuela. Sie ist Venezolanerin.
 : Daniela is from Venezuela. She's Venezuelan.
@@ -117,19 +117,19 @@ In Paraguay sprechen viele Menschen Spanisch und Guaraní.
 : In Paraguay many people speak Spanish and Guaraní.
 
 Sofía ist Paraguayerin, ihr Mann ist Paraguayer.
-: Sofía is Paraguayan, and her husband is Paraguayan.
+: Sofía is Paraguayan and her husband is Paraguayan.
 
 In Guyana spricht man Englisch.
 : In Guyana people speak English.
 
 Ravi ist Guyaner, seine Frau ist Guyanerin.
-: Ravi is Guyanese, and his wife is Guyanese.
+: Ravi is Guyanese and his wife is Guyanese.
 
 Kevin kommt aus Suriname und spricht Niederländisch.
 : Kevin is from Suriname and speaks Dutch.
 
 Er ist Surinamer, seine Schwester ist auch Surinamerin.
-: He's Surinamese, and his sister is Surinamese too.
+: He's Surinamese and his sister is Surinamese too.
 
 Viele Deutsche reisen gern nach Südamerika.
 : Many Germans like travelling to South America.

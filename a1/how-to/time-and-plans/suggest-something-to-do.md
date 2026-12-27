@@ -16,7 +16,7 @@ myst:
 
 Making suggestions in German usually means using *wir* or *uns*: *Wollen wir ins Kino gehen?* The other person agrees with *Gute Idee!* or offers something else with *lieber*.
 
-A suggestion includes the speaker, so most forms say "we" or "us". The softest way is a wish: *Ich würde gern an den Kanal gehen*, and the other person can join in or not.
+A suggestion includes the speaker, so most forms say "we" or "us". The softest way is a wish: *Ich würde gern an den Kanal gehen*. The other person can join in or not.
 
 :::{admonition} When to use it
 :class: note
@@ -37,7 +37,7 @@ A suggestion includes the speaker, so most forms say "we" or "us". The softest w
 | {stack}`Ich würde gern … \| I'd like to …` | a wish the other person can join |
 | {stack}`Hast du eine Idee? \| Do you have any ideas?` | asks the other person to suggest |
 
-*Wollen wir …?* and *Sollen wir …?* use [modal verbs](#a1-grammar-verbs-modalverben), so the main verb goes to the end. *Gehen wir …?* puts the verb first, then *wir*, and works with any verb. *Lass uns …* is the closest to let's in German, and its main verb goes to the end too. For example,
+*Wollen wir …?* and *Sollen wir …?* use [modal verbs](#a1-grammar-verbs-modalverben), so the main verb goes to the end. *Gehen wir …?* puts the verb first, then *wir*, and works with any verb. *Lass uns …* is the closest to let's in German and its main verb goes to the end too. For example,
 
 :::{ol-examples}
 :presenters: max
@@ -116,7 +116,7 @@ Treffen wir uns um zehn?
 | {stack}`Lieber nicht. \| I'd rather not.` | a soft no |
 | {stack}`Ich habe keine Lust. \| I don't feel like it.` | direct; fine between close friends |
 
-*Lieber* (rather) offers another plan. In a short reply it stands first with no verb at all. In a full sentence it comes after the verb: *Ich gehe lieber ins Kino*, or *Ich würde lieber ins Kino gehen*. [Talk about likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes) covers the word. For example,
+*Lieber* (rather) offers another plan. In a short reply it stands first with no verb at all. In a full sentence it comes after the verb: *Ich gehe lieber ins Kino* or *Ich würde lieber ins Kino gehen*. [Talk about likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes) covers the word. For example,
 
 :::{ol-examples}
 :presenters: lukas
@@ -192,8 +192,8 @@ Heute habe ich keine Lust. Lieber morgen.
 :::{admonition} Common mistakes
 :class: caution
 
-- Putting the main verb second after *lass uns*: it goes to the end. It is Lass uns ins Kino **gehen**.
-- Starting a full sentence with *lieber* and keeping the subject next: the verb stays second, as [word order](#a1-grammar-sentence-structure-wortstellung) explains. It is Ich gehe **lieber** ins Kino.
+- *\*Lass uns gehen ins Kino.* → Lass uns ins Kino **gehen**: the main verb goes to the end.
+- *\*Lieber ich gehe ins Kino.* → Ich gehe **lieber** ins Kino: the verb stays second, as [word order](#a1-grammar-sentence-structure-wortstellung) explains.
 :::
 
 ## Related articles

@@ -61,7 +61,7 @@ maria: Danke, auf Wiedersehen.
 
 ## What to listen for
 
-- *Was fehlt Ihnen denn?* is the doctor's usual first question, and Maria answers with the problem and how long she has had it.
+- *Was fehlt Ihnen denn?* is the doctor's usual first question and Maria answers with the problem and how long she has had it.
 - *Es ist schlimmer geworden.* tells the doctor that the problem has grown.
 - *Sie sollten viel Tee trinken und nicht so viel sprechen.* is everyday advice; *An Ihrer Stelle würde ich …* sounds more personal.
 - *Ich schreibe Sie bis Freitag krank.* gives the sick note and how long it lasts.

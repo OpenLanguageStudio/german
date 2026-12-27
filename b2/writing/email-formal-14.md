@@ -14,9 +14,9 @@ myst:
 (b2-writing-email-formal-14)=
 # Questions about a contract
 
-An email with questions about a contract quotes a paragraph and asks one thing about it. The writer asks before signing, or after, and wants the answer in writing.
+An email with questions about a contract quotes a paragraph and asks one thing about it. The writer asks before signing or after and wants the answer in writing.
 
-The email names the contract, quotes a paragraph by its number and asks what it means. Each question gets its own number, so the answer can follow the same numbers. Contracts are worded with *sein + zu* and *sich lassen*, as in *Die Miete ist im Voraus zu zahlen*. The email quotes that wording and asks about it, as in [the passive and its alternatives](#b2-grammar-passiv-und-passiversatzformen). The spoken side is [Ask about a contract](#b2-how-to-ask-about-a-contract). The A2 version is a shorter [enquiry email](#a2-writing-email-formal-7), and B1 [Confirming and following up](#b1-writing-email-formal-8) is the step between.
+The email names the contract, quotes a paragraph by its number and asks what it means. Each question gets its own number, so the answer can follow the same numbers. Contracts are worded with *sein + zu* and *sich lassen*, as in *Die Miete ist im Voraus zu zahlen*. The email quotes that wording and asks about it, as in [the passive and its alternatives](#b2-grammar-passiv-und-passiversatzformen). The spoken side is [Ask about a contract](#b2-how-to-ask-about-a-contract). The A2 version is a shorter [enquiry email](#a2-writing-email-formal-7) and B1 [Confirming and following up](#b1-writing-email-formal-8) is the step between.
 
 ## Building blocks
 
@@ -34,7 +34,7 @@ The email names the contract, quotes a paragraph by its number and asks what it 
 Roman, a freelance photographer, wants to rent a small studio in Lichtenberg, near his flat. Before he signs, he writes to the landlord's agent.
 :::
 
-Roman numbers his three points: the stepped rent, the service charges, the sign and the windows. The first two quote the contract first. *Ist … zu zahlen* is the contract's own wording, and he asks about what it leaves open with *ob*. *Hinsichtlich* introduces the third point, and *Dürfte ich …* keeps the request polite.
+Roman numbers his three points: the stepped rent, the service charges, the sign and the windows. The first two quote the contract first. *Ist … zu zahlen* is the contract's own wording and he asks about what it leaves open with *ob*. *Hinsichtlich* introduces the third point and *Dürfte ich …* keeps the request polite.
 
 :::{audio-examples}
 :track: b2/writing/email-formal-14
@@ -65,7 +65,7 @@ Roman Petrenko
 
 : Thank you for the draft contract. Before I sign the contract, I would like to clear up a few points:
 
-: 1. Paragraph 4 says that the rent rises in three steps. Does that mean that it is higher after only one year, and by how much?
+: 1. Paragraph 4 says that the rent rises in three steps. Does that mean that it is higher after only one year and by how much?
 : 2. Paragraph 6 says that the service charges are to be paid monthly in advance. It is not quite clear to me whether they also include electricity and when the service-charge statement arrives.
 : 3. Regarding the entrance: May I put up a small sign there and darken the windows?
 
@@ -128,7 +128,7 @@ Sam Hall
 Arun wants to book an exam preparation course at a language school. Before he registers, he asks about the terms.
 :::
 
-Arun keeps his sentences short and numbers three points: a refund, missed lessons and the exam fee. *Zurückzuzahlen* is the *sein + zu* wording of the school's terms, and *versäumte Stunden* is a [participle used as an adjective](#b2-grammar-partizipien-als-adjektive). The email ends with a request for written confirmation.
+Arun keeps his sentences short and numbers three points: a refund, missed lessons and the exam fee. *Zurückzuzahlen* is the *sein + zu* wording of the school's terms and *versäumte Stunden* is a [participle used as an adjective](#b2-grammar-partizipien-als-adjektive). The email ends with a request for written confirmation.
 
 :::{audio-examples}
 :track: b2/writing/email-formal-14-course
@@ -182,8 +182,8 @@ Arun Mehta
 :::{admonition} Common mistakes
 :class: caution
 
-- Several questions in one sentence. The reader answers the first and forgets the rest. Give each question its own number, as in the three examples.
-- *Wenn* for "whether": *Mir ist nicht klar, wenn die Heizkosten enthalten sind.* After *Mir ist nicht klar* an open question needs *ob*: *ob die Heizkosten enthalten sind*.
+- *\*Several questions in one sentence.* → One question per number: the reader answers the first and forgets the rest.
+- *\*Mir ist nicht klar, wenn die Heizkosten enthalten sind.* → Mir ist nicht klar, **ob** die Heizkosten enthalten sind: an open question needs *ob*.
 :::
 
 ## Related articles
@@ -194,4 +194,3 @@ b1-writing-email-formal-8
 b2-grammar-passiv-und-passiversatzformen
 :::
 
-<!-- OL-S44 bent: the B2 Formal Writing album needs three formal emails per theme, as on A1, A2 and B1 (Lex, 2026-12-23, b2-decisions.md) -->

@@ -30,7 +30,7 @@ A stranger in the street needs only a few words and a pointing hand, as in [Ask 
 | {stack}`Nach … Minuten … \| After … minutes …` | a time instead of a distance |
 | {stack}`Von dort sind es … \| From there it's …` | the last part of the way: *noch fünf Minuten zu Fuß* |
 
-A route is usually told in the present tense, as plain statements (*Sie nehmen …*, *Du gehst …*) rather than [orders](#a1-grammar-verbs-imperativ) {level}`A1`. *Zuerst*, *dann* and *danach* each count as the first part of the sentence. The verb comes straight after them, and *Sie* or *du* follows the verb, as in every [main clause](#a1-grammar-sentence-structure-wortstellung) {level}`A1`. Only the verb form and the word for "you" change between the two registers:
+A route is usually told in the present tense, as plain statements (*Sie nehmen …*, *Du gehst …*) rather than [orders](#a1-grammar-verbs-imperativ) {level}`A1`. *Zuerst*, *dann* and *danach* each count as the first part of the sentence. The verb comes straight after them. *Sie* or *du* follows the verb, as in every [main clause](#a1-grammar-sentence-structure-wortstellung) {level}`A1`. Only the verb form and the word for "you" change between the two registers:
 
 :::::{tab-set}
 
@@ -200,7 +200,7 @@ Wenn du dich verläufst, ruf mich an.
 :::{admonition} Common mistakes
 :class: caution
 
-- Keeping English word order after *zuerst* or *dann*: the verb comes second in a [German main clause](#a1-grammar-sentence-structure-wortstellung). It is Dann **gehst du** über die Brücke.
+- *\*Dann du gehst über die Brücke.* → Dann **gehst du** über die Brücke: the verb comes second in a [German main clause](#a1-grammar-sentence-structure-wortstellung).
 :::
 
 ## Related articles

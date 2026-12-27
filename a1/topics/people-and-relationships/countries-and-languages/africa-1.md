@@ -103,13 +103,13 @@ Omar kommt aus Ägypten und spricht Arabisch.
 : Omar is from Egypt and speaks Arabic.
 
 Er ist Ägypter und seine Frau ist Ägypterin.
-: He's Egyptian, and his wife is Egyptian.
+: He's Egyptian and his wife is Egyptian.
 
 Yasmina lebt in Algerien und spricht Arabisch und Französisch.
 : Yasmina lives in Algeria and speaks Arabic and French.
 
 Sie ist Algerierin und ihr Mann ist auch Algerier.
-: She's Algerian, and her husband is Algerian too.
+: She's Algerian and her husband is Algerian too.
 
 Paulo kommt aus Angola. Er ist Angolaner und spricht Portugiesisch.
 : Paulo is from Angola. He's Angolan and speaks Portuguese.
@@ -121,19 +121,19 @@ In Äquatorialguinea spricht man Spanisch.
 : In Equatorial Guinea people speak Spanish.
 
 Pedro ist Äquatorialguineer und Rosa ist Äquatorialguineerin.
-: Pedro is from Equatorial Guinea, and so is Rosa.
+: Pedro is from Equatorial Guinea and so is Rosa.
 
 Viele Menschen in Äthiopien sprechen Amharisch oder Oromo.
 : Many people in Ethiopia speak Amharic or Oromo.
 
 Abebe ist Äthiopier und seine Frau ist auch Äthiopierin.
-: Abebe is Ethiopian, and his wife is Ethiopian too.
+: Abebe is Ethiopian and his wife is Ethiopian too.
 
 Koffi kommt aus Benin und spricht Französisch und Fon.
 : Koffi is from Benin and speaks French and Fon.
 
 Er ist Beniner und seine Kollegin ist Beninerin.
-: He's Beninese, and his colleague is Beninese.
+: He's Beninese and his colleague is Beninese.
 
 In Botsuana spricht man Setswana und Englisch.
 : In Botswana people speak Setswana and English.
@@ -145,19 +145,19 @@ Awa kommt aus Burkina Faso und spricht Mooré und Französisch.
 : Awa is from Burkina Faso and speaks Mooré and French.
 
 Sie ist Burkinerin und ihr Bruder ist Burkiner.
-: She's from Burkina Faso, and so is her brother.
+: She's from Burkina Faso and so is her brother.
 
 In Burundi spricht man Kirundi und Französisch.
 : In Burundi people speak Kirundi and French.
 
 Jean ist Burundier und Claudine ist Burundierin.
-: Jean is Burundian, and Claudine is Burundian.
+: Jean is Burundian and Claudine is Burundian.
 
 Ana reist nach Cabo Verde. Dort spricht man Kreolisch und Portugiesisch.
 : Ana is travelling to Cape Verde. People there speak Creole and Portuguese.
 
 Ihr Freund ist Caboverdier und seine Mutter ist Caboverdierin.
-: Her friend is Cape Verdean, and his mother is Cape Verdean.
+: Her friend is Cape Verdean and his mother is Cape Verdean.
 
 Patrick kommt aus der Demokratischen Republik Kongo.
 : Patrick is from the Democratic Republic of the Congo.
@@ -193,13 +193,13 @@ In Gabun spricht man Französisch.
 : In Gabon people speak French.
 
 Marc ist Gabuner und seine Frau ist Gabunerin.
-: Marc is Gabonese, and his wife is Gabonese.
+: Marc is Gabonese and his wife is Gabonese.
 
 Fatou kommt aus Gambia und spricht Englisch und Mandinka.
 : Fatou is from the Gambia and speaks English and Mandinka.
 
 Sie ist Gambierin und ihr Vater ist Gambier.
-: She's Gambian, and her father is Gambian.
+: She's Gambian and her father is Gambian.
 
 Kwame lebt in Accra. Er ist Ghanaer und spricht Englisch und Twi.
 : Kwame lives in Accra. He's Ghanaian and speaks English and Twi.
@@ -211,7 +211,7 @@ Mamadou kommt aus Guinea und spricht Französisch.
 : Mamadou is from Guinea and speaks French.
 
 Er ist Guineer und seine Schwester ist Guineerin.
-: He's Guinean, and his sister is Guinean.
+: He's Guinean and his sister is Guinean.
 
 In Guinea-Bissau spricht man Kreolisch und Portugiesisch.
 : In Guinea-Bissau people speak Creole and Portuguese.
@@ -223,7 +223,7 @@ In Kamerun sprechen viele Menschen Französisch oder Englisch.
 : In Cameroon many people speak French or English.
 
 Paul ist Kameruner und Grace ist Kamerunerin.
-: Paul is Cameroonian, and Grace is Cameroonian.
+: Paul is Cameroonian and Grace is Cameroonian.
 
 Wanjiru kommt aus Kenia. Sie ist Kenianerin und spricht Suaheli und Englisch.
 : Wanjiru is from Kenya. She's Kenyan and speaks Swahili and English.
@@ -244,13 +244,13 @@ Thabo kommt aus Lesotho und spricht Sesotho und Englisch.
 : Thabo is from Lesotho and speaks Sesotho and English.
 
 Er ist Lesother und seine Kollegin ist auch Lesotherin.
-: He's from Lesotho, and his colleague is from Lesotho too.
+: He's from Lesotho and his colleague is from Lesotho too.
 
 In Liberia spricht man Englisch.
 : In Liberia people speak English.
 
 Joseph ist Liberianer und Mary ist Liberianerin.
-: Joseph is Liberian, and Mary is Liberian.
+: Joseph is Liberian and Mary is Liberian.
 
 Ali lebt in Libyen. Er ist Libyer und spricht Arabisch.
 : Ali lives in Libya. He's Libyan and speaks Arabic.
@@ -262,7 +262,7 @@ Madagaskar ist eine große Insel.
 : Madagascar is a big island.
 
 Hery ist Madagasse und Voahangy ist Madagassin. Sie sprechen Madagassisch und Französisch.
-: Hery is Malagasy, and Voahangy is Malagasy. They speak Malagasy and French.
+: Hery is Malagasy and Voahangy is Malagasy. They speak Malagasy and French.
 
 In Malawi spricht man Chichewa und Englisch.
 : In Malawi people speak Chichewa and English.
@@ -280,13 +280,13 @@ Viele Touristen reisen nach Marokko.
 : Many tourists travel to Morocco.
 
 Karim ist Marokkaner und Samira ist Marokkanerin. Sie sprechen Arabisch und Französisch.
-: Karim is Moroccan, and Samira is Moroccan. They speak Arabic and French.
+: Karim is Moroccan and Samira is Moroccan. They speak Arabic and French.
 
 In Mauretanien spricht man Arabisch.
 : In Mauritania people speak Arabic.
 
 Ahmed ist Mauretanier und seine Frau ist Mauretanierin.
-: Ahmed is Mauritanian, and his wife is Mauritanian.
+: Ahmed is Mauritanian and his wife is Mauritanian.
 
 Priya lebt auf Mauritius. Sie ist Mauritierin und spricht Kreolisch und Französisch.
 : Priya lives on Mauritius. She's Mauritian and speaks Creole and French.
@@ -298,19 +298,19 @@ In Mosambik spricht man Portugiesisch.
 : In Mozambique people speak Portuguese.
 
 Carlos ist Mosambikaner und Luísa ist Mosambikanerin.
-: Carlos is Mozambican, and Luísa is Mozambican.
+: Carlos is Mozambican and Luísa is Mozambican.
 
 In Namibia sprechen viele Menschen Afrikaans und Englisch.
 : In Namibia many people speak Afrikaans and English.
 
 Anna ist Namibierin und ihr Mann ist Namibier.
-: Anna is Namibian, and her husband is Namibian.
+: Anna is Namibian and her husband is Namibian.
 
 Issa kommt aus Niger und spricht Hausa und Französisch.
 : Issa is from Niger and speaks Hausa and French.
 
 Er ist Nigrer und seine Schwester ist Nigrerin.
-: He's from Niger, and so is his sister.
+: He's from Niger and so is his sister.
 
 Musa ist Nigerianer und spricht Englisch und Hausa.
 : Musa is Nigerian and speaks English and Hausa.
@@ -322,7 +322,7 @@ In Ruanda spricht man Kinyarwanda und Englisch.
 : In Rwanda people speak Kinyarwanda and English.
 
 Eric ist Ruander und Diane ist Ruanderin.
-: Eric is Rwandan, and Diane is Rwandan.
+: Eric is Rwandan and Diane is Rwandan.
 
 Mwila kommt aus Sambia. Sie ist Sambierin und spricht Bemba und Englisch.
 : Mwila is from Zambia. She's Zambian and speaks Bemba and English.
@@ -352,7 +352,7 @@ In Sierra Leone sprechen viele Menschen Krio und Englisch.
 : In Sierra Leone many people speak Krio and English.
 
 Ibrahim ist Sierra-Leoner und Mariama ist Sierra-Leonerin.
-: Ibrahim is Sierra Leonean, and Mariama is Sierra Leonean.
+: Ibrahim is Sierra Leonean and Mariama is Sierra Leonean.
 
 Tendai kommt aus Simbabwe. Er ist Simbabwer und spricht Shona und Englisch.
 : Tendai is from Zimbabwe. He's Zimbabwean and speaks Shona and English.
@@ -364,13 +364,13 @@ In Somalia spricht man Somali und Arabisch.
 : In Somalia people speak Somali and Arabic.
 
 Abdi ist Somalier und Hodan ist Somalierin.
-: Abdi is Somali, and Hodan is Somali.
+: Abdi is Somali and Hodan is Somali.
 
 In Südafrika sprechen viele Menschen Zulu oder Englisch.
 : In South Africa many people speak Zulu or English.
 
 Sipho ist Südafrikaner und Lerato ist Südafrikanerin.
-: Sipho is South African, and Lerato is South African.
+: Sipho is South African and Lerato is South African.
 
 Amal kommt aus dem Sudan. Sie ist Sudanesin und spricht Arabisch.
 : Amal is from Sudan. She's Sudanese and speaks Arabic.
@@ -382,13 +382,13 @@ Im Südsudan spricht man Arabisch und Englisch.
 : In South Sudan people speak Arabic and English.
 
 Deng ist Südsudanese und Achol ist Südsudanesin.
-: Deng is South Sudanese, and Achol is South Sudanese.
+: Deng is South Sudanese and Achol is South Sudanese.
 
 In Tansania spricht man Suaheli und Englisch.
 : In Tanzania people speak Swahili and English.
 
 Baraka ist Tansanier und Neema ist Tansanierin.
-: Baraka is Tanzanian, and Neema is Tanzanian.
+: Baraka is Tanzanian and Neema is Tanzanian.
 
 Kossi kommt aus Togo. Er ist Togoer und spricht Französisch und Ewe.
 : Kossi is from Togo. He's Togolese and speaks French and Ewe.
@@ -400,7 +400,7 @@ Im Tschad spricht man Arabisch und Französisch.
 : In Chad people speak Arabic and French.
 
 Mahamat ist Tschader und Hawa ist Tschaderin.
-: Mahamat is Chadian, and Hawa is Chadian.
+: Mahamat is Chadian and Hawa is Chadian.
 
 Leila lebt in Tunis. Sie ist Tunesierin und spricht Arabisch und Französisch.
 : Leila lives in Tunis. She's Tunisian and speaks Arabic and French.
@@ -412,7 +412,7 @@ In Uganda spricht man Luganda und Englisch.
 : In Uganda people speak Luganda and English.
 
 Daniel ist Ugander und Nakato ist Uganderin.
-: Daniel is Ugandan, and Nakato is Ugandan.
+: Daniel is Ugandan and Nakato is Ugandan.
 
 In der Zentralafrikanischen Republik spricht man Sango und Französisch.
 : In the Central African Republic people speak Sango and French.

@@ -70,7 +70,7 @@ roman: Können Sie mir aus Kulanz entgegenkommen? Wir teilen die Kosten: Ich bin
 sam: Warum gerade die Hälfte?
 : Why exactly half?
 roman: Weil ich zugebe, dass die Chemikalien dem Boden nicht gutgetan haben. Der Hauptgrund ist aber das Wasser von oben und dafür bin ich nicht verantwortlich. Über die Hälfte gehe ich nicht hinaus.
-: Because I admit that the chemicals haven't done the floor any good. But the main reason is the water from above, and I am not responsible for that. I won't go beyond half.
+: Because I admit that the chemicals haven't done the floor any good. But the main reason is the water from above and I am not responsible for that. I won't go beyond half.
 sam: Das klingt ehrlich. Ich entscheide das nicht allein: Wir prüfen Ihren Fall und auch den alten Bericht zum Rohr in der Wohnung über Ihnen. Ich melde mich bis nächsten Freitag.
 : That sounds honest. I don't decide this alone: we'll look into your case and also the old report on the pipe in the flat above you. I'll get back to you by next Friday.
 roman: Gut. Und falls der Bericht zeigt, dass das Rohr schuld ist, sprechen wir noch einmal über die Mietminderung.

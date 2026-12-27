@@ -4,7 +4,7 @@ tags: [history, politics]
 myst:
   html_meta:
     description: "German words for Jewish life and remembrance, from die Synagoge to der Stolperstein, and the facts behind the questions of the citizenship test."
-    keywords: "citizenship test, Jewish life and remembrance, jüdisches Leben, Synagoge, Gedenktag, Stolperstein, Kniefall, Antisemitismus, Verantwortung, Holocaustleugnung, Israel"
+    keywords: "Jewish life and remembrance, jüdisches Leben, Synagoge, Gedenktag, Stolperstein, Kniefall, Antisemitismus, Verantwortung, Holocaustleugnung, Israel"
     "property=og:title": "Jewish life and remembrance"
     "property=og:description": "German words for Jewish life and remembrance, from die Synagoge to der Stolperstein, and the facts behind the questions of the citizenship test."
     "property=og:type": "article"
@@ -155,7 +155,6 @@ Jeden 27. Januar gedenken wir der Opfer. Die Erinnerung bleibt eine Aufgabe für
 : Every 27 January we commemorate the victims. Remembrance remains a task for everyone.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

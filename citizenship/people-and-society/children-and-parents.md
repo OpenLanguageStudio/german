@@ -4,7 +4,7 @@ tags: [family]
 myst:
   html_meta:
     description: "German words for children and parents, from die Schwangerschaft to das Jugendamt, and the facts behind the citizenship test questions on children and parents."
-    keywords: "citizenship test, children, parents, Mutterschutz, Elterngeld, Erziehung, Jugendamt, Kindergarten, strafmündig"
+    keywords: "children, parents, Mutterschutz, Elterngeld, Erziehung, Jugendamt, Kindergarten, strafmündig"
     "property=og:title": "Children and parents"
     "property=og:description": "German words for children and parents, from die Schwangerschaft to das Jugendamt, and the facts behind the citizenship test questions on children and parents."
     "property=og:type": "article"
@@ -134,7 +134,6 @@ Eine Strafe gibt es also auch für Jugendliche.
 : So there is punishment for young people too.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

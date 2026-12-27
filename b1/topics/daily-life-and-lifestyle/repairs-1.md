@@ -133,7 +133,7 @@ Vorgestern ist plötzlich das Licht in der Küche ausgefallen.
 Die Sicherung war herausgesprungen.
 : The fuse had tripped.
 
-Ich habe die Sicherung wieder eingeschaltet, und das Licht ging an.
+Ich habe die Sicherung wieder eingeschaltet und das Licht ging an.
 : I switched the fuse back on and the light came on.
 
 Wenn eine Sicherung öfter ausfällt, ruft man besser einen Elektriker.

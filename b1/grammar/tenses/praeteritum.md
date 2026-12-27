@@ -17,7 +17,7 @@ myst:
 
 The Präteritum is the past tense of stories, news and reports. It builds the past from one verb form, with no helper verb.
 
-German has two ways to talk about the past. Speech mostly uses the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1`, and writing mostly uses the Präteritum. The Präteritum of *sein* and *haben*, of the [modal verbs](#a2-grammar-verbs-modalverben-praeteritum) {level}`A2` and of [*werden*](#a2-grammar-verbs-verb-werden) {level}`A2` is taught at earlier levels. This page adds every other verb. For example,
+German has two ways to talk about the past. Speech mostly uses the [Perfekt](#a1-grammar-tenses-perfekt) {level}`A1` and writing mostly uses the Präteritum. The Präteritum of *sein* and *haben*, of the [modal verbs](#a2-grammar-verbs-modalverben-praeteritum) {level}`A2` and of [*werden*](#a2-grammar-verbs-verb-werden) {level}`A2` is taught at earlier levels. This page adds every other verb. For example,
 
 :::{ol-examples}
 :presenters: maria
@@ -287,7 +287,7 @@ In conversation, the Perfekt is the normal past. In writing, use the Präteritum
 :::{admonition} Key points
 :class: note
 
-- A regular verb adds *-te* to the stem: *spielte*, *arbeitete*. After *-t* or *-d*, and after most stems in a consonant and *-n*, an *-e* comes first.
+- A regular verb adds *-te* to the stem: *spielte*, *arbeitete*. After *-t* or *-d* and after most stems in a consonant and *-n*, an *-e* comes first.
 - An irregular verb changes its stem and takes no *-te*. *Ich* and *er*, *sie*, *es* have no ending: *kam*, *ging*, *sah*.
 - *Denken*, *bringen*, *kennen* and *wissen* change the stem and add *-te*: *dachte*, *brachte*, *kannte*, *wusste*.
 - Stories, news and reports use the Präteritum. Conversation uses the Perfekt.
@@ -296,7 +296,7 @@ In conversation, the Perfekt is the normal past. In writing, use the Präteritum
 :::{admonition} Common mistakes
 :class: caution
 
-- **Adding *-te* to an irregular verb.** The changed stem is already the past. *\*Ich kommte* → Ich **kam**.
+- *\*Ich kommte.* → Ich **kam**: the changed stem of an irregular verb is already the past.
 :::
 
 ## Related articles

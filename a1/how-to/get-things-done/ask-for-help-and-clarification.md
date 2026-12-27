@@ -36,7 +36,7 @@ A clear signal and a short request work better than nodding along, because a mis
 | {stack}`Noch einmal, bitte. \| Once more, please.` | the shortest way; *noch mal* in everyday speech |
 | {stack}`Ich spreche nur ein bisschen Deutsch. \| I only speak a little German.` | tells the other person to go slowly |
 
-Strangers and staff get the *Sie* form, and friends get the *du* form with *noch mal* (again):
+Strangers and staff get the *Sie* form and friends get the *du* form with *noch mal* (again):
 
 :::::{tab-set}
 
@@ -203,7 +203,7 @@ Ah, jetzt verstehe ich.
 | {stack}`Also …? \| So …?` | repeats back what came across, as a question |
 | {stack}`Genau? \| Right?` | {bdg-light}`informal` asks for a quick yes |
 
-Between friends the questions get shorter, and *noch mal* replaces *noch einmal*.
+Between friends the questions get shorter and *noch mal* replaces *noch einmal*.
 
 :::{audio-examples}
 :track: a1/how-to/ask-for-help-and-clarification-informally
@@ -263,15 +263,15 @@ Okay, alles klar.
 
 - *Wie bitte?* asks for a quick repeat. *Ich verstehe das nicht* says more clearly that something went wrong.
 - *Können Sie das bitte wiederholen?* and *Können Sie bitte langsamer sprechen?* slow a stranger down. With friends: *Kannst du das noch mal sagen?*
-- *Was bedeutet …?* asks for a meaning, and *Wie sagt man … auf Deutsch?* for a German word.
+- *Was bedeutet …?* asks for a meaning and *Wie sagt man … auf Deutsch?* for a German word.
 - *Habe ich das richtig verstanden?* or a short *Also …?* checks the result.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Asking what a word *meint*: words *bedeuten*, people *meinen*. It is Was **bedeutet** dieses Wort?
-- Putting *nicht* before *das*: *nicht* comes after a short object such as *das*, as [negation with nicht](#a1-grammar-sentence-structure-negation) shows. It is Ich verstehe **das nicht**.
+- *\*Was meint dieses Wort?* → Was **bedeutet** dieses Wort?: words *bedeuten* and people *meinen*.
+- *\*Ich verstehe nicht das.* → Ich verstehe **das nicht**: *nicht* comes after a short object such as *das*, as [negation with nicht](#a1-grammar-sentence-structure-negation) shows.
 :::
 
 ## Related articles

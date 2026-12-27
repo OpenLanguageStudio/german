@@ -15,7 +15,7 @@ myst:
 (b1-grammar-temporal-nebensaetze)=
 # Time clauses
 
-German time clauses say when something happens in relation to something else. Each one sends the verb to the end, and *nachdem* also changes the tense.
+German time clauses say when something happens in relation to something else. Each one sends the verb to the end and *nachdem* also changes the tense.
 
 A time clause is a {term}`subordinate clause`, so its {term}`conjugated <conjugation>` verb stands at the end, and a comma separates it from the {term}`main clause`. When the time clause comes first, the main clause starts with its verb. A2 taught [*wenn* & *als*](#a2-grammar-sub-clauses-nebensatz-wenn). This page adds *bevor*, *bis*, *sobald*, *nachdem*, *seit*, *seitdem* and *während*. For example,
 
@@ -133,7 +133,7 @@ In the clause, the {term}`auxiliary verb` goes to the end behind the {term}`past
 : After he had arrived, he called his mother.
 :::
 
-The Plusquamperfekt is explained in the [Plusquamperfekt](#b1-grammar-plusquamperfekt) article, and it is how people [tell past events in order](#b1-how-to-tell-past-events-in-order).
+The Plusquamperfekt is explained in the [Plusquamperfekt](#b1-grammar-plusquamperfekt) article and it is how people [tell past events in order](#b1-how-to-tell-past-events-in-order).
 
 :::{audio-examples}
 :track: b1/grammar/temporal-nebensaetze-nachdem
@@ -264,7 +264,7 @@ Seitdem sie Deutsch lernen, lesen sie jeden Tag Zeitung.
 :::{subtitle} while
 :::
 
-*Während* means "while". It connects two things that happen at the same time, and both clauses are in the same tense. In this meaning it starts a {term}`subordinate clause`, so the verb goes to the end. For example,
+*Während* means "while". It connects two things that happen at the same time. Both clauses are in the same tense. In this meaning it starts a {term}`subordinate clause`, so the verb goes to the end. For example,
 
 :::{ol-examples}
 :presenters: lina
@@ -329,7 +329,7 @@ Während Sie das Formular ausfüllen, hole ich einen Stift.
 ## Summary
 
 :::{important}
-After *nachdem*, the tense goes one step back: the present tense becomes the Perfekt, and the Präteritum becomes the Plusquamperfekt.
+After *nachdem*, the tense goes one step back: the present tense becomes the Perfekt and the Präteritum becomes the Plusquamperfekt.
 :::
 
 :::{admonition} Key points
@@ -344,7 +344,7 @@ After *nachdem*, the tense goes one step back: the present tense becomes the Per
 :::{admonition} Common mistakes
 :class: caution
 
-- **Using the same tense after *nachdem*.** The event in the *nachdem* clause happened first. *\*Nachdem ich esse, mache ich Sport* → Nachdem ich **gegessen habe**, mache ich Sport.
+- *\*Nachdem ich esse, mache ich Sport.* → Nachdem ich **gegessen habe**, mache ich Sport: the *nachdem* event came first, so it takes the earlier tense.
 :::
 
 ## Related articles

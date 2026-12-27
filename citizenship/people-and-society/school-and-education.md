@@ -4,7 +4,7 @@ tags: [languages and learning]
 myst:
   html_meta:
     description: "German words for school, from die Schulpflicht to die Volkshochschule, and the facts behind the citizenship test questions on school and education."
-    keywords: "citizenship test, school, education, Schulpflicht, Anwesenheitspflicht, Abitur, Abendgymnasium, Volkshochschule, Weiterbildung"
+    keywords: "school, education, Schulpflicht, Anwesenheitspflicht, Abitur, Abendgymnasium, Volkshochschule, Weiterbildung"
     "property=og:title": "School and education"
     "property=og:description": "German words for school, from die Schulpflicht to die Volkshochschule, and the facts behind the citizenship test questions on school and education."
     "property=og:type": "article"
@@ -136,7 +136,6 @@ Man sagt dazu auch lebenslanges Lernen. Wer sich weiterbildet, hat bessere Chanc
 : People also call it lifelong learning. Anyone who continues their education has better chances in their job.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

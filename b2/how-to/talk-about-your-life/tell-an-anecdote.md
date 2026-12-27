@@ -90,7 +90,7 @@ Ihr werdet es nicht glauben, aber wir saßen nebeneinander.
 
 ## The key moment in the present
 
-At the high point, a story switches to the present tense. *Ich stehe also da, und …* puts the listener in the scene, as if it were happening now. The rest of the story stays in the past, and the switch signals that something is about to happen. *Also* here means "so" and marks a step in the story. *Und da* often follows.
+At the high point, a story switches to the present tense. *Ich stehe also da und …* puts the listener in the scene, as if it were happening now. The rest of the story stays in the past and the switch signals that something is about to happen. *Also* here means "so" and marks a step in the story. *Und da* often follows.
 
 | Phrase | Notes |
 |---|---|
@@ -105,35 +105,35 @@ At the high point, a story switches to the present tense. *Ich stehe also da, un
 :title-en: The high point in the present tense
 :tags: the past, informal
 
-Ich stehe also da, und der Kaffee läuft über.
-: So there I am, and the coffee overflows.
+Ich stehe also da und der Kaffee läuft über.
+: So there I am and the coffee overflows.
 
-Ich stehe also da, und plötzlich geht das Licht aus.
-: So there I am, and suddenly the light goes out.
+Ich stehe also da und plötzlich geht das Licht aus.
+: So there I am and suddenly the light goes out.
 
-Ich stehe also da, und vor mir steht mein Lehrer.
-: So there I am, and in front of me stands my teacher.
+Ich stehe also da und vor mir steht mein Lehrer.
+: So there I am and in front of me stands my teacher.
 
-Ich stehe also da, und keiner sagt etwas.
-: So there I am, and nobody says anything.
+Ich stehe also da und keiner sagt etwas.
+: So there I am and nobody says anything.
 
-Ich stehe also am Tresen, und da kommt dieser Typ rein.
-: So I'm standing at the counter, and in comes this guy.
+Ich stehe also am Tresen und da kommt dieser Typ rein.
+: So I'm standing at the counter and in comes this guy.
 
-Ich stehe also in der Schlange, und vor mir bezahlt jemand mit Münzen.
-: So I'm standing in the queue, and in front of me someone pays in coins.
+Ich stehe also in der Schlange und vor mir bezahlt jemand mit Münzen.
+: So I'm standing in the queue and in front of me someone pays in coins.
 
-Ich sitze also im Bus, und neben mir fängt jemand an zu singen.
-: So I'm sitting on the bus, and next to me someone starts singing.
+Ich sitze also im Bus und neben mir fängt jemand an zu singen.
+: So I'm sitting on the bus and next to me someone starts singing.
 
-Ich laufe also los, und die Tür geht zu.
-: So I run off, and the door closes.
+Ich laufe also los und die Tür geht zu.
+: So I run off and the door closes.
 
-Ich öffne also die Tür, und da steht meine Oma.
-: So I open the door, and there stands my grandma.
+Ich öffne also die Tür und da steht meine Oma.
+: So I open the door and there stands my grandma.
 
-Ich drehe mich um, und er ist weg.
-: I turn round, and he's gone.
+Ich drehe mich um und er ist weg.
+: I turn round and he's gone.
 
 Und da kommt auf einmal die Polizei.
 : And then suddenly along come the police.
@@ -150,7 +150,7 @@ Und ich denke nur: Das darf doch nicht wahr sein.
 
 ## Quoting people
 
-Stories are lively when people speak. *Da meinte sie: „…“* quotes in the past, and *Und er sagt: „…“* quotes in the present. *Und er so: „…“* is the colloquial shortcut among friends, and it is not for writing. *Tat so, als ob …* describes how somebody acted, with a Konjunktiv II clause, as in [Comparison clauses](#b2-grammar-vergleichssaetze-als-ob). Passing on what someone said without quoting is covered in [Report what others said](#b2-how-to-report-what-others-said).
+Stories are lively when people speak. *Da meinte sie: „…“* quotes in the past and *Und er sagt: „…“* quotes in the present. *Und er so: „…“* is the colloquial shortcut among friends and it is not for writing. *Tat so, als ob …* describes how somebody acted, with a Konjunktiv II clause, as in [Comparison clauses](#b2-grammar-vergleichssaetze-als-ob). Passing on what someone said without quoting is covered in [Report what others said](#b2-how-to-report-what-others-said).
 
 | Phrase | Notes |
 |---|---|
@@ -212,7 +212,7 @@ Wir taten so, als ob wir uns nicht kennen würden.
 
 ## Building to the point
 
-The point deserves a drum roll. *Und jetzt kommt's: …* announces the twist, and *Das Beste war, …* ends with the funniest detail. After either, the speaker pauses briefly. A listener who knows the story is coming tends to lean in. *Kommt's* is *kommt es* in speech.
+The point deserves a drum roll. *Und jetzt kommt's: …* announces the twist and *Das Beste war, …* ends with the funniest detail. After either, the speaker pauses briefly. A listener who knows the story is coming tends to lean in. *Kommt's* is *kommt es* in speech.
 
 | Phrase | Notes |
 |---|---|
@@ -236,8 +236,8 @@ Und jetzt kommt's: Ich hatte nicht einmal Geld für ein Taxi.
 Und jetzt kommt's: Der Kellner hat den ganzen Abend nichts gemerkt.
 : And here it comes: The waiter didn't notice anything all evening.
 
-Und jetzt kommt's: Die Rechnung war falsch, und zwar zu unseren Gunsten.
-: And here it comes: The bill was wrong, and in our favour.
+Und jetzt kommt's: Die Rechnung war falsch und zwar zu unseren Gunsten.
+: And here it comes: The bill was wrong and in our favour.
 
 Und jetzt kommt's: Es war gar nicht mein Koffer.
 : And here it comes: It wasn't my suitcase at all.
@@ -272,7 +272,7 @@ Das Beste war das Gesicht von meinem Chef.
 
 ## Losing and finding the thread
 
-Even good storytellers lose the thread. *Wo war ich stehen geblieben?* asks for help in a friendly way, and a listener can answer with the last point. *Lange Rede, kurzer Sinn: …* ends a long story with the result. Both are used in everyday speech.
+Even good storytellers lose the thread. *Wo war ich stehen geblieben?* asks for help in a friendly way and a listener can answer with the last point. *Lange Rede, kurzer Sinn: …* ends a long story with the result. Both are used in everyday speech.
 
 | Phrase | Notes |
 |---|---|
@@ -354,8 +354,8 @@ Nicht dein Ernst!
 Nicht dein Ernst, das hast du gemacht?
 : You're kidding, you did that?
 
-Nicht dein Ernst, und dann hat er nichts gesagt?
-: You're kidding, and then he said nothing?
+Nicht dein Ernst und dann hat er nichts gesagt?
+: You're kidding and then he said nothing?
 
 Das ist nicht dein Ernst!
 : You can't be serious!
@@ -397,10 +397,10 @@ Erzähl weiter, das ist gut.
 :class: note
 
 - *Hab ich dir schon mal erzählt, wie …?*, *Das erinnert mich an …* and *Du wirst es nicht glauben, aber …* open a story.
-- *Ich stehe also da, und …* puts the key moment in the present.
+- *Ich stehe also da und …* puts the key moment in the present.
 - *Da meinte sie: „…“*, *Und er sagt: „…“* and *Und er so: „…“* (colloquial) bring the voices in. *Tat so, als ob …* describes how someone acted.
 - *Und jetzt kommt's: …* and *Das Beste war, …* lead to the point.
-- *Wo war ich stehen geblieben?* finds the thread, and *Lange Rede, kurzer Sinn: …* ends the story.
+- *Wo war ich stehen geblieben?* finds the thread and *Lange Rede, kurzer Sinn: …* ends the story.
 - A listener keeps it going: *Nicht dein Ernst!*, *Und dann?*, *Wie ging's weiter?*.
 :::
 

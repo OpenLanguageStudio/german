@@ -5,7 +5,7 @@ tags: [Perfekt, past participle, Präteritum]
 myst:
   html_meta:
     description: "The German Perfekt at A1: the spoken past with haben or sein and the past participle, and war and hatte, the spoken past of sein and haben."
-    keywords: "german perfekt, past tense, spoken past, haben, sein, war, hatte, past participle"
+    keywords: "past tense, haben, sein, war, hatte, past participle"
     "property=og:title": "Perfekt: Perfekt tense"
     "property=og:description": "The German Perfekt at A1: the spoken past with haben or sein and the past participle, and war and hatte, the spoken past of sein and haben."
     "property=og:type": "article"
@@ -17,7 +17,7 @@ myst:
 
 The Perfekt is the usual past tense of spoken German. It is built from *haben* or *sein* and the *ge-* form of the verb.
 
-A form of *haben* or *sein* stands second, and the {term}`past participle`, the *ge-* form of the verb, goes to the very end. For example,
+A form of *haben* or *sein* stands second and the {term}`past participle`, the *ge-* form of the verb, goes to the very end. For example,
 
 :::{ol-examples}
 :presenters: tobias
@@ -146,7 +146,7 @@ Der Bus ist schon gefahren.
 :::{subtitle} was & had
 :::
 
-*Sein* and *haben* have their own one-word past, the {term}`Präteritum`: *war* "was" and *hatte* "had". Spoken German prefers it to the Perfekt for these two verbs. *Ich war müde* is the normal way to say "I was tired", and *Ich hatte keine Zeit* to say "I didn't have time".
+*Sein* and *haben* have their own one-word past, the {term}`Präteritum`: *war* "was" and *hatte* "had". Spoken German prefers it to the Perfekt for these two verbs. *Ich war müde* is the normal way to say "I was tired" and *Ich hatte keine Zeit* to say "I didn't have time".
 
 As with the [modal verbs](#a1-grammar-verbs-modalverben), *ich* and *er*, *sie*, *es* share one form with no ending. The other forms add the endings of [regular verbs](#a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben) to *war* and *hatte*,
 
@@ -249,8 +249,8 @@ Wo warst du gestern?
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *haben* with a verb of going. Verbs that describe going from one place to another take *sein*: *Wir **sind** nach Italien gefahren.*
-- Participle not at the end. The past participle goes to the very end of the sentence: *Er hat gestern ein Buch **gelesen**.*
+- *\*Wir haben nach Italien gefahren.* → Wir **sind** nach Italien gefahren: verbs that describe going from one place to another take *sein*.
+- *\*Er hat gelesen gestern ein Buch.* → Er hat gestern ein Buch **gelesen**: the past participle goes to the very end of the sentence.
 :::
 
 ## Related articles

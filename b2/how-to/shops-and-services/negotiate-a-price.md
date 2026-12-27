@@ -79,7 +79,7 @@ Ich habe ein Budget von vierhundert Euro.
 
 ## Making an offer
 
-An offer needs a number and a question. *Ich würde Ihnen … bieten* is a polite number, and *Wäre … für Sie in Ordnung?* checks it. Both use the {term}`Konjunktiv II`, which keeps the offer open to a counter.
+An offer needs a number and a question. *Ich würde Ihnen … bieten* is a polite number and *Wäre … für Sie in Ordnung?* checks it. Both use the {term}`Konjunktiv II`, which keeps the offer open to a counter.
 
 | Phrase | Notes |
 |---|---|
@@ -191,7 +191,7 @@ Neu kostet das Gerät nicht viel mehr.
 : Similar devices are available online for less.
 
 Ich müsste noch eine neue Hülle kaufen, das kostet auch.
-: I'd have to buy a new case too, and that costs as well.
+: I'd have to buy a new case too and that costs as well.
 :::
 
 ## Meeting in the middle and limits
@@ -260,7 +260,7 @@ Schade, da kommen wir wohl nicht zusammen.
 | {stack}`die Ablöse \| payment for furniture taken over` | feminine; *Wie hoch ist die Ablöse?* |
 
 :::{culture-note}
-*Die Ablöse* is a payment to the previous tenant for furniture or a fitted kitchen left in the flat. It is agreed between the two people, and the amount often depends on the age of the items. Ask for a list of what is included, and get it in writing.
+*Die Ablöse* is a payment to the previous tenant for furniture or a fitted kitchen left in the flat. It is agreed between the two people and the amount often depends on the age of the items. Ask for a list of what is included and get it in writing.
 :::
 
 :::{audio-examples}

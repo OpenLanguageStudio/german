@@ -71,7 +71,7 @@ max: Ich danke Ihnen. Auf Wiederhören!
 
 - *Meiner Meinung nach sollte die Innenstadt für Autos gesperrt werden.* gives the opinion in the first sentence, before any reason.
 - *Die Luft ist schlecht, deshalb werden viele Menschen krank.* links a reason to its consequence with *deshalb*.
-- *Das ist ein berechtigter Punkt.* accepts the host's objection, and the *aber* that follows keeps Max's own view.
+- *Das ist ein berechtigter Punkt.* accepts the host's objection. The *aber* that follows keeps Max's own view.
 - *Wenn es weniger Autos gäbe, kämen mehr Fußgänger.* imagines the result with the [Konjunktiv II](#b1-grammar-konjunktiv-ii).
 
 ## Related articles

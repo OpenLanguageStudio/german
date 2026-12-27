@@ -4,7 +4,7 @@ tags: [history, work]
 myst:
   html_meta:
     description: "German words for the early Federal Republic, from die Gründung to das Wirtschaftswunder, and the facts behind its citizenship test questions."
-    keywords: "citizenship test, early Federal Republic, Bundesrepublik, Gründung, Adenauer, Wirtschaftswunder, Gastarbeiter, Anwerbeabkommen, Ostverträge, Willy Brandt"
+    keywords: "early Federal Republic, Bundesrepublik, Gründung, Adenauer, Wirtschaftswunder, Gastarbeiter, Anwerbeabkommen, Ostverträge, Willy Brandt"
     "property=og:title": "The early Federal Republic"
     "property=og:description": "German words for the early Federal Republic, from die Gründung to das Wirtschaftswunder, and the facts behind its citizenship test questions."
     "property=og:type": "article"
@@ -133,7 +133,6 @@ Brandt kniete 1970 in Warschau am Denkmal für den Aufstand im Warschauer Ghetto
 : In 1970 Brandt knelt in Warsaw at the memorial to the Warsaw Ghetto Uprising.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

@@ -17,7 +17,7 @@ myst:
 
 The *irgend-* words are indefinite pronouns and adverbs for a person, a thing, a place, a time or a way that is not named. The *nirgend-* words say that there is none.
 
-*Irgend-* adds "some … or other, it doesn't matter which": *irgendwer* is "somebody or other". At A1 *man* meant "one", at A2 *jemand*, *etwas* and *alles* named people and things, and at B1 *irgendein* followed. At B2 the whole *irgend-* family is added, and *man* gets its other cases. For example,
+*Irgend-* adds "some … or other, it doesn't matter which": *irgendwer* is "somebody or other". At A1 *man* meant "one", at A2 *jemand*, *etwas* and *alles* named people and things, and at B1 *irgendein* followed. At B2 the whole *irgend-* family is added and *man* gets its other cases. For example,
 
 :::{ol-examples}
 :presenters: roman
@@ -36,7 +36,7 @@ The *irgend-* words are indefinite pronouns and adverbs for a person, a thing, a
 :::{subtitle} somebody, no matter who
 :::
 
-*Irgendwer* and *irgendjemand* both mean "somebody, no matter who". *Irgendwer* has the forms of *wer*: *irgendwen* in the {term}`accusative case` and *irgendwem* in the {term}`dative case`. *Irgendjemand* has the forms of *jemand*: *irgendjemanden* and *irgendjemandem*. The two are used the same way, and *irgendwer* is a little more casual.
+*Irgendwer* and *irgendjemand* both mean "somebody, no matter who". *Irgendwer* has the forms of *wer*: *irgendwen* in the {term}`accusative case` and *irgendwem* in the {term}`dative case`. *Irgendjemand* has the forms of *jemand*: *irgendjemanden* and *irgendjemandem*. The two are used the same way and *irgendwer* is a little more casual.
 
 :::{audio-examples}
 :track: b2/grammar/indefinitpronomen
@@ -87,7 +87,7 @@ Irgendjemand hat angerufen, aber ich kenne die Nummer nicht.
 :::{subtitle} something, no matter what
 :::
 
-*Irgendetwas* means "something, no matter what", and *irgendwas* is the casual form. Like *etwas* it does not change, and an {term}`adjective` after it works as after [*etwas*](#a2-grammar-pronouns-pronomen-alles-etwas-nichts) {level}`A2`. For example,
+*Irgendetwas* means "something, no matter what", and *irgendwas* is the casual form. Like *etwas* it does not change and an {term}`adjective` after it works as after [*etwas*](#a2-grammar-pronouns-pronomen-alles-etwas-nichts) {level}`A2`. For example,
 
 :::{ol-examples}
 :presenters: deniz

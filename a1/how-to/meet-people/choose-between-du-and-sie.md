@@ -16,7 +16,7 @@ myst:
 
 *Du* is the informal you in German, for friends, family and children. *Sie* is the formal you, for adults met for the first time, staff and officials.
 
-Du or Sie is a choice about the relationship, and it holds until someone changes it. With a new adult, *Sie* is the safe start. Once both sides agree, they switch to *du* and rarely go back. Saying *du* is called *duzen*, and saying *Sie* is *siezen*. A learner who mixes them up is usually forgiven.
+Du or Sie is a choice about the relationship and it holds until someone changes it. With a new adult, *Sie* is the safe start. Once both sides agree, they switch to *du* and rarely go back. Saying *du* is called *duzen* and saying *Sie* is *siezen*. A learner who mixes them up is usually forgiven.
 
 :::{admonition} When to use it
 :class: note
@@ -255,15 +255,15 @@ Bis Sonntag, Lina!
 - When in doubt, use *Sie*. If the other person says *du*, you can too.
 - With *Sie* the verb ends in *-en*, with *du* in *-st*. *Sie* has a capital S.
 - *Ihnen* and *Ihr* go with *Sie*. *Dir* and *dein* go with *du*.
-- *Wollen wir uns duzen?* offers *du*, and *Ja, gern!* accepts it.
+- *Wollen wir uns duzen?* offers *du* and *Ja, gern!* accepts it.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Keeping the *du* ending with *Sie*: *Sie* takes the same verb form as *wir*, as [Regular & irregular verbs](#a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben) shows. It is Woher **kommen** Sie?
-- Writing a small *sie* to a stranger: small *sie* means "she" or "they". It is Wie heißen **Sie**?
-- Saying *du* first to a shop assistant or an official: adults you don't know get **Sie** until they offer *du*.
+- *\*Woher kommst Sie?* → Woher **kommen** Sie?: *Sie* takes the same verb form as *wir*, as [Regular & irregular verbs](#a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben) shows.
+- *\*Wie heißen sie?* → Wie heißen **Sie**?: small *sie* means "she" or "they".
+- *\*Hast du das in Blau?* → Haben **Sie** das in Blau?: adults you don't know get *Sie* until they offer *du*.
 :::
 
 ## Related articles

@@ -5,7 +5,7 @@ tags: [imperative]
 myst:
   html_meta:
     description: "The German imperative at A1: instructions and requests in the du, ihr and Sie forms, from Komm! to Nehmen Sie Platz!"
-    keywords: "german imperative, imperativ, commands, requests, komm, nimm, kommen Sie"
+    keywords: "german imperative, imperativ, requests, komm, nimm, kommen Sie"
     "property=og:title": "Imperativ: Imperative"
     "property=og:description": "The German imperative at A1: instructions and requests in the du, ihr and Sie forms, from Komm! to Nehmen Sie Platz!"
     "property=og:type": "article"
@@ -223,8 +223,8 @@ Gehen Sie nach links!
 :::{admonition} Common mistakes
 :class: caution
 
-- Vowel change from *e* to *i* dropped. The *du* form keeps the *i* of *du hilfst*: ***Hilf** mir bitte!*
-- Vowel change from *a* to *ä* kept. The *du* form has the *a* of *schlafen*, not the *ä* of *du schläfst*: ***Schlaf** gut!*
+- *\*Helf mir bitte!* → **Hilf** mir bitte!: the *du* form keeps the *i* of *du hilfst*.
+- *\*Schläf gut!* → **Schlaf** gut!: the *du* form has the *a* of *schlafen*, not the *ä* of *du schläfst*.
 :::
 
 ## Related articles

@@ -4,7 +4,7 @@ tags: [regions, politics]
 myst:
   html_meta:
     description: "German words for the state of Saxony, from der Freistaat to die Landeszentrale, and the facts behind the citizenship test questions on Saxony."
-    keywords: "citizenship test, Sachsen, Freistaat, Dresden, Rautenkranz, Landtag, Vogtlandkreis, Kommunalwahl, Landeszentrale für politische Bildung"
+    keywords: "Sachsen, Freistaat, Dresden, Rautenkranz, Landtag, Vogtlandkreis, Kommunalwahl, Landeszentrale für politische Bildung"
     "property=og:title": "Sachsen"
     "property=og:description": "German words for the state of Saxony, from der Freistaat to die Landeszentrale, and the facts behind the citizenship test questions on Saxony."
     "property=og:type": "article"
@@ -121,7 +121,6 @@ Dort gibt es Bücher, Broschüren und Kurse, oft kostenlos.
 : There are books, brochures and courses there, often free of charge.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

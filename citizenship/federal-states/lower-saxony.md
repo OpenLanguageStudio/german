@@ -4,7 +4,7 @@ tags: [regions, politics]
 myst:
   html_meta:
     description: "German words for the state of Lower Saxony, from das Pferd to der Ministerpräsident, and the facts behind the citizenship test questions on Niedersachsen."
-    keywords: "citizenship test, Niedersachsen, Lower Saxony, Hannover, Landtag, Ministerpräsident, Pferd, Ammerland, Landkreis, Landeszentrale für politische Bildung"
+    keywords: "Niedersachsen, Lower Saxony, Hannover, Landtag, Ministerpräsident, Pferd, Ammerland, Landkreis, Landeszentrale für politische Bildung"
     "property=og:title": "Lower Saxony"
     "property=og:description": "German words for the state of Lower Saxony, from das Pferd to der Ministerpräsident, and the facts behind the citizenship test questions on Niedersachsen."
     "property=og:type": "article"
@@ -53,14 +53,14 @@ myst:
 Niedersachsen liegt im Nordwesten von Deutschland.
 : Lower Saxony lies in the north-west of Germany.
 
-Im Norden liegt die Nordsee, und im Westen ist die Grenze zu den Niederlanden.
-: In the north is the North Sea, and in the west is the border with the Netherlands.
+Im Norden liegt die Nordsee und im Westen ist die Grenze zu den Niederlanden.
+: In the north is the North Sea and in the west is the border with the Netherlands.
 
 Mitten in Niedersachsen liegt das Bundesland Bremen.
 : In the middle of Lower Saxony lies the federal state of Bremen.
 
 Niedersachsen ist ein großes Bundesland, nur Bayern hat mehr Fläche.
-: Lower Saxony is a large federal state, and only Bavaria has more area.
+: Lower Saxony is a large federal state and only Bavaria has more area.
 
 Die Landeshauptstadt von Niedersachsen heißt Hannover.
 : The state capital of Lower Saxony is called Hannover.
@@ -111,7 +111,6 @@ Dort gibt es Bücher, Broschüren und Kurse, oft kostenlos.
 : There are books, brochures and courses there, often free of charge.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

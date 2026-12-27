@@ -17,7 +17,7 @@ myst:
 
 Adjectives with prepositions and nouns with prepositions work like verbs: each takes a fixed preposition with a fixed case.
 
-At A2 and B1, the same thing was taught for verbs, in [verbs with prepositions](#a2-grammar-prepositions-verben-mit-praeposition) and in [more verbs with prepositions](#b1-grammar-verben-mit-praepositionen). B2 adds the adjectives and nouns, and shows how they relate to the verbs. The {term}`preposition` carries no meaning of its own here, so it has to be learned together with the word. For example,
+At A2 and B1, the same thing was taught for verbs, in [verbs with prepositions](#a2-grammar-prepositions-verben-mit-praeposition) and in [more verbs with prepositions](#b1-grammar-verben-mit-praepositionen). B2 adds the adjectives and nouns and shows how they relate to the verbs. The {term}`preposition` carries no meaning of its own here, so it has to be learned together with the word. For example,
 
 :::{ol-examples}
 :presenters: max
@@ -36,7 +36,7 @@ Ich bin {adj}`stolz` {prep}`auf` mein neues Logo.
 :::{subtitle} Adjektive mit Präposition
 :::
 
-An {term}`adjective` with a fixed preposition stands after *sein* or *werden*. Each preposition has its case: *stolz auf* takes the {term}`accusative case`, and *zufrieden mit*, *abhängig von* and *interessiert an* take the {term}`dative case`. A {term}`two-way preposition` has no rule here, so the case belongs to the word. Many of these adjectives are a {term}`past participle` (*interessiert*, *begeistert*).
+An {term}`adjective` with a fixed preposition stands after *sein* or *werden*. Each preposition has its case: *stolz auf* takes the {term}`accusative case` and *zufrieden mit*, *abhängig von* and *interessiert an* take the {term}`dative case`. A {term}`two-way preposition` has no rule here, so the case belongs to the word. Many of these adjectives are a {term}`past participle` (*interessiert*, *begeistert*).
 
 :::{audio-examples}
 :track: b2/grammar/nomen-verben-adjektive-praepositionen

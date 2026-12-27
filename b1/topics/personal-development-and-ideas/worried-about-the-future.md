@@ -17,7 +17,7 @@ myst:
 (b1-topics-worried-about-the-future)=
 # Worried about the future
 
-One evening Lana, worried about the future, tells her stepfather Tobias she is afraid her grades won't be good enough for medicine. He listens, and together they think about other routes she could take.
+One evening Lana, worried about the future, tells her stepfather Tobias she is afraid her grades won't be good enough for medicine. He listens and together they think about other routes she could take.
 
 :::{audio-examples}
 :track: b1/topics/worried-about-the-future
@@ -34,8 +34,8 @@ tobias: Klar. Was ist los?
 lana: Ich habe Angst, dass meine Noten nicht gut genug sind für Medizin. Das macht mich fertig.
 : I'm afraid my grades won't be good enough for medicine. It's wearing me out.
 
-tobias: Das verstehe ich. Es ist ein großer Traum, und der Druck ist groß.
-: I understand that. It's a big dream, and the pressure is big.
+tobias: Das verstehe ich. Es ist ein großer Traum und der Druck ist groß.
+: I understand that. It's a big dream and the pressure is big.
 lana: Ich schlafe schon seit Tagen schlecht.
 : I haven't been sleeping well for days.
 tobias: Mach dir nicht so viele Sorgen. Du hast noch zwei Jahre Zeit.
@@ -59,7 +59,7 @@ lana: Stimmt. Jetzt fühle ich mich schon ein bisschen besser.
 tobias: Dann frag Mama morgen.
 : Then ask Mama tomorrow.
 lana: Mache ich. Aber nicht beim Frühstück, sonst redet sie zwei Stunden.
-: I will. But not at breakfast, or she'll talk for two hours.
+: I will. But not at breakfast or she'll talk for two hours.
 tobias: Das wäre typisch Mama.
 : That would be typical Mama.
 lana: Danke, Papa.

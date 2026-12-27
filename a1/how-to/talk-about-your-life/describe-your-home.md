@@ -36,7 +36,7 @@ German counts only the living room and the bedrooms as *Zimmer*. *Meine Wohnung 
 | {stack}`im Erdgeschoss \| on the ground floor` | the floor at street level |
 | {stack}`im ersten Stock \| on the first floor` | one floor above the street, as in British English; American *second floor* |
 
-[*Es gibt*](#a1-grammar-other-es-gibt) works like *haben*: the thing after it is in the [accusative](#a1-grammar-cases-akkusativ), so *ein* becomes *einen* for a *der* word. A flat *im ersten Stock* is one floor above the street, and the floors count up from there:
+[*Es gibt*](#a1-grammar-other-es-gibt) works like *haben*: the thing after it is in the [accusative](#a1-grammar-cases-akkusativ), so *ein* becomes *einen* for a *der* word. A flat *im ersten Stock* is one floor above the street and the floors count up from there:
 
 :::{ol-examples}
 :presenters: roman
@@ -48,7 +48,7 @@ Die Wohnung ist {prep}`im` vierten Stock.
 :::
 
 :::{culture-note}
-Many students and young workers in German cities live in a *WG*, short for *Wohngemeinschaft*. They share the kitchen and bathroom, and each has a room. Flat adverts give the size in square metres and count the rooms without the kitchen.
+Many students and young workers in German cities live in a *WG*, short for *Wohngemeinschaft*. They share the kitchen and bathroom and each has a room. Flat adverts give the size in square metres and count the rooms without the kitchen.
 :::
 
 :::{audio-examples}
@@ -115,7 +115,7 @@ Es gibt keinen Balkon, aber einen kleinen Garten.
 | {stack}`Im … steht … \| In the … there's …` | furniture *steht* (stands): *Im Wohnzimmer steht ein Sofa* |
 | {stack}`Die Wohnung gefällt mir. \| I like the flat.` | a fixed phrase; the flat comes first |
 
-*Sein* with an adjective describes a room, and the adjective keeps its plain form after *ist*. [Say where things are](#a1-how-to-say-where-things-are) has the words for where furniture stands.
+*Sein* with an adjective describes a room and the adjective keeps its plain form after *ist*. [Say where things are](#a1-how-to-say-where-things-are) has the words for where furniture stands.
 
 :::{audio-examples}
 :track: a1/how-to/describe-your-home-rooms
@@ -176,7 +176,7 @@ Die Wohnung gefällt mir.
 
 ## Asking about a home
 
-*Wie viele Zimmer hat deine Wohnung?* asks the size, and *Wie ist deine Wohnung?* asks what it is like. With *Sie*, "your" is *Ihre* instead of *deine*.
+*Wie viele Zimmer hat deine Wohnung?* asks the size and *Wie ist deine Wohnung?* asks what it is like. With *Sie*, "your" is *Ihre* instead of *deine*.
 
 :::::{tab-set}
 
@@ -266,15 +266,15 @@ Gefällt dir die Wohnung?
 - *Haben* counts the rooms: *Meine Wohnung hat zwei Zimmer.* The kitchen and bathroom are usually not counted.
 - *Es gibt* names what is there, with *einen* for a *der* word: *Es gibt einen Balkon.*
 - *Sein* with an adjective describes a room: *Das Zimmer ist hell.*
-- *Im ersten Stock* is one floor above the street, and the ground floor is *das Erdgeschoss*.
+- *Im ersten Stock* is one floor above the street and the ground floor is *das Erdgeschoss*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Keeping *ein* after *es gibt*: *es gibt* takes the [accusative](#a1-grammar-cases-akkusativ), so a *der* word takes *einen*. It is Es gibt **einen** Balkon.
-- Using *nicht* to say something is missing: German uses [*kein*](#a1-grammar-sentence-structure-negation) before a noun. It is Ich habe **keinen** Garten.
-- Translating "on" for a floor: German uses *im*. It is Die Wohnung ist **im** vierten Stock.
+- *\*Es gibt ein Balkon.* → Es gibt **einen** Balkon: *es gibt* takes the [accusative](#a1-grammar-cases-akkusativ) so a *der* word takes *einen*.
+- *\*Ich habe nicht Garten.* → Ich habe **keinen** Garten: German uses [*kein*](#a1-grammar-sentence-structure-negation) before a noun to say something is missing.
+- *\*Die Wohnung ist auf dem vierten Stock.* → Die Wohnung ist **im** vierten Stock: German uses *im* for a floor where English says "on".
 :::
 
 ## Related articles

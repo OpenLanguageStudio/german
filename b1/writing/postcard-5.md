@@ -16,7 +16,7 @@ myst:
 
 A condolence card after a death is short. It names the loss, says that the writer shares it and offers help. It gives no advice.
 
-Many people in Germany write a condolence card by hand. The fixed phrases matter more than original words, so a card does not need to be long. It leaves out comfort such as "it was for the best", advice and stories about the writer. After *zum Tod*, the person who died is in the [genitive](#b1-grammar-genitiv). A friend gets *du*. A colleague or a client gets *Sie*, and the formal sign-off is *In stiller Anteilnahme*. Spoken reactions to sad news are in [React to news](#a2-how-to-react-to-news), and talking about your feelings is in [Share your feelings](#b1-how-to-share-your-feelings).
+Many people in Germany write a condolence card by hand. Fixed phrases work better than original words, so a card does not need to be long. It leaves out comfort such as "it was for the best", advice and stories about the writer. After *zum Tod*, the person who died is in the [genitive](#b1-grammar-genitiv). A friend gets *du*. A colleague or a client gets *Sie* and the formal sign-off is *In stiller Anteilnahme*. Spoken reactions to sad news are in [React to news](#a2-how-to-react-to-news). Talking about your feelings is in [Share your feelings](#b1-how-to-share-your-feelings).
 
 ## Building blocks
 
@@ -54,7 +54,7 @@ Ich bin in Gedanken bei dir und deiner Familie. Wenn du etwas brauchst, bin ich 
 Dein Deniz
 : Dear Selin,
 
-: Heartfelt condolences on the death of your grandmother. I only just heard about it, and I'm very sad. I like to remember her plum cakes, which we used to get after school. She was always so kind to us.
+: Heartfelt condolences on the death of your grandmother. I only just heard about it and I'm very sad. I like to remember her plum cakes, which we used to get after school. She was always so kind to us.
 
 : I'm thinking of you and your family. If you need anything, I'm here for you. Just get in touch whenever you like.
 
@@ -67,7 +67,7 @@ Dein Deniz
 A long-time patient of the practice has died. Sarah writes a card to his widow, in the name of the whole practice team.
 :::
 
-The card uses *Sie* and *wir*, because Sarah writes for the team. It says what the practice knew of the patient, and it does not say more than that. The sign-off *In stiller Anteilnahme* belongs to a formal card.
+The card uses *Sie* and *wir*, because Sarah writes for the team. It says what the practice knew of the patient and it does not say more than that. The sign-off *In stiller Anteilnahme* belongs to a formal card.
 
 :::{audio-examples}
 :track: b1/writing/postcard-5-practice
@@ -88,7 +88,7 @@ In stiller Anteilnahme
 Dr. Sarah Neumann und das Praxisteam
 : Dear Mrs Lindner,
 
-: We learned with great sadness that your husband has died. Our heartfelt condolences. Mr Lindner was a patient at our practice for many years, and we came to know him as a friendly and patient person.
+: We learned with great sadness that your husband has died. Our heartfelt condolences. Mr Lindner was a patient at our practice for many years. We came to know him as a friendly and patient person.
 
 : Our thoughts are with you and your family. If you need anything, we are here for you.
 
@@ -109,7 +109,7 @@ Dr. Sarah Neumann und das Praxisteam
 :::{admonition} Common mistakes
 :class: caution
 
-- Cheerful card habits: an exclamation mark or *Alles Gute* at the end. *Alles Gute* looks ahead and sounds light, so a condolence card ends with *In stiller Anteilnahme* or a plain *Dein …* or *Deine …*.
+- *\*Alles Gute!* → **In stiller Anteilnahme**: *Alles Gute* looks ahead and sounds light on a condolence card.
 :::
 
 ## Related articles

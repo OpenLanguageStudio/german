@@ -4,7 +4,7 @@ tags: [celebrations]
 myst:
   html_meta:
     description: "German words for religion and holidays, from die Toleranz to der Rosenmontag, and the facts behind the citizenship test questions on religion and holidays."
-    keywords: "citizenship test, religion, holidays, Religion und Feiertage, Toleranz, Kirchensteuer, Religionsunterricht, Adventszeit, Rosenmontag, Ostern, Pfingsten"
+    keywords: "religion, holidays, Religion und Feiertage, Toleranz, Kirchensteuer, Religionsunterricht, Adventszeit, Rosenmontag, Ostern, Pfingsten"
     "property=og:title": "Religion and holidays"
     "property=og:description": "German words for religion and holidays, from die Toleranz to der Rosenmontag, and the facts behind the citizenship test questions on religion and holidays."
     "property=og:type": "article"
@@ -75,7 +75,7 @@ In Deutschland gilt der Grundsatz der religiösen Toleranz.
 : In Germany the principle of religious tolerance applies.
 
 Das bedeutet: Jeder kann glauben, was er möchte, oder auch nichts glauben.
-: That means: everyone can believe what they want, or not believe anything at all.
+: That means: everyone can believe what they want or not believe anything at all.
 
 Es gibt Kirchen, Moscheen und Synagogen, und die Menschen sollen tolerant miteinander umgehen.
 : There are churches, mosques and synagogues, and people should treat each other with tolerance.
@@ -119,7 +119,7 @@ An Weihnachten feiern viele Familien zusammen.
 Ein Brauch zu Weihnachten: Die Menschen schmücken einen Tannenbaum. Man sagt auch Weihnachtsbaum.
 : A custom at Christmas: people decorate a Christmas tree. It is also called a Weihnachtsbaum.
 
-Bei meiner Mutter steht der Tannenbaum im Wohnzimmer, und sie hängt immer ihre alten Kugeln auf.
+Bei meiner Mutter steht der Tannenbaum im Wohnzimmer und sie hängt immer ihre alten Kugeln auf.
 : At my mother's, the Christmas tree stands in the living room, and she always hangs up her old baubles.
 
 Am Rosenmontag tragen viele Menschen bunte Kostüme und Masken.
@@ -150,7 +150,6 @@ Pfingsten ist ein christlicher Feiertag, sieben Wochen nach Ostern.
 : Pentecost is a Christian public holiday, seven weeks after Easter.
 :::
 
-<!-- OL-S41 bent: the citizenship test pages list the catalogue questions they answer, below the track (Sam, 2026-12-16) -->
 ## Questions
 
 The sentences in the track above are based on the questions below. They come from the official catalogue of the *Leben in Deutschland* test, published by the Federal Office for Migration and Refugees (BAMF). The words and the track hold the answers.

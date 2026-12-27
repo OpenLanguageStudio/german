@@ -58,7 +58,7 @@ Each form takes the endings of the [modal verbs in the past](#a2-grammar-verbs-m
 :::{subtitle} would
 :::
 
-*Würde* means "would". It goes with a second verb, which stands at the end as an {term}`infinitive`, just as with a modal verb. *Ich würde gern …* says what someone would like to do, and *Würden Sie …?* is a polite way to [make a request](#a1-how-to-make-and-answer-requests). For most verbs, German uses *würde* and the infinitive instead of a Konjunktiv II form of their own,
+*Würde* means "would". It goes with a second verb, which stands at the end as an {term}`infinitive`, just as with a modal verb. *Ich würde gern …* says what someone would like to do. *Würden Sie …?* is a polite way to [make a request](#a1-how-to-make-and-answer-requests). For most verbs, German uses *würde* and the infinitive instead of a Konjunktiv II form of their own,
 
 :::{ol-examples}
 :presenters: sam
@@ -127,7 +127,7 @@ Ich würde dir gern Sydney zeigen.
 :::{subtitle} would have
 :::
 
-*Hätte* is the Konjunktiv II of *haben*. *Ich hätte gern …* means "I'd like …". Like *Ich möchte …*, it asks politely for something in a shop or a café, as in [ordering food and drink](#a1-how-to-order-food-and-drink) {level}`A1`. *Hätten Sie …?* asks politely whether someone has something, or has time,
+*Hätte* is the Konjunktiv II of *haben*. *Ich hätte gern …* means "I'd like …". Like *Ich möchte …*, it asks politely for something in a shop or a café, as in [ordering food and drink](#a1-how-to-order-food-and-drink) {level}`A1`. *Hätten Sie …?* asks politely whether someone has something or has time,
 
 :::{ol-examples}
 :presenters: arun
@@ -196,7 +196,7 @@ Wir hätten gern einen Tisch für vier Personen.
 :::{subtitle} would be
 :::
 
-*Wäre* is the Konjunktiv II of *sein*, and it means "would be". *Das wäre schön* says how something would be, and *Wäre das möglich?* asks with care whether something can happen. With *gern*, it states a wish,
+*Wäre* is the Konjunktiv II of *sein* and means "would be". *Das wäre schön* says how something would be. *Wäre das möglich?* asks with care whether something can happen. With *gern*, it states a wish,
 
 :::{ol-examples}
 :presenters: emilia
@@ -265,7 +265,7 @@ Ohne mein Fahrrad wäre ich viel langsamer.
 :::{subtitle} could
 :::
 
-*Könnte* is the Konjunktiv II of *können*, and it means "could". *Könnten Sie …?* and *Könntest du …?* are the most common way to [make a polite request](#a1-how-to-make-and-answer-requests). *Wir könnten …* suggests an idea without pushing it, which is how people [plan an activity together](#a2-how-to-plan-an-activity-together). *Es könnte …* says that something is possible,
+*Könnte* is the Konjunktiv II of *können* and means "could". *Könnten Sie …?* and *Könntest du …?* are the most common way to [make a polite request](#a1-how-to-make-and-answer-requests). *Wir könnten …* suggests an idea without pushing it, which is how people [plan an activity together](#a2-how-to-plan-an-activity-together). *Es könnte …* says that something is possible,
 
 :::{ol-examples}
 :presenters: lukas
@@ -334,7 +334,7 @@ Wir könnten auch Pizza bestellen.
 :::{subtitle} should
 :::
 
-*Sollte* is the Konjunktiv II of *sollen*, and it means "should". It is the usual way to [give advice](#a2-how-to-give-advice). *Du solltest …* is a friendly suggestion, softer than an order in the [imperative](#a1-grammar-verbs-imperativ) {level}`A1`,
+*Sollte* is the Konjunktiv II of *sollen* and means "should". It is the usual way to [give advice](#a2-how-to-give-advice). *Du solltest …* is a friendly suggestion, softer than an order in the [imperative](#a1-grammar-verbs-imperativ) {level}`A1`,
 
 :::{ol-examples}
 :presenters: sarah
@@ -402,7 +402,7 @@ Du solltest heute zu Hause bleiben.
 ## Summary
 
 :::{important}
-In a request, the Konjunktiv II is the softer choice. *Können Sie …?* is already polite, and *Könnten Sie …?* and *Würden Sie …?* sound a little softer.
+In a request, the Konjunktiv II is the softer choice. *Können Sie …?* is already polite. *Könnten Sie …?* and *Würden Sie …?* sound a little softer.
 :::
 
 :::{admonition} Key points
@@ -417,8 +417,8 @@ In a request, the Konjunktiv II is the softer choice. *Können Sie …?* is alre
 :::{admonition} Common mistakes
 :class: caution
 
-- **Dropping the umlaut.** Without it, the verb is the [past](#a2-grammar-verbs-modalverben-praeteritum). *\*Konnten Sie mir helfen?* → **Könnten** Sie mir helfen?
-- **Keeping the second verb next to *würde*.** It goes to the end, as with a modal verb. *\*Ich würde kaufen das Fahrrad* → Ich würde das Fahrrad **kaufen**.
+- *\*Konnten Sie mir helfen?* → **Könnten** Sie mir helfen?: without the umlaut the verb is the [past](#a2-grammar-verbs-modalverben-praeteritum).
+- *\*Ich würde kaufen das Fahrrad.* → Ich würde das Fahrrad **kaufen**: the second verb goes to the end, as with a modal verb.
 :::
 
 ## Related articles

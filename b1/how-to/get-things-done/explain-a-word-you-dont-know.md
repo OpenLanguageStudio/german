@@ -20,7 +20,7 @@ Asking what a word means or how to say it is in [Ask for help and clarification]
 
 ## When the word won't come
 
-Everyone loses a word sometimes, in any language. *Mir fällt das Wort nicht ein* says so, and *Wie heißt das noch mal?* asks the listener for it. If the word has never been learned, *Ich weiß nicht, wie man das nennt* is the honest version.
+Everyone loses a word sometimes, in any language. *Mir fällt das Wort nicht ein* says so and *Wie heißt das noch mal?* asks the listener for it. If the word has never been learned, *Ich weiß nicht, wie man das nennt* is the honest version.
 
 | Phrase | Notes |
 |---|---|
@@ -99,7 +99,7 @@ Das ist etwas, {pronoun}`was` man im Bad braucht.
 
 Both are in [relative clauses](#b1-grammar-relativsaetze).
 
-*Das ist so eine Art …* and *Das ist so ähnlich wie …* compare with something known, and *das Gegenteil von …* describes by contrast. *So einer* or *so eins* stand for "one like that",
+*Das ist so eine Art …* and *Das ist so ähnlich wie …* compare with something known and *das Gegenteil von …* describes by contrast. *So einer* or *so eins* stand for "one like that",
 
 :::{ol-examples}
 :presenters: roman
@@ -109,7 +109,7 @@ Ich brauche {pronoun}`so einen` für die Kamera.
 
 They are in [articles as pronouns](#b1-grammar-artikelwoerter-als-pronomen).
 
-A word can also be built. *-er* often names a tool: *öffnen* gives *ein Öffner*, and with the thing opened, *der Dosenöffner*. A built word is a good guess, and it explains how German [forms words](#b1-grammar-nouns-wortbildung).
+A word can also be built. *-er* often names a tool: *öffnen* gives *ein Öffner* and with the thing opened, *der Dosenöffner*. A built word is a good guess and it explains how German [forms words](#b1-grammar-nouns-wortbildung).
 
 | Phrase | Notes |
 |---|---|
@@ -274,7 +274,7 @@ Danke, jetzt habe ich es verstanden.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using the wrong pronoun after a {term}`preposition`: the {term}`relative pronoun` takes its gender from the thing and its case from the preposition. It is *ein Ding, mit **dem** man Dosen aufmacht*, never *mit das*.
+- *\*ein Ding, mit das man Dosen aufmacht* → ein Ding, mit **dem** man Dosen aufmacht: the {term}`relative pronoun` takes its case from the {term}`preposition`.
 :::
 
 ## Related articles

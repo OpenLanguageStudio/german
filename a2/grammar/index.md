@@ -2,8 +2,8 @@
 menu_hidden: true
 myst:
   html_meta:
-    description: "A2 German grammar: the Präteritum of modal verbs, the Konjunktiv II, reflexive verbs, subordinate and relative clauses, adjective endings, comparisons, prepositions and indefinite pronouns."
-    keywords: "german, german grammar, a2, nebensätze, adjektivendungen, konjunktiv ii, reflexive verben, relativsätze, präpositionen"
+    description: "A2 German grammar: modal verbs in the Präteritum, Konjunktiv II, reflexive verbs, subordinate and relative clauses, adjective endings and comparisons."
+    keywords: "a2, konjunktiv ii"
 html_theme.sidebar_secondary.remove:
 ---
 (a2-grammar-index)=
@@ -43,7 +43,7 @@ Subordinate clauses, relative clauses, purpose, connectors and sentences with tw
 :link: adjectives/index
 :link-type: doc
 
-Adjective endings after every kind of article, and comparisons.
+Adjective endings after every kind of article and comparisons.
 :::
 
 :::{grid-item-card} Prepositions
@@ -57,6 +57,6 @@ Verbs of position, prepositions for a route, and prepositions of time.
 :link: nouns/index
 :link-type: doc
 
-Indefinite pronouns such as *jemand* and *etwas*, and *was für ein*.
+*Was für ein* and indefinite pronouns such as *jemand* and *etwas*.
 :::
 ::::

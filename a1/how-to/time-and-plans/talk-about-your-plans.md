@@ -187,9 +187,9 @@ Was willst du am Wochenende machen?
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *will* for the English future: *will* means "want to". "I'll work tomorrow" is **Ich arbeite morgen**.
-- Keeping the subject first after a time word: the verb stays second, as [word order](#a1-grammar-sentence-structure-wortstellung) explains. It is Morgen **arbeite ich**.
-- Putting the main verb second after *will* or *würde gern*: it goes to the end. It is Ich will ins Kino **gehen** and Ich würde gern ins Kino **gehen**.
+- *\*Ich will morgen arbeiten.* (meaning "I'll work tomorrow") → **Ich arbeite morgen**: *will* means "want to", not the English future.
+- *\*Morgen ich arbeite.* → Morgen **arbeite ich**: the verb stays second, as [word order](#a1-grammar-sentence-structure-wortstellung) explains.
+- *\*Ich will gehen ins Kino.* → Ich will ins Kino **gehen**: the main verb goes to the end after *will* or *würde gern*.
 :::
 
 ## Related articles

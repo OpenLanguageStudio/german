@@ -14,7 +14,7 @@ myst:
 (a1-how-to-talk-about-likes-and-dislikes)=
 # Talk about likes and dislikes
 
-Likes and dislikes in German come in two shapes. An activity takes the small word *gern*, and a thing takes the verb *mögen*.
+Likes and dislikes in German come in two shapes. An activity takes the small word *gern* and a thing takes the verb *mögen*.
 
 English uses *like* for both, so the step to learn is the choice: gern or mögen. A sentence with an activity verb, such as *spielen*, *kochen* or *reisen*, takes *gern*. A sentence about a thing, such as a food, a drink or a season, takes *ich mag* and the other forms of *mögen*.
 
@@ -39,7 +39,7 @@ English uses *like* for both, so the step to learn is the choice: gern or mögen
 | {stack}`Was machen Sie gern? \| What do you like doing?` | the hobby question, formal |
 | {stack}`Was machst du gern? \| What do you like doing?` | the hobby question, informal |
 
-*Gern* has no English twin. It means something like "gladly", so *Ich koche gern* is literally "I cook gladly". The verb keeps its usual place and ending, and *gern* follows it,
+*Gern* has no English twin. It means something like "gladly", so *Ich koche gern* is literally "I cook gladly". The verb keeps its usual place and ending and *gern* follows it,
 
 :::{ol-examples}
 :presenters: lukas
@@ -142,7 +142,7 @@ Ich mag den Winter {adv}`nicht`.
 : I don't like winter.
 :::
 
-*Das gefällt mir* turns the sentence round. The thing liked is the subject, and the person who likes it is *mir* (to me). *Gefallen* is one of the common [dative verbs](#a1-vocabulary-dative-verbs-1).
+*Das gefällt mir* turns the sentence round. The thing liked is the subject and the person who likes it is *mir* (to me). *Gefallen* is one of the common [dative verbs](#a1-vocabulary-dative-verbs-1).
 
 :::{audio-examples}
 :track: a1/how-to/talk-about-likes-and-dislikes-things
@@ -217,7 +217,7 @@ Gefällt dir das Bild?
 | {stack}`Trinken Sie lieber … oder …? \| Do you prefer … or …?` | asks for a choice, formal |
 | {stack}`Was machst du am liebsten? \| What do you like doing most?` | asks for a favourite |
 
-*Lieber* (rather) and *am liebsten* (most of all) are the forms of *gern* that compare. *Lieber* stands where *gern* stands, straight after the verb. *Am liebsten* often opens the sentence, and the verb then comes straight after it,
+*Lieber* (rather) and *am liebsten* (most of all) are the forms of *gern* that compare. *Lieber* stands where *gern* stands, straight after the verb. *Am liebsten* often opens the sentence and the verb then comes straight after it,
 
 :::{ol-examples}
 :presenters: emilia
@@ -249,7 +249,7 @@ Ich mache lieber morgens Yoga.
 : I prefer doing yoga in the morning.
 
 Ich lese gern und am liebsten lese ich im Zug.
-: I like reading, and most of all I like reading on the train.
+: I like reading and most of all I like reading on the train.
 
 Am Sonntag gehe ich am liebsten auf den Flohmarkt.
 : On Sundays I like going to the flea market most of all.
@@ -293,16 +293,16 @@ Zug oder Flugzeug? Lieber Zug!
 - An activity takes *gern* after the verb: *Ich spiele gern Fußball.* A thing takes *mögen*: *Ich mag Kaffee.*
 - *Nicht so gern* and *nicht so* are the soft way to say no.
 - A thing with no article takes *kein*: *Ich mag keinen Fisch.* With *der*, *die* or *das*, *nicht* goes at the end.
-- *Lieber* says what someone prefers, and *am liebsten* names a favourite.
+- *Lieber* says what someone prefers and *am liebsten* names a favourite.
 - *Was machen Sie gern?*, *Was machst du gern?* and *Magst du …?* are the questions.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Putting *gern* before the verb: the verb comes second in a [statement](#a1-grammar-sentence-structure-wortstellung), and *gern* follows it. It is Ich koche **gern**.
-- Using *nicht* for a thing with no article: such a thing is [negated](#a1-grammar-sentence-structure-negation) with *kein*. It is Ich mag **keinen** Fisch.
-- Building "prefer" from *mehr gern*: *gern* has its own form for comparing. It is Ich esse **lieber** Fisch.
+- *\*Ich gern koche.* → Ich koche **gern**: the verb comes second in a [statement](#a1-grammar-sentence-structure-wortstellung) and *gern* follows it.
+- *\*Ich mag nicht Fisch.* → Ich mag **keinen** Fisch: a thing with no article is [negated](#a1-grammar-sentence-structure-negation) with *kein*.
+- *\*Ich esse mehr gern Fisch.* → Ich esse **lieber** Fisch: *gern* has its own form for comparing.
 :::
 
 ## Related articles

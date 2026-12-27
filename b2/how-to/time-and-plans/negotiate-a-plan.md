@@ -20,7 +20,7 @@ The situations are everyday ones: a joint holiday, who covers which days, who ha
 
 ## Proposing
 
-A negotiation starts with an offer. *Mein Vorschlag wäre, dass …* puts a plan on the table without pressure, because *wäre* is polite. The *dass* {term}`clause` carries the plan, or *zu* and an {term}`infinitive` does: *Mein Vorschlag wäre, früher zu fahren*. The other person can then react to something concrete.
+A negotiation starts with an offer. *Mein Vorschlag wäre, dass …* puts a plan on the table without pressure, because *wäre* is polite. The *dass* {term}`clause` carries the plan or *zu* and an {term}`infinitive` does: *Mein Vorschlag wäre, früher zu fahren*. The other person can then react to something concrete.
 
 | Phrase | Notes |
 |---|---|
@@ -301,7 +301,7 @@ Alles andere können wir besprechen.
 
 ## Settling it
 
-At the end, the group needs a clear result. *Damit könnte ich leben* is a calm, slightly reluctant yes, a good way to close a compromise. *Dann teilen wir es so auf: …* sums up who does what. The colon introduces the split, and it is wise to say it aloud so everyone hears the same thing.
+At the end, the group needs a clear result. *Damit könnte ich leben* is a calm, slightly reluctant yes, a good way to close a compromise. *Dann teilen wir es so auf: …* sums up who does what. The colon introduces the split and it is wise to say it aloud so everyone hears the same thing.
 
 | Phrase | Notes |
 |---|---|
@@ -373,14 +373,14 @@ Schön, dass wir uns einig geworden sind.
 - *Mein Vorschlag wäre, dass …* proposes softly.
 - *Im Gegenzug könntest du …* and *Ich komme dir entgegen, wenn du …* trade one thing for another.
 - *Unter der Bedingung, dass …*, *sofern*, *vorausgesetzt, dass* and *es sei denn* say yes on conditions. *Von mir aus, solange …* is the relaxed version.
-- *Ich habe da noch Bedenken* voices a doubt, and *Das ist für mich nicht verhandelbar* sets a limit.
+- *Ich habe da noch Bedenken* voices a doubt and *Das ist für mich nicht verhandelbar* sets a limit.
 - *Damit könnte ich leben* and *Dann teilen wir es so auf: …* settle it.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Putting the verb second after *sofern* or *vorausgesetzt, dass*: both open a {term}`subordinate clause`, so the verb goes last. It is *Sofern das **klappt**, bin ich dabei*.
+- *\*Sofern klappt das, bin ich dabei.* → Sofern das **klappt**, bin ich dabei: *sofern* and *vorausgesetzt, dass* open a {term}`subordinate clause`, so the verb goes last.
 :::
 
 ## Related articles

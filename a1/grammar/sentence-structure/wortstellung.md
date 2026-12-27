@@ -15,7 +15,7 @@ myst:
 (a1-grammar-sentence-structure-wortstellung)=
 # Word order
 
-German word order has two firm rules. The verb stands in second place, and a second verb part goes to the end.
+German word order has two firm rules. The verb stands in second place and a second verb part goes to the end.
 
 In a German statement, the {term}`conjugated <conjugation>` verb always stands in second place. The first place is free. It can hold the {term}`subject`, a time, a place or an {term}`object`. When the verb has a second part, that part goes to the very end, and the two parts frame the rest of the sentence. For example,
 
@@ -37,7 +37,7 @@ Ich {verb}`möchte` einen Kaffee {verb}`trinken`.
 
 The conjugated verb takes the second place in every statement. Second place means the second part of the sentence, not the second word. *Nach der Arbeit* "after work" is three words but one part.
 
-The subject often comes first, as in English. A sentence can also start with a time, a place or an object. Then the subject moves behind the verb, and the verb stays in second place. This is called inversion. It is normal, everyday German. For example,
+The subject often comes first, as in English. A sentence can also start with a time, a place or an object. Then the subject moves behind the verb and the verb stays in second place. This is called inversion. It is normal, everyday German. For example,
 
 :::{ol-examples}
 :presenters: sam
@@ -118,7 +118,7 @@ Hier spricht man Deutsch.
 :::{subtitle} Die Satzklammer
 :::
 
-Many sentences have a verb in two parts. The conjugated part stands in second place, and the other part goes to the very end. The two parts frame the rest of the sentence, a pattern called the {term}`Satzklammer <sentence bracket>`. The middle can be as long as the sentence needs.
+Many sentences have a verb in two parts. The conjugated part stands in second place and the other part goes to the very end. The two parts frame the rest of the sentence, a pattern called the {term}`Satzklammer <sentence bracket>`. The middle can be as long as the sentence needs.
 
 The bracket has three common forms at A1. A [modal verb](#a1-grammar-verbs-modalverben) is in second place and the {term}`infinitive` is at the end. In the [Perfekt](#a1-grammar-tenses-perfekt), *haben* or *sein* is in second place and the {term}`past participle` is at the end. A [separable verb](#a1-grammar-verbs-trennbare-verben) puts its {term}`prefix` at the end. For example,
 
@@ -207,8 +207,8 @@ Wir können später einkaufen gehen.
 :::{admonition} Common mistakes
 :class: caution
 
-- **Keeping the subject first after a time or place.** When something else takes the first place, the subject moves behind the verb. *\*Heute ich fahre nach Berlin.* → Heute **fahre ich** nach Berlin.
-- **Second verb part not at the end.** An {term}`infinitive`, a {term}`past participle` or a separable {term}`prefix` goes to the end. *\*Der Kurs fängt an um neun.* → Der Kurs fängt um neun **an**.
+- *\*Heute ich fahre nach Berlin.* → Heute **fahre ich** nach Berlin: when something else takes the first place the subject moves behind the verb.
+- *\*Der Kurs fängt an um neun.* → Der Kurs fängt um neun **an**: an {term}`infinitive`, a {term}`past participle` or a separable {term}`prefix` goes to the end.
 :::
 
 ## Related articles

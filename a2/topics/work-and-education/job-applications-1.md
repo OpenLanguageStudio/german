@@ -57,8 +57,8 @@ myst:
 Ich studiere Informatik an der TU und mache gerade meinen Master.
 : I study computer science at the TU and I'm doing my master's at the moment.
 
-Nächstes Jahr bin ich fertig, und dann brauche ich einen richtigen Job.
-: Next year I'll be finished, and then I need a proper job.
+Nächstes Jahr bin ich fertig und dann brauche ich einen richtigen Job.
+: Next year I'll be finished and then I need a proper job.
 
 Im Moment arbeite ich als Werkstudent bei Anpfiff.
 : At the moment I work at Anpfiff as a working student.
@@ -90,8 +90,8 @@ Die Stelle ist perfekt für mich.
 In der Anzeige steht: Wir suchen Bewerber mit guten Englischkenntnissen.
 : The advert says: we're looking for applicants with good English.
 
-Meine Kenntnisse in Englisch sind gut, und Polnisch verstehe ich auch.
-: My English is good, and I understand Polish too.
+Meine Kenntnisse in Englisch sind gut und Polnisch verstehe ich auch.
+: My English is good and I understand Polish too.
 
 Zwei Jahre Erfahrung als Werkstudent habe ich auch schon.
 : I've already got two years' experience as a working student, too.
@@ -118,7 +118,7 @@ Viele Freunde von mir haben nach der Schule eine Ausbildung gemacht.
 : A lot of my friends did vocational training after school.
 
 Meine Schwester Julia schreibt sehr gut und liest meine Bewerbung.
-: My sister Julia writes very well, and she reads my application.
+: My sister Julia writes very well and she reads my application.
 
 Sie findet in meinem Lebenslauf drei Fehler.
 : She finds three mistakes in my CV.

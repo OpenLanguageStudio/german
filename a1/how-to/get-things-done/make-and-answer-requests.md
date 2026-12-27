@@ -35,7 +35,7 @@ As in English, a request sounds friendlier as a question than as an order. Who i
 | {stack}`Haben Sie …? \| Do you have …?` | for a thing, such as a pen or a charger |
 | {stack}`Entschuldigung, … \| Excuse me, …` | opens a request to a stranger |
 
-*Können* is a [modal verb](#a1-grammar-verbs-modalverben). It comes first in the question, and the verb for the action goes to the very end. *Bitte* can sit almost anywhere in the middle. With friends the question keeps its shape, and only the verb form and the word for "you" change:
+*Können* is a [modal verb](#a1-grammar-verbs-modalverben). It comes first in the question and the verb for the action goes to the very end. *Bitte* can sit almost anywhere in the middle. With friends the question keeps its shape and only the verb form and the word for "you" change:
 
 :::::{tab-set}
 
@@ -260,7 +260,7 @@ Bitte, gern.
 :class: note
 
 - *Können Sie bitte …?* for strangers and *Kannst du bitte …?* for friends make most requests, with the action verb at the end. *Könnten Sie …?* is even softer.
-- *Bitte* softens a request, and *Entschuldigung* opens one to a stranger.
+- *Bitte* softens a request and *Entschuldigung* opens one to a stranger.
 - At home, a short instruction with *bitte* is normal: *Gib mir bitte das Salz.*
 - Yes: *Ja, gern*, *Natürlich*, *Kein Problem*. No: *Tut mir leid* or *Leider nicht*, then a short reason.
 :::
@@ -268,8 +268,8 @@ Bitte, gern.
 :::{admonition} Common mistakes
 :class: caution
 
-- Keeping the action verb next to *können*, as in English: with a [modal verb](#a1-grammar-verbs-modalverben) the action verb goes to the end. It is Kannst du **mir helfen**?
-- Leaving *Sie* out of a formal instruction: the [imperative](#a1-grammar-verbs-imperativ) for *Sie* needs the pronoun after the verb. It is **Helfen Sie mir** bitte.
+- *\*Kannst du helfen mir?* → Kannst du **mir helfen**?: with a [modal verb](#a1-grammar-verbs-modalverben) the action verb goes to the end.
+- *\*Helfen mir bitte.* → **Helfen Sie mir** bitte: the [imperative](#a1-grammar-verbs-imperativ) for *Sie* needs the pronoun after the verb.
 :::
 
 ## Related articles

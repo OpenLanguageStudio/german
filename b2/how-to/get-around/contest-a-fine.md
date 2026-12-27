@@ -14,7 +14,7 @@ myst:
 (b2-how-to-contest-a-fine)=
 # Contest a fine
 
-To contest a fine in German, two steps matter: a calm explanation on the spot, then a written objection to the office in time. It applies to a ticket inspection on a bus or train, a parking ticket and a speeding notice.
+To contest a fine in German, two steps get it right. First comes a calm explanation on the spot, then a written objection to the office in time. Without the written objection the fine stands. It applies to a ticket inspection on a bus or train, a parking ticket and a speeding notice.
 
 Forms, deadlines and the office's own wording are in [Deal with an office](#b1-how-to-deal-with-an-office) {level}`B1`. A claim for money from a company is in [Claim compensation](#b2-how-to-claim-compensation).
 
@@ -57,7 +57,7 @@ Fahrkartenkontrolle, bitte halten Sie Ihre Fahrscheine bereit.
 : Ticket inspection, please have your tickets ready.
 
 Ihren Fahrschein bitte und die Bahncard dazu.
-: Your ticket please, and the discount card with it.
+: Your ticket please and the discount card with it.
 
 Ihr Fahrschein ist nicht entwertet, das kostet das erhöhte Beförderungsentgelt.
 : Your ticket hasn't been validated, that costs the increased fare.
@@ -223,7 +223,7 @@ Ihre Personalien bitte.
 : Your details please.
 
 Ihre Personalien bitte und zeigen Sie mir Ihren Ausweis.
-: Your details please, and show me your ID.
+: Your details please and show me your ID.
 
 Ich brauche Ihre Personalien für die Anzeige.
 : I need your details for the report.

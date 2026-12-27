@@ -12,7 +12,6 @@ myst:
     author: "Open Language - German"
 ---
 (a2-vocabulary-sein-verbs-sein-verbs-3)=
-<!-- OL-S1 bent: the series title names its rule, Verbs with sein, and the rank suffix makes it six words -->
 # Verbs with *sein*: 21 to 30
 
 ## The words

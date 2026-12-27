@@ -59,7 +59,7 @@ The [possessive articles](#a1-grammar-articles-possessivartikel) follow the inde
 :::{subtitle} for
 :::
 
-*Für* names a person, a purpose, a price or a length of time: *für meinen Sohn*, *für die Arbeit*, *für zwei Euro*, *für eine Woche*. *Für wen?* asks "for whom?", and thanks are given with *Danke für …*,
+*Für* names a person, a purpose, a price or a length of time: *für meinen Sohn*, *für die Arbeit*, *für zwei Euro*, *für eine Woche*. *Für wen?* asks "for whom?" and thanks are given with *Danke für …*,
 
 :::{ol-examples}
 :presenters: tobias
@@ -136,14 +136,14 @@ Ich trinke Tee ohne Zucker.
 
 - *für* and *ohne* always take the accusative.
 - Only the masculine changes: *für den Kurs*, *ohne einen Freund*.
-- *Für wen?* asks "for whom?", and thanks take *Danke für …*.
+- *Für wen?* asks "for whom?" and thanks take *Danke für …*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- **{term}`Dative <dative case>` after *für* or *ohne*.** Both always take the accusative: *ohne **den** Hund*.
-- **Masculine noun without *-en*.** The masculine article after *für* takes *den* or *einen*: *Das ist für **einen** Freund*.
+- *\*ohne dem Hund* → ohne **den** Hund: *für* and *ohne* always take the accusative, never the {term}`dative <dative case>`.
+- *\*Das ist für ein Freund.* → Das ist für **einen** Freund: the masculine article after *für* takes *den* or *einen*.
 :::
 
 ## Related articles
