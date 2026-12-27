@@ -14,7 +14,7 @@ myst:
 (a1-how-to-ask-about-opening-times)=
 # Ask about opening times
 
-Asking about opening times in German starts with a short question, in a shop, at a pharmacy or to a friend. The answer is almost always a clock time or the news that a shop is closed on Sunday.
+When you ask about opening times in German, a short question is enough, in a shop, at a pharmacy or to a friend. The answer is almost always a clock time or the news that a shop is closed on Sunday.
 
 There are two ways to ask. *Wann haben Sie geöffnet?* asks about the hours. *Wann machen Sie auf?* asks about the moment the doors open and *Wann machen Sie zu?* about the moment they close. Both work everywhere.
 
@@ -28,12 +28,12 @@ There are two ways to ask. *Wann haben Sie geöffnet?* asks about the hours. *Wa
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Wann haben Sie geöffnet? \| When are you open?` | in speech also *offen* |
-| {stack}`Wie lange haben Sie heute geöffnet? \| How long are you open today?` | asks for the closing time |
-| {stack}`Haben Sie am … geöffnet? \| Are you open on …?` | a day: *am Samstag*, *am Sonntag* |
-| {stack}`Wann machen Sie auf? \| When do you open?` | *aufmachen*, to open |
-| {stack}`Wann machen Sie zu? \| When do you close?` | *zumachen*, to close |
-| {stack}`Wann hat … geöffnet? \| When is … open?` | about another place: *die Post*, *die Apotheke* |
+| {stack}`Wann haben Sie geöffnet? \| When are you open?` | In speech, also say *offen*. |
+| {stack}`Wie lange haben Sie heute geöffnet? \| How long are you open today?` | Ask it to get the closing time. |
+| {stack}`Haben Sie am … geöffnet? \| Are you open on …?` | Add a day: *am Samstag*, *am Sonntag*. |
+| {stack}`Wann machen Sie auf? \| When do you open?` | *Aufmachen* means "to open". |
+| {stack}`Wann machen Sie zu? \| When do you close?` | *Zumachen* means "to close". |
+| {stack}`Wann hat … geöffnet? \| When is … open?` | Use it for another place: *die Post*, *die Apotheke*. |
 
 *Aufmachen* and *zumachen* are [separable verbs](#a1-grammar-verbs-trennbare-verben), so the *auf* or *zu* goes to the end.
 
@@ -106,12 +106,12 @@ Wann macht der Supermarkt auf?
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Wann macht ihr auf? \| When do you open?` | *ihr* for a friend's café or shop |
-| {stack}`Hat … am Sonntag offen? \| Is … open on Sunday?` | *offen* is the everyday word |
-| {stack}`Ist … noch offen? \| Is … still open?` | later in the day |
-| {stack}`Ist … schon zu? \| Is … already closed?` | *zu* is the everyday word for closed |
+| {stack}`Wann macht ihr auf? \| When do you open?` | Use *ihr* for a friend's café or shop. |
+| {stack}`Hat … am Sonntag offen? \| Is … open on Sunday?` | *Offen* is the everyday word. |
+| {stack}`Ist … noch offen? \| Is … still open?` | Use it later in the day. |
+| {stack}`Ist … schon zu? \| Is … already closed?` | *Zu* is the everyday word for closed. |
 
-Between friends the questions use *du* or *ihr* or simply name the place. *Offen* and *zu* are more common in speech than *geöffnet* and *geschlossen*.
+With friends, use *du* or *ihr* or simply name the place. *Offen* and *zu* are more common in speech than *geöffnet* and *geschlossen*.
 
 :::{ol-examples}
 :presenters: lukas
@@ -180,12 +180,12 @@ Ist die Bibliothek am Samstag offen?
 
 | Phrase | Notes |
 |---|---|
-| {stack}`von … bis … \| from … to …` | the hours: *von neun bis achtzehn Uhr* |
-| {stack}`um … \| at …` | a moment: *um acht* |
-| {stack}`halb … \| half past …` | *halb neun* is 8.30: *halb* counts towards the next hour |
-| {stack}`mittags \| at lunchtime` | some small shops close for lunch |
-| {stack}`durchgehend \| all day` | open with no lunch break |
-| {stack}`Am … ist geschlossen. \| It's closed on …` | a closed day: *Am Sonntag ist geschlossen* |
+| {stack}`von … bis … \| from … to …` | You hear the hours as *von neun bis achtzehn Uhr*. |
+| {stack}`um … \| at …` | You hear a moment as *um acht*. |
+| {stack}`halb … \| half past …` | *Halb neun* is 8.30. *Halb* counts towards the next hour. |
+| {stack}`mittags \| at lunchtime` | Some small shops close for lunch. |
+| {stack}`durchgehend \| all day` | The shop is open with no lunch break. |
+| {stack}`Am … ist geschlossen. \| It's closed on …` | You hear it for a closed day: *Am Sonntag ist geschlossen*. |
 
 Official times use the 24-hour clock, *bis achtzehn Uhr*. In speech the 12-hour clock is just as common. [Tell the time and day](#a1-how-to-tell-the-time-and-day) has the clock times.
 

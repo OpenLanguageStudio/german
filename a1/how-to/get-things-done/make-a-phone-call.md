@@ -5,7 +5,7 @@ skills: [a1-get-things-done]
 myst:
   html_meta:
     description: "How to make a phone call in German: Hier ist …, Kann ich bitte mit … sprechen?, Können Sie mich zurückrufen?, a voicemail and Auf Wiederhören."
-    keywords: "making a phone call in german, hier ist, kann ich bitte mit, zurückrufen, auf wiederhören, ich bin's, mailbox"
+    keywords: "make a phone call in german, hier ist, kann ich bitte mit, zurückrufen, auf wiederhören, ich bin's, mailbox"
     "property=og:title": "Make a phone call"
     "property=og:description": "How to make a phone call in German: Hier ist …, Kann ich bitte mit … sprechen?, Können Sie mich zurückrufen?, a voicemail and Auf Wiederhören."
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (a1-how-to-make-a-phone-call)=
 # Make a phone call
 
-Making a phone call in German starts with names. The person answering gives theirs, the caller says *Hier ist …*, and the call ends with *Auf Wiederhören* or a quick *Tschüss*.
+When you make a phone call in German, start with names. The person answering gives theirs, you say *Hier ist …*, and the call ends with *Auf Wiederhören* or a quick *Tschüss*.
 
-On the phone there is no face to help. A few fixed phrases carry the call: who is speaking, who is wanted, and a number to call back. A bad line is normal and *Ich höre Sie schlecht* (I can hardly hear you) is as useful as any other sentence here.
+On the phone there is no face to help. A few fixed phrases carry the call: who is speaking, who you want, and a number to call you back on. A bad line is normal, so *Ich höre Sie schlecht* (I can hardly hear you) is as useful as any other sentence here.
 
 :::{admonition} When to use it
 :class: note
@@ -29,13 +29,13 @@ On the phone there is no face to help. A few fixed phrases carry the call: who i
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Lehmann, guten Tag. \| Lehmann speaking, hello.` | answering at work or on a landline, often the surname alone |
-| {stack}`Hier ist … \| This is …` | the caller's name, the usual way on the phone |
-| {stack}`Was kann ich für Sie tun? \| What can I do for you?` | said by the person answering at work |
-| {stack}`Kann ich bitte mit … sprechen? \| Could I speak to …, please?` | asks for someone |
-| {stack}`… ist gerade nicht da. \| … isn't here at the moment.` | the usual answer when someone is out |
-| {stack}`Können Sie mich zurückrufen? \| Can you call me back?` | asks for a call back |
-| {stack}`Auf Wiederhören! \| Goodbye!` | the goodbye in a formal call |
+| {stack}`Lehmann, guten Tag. \| Lehmann speaking, hello.` | You hear it, often just the surname, when someone answers at work or on a landline. |
+| {stack}`Hier ist … \| This is …` | Give your name this way. It's the usual way on the phone. |
+| {stack}`Was kann ich für Sie tun? \| What can I do for you?` | You hear it from the person answering at work. |
+| {stack}`Kann ich bitte mit … sprechen? \| Could I speak to …, please?` | Say it to ask for someone. |
+| {stack}`… ist gerade nicht da. \| … isn't here at the moment.` | You hear it when the person you want is out. |
+| {stack}`Können Sie mich zurückrufen? \| Can you call me back?` | Say it to ask for a call back. |
+| {stack}`Auf Wiederhören! \| Goodbye!` | Say it to end a formal call. |
 
 *Zurückrufen* (to call back) is a [separable verb](#a1-grammar-verbs-trennbare-verben). In a statement the *zurück* goes to the end,
 
@@ -45,7 +45,7 @@ Ich {verb}`rufe` Sie morgen {verb}`zurück`.
 : I'll call you back tomorrow.
 :::
 
-Numbers are read in small groups and names are often spelled, as in [Spell names and words aloud](#a1-how-to-spell-names-and-words-aloud).
+Read numbers out in small groups and spell names when needed, as in [Spell names and words aloud](#a1-how-to-spell-names-and-words-aloud).
 
 :::{culture-note}
 *Auf Wiedersehen* means "until we see each other again". On the phone, many Germans say *Auf Wiederhören*, "until we hear each other again", in formal calls. Friends and family just say *Tschüss*.
@@ -112,14 +112,14 @@ Vielen Dank. Auf Wiederhören!
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Hier ist die Mailbox von … \| This is the voicemail of …` | what a mobile's voicemail says first |
-| {stack}`Bitte sprechen Sie nach dem Ton. \| Please speak after the tone.` | the message starts after the beep |
-| {stack}`Hallo, hier ist … \| Hello, this is …` | the caller's name comes first, as in a call |
-| {stack}`Es geht um … \| It's about …` | the reason for the call |
-| {stack}`Bitte rufen Sie mich zurück. \| Please call me back.` | {bdg-light}`formal`; with *du*: *Ruf mich bitte zurück* |
-| {stack}`Ich rufe später noch einmal an. \| I'll call again later.` | when no call back is needed |
+| {stack}`Hier ist die Mailbox von … \| This is the voicemail of …` | You hear it first when you reach a mobile's voicemail. |
+| {stack}`Bitte sprechen Sie nach dem Ton. \| Please speak after the tone.` | Your message starts after the beep. |
+| {stack}`Hallo, hier ist … \| Hello, this is …` | Start your message with your name, as in a call. |
+| {stack}`Es geht um … \| It's about …` | Give the reason for the call. |
+| {stack}`Bitte rufen Sie mich zurück. \| Please call me back.` | {bdg-light}`formal` Ask for a call back. With *du*, say *Ruf mich bitte zurück*. |
+| {stack}`Ich rufe später noch einmal an. \| I'll call again later.` | Say it when you don't need a call back. |
 
-A mobile has a *Mailbox* and a landline an *Anrufbeantworter* (answering machine). A message follows the order of a call: name, reason, number, goodbye. The number is said slowly, in small groups, and often twice.
+A mobile has a *Mailbox* and a landline an *Anrufbeantworter* (answering machine). Leave your message in the order of a call: name, reason, number, goodbye. Say the number slowly, in small groups, and often twice.
 
 :::{audio-examples}
 :track: a1/how-to/make-a-phone-call-message
@@ -185,13 +185,13 @@ Bis dann, tschüss!
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich bin's. \| It's me.` | {bdg-light}`informal`, to someone who knows the voice |
-| {stack}`Hast du kurz Zeit? \| Have you got a minute?` | asks whether now is a good moment |
-| {stack}`Ich höre dich schlecht. \| I can hardly hear you.` | a bad line; with *Sie*: *Ich höre Sie schlecht* |
-| {stack}`Ich rufe dich zurück. \| I'll call you back.` | promises a call back |
-| {stack}`Bis später! / Tschüss! \| Talk later! / Bye!` | the usual goodbye with family and friends |
+| {stack}`Ich bin's. \| It's me.` | {bdg-light}`informal` Say it to someone who knows your voice. |
+| {stack}`Hast du kurz Zeit? \| Have you got a minute?` | Ask whether now is a good moment. |
+| {stack}`Ich höre dich schlecht. \| I can hardly hear you.` | Say it on a bad line. With *Sie*, say *Ich höre Sie schlecht*. |
+| {stack}`Ich rufe dich zurück. \| I'll call you back.` | Say it to promise a call back. |
+| {stack}`Bis später! / Tschüss! \| Talk later! / Bye!` | The usual goodbye with family and friends. |
 
-A mobile shows who is calling, so family answer with a name and go straight to the point.
+A mobile shows who is calling, so you can skip the introduction and go straight to the point.
 
 :::{audio-examples}
 :track: a1/how-to/make-a-phone-call-family
@@ -255,7 +255,7 @@ Tschüss, Mama!
 :::{admonition} Key points
 :class: note
 
-- The person answering gives a name. The caller says *Hier ist …* or *Ich bin's* to family.
+- The person answering gives a name. You say *Hier ist …* or *Ich bin's* to family.
 - *Kann ich bitte mit … sprechen?* asks for someone and *… ist gerade nicht da* is the usual answer when they are out.
 - *Können Sie mich zurückrufen?* asks for a call back. Numbers come in small groups.
 - A message on a *Mailbox* runs like a call: name, *Es geht um …*, number, goodbye.

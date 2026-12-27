@@ -14,7 +14,7 @@ myst:
 (a1-how-to-send-a-letter-or-parcel)=
 # Send a letter or parcel
 
-Sending a letter or a parcel from a German post office is a few short phrases: where it goes, how and for how much.
+When you send a letter or parcel from a German post office, you need a few phrases: where it goes, how and for how much.
 
 A post office in Germany is often a counter inside another shop, such as a newsagent or a supermarket. The phrases are the same everywhere. Most of them name the thing, *der Brief* (letter), *die Postkarte* (postcard) or *das Paket* (parcel), and the place it goes to.
 
@@ -28,13 +28,13 @@ A post office in Germany is often a counter inside another shop, such as a newsa
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich hätte gern eine Briefmarke für … \| I'd like a stamp for …` | the thing and the place: *für einen Brief nach Polen* |
-| {stack}`Was kostet ein Brief nach …? \| How much is a letter to …?` | the price depends on size, weight and place |
-| {stack}`Ich möchte … nach … schicken. \| I'd like to send … to …` | *schicken* goes to the end |
-| {stack}`… an … \| … to …` | *an* before a person: *eine Karte an meine Tante* |
-| {stack}`Per Einschreiben, bitte. \| By registered post, please.` | signed for on arrival |
-| {stack}`Wo kommt … hin? \| Where does … go?` | where to write or stick something |
-| {stack}`Wo ist der nächste Briefkasten? \| Where is the nearest postbox?` | postboxes in Germany are usually yellow |
+| {stack}`Ich hätte gern eine Briefmarke für … \| I'd like a stamp for …` | Name the thing and the place: *für einen Brief nach Polen*. |
+| {stack}`Was kostet ein Brief nach …? \| How much is a letter to …?` | The price depends on size, weight and place. |
+| {stack}`Ich möchte … nach … schicken. \| I'd like to send … to …` | *Schicken* goes to the end. |
+| {stack}`… an … \| … to …` | Use *an* before a person: *eine Karte an meine Tante*. |
+| {stack}`Per Einschreiben, bitte. \| By registered post, please.` | Use it when the recipient must sign for it on arrival. |
+| {stack}`Wo kommt … hin? \| Where does … go?` | Ask it to find where to write or stick something. |
+| {stack}`Wo ist der nächste Briefkasten? \| Where is the nearest postbox?` | Postboxes in Germany are usually yellow. |
 
 *Nach* goes before the name of a country or a town, *nach Polen*, *nach Hamburg*. *An* goes before a person. On the envelope, the *Empfänger* (recipient) usually goes on the right. The *Absender* (sender) goes at the top left or on the back. The *Briefmarke* (stamp) goes at the top right. A letter sent *per Einschreiben* (registered) is signed for when it arrives.
 
@@ -108,14 +108,14 @@ Das ist alles, danke.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich möchte ein Paket nach … schicken. \| I'd like to send a parcel to …` | the place after *nach* |
-| {stack}`Was kostet ein Paket nach …? \| How much is a parcel to …?` | the price depends on size and weight |
-| {stack}`Haben Sie auch Kartons? \| Do you have boxes too?` | many post offices sell them |
-| {stack}`Ich möchte ein Paket abholen. \| I'd like to collect a parcel.` | *abholen* stays in one piece after *möchte* |
-| {stack}`Die Karte war in meinem Briefkasten. \| The card was in my letterbox.` | *der Briefkasten* is also the letterbox at home |
-| {stack}`Kann ich hier ein Paket zurückschicken? \| Can I send a parcel back here?` | for returns from online shops |
+| {stack}`Ich möchte ein Paket nach … schicken. \| I'd like to send a parcel to …` | Put the place after *nach*. |
+| {stack}`Was kostet ein Paket nach …? \| How much is a parcel to …?` | The price depends on size and weight. |
+| {stack}`Haben Sie auch Kartons? \| Do you have boxes too?` | Ask it because many post offices sell them. |
+| {stack}`Ich möchte ein Paket abholen. \| I'd like to collect a parcel.` | *Abholen* stays in one piece after *möchte*. |
+| {stack}`Die Karte war in meinem Briefkasten. \| The card was in my letterbox.` | Say it to explain why you came. *Der Briefkasten* is also the letterbox at home. |
+| {stack}`Kann ich hier ein Paket zurückschicken? \| Can I send a parcel back here?` | Use it for returns from online shops. |
 
-*Ein Paket schicken* works like a letter: the place follows *nach*. A parcel that came while nobody was at home usually waits at a post office or a parcel shop. A card in the letterbox says where. *Abholen* (to collect) is a [separable verb](#a1-grammar-verbs-trennbare-verben), so in a plain statement the *ab* goes to the end.
+*Ein Paket schicken* works like a letter: the place follows *nach*. A parcel that came while you were out usually waits at a post office or a parcel shop. A card in your letterbox says where. *Abholen* (to collect) is a [separable verb](#a1-grammar-verbs-trennbare-verben), so in a plain statement the *ab* goes to the end.
 
 :::{ol-examples}
 :presenters: deniz
@@ -185,7 +185,7 @@ Vielen Dank, schönen Tag noch!
 
 ## Understanding staff
 
-At the counter the staff ask where the post is going and how it should go. *Ins Ausland* means "abroad". For a parcel to a country outside the EU they may ask what is inside. To collect a parcel, an ID is usually needed.
+At the counter the staff ask where the post is going and how it should go. *Ins Ausland* means "abroad". For a parcel to a country outside the EU they may ask what is inside. To collect a parcel, you usually need an ID.
 
 :::{audio-examples}
 :track: a1/how-to/send-a-letter-or-parcel-counter

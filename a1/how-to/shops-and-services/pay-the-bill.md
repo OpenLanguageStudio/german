@@ -5,7 +5,7 @@ skills: [a1-shops-and-services]
 myst:
   html_meta:
     description: "How to pay the bill in German: Wir würden gern zahlen, Zusammen oder getrennt? and Stimmt so, with the tip and paying by card or phone."
-    keywords: "paying the bill in german, wir würden gern zahlen, zusammen oder getrennt, stimmt so, tipping in germany, pay by card"
+    keywords: "pay the bill in german, wir würden gern zahlen, zusammen oder getrennt, stimmt so, tipping in germany, pay by card"
     "property=og:title": "Pay the bill"
     "property=og:description": "How to pay the bill in German: Wir würden gern zahlen, Zusammen oder getrennt? and Stimmt so, with the tip and paying by card or phone."
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (a1-how-to-pay-the-bill)=
 # Pay the bill
 
-Paying the bill in German, in a café or a restaurant, starts with *Zahlen, bitte* and ends with a few short answers.
+When you pay the bill in German, in a café or a restaurant, say *Zahlen, bitte* first and then give a few short answers.
 
-Guests ask for the bill and the staff usually take the money at the table. Two questions follow in most places: whether the table pays together or separately and whether by cash or card. The tip is usually not left on the table. It goes into the amount the guest names while paying.
+You ask for the bill and the staff usually take the money at the table. Two questions follow in most places: whether you pay together or separately and whether by cash or card. You don't usually leave the tip on the table. It goes into the amount you name while paying.
 
 :::{admonition} When to use it
 :class: note
@@ -29,15 +29,15 @@ Guests ask for the bill and the staff usually take the money at the table. Two q
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Wir würden gern zahlen. \| We'd like to pay.` | the polite request for a table; *zahlen* goes to the end |
-| {stack}`Ich würde gern zahlen. \| I'd like to pay.` | for one person |
-| {stack}`Ich möchte bitte zahlen. \| I'd like to pay, please.` | just as polite |
-| {stack}`Können wir bitte zahlen? \| Can we pay, please?` | a question works too |
-| {stack}`Die Rechnung, bitte. \| The bill, please.` | short and common |
-| {stack}`Zahlen, bitte. \| The bill, please.` | the shortest form |
-| {stack}`Zusammen, bitte. / Getrennt, bitte. \| Together, please. / Separately, please.` | one person pays for everyone, or each person pays for their own |
-| {stack}`Ich zahle … \| I'm paying for …` | when paying separately, each person names what they had |
-| {stack}`Ich lade dich ein. \| It's on me.` | paying for a friend; with *Sie*: *Ich lade Sie ein* |
+| {stack}`Wir würden gern zahlen. \| We'd like to pay.` | The polite request for a table. *Zahlen* goes to the end. |
+| {stack}`Ich würde gern zahlen. \| I'd like to pay.` | Use it for one person. |
+| {stack}`Ich möchte bitte zahlen. \| I'd like to pay, please.` | Just as polite. |
+| {stack}`Können wir bitte zahlen? \| Can we pay, please?` | A question works too. |
+| {stack}`Die Rechnung, bitte. \| The bill, please.` | Short and common. |
+| {stack}`Zahlen, bitte. \| The bill, please.` | The shortest form. |
+| {stack}`Zusammen, bitte. / Getrennt, bitte. \| Together, please. / Separately, please.` | Say *Zusammen* if one person pays for everyone. Say *Getrennt* if each person pays for their own. |
+| {stack}`Ich zahle … \| I'm paying for …` | When you pay separately, name what you had. |
+| {stack}`Ich lade dich ein. \| It's on me.` | Say it when you pay for a friend. With *Sie*, say *Ich lade Sie ein*. |
 
 *Wir würden gern zahlen* has the same shape as *Ich würde gern … nehmen* when [ordering](#a1-how-to-order-food-and-drink). *Würden gern* comes first and the verb goes to the end. *Zahlen* and *bezahlen* both mean "to pay" and both are common here.
 
@@ -47,7 +47,7 @@ Wir würden gern {verb}`zahlen`.
 : We'd like to pay.
 :::
 
-When each person pays for their own, they name it after *Ich zahle*. *Zahlen* takes the [accusative](#a1-grammar-cases-akkusativ), so a masculine drink or dish changes its article, and *der Kaffee* becomes *den Kaffee*.
+When each person pays for their own, name it after *Ich zahle*. *Zahlen* takes the [accusative](#a1-grammar-cases-akkusativ), so a masculine drink or dish changes its article, and *der Kaffee* becomes *den Kaffee*.
 
 :::{ol-examples}
 :presenters: arun
@@ -122,15 +122,15 @@ Das Essen war sehr gut, danke.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Machen Sie … \| Make it …` | the total with the tip: *Machen Sie fünfundzwanzig* |
-| {stack}`…, bitte. \| …, please.` | the same, shorter: *Fünfundzwanzig, bitte* |
-| {stack}`Stimmt so. \| Keep the change.` | all the change is the tip |
-| {stack}`Bar, bitte. / Mit Karte, bitte. \| Cash, please. / By card, please.` | the answers to *Bar oder mit Karte?* |
-| {stack}`Kann ich mit Karte zahlen? \| Can I pay by card?` | worth asking in a small café |
-| {stack}`Kann ich mit dem Handy zahlen? \| Can I pay with my phone?` | *das Handy* is the mobile phone |
-| {stack}`Kann ich eine Quittung haben? \| Can I have a receipt?` | a receipt for work |
+| {stack}`Machen Sie … \| Make it …` | Name the total with the tip: *Machen Sie fünfundzwanzig*. |
+| {stack}`…, bitte. \| …, please.` | The same, shorter: *Fünfundzwanzig, bitte*. |
+| {stack}`Stimmt so. \| Keep the change.` | Say it to make all the change the tip. |
+| {stack}`Bar, bitte. / Mit Karte, bitte. \| Cash, please. / By card, please.` | Your answers to *Bar oder mit Karte?* |
+| {stack}`Kann ich mit Karte zahlen? \| Can I pay by card?` | Worth asking in a small café. |
+| {stack}`Kann ich mit dem Handy zahlen? \| Can I pay with my phone?` | *Das Handy* is the mobile phone. |
+| {stack}`Kann ich eine Quittung haben? \| Can I have a receipt?` | Ask for one if you need a receipt for work. |
 
-The guest names the total with the tip and the staff take that amount. For a bill of €23.80, *Machen Sie fünfundzwanzig* means "take 25 euros". With a card the guest names the total before paying, so the server can type it in. Many places let guests pay by card or by phone now, but some small cafés and bars still take cash only.
+You name the total with the tip and the staff take that amount. For a bill of €23.80, *Machen Sie fünfundzwanzig* means "take 25 euros". With a card, name the total before paying, so the server can type it in. Many places let you pay by card or by phone now, but some small cafés and bars still take cash only.
 
 :::{ol-examples}
 :presenters: sam

@@ -5,7 +5,7 @@ skills: [a1-get-things-done]
 myst:
   html_meta:
     description: "How to make and answer requests in German: Können Sie mir helfen?, Kannst du …?, bitte, and the replies Ja, gern and Tut mir leid."
-    keywords: "polite requests in german, können sie mir helfen, kannst du, bitte, ja gern, tut mir leid"
+    keywords: "make a polite request in german, können sie mir helfen, kannst du, bitte, ja gern, tut mir leid"
     "property=og:title": "Make and answer requests"
     "property=og:description": "How to make and answer requests in German: Können Sie mir helfen?, Kannst du …?, bitte, and the replies Ja, gern and Tut mir leid."
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (a1-how-to-make-and-answer-requests)=
 # Make and answer requests
 
-Polite requests in German are mostly questions with *können* (can) and a *bitte*. The answer is a quick yes, such as *Ja, gern*, or a no that starts with *Tut mir leid*.
+When you make a polite request in German, ask a question with *können* (can) and a *bitte*. The answer is a quick yes, such as *Ja, gern*, or a no that starts with *Tut mir leid*.
 
-As in English, a request sounds friendlier as a question than as an order. Who is being asked decides the question. Strangers and staff get *Können Sie …?*, as in *Können Sie mir helfen?*, and friends and family get *Kannst du …?* [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers the choice.
+As in English, a request sounds friendlier as a question than as an order. Who you're asking decides the question. Use *Können Sie …?* with strangers and staff, as in *Können Sie mir helfen?* Use *Kannst du …?* with friends and family. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers the choice.
 
 :::{admonition} When to use it
 :class: note
@@ -29,11 +29,11 @@ As in English, a request sounds friendlier as a question than as an order. Who i
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Können Sie bitte …? \| Could you …, please?` | the usual polite request |
-| {stack}`Könnten Sie bitte …? \| Could you …, please?` | even softer; common with strangers and at work |
-| {stack}`Können Sie mir helfen? \| Can you help me?` | *mir* means "me": *helfen* takes the dative |
-| {stack}`Haben Sie …? \| Do you have …?` | for a thing, such as a pen or a charger |
-| {stack}`Entschuldigung, … \| Excuse me, …` | opens a request to a stranger |
+| {stack}`Können Sie bitte …? \| Could you …, please?` | The usual polite request. |
+| {stack}`Könnten Sie bitte …? \| Could you …, please?` | Even softer. Use it with strangers and at work. |
+| {stack}`Können Sie mir helfen? \| Can you help me?` | *Mir* means "me": *helfen* takes the dative. |
+| {stack}`Haben Sie …? \| Do you have …?` | Use it to ask for a thing, such as a pen or a charger. |
+| {stack}`Entschuldigung, … \| Excuse me, …` | Say it to open a request to a stranger. |
 
 *Können* is a [modal verb](#a1-grammar-verbs-modalverben). It comes first in the question and the verb for the action goes to the very end. *Bitte* can sit almost anywhere in the middle. With friends the question keeps its shape and only the verb form and the word for "you" change:
 
@@ -121,10 +121,10 @@ Das ist sehr nett, danke.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Kannst du bitte …? \| Can you …, please?` | the *du* form of the polite request |
-| {stack}`Kannst du mal …? \| Can you …?` | *mal* makes it light and casual |
-| {stack}`Machst du bitte …? \| Will you …, please?` | a plain question in the present; normal with family and friends |
-| {stack}`Gib mir bitte … \| Pass me …, please.` | an instruction with *bitte*: friendly at home, too direct for strangers |
+| {stack}`Kannst du bitte …? \| Can you …, please?` | The *du* form of the polite request. |
+| {stack}`Kannst du mal …? \| Can you …?` | *Mal* makes it light and casual. |
+| {stack}`Machst du bitte …? \| Will you …, please?` | A plain question in the present. Use it with family and friends. |
+| {stack}`Gib mir bitte … \| Pass me …, please.` | An instruction with *bitte*. It's friendly at home but too direct for strangers. |
 
 The short instruction is the *du* form of [the imperative](#a1-grammar-verbs-imperativ). With *bitte* it is a normal request at home and at the table.
 
@@ -189,13 +189,13 @@ Danke, das ist lieb von dir.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ja, gern. \| Yes, gladly.` | the friendliest yes |
-| {stack}`Natürlich. / Klar. \| Of course. / Sure.` | *klar* is informal |
-| {stack}`Kein Problem. \| No problem.` | for small favours |
-| {stack}`Tut mir leid, … \| I'm sorry, …` | starts a no, followed by a short reason |
-| {stack}`Leider nicht. \| I'm afraid not.` | *leider* (unfortunately) softens a no |
+| {stack}`Ja, gern. \| Yes, gladly.` | The friendliest yes. |
+| {stack}`Natürlich. / Klar. \| Of course. / Sure.` | *Klar* is informal. |
+| {stack}`Kein Problem. \| No problem.` | Say it for small favours. |
+| {stack}`Tut mir leid, … \| I'm sorry, …` | Start a no with it, then give a short reason. |
+| {stack}`Leider nicht. \| I'm afraid not.` | *Leider* (unfortunately) softens a no. |
 
-A no usually comes with a reason, even a small one, so that it stays friendly.
+Give a reason with your no, even a small one, so that it stays friendly.
 
 :::{audio-examples}
 :track: a1/how-to/make-and-answer-requests-answers

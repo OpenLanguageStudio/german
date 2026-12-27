@@ -5,7 +5,7 @@ skills: [a1-shops-and-services]
 myst:
   html_meta:
     description: "How to order food and drink in German: Ich hätte gern …, Ich möchte …, Ich würde gern … nehmen and Einen …, bitte, in a café or a restaurant."
-    keywords: "ordering food in german, ich hätte gern, ich möchte, ich würde gern nehmen, einen kaffee bitte, zum mitnehmen"
+    keywords: "order food in german, ich hätte gern, ich möchte, ich würde gern nehmen, einen kaffee bitte, zum mitnehmen"
     "property=og:title": "Order food and drink"
     "property=og:description": "How to order food and drink in German: Ich hätte gern …, Ich möchte …, Ich würde gern … nehmen and Einen …, bitte, in a café or a restaurant."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a1-how-to-order-food-and-drink)=
 # Order food and drink
 
-Ordering food in German, in a café or a restaurant, runs on polite phrases. *Ich hätte gern …* and *Ich möchte …* work everywhere.
+When you order food in German, in a café or a restaurant, use polite phrases. *Ich hätte gern …* and *Ich möchte …* work everywhere.
 
 The staff ask most of the questions, so ordering is mostly answering them. The questions usually come in the same order: something to drink, something to eat, whether it tastes good, whether anything else is wanted. Restaurants use *Sie*. In many cafés, above all with regulars and young people, staff say *du*, and the questions change only in their endings.
 
@@ -29,15 +29,15 @@ The staff ask most of the questions, so ordering is mostly answering them. The q
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ich hätte gern … \| I'd like …` | the most common polite way to order |
-| {stack}`Ich möchte … \| I'd like …` | just as polite |
-| {stack}`Ich würde gern … nehmen. \| I'd like to have …` | also common; *nehmen* goes to the end |
-| {stack}`Einen …, bitte. \| A …, please.` | the shortest order: the thing alone, then *bitte* |
-| {stack}`Für mich …, bitte. \| … for me, please.` | ordering at a table of several |
-| {stack}`Ich nehme … \| I'll have …` | more direct; common once the choice is made |
-| {stack}`Noch ein …, bitte. \| Another …, please.` | a second drink of the same kind: *Noch ein Bier, bitte* |
-| {stack}`Noch mal das Gleiche, bitte. \| The same again, please.` | a second round for the table |
-| {stack}`Zum Mitnehmen. / Für hier. \| To take away. / To have here.` | in cafés and bakeries |
+| {stack}`Ich hätte gern … \| I'd like …` | The most common polite way to order. |
+| {stack}`Ich möchte … \| I'd like …` | Just as polite. |
+| {stack}`Ich würde gern … nehmen. \| I'd like to have …` | Also common. *Nehmen* goes to the end. |
+| {stack}`Einen …, bitte. \| A …, please.` | The shortest order: say the thing, then *bitte*. |
+| {stack}`Für mich …, bitte. \| … for me, please.` | Use it when you order at a table of several. |
+| {stack}`Ich nehme … \| I'll have …` | More direct. Use it once you've made your choice. |
+| {stack}`Noch ein …, bitte. \| Another …, please.` | Use it for a second drink of the same kind: *Noch ein Bier, bitte*. |
+| {stack}`Noch mal das Gleiche, bitte. \| The same again, please.` | Use it for a second round for the table. |
+| {stack}`Zum Mitnehmen. / Für hier. \| To take away. / To have here.` | Say it in cafés and bakeries. |
 
 *Haben*, *möchten* and *nehmen* all take the [accusative](#a1-grammar-cases-akkusativ), and so does the short order with *bitte*. A {term}`masculine` dish or drink changes its article. *Der Kaffee* becomes *einen Kaffee* and *der Fisch* becomes *den Fisch*.
 
@@ -139,19 +139,19 @@ Das ist alles, danke.
 
 ## Asking about the food
 
-Before ordering, one short question about a dish is often enough. Most start with *Ist …?*, *Gibt es …?* or *Haben Sie …?* An allergy is best said before ordering, so the staff can check the dish.
+Before you order, one short question about a dish is often enough. Most start with *Ist …?*, *Gibt es …?* or *Haben Sie …?* Say an allergy before you order, so the staff can check the dish.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Gibt es …? \| Is there …?` | *es gibt* asks what the kitchen has |
-| {stack}`Haben Sie …? \| Do you have …?` | for something not on the menu |
-| {stack}`Ist … vegetarisch? \| Is … vegetarian?` | the dish with its article: *Ist der Salat …?* |
-| {stack}`Ist da … drin? \| Is there … in it?` | *drin* means "in it"; works for any ingredient |
-| {stack}`Was können Sie empfehlen? \| What can you recommend?` | lets the staff choose |
-| {stack}`Ich habe eine Allergie gegen … \| I'm allergic to …` | with the noun *Allergie* |
-| {stack}`Ich bin allergisch gegen … \| I'm allergic to …` | with the adjective *allergisch*; both are common |
-| {stack}`Ist das glutenfrei? \| Is that gluten-free?` | *-frei* means "without" |
-| {stack}`Ohne …, bitte. \| Without …, please.` | leaves an ingredient out |
+| {stack}`Gibt es …? \| Is there …?` | Use it to ask what the kitchen has. |
+| {stack}`Haben Sie …? \| Do you have …?` | Use it to ask for something not on the menu. |
+| {stack}`Ist … vegetarisch? \| Is … vegetarian?` | Add the dish with its article: *Ist der Salat …?* |
+| {stack}`Ist da … drin? \| Is there … in it?` | *Drin* means "in it". It works for any ingredient. |
+| {stack}`Was können Sie empfehlen? \| What can you recommend?` | Say it to let the staff choose. |
+| {stack}`Ich habe eine Allergie gegen … \| I'm allergic to …` | Use the noun *Allergie*. |
+| {stack}`Ich bin allergisch gegen … \| I'm allergic to …` | Use the adjective *allergisch*. Both are common. |
+| {stack}`Ist das glutenfrei? \| Is that gluten-free?` | *-frei* means "without". |
+| {stack}`Ohne …, bitte. \| Without …, please.` | Use it to leave an ingredient out. |
 
 :::{audio-examples}
 :track: a1/how-to/order-food-and-drink-questions

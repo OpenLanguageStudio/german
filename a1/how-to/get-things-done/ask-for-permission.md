@@ -5,7 +5,7 @@ skills: [a1-get-things-done]
 myst:
   html_meta:
     description: "How to ask for permission in German: Darf ich …?, Kann ich …?, Darf man hier …? and the answers Ja, bitte and Lieber nicht."
-    keywords: "asking for permission in german, darf ich, kann ich, darf man, ja bitte, lieber nicht"
+    keywords: "ask for permission in german, darf ich, kann ich, darf man, ja bitte, lieber nicht"
     "property=og:title": "Ask for permission"
     "property=og:description": "How to ask for permission in German: Darf ich …?, Kann ich …?, Darf man hier …? and the answers Ja, bitte and Lieber nicht."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a1-how-to-ask-for-permission)=
 # Ask for permission
 
-Asking for permission in German mostly starts with *Darf ich …?* (May I …?). Among friends, *Kann ich …?* is just as common.
+When you ask for permission in German, you mostly start with *Darf ich …?* (May I …?). Among friends, *Kann ich …?* is just as common.
 
 *Darf ich …?* asks the other person whether something is all right with them. *Darf man hier …?* asks about a rule: whether something is allowed in a place. Both use *dürfen*, a [modal verb](#a1-grammar-verbs-modalverben), so the verb for the action goes to the very end.
 
@@ -32,11 +32,11 @@ Asking for permission in German mostly starts with *Darf ich …?* (May I …?).
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Darf ich …? \| May I …?` | the polite way, to strangers, staff and colleagues |
-| {stack}`Darf ich kurz …? \| May I quickly …?` | *kurz* (briefly) makes the request smaller |
-| {stack}`Darf ich Sie etwas fragen? \| May I ask you something?` | opens a question to a stranger or at work |
-| {stack}`Kann ich …? \| Can I …?` | more casual; common in shops and at work too |
-| {stack}`Darf man hier …? \| Is it allowed to … here?` | asks about a rule, not about the person |
+| {stack}`Darf ich …? \| May I …?` | The polite way. Use it with strangers, staff and colleagues. |
+| {stack}`Darf ich kurz …? \| May I quickly …?` | *Kurz* (briefly) makes your request smaller. |
+| {stack}`Darf ich Sie etwas fragen? \| May I ask you something?` | Use it to open a question to a stranger or at work. |
+| {stack}`Kann ich …? \| Can I …?` | More casual. Use it in shops and at work too. |
+| {stack}`Darf man hier …? \| Is it allowed to … here?` | Use it to ask about a rule, not about the person. |
 
 The question opens with *darf* and the action verb closes it:
 
@@ -110,10 +110,10 @@ Danke schön.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Kann ich …? \| Can I …?` | the usual way among friends and family |
-| {stack}`Kann ich mal …? \| Can I …?` | *mal* makes it light and casual |
-| {stack}`Darf ich …? \| May I …?` | also fine with friends; sounds a little more careful |
-| {stack}`…, ist das okay? \| …, is that okay?` | first says what one wants to do, then asks |
+| {stack}`Kann ich …? \| Can I …?` | The usual way with friends and family. |
+| {stack}`Kann ich mal …? \| Can I …?` | *Mal* makes it light and casual. |
+| {stack}`Darf ich …? \| May I …?` | Also fine with friends. It sounds a little more careful. |
+| {stack}`…, ist das okay? \| …, is that okay?` | First say what you want to do, then ask. |
 
 With *du*, the word for "your" is *dein* instead of *Ihr*, and the question stays the same.
 
@@ -172,12 +172,12 @@ Danke, das ist lieb.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Ja, bitte. \| Yes, go ahead.` | the usual yes to *Darf ich …?* |
-| {stack}`Ja, natürlich. / Klar. \| Yes, of course. / Sure.` | *klar* is informal |
-| {stack}`Ja, aber nur kurz. \| Yes, but only briefly.` | a yes with a limit |
-| {stack}`Nein, lieber nicht. \| I'd rather you didn't.` | a gentle no; *lieber* means "rather" |
-| {stack}`Das geht leider nicht. \| I'm afraid that's not possible.` | a polite, firm no |
-| {stack}`Hier darf man nicht … \| … isn't allowed here.` | states the rule; *nicht* goes before the action verb |
+| {stack}`Ja, bitte. \| Yes, go ahead.` | The usual yes to *Darf ich …?* |
+| {stack}`Ja, natürlich. / Klar. \| Yes, of course. / Sure.` | *Klar* is informal. |
+| {stack}`Ja, aber nur kurz. \| Yes, but only briefly.` | Say it to give a yes with a limit. |
+| {stack}`Nein, lieber nicht. \| I'd rather you didn't.` | A gentle no. *Lieber* means "rather". |
+| {stack}`Das geht leider nicht. \| I'm afraid that's not possible.` | A polite, firm no. |
+| {stack}`Hier darf man nicht … \| … isn't allowed here.` | Use it to state the rule. *Nicht* goes before the action verb. |
 
 *Ja, bitte* here means "yes, go ahead", not "yes, please". A no usually comes with a short reason, as with any [request](#a1-how-to-make-and-answer-requests).
 
