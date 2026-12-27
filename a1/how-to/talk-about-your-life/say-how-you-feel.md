@@ -14,9 +14,9 @@ myst:
 (a1-how-to-say-how-you-feel)=
 # Say how you feel
 
-*Wie geht's?* is how are you in German, and an honest answer often goes beyond *gut*. Moods, tiredness, illness and pain each have a short pattern of their own.
+*Wie geht's?* is how are you in German and an honest answer often goes beyond *gut*. Moods, tiredness, illness and pain each have a short pattern of their own.
 
-The everyday question and its answers are fixed phrases with *es geht* (it goes): *Wie geht es Ihnen?* asks, and *Mir geht es gut* answers. A mood, an illness or a pain then takes *sein*, *haben* or *tut weh*, and English *I'm* does not always tell which one.
+The everyday question and its answers are fixed phrases with *es geht* (it goes): *Wie geht es Ihnen?* asks and *Mir geht es gut* answers. A mood, an illness or a pain then takes *sein*, *haben* or *tut weh*, and English *I'm* does not always tell which one.
 
 :::{admonition} When to use it
 :class: note
@@ -36,7 +36,7 @@ The everyday question and its answers are fixed phrases with *es geht* (it goes)
 | {stack}`Nicht so gut. \| Not so good.` | the usual way to say *bad* |
 | {stack}`Was ist los? \| What's wrong?` | the question after a bad answer |
 
-*Wie geht es Ihnen?* is the formal question, and *Wie geht's?* the everyday one. The answer turns *ich* into *mir*, the {term}`dative <dative case>` of *ich*: *Mir geht es gut*. [Personal pronouns](#a1-grammar-pronouns-personalpronomen) explains the form.
+*Wie geht es Ihnen?* is the formal question and *Wie geht's?* the everyday one. The answer turns *ich* into *mir*, the {term}`dative <dative case>` of *ich*: *Mir geht es gut*. [Personal pronouns](#a1-grammar-pronouns-personalpronomen) explains the form.
 
 :::::{tab-set}
 
@@ -217,17 +217,17 @@ Gute Besserung!
 :::{admonition} Key points
 :class: note
 
-- *Wie geht es Ihnen?* and *Wie geht's?* ask, and *Mir geht es gut* or *Nicht so gut* answers.
+- *Wie geht es Ihnen?* and *Wie geht's?* ask and *Mir geht es gut* or *Nicht so gut* answers.
 - A mood takes *sein*: *Ich bin müde.* Hunger, a temperature and pain take *haben*: *Ich habe Kopfschmerzen.*
 - A body part takes *tut weh*: *Mein Kopf tut weh.*
-- *Mir ist kalt* says "I'm cold", and *Gute Besserung!* answers anyone who is ill.
+- *Mir ist kalt* says "I'm cold" and *Gute Besserung!* answers anyone who is ill.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Answering *Wie geht's?* with *Ich bin gut*: how someone is takes *es geht* with *mir*, and *Ich bin gut* means "I'm good at it". It is **Mir geht es gut.**
-- Saying *Ich bin kalt* for feeling cold: feeling cold or warm takes *mir*, and *Ich bin kalt* sounds like "I'm a cold person". It is **Mir ist** kalt.
+- Answering *Wie geht's?* with *Ich bin gut*: how someone is takes *es geht* with *mir* and *Ich bin gut* means "I'm good at it". It is **Mir geht es gut.**
+- Saying *Ich bin kalt* for feeling cold: feeling cold or warm takes *mir* and *Ich bin kalt* sounds like "I'm a cold person". It is **Mir ist** kalt.
 - Keeping *du* in *Wie geht es …?*: the question takes the [dative](#a1-grammar-pronouns-personalpronomen), like *mir* in the answer. It is Wie geht es **dir**?
 :::
 

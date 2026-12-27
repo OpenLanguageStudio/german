@@ -122,7 +122,7 @@ Nein, sie ist noch in der Schule.
 | {stack}`links / rechts / hier / dort \| left / right / here / there` | no article at all |
 | {stack}`nicht weit \| not far` | the answer to *Ist das weit?* |
 
-The same place phrases place shops and stops. *Es gibt* (there is) says that a shop or a stop exists nearby, and [*Es gibt*](#a1-grammar-other-es-gibt) covers it in full. Here a bakery is placed with *neben*, and a pharmacy with *es gibt*:
+The same place phrases place shops and stops. *Es gibt* (there is) says that a shop or a stop exists nearby and [*Es gibt*](#a1-grammar-other-es-gibt) covers it in full. Here a bakery is placed with *neben* and a pharmacy with *es gibt*:
 
 :::{ol-examples}
 :presenters: deniz

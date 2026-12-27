@@ -16,7 +16,7 @@ myst:
 
 Making suggestions in German usually means using *wir* or *uns*: *Wollen wir ins Kino gehen?* The other person agrees with *Gute Idee!* or offers something else with *lieber*.
 
-A suggestion includes the speaker, so most forms say "we" or "us". The softest way is a wish: *Ich würde gern an den Kanal gehen*, and the other person can join in or not.
+A suggestion includes the speaker, so most forms say "we" or "us". The softest way is a wish: *Ich würde gern an den Kanal gehen*. The other person can join in or not.
 
 :::{admonition} When to use it
 :class: note
@@ -37,7 +37,7 @@ A suggestion includes the speaker, so most forms say "we" or "us". The softest w
 | {stack}`Ich würde gern … \| I'd like to …` | a wish the other person can join |
 | {stack}`Hast du eine Idee? \| Do you have any ideas?` | asks the other person to suggest |
 
-*Wollen wir …?* and *Sollen wir …?* use [modal verbs](#a1-grammar-verbs-modalverben), so the main verb goes to the end. *Gehen wir …?* puts the verb first, then *wir*, and works with any verb. *Lass uns …* is the closest to let's in German, and its main verb goes to the end too. For example,
+*Wollen wir …?* and *Sollen wir …?* use [modal verbs](#a1-grammar-verbs-modalverben), so the main verb goes to the end. *Gehen wir …?* puts the verb first, then *wir*, and works with any verb. *Lass uns …* is the closest to let's in German and its main verb goes to the end too. For example,
 
 :::{ol-examples}
 :presenters: max

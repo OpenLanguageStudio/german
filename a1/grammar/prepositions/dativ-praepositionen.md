@@ -40,7 +40,7 @@ Wir essen mit de{article}`n` Kinder{noun}`n`.
 
 ## Choosing the article
 
-The article after a dative preposition depends on the {term}`gender` of the noun that follows, or on the {term}`plural`. Next to the {term}`nominative <nominative case>`, every column changes:
+The article after a dative preposition depends on the {term}`gender` of the noun that follows or on the {term}`plural`. Next to the {term}`nominative <nominative case>`, every column changes:
 
 | Definite article | Masculine | Feminine | Neuter | Plural |
 |---|---|---|---|---|
@@ -52,7 +52,7 @@ The article after a dative preposition depends on the {term}`gender` of the noun
 | Nominative | ein | eine | ein | – |
 | Dative | **einem** | **einer** | **einem** | – |
 
-Three of the prepositions join with the article into one word, a {term}`contraction`. *Zu dem* becomes *zum* and *zu der* becomes *zur*. *Bei dem* becomes *beim*, and *von dem* becomes *vom*. Everyday German uses the short form: *zum Arzt*, *zur Schule*, *beim Arzt*, *vom Markt*. *Seit* is a time word and is taught with the [temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen), together with *nach* in the sense of "after". The [dative prepositions](#a1-vocabulary-dative-prepositions-1) are also drilled in a vocabulary pack.
+Three of the prepositions join with the article into one word, a {term}`contraction`. *Zu dem* becomes *zum* and *zu der* becomes *zur*. *Bei dem* becomes *beim* and *von dem* becomes *vom*. Everyday German uses the short form: *zum Arzt*, *zur Schule*, *beim Arzt*, *vom Markt*. *Seit* is a time word and is taught with the [temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen), together with *nach* in the sense of "after". The [dative prepositions](#a1-vocabulary-dative-prepositions-1) are also drilled in a vocabulary pack.
 
 ## *zu & nach*
 
@@ -62,7 +62,7 @@ Three of the prepositions join with the article into one word, a {term}`contract
 *Zu* means "to" and goes to a person, a shop or a building: *zu Lukas*, *zum Arzt*, *zur Post*. *Nach* means "to" before a city or a country: *nach Berlin*, *nach Italien*. It is also used in *nach Hause* "home". These are the words to [ask for and give directions](#a1-how-to-ask-for-and-give-directions) and to [buy a ticket](#a1-how-to-buy-a-ticket).
 
 :::{important}
-*Nach Hause* is where someone goes, and *zu Hause* is where someone is: *Ich fahre nach Hause*, *Ich bin zu Hause*.
+*Nach Hause* is where someone goes and *zu Hause* is where someone is: *Ich fahre nach Hause*, *Ich bin zu Hause*.
 :::
 
 :::{audio-examples}
@@ -126,7 +126,7 @@ Ich bin zu Hause.
 :::{subtitle} from
 :::
 
-*Aus* means "from" or "out of". It names the country or the town someone comes from, and the place something comes out of: *aus Polen*, *aus dem Haus*. *Von* means "from" a person, a place or an activity: *von meiner Tochter*, *von der Arbeit*, *vom Markt*. *Ich komme aus …* is the way to say where someone is from when they [introduce themselves](#a1-how-to-introduce-yourself).
+*Aus* means "from" or "out of". It names the country or the town someone comes from and the place something comes out of: *aus Polen*, *aus dem Haus*. *Von* means "from" a person, a place or an activity: *von meiner Tochter*, *von der Arbeit*, *vom Markt*. *Ich komme aus …* is the way to say where someone is from when they [introduce themselves](#a1-how-to-introduce-yourself).
 
 :::{audio-examples}
 :track: a1/grammar/praepositionen-mit-kasus-aus-von

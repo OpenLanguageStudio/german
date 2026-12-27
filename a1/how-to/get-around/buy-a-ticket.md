@@ -16,7 +16,7 @@ myst:
 
 Buying a train ticket in German starts with the destination: *Ich hätte gern eine Fahrkarte nach Hamburg.* The questions that follow are about one way or return, the day, the price and how to pay.
 
-At a counter the conversation keeps the same order almost every time. The person selling asks *Einfach oder hin und zurück?* (one way or return?) and then when. The price comes next, and the ticket last. Knowing the order makes each question easier to catch. Machines and apps usually ask similar questions on a screen.
+At a counter the conversation keeps the same order almost every time. The person selling asks *Einfach oder hin und zurück?* (one way or return?) and then when. The price comes next and the ticket last. Knowing the order makes each question easier to catch. Machines and apps usually ask similar questions on a screen.
 
 :::{admonition} When to use it
 :class: note
@@ -50,10 +50,10 @@ Ich hätte gern {article}`eine` Fahrkarte nach Hamburg.
 : I'd like a ticket to Hamburg.
 :::
 
-*Fahrkarte* and *Ticket* are both everyday German, and *Fahrschein* is a word on many machines.
+*Fahrkarte* and *Ticket* are both everyday German and *Fahrschein* is a word on many machines.
 
 :::{culture-note}
-In some cities, a paper ticket has to be stamped (*entwerten*) in a small machine on the platform or in the bus before the trip. Tickets from a machine or a phone are often valid at once. The ticket or the machine says which applies, and an unstamped ticket that needed a stamp can count as no ticket.
+In some cities, a paper ticket has to be stamped (*entwerten*) in a small machine on the platform or in the bus before the trip. Tickets from a machine or a phone are often valid at once. The ticket or the machine says which applies and an unstamped ticket that needed a stamp can count as no ticket.
 :::
 
 :::{audio-examples}
@@ -196,7 +196,7 @@ Gute Reise!
 
 - *Ich hätte gern eine Fahrkarte nach …* and *Ich möchte eine Fahrkarte nach …* are the polite ways to ask. *Eine Fahrkarte nach …, bitte* is the shortest.
 - The first question back is *Einfach oder hin und zurück?* (one way or return?).
-- *Was kostet das?* asks the price, and *Kann ich mit Karte zahlen?* the way to pay.
+- *Was kostet das?* asks the price and *Kann ich mit Karte zahlen?* the way to pay.
 - In town, an *Einzelfahrschein* is one journey and a *Tageskarte* covers the whole day.
 :::
 

@@ -31,7 +31,7 @@ A text message asking a favour in German has to be clear enough to act on and sh
 ## Example: Pickup from football practice
 
 :::{scene}
-Lina is still at work, and her daughter Lana's bike is broken. Football practice ends at five, so Lina writes to her husband Tobias.
+Lina is still at work and her daughter Lana's bike is broken. Football practice ends at five, so Lina writes to her husband Tobias.
 :::
 
 Lina's first message holds everything Tobias needs: who, where and when. Tobias answers yes, says what he will do and offers more with *Soll ich …?*. Lina's last message thanks him and says when she will be home.
@@ -64,7 +64,7 @@ Ja, super! Vielen Dank, du bist der Beste. Ich bin um sechs zu Hause.
 :class: note
 
 - *Kannst du mir helfen?* first, then the situation in one sentence.
-- The request with *vielleicht*, and every fact the friend needs.
+- The request with *vielleicht* and every fact the friend needs.
 - Saying yes is short: *Klar, kein Problem!*
 :::
 

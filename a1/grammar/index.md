@@ -47,7 +47,7 @@ Gender, plurals and the personal pronouns *ich*, *du*, *er*, *sie*.
 :link: adjektive
 :link-type: doc
 
-Adjectives after *sein*, and the words *sehr*, *zu* and *nicht*.
+Adjectives after *sein* and the words *sehr*, *zu* and *nicht*.
 :::
 
 :::{grid-item-card} Verbs
@@ -75,7 +75,7 @@ Word order, questions, negation and conjunctions.
 :link: cases/index
 :link-type: doc
 
-What a case is, and the nominative, accusative and dative.
+What a case is and the nominative, accusative and dative.
 :::
 
 :::{grid-item-card} Prepositions

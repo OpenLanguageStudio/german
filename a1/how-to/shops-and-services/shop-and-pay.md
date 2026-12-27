@@ -16,7 +16,7 @@ myst:
 
 Shopping in German comes down to a short exchange: what something costs, how much is wanted, and how to pay. It sounds much the same at a market stall, a bakery or a supermarket till.
 
-Two people share the work, and who leads changes along the way. At the counter the customer asks about prices and orders, with *Ich hätte gern …* or *Ich nehme …*. At the till the staff ask the questions. The customer only has to answer them, mostly with a word or two.
+Two people share the work and who leads changes along the way. At the counter the customer asks about prices and orders, with *Ich hätte gern …* or *Ich nehme …*. At the till the staff ask the questions. The customer only has to answer them, mostly with a word or two.
 
 :::{admonition} When to use it
 :class: note

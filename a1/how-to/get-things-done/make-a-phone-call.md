@@ -16,7 +16,7 @@ myst:
 
 Making a phone call in German starts with names. The person answering gives theirs, the caller says *Hier ist …*, and the call ends with *Auf Wiederhören* or a quick *Tschüss*.
 
-On the phone there is no face to help. A few fixed phrases carry the call: who is speaking, who is wanted, and a number to call back. A bad line is normal, and *Ich höre Sie schlecht* (I can hardly hear you) is as useful as any other sentence here.
+On the phone there is no face to help. A few fixed phrases carry the call: who is speaking, who is wanted, and a number to call back. A bad line is normal and *Ich höre Sie schlecht* (I can hardly hear you) is as useful as any other sentence here.
 
 :::{admonition} When to use it
 :class: note
@@ -45,7 +45,7 @@ Ich {verb}`rufe` Sie morgen {verb}`zurück`.
 : I'll call you back tomorrow.
 :::
 
-Numbers are read in small groups, and names are often spelled, as in [Spell names and words aloud](#a1-how-to-spell-names-and-words-aloud).
+Numbers are read in small groups and names are often spelled, as in [Spell names and words aloud](#a1-how-to-spell-names-and-words-aloud).
 
 :::{culture-note}
 *Auf Wiedersehen* means "until we see each other again". On the phone, many Germans say *Auf Wiederhören*, "until we hear each other again", in formal calls. Friends and family just say *Tschüss*.
@@ -119,7 +119,7 @@ Vielen Dank. Auf Wiederhören!
 | {stack}`Bitte rufen Sie mich zurück. \| Please call me back.` | {bdg-light}`formal`; with *du*: *Ruf mich bitte zurück* |
 | {stack}`Ich rufe später noch einmal an. \| I'll call again later.` | when no call back is needed |
 
-A mobile has a *Mailbox*, and a landline an *Anrufbeantworter* (answering machine). A message follows the order of a call: name, reason, number, goodbye. The number is said slowly, in small groups, and often twice.
+A mobile has a *Mailbox* and a landline an *Anrufbeantworter* (answering machine). A message follows the order of a call: name, reason, number, goodbye. The number is said slowly, in small groups, and often twice.
 
 :::{audio-examples}
 :track: a1/how-to/make-a-phone-call-message
@@ -175,7 +175,7 @@ Ich rufe später noch einmal an.
 : I'll call again later.
 
 Vielen Dank und auf Wiederhören.
-: Thank you very much, and goodbye.
+: Thank you very much and goodbye.
 
 Bis dann, tschüss!
 : See you, bye!
@@ -255,8 +255,8 @@ Tschüss, Mama!
 :::{admonition} Key points
 :class: note
 
-- The person answering gives a name. The caller says *Hier ist …*, or *Ich bin's* to family.
-- *Kann ich bitte mit … sprechen?* asks for someone, and *… ist gerade nicht da* is the usual answer when they are out.
+- The person answering gives a name. The caller says *Hier ist …* or *Ich bin's* to family.
+- *Kann ich bitte mit … sprechen?* asks for someone and *… ist gerade nicht da* is the usual answer when they are out.
 - *Können Sie mich zurückrufen?* asks for a call back. Numbers come in small groups.
 - A message on a *Mailbox* runs like a call: name, *Es geht um …*, number, goodbye.
 - Formal calls end with *Auf Wiederhören*, family calls with *Tschüss* or *Bis später*.
@@ -266,7 +266,7 @@ Tschüss, Mama!
 :class: caution
 
 - Asking for someone with *zu*, from English "speak to": German speaks *mit* (with) someone, as the [dative prepositions](#a1-grammar-prepositions-dativ-praepositionen) show. It is Kann ich **mit** Frau Neumann sprechen?
-- Using *telefonieren* with the person as its object: *telefonieren* needs *mit*, and "to call someone" is the [separable verb](#a1-grammar-verbs-trennbare-verben) *anrufen*. It is Ich **rufe** dich morgen **an**.
+- Using *telefonieren* with the person as its object: *telefonieren* needs *mit* and "to call someone" is the [separable verb](#a1-grammar-verbs-trennbare-verben) *anrufen*. It is Ich **rufe** dich morgen **an**.
 :::
 
 ## Related articles

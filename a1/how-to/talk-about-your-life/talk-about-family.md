@@ -16,7 +16,7 @@ myst:
 
 Talking about family in German needs a few words for people and two verbs, *haben* and *sein*. The usual questions are who is in the family, what they are called, how old they are and where they live.
 
-*Haben* says who is in the family, as in *Ich habe einen Bruder*. *Mein* or *meine* (my) then picks out one person, and the sentence goes on with the name, the age or the town. *Meine Familie* (my family) covers everyone at once.
+*Haben* says who is in the family, as in *Ich habe einen Bruder*. *Mein* or *meine* (my) then picks out one person and the sentence goes on with the name, the age or the town. *Meine Familie* (my family) covers everyone at once.
 
 :::{admonition} When to use it
 :class: note
@@ -179,7 +179,7 @@ Er bringt seine Wäsche mit.
 
 ## Asking about family
 
-Between friends the questions use *du*. With *Sie* the verb changes, and "your" is *Ihr* instead of *dein*. Both take the same endings as *mein*.
+Between friends the questions use *du*. With *Sie* the verb changes and "your" is *Ihr* instead of *dein*. Both take the same endings as *mein*.
 
 :::::{tab-set}
 
@@ -266,7 +266,7 @@ Wie geht es deiner Familie?
 :::{admonition} Key points
 :class: note
 
-- *Ich habe einen Bruder / eine Tochter / zwei Kinder* says who is in the family, and *keine* says nobody.
+- *Ich habe einen Bruder / eine Tochter / zwei Kinder* says who is in the family and *keine* says nobody.
 - *Mein* goes with *der* and *das* words, *meine* with *die* words and {term}`plurals <plural>`: *mein Bruder*, *meine Mutter*, *meine Eltern*.
 - *Hast du Kinder?*, *Hast du Geschwister?* and *Bist du verheiratet?* are the usual questions. With *Sie*: *Haben Sie Kinder?*
 :::

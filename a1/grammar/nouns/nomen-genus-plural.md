@@ -90,7 +90,7 @@ Der Computer ist alt.
 
 ## Forming the plural
 
-In the plural the article is always *die*, whatever the gender. The noun changes in one of five common ways, and the pattern cannot be guessed at A1.
+In the plural the article is always *die*, whatever the gender. The noun changes in one of five common ways and the pattern cannot be guessed at A1.
 
 | Pattern | Singular | Plural |
 |---|---|---|

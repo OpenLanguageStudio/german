@@ -81,7 +81,7 @@ Roman Petrenko
 Lukas wants to live closer to his university and finds an ad for a room in Frau Schmidt's flat in Charlottenburg. Her ad uses *Sie*, so his answer does too.
 :::
 
-Lukas will live with Frau Schmidt, so she wants a flatmate as well as a tenant. Three short sentences say who he is, and one says he is quiet. Most ads for rooms in shared flats use *du*. The writer of the ad sets the register, and the answer keeps it.
+Lukas will live with Frau Schmidt, so she wants a flatmate as well as a tenant. Three short sentences say who he is and one says he is quiet. Most ads for rooms in shared flats use *du*. The writer of the ad sets the register and the answer keeps it.
 
 :::{audio-examples}
 :track: a1/writing/email-formal-4-room

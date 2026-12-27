@@ -14,7 +14,7 @@ myst:
 (a1-how-to-introduce-yourself)=
 # Introduce yourself
 
-Introducing yourself in German takes a handful of short sentences: a name, where someone comes from, where they live, and sometimes age and languages. The same few questions then go back the other way.
+Introducing yourself in German is a few short sentences: a name, where someone comes from, where they live, and sometimes age and languages. The same few questions then go back the other way.
 
 Who is listening decides the questions. Adults met for the first time, staff in offices and shops, and new colleagues get the formal *Sie*. Friends, family, children and other people in a course get the informal *du*. The sentences about oneself stay the same either way. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers the choice in full.
 
@@ -104,7 +104,7 @@ Freut mich auch.
 
 ## Asking back
 
-Each question starts with a question word, *wie* (how), *woher* (where from) or *wo* (where), and the verb comes next. [Questions](#a1-grammar-sentence-structure-fragen) has the full set and the word order. With *Sie* the verb ends in *-en*, and with *du* it ends in *-st*.
+Each question starts with a question word, *wie* (how), *woher* (where from) or *wo* (where), and the verb comes next. [Questions](#a1-grammar-sentence-structure-fragen) has the full set and the word order. With *Sie* the verb ends in *-en* and with *du* it ends in *-st*.
 
 :::::{tab-set}
 
@@ -196,7 +196,7 @@ Ich wohne in Lichtenberg. Und du?
 - *Ich bin …* and *Ich heiße …* both give a name. *Ich komme aus …*, *Ich wohne in …* and *Ich spreche …* give the rest.
 - The questions start with *wie*, *woher* or *wo*, or simply *Und Sie?* or *Und du?*
 - *Sie* is for adults met for the first time, *du* for friends and people in a course. The sentences about yourself don't change.
-- *Freut mich* answers an introduction, and *Mich auch* answers *Freut mich*.
+- *Freut mich* answers an introduction and *Mich auch* answers *Freut mich*.
 :::
 
 :::{admonition} Common mistakes

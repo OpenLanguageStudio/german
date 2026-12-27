@@ -14,7 +14,7 @@ myst:
 (a1-how-to-give-good-wishes)=
 # Give good wishes
 
-Good wishes in German are short set phrases, one for each occasion. *Schönes Wochenende!* ends a working week, and *Gute Besserung!* goes to someone who is ill.
+Good wishes in German are short set phrases, one for each occasion. *Schönes Wochenende!* ends a working week and *Gute Besserung!* goes to someone who is ill.
 
 A wish usually comes back. The other person thanks and returns it with *Danke, gleichfalls!* or *Danke, dir auch!* Only a wish that belongs to one person, such as a birthday wish or *Gute Besserung*, gets a plain *Danke* or *Vielen Dank* in return.
 
@@ -51,7 +51,7 @@ Ich wünsche {pronoun}`Ihnen` ein schönes Wochenende!
 : Have a nice evening!
 :::
 
-and a {term}`masculine` word takes *-en*: *der Abend* becomes *Schönen Abend!*, and *der Appetit* becomes *Guten Appetit!*
+and a {term}`masculine` word takes *-en*: *der Abend* becomes *Schönen Abend!* and *der Appetit* becomes *Guten Appetit!*
 
 :::{audio-examples}
 :track: a1/how-to/give-good-wishes

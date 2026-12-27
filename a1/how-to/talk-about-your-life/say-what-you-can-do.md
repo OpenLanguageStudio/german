@@ -41,7 +41,7 @@ Skills and abilities take one verb, *können*, the word for *can* in German. A f
 | {stack}`… kann schon … \| … can already …` | *schon*: already |
 | {stack}`Ich kann ein bisschen Arabisch. \| I speak a little Arabic.` | a language needs no *sprechen* |
 
-*Können* stands in second place, and the skill closes the sentence. The forms are *ich kann*, *du kannst*, *er* or *sie kann*, *wir können* and *Sie können*. *Kann* has no ending after *er* and *sie*. [Modal verbs](#a1-grammar-verbs-modalverben) shows the pattern in full,
+*Können* stands in second place and the skill closes the sentence. The forms are *ich kann*, *du kannst*, *er* or *sie kann*, *wir können* and *Sie können*. *Kann* has no ending after *er* and *sie*. [Modal verbs](#a1-grammar-verbs-modalverben) shows the pattern in full,
 
 :::{ol-examples}
 :presenters: tobias
@@ -123,7 +123,7 @@ Und was kannst du gut?
 | {stack}`Ja, sehr gut. / Ein bisschen. \| Yes, very well. / A little.` | a full answer; the skill isn't repeated |
 | {stack}`Nein, leider nicht. / Noch nicht. \| Unfortunately not. / Not yet.` | a polite no |
 
-A question puts the form of *können* first, and the skill still goes to the end. *Was kannst du gut?* (What are you good at?) leaves the answer open. The answer to a yes/no question is often short, because the skill is already clear,
+A question puts the form of *können* first and the skill still goes to the end. *Was kannst du gut?* (What are you good at?) leaves the answer open. The answer to a yes/no question is often short, because the skill is already clear,
 
 :::{ol-examples}
 :presenters: maria
@@ -203,7 +203,7 @@ Noch nicht.
 - *Gut*, *ein bisschen*, *nicht* and *noch nicht* stand just before the skill.
 - *Kann* has no ending after *er* and *sie*: *Sie kann sehr gut kochen.*
 - A language needs no second verb: *Ich kann ein bisschen Arabisch.*
-- *Können Sie …?* and *Kannst du …?* ask, and *Ein bisschen* or *Noch nicht* is a full answer.
+- *Können Sie …?* and *Kannst du …?* ask and *Ein bisschen* or *Noch nicht* is a full answer.
 :::
 
 :::{admonition} Common mistakes

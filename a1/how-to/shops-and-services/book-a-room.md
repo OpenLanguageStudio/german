@@ -16,7 +16,7 @@ myst:
 
 Booking a hotel room in German starts with one question: *Haben Sie noch ein Zimmer frei?* At the reception desk, *Ich habe ein Zimmer reserviert* picks the booking up again.
 
-The hotel needs a few facts before anything else: the nights, the number of people and the kind of room. Most of the questions on the phone ask for one of them. The two kinds of room are the *Einzelzimmer* (single room) and the *Doppelzimmer* (double room), and the price is usually given per night.
+The hotel needs a few facts before anything else: the nights, the number of people and the kind of room. Most of the questions on the phone ask for one of them. The two kinds of room are the *Einzelzimmer* (single room) and the *Doppelzimmer* (double room) and the price is usually given per night.
 
 :::{admonition} When to use it
 :class: note

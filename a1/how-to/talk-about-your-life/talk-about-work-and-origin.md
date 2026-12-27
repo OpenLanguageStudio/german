@@ -16,7 +16,7 @@ myst:
 
 Talking about work in German usually comes straight after the names. Then people ask where someone was born and how long they have lived here.
 
-A job needs only *Ich bin* or *Ich arbeite als*, and with a company *Ich arbeite bei* names the employer. The country or city comes with *Ich komme aus …*, which the Introduce yourself page teaches. This page adds the words for a longer answer: where someone was born, where the family lives and how long they have been here.
+A job needs only *Ich bin* or *Ich arbeite als* and with a company *Ich arbeite bei* names the employer. The country or city comes with *Ich komme aus …*, which the Introduce yourself page teaches. This page adds the words for a longer answer: where someone was born, where the family lives and how long they have been here.
 
 :::{admonition} When to use it
 :class: note
@@ -118,7 +118,7 @@ Er macht den ganzen Tag Kaffee.
 | {stack}`Ich lebe seit … in Deutschland. \| I've lived in Germany for …` | *leben* is common for a country |
 | {stack}`seit acht Jahren \| for eight years` | *Jahr* becomes *Jahren* and *Monat* becomes *Monaten* after *seit* |
 
-German uses the present tense for something that began in the past and is still going on. *Seit* gives the time, and the verb stays in the present:
+German uses the present tense for something that began in the past and is still going on. *Seit* gives the time and the verb stays in the present:
 
 :::{ol-examples}
 :presenters: max
@@ -186,7 +186,7 @@ Viele Leute in Berlin kommen aus einer anderen Stadt.
 
 ## Asking about work & origin
 
-*Was machen Sie beruflich?* and *Was sind Sie von Beruf?* both ask what someone does for a living. *Wie lange …?* and *Seit wann …?* ask how long, and *schon* (already) is usually added. The questions are the same with *Sie* and with *du*. Only the verb ending and the word for "you" change. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers which one to use.
+*Was machen Sie beruflich?* and *Was sind Sie von Beruf?* both ask what someone does for a living. *Wie lange …?* and *Seit wann …?* ask how long and *schon* (already) is usually added. The questions are the same with *Sie* and with *du*. Only the verb ending and the word for "you" change. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers which one to use.
 
 :::::{tab-set}
 

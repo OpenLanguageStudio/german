@@ -14,7 +14,7 @@ myst:
 (a1-how-to-talk-about-the-weather)=
 # Talk about the weather
 
-Talking about the weather in German needs one question, a few describing words and the temperature. Most sentences start with the small word *es*.
+Talking about the weather in German uses *Wie ist das Wetter?*, a few describing words and the temperature. Most sentences start with the small word *es*.
 
 *Wie ist das Wetter?* (What's the weather like?) opens most weather small talk, at a bus stop, on the stairs or on the phone. The answers use *es* where English uses *it*, so the patterns are close to English. The differences are in the verb.
 
@@ -135,7 +135,7 @@ Im Winter {verb}`schneit` es manchmal.
 The seasons in German are *der Frühling*, *der Sommer*, *der Herbst* and *der Winter*.
 
 :::{culture-note}
-Weather in April can change from sun to rain to hail within an hour, and Germans call it *Aprilwetter*. A short saying sums it up: *April, April, der macht, was er will* (April does what it wants).
+Weather in April can change from sun to rain to hail within an hour and Germans call it *Aprilwetter*. A short saying sums it up: *April, April, der macht, was er will* (April does what it wants).
 :::
 
 :::{audio-examples}
@@ -200,7 +200,7 @@ Im Winter schneit es manchmal.
 :::{admonition} Key points
 :class: note
 
-- *Wie ist das Wetter?* asks, and the answers start with *es*: *Es regnet*, *Es ist kalt*.
+- *Wie ist das Wetter?* asks and the answers start with *es*: *Es regnet*, *Es ist kalt*.
 - Degrees take *sind*: *Es sind zwanzig Grad*.
 - A forecast is the present tense with a time word: *Morgen regnet es*.
 - The seasons take *im*: *im Sommer*, *im Winter*.
@@ -209,7 +209,7 @@ Im Winter schneit es manchmal.
 :::{admonition} Common mistakes
 :class: caution
 
-- Building "it's raining" with *ist*: German has no *-ing* form, and the weather verb stands alone after *es*. It is Es **regnet**.
+- Building "it's raining" with *ist*: German has no *-ing* form and the weather verb stands alone after *es*. It is Es **regnet**.
 - Keeping *es* before the verb after a time word: the verb comes [second](#a1-grammar-sentence-structure-wortstellung), so *es* follows it. It is Morgen **regnet es**.
 :::
 

@@ -31,7 +31,7 @@ Sie spielt mit {dativ}`den` Kinder{dativ}`n`.
 : She is playing with the children.
 :::
 
-*Mit* always takes the dative. So the article changes for every {term}`gender` and for the {term}`plural`, and a plural noun adds *-n*. A few verbs also take the dative, such as *helfen* "help" and *gehören* "belong to": *Das Fahrrad gehört dem Lehrer*. They are learned as vocabulary, starting with the [top dative verbs](#a1-vocabulary-dative-verbs-1). With a pronoun, as in *Wie geht es dir?*, the dative forms are on [Personal pronouns](#a1-grammar-pronouns-personalpronomen).
+*Mit* always takes the dative. So the article changes for every {term}`gender` and for the {term}`plural` and a plural noun adds *-n*. A few verbs also take the dative, such as *helfen* "help" and *gehören* "belong to": *Das Fahrrad gehört dem Lehrer*. They are learned as vocabulary, starting with the [top dative verbs](#a1-vocabulary-dative-verbs-1). With a pronoun, as in *Wie geht es dir?*, the dative forms are on [Personal pronouns](#a1-grammar-pronouns-personalpronomen).
 
 :::{admonition} Prerequisites
 :class: note
@@ -73,7 +73,7 @@ and a plural noun adds *-n* too, unless it already ends in *-n* or *-s*.
 :::{subtitle} Präpositionen mit Dativ
 :::
 
-Seven {term}`prepositions <preposition>` always take the dative. They are *aus* "from, out of", *bei* "at, with", *mit* "with, by", *nach* "after, to", *seit* "since, for", *von* "from, of" and *zu* "to". The [dative prepositions](#a1-vocabulary-dative-prepositions-1) are also drilled in a vocabulary pack. *Zu dem* is usually shortened to *zum*, and *zu der* to *zur*. [Dative prepositions](#a1-grammar-prepositions-dativ-praepositionen) has more on each preposition.
+Seven {term}`prepositions <preposition>` always take the dative. They are *aus* "from, out of", *bei* "at, with", *mit* "with, by", *nach* "after, to", *seit* "since, for", *von* "from, of" and *zu* "to". The [dative prepositions](#a1-vocabulary-dative-prepositions-1) are also drilled in a vocabulary pack. *Zu dem* is usually shortened to *zum* and *zu der* to *zur*. [Dative prepositions](#a1-grammar-prepositions-dativ-praepositionen) has more on each preposition.
 
 :::{audio-examples}
 :track: a1/grammar/dativ

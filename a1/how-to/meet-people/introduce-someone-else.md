@@ -48,7 +48,7 @@ Das ist {article}`meine` Frau, Lina.
 and *unser* (our) becomes *unsere* in the same way.
 
 :::{note}
-*Mein Freund* on its own often means "my boyfriend", and *meine Freundin* "my girlfriend". *Ein Freund* or *eine Freundin* means just "a friend".
+*Mein Freund* on its own often means "my boyfriend" and *meine Freundin* "my girlfriend". *Ein Freund* or *eine Freundin* means just "a friend".
 :::
 
 :::{audio-examples}

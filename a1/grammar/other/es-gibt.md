@@ -31,7 +31,7 @@ Es gibt viele Restaurants.
 : There are many restaurants.
 :::
 
-*Park* is {term}`masculine`, *der Park*, so *ein* becomes *einen*. *Apotheke* is {term}`feminine` and stays *eine*, and the {term}`plural` *Restaurants* has no article at all.
+*Park* is {term}`masculine`, *der Park*, so *ein* becomes *einen*. *Apotheke* is {term}`feminine` and stays *eine* and the {term}`plural` *Restaurants* has no article at all.
 
 :::{admonition} Prerequisites
 :class: note

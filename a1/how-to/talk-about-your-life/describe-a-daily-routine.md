@@ -16,7 +16,7 @@ myst:
 
 A daily routine in German is told in short steps. Each step starts with a time or an order word, such as *um acht* (at eight) or *dann* (then).
 
-A sentence can start with the time or with *dann*. The verb still comes second, and the person moves behind it. Starting with the time is how a routine usually sounds, so most sentences on this page do it.
+A sentence can start with the time or with *dann*. The verb still comes second and the person moves behind it. Starting with the time is how a routine usually sounds, so most sentences on this page do it.
 
 :::{admonition} When to use it
 :class: note
@@ -183,7 +183,7 @@ Am Samstag zeichne ich mit Max.
 
 ## Asking about a routine
 
-*Wann stehst du auf?* (When do you get up?) asks for a time, and *Um sechs* is a full answer. With *Sie* the verb ends in *-en*, and the questions stay the same.
+*Wann stehst du auf?* (When do you get up?) asks for a time and *Um sechs* is a full answer. With *Sie* the verb ends in *-en* and the questions stay the same.
 
 :::::{tab-set}
 
@@ -270,9 +270,9 @@ Schläfst du am Sonntag lange?
 :::{admonition} Key points
 :class: note
 
-- A time or an order word can open the sentence, and the {term}`verb` stays second: *Um acht fahre ich zur Arbeit.*
+- A time or an order word can open the sentence and the {term}`verb` stays second: *Um acht fahre ich zur Arbeit.*
 - *Zuerst*, *dann* and *danach* put the steps in order.
-- Some routine verbs split, and their first part goes to the end: *Ich stehe um sechs Uhr auf.*
+- Some routine verbs split and their first part goes to the end: *Ich stehe um sechs Uhr auf.*
 - *Nach Hause* is going home, *zu Hause* is being at home.
 :::
 

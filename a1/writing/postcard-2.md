@@ -14,7 +14,7 @@ myst:
 (a1-writing-postcard-2)=
 # Birthday card
 
-A birthday card in German is a few fixed wishes plus one personal line, and the personal line makes the card.
+A birthday card in German is a few fixed wishes plus one personal line and the personal line makes the card.
 
 A birthday card, the *Geburtstagskarte*, opens with wishes that never change: *Alles Gute zum Geburtstag!* or *Herzlichen Glückwunsch!*, then *Ich wünsche dir …*. They are learned once and fit every card. The middle is about the person: a question about the day, a plan to meet. Between friends and in the family the card uses *du*.
 

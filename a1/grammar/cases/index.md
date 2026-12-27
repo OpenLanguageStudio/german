@@ -9,7 +9,7 @@ html_theme.sidebar_secondary.remove:
 (a1-grammar-cases-index)=
 # Cases
 
-A case, *Kasus* in German, is the form a noun and its article take to show what the noun does in the sentence. German has four cases, and A1 uses three of them.
+A case, *Kasus* in German, is the form a noun and its article take to show what the noun does in the sentence. German has four cases and A1 uses three of them.
 
 ## What a case does
 
@@ -31,7 +31,7 @@ and the article, not the position, tells the listener the man's role. The man wh
 
 ## Why cases matter
 
-Almost every German sentence has a noun with an article, and every one of those articles is in a case. Because the article carries the role, German can move a noun to the front without changing the meaning. For example,
+Almost every German sentence has a noun with an article and every one of those articles is in a case. Because the article carries the role, German can move a noun to the front without changing the meaning. For example,
 
 :::{ol-examples}
 :presenters: tobias
@@ -85,14 +85,14 @@ The {term}`indefinite article` ends like the definite article wherever it has an
 | Accusative | keinen | keine | kein | keine |
 | Dative | keinem | keiner | keinem | keinen |
 
-The {term}`negative article` *kein* takes the same endings as *ein*, and it also has a plural. The [possessive articles](#a1-grammar-articles-possessivartikel) *mein*, *dein* and the others follow this table too.
+The {term}`negative article` *kein* takes the same endings as *ein* and it also has a plural. The [possessive articles](#a1-grammar-articles-possessivartikel) *mein*, *dein* and the others follow this table too.
 
 ## Summary
 
 :::{admonition} Key points
 :class: note
 
-- A case shows what a noun does in the sentence, and the article carries it.
+- A case shows what a noun does in the sentence and the article carries it.
 - The nominative marks the subject, the accusative the direct object, and the dative the person who receives something.
 - The verb or the preposition usually decides the case, so each one is learned with its case.
 - In the accusative, only the masculine article changes. In the dative, every form changes.

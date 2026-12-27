@@ -15,7 +15,7 @@ myst:
 (a1-grammar-sentence-structure-negation)=
 # Negation
 
-German has two words for "not". *Kein* negates a noun, and *nicht* negates everything else.
+German has two words for "not". *Kein* negates a noun and *nicht* negates everything else.
 
 One question decides which word a sentence needs. A {term}`noun` that would take *ein* or no article takes *kein*. For example,
 
@@ -47,7 +47,7 @@ Das ist {adv}`nicht` mein Schlüssel.
 :::{subtitle} no or not a
 :::
 
-*Kein* means "no", "not a" or "not any". It is the {term}`negative article`. Its ending depends on the {term}`gender` of the noun that follows and on the [grammatical case](#a1-grammar-cases-index). It takes the same endings as [*ein*](#a1-grammar-articles-artikel), and it also has a {term}`plural`, which *ein* does not have. For example,
+*Kein* means "no", "not a" or "not any". It is the {term}`negative article`. Its ending depends on the {term}`gender` of the noun that follows and on the [grammatical case](#a1-grammar-cases-index). It takes the same endings as [*ein*](#a1-grammar-articles-artikel) and it also has a {term}`plural`, which *ein* does not have. For example,
 
 :::{ol-examples}
 :presenters: deniz
@@ -61,7 +61,7 @@ Ich habe kein{article}`en` Hunger.
 : I'm not hungry.
 :::
 
-*Auto* is {term}`neuter` (*das Auto*), so *kein* has no ending. *Zeit* is {term}`feminine` (*die Zeit*), so *kein* takes *-e*. *Haben* takes the {term}`accusative <accusative case>`, and *Hunger* is {term}`masculine` (*der Hunger*), so *kein* takes the accusative masculine *-en*.
+*Auto* is {term}`neuter` (*das Auto*), so *kein* has no ending. *Zeit* is {term}`feminine` (*die Zeit*), so *kein* takes *-e*. *Haben* takes the {term}`accusative <accusative case>` and *Hunger* is {term}`masculine` (*der Hunger*), so *kein* takes the accusative masculine *-en*.
 
 | | Masculine | Feminine | Neuter | Plural |
 |---|---|---|---|---|
@@ -233,7 +233,7 @@ A noun that would take *ein* or no article is negated with *kein*. Everything el
 - *kein* "no, not a" negates a {term}`noun`. It takes the endings of [*ein*](#a1-grammar-articles-artikel) and has a plural, *keine*.
 - In the {term}`accusative <accusative case>`, only the masculine changes: *keinen*.
 - *nicht* "not" negates a verb, an adjective, a place and a noun with *der* or *mein*.
-- *nicht* goes towards the end for the whole statement, and right before the part it negates.
+- *nicht* goes towards the end for the whole statement and right before the part it negates.
 - In a {term}`Satzklammer <sentence bracket>`, *nicht* stands before the second verb part.
 :::
 

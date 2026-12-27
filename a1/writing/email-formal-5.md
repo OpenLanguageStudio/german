@@ -14,7 +14,7 @@ myst:
 (a1-writing-email-formal-5)=
 # Registering for a course
 
-A formal email to register for a course takes one sentence, *Ich möchte mich für den Kurs … anmelden*, and a few short questions.
+A formal email to register for a course is the sentence *Ich möchte mich für den Kurs … anmelden* and a few short questions.
 
 Many towns have a *Volkshochschule*, an adult education centre with evening courses in languages, cooking or sport. Courses can often be booked online, but an email works too, and it can ask questions at the same time. The verb is *sich anmelden* (to register), so the sentence needs *mich*. The noun *Anmeldung* (registration) goes in the *Betreff*. The reader is an office with no name, so the greeting is *Sehr geehrte Damen und Herren*.
 
@@ -78,7 +78,7 @@ Maria Berger
 ## Example: Registering for a cooking course
 
 :::{scene}
-Sam can cook sausages and not much else, and his wife is teaching him slowly. To speed things up, he finds a cooking course at the Volkshochschule in Steglitz and writes to the office.
+Sam can cook sausages and not much else and his wife is teaching him slowly. To speed things up, he finds a cooking course at the Volkshochschule in Steglitz and writes to the office.
 :::
 
 The email keeps the order of the first one: the course, a few words about the writer, questions, the request for a confirmation. *Muss ich etwas mitbringen?* (Do I need to bring anything?) is the question for any practical course. An apron or a box for leftovers may be on the list.
@@ -179,7 +179,7 @@ Julia Berger
 :::{admonition} Common mistakes
 :class: caution
 
-- *Anmelden* without *mich*: English says "register for a course" with no {term}`object`, so learners write *Ich möchte für den Kurs anmelden*. The German verb is *sich anmelden*, and the person registering is its object: *Ich möchte **mich** für den Kurs anmelden.*
+- *Anmelden* without *mich*: English says "register for a course" with no {term}`object`, so learners write *Ich möchte für den Kurs anmelden*. The German verb is *sich anmelden* and the person registering is its object: *Ich möchte **mich** für den Kurs anmelden.*
 :::
 
 ## Related articles

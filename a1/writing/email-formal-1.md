@@ -121,7 +121,7 @@ Arun Mehta
 Maria teaches at a secondary school in Schöneberg and has break duty every Friday. This Friday she takes her class to a museum, so she writes to the head teacher, Herr Schröder.
 :::
 
-Maria asks for a swap she has already arranged: a colleague takes Friday, and Maria takes her Monday. Herr Schröder only has to say yes. *Ist das für Sie in Ordnung?*, the same question as in the first email, leaves the decision with him.
+Maria asks for a swap she has already arranged: a colleague takes Friday and Maria takes her Monday. Herr Schröder only has to say yes. *Ist das für Sie in Ordnung?*, the same question as in the first email, leaves the decision with him.
 
 :::{audio-examples}
 :track: a1/writing/email-formal-1-shift
@@ -173,7 +173,7 @@ Maria Berger
 :class: caution
 
 - A lower-case *sie* for the reader: *sie* means "she" or "they". The formal "you" always starts with a capital letter: *Ist das für **S**ie in Ordnung?*
-- *Grüße* without its *-n*: *mit* takes the [dative](#a1-grammar-cases-dativ), and the dative plural ends in *-n*. It is *Mit freundlichen Grüße**n***.
+- *Grüße* without its *-n*: *mit* takes the [dative](#a1-grammar-cases-dativ) and the dative plural ends in *-n*. It is *Mit freundlichen Grüße**n***.
 :::
 
 ## Related articles

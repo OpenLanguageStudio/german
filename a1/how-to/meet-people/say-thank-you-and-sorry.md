@@ -14,9 +14,9 @@ myst:
 (a1-how-to-say-thank-you-and-sorry)=
 # Say thank you and sorry
 
-Thank you in German is *Danke*, and sorry in German is *Entschuldigung* or *Tut mir leid*. Each one has a short reply that comes back almost automatically.
+Thank you in German is *Danke* and sorry in German is *Entschuldigung* or *Tut mir leid*. Each one has a short reply that comes back almost automatically.
 
-Two of these words do two jobs. *Bitte* means "please", and it is also the usual reply to *Danke*, the German "you're welcome". *Entschuldigung* says sorry for something small, and it also opens a question to a stranger. *Tut mir leid* is for real regret.
+Two of these words do two jobs. *Bitte* means "please" and it is also the usual reply to *Danke*, the German "you're welcome". *Entschuldigung* says sorry for something small and it also opens a question to a stranger. *Tut mir leid* is for real regret.
 
 :::{admonition} When to use it
 :class: note
@@ -173,7 +173,7 @@ Schon gut.
 :class: note
 
 - *Danke*, *Danke schön* and *Vielen Dank* thank. *Bitte*, *Gern geschehen* and *Kein Problem* reply.
-- *Entschuldigung* is for small things and for getting attention. *Tut mir leid* is for regret, and *Das tut mir leid* for bad news.
+- *Entschuldigung* is for small things and for getting attention. *Tut mir leid* is for regret and *Das tut mir leid* for bad news.
 - *Kein Problem*, *Macht nichts* and *Alles gut* answer an apology.
 :::
 

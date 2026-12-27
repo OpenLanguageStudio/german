@@ -15,9 +15,9 @@ myst:
 (a1-grammar-sentence-structure-fragen)=
 # Questions
 
-German questions are built with word order alone. Yes/no questions start with the verb, and W-questions start with a question word such as *wo* or *wann*.
+German questions are built with word order alone. Yes/no questions start with the verb and W-questions start with a question word such as *wo* or *wann*.
 
-English often needs the helper "do" in a question. German has no such helper. The {term}`conjugated <conjugation>` verb moves to the front, and the {term}`subject` comes straight after it. For example,
+English often needs the helper "do" in a question. German has no such helper. The {term}`conjugated <conjugation>` verb moves to the front and the {term}`subject` comes straight after it. For example,
 
 :::{ol-examples}
 :presenters: lana
@@ -105,7 +105,7 @@ A question with a question word, in German a *W-Frage*, starts with the question
 *Wer* means "who" and asks about the {term}`subject`, the person who does something. *Wen* means "who" or "whom" and asks about the {term}`direct object`. *Wem* means "to whom" and asks about the person in the {term}`dative <dative case>`.
 
 :::{tip}
-Working out which person is the {term}`object` is grammar analysis, and a conversation leaves no time for it. Native speakers know that *besuchen* takes *wen* and *helfen* takes *wem* from hearing it. Learners get there by learning each verb with its case, starting with the [top accusative verbs](#a1-vocabulary-accusative-verbs-1) and the [top dative verbs](#a1-vocabulary-dative-verbs-1).
+Working out which person is the {term}`object` is grammar analysis and a conversation leaves no time for it. Native speakers know that *besuchen* takes *wen* and *helfen* takes *wem* from hearing it. Learners get there by learning each verb with its case, starting with the [top accusative verbs](#a1-vocabulary-accusative-verbs-1) and the [top dative verbs](#a1-vocabulary-dative-verbs-1).
 :::
 
 :::{note}
@@ -161,7 +161,7 @@ Wem gibst du das Buch?
 :::{subtitle} where
 :::
 
-English has one word "where", and German has three. *Wo* means "where" and asks about a place. *Wohin* means "where to" and asks about a destination, and *woher* means "where from" and asks about an origin. *Wo ist …?* is the way to [ask for directions](#a1-how-to-ask-for-and-give-directions), and *Woher kommst du?* is a first question when people [introduce themselves](#a1-how-to-introduce-yourself).
+English has one word "where" and German has three. *Wo* means "where" and asks about a place. *Wohin* means "where to" and asks about a destination and *woher* means "where from" and asks about an origin. *Wo ist …?* is the way to [ask for directions](#a1-how-to-ask-for-and-give-directions) and *Woher kommst du?* is a first question when people [introduce themselves](#a1-how-to-introduce-yourself).
 
 :::{audio-examples}
 :track: a1/grammar/fragewoerter-umstaende
@@ -212,7 +212,7 @@ Woher kommt deine Familie?
 :::{subtitle} what, when, how & why
 :::
 
-These four never change their form. *Was* means "what" and asks about a thing or an action. *Wann* means "when" and asks about a point in time. It is the word to [ask about opening times](#a1-how-to-ask-about-opening-times). *Wie* means "how", and with another word it asks about an amount: *wie viel* "how much", *wie viele* "how many" and *wie alt* "how old". *Warum* means "why" and asks about a reason. The answer often starts with *weil* "because".
+These four never change their form. *Was* means "what" and asks about a thing or an action. *Wann* means "when" and asks about a point in time. It is the word to [ask about opening times](#a1-how-to-ask-about-opening-times). *Wie* means "how" and with another word it asks about an amount: *wie viel* "how much", *wie viele* "how many" and *wie alt* "how old". *Warum* means "why" and asks about a reason. The answer often starts with *weil* "because".
 
 :::{important}
 *Was?* on its own, to ask someone to say something again, sounds rude. *Wie bitte?* or just *Bitte?* is the polite way to [ask for clarification](#a1-how-to-ask-for-help-and-clarification).
@@ -289,8 +289,8 @@ Warum ist der Laden zu?
 :::{admonition} Common mistakes
 :class: caution
 
-- **Using *wo* for every "where".** *Wo* asks only about a place. A destination takes *wohin*, and an origin takes *woher*. *\*Wo fährst du?* → **Wohin** fährst du? *\*Wo kommt ihr?* → **Woher** kommt ihr?
-- **Using *wer* for the object.** *Wer* asks only about the {term}`subject`, and the {term}`direct object` takes *wen*. *\*Wer siehst du?* → **Wen** siehst du?
+- **Using *wo* for every "where".** *Wo* asks only about a place. A destination takes *wohin*. An origin takes *woher*. *\*Wo fährst du?* → **Wohin** fährst du? *\*Wo kommt ihr?* → **Woher** kommt ihr?
+- **Using *wer* for the object.** *Wer* asks only about the {term}`subject`. The {term}`direct object` takes *wen*. *\*Wer siehst du?* → **Wen** siehst du?
 :::
 
 ## Related articles

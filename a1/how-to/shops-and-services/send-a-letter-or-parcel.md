@@ -14,7 +14,7 @@ myst:
 (a1-how-to-send-a-letter-or-parcel)=
 # Send a letter or parcel
 
-Sending a letter or a parcel from a German post office takes a few short phrases: where it goes, how and for how much.
+Sending a letter or a parcel from a German post office is a few short phrases: where it goes, how and for how much.
 
 A post office in Germany is often a counter inside another shop, such as a newsagent or a supermarket. The phrases are the same everywhere. Most of them name the thing, *der Brief* (letter), *die Postkarte* (postcard) or *das Paket* (parcel), and the place it goes to.
 
@@ -252,7 +252,7 @@ Schönen Tag noch!
 :::{admonition} Key points
 :class: note
 
-- *Ich hätte gern eine Briefmarke für …* buys a stamp, and *Ich möchte … schicken* sends something.
+- *Ich hätte gern eine Briefmarke für …* buys a stamp and *Ich möchte … schicken* sends something.
 - A place takes *nach*: *nach Polen*. A person takes *an*: *an meine Tante*.
 - *Ich möchte ein Paket abholen* collects a parcel. Take the card from the letterbox and an ID.
 :::

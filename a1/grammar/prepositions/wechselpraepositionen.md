@@ -44,7 +44,7 @@ and *ins* is short for *in das*. At A1 the most common two-way prepositions are 
 
 ## Where something is
 
-*Wo?* asks where something is, and the answer takes the dative: *in der Stadt*, *auf dem Tisch*, *an der Ecke*, *unter dem Bett*. *In* is for a space with walls around it: *im Büro*, *im Park*. *Auf* is for a surface or an open place: *auf dem Tisch*, *auf dem Markt*. *An* is for an edge or a point that something touches: *an der Wand*, *am Bahnhof*. *In dem* becomes *im*, and *an dem* becomes *am*. These are the words to [say where things are](#a1-how-to-say-where-things-are).
+*Wo?* asks where something is and the answer takes the dative: *in der Stadt*, *auf dem Tisch*, *an der Ecke*, *unter dem Bett*. *In* is for a space with walls around it: *im Büro*, *im Park*. *Auf* is for a surface or an open place: *auf dem Tisch*, *auf dem Markt*. *An* is for an edge or a point that something touches: *an der Wand*, *am Bahnhof*. *In dem* becomes *im* and *an dem* becomes *am*. These are the words to [say where things are](#a1-how-to-say-where-things-are).
 
 :::{audio-examples}
 :track: a1/grammar/wechselpraepositionen
@@ -104,10 +104,10 @@ Am Bahnhof gibt es ein Café.
 
 ## Where something goes
 
-*Wohin?* asks where something goes, and the answer takes the accusative: *in die Stadt*, *in den Park*, *auf den Markt*, *an die Ecke*. A verb of movement such as *gehen* or *fahren* comes with it. *In das* becomes *ins*, and *an das* becomes *ans*: *ins Kino*, *ans Meer*.
+*Wohin?* asks where something goes and the answer takes the accusative: *in die Stadt*, *in den Park*, *auf den Markt*, *an die Ecke*. A verb of movement such as *gehen* or *fahren* comes with it. *In das* becomes *ins* and *an das* becomes *ans*: *ins Kino*, *ans Meer*.
 
 :::{important}
-*Im Kino* is where someone is, and *ins Kino* is where someone goes: *Ich bin im Kino*, *Ich gehe ins Kino*.
+*Im Kino* is where someone is and *ins Kino* is where someone goes: *Ich bin im Kino*, *Ich gehe ins Kino*.
 :::
 
 :::{audio-examples}

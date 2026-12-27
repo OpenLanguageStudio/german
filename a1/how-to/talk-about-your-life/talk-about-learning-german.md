@@ -168,7 +168,7 @@ Meine Tochter spricht sehr gut Deutsch.
 
 ## Asking a learner
 
-People in a German course usually say *du* to each other, so the questions here use *du*. *Wie lange lernst du schon Deutsch?* is the usual question, with *schon* (already) after the verb. A compliment such as *Du sprichst aber gut Deutsch!* comes often too, and *Danke!* is enough as an answer. With *Sie*, only the verb ending and the word for "you" change: *Wie lange lernen Sie schon Deutsch?*
+People in a German course usually say *du* to each other, so the questions here use *du*. *Wie lange lernst du schon Deutsch?* is the usual question, with *schon* (already) after the verb. A compliment such as *Du sprichst aber gut Deutsch!* comes often too and *Danke!* is enough as an answer. With *Sie*, only the verb ending and the word for "you" change: *Wie lange lernen Sie schon Deutsch?*
 
 <!-- OL-W8 bent: du only here; learners say du in a course and the track is du only (Sam, flag #12, 2026-12-17) -->
 :::{ol-examples}

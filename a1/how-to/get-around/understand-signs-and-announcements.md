@@ -16,7 +16,7 @@ myst:
 
 German signs and announcements say very little: a word or two on a door, one fixed sentence on a station platform. Understanding them means catching a few key words.
 
-These phrases are for reading and listening, not for saying. Nobody expects a learner to produce *Zurückbleiben, bitte!* (stand back, please), only to step back when they hear it. The useful skill is spotting the one word that matters, such as the platform number or *verboten* (not allowed). The rest can go by.
+These phrases are for reading and listening, not for saying. Nobody expects a learner to produce *Zurückbleiben, bitte!* (stand back, please), only to step back when they hear it. The useful skill is spotting the one word that carries the message, such as the platform number or *verboten* (not allowed). The rest can go by.
 
 :::{admonition} When to use it
 :class: note
@@ -47,7 +47,7 @@ Bitte hier {verb}`warten`.
 : Please wait here.
 :::
 
-Opening hours run *von … bis …*, and [Ask about opening times](#a1-how-to-ask-about-opening-times) covers them in full.
+Opening hours run *von … bis …* and [Ask about opening times](#a1-how-to-ask-about-opening-times) covers them in full.
 
 :::{audio-examples}
 :track: a1/how-to/understand-signs-and-announcements
@@ -193,13 +193,13 @@ Endstation. Bitte alle aussteigen.
 - Signs drop the articles and often the verb: *geöffnet*, *Eingang*, *Rauchen verboten*.
 - An instruction on a sign is *Bitte* with the verb at the end: *Bitte drücken*.
 - At the station, catch *Gleis* with its number and *Verspätung* with its minutes.
-- *Der Zug fällt aus* means the train is cancelled, and *Zurückbleiben, bitte!* means stand back.
+- *Der Zug fällt aus* means the train is cancelled and *Zurückbleiben, bitte!* means stand back.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Reading a separable verb word by word: the *aus* at the end belongs to *fällt*, and *ausfallen* means "to be cancelled". *Der Zug fällt aus* means the train is **cancelled**.
+- Reading a separable verb word by word: the *aus* at the end belongs to *fällt* and *ausfallen* means "to be cancelled". *Der Zug fällt aus* means the train is **cancelled**.
 :::
 
 ## Related articles

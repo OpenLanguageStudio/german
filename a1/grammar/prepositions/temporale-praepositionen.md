@@ -43,7 +43,7 @@ Es regnet {prep}`im` April.
 :::{subtitle} at, on & in
 :::
 
-*Um* means "at" and goes with a clock time: *um neun Uhr*, *um halb acht*. *Am* means "on" and goes with a day, a date or a part of the day: *am Montag*, *am ersten Mai*, *am Abend*. It is also used in *am Wochenende* "at the weekend". *Im* means "in" and goes with a month or a season: *im Januar*, *im Sommer*. *Am* is short for *an dem*, and *im* is short for *in dem*. The words *heute*, *morgen* and *jetzt* need no preposition. The clock times and the days are the way to [tell the time and day](#a1-how-to-tell-the-time-and-day) and to [make an appointment](#a1-how-to-make-an-appointment).
+*Um* means "at" and goes with a clock time: *um neun Uhr*, *um halb acht*. *Am* means "on" and goes with a day, a date or a part of the day: *am Montag*, *am ersten Mai*, *am Abend*. It is also used in *am Wochenende* "at the weekend". *Im* means "in" and goes with a month or a season: *im Januar*, *im Sommer*. *Am* is short for *an dem* and *im* is short for *in dem*. The words *heute*, *morgen* and *jetzt* need no preposition. The clock times and the days are the way to [tell the time and day](#a1-how-to-tell-the-time-and-day) and to [make an appointment](#a1-how-to-make-an-appointment).
 
 :::{audio-examples}
 :track: a1/grammar/temporale-praepositionen

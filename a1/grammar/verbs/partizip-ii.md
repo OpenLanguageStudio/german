@@ -91,7 +91,7 @@ Ich habe Musik gehört.
 :::{subtitle} Unregelmäßige Verben
 :::
 
-An irregular verb puts *ge-* in front and usually *-en* at the end, and the vowel often changes: *trinken* gives *getrunken*, *gehen* gives *gegangen*. These participles are learned one by one, the most common first.
+An irregular verb puts *ge-* in front and usually *-en* at the end and the vowel often changes: *trinken* gives *getrunken*, *gehen* gives *gegangen*. These participles are learned one by one, the most common first.
 
 :::{audio-examples}
 :track: a1/grammar/partizip-ii-irregular

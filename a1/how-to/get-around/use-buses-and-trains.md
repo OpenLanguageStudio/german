@@ -14,9 +14,9 @@ myst:
 (a1-how-to-use-buses-and-trains)=
 # Use buses and trains
 
-Taking the train in German, or the bus or the U-Bahn (underground), needs only a few short questions. *Wann fährt der nächste Zug?* asks for the time, and *Muss ich umsteigen?* asks about a change.
+Taking the train in German or the bus or the U-Bahn (underground), comes down to short questions. *Wann fährt der nächste Zug?* asks for the time and *Muss ich umsteigen?* asks about a change.
 
-A person who goes by bus, train or U-Bahn uses *fahren* (to go, to travel), not *gehen*, which is for going on foot. Buses stop at a *Haltestelle* (stop), and trains leave from a *Gleis* (platform). With those three words, most questions at a stop or a station can be asked and the answers understood.
+A person who goes by bus, train or U-Bahn uses *fahren* (to go, to travel), not *gehen*, which is for going on foot. Buses stop at a *Haltestelle* (stop) and trains leave from a *Gleis* (platform). With those three words, most questions at a stop or a station can be asked and the answers understood.
 
 :::{admonition} When to use it
 :class: note

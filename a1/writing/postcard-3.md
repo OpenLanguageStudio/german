@@ -14,9 +14,9 @@ myst:
 (a1-writing-postcard-3)=
 # Thank-you note
 
-A thank-you note in German needs three things: what the thanks are for, one detail that shows it mattered, and an invitation back.
+A thank-you note in German names what the thanks are for, one detail that stood out, and an invitation back.
 
-A thank-you note, the *Dankeskarte*, rests on *Vielen Dank für …*. *Für* always takes the [accusative](#a1-grammar-cases-akkusativ), so a {term}`masculine` *der* becomes *den*, as in *für den schönen Abend*. *Das* and *die* stay as they are. A second thing gets *Danke auch für …*, and an invitation closes the card.
+A thank-you note, the *Dankeskarte*, rests on *Vielen Dank für …*. *Für* always takes the [accusative](#a1-grammar-cases-akkusativ), so a {term}`masculine` *der* becomes *den*, as in *für den schönen Abend*. *Das* and *die* stay as they are. A second thing gets *Danke auch für …* and an invitation closes the card.
 
 ## Building blocks
 
@@ -34,7 +34,7 @@ A thank-you note, the *Dankeskarte*, rests on *Vielen Dank für …*. *Für* alw
 Roman gave Julia an old travel guide at her birthday party on Saturday and took photos all evening. On Monday she writes him a card.
 :::
 
-Each thank-you gets its own detail: Julia reads the guide every evening, and everyone in the photos looks happy. The joke about her brother is something only a friend writes. *Dann koche ich für dich* turns the invitation into a real plan.
+Each thank-you gets its own detail: Julia reads the guide every evening and everyone in the photos looks happy. The joke about her brother is something only a friend writes. *Dann koche ich für dich* turns the invitation into a real plan.
 
 :::{audio-examples}
 :track: a1/writing/postcard-3

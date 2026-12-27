@@ -78,7 +78,7 @@ Max
 Deniz reads the email at work in the café. He writes back the same evening.
 :::
 
-Deniz says yes in his second sentence, right after the thanks. Then he answers each point of the invitation: the time, the extra guest and the food. *Ich bringe … mit* offers something for the party, and *Brauchst du noch etwas?* leaves the host room to ask for more.
+Deniz says yes in his second sentence, right after the thanks. Then he answers each point of the invitation: the time, the extra guest and the food. *Ich bringe … mit* offers something for the party and *Brauchst du noch etwas?* leaves the host room to ask for more.
 
 :::{audio-examples}
 :track: a1/writing/email-informal-2-reply

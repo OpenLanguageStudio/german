@@ -14,7 +14,7 @@ myst:
 (a1-how-to-make-an-appointment)=
 # Make an appointment
 
-Making an appointment in German takes a day, a time and a yes. Someone suggests a slot, and the other person accepts it or offers another.
+Making an appointment in German takes a day, a time and a yes. Someone suggests a slot and the other person accepts it or offers another.
 
 Who the appointment is with decides the words. A doctor's practice or an office gets *Ich möchte einen Termin machen* (I'd like to make an appointment) and *Sie*. A friend gets *Hast du Zeit?*, with no need for *Termin*. Days take *am* and clock times take *um* either way: *am Dienstag um zehn*.
 
@@ -101,7 +101,7 @@ Guten Morgen, ich habe um halb neun einen Termin.
 
 ## Understanding practice staff
 
-The practice asks for a name, a day and a time, always with *Sie*. Often it offers a slot straight away, and a yes is enough.
+The practice asks for a name, a day and a time, always with *Sie*. Often it offers a slot straight away and a yes is enough.
 
 :::{audio-examples}
 :track: a1/how-to/make-an-appointment-practice

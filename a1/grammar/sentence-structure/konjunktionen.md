@@ -41,7 +41,7 @@ Ich bleibe zu Hause, {conj}`denn` ich {verb}`bin` krank.
 
 ## Joining words
 
-*Und* and *oder* also join single words, and then they need no comma. *Aber* can join two adjectives, with a comma before it. For example,
+*Und* and *oder* also join single words and then they need no comma. *Aber* can join two adjectives, with a comma before it. For example,
 
 :::{ol-examples}
 :presenters: lana

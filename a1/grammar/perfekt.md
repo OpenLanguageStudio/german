@@ -17,7 +17,7 @@ myst:
 
 The Perfekt is the usual past tense of spoken German. It is built from *haben* or *sein* and the *ge-* form of the verb.
 
-A form of *haben* or *sein* stands second, and the {term}`past participle`, the *ge-* form of the verb, goes to the very end. For example,
+A form of *haben* or *sein* stands second and the {term}`past participle`, the *ge-* form of the verb, goes to the very end. For example,
 
 :::{ol-examples}
 :presenters: tobias
@@ -146,7 +146,7 @@ Der Bus ist schon gefahren.
 :::{subtitle} was & had
 :::
 
-*Sein* and *haben* have their own one-word past, the {term}`Präteritum`: *war* "was" and *hatte* "had". Spoken German prefers it to the Perfekt for these two verbs. *Ich war müde* is the normal way to say "I was tired", and *Ich hatte keine Zeit* to say "I didn't have time".
+*Sein* and *haben* have their own one-word past, the {term}`Präteritum`: *war* "was" and *hatte* "had". Spoken German prefers it to the Perfekt for these two verbs. *Ich war müde* is the normal way to say "I was tired" and *Ich hatte keine Zeit* to say "I didn't have time".
 
 As with the [modal verbs](#a1-grammar-verbs-modalverben), *ich* and *er*, *sie*, *es* share one form with no ending. The other forms add the endings of [regular verbs](#a1-grammar-verbs-regelmaessige-und-unregelmaessige-verben) to *war* and *hatte*,
 
