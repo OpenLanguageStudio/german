@@ -1,18 +1,18 @@
 ---
-target-title: "Regelmäßige Verben: 161 bis 170"
+target-title: "Häufige Verben: 161 bis 170"
 tags: [regular verb, Perfekt, Präteritum]
 skills: [b2-words]
 myst:
   html_meta:
-    description: "How to use the regular verbs 161 to 170 in German: äußern, erscheinen, dienen and seven more, each with its Perfekt and Präteritum forms."
-    keywords: "regular verbs, regelmäßige Verben, german verbs, b2, formal verbs, präteritum, perfekt, äußern, erscheinen, dienen, erfolgen, besitzen, beziehen"
-    "property=og:title": "Regular verbs: 161 to 170"
-    "property=og:description": "How to use the regular verbs 161 to 170 in German: äußern, erscheinen, dienen and seven more, each with its Perfekt and Präteritum forms."
+    description: "How to use the common verbs 161 to 170 in German: äußern, erscheinen, dienen and seven more, each with its Perfekt and Präteritum forms."
+    keywords: "common verbs, regelmäßige Verben, german verbs, b2, formal verbs, präteritum, perfekt, äußern, erscheinen, dienen, erfolgen, besitzen, beziehen"
+    "property=og:title": "Common verbs: 161 to 170"
+    "property=og:description": "How to use the common verbs 161 to 170 in German: äußern, erscheinen, dienen and seven more, each with its Perfekt and Präteritum forms."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (b2-vocabulary-regular-verbs-regular-verbs-17)=
-# Regular verbs: 161 to 170
+# Common verbs: 161 to 170
 
 ## The words
 

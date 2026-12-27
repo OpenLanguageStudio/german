@@ -3,9 +3,9 @@ menu_hidden: true
 html_theme.sidebar_secondary.remove:
 ---
 (b2-vocabulary-regular-verbs-index)=
-# Regular verbs
+# Common verbs
 
-More regular verbs, ten to a pack, many of them formal or written.
+More common verbs, ten to a pack, many of them formal or written.
 
 ```{toctree}
 :maxdepth: 1

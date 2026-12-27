@@ -1,18 +1,18 @@
 ---
-target-title: "Regelmäßige Verben: 181 bis 190"
+target-title: "Häufige Verben: 181 bis 190"
 tags: [regular verb, Perfekt, Präteritum]
 skills: [b2-words]
 myst:
   html_meta:
-    description: "How to use the regular verbs 181 to 190 in German: verändern, erweitern, überzeugen and seven more, each with its Perfekt and Präteritum forms."
-    keywords: "regular verbs, regelmäßige Verben, german verbs, b2, formal verbs, präteritum, perfekt, verändern, erweitern, überzeugen, verbessern, kritisieren, fördern"
-    "property=og:title": "Regular verbs: 181 to 190"
-    "property=og:description": "How to use the regular verbs 181 to 190 in German: verändern, erweitern, überzeugen and seven more, each with its Perfekt and Präteritum forms."
+    description: "How to use the common verbs 181 to 190 in German: verändern, erweitern, überzeugen and seven more, each with its Perfekt and Präteritum forms."
+    keywords: "common verbs, regelmäßige Verben, german verbs, b2, formal verbs, präteritum, perfekt, verändern, erweitern, überzeugen, verbessern, kritisieren, fördern"
+    "property=og:title": "Common verbs: 181 to 190"
+    "property=og:description": "How to use the common verbs 181 to 190 in German: verändern, erweitern, überzeugen and seven more, each with its Perfekt and Präteritum forms."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (b2-vocabulary-regular-verbs-regular-verbs-19)=
-# Regular verbs: 181 to 190
+# Common verbs: 181 to 190
 
 ## The words
 
