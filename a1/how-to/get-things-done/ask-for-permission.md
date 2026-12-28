@@ -43,7 +43,7 @@ The question opens with *darf* and the action verb closes it:
 :::
 
 :::{culture-note}
-In cafés, canteens and on trains, people ask *Ist hier noch frei?* before they take a free seat at a table where someone is already sitting.
+In cafés, canteens and on trains, people ask *Ist hier noch frei?* before they sit down at a table where someone already sits.
 :::
 
 :::{audio-examples}
