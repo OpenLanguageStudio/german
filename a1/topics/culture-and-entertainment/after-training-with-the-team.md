@@ -33,7 +33,7 @@ sam: Ich auch. Wollen wir etwas essen?
 deniz: Gute Idee! Aber ich bin so müde.
 : Good idea! But I'm so tired.
 lukas: Sollen wir zu Deniz ins Café gehen?
-: Shall we go to Deniz's café?
+: Shall we go to the café where Deniz works?
 deniz: Lieber nicht. Dort bin ich die ganze Woche.
 : Rather not. I'm there all week.
 
