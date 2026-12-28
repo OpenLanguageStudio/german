@@ -48,8 +48,8 @@ lina: Ja, um elf habe ich einen Termin.
 sarah: Gut. Ich frage eine Kollegin. Gute Besserung!
 : Good. I'll ask a colleague. Get well soon!
 
-lina: Danke. Heute sind viele Patienten da.
-: Thanks. There are a lot of patients today.
+lina: Danke. Heute kommen viele Patienten.
+: Thanks. A lot of patients are coming today.
 sarah: Das geht schon. Schlaf viel!
 : We'll manage. Sleep a lot!
 lina: Ich rufe morgen wieder an.
@@ -62,7 +62,7 @@ sarah: Nicht nötig. Ruh dich aus!
 
 - *Ich bin's, Lina.* gives the name first and *Ich bin krank.* says in one line that she is ill.
 - *Ich habe Fieber und Halsschmerzen.* uses *haben* for a temperature and a pain and *Mein Kopf tut auch weh.* says where else it hurts.
-- *Das tut mir leid.* and *Gute Besserung!* are the two things Sarah says to someone who is ill.
+- *Das tut mir leid.* and *Gute Besserung!* are Sarah's answers when she hears that Lina is ill.
 - *Ich komme heute leider nicht.* says *leider* with a no.
 
 ## Related articles
