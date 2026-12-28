@@ -16,7 +16,7 @@ myst:
 (a1-topics-shopping-with-a-friend)=
 # Shopping with a friend
 
-Lina and Sarah go shopping after work. Lina wants a jacket for spring. Sarah gives her opinion on every one she tries.
+Lina and Sarah go shopping after work. Lina wants a jacket for spring. Sarah tells her what she thinks.
 
 :::{audio-examples}
 :track: a1/topics/shopping-with-a-friend
