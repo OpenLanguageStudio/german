@@ -8,14 +8,14 @@ tags: [plans and invitations, leisure]
 myst:
   html_meta:
     description: "A1 German situation: Sam and Lukas plan the weekend on Friday at work. They suggest a barbecue, agree, say no to a salad and fix the football on Sunday."
-    keywords: "a weekend with friends, wollen wir, gute idee, lieber nicht, was machst du am wochenende"
-    "property=og:title": "A weekend with friends"
+    keywords: "weekend with friends, wollen wir, gute idee, lieber nicht, was machst du am wochenende"
+    "property=og:title": "Weekend with friends"
     "property=og:description": "A1 German situation: Sam and Lukas plan the weekend on Friday at work. They suggest a barbecue, agree, say no to a salad and fix the football on Sunday."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-topics-a-weekend-with-friends)=
-# A weekend with friends
+# Weekend with friends
 
 On Friday afternoon Sam and Lukas sit next to each other at work. They plan a barbecue with friends on Saturday and keep Sunday morning for football.
 
@@ -40,8 +40,8 @@ sam: Warum nicht grillen? Es ist bestimmt sonnig.
 lukas: Super! Wie viele kommen?
 : Great! How many are coming?
 
-sam: Vielleicht acht. Kommst du auch?
-: Maybe eight. Are you coming too?
+sam: Vielleicht acht. Bei mir?
+: Maybe eight. At my place?
 lukas: Klar! Ich koche Nudeln.
 : Of course! I'll cook pasta.
 sam: Nudeln? Wie wär's mit Salat?
