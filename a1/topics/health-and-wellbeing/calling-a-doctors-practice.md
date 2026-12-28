@@ -16,7 +16,7 @@ myst:
 (a1-topics-calling-a-doctors-practice)=
 # Calling a doctor's practice
 
-Roman rings Dr Neumann's practice because he has a question about his mother. The doctor is out, so nurse Lina takes his number for a call back.
+Roman rings Dr Neumann's practice because he has a question about his mother. Nurse Lina tells him the doctor is out and takes his number for a call back.
 
 :::{audio-examples}
 :track: a1/topics/calling-a-doctors-practice
