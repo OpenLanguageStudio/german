@@ -7,10 +7,10 @@ skills: [a1-shops-and-services, a1-everyday-words]
 tags: [shopping, numbers]
 myst:
   html_meta:
-    description: "A1 German situation: Maria buys six rolls and a loaf of bread from Lana at the counter of a bakery. She asks the price, and the shop takes cash only."
+    description: "A1 German situation: Maria buys six rolls and a loaf of bread from Lana at the counter of a bakery. She asks the price. The shop takes cash only."
     keywords: "at a bakery, was kosten die brötchen, sonst noch etwas, kann ich mit karte zahlen, das macht"
     "property=og:title": "At a bakery"
-    "property=og:description": "A1 German situation: Maria buys six rolls and a loaf of bread from Lana at the counter of a bakery. She asks the price, and the shop takes cash only."
+    "property=og:description": "A1 German situation: Maria buys six rolls and a loaf of bread from Lana at the counter of a bakery. She asks the price. The shop takes cash only."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
@@ -39,13 +39,13 @@ lana: Sechs Brötchen. Sonst noch etwas?
 : Six rolls. Anything else?
 maria: Ja, ein Brot, bitte. Das da.
 : Yes, a loaf of bread, please. That one.
-lana: Das Bauernbrot? Gern.
-: The farmhouse bread? Of course.
+lana: Das Bauernbrot? Gern. Sonst noch etwas?
+: The farmhouse bread? Of course. Anything else?
 maria: Nein, das ist alles, danke.
 : No, that's all, thanks.
 
-lana: Das macht sieben Euro achtzig. Bar oder mit Karte?
-: That comes to seven euros eighty. Cash or card?
+lana: Das macht sieben Euro achtzig.
+: That comes to seven euros eighty.
 maria: Kann ich mit Karte zahlen?
 : Can I pay by card?
 lana: Nein, leider nur bar.
@@ -61,7 +61,7 @@ maria: Danke, gleichfalls!
 ## What to listen for
 
 - *Was kosten die Brötchen?* asks about more than one roll, so the verb is *kosten*. *Ein Brötchen kostet fünfzig Cent.* answers with *kostet* for one.
-- *Ich hätte gern sechs Brötchen.* and *Ein Brot, bitte.* order by number, without a word for "of".
+- *Das da.* points at the loaf Maria wants. Lana checks it by name: *Das Bauernbrot?*
 - *Sonst noch etwas?* is answered with *Ja, ein Brot, bitte.* the first time and with *Nein, das ist alles, danke.* the second.
 - *Kann ich mit Karte zahlen?* gets *Nein, leider nur bar.*, so Maria pays *bar* with ten euros.
 
