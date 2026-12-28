@@ -8,21 +8,21 @@ tags: [home, numbers]
 myst:
   html_meta:
     description: "A1 German situation: Sam and Sarah read flat adverts on the laptop. They ask about rooms, size, rent and floor, and find that one flat is not right."
-    keywords: "searching the flat, wie viele zimmer, wie groß ist die wohnung, neunhundert euro, im vierten stock"
-    "property=og:title": "Searching the flat"
+    keywords: "searching for a flat, wie viele zimmer, wie groß ist die wohnung, neunhundert euro, im vierten stock"
+    "property=og:title": "Searching for a flat"
     "property=og:description": "A1 German situation: Sam and Sarah read flat adverts on the laptop. They ask about rooms, size, rent and floor, and find that one flat is not right."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-topics-searching-the-flat)=
-# Searching the flat
+# Searching for a flat
 
 Sam and Sarah are looking for a bigger flat in Steglitz. On the laptop they go through an advert and ask each other about the rooms, the size, the rent and the floor.
 
 :::{audio-examples}
 :track: a1/topics/searching-the-flat
 :title: Die Wohnungssuche
-:title-en: Searching the flat
+:title-en: Searching for a flat
 :mode: dialogue
 :presenters: sam, sarah
 :tags: home, numbers
@@ -33,8 +33,8 @@ sarah: Wie viele Zimmer hat sie?
 : How many rooms does it have?
 sam: Drei. Und es gibt einen Balkon.
 : Three. And there's a balcony.
-sarah: Schön. Aber wir haben schon zwei Zimmer.
-: Nice. But we already have two rooms.
+sarah: Schön. Wir haben jetzt nur zwei Zimmer.
+: Nice. We only have two rooms now.
 sam: Genau. Wir brauchen ein Zimmer mehr.
 : Exactly. We need one more room.
 sarah: Für wen denn?
