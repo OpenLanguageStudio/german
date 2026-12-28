@@ -66,7 +66,7 @@ max: Prima. Bis morgen!
 
 ## What to listen for
 
-- *Wie ist Ihr Name, bitte?* and *Wie ist Ihre Adresse?* are the desk questions, and Max answers each with the detail alone.
+- *Wie ist Ihr Name, bitte?* and *Wie ist Ihre Adresse?* are the desk questions. Max answers the first with his name alone and the second with a full sentence.
 - *Ich wohne in der Sonnenallee vierzehn.* gives the street and then the number. *Die Postleitzahl ist …* gives five digits.
 - *Wie bitte? Zwölf null vier fünf?* checks the postcode back as a number.
 - *Wann sind Sie geboren?* is answered with *am* and an ordinal: *Am vierten März …*
