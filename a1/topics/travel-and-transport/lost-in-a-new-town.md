@@ -62,7 +62,7 @@ lana: Bestimmt. Gern geschehen!
 
 - *Entschuldigung, ich suche die Weserstraße.* opens with *Entschuldigung* and says what Arun is looking for.
 - *Gehen Sie hier geradeaus.* gives the answer with the verb first and then *Sie*.
-- *Wie bitte? Links oder rechts?* brings back the word that went past him.
+- *Wie bitte? Links oder rechts?* asks again for the one word he did not catch.
 - *Also geradeaus, an der Ampel links …?* checks the whole route back, and *Genau.* confirms it.
 
 ## Related articles
