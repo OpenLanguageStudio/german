@@ -7,10 +7,10 @@ skills: [a1-talk-about-life]
 tags: [home, opinions]
 myst:
   html_meta:
-    description: "A1 German situation: Roman looks at a small flat in Neukölln. Tobias shows him the rooms, and Roman says what he thinks and asks about the darkroom."
+    description: "A1 German situation: Roman looks at a small flat in Neukölln. Tobias shows him the rooms, and Roman says what he thinks of each one."
     keywords: "flat viewing, wie viele zimmer, die küche ist klein, das finde ich gut, im dritten stock"
     "property=og:title": "Flat viewing"
-    "property=og:description": "A1 German situation: Roman looks at a small flat in Neukölln. Tobias shows him the rooms, and Roman says what he thinks and asks about the darkroom."
+    "property=og:description": "A1 German situation: Roman looks at a small flat in Neukölln. Tobias shows him the rooms, and Roman says what he thinks of each one."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
@@ -27,9 +27,9 @@ Roman wants a bigger flat. In Neukölln Tobias shows him a friend's flat and Rom
 :presenters: tobias, roman
 :tags: home, opinions
 
-tobias: Guten Tag, Herr Petrenko. Kommen Sie rein.
-: Hello, Mr Petrenko. Come in.
-roman: Guten Tag. Wie viele Zimmer hat die Wohnung?
+tobias: Hallo, Roman. Komm rein.
+: Hello, Roman. Come in.
+roman: Hallo, Tobias. Wie viele Zimmer hat die Wohnung?
 : Hello. How many rooms does the flat have?
 tobias: Drei. Und eine Küche und ein Bad.
 : Three. And a kitchen and a bathroom.
@@ -40,23 +40,23 @@ tobias: Ja, die Sonne kommt am Nachmittag.
 
 roman: Und die Küche?
 : And the kitchen?
-tobias: Sie ist klein. Aber es gibt einen Balkon.
-: It's small. But there's a balcony.
+tobias: Die Küche ist klein. Aber es gibt einen Balkon.
+: The kitchen is small. But there's a balcony.
 roman: Einen Balkon? Das finde ich super.
 : A balcony? I think that's great.
-tobias: Die Straße ist ruhig. Das Haus hat keinen Aufzug, aber.
-: The street is quiet. The building has no lift, though.
+tobias: Die Straße ist ruhig. Aber das Haus hat keinen Aufzug.
+: The street is quiet. But the building has no lift.
 roman: Ach so. Die Wohnung ist im dritten Stock, oder?
 : Oh, I see. The flat is on the third floor, isn't it?
 tobias: Ja. Im dritten Stock.
 : Yes. On the third floor.
 roman: Das finde ich nicht so gut. Meine Kameras sind schwer.
 : I don't think that's very good. My cameras are heavy.
-tobias: Verstehe. Aber das Bad hat ein Fenster.
-: I understand. But the bathroom has a window.
-roman: Wirklich? Dann habe ich vielleicht eine Dunkelkammer.
-: Really? Then maybe I'll have a darkroom.
-tobias: Das müssen Sie gleich ansehen.
+tobias: Verstehe. Und das Bad hat leider kein Fenster.
+: I understand. And the bathroom has no window, I'm afraid.
+roman: Kein Fenster? Dann habe ich vielleicht eine Dunkelkammer!
+: No window? Then maybe I'll have a darkroom!
+tobias: Das musst du gleich ansehen.
 : You have to see that right away.
 :::
 
