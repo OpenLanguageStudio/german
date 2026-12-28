@@ -44,12 +44,16 @@ deniz: Aha. Und wer sind Sie?
 lana: Ich bin Lana, ihre Tochter. Sie arbeitet noch.
 : I'm Lana, her daughter. She's still at work.
 
-deniz: Ach so. Haben Sie einen Ausweis?
-: I see. Do you have ID?
+deniz: Ach so. Hat Ihre Mutter die Karte unterschrieben?
+: I see. Has your mother signed the card?
+lana: Ja, hier hinten.
+: Yes, here on the back.
+deniz: Gut. Haben Sie einen Ausweis?
+: Good. Do you have ID?
 lana: Ja, hier ist mein Ausweis.
 : Yes, here's my ID.
-deniz: Gut. Einen Moment, bitte.
-: Good. One moment, please.
+deniz: Danke. Einen Moment, bitte.
+: Thanks. One moment, please.
 lana: Kein Problem.
 : No problem.
 
