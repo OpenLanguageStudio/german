@@ -18,13 +18,6 @@ In an emergency, keep it short: *Hilfe!* or *Rufen Sie einen Krankenwagen!* A ca
 
 Use short sentences. A shout brings people, an instruction tells one person what to do, and on the phone you answer one question at a time. A loss or a theft is less urgent and goes to the *Polizei* (police).
 
-:::{admonition} When to use it
-:class: note
-- [Accident in the street](#a1-topics-accident-in-the-street)
-- [Fire in the building](#a1-topics-fire-in-the-building)
-- [At the police station](#a1-topics-at-the-police-station)
-:::
-
 ## Calling for help
 
 | Phrase | Notes |

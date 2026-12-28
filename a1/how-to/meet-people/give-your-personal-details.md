@@ -18,14 +18,6 @@ Doctors, language schools and the citizens' office all ask for the same personal
 
 These questions come from staff and officials, so they use *Sie* with you. Keep your answers short, because the detail alone is enough. The form asks for the same details in writing, with a few words of its own.
 
-:::{admonition} When to use it
-:class: note
-- [Registering at the doctor's](#a1-topics-registering-at-the-doctors)
-- [Signing up for a course](#a1-topics-signing-up-for-a-course)
-- [At the citizens' office](#a1-topics-at-the-citizens-office)
-- [Joining a gym](#a1-topics-joining-a-gym)
-:::
-
 ## Desk questions
 
 | Phrase | Notes |
