@@ -34,10 +34,10 @@ lina: Lana trinkt Saft, Tobias. Nur Saft.
 : Lana's having juice, Tobias. Only juice.
 lana: Ich weiß, ich weiß.
 : I know, I know.
-lina: Meine Eltern rufen gleich an. Sie sagen: Guten Rutsch!
-: My parents are going to call soon. They say: Happy New Year!
-tobias: Das ist schön. Sag viele Grüße von uns.
-: That's nice. Say hello from us.
+lina: Maria schreibt: Guten Rutsch!
+: Maria is texting: Happy New Year!
+tobias: Schön! Schreib ihr viele Grüße von uns.
+: Nice! Send her our best wishes.
 
 lana: Noch eine Minute! Hört ihr die Raketen?
 : One more minute! Do you hear the rockets?
@@ -53,8 +53,8 @@ lana: Frohes neues Jahr, Mama! Frohes neues Jahr, Papa!
 : Happy New Year, Mum! Happy New Year, Dad!
 tobias: Alles Gute fürs neue Jahr, Lana. Viel Erfolg in der Schule!
 : All the best for the new year, Lana. Good luck at school!
-lana: Danke, gleichfalls! Und jetzt aufs Feld!
-: Thanks, you too! And now out to the field!
+lana: Danke, gleichfalls! Und jetzt raus!
+: Thanks, you too! And now outside!
 lina: Mit Jacke, Lana!
 : With a jacket, Lana!
 :::
@@ -62,7 +62,7 @@ lina: Mit Jacke, Lana!
 ## What to listen for
 
 - *Noch zehn Minuten bis Mitternacht!* says how long until midnight. *Zehn, neun, acht, …* counts the last seconds down.
-- *Guten Rutsch!* is what Lina's parents say before midnight. *Frohes neues Jahr!* is what the family says after the countdown.
+- *Guten Rutsch!* is Maria's wish before midnight. *Frohes neues Jahr!* is what the family says after the countdown.
 - *Alles Gute fürs neue Jahr, Lana. Viel Erfolg in der Schule!* is Tobias's wish. Lana answers *Danke, gleichfalls!*
 - *Mit Jacke, Lana!* is Lina's last word before the family goes out.
 
