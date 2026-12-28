@@ -1,5 +1,5 @@
 ---
-target-title: "Getränke mit Freunden"
+target-title: "Mit Freunden etwas trinken"
 how-to:
   - /a1/how-to/shops-and-services/pay-the-bill.md
   - /a1/how-to/shops-and-services/order-food-and-drink.md
@@ -7,10 +7,10 @@ skills: [a1-shops-and-services]
 tags: [food and drink, money]
 myst:
   html_meta:
-    description: "A1 German situation: Deniz and Max have a drink in a bar on Saturday evening. They order, talk about their day and argue kindly about who pays."
+    description: "A1 German situation: Deniz and Max have a drink in a bar on Saturday evening. They order, talk about their week and argue kindly about who pays."
     keywords: "drinks with friends, ein bier und eine apfelschorle, zahlen bitte, heute lade ich dich ein, machen sie zehn"
     "property=og:title": "Drinks with friends"
-    "property=og:description": "A1 German situation: Deniz and Max have a drink in a bar on Saturday evening. They order, talk about their day and argue kindly about who pays."
+    "property=og:description": "A1 German situation: Deniz and Max have a drink in a bar on Saturday evening. They order, talk about their week and argue kindly about who pays."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
@@ -21,7 +21,7 @@ On Saturday evening Deniz and Max meet in a bar near the Landwehrkanal. They ord
 
 :::{audio-examples}
 :track: a1/topics/drinks-with-friends
-:title: Getränke mit Freunden
+:title: Mit Freunden etwas trinken
 :title-en: Drinks with friends
 :mode: dialogue
 :presenters: deniz, max
