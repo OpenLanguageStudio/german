@@ -16,7 +16,7 @@ myst:
 (a1-topics-at-the-supermarket)=
 # At the supermarket
 
-Arun pays for his shopping at the supermarket till. The cashier is Max. Arun's card does not work the first time.
+Arun pays for his shopping at the supermarket till, where Max is the cashier. His card does not work the first time.
 
 :::{audio-examples}
 :track: a1/topics/at-the-supermarket
