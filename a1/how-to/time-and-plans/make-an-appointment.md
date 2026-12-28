@@ -38,6 +38,10 @@ Am Montag kann ich {adv}`leider` nicht.
 : I can't do Monday, unfortunately.
 :::
 
+:::{culture-note}
+In Berlin, offices such as the *Bürgeramt* and many doctors work with fixed appointments, often booked online. Arrive on time, or a few minutes early.
+:::
+
 :::{audio-examples}
 :track: a1/how-to/make-an-appointment
 :mode: examples

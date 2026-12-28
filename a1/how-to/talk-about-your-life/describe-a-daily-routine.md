@@ -40,6 +40,10 @@ Danach {verb}`kaufe` ich {verb}`ein`.
 : After that I do the shopping.
 :::
 
+:::{culture-note}
+Many people eat a warm meal at midday, *Mittagessen*, and a cold supper in the evening, *Abendbrot*, with bread, cheese and cold meat. *Feierabend* is the end of the working day.
+:::
+
 :::{audio-examples}
 :track: a1/how-to/describe-a-daily-routine
 :mode: examples

@@ -124,6 +124,10 @@ Der Zug nach Leipzig {verb}`fällt` heute {verb}`aus`.
 : The train to Leipzig is cancelled today.
 :::
 
+:::{culture-note}
+On Berlin's U-Bahn and S-Bahn, the line number and the last stop tell you the direction: *U2 Richtung Pankow* is the U2 heading for Pankow. The next stop is announced in the carriage and shown on the display.
+:::
+
 :::{audio-examples}
 :track: a1/how-to/understand-signs-and-announcements-station
 :mode: examples

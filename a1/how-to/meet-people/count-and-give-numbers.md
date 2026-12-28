@@ -45,6 +45,10 @@ sieben{conj}`und`vierzig
 
 and *eins* loses its *s*: *einundzwanzig*. Above a hundred, the same parts join up: *hundertzwanzig* (120), *zweihundert* (200), *tausend* (1,000). German writes 1.000 with a point and 12,50 with a comma, the reverse of English.
 
+:::{culture-note}
+On the phone, many people say *zwo* instead of *zwei*, so it cannot be mistaken for *drei*.
+:::
+
 :::{audio-examples}
 :track: a1/how-to/count-and-give-numbers
 :mode: examples

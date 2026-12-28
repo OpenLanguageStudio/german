@@ -44,6 +44,10 @@ A suggestion includes you, so most forms say "we" or "us". The softest way is a 
 : Let's go to the cinema!
 :::
 
+:::{culture-note}
+Shops are closed on Sundays, so in Berlin many people go to a park or a flea market instead. The flea market at the Mauerpark is open on Sundays.
+:::
+
 :::{audio-examples}
 :track: a1/how-to/suggest-something-to-do
 :mode: examples

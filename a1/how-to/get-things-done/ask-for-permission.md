@@ -42,6 +42,10 @@ The question opens with *darf* and the action verb closes it:
 : Is it allowed to take photos here?
 :::
 
+:::{culture-note}
+In cafés, canteens and on trains, people ask *Ist hier noch frei?* before they take a free seat at a table where someone is already sitting.
+:::
+
 :::{audio-examples}
 :track: a1/how-to/ask-for-permission
 :mode: examples
