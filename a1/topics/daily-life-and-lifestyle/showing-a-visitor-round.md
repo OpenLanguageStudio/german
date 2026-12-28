@@ -6,10 +6,10 @@ skills: [a1-talk-about-life]
 tags: [home]
 myst:
   html_meta:
-    description: "A1 German situation: Deniz visits Max's shared flat in Neukölln for the first time. Max shows him the rooms and says what each one is like."
+    description: "A1 German situation: Deniz visits Max's shared flat in Neukölln for the first time. Max shows him the kitchen, the balcony, his room and the bathroom."
     keywords: "showing a visitor round, ich zeige dir die wohnung, wie viele zimmer, gibt es auch einen balkon, sie ist klein, aber hell"
     "property=og:title": "Showing a visitor round"
-    "property=og:description": "A1 German situation: Deniz visits Max's shared flat in Neukölln for the first time. Max shows him the rooms and says what each one is like."
+    "property=og:description": "A1 German situation: Deniz visits Max's shared flat in Neukölln for the first time. Max shows him the kitchen, the balcony, his room and the bathroom."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
