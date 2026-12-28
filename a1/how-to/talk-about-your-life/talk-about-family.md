@@ -18,13 +18,6 @@ When you talk about your family in German, you need a few words for people and t
 
 *Haben* says who is in the family, as in *Ich habe einen Bruder*. *Mein* or *meine* (my) then picks out one person and the sentence goes on with the name, the age or the town. *Meine Familie* (my family) covers everyone at once.
 
-:::{admonition} When to use it
-:class: note
-- [Showing family photos](#a1-topics-showing-family-photos)
-- [Meeting a partner's parents](#a1-topics-meeting-a-partners-parents)
-- [Sunday lunch with the family](#a1-topics-sunday-lunch-with-the-family)
-:::
-
 ## Saying who is in the family
 
 | Phrase | Notes |
