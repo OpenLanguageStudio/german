@@ -16,7 +16,7 @@ myst:
 (a1-topics-on-the-u-bahn)=
 # On the U-Bahn
 
-Sam and Arun ride the U-Bahn to their cricket game in the park. Arun does not catch every announcement, so Sam explains.
+Sam and Arun ride the U-Bahn to their cricket game in the park. Sam explains the announcements and signs Arun does not catch.
 
 :::{audio-examples}
 :track: a1/topics/on-the-u-bahn
