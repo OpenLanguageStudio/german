@@ -18,13 +18,6 @@ myst:
 
 To say how something was, use one word: *Es war schön*, *Ich hatte frei*. To say what you did, use two. A form of *haben* comes second and a {term}`past participle`, the *ge-* form, comes at the end: *Ich habe Fußball gespielt*. That two-part past tense in German is the [Perfekt](#a1-grammar-tenses-perfekt).
 
-:::{admonition} When to use it
-:class: note
-- [Monday morning at work](#a1-topics-monday-morning-at-work)
-- [Phoning the family](#a1-topics-phoning-the-family)
-- [Evening German course](#a1-topics-evening-german-course)
-:::
-
 ## Saying how it was
 
 | Phrase | Notes |

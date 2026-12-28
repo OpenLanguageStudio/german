@@ -18,13 +18,6 @@ An honest answer to *Wie geht's?* often goes beyond *gut*. Moods, tiredness, ill
 
 The everyday question and its answers are fixed phrases with *es geht* (it goes): *Wie geht es Ihnen?* asks and *Mir geht es gut* answers. A mood, an illness or a pain then takes *sein*, *haben* or *tut weh*, and English *I'm* does not always tell which one.
 
-:::{admonition} When to use it
-:class: note
-- [Monday morning at work](#a1-topics-monday-morning-at-work)
-- [Calling in sick](#a1-topics-calling-in-sick)
-- [At the doctor's](#a1-topics-at-the-doctors)
-:::
-
 ## Asking & answering
 
 | Phrase | Notes |
