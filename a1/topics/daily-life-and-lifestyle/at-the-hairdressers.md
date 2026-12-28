@@ -16,7 +16,7 @@ myst:
 (a1-topics-at-the-hairdressers)=
 # At the hairdresser's
 
-Deniz has an appointment at the hairdresser's at eleven and wants his hair shorter. Julia cuts it. Before he leaves he books the next one.
+Deniz has an appointment at the hairdresser's at eleven and wants his hair shorter. After Julia has cut it, he books the next one.
 
 :::{audio-examples}
 :track: a1/topics/at-the-hairdressers
@@ -67,8 +67,8 @@ deniz: Das passt gut. Bis Montag!
 
 ## What to listen for
 
-- *Ich habe um elf einen Termin.* tells the hairdresser who he is and when he is booked.
-- *Die Haare kürzer, bitte. Aber nicht zu kurz.* says what he wants and then holds it back.
+- *Ja. Ich habe um elf einen Termin.* confirms his name and says when he is booked.
+- *Die Haare kürzer, bitte. Aber nicht zu kurz.* says what he wants and then sets a limit.
 - *Zweiunddreißig Euro.* is the price. *Stimmt so.* adds the tip.
 - *Am Samstag ist leider alles voll.* is the no. *Geht es am Montag?* offers another day.
 
