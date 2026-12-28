@@ -18,12 +18,6 @@ To ask for directions in German, start with *Entschuldigung* and one of two ques
 
 Asking is the easy half. The answer arrives at full speed, often with a pointing hand, so the real skill is catching those few words and checking them back. Say *Sie* to strangers in the street. Thank the person who helps you. The usual reply is *Gern geschehen*.
 
-:::{admonition} When to use it
-:class: note
-- [Lost in a new town](#a1-topics-lost-in-a-new-town)
-- [Helping a tourist](#a1-topics-helping-a-tourist)
-:::
-
 ## Asking the way
 
 | Phrase | Notes |
