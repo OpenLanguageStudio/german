@@ -19,6 +19,15 @@ work-1
 :maxdepth: 1
 :caption: Situations
 
+at-the-office
+calling-in-sick
+coffee-with-a-colleague
 evening-german-course
 first-day-at-a-new-job
+friday-at-the-office
+job-interview
+lunch-with-colleagues
+meeting-a-new-colleague
+monday-morning-at-work
+signing-up-for-a-course
 ```

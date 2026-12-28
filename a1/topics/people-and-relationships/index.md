@@ -46,6 +46,18 @@ Name, address, birthday and the words on a form.
 :maxdepth: 1
 :caption: Situations
 
+at-the-citizens-office
+birthday-at-work
 birthday-party
+meeting-a-friend
+meeting-a-partners-parents
 meeting-the-neighbours
+new-years-eve
+phoning-the-family
+showing-family-photos
+small-talk-at-a-party
+small-talk-with-a-neighbour
+sunday-coffee-and-cake
+sunday-lunch-with-the-family
+a-weekend-with-friends
 ```

@@ -21,5 +21,15 @@ kitchen-1
 :maxdepth: 1
 :caption: Situations
 
+asking-the-time-in-the-street
+at-the-hairdressers
+at-the-police-station
 dinner-at-a-friends-home
+flat-viewing
+life-in-a-shared-flat
+looking-for-a-flatmate
+meeting-a-new-flatmate
+planning-a-day-out
+searching-the-flat
+showing-a-visitor-round
 ```
