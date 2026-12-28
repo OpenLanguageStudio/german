@@ -18,13 +18,6 @@ For plans, you don't need a new tense at first. The present tense and a time wor
 
 A plan is either fixed or wished for. A fixed plan, with a day or a time attached, is the present tense, the same form used for every day. A plan that is only a wish takes *Ich würde gern …*, *Ich möchte …* or *Ich will …*. The main verb then goes to the end.
 
-:::{admonition} When to use it
-:class: note
-- [Coffee with a colleague](#a1-topics-coffee-with-a-colleague)
-- [Dinner at a friend's home](#a1-topics-dinner-at-a-friends-home)
-- [Evening German course](#a1-topics-evening-german-course)
-:::
-
 ## Plans with a day or a time
 
 | Phrase | Notes |
