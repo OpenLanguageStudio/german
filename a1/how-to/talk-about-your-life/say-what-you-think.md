@@ -18,13 +18,6 @@ When you give an opinion in German, you mostly use one verb: *finden*. It gives 
 
 *Ich finde das gut* means "I think that's good", literally "I find that good". English uses *think* for an opinion and for a guess. German keeps them apart: *finden* gives an opinion about something experienced, such as a film, a flat or a photo. *Ich glaube* (I believe) makes a guess about a fact.
 
-:::{admonition} When to use it
-:class: note
-- [Flat viewing](#a1-topics-flat-viewing)
-- [Film night with friends](#a1-topics-film-night-with-friends)
-- [Planning a trip](#a1-topics-planning-a-trip)
-:::
-
 ## Giving an opinion
 
 | Phrase | Notes |
