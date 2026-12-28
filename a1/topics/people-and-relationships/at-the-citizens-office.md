@@ -7,7 +7,7 @@ tags: [personal details, formal]
 myst:
   html_meta:
     description: "A1 German situation: Roman has a new flat and registers his address at the citizens' office. He asks what a word on the form means and signs."
-    keywords: "at the citizens' office, haben sie einen termin, wo sind sie geboren, was sind sie von beruf, unterschreiben sie bitte"
+    keywords: "at the citizens' office, haben sie einen termin, wo sind sie geboren, sind sie verheiratet, unterschreiben sie bitte"
     "property=og:title": "At the citizens' office"
     "property=og:description": "A1 German situation: Roman has a new flat and registers his address at the citizens' office. He asks what a word on the form means and signs."
     "property=og:type": "article"
@@ -48,12 +48,12 @@ sam: Und wann sind Sie geboren?
 roman: Am sechzehnten Mai neunzehnhundertdreiundneunzig.
 : On the sixteenth of May 1993.
 
-sam: Danke. Was sind Sie von Beruf?
-: Thanks. What do you do for a living?
-roman: Ich bin Fotograf.
-: I'm a photographer.
-sam: Schön. Unterschreiben Sie bitte hier unten.
-: Nice. Please sign down here.
+sam: Danke. Sind Sie verheiratet?
+: Thanks. Are you married?
+roman: Nein, ich bin ledig.
+: No, I'm single.
+sam: Gut. Unterschreiben Sie bitte hier unten.
+: Good. Please sign down here.
 roman: Hier? Mit Datum?
 : Here? With the date?
 sam: Ja, mit Datum. Das war's schon.
