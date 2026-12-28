@@ -57,8 +57,8 @@ tobias: Gut. Unterschreiben Sie bitte hier unten.
 : Good. Please sign down here.
 max: Und jetzt? Muss ich noch etwas machen?
 : And now? Do I have to do anything else?
-tobias: Nein. Wir rufen Sie an.
-: No. We'll call you.
+tobias: Nein. Wir schreiben Ihnen.
+: No. We'll write to you.
 max: Danke. Auf Wiedersehen!
 : Thanks. Goodbye!
 :::
@@ -68,7 +68,7 @@ max: Danke. Auf Wiedersehen!
 - *Ich habe mein Handy verloren.* reports the loss in one sentence.
 - *Das war gestern Abend, in der U-Bahn.* answers *Wann war das?* with the time and the place.
 - *Hier ist mein Ausweis.* answers *Haben Sie Ihren Ausweis?*
-- *Und jetzt? Muss ich noch etwas machen?* asks what comes next. The answer is *Wir rufen Sie an.*
+- *Und jetzt? Muss ich noch etwas machen?* asks what comes next. The answer is *Wir schreiben Ihnen.*
 
 ## Related articles
 
