@@ -31,13 +31,13 @@ max: Hey, Deniz! Willkommen in der WG!
 deniz: Danke! Puh, die Kisten sind schwer.
 : Thanks! Phew, the boxes are heavy.
 max: Dein Zimmer ist gleich links. Und das ist die Küche.
-: Your room is right on the left. And this is the kitchen.
+: Your room is just on the left. And this is the kitchen.
 deniz: Oh, die ist groß. Kannst du kochen?
 : Oh, it's big. Can you cook?
 max: Ein bisschen. Ich kann nur Nudeln kochen.
 : A little. I can only cook pasta.
 deniz: Kein Problem. Ich kann gut Kaffee machen.
-: No problem. I can make good coffee.
+: No problem. I'm good at making coffee.
 max: Super! Und kannst du auch Pfannkuchen machen?
 : Great! And can you make pancakes too?
 deniz: Noch nicht. Aber meine Mutter kann das sehr gut.
