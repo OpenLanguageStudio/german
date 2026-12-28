@@ -18,13 +18,6 @@ When you make an appointment in German, you need a day, a time and a yes. One si
 
 Who you make the appointment with decides the words. With a doctor's practice or an office, use *Ich möchte einen Termin machen* (I'd like to make an appointment) and *Sie*. With a friend, say *Hast du Zeit?*, with no need for *Termin*. Days take *am* and clock times take *um* either way: *am Dienstag um zehn*.
 
-:::{admonition} When to use it
-:class: note
-- [At the doctor's](#a1-topics-at-the-doctors)
-- [At the hairdresser's](#a1-topics-at-the-hairdressers)
-- [Meeting a friend at the weekend](#a1-topics-meeting-a-friend)
-:::
-
 ## Asking for an appointment
 
 | Phrase | Notes |

@@ -18,14 +18,6 @@ Good wishes in German are short set phrases, one for each occasion. Say *Schöne
 
 A wish usually comes back. When someone wishes you something, thank them and return it with *Danke, gleichfalls!* or *Danke, dir auch!* Answer a wish that belongs to one person, such as a birthday wish or *Gute Besserung*, with a plain *Danke* or *Vielen Dank*.
 
-:::{admonition} When to use it
-:class: note
-- [Friday at the office](#a1-topics-friday-at-the-office)
-- [Birthday at work](#a1-topics-birthday-at-work)
-- [Seeing off a friend](#a1-topics-seeing-off-a-friend)
-- [New Year's Eve](#a1-topics-new-years-eve)
-:::
-
 ## Everyday wishes
 
 | Phrase | Notes |
