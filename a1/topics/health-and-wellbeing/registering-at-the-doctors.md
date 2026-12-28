@@ -18,7 +18,7 @@ myst:
 (a1-topics-registering-at-the-doctors)=
 # Registering at the doctor's
 
-Max is new at Dr Neumann's practice in Steglitz and registers at the front desk. Nurse Lina asks for his name, address and date of birth, and gives him a form.
+Max is new at Dr Neumann's practice in Steglitz and registers at the front desk. Nurse Lina asks for his name, address and date of birth and gives him a form.
 
 :::{audio-examples}
 :track: a1/topics/registering-at-the-doctors
