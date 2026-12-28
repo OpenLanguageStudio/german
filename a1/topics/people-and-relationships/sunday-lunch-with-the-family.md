@@ -64,7 +64,7 @@ lukas: Endlich!
 ## What to listen for
 
 - *Kannst du bitte das Brot bringen?* is a request to a sibling. *Klar* agrees and *Gib mir bitte das Wasser* asks for something in return.
-- *Zu Ostern fahre ich zu meiner Schwester.* says who Maria visits with *meine*.
+- *Zu Ostern fahre ich zu meiner Schwester.* says where Maria goes at Easter: to her sister's home.
 - *Meine Schwester hat zwei Kinder.* uses *haben* to say who is in a family.
 - *Meine Cousine und mein Cousin.* shows *mein* for the male cousin and *meine* for the female one.
 
