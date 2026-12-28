@@ -7,10 +7,10 @@ skills: [a1-talk-about-life, a1-meet-people]
 tags: [introductions, likes and dislikes, informal]
 myst:
   html_meta:
-    description: "A1 German situation: Arun and Deniz meet at Max's party. They say who they are, how they know the host, what they do and what they like."
+    description: "A1 German situation: Arun and Deniz meet at Max's party. They say who they are, who they know at the party, what they do and what they like."
     keywords: "small talk at a party, kennen wir uns, ich bin ein freund von, was machst du, ich mag, ich trinke lieber"
     "property=og:title": "Small talk at a party"
-    "property=og:description": "A1 German situation: Arun and Deniz meet at Max's party. They say who they are, how they know the host, what they do and what they like."
+    "property=og:description": "A1 German situation: Arun and Deniz meet at Max's party. They say who they are, who they know at the party, what they do and what they like."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
