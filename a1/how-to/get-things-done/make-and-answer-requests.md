@@ -18,13 +18,6 @@ When you make a polite request in German, ask a question with *können* (can) an
 
 As in English, a request sounds friendlier as a question than as an order. Who you're asking decides the question. Use *Können Sie …?* with strangers and staff, as in *Können Sie mir helfen?* Use *Kannst du …?* with friends and family. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers the choice.
 
-:::{admonition} When to use it
-:class: note
-- [On a train](#a1-topics-on-a-train)
-- [At the office](#a1-topics-at-the-office)
-- [Sunday lunch with the family](#a1-topics-sunday-lunch-with-the-family)
-:::
-
 ## Asking politely
 
 | Phrase | Notes |

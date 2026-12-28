@@ -18,13 +18,6 @@ To buy a train ticket in German, start with your destination: *Ich hätte gern e
 
 At a counter the conversation keeps the same order almost every time. The seller asks *Einfach oder hin und zurück?* (one way or return?) and then when. The price comes next and the ticket last. Once you know the order, each question is easier to catch. Machines and apps ask similar questions on a screen.
 
-:::{admonition} When to use it
-:class: note
-- [At the ticket counter](#a1-topics-at-the-ticket-counter)
-- [At a ticket machine](#a1-topics-at-a-ticket-machine)
-- [Day ticket in town](#a1-topics-day-ticket-in-town)
-:::
-
 ## Asking for a ticket
 
 | Phrase | Notes |
