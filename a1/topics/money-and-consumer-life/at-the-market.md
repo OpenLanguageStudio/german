@@ -6,17 +6,17 @@ skills: [a1-shops-and-services, a1-everyday-words]
 tags: [shopping, numbers]
 myst:
   html_meta:
-    description: "A1 German situation: Lina buys tomatoes, apples and eggs at Deniz's stall at the weekly market. She asks the prices, and the stall takes cash only."
+    description: "A1 German situation: Lina buys tomatoes, apples and eggs at Deniz's stall at the weekly market. She asks the prices. The stall takes cash only."
     keywords: "at the market, was kostet ein kilo tomaten, ich möchte sechs eier, nur bar, das ist alles"
     "property=og:title": "At the market"
-    "property=og:description": "A1 German situation: Lina buys tomatoes, apples and eggs at Deniz's stall at the weekly market. She asks the prices, and the stall takes cash only."
+    "property=og:description": "A1 German situation: Lina buys tomatoes, apples and eggs at Deniz's stall at the weekly market. She asks the prices. The stall takes cash only."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-topics-at-the-market)=
 # At the market
 
-Lina buys tomatoes, apples and eggs at Deniz's stall at the weekly market. She asks the prices before she orders. The stall takes cash only.
+Lina buys tomatoes, apples and eggs at Deniz's stall at the weekly market. She asks the prices before she orders.
 
 :::{audio-examples}
 :track: a1/topics/at-the-market
@@ -57,6 +57,8 @@ lina: Kein Problem. Hier sind zwanzig Euro.
 : No problem. Here are twenty euros.
 deniz: Danke! Neun Euro fünfzig zurück.
 : Thanks! Nine euros fifty change.
+lina: Danke, auf Wiedersehen!
+: Thanks, goodbye!
 :::
 
 ## What to listen for
