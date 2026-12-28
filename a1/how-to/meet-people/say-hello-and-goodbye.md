@@ -124,7 +124,7 @@ Auf Wiederhören!
 | {stack}`Gute Nacht! \| Good night!` | Say it late at night or when you go to bed, also with *Sie*. Never use it as a greeting. |
 
 :::{culture-note}
-*Moin* is the everyday greeting in the north of Germany, at any time of day. In the south and in Austria, people say *Grüß Gott* and *Servus*. In Berlin, *Hallo* and *Tschüss* cover most of the day.
+*Moin* is the everyday greeting in the north of Germany, at any time of day. In the south and in Austria, people say *Grüß Gott* and *Servus*. Everywhere, *Hallo* and *Tschüss* cover most of the day.
 :::
 
 :::{audio-examples}

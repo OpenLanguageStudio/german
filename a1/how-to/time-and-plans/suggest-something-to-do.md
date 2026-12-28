@@ -45,7 +45,7 @@ A suggestion includes you, so most forms say "we" or "us". The softest way is a 
 :::
 
 :::{culture-note}
-Shops are closed on Sundays, so in Berlin many people go to a park or a flea market instead. The flea market at the Mauerpark is open on Sundays.
+Shops are closed on Sundays, so many people in Germany go for a walk, to a park or to a flea market (*Flohmarkt*) instead. Many towns hold their flea markets on Saturdays or Sundays.
 :::
 
 :::{audio-examples}

@@ -39,7 +39,7 @@ Am Montag kann ich {adv}`leider` nicht.
 :::
 
 :::{culture-note}
-In Berlin, offices such as the *Bürgeramt* and many doctors work with fixed appointments, often booked online. Arrive on time or a few minutes early.
+In Germany, offices such as the *Bürgeramt* and many doctors work with fixed appointments, often booked online or by phone. Arrive on time or a few minutes early.
 :::
 
 :::{audio-examples}

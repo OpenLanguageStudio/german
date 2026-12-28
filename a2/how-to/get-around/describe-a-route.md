@@ -59,7 +59,7 @@ Dann {verb}`gehst` {pronoun}`du` über die Brücke.
 :::::
 
 :::{culture-note}
-In Berlin, the S-Bahn *Ringbahn* runs in a circle around the centre. The S41 goes clockwise (*im Uhrzeigersinn*) and the S42 goes the other way, so name the direction when you describe the way.
+A circular line runs clockwise (*im Uhrzeigersinn*) or the other way (*gegen den Uhrzeigersinn*). Name the direction when you describe the way. On a tram or bus, name the last stop instead: *Richtung Hauptbahnhof*.
 :::
 
 :::{audio-examples}

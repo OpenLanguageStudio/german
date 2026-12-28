@@ -118,7 +118,7 @@ Ich {verb}`hole` das Paket für meine Schwester {verb}`ab`.
 :::
 
 :::{culture-note}
-In Berlin, a parcel often waits in a *Paketshop*, a small shop that takes in parcels for the delivery firms. Take the card from your letterbox and an ID with you.
+In Germany, a parcel often waits in a *Paketshop*, a small shop that takes in parcels for the delivery firms. Take the card from your letterbox and an ID with you.
 :::
 
 :::{audio-examples}
