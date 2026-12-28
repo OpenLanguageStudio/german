@@ -50,8 +50,8 @@ max: Sind alle draußen?
 : Is everybody outside?
 lina: Ja, alle. Bleiben wir hier vor dem Haus.
 : Yes, everybody. Let's stay here in front of the building.
-max: Gut. Ich bin nicht gern still, aber okay.
-: Good. I don't like keeping quiet, but okay.
+max: Gut. Ich warte nicht gern, aber okay.
+: Good. I don't like waiting, but okay.
 lina: Hören Sie? Da kommt die Feuerwehr.
 : Can you hear that? Here comes the fire brigade.
 max: Zum Glück!
