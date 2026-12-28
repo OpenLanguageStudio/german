@@ -44,7 +44,7 @@ roman: Schön! Am Samstag war ich am See. Um sechs Uhr morgens!
 : Lovely! On Saturday I was at the lake. At six in the morning!
 max: Um sechs? Und was hast du gemacht?
 : At six? And what did you do?
-roman: Ich habe Fotos gemacht. Und ich bin zwei Stunden gegangen.
+roman: Ich habe Fotos gemacht. Und ich bin zwei Stunden gelaufen.
 : I took photos. And I walked for two hours.
 
 max: Zwei Stunden! Mein Kopf tut schon weh.
@@ -59,7 +59,7 @@ max: Ja, bitte. Ich brauche zwei Tassen.
 
 - *Wie geht's?* is answered with *Es geht.* and then the reason: *Ich bin müde.*
 - *Wie war dein Wochenende?* asks about the whole weekend and is answered with *war*: *Am Samstag war ich am See.*
-- *Ich habe Fotos gemacht.* and *Ich bin zwei Stunden gegangen.* tell what happened, with *habe* for one and *bin* for a verb of going.
+- *Ich habe Fotos gemacht.* and *Ich bin zwei Stunden gelaufen.* tell what happened, with *habe* for one and *bin* for a verb of going.
 - *Mein Kopf tut schon weh.* says where it hurts.
 
 ## Related articles
