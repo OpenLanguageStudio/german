@@ -2,7 +2,7 @@
 target-title: "An der Hotelrezeption"
 how-to:
   - /a1/how-to/shops-and-services/book-a-room.md
-skills: [a1-everyday-words]
+skills: [a1-shops-and-services]
 tags: [travel, formal]
 myst:
   html_meta:
