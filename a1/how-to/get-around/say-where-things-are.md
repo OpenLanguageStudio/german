@@ -126,10 +126,6 @@ Es {verb}`gibt` eine Apotheke in der Nähe.
 : There's a pharmacy nearby.
 :::
 
-:::{culture-note}
-In a German café, the toilet is often down a corridor or in the basement, and a sign may say only *WC*. Asking *Wo ist die Toilette?* at the counter is completely normal.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/say-where-things-are-neighbourhood
 :mode: examples

@@ -128,7 +128,7 @@ Im Winter {verb}`schneit` es manchmal.
 The seasons in German are *der Frühling*, *der Sommer*, *der Herbst* and *der Winter*.
 
 :::{culture-note}
-Weather in April can change from sun to rain to hail within an hour and Germans call it *Aprilwetter*. A short saying sums it up: *April, April, der macht, was er will* (April does what it wants).
+Weather in April can change from sun to rain to hail within an hour. German calls it *Aprilwetter*. A short saying sums it up: *April, April, der macht, was er will* (April does what it wants).
 :::
 
 :::{audio-examples}

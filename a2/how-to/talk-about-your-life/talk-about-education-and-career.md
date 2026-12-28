@@ -43,7 +43,7 @@ Polnisch habe ich nicht in der Schule {verb}`gelernt`, sondern zu Hause.
 :::
 
 :::{culture-note}
-Many jobs in Germany, from baker to bank clerk, are learned in an *Ausbildung*. It usually lasts two to three years, partly in a company and partly at a vocational school, the *Berufsschule*. An *Ausbildung* is a full qualification in its own right.
+An *Ausbildung* is vocational training, partly in a company and partly at a vocational school, the *Berufsschule*. It is a full qualification in its own right.
 :::
 
 :::{audio-examples}

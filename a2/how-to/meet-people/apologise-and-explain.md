@@ -40,10 +40,6 @@ Entschuldigung, dass ich {adv}`zu spät` bin.
 : Sorry I'm late.
 :::
 
-:::{culture-note}
-Being late is a problem at work, at the doctor's and for official appointments. Between friends, a few minutes late is usually fine. Send a short message when you will be more than about ten minutes late.
-:::
-
 :::{audio-examples}
 :track: a2/how-to/apologise-and-explain
 :mode: examples

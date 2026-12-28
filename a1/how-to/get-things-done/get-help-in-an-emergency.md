@@ -112,10 +112,6 @@ Schnell, bitte!
 
 The emergency number is the *Notruf*. The call centre leads the call, so you answer each question with a short sentence and stay on the line.
 
-:::{culture-note}
-In Germany, 112 calls an ambulance or the fire brigade, and 110 calls the police. 112 also works from mobile phones across the European Union and the call is free. The call centre usually asks where, what happened and how many people are hurt. It usually ends the call itself.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/get-help-in-an-emergency-call
 :mode: examples

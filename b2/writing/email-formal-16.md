@@ -28,10 +28,6 @@ The email says which contract is meant, with the customer number, and from when 
 | {stack}`Das SEPA-Lastschriftmandat widerrufe ich zum selben Datum. \| I am withdrawing the SEPA direct debit mandate on the same date.` | *das Mandat* is in first place, so the verb *widerrufe* comes second and *ich* after it |
 | {stack}`Bitte bestätigen Sie mir die Kündigung schriftlich. \| Please confirm the cancellation to me in writing.` | the closing request; *mir* is the dative, *die Kündigung* the accusative |
 
-:::{culture-note}
-Many contracts can be cancelled by email or with a cancel button on the provider's website. A letter or an email with a request for confirmation gives you proof. Check the contract or the provider's website for the way it accepts.
-:::
-
 ## Example: A phone contract after a price rise
 
 :::{scene}

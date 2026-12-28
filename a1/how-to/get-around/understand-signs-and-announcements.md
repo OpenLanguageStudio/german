@@ -124,6 +124,10 @@ Der Zug nach Leipzig {verb}`fällt` heute {verb}`aus`.
 : The train to Leipzig is cancelled today.
 :::
 
+:::{culture-note}
+On trams and buses, the line number and the last stop tell you the direction. *Linie 5 Richtung Hauptbahnhof* is line 5 heading for the main station.
+:::
+
 :::{audio-examples}
 :track: a1/how-to/understand-signs-and-announcements-station
 :mode: examples

@@ -35,7 +35,7 @@ Who you're talking to decides the questions. Use the formal *Sie* with adults yo
 With *Sie*, add your surname, and people will call you *Frau Haddad* or *Herr Kaya*. With *du*, your first name is enough.
 
 :::{culture-note}
-In formal settings Germans often give only their surname, *Ich heiße Haddad*, and shake hands at a first meeting.
+In formal settings people often give only their surname: *Ich heiße Haddad*.
 :::
 
 :::{audio-examples}

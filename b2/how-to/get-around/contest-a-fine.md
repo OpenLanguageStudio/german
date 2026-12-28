@@ -29,10 +29,6 @@ The inspector's line is short and formal. Someone without a valid ticket has to 
 | {stack}`Ich habe ein gültiges Abo, nur nicht dabei. \| I have a valid pass, I just don't have it with me.` | *nur nicht dabei* drops *ich habe es*; *das Abo* is the season pass |
 | {stack}`Ich reiche den Nachweis nach. \| I'll hand in the proof afterwards.` | *nachreichen* is separable; *der Nachweis* is the proof |
 
-:::{culture-note}
-At the time of writing, many transport companies let riders show a valid pass afterwards. This is often within one or two weeks and for a small fee. Rules differ between cities and change, so check the operator's terms.
-:::
-
 :::{ol-examples}
 :presenters: deniz
 Ich habe ein gültiges Abo, nur nicht dabei.
@@ -152,10 +148,6 @@ An objection to a parking or speeding notice goes to the office that sent it, in
 |---|---|
 | {stack}`Ich lege Einspruch ein. \| I'm lodging an objection.` | *einlegen* is separable, so *ein* goes last; *gegen den Bescheid* names the target |
 | {stack}`Ich bitte Sie, den Fall noch einmal zu prüfen. \| I ask you to look at the case once more.` | *bitten* plus *zu*; *noch einmal* means "a second time" |
-
-:::{culture-note}
-For a fine notice from an office, the objection period is usually two weeks from delivery, and the objection is normally written. This depends on the kind of notice and can change. Read the instructions on the notice itself.
-:::
 
 :::{audio-examples}
 :track: b2/how-to/contest-a-fine-objection

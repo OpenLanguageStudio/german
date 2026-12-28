@@ -112,7 +112,7 @@ Agreeing and disagreeing run on a scale, from full agreement to the most direct 
 | {stack}`Da bin ich anderer Meinung. \| I'm of a different opinion there.` | clear and direct, and normal in German |
 
 :::{culture-note}
-In German discussions, a direct *Das sehe ich anders* is normal and usually not meant as an attack. A short reason after it keeps the tone friendly.
+A direct *Das sehe ich anders* is normal in German discussions and is not meant as an attack. A short reason after it keeps the tone friendly.
 :::
 
 :::::{tab-set}

@@ -146,10 +146,6 @@ Some contracts can end early for a particular reason. The wording is *Ich habe e
 |---|---|
 | {stack}`Ich habe ein Sonderkündigungsrecht, weil … \| I have a special right to cancel because …` | *das Sonderkündigungsrecht*; *weil* sends the verb to the end |
 
-:::{culture-note}
-In many cases a special right to cancel can apply after a price rise, a change of terms or a move the provider can't serve. The conditions differ between contracts and the rules change. Name the reason and ask the provider to confirm.
-:::
-
 :::{audio-examples}
 :track: b2/how-to/cancel-a-contract-special
 :mode: examples
@@ -259,10 +255,6 @@ A cancellation by phone is only as good as the paper behind it. The confirmation
 | {stack}`Darf ich fragen, warum Sie kündigen möchten? \| May I ask why you want to cancel?` | staff: a standard first question |
 | {stack}`Wir könnten Ihnen ein Angebot machen. \| We could make you an offer.` | staff: *Konjunktiv II*, a polite suggestion |
 | {stack}`Die Kündigung muss schriftlich erfolgen. \| The cancellation has to be made in writing.` | staff: *erfolgen* is formal for "to be made" |
-
-:::{culture-note}
-Many providers want the cancellation in writing, by letter, email or an online form, and a phone call may not be enough. This depends on the provider and the contract and the rules change. Ask whether the call counts and ask for the confirmation either way.
-:::
 
 :::{audio-examples}
 :track: b2/how-to/cancel-a-contract-confirmation

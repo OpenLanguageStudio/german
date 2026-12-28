@@ -37,10 +37,6 @@ Questions about what a hotel has often start with [*Gibt es …?*](#a1-grammar-o
 : Is there Wi-Fi?
 :::
 
-:::{culture-note}
-Many travellers book online, but small hotels and guesthouses, a *Pension*, are still often booked by phone. Breakfast is not always in the price, so people ask *mit Frühstück?* before they book.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/book-a-room
 :mode: examples

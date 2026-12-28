@@ -41,7 +41,7 @@ Die Wohnung ist {prep}`im` vierten Stock.
 :::
 
 :::{culture-note}
-Many students and young workers in German cities live in a *WG*, short for *Wohngemeinschaft*. They share the kitchen and bathroom and each has a room. Flat adverts give the size in square metres and count the rooms without the kitchen.
+A *WG*, short for *Wohngemeinschaft*, is a flat shared by several people. Flat adverts give the size in square metres and count the rooms without the kitchen.
 :::
 
 :::{audio-examples}

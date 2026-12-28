@@ -304,7 +304,7 @@ Wir melden uns in der nächsten Woche bei Ihnen.
 Near the end, two practical points come up. *Ich stelle mir ein Bruttojahresgehalt von … vor* names a salary and *Ich habe eine Kündigungsfrist von … Monaten* says how soon the candidate can start. At the end the candidate asks questions too. *Wie sieht ein typischer Arbeitstag aus?* shows interest in the work. *Wann kann ich mit einer Rückmeldung rechnen?* asks about the next step.
 
 :::{culture-note}
-In Germany a salary is usually given as gross per year (*brutto*). The notice period (*die Kündigungsfrist*) is at least four weeks by law and many contracts set three months.
+A salary is usually given as gross per year (*brutto*). The notice period is *die Kündigungsfrist*.
 :::
 
 | Phrase | Notes |

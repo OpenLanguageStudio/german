@@ -40,7 +40,7 @@ Reisende nach Kassel {verb}`steigen` bitte in Göttingen {verb}`um`.
 :::
 
 :::{culture-note}
-Delays are common on German long-distance trains and the reason given is often vague: *Verzögerungen im Betriebsablauf* (delays in operations). The Deutsche Bahn app often shows a change, such as a *Gleiswechsel* (platform change), before the announcement does. After a long delay, an announcement may say *Die Zugbindung ist aufgehoben*: a ticket for one train is then valid on others. The rules change, so ask the staff.
+Announcements often give the reason for a delay in vague words: *Verzögerungen im Betriebsablauf* (delays in operations). A change of platform is a *Gleiswechsel*. *Die Zugbindung ist aufgehoben* means a ticket for one train is valid on others.
 :::
 
 :::{audio-examples}

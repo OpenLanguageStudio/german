@@ -127,10 +127,6 @@ Nein, danke, ich habe eine Tüte.
 
 At the till the staff speak first. Their questions come in much the same order everywhere, from *Sonst noch etwas?* to *Bar oder mit Karte?* A price is read as *sechs Euro zehn*, much as English reads "six ten". [Count and give numbers](#a1-how-to-count-and-give-numbers) has the words for prices.
 
-:::{culture-note}
-Many shops in Germany now take cards, but some bakeries and market stalls still take cash only, or cards only above a few euros. Bags usually cost extra, so many people bring their own.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/shop-and-pay-at-the-till
 :mode: examples

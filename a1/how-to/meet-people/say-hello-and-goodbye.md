@@ -47,7 +47,7 @@ Guten Tag, {noun}`Herr Mehta`!
 and the reply repeats the greeting.
 
 :::{culture-note}
-In a doctor's waiting room or a small lift, greet the whole room with *Guten Tag* and say *Wiedersehen* on the way out. In small shops, a hello and a goodbye to the staff are part of every visit.
+In a doctor's waiting room or a small lift, greet the whole room with *Guten Tag* and say *Wiedersehen* on the way out.
 :::
 
 :::{audio-examples}
@@ -124,7 +124,7 @@ Auf Wiederhören!
 | {stack}`Gute Nacht! \| Good night!` | Say it late at night or when you go to bed, also with *Sie*. Never use it as a greeting. |
 
 :::{culture-note}
-*Moin* is the everyday greeting in the north of Germany, at any time of day. In the south and in Austria, people say *Grüß Gott* and *Servus*. In Berlin, *Hallo* and *Tschüss* cover most of the day.
+*Moin* is the everyday greeting in the north of Germany, at any time of day. In the south and in Austria, people say *Grüß Gott* and *Servus*. *Hallo* and *Tschüss* work everywhere, at any time of day.
 :::
 
 :::{audio-examples}

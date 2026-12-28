@@ -119,7 +119,7 @@ Wir haben {article}`keine` mehr.
 :::
 
 :::{culture-note}
-*Die Garantie* is the maker's promise. *Die Gewährleistung* is the seller's legal duty, which in Germany usually lasts two years. People say *auf Garantie* for both. As a rule, a shop has to deal with an item that is faulty, but it need not take back one that works.
+*Die Garantie* is the maker's promise. *Die Gewährleistung* is the seller's legal duty. People say *auf Garantie* for both.
 :::
 
 :::{audio-examples}

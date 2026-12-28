@@ -62,7 +62,7 @@ A bare *Was?* (What?) can sound blunt to a stranger, although friends use it all
 :::
 
 :::{culture-note}
-Many Germans, especially in big cities, switch to English as soon as they hear an accent. They mean it kindly. If you want the practice, say *Lieber auf Deutsch, bitte* (German, please).
+If someone switches to English as soon as they hear an accent, say *Lieber auf Deutsch, bitte* (German, please) to keep practising.
 :::
 
 :::{audio-examples}

@@ -38,10 +38,6 @@ Sie lernt {prep}`seit` vier Jahr{noun}`en` Deutsch.
 : She's been learning German for four years.
 :::
 
-:::{culture-note}
-Most German towns have a *Volkshochschule*, a public adult education centre with cheap evening and morning courses. Many newcomers learn German there, often in an *Integrationskurs*, a state course for people who have moved to Germany.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/talk-about-learning-german
 :mode: examples

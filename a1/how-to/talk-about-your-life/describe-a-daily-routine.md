@@ -40,6 +40,10 @@ Danach {verb}`kaufe` ich {verb}`ein`.
 : After that I do the shopping.
 :::
 
+:::{culture-note}
+*Mittagessen* is the midday meal. *Abendbrot* is the evening meal of bread, cheese and cold meat. *Feierabend* is the end of the working day.
+:::
+
 :::{audio-examples}
 :track: a1/how-to/describe-a-daily-routine
 :mode: examples

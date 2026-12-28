@@ -115,10 +115,6 @@ The police or an insurer ask a standard set of questions: were there witnesses, 
 
 Describing a person uses some nouns that end in *-n* in every case except the {term}`nominative case`. They are the [n-declension](#b1-grammar-n-deklination): *der Junge* becomes *den Jungen*, *der Herr* becomes *einen Herrn*, *der Zeuge* becomes *den Zeugen*.
 
-:::{culture-note}
-A theft that is over is usually reported at a police station or, in many states, online, not on 110. The number 110 is for an incident that is happening now. Rules differ by state, so the police website of the city is the safe place to check.
-:::
-
 :::{ol-examples}
 :presenters: max
 Ich habe den Jungen nur von hinten gesehen.

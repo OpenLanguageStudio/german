@@ -130,7 +130,7 @@ Was {verb}`meinst` du, regnet es morgen?
 To agree, *Das finde ich auch* repeats the verb of the opinion, and *Stimmt* agrees with a fact.
 
 :::{culture-note}
-In Germany, a plain *Das finde ich nicht so gut* is often taken as honest rather than rude. Many people prefer a clear opinion to a polite hint.
+A plain *Das finde ich nicht so gut* is a normal way to give an opinion in German and is not rude.
 :::
 
 :::{audio-examples}

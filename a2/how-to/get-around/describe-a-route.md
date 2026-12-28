@@ -58,6 +58,10 @@ Dann {verb}`gehst` {pronoun}`du` über die Brücke.
 
 :::::
 
+:::{culture-note}
+A circular line runs clockwise (*im Uhrzeigersinn*) or the other way (*gegen den Uhrzeigersinn*). Name the direction when you describe the way. On a tram or bus, name the last stop instead: *Richtung Hauptbahnhof*.
+:::
+
 :::{audio-examples}
 :track: a2/how-to/describe-a-route
 :mode: examples

@@ -120,7 +120,7 @@ Ich {verb}`wohne` {prep}`seit` acht Jahren in Berlin.
 :::
 
 :::{culture-note}
-Many people in Berlin grew up somewhere else, so the answer to *Woher kommst du?* is often another German city. Someone born in the city is sometimes called, half as a joke, *ein echter Berliner*.
+The answer to *Woher kommst du?* can be a town, a region such as *aus Bayern* or *aus dem Ruhrgebiet*, or a country.
 :::
 
 :::{audio-examples}

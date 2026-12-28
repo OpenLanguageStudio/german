@@ -40,10 +40,6 @@ Kann ich die Jacke {verb}`anprobieren`?
 : Can I try the jacket on?
 :::
 
-:::{culture-note}
-German shops often use numbers such as 36 or 38 for women's clothes and letters such as M or L for many other things. Many shops let customers exchange clothes within a few weeks if they bring the receipt, but each shop sets its own rules.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/shop-for-clothes
 :mode: examples

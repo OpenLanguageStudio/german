@@ -182,7 +182,7 @@ Ist das dein Fahrrad?
 Once you agree on *du*, use first names instead of *Herr* and *Frau*. Every verb changes with it.
 
 :::{culture-note}
-Some workplaces, such as many Berlin start-ups, use *du* with everyone from the first day. In banks, offices and with older people, *Sie* is still the norm. Among students and young people, *du* is usual from the start.
+Some workplaces, such as many start-ups and creative firms, use *du* with everyone from the first day. In banks, offices and with older people, *Sie* is still the norm. Among students and young people, *du* is usual from the start.
 :::
 
 :::{audio-examples}
