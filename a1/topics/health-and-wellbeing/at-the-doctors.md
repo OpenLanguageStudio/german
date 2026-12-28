@@ -63,7 +63,7 @@ sarah: Auf Wiedersehen! Gute Besserung!
 
 ## What to listen for
 
-- *Ich habe um halb neun einen Termin.* tells the desk that he has booked a time.
+- *Ich habe um halb neun einen Termin.* tells Dr Neumann that he has booked a time.
 - *Mein Hals tut weh.* and *Ich habe Kopfschmerzen.* name two pains in two patterns, one with *tut weh*, one with *haben*.
 - *Seit wann haben Sie das?* is answered with one phrase, *Seit Montag.*
 - *Gute Besserung!* closes the visit.
