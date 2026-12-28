@@ -18,13 +18,6 @@ When you suggest something to do in German, you usually say *wir* or *uns*: *Wol
 
 A suggestion includes you, so most forms say "we" or "us". The softest way is a wish: *Ich würde gern an den Kanal gehen*. The other person can join in or not.
 
-:::{admonition} When to use it
-:class: note
-- [Coffee with a colleague](#a1-topics-coffee-with-a-colleague)
-- [After training with the team](#a1-topics-after-training-with-the-team)
-- [A weekend with friends](#a1-topics-a-weekend-with-friends)
-:::
-
 ## Making a suggestion
 
 | Phrase | Notes |
