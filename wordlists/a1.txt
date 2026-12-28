@@ -1,0 +1,3089 @@
+# A1 words. Open Language lexicon (Wiktionary via kaikki.org, CC BY-SA 4.0; frequencies from wordfreq), frequency band, not a CEFR list.
+# Built by `lexctl wordlist build`; one lemma with its forms per line.
+der, das, dem, den, denen, deren, derer, dero, des, dessen, die
+sein, bin, bist, gewesen, gewest, ist, sei, seid, seien, seiend, seiende, seiendem, seienden, seiender, seiendes, seiest, seiet, seist, sind, war, waren, warst, wart, wäre, wären, wärest, wäret, wärst, wärt
+und
+es, dein, deiner, dich, dir, du, er, euch, euer, ich, ihm, ihn, ihnen, ihr, ihrer, mein, meiner, mich, mir, seiner, sie, uns, unser, wir
+in, darin, hierin, worin
+haben, gehabt, gehabte, gehabtem, gehabten, gehabter, gehabtes, hab, habe, habend, habende, habendem, habenden, habender, habendes, habest, habet, habt, hast, hat, hatt, hatte, hatten, hattest, hattet, hätte, hätten, hättest, hättet
+von, davon, hiervon, wovon
+werden, geworden, werd, werde, werdend, werdest, werdet, wird, wirst, worden, wurde, wurden, wurdest, wurdet, würde, würden, würdest, würdet
+dass
+für, dafür, hierfür, wofür
+mit, damit, hiermit, womit
+im, ins
+ein, eine, einem, einen, einer, eines
+zu, dazu, hierzu, wozu
+auf, aufseiten, darauf, hierauf, worauf
+sich
+können, gekonnt, kann, kannst, konnte, konnten, konntest, konntet, könne, könnend, könnende, könnendem, könnenden, könnender, könnendes, könnest, könnet, könnt, könnte, könnten, könntest, könntet
+bei, dabei, hierbei, wobei
+nicht
+als
+auch
+deine, eure, ihre, meine, seine, seinem, seinen, seines, unsere, unsre
+dieser, diese, diesem, diesen, dieses
+wie, wieviel
+eins
+aber
+zuhause, zuviel, zuwenig
+wenn
+noch
+nach, danach, hiernach, wonach
+müssen, gemusst, gemusste, gemusstem, gemussten, gemusster, gemusstes, muss, musst, musste, mussten, musstest, musstet, müsse, müssend, müssende, müssendem, müssenden, müssender, müssendes, müssest, müsset, müsst, müsste, müssten, müsstest, müsstet
+aus, daraus, hieraus, woraus
+zum
+so
+nur
+machen, gemacht, gemachte, gemachtem, gemachten, gemachter, gemachtes, mach, mache, machend, machende, machendem, machenden, machender, machendes, machest, machet, machst, macht, machte, machten, machtest, machtet
+über, darüber, hierüber, worüber
+gross, grosse, grossem, grossen, grosser, grosses, grösser, grössere, grösserem, grösseren, grösserer, grösseres, grösseste, grössestem, grössesten, grössester, grössestes, grösste, grösstem, grössten, grösster, grösstes
+geben, gab, gaben, gabst, gabt, geb, gebe, gebend, gebende, gebendem, gebenden, gebender, gebendes, gebest, gebet, gebt, gegeben, gib, gibst, gibt, gäbe, gäben, gäbest, gäbet, gäbst, gäbt
+dann
+an
+schon, schomma
+jahr, jahre, jahren, jahres, jahrs
+kommen, gekommen, gekommene, gekommenem, gekommenen, gekommener, gekommenes, kam, kamen, kamst, kamt, komm, komme, kommend, kommest, kommet, kommst, kommt, käme, kämen, kämest, kämet, kämst, kämt, kömmst, kömmt
+vor, davor, hiervor, wovor
+gehen, gegangen, gegangene, gegangenem, gegangenen, gegangener, gegangenes, geh, gehe, gehend, gehende, gehendem, gehenden, gehender, gehendes, gehest, gehet, gehst, geht, ging, ginge, gingen, gingest, ginget, gingst, gingt
+kein, keine, keinem, keinen, keiner, keines
+wollen, gewollt, will, willst, willt, wolle, wollend, wollende, wollendem, wollenden, wollender, wollendes, wollest, wollet, wollt, wollte, wollten, wolltest, wolltet
+um, darum, hierum, worum
+all, alle, allem, allen, aller, alles
+zur
+mal
+was, waser, wes, wessen
+lassen, gelassen, lass, lasse, lassend, lassende, lassendem, lassenden, lassender, lassendes, lassest, lasset, lasst, liess, liesse, liessen, liessest, liesset, liesst, lässt
+sehen, gesehen, gesehene, gesehenem, gesehenen, gesehener, gesehenes, sah, sahen, sahst, saht, seh, sehe, sehend, sehende, sehendem, sehenden, sehender, sehendes, sehest, sehet, seht, sieh, siehe, siehst, sieht, sähe, sähen, sähest, sähet, sähst, säht
+immer
+jetzt, jez, jz
+ja
+oder
+sehr, mehr
+sagen, gesagt, gesagte, gesagtem, gesagten, gesagter, gesagtes, sag, sage, sagend, sagende, sagendem, sagenden, sagender, sagendes, sagest, saget, sagst, sagt, sagte, sagten, sagtest, sagtet
+da, dasein
+durch, dadurch, hierdurch, wodurch
+neu, neue, neuem, neuen, neuer, neuere, neuerem, neueren, neuerer, neueres, neues, neueste, neuestem, neuesten, neuester, neuestes, neuste, neustem, neusten, neuster, neustes
+wieder
+man
+hier
+am
+sollen, gesollt, gesollte, gesolltem, gesollten, gesollter, gesolltes, soll, solle, sollend, sollende, sollendem, sollenden, sollender, sollendes, sollest, sollet, sollst, sollt, sollte, sollten, solltest, solltet, solst
+gut, besser
+unter, darunter, hierunter, worunter
+bessere, besserem, besseren, besserer, besseres, beste, bestem, besten, bester, bestes, gute, gutem, guten, guter, gutes
+finden, fand, fande, fanden, fandest, fandet, fandst, find, finde, findend, findende, findendem, findenden, findender, findendes, findest, findet, funden, fände, fänden, fändest, fändet, gefunden
+vom
+gegen, dagegen, hiergegen, wogegen
+stehen, gestanden, stand, standen, standest, standet, standst, steh, stehe, stehend, stehest, stehet, stehst, steht, stände, ständen, ständest, ständet, stünde, stünden, stündest, stündet
+bis
+doch
+deutsch, deutsche, deutschem, deutschen, deutscher, deutschere, deutscherem, deutscheren, deutscherer, deutscheres, deutsches, deutscheste, deutschestem, deutschesten, deutschester, deutschestes
+ab
+ganz
+ihrem, ihren, ihres
+wissen, gewusst, gewusste, gewusstem, gewussten, gewusster, gewusstes, weiss, weisst, wisse, wissend, wissende, wissendem, wissenden, wissender, wissendes, wissest, wisset, wisst, wusste, wussten, wusstest, wusstet, wüsste, wüssten, wüsstest, wüsstet
+heissen, geheissen, geheissene, geheissenem, geheissenen, geheissener, geheissenes, gehiessen, heiss, heisse, heissend, heissende, heissendem, heissenden, heissender, heissendes, heissest, heisset, heissst, heisst, hiess, hiesse, hiessen, hiessest, hiesset, hiesst
+weil
+einfach
+viel, mehre, mehrer, mehrerer, mehres, meist, meiste, meistem, meisten, meister, meistes, viele, vielen, vieler
+beim
+zwei, zweien, zweier
+zeit
+wer, wem, wen
+mann, manne, mannen, mannes, manns, männer, männern
+mehrem
+keins
+nehmen, genommen, genommene, genommenem, genommenen, genommener, genommenes, nahm, nahmen, nahmst, nahmt, nehme, nehmend, nehmende, nehmendem, nehmenden, nehmender, nehmendes, nehmest, nehmet, nehmt, nimm, nimmst, nimmt, nähme, nähmen, nähmest, nähmet, nähmst, nähmt
+tag, brückentage, tage, tagen, tages, tags
+nichts
+tun, getan, getane, getanem, getanen, getaner, getanes, tat, taten, tatest, tatet, tatst, tu, tue, tuen, tuend, tuende, tuendem, tuenden, tuender, tuendes, tuest, tuet, tust, tut, täte, täten, tätest, tätet
+heute
+mögen, gemocht, mag, magst, mochte, mochten, mochtest, mochtet, möchte, möchten, möchtest, möchtet, möge, mögend, mögest, möget, mögt
+frau, frauen
+erste, erstem, ersten, erster, erstes
+daran, hieran, woran
+kind, kinde, kinder, kindern, kinders, kindes, kinds
+leben, gelebt, leb, lebe, lebend, lebest, lebet, lebst, lebt, lebte, lebten, lebtest, lebtet
+zwischen, dazwischen, hierzwischen, wozwischen
+bleiben, bleib, bleibe, bleibend, bleibest, bleibet, bleibst, bleibt, blieb, bliebe, blieben, bliebest, bliebet, bliebst, bliebt, geblieben, gebliebene, gebliebenem, gebliebenen, gebliebener, gebliebenes
+dürfen, darf, darfst, durfte, durften, durftest, durftet, dürfe, dürfend, dürfende, dürfendem, dürfenden, dürfender, dürfendes, dürfest, dürfet, dürft, dürfte, dürften, dürftest, dürftet, gedurft, gedurfte, gedurftem, gedurften, gedurfter, gedurftes
+klein, kleine, kleinem, kleinen, kleiner, kleinere, kleinerem, kleineren, kleinerer, kleineres, kleines, kleinst, kleinste, kleinstem, kleinsten, kleinster, kleinstes
+spielen, gespielt, spiel, spiele, spielend, spielende, spielendem, spielenden, spielender, spielendes, spielest, spielet, spielst, spielt, spielte, spielten, spieltest, spieltet
+liegen, gelegen, lag, lagen, lagst, lagt, lieg, liege, liegend, liegest, lieget, liegst, liegt, läge, lägen, lägest, läget, lägst, lägt
+jeder, jede, jedem, jeden, jedes, jedesmal
+denn
+weisse, weissem, weissen, weisser, weissere, weisserem, weisseren, weisserer, weisseres, weisses, weisseste, weissestem, weissesten, weissester, weissestes
+stellen, gestellt, stell, stelle, stellend, stellest, stellet, stellst, stellt, stellte, stellten, stelltest, stelltet
+denken, dachte, dachten, dachtest, dachtet, denk, denke, denkend, denkest, denket, denkst, denkt, dächte, dächten, dächtest, dächtet, gedacht, gedachte, gedachtem, gedachten, gedachter, gedachtes, gedenkt
+weit, weite, weitem, weiten, weiter, weitere, weiterem, weiteren, weiterer, weiteres, weites, weiteste, weitestem, weitesten, weitester, weitestes, weithergeholt, weithergeholte, weithergeholtem, weithergeholten, weithergeholter, weithergeholtere, weithergeholterem, weithergeholteren, weithergeholterer, weithergeholteres, weithergeholtes, weithergeholteste, weithergeholtestem, weithergeholtesten, weithergeholtester, weithergeholtestes
+ganze, ganzem, ganzen, ganzer, ganzes
+dort
+andere, anderen, anderer
+zeigen, gezeigt, zeig, zeige, zeigend, zeigest, zeiget, zeigst, zeigt, zeigte, zeigten, zeigtest, zeigtet
+gerade
+alt, alte, altem, alten, alter, altes, älter, ältere, älterem, älteren, älterer, älteres, älteste, ältestem, ältesten, ältester, ältestes
+erst
+bringen, brachte, brachten, brachtest, brachtet, bring, bringe, bringend, bringest, bringet, bringst, bringt, brächte, brächten, brächtest, brächtet, gebracht
+warum
+land, lande, landen, landes, lands, länder, ländern
+meinem, meinen, meines
+halten, gehalten, halt, halte, haltend, haltende, haltendem, haltenden, haltender, haltendes, haltest, haltet, hielt, hielte, hielten, hieltest, hieltet, hieltst, hält, hältst
+wirklich
+stadt, schlafstädte, städte, städten
+seit
+einig, einige, einigem, einigen, einiger, einiges
+drei, dreien, dreier
+fahren, fahr, fahre, fahrend, fahrest, fahret, fahrt, fuhr, fuhren, fuhrst, fuhrt, fährst, fährt, führe, führen, führest, führet, führst, führt, gefahren, gefahrene, gefahrenem, gefahrenen, gefahrener, gefahrenes
+wo
+wohl
+vielleicht
+eigen, eigene, eigenem, eigenen, eigener, eigenere, eigenerem, eigeneren, eigenerer, eigeneres, eigenes, eigenste, eigenstem, eigensten, eigenster, eigenstes, eigne, eignem, eignen, eigner, eignere, eignerem, eigneren, eignerer, eigneres, eignes
+hören, gehört, hör, höre, hörend, hörest, höret, hörst, hört, hörte, hörten, hörtest, hörtet
+also
+fall, falle, falles, falls, fälle, fällen
+bekommen, bekam, bekamen, bekamst, bekamt, bekomm, bekomme, bekommend, bekommest, bekommet, bekommst, bekommt, bekäme, bekämen, bekämest, bekämet, bekämst, bekämt
+leute, leuten
+haus, hause, hauserl, hauses, häusche, häuselin, häuser, häuserl, häusern, häusli, häuslin
+ende, enden, endes
+wenig, minder, mindere, minderem, minderen, minderer, minderes, mindesten, wenige, wenigem, wenigen, weniger, wenigere, wenigerem, wenigeren, wenigerer, wenigeres, weniges, wenigste, wenigstem, wenigsten, wenigster, wenigstes
+brauchen, brauch, brauche, brauchend, brauchest, brauchet, brauchst, braucht, brauchte, brauchten, brauchtest, brauchtet, bräuchte, bräuchten, bräuchtest, bräuchtet, gebraucht
+sowie
+anderem, anderes, anderm, andern, andre, andrem, andren, andrer, andres
+uhr, uhren
+strasse, strassen
+arbeiten, arbeit, arbeite, arbeitend, arbeitest, arbeitet, arbeitete, arbeiteten, arbeitetest, arbeitetet, gearbeitet
+wichtig, wichtige, wichtigem, wichtigen, wichtiger, wichtigere, wichtigerem, wichtigeren, wichtigerer, wichtigeres, wichtiges, wichtigste, wichtigstem, wichtigsten, wichtigster, wichtigstes
+unserem, unseren, unserer, unseres, unserm, unsern, unsers, unsrem, unsren, unsrer, unsres
+ausserdem
+welt, welten
+nie
+bereits
+fragen, frag, frage, fragend, fragest, fraget, fragst, fragt, fragte, fragten, fragtest, fragtet, frug, frugen, frugst, frugt, frägst, frägt, früge, frügen, frügest, früget, frügst, frügt, gefragt
+nun
+einmal
+wegen
+sprechen, gesprochen, gesprochene, gesprochenem, gesprochenen, gesprochener, gesprochenes, sprach, sprachen, sprachst, spracht, sprech, spreche, sprechend, sprechende, sprechendem, sprechenden, sprechender, sprechendes, sprechest, sprechet, sprecht, sprich, sprichst, spricht, spräche, sprächen, sprächest, sprächet, sprächst, sprächt
+schreiben, geschrieben, geschriebene, geschriebenem, geschriebenen, geschriebener, geschriebenes, schreib, schreibe, schreibend, schreibest, schreibet, schreibst, schreibt, schrieb, schriebe, schrieben, schriebest, schriebet, schriebst, schriebt, schrob
+hoch, hohe, hohem, hohen, hoher, hohes, höchst, höchste, höchstem, höchsten, höchster, höchstes, höher, höhere, höherem, höheren, höherer, höheres
+seite, seiten
+genau
+danke
+gar
+etwas
+stark, starke, starkem, starken, starker, starkes, stärker, stärkere, stärkerem, stärkeren, stärkerer, stärkeres, stärkste, stärkstem, stärksten, stärkster, stärkstes
+woche, wochen
+verstehen, verstand, verstanden, verstandest, verstandet, verstandst, versteh, verstehe, verstehend, verstehest, verstehet, verstehst, versteht, verstände, verständen, verständest, verständet, verstünde, verstünden, verstündest, verstündet
+problem, probleme, problemen, problemes, problems
+natürlich
+jemand, jemandem, jemanden, jemandes, jemands
+etwa
+laufen, gelaufen, gelaufene, gelaufenem, gelaufenen, gelaufener, gelaufenes, lauf, laufe, laufend, laufest, laufet, lauft, lief, liefe, liefen, liefest, liefet, liefst, lieft, läufst, läuft
+geld, gelde, gelder, geldern, geldes, gelds
+kennen, gekannt, kannte, kannten, kanntest, kanntet, kenn, kenne, kennend, kennest, kennet, kennst, kennt, kennte, kennten, kenntest, kenntet
+recht
+bitte
+bild, bilde, bilder, bildern, bildes, bilds
+name, namen, namens
+solch, solche, solchem, solchen, solcher, solches
+gleich
+mensch, menschen
+mensche, menscher, menschern, mensches, menschs
+lange
+selbst
+letzte, letztem, letzten, letzter, letztes
+fast
+richtig
+setzen, gesetzt, setz, setze, setzend, setzest, setzet, setzt, setzte, setzten, setztest, setztet
+teil, teile, teilen, teiles, teils
+eigentlich
+art, arten
+lesen, gelesen, las, lasen, lasest, last, les, lese, lesend, lesest, leset, lest, lies, liest, läse, läsen, läsest, läset, läst
+nachhaus, nachhause
+person, personen
+spieles, spiels
+welcher, pages, welche, welchem, welchen, welches
+gern, lieber, liebsten
+versuchen, versuch, versuche, versuchend, versuchest, versuchet, versuchst, versucht, versuchte, versuchten, versuchtest, versuchtet
+zusammen, zsm
+sicher
+glauben, geglaubt, geglaubte, geglaubtem, geglaubten, geglaubter, geglaubtes, glaub, glaube, glaubend, glaubende, glaubendem, glaubenden, glaubender, glaubendes, glaubest, glaubet, glaubst, glaubt, glaubte, glaubten, glaubtest, glaubtet
+ob
+ziehen, gezogen, zieh, ziehe, ziehend, ziehest, ziehet, ziehst, zieht, zog, zogen, zogst, zogt, zöge, zögen, zögest, zöget, zögst, zögt
+beide, beidem, beiden, beider, beides
+paar
+weg
+grund, grunde, grundes, grunds, gründe, gründen
+schliesslich
+möglich, mögliche, möglichem, möglichen, möglicher, möglichere, möglicherem, möglicheren, möglicherer, möglicheres, mögliches, möglichste, möglichstem, möglichsten, möglichster, möglichstes
+treffen, getroffen, traf, trafen, trafst, traft, treffe, treffend, treffest, treffet, trefft, triff, triffst, trifft, träfe, träfen, träfest, träfet, träfst, träft
+schön
+neben, daneben, hierneben, woneben
+wort, worte, worten, wortes, worts, wörter, wörtern
+folgen, entfolgst, folg, folge, folgend, folgest, folget, folgst, folgt, folgte, folgten, folgtest, folgtet, gefolgt
+spass, spasse, spasses, spässe, spässen
+sogar
+zwar
+schnell
+nein
+geschichte, geschichten
+führ, führend, führte, führten, führtest, führtet, geführt
+allerdings
+erhalten, erhalt, erhalte, erhaltend, erhaltest, erhaltet, erhielt, erhielte, erhielten, erhieltest, erhieltet, erhieltst, erhält, erhältst
+oft, öfter
+herr, herren, herrn
+familie, familien
+schwer, schwere, schwerem, schweren, schwerer, schwerere, schwererem, schwereren, schwererer, schwereres, schweres, schwerste, schwerstem, schwersten, schwerster, schwerstes
+monat, monate, monaten, monates, monats
+während
+solls
+sölle, söllen
+später
+thema, themas, themata, themen
+helfen, geholfen, half, halfen, halfst, halft, helf, helfe, helfend, helfest, helfet, helft, hilf, hilfst, hilft, hülfe, hülfen, hülfest, hülfet, hülfst, hülft
+minute, minuten
+gerne
+suchen, gesucht, such, suche, suchend, suchest, suchet, suchst, sucht, suchte, suchten, suchtest, suchtet
+gelten, galt, galten, galtest, galtet, galtst, gegolten, gelte, geltend, geltest, geltet, gilt, giltst, gälte, gälten, gältest, gältet, gölte, gölten, göltest, göltet
+ohne
+verschieden, verschiedene, verschiedenem, verschiedenen, verschiedener, verschiedenere, verschiedenerem, verschiedeneren, verschiedenerer, verschiedeneres, verschiedenes, verschiedenste, verschiedenstem, verschiedensten, verschiedenster, verschiedenstes, verschiedner, verschiednere, verschiednerem, verschiedneren, verschiednerer, verschiedneres
+sache, sachen
+sondern
+frei, freie, freiem, freien, freier, freiere, freierem, freieren, freierer, freieres, freies, freieste, freiestem, freiesten, freiester, freiestes, freiste, freistem, freisten, freister, freistes
+bestimmt, bestimmte, bestimmten
+fallen, fallend, fallende, fallendem, fallenden, fallender, fallendes, fallest, fallet, fallt, fiel, fiele, fielen, fielest, fielet, fielst, fielt, fällend, fällst, fällt, gefallen
+ne
+nah, nahe, nahem, nahen, naher, nahes, nächste, nächstem, nächsten, nächster, nächstes, näher, nähere, näherem, näheren, näherer, näheres
+besonders
+bekannt, bekannte, bekanntem, bekannten, bekannter, bekanntere, bekannterem, bekannteren, bekannterer, bekannteres, bekanntes, bekannteste, bekanntestem, bekanntesten, bekanntester, bekanntestes
+bisschen
+gehören, gehör, gehöre, gehörend, gehörest, gehöret, gehörst, gehörte, gehörten, gehörtest, gehörtet
+beginnen, begann, begannen, begannst, begannt, beginn, beginne, beginnend, beginnende, beginnendem, beginnenden, beginnender, beginnendes, beginnest, beginnet, beginnst, beginnt, begonnen, begonnene, begonnenem, begonnenen, begonnener, begonnenes, begänne, begännen, begännest, begännet, begännst, begännt, begönne, begönnen, begönnest, begönnet, begönnst, begönnt
+sitzen, gesessen, gesessene, gesessenem, gesessenen, gesessener, gesessenes, sass, sassen, sassest, sasst, sitz, sitze, sitzenbleibe, sitzenbleiben, sitzenbleibend, sitzenbleibest, sitzenbleibet, sitzenbleibst, sitzenbleibt, sitzenblieb, sitzenbliebe, sitzenblieben, sitzenbliebest, sitzenbliebet, sitzenbliebst, sitzenbliebt, sitzend, sitzengeblieben, sitzenzubleiben, sitzest, sitzet, sitzt, sässe, sässen, sässest, sässet, sässt
+bestehen, bestand, bestanden, bestandest, bestandet, bestandst, besteh, bestehe, bestehend, bestehest, bestehet, bestehst, besteht, bestände, beständen, beständest, beständet, bestünde, bestünden, bestündest, bestündet
+vier
+kurz
+nennen, genannt, nannte, nannten, nanntest, nanntet, nenn, nenne, nennend, nennest, nennet, nennst, nennt, nennte, nennten, nenntest, nenntet
+klar
+hin
+tragen, getragen, trag, trage, tragend, tragest, traget, tragt, trug, trugen, trugst, trugt, trägst, trägt, trüge, trügen, trügest, trüget, trügst, trügt
+sonst
+beispiel, beispiele, beispielen, beispieles, beispiels
+politisch, politische, politischem, politischen, politischer, politischere, politischerem, politischeren, politischerer, politischeres, politisches, politischste, politischstem, politischsten, politischster, politischstes
+schöne, schönem, schönen, schöner, schönere, schönerem, schöneren, schönerer, schöneres, schönes, schönste, schönstem, schönsten, schönster, schönstes
+auto, autos
+kaufen, gekauft, gekaufte, gekauftem, gekauften, gekaufter, gekauftes, kauf, kaufe, kaufend, kaufest, kaufet, kaufst, kauft, kaufte, kauften, kauftest, kauftet
+schule, schulen
+gemeint, meinend, meinest, meinet, meinst, meint, meinte, meinten, meintest, meintet
+zweite, zweitem, zweiten, zweiter, zweites
+erreichen, erreich, erreiche, erreichend, erreichest, erreichet, erreichst, erreicht, erreichte, erreichten, erreichtest, erreichtet
+gruppe, gruppen
+meins
+lebens
+je
+lang, langem, langen, langer, langes, länger, längere, längerem, längeren, längerer, längeres, längste, längstem, längsten, längster, längstes
+film, filme, filmen, filmes, films
+legen, gelegt, leg, lege, legend, legende, legest, leget, legst, legt, legte, legten, legtest, legtet
+nacht, nächte, nächten
+auge, augen, auges
+zurück
+essen, ass, assen, assest, asst, ess, esse, essend, essest, esset, esst, gegessen, gegessene, gegessenen, gegessener, gegessenes, gessen, iss, isst, ässe, ässen, ässest, ässet, ässt
+gott, gotte, gottes, gotts, gottseidank, götter, götteren, göttern
+deshalb
+polizei, polizeien
+einzig, einzige, einzigem, einzigen, einziger, einziges
+mehrere, mehreren, mehrern
+online
+abend, abende, abenden, abends
+ichs
+scheinen, geschienen, schein, scheine, scheinend, scheinest, scheinet, scheinst, scheint, schien, schiene, schienen, schienest, schienet, schienst, schient
+gewinnen, gewann, gewannen, gewannst, gewannt, gewinn, gewinne, gewinnend, gewinnest, gewinnet, gewinnst, gewinnt, gewonnen, gewänne, gewännen, gewännest, gewännet, gewännst, gewännt, gewönne, gewönnen, gewönnest, gewönnet, gewönnst, gewönnt
+schauen, geschaut, schau, schaue, schauend, schauest, schauet, schaust, schaut, schaute, schauten, schautest, schautet
+bald, eher
+junge, jungen, jungens, jungs
+morgen, morgn
+schliessen, geschlossen, schliess, schliesse, schliessend, schliessest, schliesset, schliesst, schloss, schlossen, schlossest, schlosst, schlösse, schlössen, schlössest, schlösset, schlösst
+kaum
+leider
+aktuell, aktuelle, aktuellem, aktuellen, aktueller, aktuellere, aktuellerem, aktuelleren, aktuellerer, aktuelleres, aktuelles, aktuellste, aktuellstem, aktuellsten, aktuellster, aktuellstes
+daher
+zeiten
+schwarz, schwarze, schwarzem, schwarzen, schwarzer, schwarzere, schwarzerem, schwarzeren, schwarzerer, schwarzeres, schwarzes, schwarzeste, schwarzestem, schwarzesten, schwarzester, schwarzestes, schwärzer, schwärzere, schwärzerem, schwärzeren, schwärzerer, schwärzeres, schwärzeste, schwärzestem, schwärzesten, schwärzester, schwärzestes
+fuss, fusse, fusses, füsse, füssen
+platz
+reden, geredet, red, rede, redend, redest, redet, redete, redeten, redetest, redetet
+kopf, kopfe, kopfes, kopfs, köpfe, köpfen
+freund, freunde, freunden, freundes, freunds
+staat, staate, staaten, staates, staats
+niemand, niemandem, niemanden, niemandes, niemands
+ding, dinge, dingen, dinger, dingern, dinges, dings
+lernen, gelernt, lern, lerne, lernend, lernest, lernet, lernst, lernt, lernte, lernten, lerntest, lerntet
+glaubens
+toll, tolle, tollem, tollen, toller, tollere, tollerem, tolleren, tollerer, tolleres, tolles, tollste, tollstem, tollsten, tollster, tollstes
+handeln, gehandelt, gehändelt, handel, handele, handelest, handelet, handelnd, handelst, handelt, handelte, handelten, handeltest, handeltet, handle, handlest, handlet, händel, händele, händelest, händelet, händeln, händelnd, händelst, händelt, händelte, händelten, händeltest, händeltet, händle, händlest, händlet
+punkt, punkte, punkten, punktes, punkts
+fühlen, fühl, fühle, fühlend, fühlest, fühlet, fühlst, fühlt, fühlte, fühlten, fühltest, fühltet, gefühlt
+anfang, anfange, anfanges, anfangs, anfänge, anfängen
+direkt
+idee, ideen
+überhaupt
+wasser, wassern, wassers, wässer, wässern
+öffentlich, öffentliche, öffentlichem, öffentlichen, öffentlicher, öffentlichere, öffentlicherem, öffentlicheren, öffentlicherer, öffentlicheres, öffentliches, öffentlichste, öffentlichstem, öffentlichsten, öffentlichster, öffentlichstes
+anders
+bereich, bereiche, bereichen, bereiches, bereichs
+preis, preise, preisen, preises
+freuen, freu, freue, freuend, freuest, freuet, freust, freut, freute, freuten, freutest, freutet, gefreut
+pro
+fest, feste, festem, festen, fester, festere, festerem, festeren, festerer, festeres, festes, festeste, festestem, festesten, festester, festestes
+vater, vaters, väter, vätern
+musik, musiken
+team, teams
+fussball, fussballe, fussballes, fussballs, fussbälle, fussbällen
+falsch, falsche, falschem, falschen, falscher, falschere, falscherem, falscheren, falscherer, falscheres, falsches, falscheste, falschestem, falschesten, falschester, falschestes
+ziel, ziele, zielen, zieles, ziels
+rund, runden
+ebenfalls
+dank
+zahlen, gezahlt, zahl, zahle, zahlend, zahlest, zahlet, zahlst, zahlt, zahlte, zahlten, zahltest, zahltet
+kurze, kurzem, kurzen, kurzer, kurzes, kürzer, kürzere, kürzerem, kürzeren, kürzerer, kürzeres, kürzeste, kürzestem, kürzesten, kürzester, kürzestes
+guts, güter, gütern
+million, millionen
+video, videos
+gesellschaft, gesellschaften
+bieten, biet, biete, bietend, bietest, bietet, bot, boten, botest, botet, botst, böte, böten, bötest, bötet, geboten
+schaffen, geschaffen, geschafft, schaff, schaffe, schaffend, schaffende, schaffendem, schaffenden, schaffender, schaffendes, schaffest, schaffet, schaffst, schafft, schaffte, schafften, schafftest, schafftet, schuf, schufen, schufst, schuft, schüfe, schüfen, schüfest, schüfet
+eben
+sofort
+nachdem
+sorgen, gesorgt, sorg, sorge, sorgend, sorgest, sorget, sorgst, sorgt, sorgte, sorgten, sorgtest, sorgtet
+hand, hände, händen
+richtige, richtigem, richtigen, richtiger, richtigere, richtigerem, richtigeren, richtigerer, richtigeres, richtiges, richtigste, richtigstem, richtigsten, richtigster, richtigstes
+partei, parteien
+mitglied, mitgliede, mitglieder, mitgliedern, mitgliedes, mitglieds
+sohn, sohne, sohnes, sohns, söhne, söhnen
+folgende, folgendem, folgenden, folgender, folgendes
+deutlich
+rot, rote, rotem, roten, roter, rotere, roterem, roteren, roterer, roteres, rotes, roteste, rotestem, rotesten, rotester, rotestes, röter, rötere, röterem, röteren, röterer, röteres, röteste, rötestem, rötesten, rötester, rötestes
+deinem, deinen, deines
+lieben, geliebt, lieb, liebe, liebend, liebende, liebendem, liebenden, liebender, liebendes, liebest, liebet, liebst, liebt, liebte, liebten, liebtest, liebtet
+jung, jungem, junger, junges, jünger, jüngere, jüngerem, jüngeren, jüngerer, jüngeres, jüngste, jüngstem, jüngsten, jüngster, jüngstes
+dritte, drittem, dritten, dritter, drittes
+damals
+endlich
+fünf
+wert, werte, wertem, werten, werter, wertere, werterem, werteren, werterer, werteres, wertes, werteste, wertestem, wertesten, wertester, wertestes
+international, internationale, internationalem, internationalen, internationaler, internationales
+hoffen, gehofft, hoff, hoffe, hoffend, hoffest, hoffet, hoffst, hofft, hoffte, hofften, hofftest, hofftet
+wahl, wahlen
+artikel, artikeln, artikels
+ergebnis, ergebnisse, ergebnissen, ergebnisses
+sinn, sinne, sinnen, sinnes, sinns
+system, systeme, systemen, systemes, systems
+tod, tode, toden, todes, tods
+oben
+möglichkeit, möglichkeiten
+bayer, bayern, bayers
+buch, buche, buches, buchs, bücher, büchern
+jedoch
+hinter, dahinter, hierhinter, wohinter
+erzählen, erzähl, erzähle, erzählend, erzählende, erzählest, erzählet, erzählst, erzählt, erzählte, erzählten, erzähltest, erzähltet
+eltern
+regierung, regierungen
+reichen, gereicht, reich, reiche, reichend, reichest, reichet, reichst, reicht, reichte, reichten, reichtest, reichtet
+bisher
+stunden, gestundet, stund, stunde, stundend, stundest, stundet, stundete, stundeten, stundetest, stundetet
+her
+form, formen
+fehlen, fehl, fehle, fehlend, fehlest, fehlet, fehlst, fehlt, fehlte, fehlten, fehltest, fehltet, gefehlt
+glück, glücke, glückes, glücks
+hilfe, hilfen
+manch, manche, manchem, manchen, mancher, manches
+allgemein, allgemeine, allgemeinem, allgemeinen, allgemeiner, allgemeinere, allgemeinerem, allgemeineren, allgemeinerer, allgemeineres, allgemeines, allgemeinste, allgemeinstem, allgemeinsten, allgemeinster, allgemeinstes
+nutzen, genutzt, nutz, nutze, nutzend, nutzest, nutzet, nutzt, nutzte, nutzten, nutztest, nutztet
+politik, politiken
+sterben, gestorben, starb, starben, starbst, starbt, sterb, sterbe, sterbend, sterbest, sterbet, sterbt, stirb, stirbst, stirbt, stürbe, stürben, stürbest, stürbet, stürbst, stürbt
+sozial, soziale, sozialem, sozialen, sozialer, sozialere, sozialerem, sozialeren, sozialerer, sozialeres, soziales, sozialste, sozialstem, sozialsten, sozialster, sozialstes
+leicht
+vergessen, vergass, vergassen, vergassest, vergasst, vergess, vergesse, vergessend, vergessest, vergesset, vergesst, vergiss, vergisst, vergässe, vergässen, vergässest, vergässet, vergässt
+internet, internets
+bedeuten, bedeut, bedeute, bedeutend, bedeutest, bedeutet, bedeutete, bedeuteten, bedeutetest, bedeutetet
+zunächst
+besondere, besonderem, besonderen, besonderer, besonderere, besondererem, besondereren, besondererer, besondereres, besonderes, besonderste, besonderstem, besondersten, besonderster, besonderstes
+oh
+ähnlich, ähnliche, ähnlichem, ähnlichen, ähnlicher, ähnlichere, ähnlicherem, ähnlicheren, ähnlicherer, ähnlicheres, ähnliches, ähnlichste, ähnlichstem, ähnlichsten, ähnlichster, ähnlichstes
+kirche, kirchen
+schlagen, geschlagen, schlag, schlage, schlagend, schlagest, schlaget, schlagt, schlug, schlugen, schlugst, schlugt, schlägst, schlägt, schlüge, schlügen, schlügest, schlüget, schlügst, schlügt
+holen, geholt, hol, hole, holend, holest, holet, holst, holt, holte, holten, holtest, holtet
+schluss, schlusse, schlusses, schlüsse, schlüssen
+erfolg, erfolge, erfolgen, erfolges, erfolgs
+entwicklung, entwicklungen
+mädchen, mädchens
+europäisch, europäische, europäischem, europäischen, europäischer, europäischere, europäischerem, europäischeren, europäischerer, europäischeres, europäisches, europäischste, europäischstem, europäischsten, europäischster, europäischstes
+seins
+passen, gepasst, pass, passe, passend, passest, passet, passt, passte, passten, passtest, passtet
+prozent, prozente, prozenten, prozentes, prozents
+scheisse
+verlieren, verlier, verliere, verlierend, verlierest, verlieret, verlierst, verliert, verlor, verloren, verlorst, verlort, verlöre, verlören, verlörest, verlöret, verlörst, verlört
+zukunft, zukünfte, zukünften
+stück, stücke, stücken, stücker, stückern, stückes, stücks
+rolle, rollen
+massnahme, massnahmen
+befinden, befand, befanden, befandest, befandet, befandst, befind, befinde, befindend, befindest, befindet, befunden, befände, befänden, befändest, befändet
+angst, ängste, ängsten
+mitte, mitten
+erkennen, erkannt, erkannte, erkannten, erkanntest, erkanntet, erkenn, erkenne, erkennend, erkennest, erkennet, erkennst, erkennt, erkennte, erkennten, erkenntest, erkenntet
+erinnern, erinner, erinnere, erinnerest, erinneret, erinnernd, erinnerst, erinnert, erinnerte, erinnerten, erinnertest, erinnertet, erinnre, erinnrest, erinnret
+erfahrung, erfahrungen
+projekt, projekte, projekten, projektes, projekts
+krieg, kriege, kriegen, krieges, kriegs
+gefühl, gefühle, gefühlen, gefühles, gefühls
+mai, maie, maien, mais
+blick, blicke, blicken, blickes, blicks
+warten, gewartet, warte, wartend, wartest, wartet, wartete, warteten, wartetest, wartetet
+laut
+erklären, erklär, erkläre, erklärend, erklärest, erkläret, erklärst, erklärt, erklärte, erklärten, erklärtest, erklärtet
+mächte, mächten
+lage
+wohnung, wohnungen
+manchmal
+meinung, meinungen
+wünschen, gewünscht, wünsch, wünsche, wünschend, wünschest, wünschet, wünschst, wünscht, wünschte, wünschten, wünschtest, wünschtet
+obwohl
+geniessen, geniess, geniesse, geniessend, geniessest, geniesset, geniesst, genoss, genossen, genossest, genosst, genösse, genössen, genössest, genösset, genösst
+tief, tiefe, tiefem, tiefen, tiefer, tiefere, tieferem, tieferen, tieferer, tieferes, tiefes, tiefste, tiefstem, tiefsten, tiefster, tiefstes
+treten, getreten, trat, traten, tratest, tratet, tratst, tret, trete, tretend, tretest, tretet, tritt, trittst, träte, träten, trätest, trätet
+ziemlich
+chance, chancen
+angebot, angebote, angeboten, angebotes, angebots
+interesse, interessen, interesses
+september, septembern, septembers
+zug, zuge, zuges, zugs, züge, zügen
+voll
+job, jobs
+ernst, ernste, ernstem, ernsten, ernster, ernstere, ernsterem, ernsteren, ernsterer, ernsteres, ernstes, ernsteste, ernstestem, ernstesten, ernstester, ernstestes
+rufen, gerufen, rief, riefe, riefen, riefest, riefet, riefst, rieft, ruf, rufe, rufend, rufest, rufet, rufst, ruft
+werk, werke, werken, werkes, werks
+gemeinde, gemeinden
+prozess, prozesse, prozessen, prozesses
+wieso
+gekriegt, kriegend, kriegest, krieget, kriegst, kriegt, kriegte, kriegten, kriegtest, kriegtet
+entscheidung, entscheidungen
+wirken, gewirkt, wirk, wirke, wirkend, wirkest, wirket, wirkst, wirkt, wirkte, wirkten, wirktest, wirktet
+beitrag, beitrage, beitrages, beitrags, beiträge, beiträgen
+früher
+entstehen, entstand, entstanden, entstandest, entstandet, entstandst, entsteh, entstehe, entstehend, entstehest, entstehet, entstehst, entsteht, entstände, entständen, entständest, entständet, entstünde, entstünden, entstündest, entstündet
+einzeln, einzelne, einzelnem, einzelnen, einzelner, einzelnes
+unterstützen, unterstütz, unterstütze, unterstützend, unterstützest, unterstützet, unterstützt, unterstützte, unterstützten, unterstütztest, unterstütztet
+gleiche, gleichem, gleichen, gleicher, gleichere, gleicherem, gleicheren, gleicherer, gleicheres, gleiches, gleichste, gleichstem, gleichsten, gleichster, gleichstes
+meter, metern, meters
+text, texte, texten, textes, texts
+allein
+verein, vereine, vereinen, vereines, vereins
+ändern, geändert, änder, ändere, änderest, änderet, ändernd, änderst, ändert, änderte, änderten, ändertest, ändertet, ändre, ändrest, ändret
+statt
+wählen, gewählt, wähl, wähle, wählend, wählest, wählet, wählst, wählt, wählte, wählten, wähltest, wähltet
+einfluss, einflusse, einflusses, einflüsse, einflüssen
+erfolgreich, erfolgreiche, erfolgreichem, erfolgreichen, erfolgreicher, erfolgreichere, erfolgreicherem, erfolgreicheren, erfolgreicherer, erfolgreicheres, erfolgreiches, erfolgreichste, erfolgreichstem, erfolgreichsten, erfolgreichster, erfolgreichstes
+äussern, geäussert, äusser, äussere, äusserest, äusseret, äussernd, äusserst, äussert, äusserte, äusserten, äussertest, äussertet, äussre, äussrest, äussret
+einsatz, einsatze, einsatzes, einsätze, einsätzen
+stimmt
+völlig
+aufgrund
+gesamt, gesamte, gesamtem, gesamten, gesamter, gesamtes
+insgesamt
+übernehmen, übernahm, übernahmen, übernahmst, übernahmt, übernehme, übernehmend, übernehmest, übernehmet, übernehmt, übernimm, übernimmst, übernimmt, übernommen, übernähme, übernähmen, übernähmest, übernähmet, übernähmst, übernähmt
+zudem
+na
+bloss
+super, supere, superem, superen, superer, superes
+märz, märze, märzen, märzes
+grad, grade, graden, grades, grads
+erscheinen, erschein, erscheine, erscheinend, erscheinest, erscheinet, erscheinst, erscheint, erschien, erschiene, erschienen, erschienest, erschienet, erschienst, erschient
+berichten, bericht, berichte, berichtend, berichtest, berichtet, berichtete, berichteten, berichtetest, berichtetet
+irgendwie
+mitarbeiter, mitarbeitern, mitarbeiters
+zahlreich, zahlreiche, zahlreichem, zahlreichen, zahlreicher, zahlreichere, zahlreicherem, zahlreicheren, zahlreicherer, zahlreicheres, zahlreiches, zahlreichste, zahlreichstem, zahlreichsten, zahlreichster, zahlreichstes
+entscheiden, entscheid, entscheide, entscheidend, entscheidest, entscheidet, entschied, entschiede, entschieden, entschiedest, entschiedet, entschiedst
+vorbei
+schnelle, schnellem, schnellen, schneller, schnellere, schnellerem, schnelleren, schnellerer, schnelleres, schnelles, schnellste, schnellstem, schnellsten, schnellster, schnellstes
+ach
+gestern
+stande, standes, stands
+tier, tiere, tieren, tieres, tiers
+süss, süsse, süssem, süssen, süsser, süssere, süsserem, süsseren, süsserer, süsseres, süsses, süsseste, süssestem, süssesten, süssester, süssestes
+könig, könige, königen, königes, königs
+jahrhundert, jahrhunderte, jahrhunderten, jahrhunderts
+spät, späte, spätem, späten, spätere, späterem, späteren, späterer, späteres, spätes, späteste, spätestem, spätesten, spätester, spätestes
+trotz
+bewusst, bewusste, bewusstem, bewussten, bewusster, bewusstere, bewussterem, bewussteren, bewussterer, bewussteres, bewusstes, bewussteste, bewusstestem, bewusstesten, bewusstester, bewusstestes
+komplett, komplette, komplettem, kompletten, kompletter, komplettes
+unternehmen, unternahm, unternahmen, unternahmst, unternahmt, unternehme, unternehmend, unternehmest, unternehmet, unternehmt, unternimm, unternimmst, unternimmt, unternommen, unternähme, unternähmen, unternähmest, unternähmet, unternähmst, unternähmt
+august, auguste, augusten, augustes, augusts
+tochter, töchter, töchtern
+gedanke, gedanken, gedankens
+kreis, kreise, kreisen, kreises
+schlecht
+vergleich, vergleiche, vergleichen, vergleiches, vergleichs
+lösung, lösungen
+stimmen, gestimmt, stimm, stimme, stimmend, stimmest, stimmet, stimmst, stimmte, stimmten, stimmtest, stimmtet
+anschliessend
+november, novembern, novembers
+zählen, gezählt, zähl, zähle, zählend, zählest, zählet, zählst, zählt, zählte, zählten, zähltest, zähltet
+präsident, präsidenten
+euro, euronen, euros
+region, regionen
+funktionieren, funktionier, funktioniere, funktionierend, funktionierest, funktionieret, funktionierst, funktioniert, funktionierte, funktionierten, funktioniertest, funktioniertet
+bruder, bruders, brüder, brüdern
+schlosse, schlosses, schlösser, schlössern
+draussen
+wahrscheinlich
+privat, private, privatem, privaten, privater, privatere, privaterem, privateren, privaterer, privateres, privates, privateste, privatestem, privatesten, privatester, privatestes, privatste, privatstem, privatsten, privatster, privatstes
+aufgabe, aufgaben
+abschluss, abschlusse, abschlusses, abschlüsse, abschlüssen
+spieler, spielern, spielers
+sowohl
+april, aprile, aprilen, aprils
+per
+tot, tote, totem, toten, toter, totere, toterem, toteren, toterer, toteres, totes, toteste, totestem, totesten, totester, totestes
+sprache
+regelmässig, regelmässige, regelmässigem, regelmässigen, regelmässiger, regelmässigere, regelmässigerem, regelmässigeren, regelmässigerer, regelmässigeres, regelmässiges, regelmässigste, regelmässigstem, regelmässigsten, regelmässigster, regelmässigstes
+bauen, bau, baue, bauend, bauende, bauendem, bauenden, bauender, bauendes, bauest, bauet, baust, baut, baute, bauten, bautest, bautet, gebaut
+höhe, höhen
+steigen, gestiegen, steig, steige, steigend, steigest, steiget, steigst, steigt, stieg, stiege, stiegen, stiegest, stieget, stiegst, stiegt
+schlafen, geschlafen, schlaf, schlafe, schlafend, schlafende, schlafendem, schlafenden, schlafender, schlafendes, schlafest, schlafet, schlaft, schlief, schliefe, schliefen, schliefest, schliefet, schliefst, schlieft, schläfst, schläft
+richtung, richtungen
+gesetz, gesetze, gesetzen, gesetzes
+schritt, schritte, schritten, schrittes, schritts
+gering, geringe, geringem, geringen, geringer, geringere, geringerem, geringeren, geringerer, geringeres, geringes, geringste, geringstem, geringsten, geringster, geringstes
+erwarten, erwart, erwarte, erwartend, erwartest, erwartet, erwartete, erwarteten, erwartetest, erwartetet
+positiv, positive, positivem, positiven, positiver, positivere, positiverem, positiveren, positiverer, positiveres, positives, positivste, positivstem, positivsten, positivster, positivstes
+insbesondere
+benutzen, benutz, benutze, benutzend, benutzende, benutzendem, benutzenden, benutzender, benutzendes, benutzest, benutzet, benutzt, benutzte, benutztem, benutzten, benutzter, benutztes, benutztest, benutztet
+jährig, jährige, jährigem, jährigen, jähriger, jähriges
+herz, herze, herzen, herzens, herzes, ruhrpöttisch
+links
+menge, mengen
+sechs
+juni, junis
+oktober, oktobern, oktobers
+fäll, fällest, fället, fällte, fällten, fälltest, fälltet, gefällt, gefällte, gefälltem, gefällten, gefällter, gefälltes
+wohnen, gewohnt, wohn, wohne, wohnend, wohnest, wohnet, wohnst, wohnt, wohnte, wohnten, wohntest, wohntet
+kunst, künste, künsten
+einfache, einfachem, einfachen, einfacher, einfachere, einfacherem, einfacheren, einfacherer, einfacheres, einfaches, einfachste, einfachstem, einfachsten, einfachster, einfachstes
+dienen, dien, diene, dienend, dienest, dienet, dienst, dient, diente, dienten, dientest, dientet, gedient
+kampf, kampfe, kampfes, kampfs, kämpfe, kämpfen
+leistung, leistungen
+gemeinsam
+programm, programme, programmen, programmes, programms
+technisch, technische, technischem, technischen, technischer, technisches
+bezahlen, bezahl, bezahle, bezahlend, bezahlest, bezahlet, bezahlst, bezahlt, bezahlte, bezahltem, bezahlten, bezahlter, bezahltes, bezahltest, bezahltet
+nämlich
+erfolgend, erfolgest, erfolget, erfolgst, erfolgt, erfolgte, erfolgten, erfolgtest, erfolgtet
+link, linke, linkem, linken, linker, linkere, linkerem, linkeren, linkerer, linkeres, linkes, linkeste, linkestem, linkesten, linkester, linkestes, linkste, linkstem, linksten, linkster, linkstes
+arzt, arzte, arztes, arzts, ärzte, ärzten
+sommer, sommern, sommers
+firma, firmen
+situation, situationen
+bahn, bahnen
+schüfst, schüft
+fehler, fehlern, fehlers
+markt, markte, marktes, markts, märkte, märkten
+bilden, bildend, bildest, bildet, bildete, bildeten, bildetest, bildetet, gebildet
+starten, gestartet, start, starte, startend, startest, startet, startete, starteten, startetest, startetet
+titel, titeln, titels
+verkaufen, verkauf, verkaufe, verkaufend, verkaufest, verkaufet, verkaufst, verkauft, verkaufte, verkauften, verkauftest, verkauftet
+gleichzeitig
+echt, echte, echtem, echten, echter, echtere, echterem, echteren, echterer, echteres, echtes, echteste, echtestem, echtesten, echtester, echtestes
+los
+rechts
+verbindung, verbindungen
+bad, bade, bades, bads, bäder, bädern
+band, bande, banden, bandes, bands, bände, bänden, bänder, bändern
+hund, hunde, hunden, hundes, hunds, hünde
+werfen, geworfen, warf, warfen, warfst, warft, werf, werfe, werfend, werfest, werfet, werft, wirf, wirfst, wirft, würfe, würfen, würfest, würfet, würfst, würft
+kultur, kulturen
+studium, studien, studiums
+sex, sexes
+passiert
+selber, selbe, selbem, selben, selbes
+grün, grüne, grünem, grünen, grüner, grünere, grünerem, grüneren, grünerer, grüneres, grünes, grünste, grünstem, grünsten, grünster, grünstes
+rechte, rechtem, rechten, rechter, rechtere, rechterem, rechteren, rechterer, rechteres, rechtes, rechteste, rechtestem, rechtesten, rechtester, rechtestes, rechtste, rechtstem, rechtsten, rechtster, rechtstes
+satz, satze, satzes, sätze, sätzen
+schlechte, schlechtem, schlechten, schlechter, schlechtere, schlechterem, schlechteren, schlechterer, schlechteres, schlechtes, schlechteste, schlechtestem, schlechtesten, schlechtester, schlechtestes
+fertig, fertige, fertigem, fertigen, fertiger, fertigere, fertigerem, fertigeren, fertigerer, fertigeres, fertiges, fertigste, fertigstem, fertigsten, fertigster, fertigstes
+übrigens
+zeitung, zeitungen
+aussehen, ausgesehen, aussah, aussahen, aussahst, aussaht, aussehe, aussehend, aussehende, aussehendem, aussehenden, aussehender, aussehendes, aussehest, aussehet, ausseht, aussiehst, aussieht, aussähe, aussähen, aussähest, aussähet, aussähst, aussäht, auszusehen
+sicherheit, sicherheiten
+schüler, schülern, schülers
+verwenden, verwandt, verwandte, verwandten, verwandtest, verwandtet, verwend, verwende, verwendend, verwendende, verwendendem, verwendenden, verwendender, verwendendes, verwendest, verwendet, verwendete, verwendeten, verwendetest, verwendetet
+zumindest
+langsam
+hallo
+hinaus
+fan, fans
+opfer, opfern, opfers
+reihe, reihen
+fordern, foder, fodere, foderest, foderet, fodern, fodernd, foderst, fodert, foderte, foderten, fodertest, fodertet, fodre, fodrest, fodret, forder, fordere, forderest, forderet, fordernd, forderst, fordert, forderte, forderten, fordertest, fordertet, fordre, fordrest, fordret, gefodert, gefordert
+ihrs
+anschluss, anschlusse, anschlusses, anschlüsse, anschlüssen
+vorstellen, vorgestellt, vorstelle, vorstellend, vorstellest, vorstellet, vorstellst, vorstellt, vorstellte, vorstellten, vorstelltest, vorstelltet, vorzustellen
+mindestens
+gejungt, jungt, jungte
+arm, arme, armem, armen, armer, armes, ärmer, ärmere, ärmerem, ärmeren, ärmerer, ärmeres, ärmste, ärmstem, ärmsten, ärmster, ärmstes
+boden, bodens, böden
+überall
+lassem, lasser, lassere, lasserem, lasseren, lasserer, lasseres, lasses, lasseste, lassestem, lassesten, lassester, lassestes
+saison, saisonen, saisons
+stossen, gestossen, stiess, stiesse, stiessen, stiessest, stiesset, stiesst, stoss, stosse, stossend, stossest, stosset, stosst, stösst
+gesicht, gesichte, gesichten, gesichter, gesichtern, gesichtes, gesichts
+zehn
+schiessen, geschossen, schiess, schiesse, schiessend, schiessest, schiesset, schiesst, schoss, schossen, schossest, schosst, schösse, schössen, schössest, schösset, schösst
+ort, orte, orten, ortes, orts, örter, örtern
+drehen, dreh, drehe, drehend, drehest, drehet, drehst, dreht, drehte, drehten, drehtest, drehtet, gedreht
+wahr, wahre, wahrem, wahren, wahrer, wahrere, wahrerem, wahreren, wahrerer, wahreres, wahres, wahrste, wahrstem, wahrsten, wahrster, wahrstes
+antwort, antworten
+körper, körperen, körpern, körpers
+mannschaft, mannschaften
+weiterhin
+flüchtling, flüchtlinge, flüchtlingen, flüchtlings
+drauf
+dezember, dezembern, dezembers
+freundin, freundinnen
+offiziell, offizielle, offiziellem, offiziellen, offizieller, offiziellere, offiziellerem, offizielleren, offiziellerer, offizielleres, offizielles, offiziellste, offiziellstem, offiziellsten, offiziellster, offiziellstes
+luft, lüfte, lüften
+sonntag, sonntage, sonntagen, sonntages, sonntags
+glücklich, glückliche, glücklichem, glücklichen, glücklicher, glücklichere, glücklicherem, glücklicheren, glücklicherer, glücklicheres, glückliches, glücklichste, glücklichstem, glücklichsten, glücklichster, glücklichstes
+bürger, bürgern, bürgers
+klingen, geklungen, klang, klangen, klangst, klangt, kling, klinge, klingend, klingest, klinget, klingst, klingt, klänge, klängen, klängest, klänget, klängst, klängt
+volk, volke, volkes, volks, völker, völkern
+linie, linien
+unternehmens
+politiker, politikern, politikers
+karte, karten
+dennoch
+nett, nette, nettem, netten, netter, nettere, netterem, netteren, netterer, netteres, nettes, netteste, nettestem, nettesten, nettester, nettestes
+erleben, erleb, erlebe, erlebend, erlebest, erlebet, erlebst, erlebt, erlebte, erlebten, erlebtest, erlebtet
+aktiv, aktive, aktivem, aktiven, aktiver, aktivere, aktiverem, aktiveren, aktiverer, aktiveres, aktives, aktivste, aktivstem, aktivsten, aktivster, aktivstes
+gast, gaste, gastes, gasts, gäste, gästen, gästin
+januar, januare, januaren, januars
+anfangen, anfangend, anfangest, anfanget, anfangt, anfing, anfinge, anfingen, anfingest, anfinget, anfingst, anfingt, anfängst, anfängt, angefangen, anzufangen
+kosten, gekostet, kost, koste, kostend, kostest, kostet, kostete, kosteten, kostetest, kostetet
+aussen
+platze, platzes, plätze, plätzen
+nähe
+melden, gemeldet, meld, melde, meldend, meldest, meldet, meldete, meldeten, meldetest, meldetet
+stecken, gesteckt, stak, staken, stakst, stakt, steck, stecke, steckend, steckest, stecket, steckst, steckt, steckte, steckten, stecktest, stecktet, stäke, stäken, stäkest, stäket
+verlorene, verlorenem, verlorenen, verlorener, verlorenes
+heutig, heutige, heutigem, heutigen, heutiger, heutigere, heutigerem, heutigeren, heutigerer, heutigeres, heutiges, heutigste, heutigstem, heutigsten, heutigster, heutigstes
+vorher
+enthalten, enthalt, enthalte, enthaltend, enthaltest, enthaltet, enthielt, enthielte, enthielten, enthieltest, enthieltet, enthieltst, enthieltt, enthält, enthältst
+ehemalige, ehemaligen, ehemaliger
+somit
+jeweils
+werdens
+wesentlich, wesentliche, wesentlichem, wesentlichen, wesentlicher, wesentlichere, wesentlicherem, wesentlicheren, wesentlicherer, wesentlicheres, wesentliches, wesentlichste, wesentlichstem, wesentlichsten, wesentlichster, wesentlichstes
+hotel, hotels
+kritik, kritiken
+leiden, gelitten, gelittene, gelittenem, gelittenen, gelittener, gelittenes, leid, leide, leidend, leidende, leidendem, leidenden, leidender, leidendes, leidest, leidet, litt, litte, litten, littest, littet, littst
+gebäude, gebäuden, gebäudes
+tür, türen
+klasse
+leichte, leichtem, leichten, leichter, leichtere, leichterem, leichteren, leichterer, leichteres, leichtes, leichteste, leichtestem, leichtesten, leichtester, leichtestes
+weisen, gewiesen, weis, weise, weisend, weisest, weiset, weist, wies, wiese, wiesen, wiesest, wieset, wiest
+persönlich, persönliche, persönlichem, persönlichen, persönlicher, persönlichere, persönlicherem, persönlicheren, persönlicherer, persönlicheres, persönliches, persönlichste, persönlichstem, persönlichsten, persönlichster, persönlichstes
+perfekt, perfekte, perfektem, perfekten, perfekter, perfektere, perfekterem, perfekteren, perfekterer, perfekteres, perfektes, perfekteste, perfektestem, perfektesten, perfektester, perfektestes
+häufig
+wirtschaft, wirtschaften
+feiern, feier, feiere, feierest, feieret, feiernd, feiernde, feierndem, feiernden, feiernder, feierndes, feierst, feiert, feierte, feierten, feiertest, feiertet, feire, feirest, feiret, gefeiert
+serie, serien
+begriff, begriffe, begriffen, begriffes, begriffs
+vertrag, vertrage, vertrages, vertrags, verträge, verträgen
+genannte, genanntem, genannten, genannter, genanntes
+entsprechend, entsprechende, entsprechendem, entsprechenden, entsprechender, entsprechendes
+gefundene, gefundenem, gefundenen, gefundener, gefundenes
+mittel, mittele, mittelem, mittelen, mitteler, mitteles, mittelste, mittelstem, mittelsten, mittelster, mittelstes, mittle, mittlem, mittlen, mittler, mittlere, mittlerem, mittleren, mittlerer, mittleres, mittles
+habens
+trinken, getrunken, getrunkene, getrunkenem, getrunkenen, getrunkener, getrunkenes, trank, tranken, trankst, trankt, trink, trinke, trinkend, trinkende, trinkendem, trinkenden, trinkender, trinkendes, trinkest, trinket, trinkst, trinkt, tränke, tränken, tränkest, tränket, tränkst, tränkt
+heraus
+reichem, reicher, reichere, reicherem, reicheren, reicherer, reicheres, reiches, reichste, reichstem, reichsten, reichster, reichstes
+dumm, dumme, dummem, dummen, dummer, dummes, dümmer, dümmere, dümmerem, dümmeren, dümmerer, dümmeres, dümmste, dümmstem, dümmsten, dümmster, dümmstes
+februar, februare, februaren, februars
+mutter, muttern, mutters, mütter, müttern
+produkt, produkte, produkten, produktes, produkts
+sport, sporte, sporten, sportes, sports
+öffnen, geöffnet, öffne, öffnend, öffnest, öffnet, öffnete, öffneten, öffnetest, öffnetet
+heissem, heisser, heissere, heisserem, heisseren, heisserer, heisseres, heisses, heisseste, heissestem, heissesten, heissester, heissestes
+unten
+plötzlich
+besitzen, besass, besassen, besassest, besasst, besessen, besitz, besitze, besitzend, besitzest, besitzet, besitzt, besässe, besässen, besässest, besässet, besässt
+raus
+nochmal
+medien
+veröffentlicht, veröffentlichte, veröffentlichtem, veröffentlichten, veröffentlichter, veröffentlichtes
+raum, raume, raumem, raumen, raumer, raumere, raumerem, raumeren, raumerer, raumeres, raumes, raumste, raumstem, raumsten, raumster, raumstes
+lachen, gelacht, lach, lache, lachend, lachest, lachet, lachst, lacht, lachte, lachten, lachtest, lachtet
+autor, autoren, autors
+licht, lichte, lichtem, lichten, lichter, lichtere, lichterem, lichteren, lichterer, lichteres, lichtes, lichteste, lichtestem, lichtesten, lichtester, lichtestes
+gespräch, gespräche, gesprächen, gespräches, gesprächs
+regel, regeln
+früh, frühsten
+lustig, lustige, lustigem, lustigen, lustiger, lustigere, lustigerem, lustigeren, lustigerer, lustigeres, lustiges, lustigste, lustigstem, lustigsten, lustigster, lustigstes
+inhalt, inhalte, inhalten, inhaltes, inhalts
+bedeutung, bedeutungen
+bevölkerung, bevölkerungen
+gemeinsame, gemeinsamem, gemeinsamen, gemeinsamer, gemeinsames
+beziehung, beziehungen
+ausbildung, ausbildungen
+geil, geile, geilem, geilen, geiler, geilere, geilerem, geileren, geilerer, geileres, geiles, geilste, geilstem, geilsten, geilster, geilstes
+besuchen, besuch, besuche, besuchend, besuchende, besuchendem, besuchenden, besuchender, besuchendes, besuchest, besuchet, besuchst, besucht, besuchte, besuchtem, besuchten, besuchter, besuchtes, besuchtest, besuchtet
+bestätigen, bestätig, bestätige, bestätigend, bestätigest, bestätiget, bestätigst, bestätigt, bestätigte, bestätigten, bestätigtest, bestätigtet
+französisch, französische, französischem, französischen, französischer, französisches
+rein
+englisch, englische, englischem, englischen, englischer, englischere, englischerem, englischeren, englischerer, englischeres, englisches, englischste, englischstem, englischsten, englischster, englischstes
+wann
+offen
+bett, bette, betten, bettes, betts
+fliegen, fleug, fleugst, fleugt, flieg, fliege, fliegend, fliegest, flieget, fliegst, fliegt, flog, flogen, flogst, flogt, flöge, flögen, flögest, flöget, flögst, flögt, geflogen
+hälfte, hälften
+mass, masse, massen, masses
+bereit, bereite, bereitem, bereiten, bereiter, bereitere, bereiterem, bereiteren, bereiterer, bereiteres, bereites, bereiteste, bereitestem, bereitesten, bereitester, bereitestes
+weder
+ausserhalb
+leisten, geleistet, geleistete, geleistetem, geleisteten, geleisteter, geleistetes, leist, leiste, leistend, leistende, leistendem, leistenden, leistender, leistendes, leistest, leistet, leistete, leisteten, leistetest, leistetet
+sieg, siege, siegen, sieges, siegs
+merken, gemerkt, merk, merke, merkend, merkest, merket, merkst, merkt, merkte, merkten, merktest, merktet
+erfahren, erfahr, erfahre, erfahrend, erfahrest, erfahret, erfahrt, erfuhr, erfuhren, erfuhrst, erfuhrt, erfährst, erfährt, erführe, erführen, erführest, erführet, erführst, erführt
+wochenende, wochenenden, wochenendes
+teilweise
+ständig, ständige, ständigem, ständigen, ständiger, ständiges
+deswegen
+gegrünt, grünend, grünest, grünet, grünst, grünt, grünte, grünten, grüntest, grüntet
+beispielsweise
+mittlerweile
+unterschiedlich, unterschiedliche, unterschiedlichem, unterschiedlichen, unterschiedlicher, unterschiedlichere, unterschiedlicherem, unterschiedlicheren, unterschiedlicherer, unterschiedlicheres, unterschiedliches, unterschiedlichste, unterschiedlichstem, unterschiedlichsten, unterschiedlichster, unterschiedlichstes
+gegründet, gründ, gründend, gründest, gründet, gründete, gründeten, gründetest, gründetet
+erklärtem, erklärter, erklärtes
+zuvor
+lehrer, lehrern, lehrers
+zimmer, zimmern, zimmers
+universität, universitäten
+ehrlich, ehrliche, ehrlichem, ehrlichen, ehrlicher, ehrlichere, ehrlicherem, ehrlicheren, ehrlicherer, ehrlicheres, ehrliches, ehrlichste, ehrlichstem, ehrlichsten, ehrlichster, ehrlichstes
+unterwegs
+selten
+liste, listen
+ergeben, ergab, ergaben, ergabst, ergabt, ergebe, ergebend, ergebest, ergebet, ergebt, ergib, ergibst, ergibt, ergäbe, ergäben, ergäbest, ergäbet, ergäbst, ergäbt
+egal
+schwierig, schwierige, schwierigem, schwierigen, schwieriger, schwierigere, schwierigerem, schwierigeren, schwierigerer, schwierigeres, schwieriges, schwierigste, schwierigstem, schwierigsten, schwierigster, schwierigstes
+nachricht, nachrichten
+kontakt, kontakte, kontakten, kontaktes, kontakts
+grossartig, grossartige, grossartigem, grossartigen, grossartiger, grossartigere, grossartigerem, grossartigeren, grossartigerer, grossartigeres, grossartiges, grossartigste, grossartigstem, grossartigsten, grossartigster, grossartigstes
+wenigstens
+unbedingt
+veranstaltung, veranstaltungen
+sowas
+okay
+modern, moderne, modernem, modernen, moderner, modernere, modernerem, moderneren, modernerer, moderneres, modernes, modernste, modernstem, modernsten, modernster, modernstes
+jener, jene, jenem, jenen, jenes
+position, positionen
+offene, offenem, offenen, offener, offenere, offenerem, offeneren, offenerer, offeneres, offenes, offenste, offenstem, offensten, offenster, offenstes
+gefahr
+foto, fotos
+ahnung, ahnungen
+historisch, historische, historischem, historischen, historischer, historischere, historischerem, historischeren, historischerer, historischeres, historisches, historischste, historischstem, historischsten, historischster, historischstes
+lösen, gelöst, lös, löse, lösend, lösest, löset, löst, löste, lösten, löstest, löstet
+vorhanden, vorhandene, vorhandenem, vorhandenen, vorhandener, vorhandenes, vorhandne, vorhandnem, vorhandnen, vorhandner, vorhandnes
+empfehlen, empfahl, empfahlen, empfahlst, empfahlt, empfehl, empfehle, empfehlend, empfehlest, empfehlet, empfehlt, empfiehl, empfiehlst, empfiehlt, empfohlen, empfähle, empfählen, empfählest, empfählet, empfählst, empfählt, empföhle, empföhlen, empföhlest, empföhlet, empföhlst, empföhlt
+googeln, gegoogelt, googel, googele, googelest, googelet, googelnd, googelst, googelt, googelte, googelten, googeltest, googeltet, google, googlest, googlet
+zuerst
+informationen
+indem
+sogenannt, sogenannte, sogenanntem, sogenannten, sogenannter, sogenanntes
+ebenso, ebensowenig, ebensoweniger
+besuches, besuchs
+farbe, farben
+chef, chefs
+rest, reste, resten, restes, rests
+tor, tore, toren, tores, tors
+antworte, antwortend, antwortest, antwortet, antwortete, antworteten, antwortetest, antwortetet, geantwortet
+süchte, süchten
+amerikanisch, amerikanische, amerikanischem, amerikanischen, amerikanischer, amerikanischere, amerikanischerem, amerikanischeren, amerikanischerer, amerikanischeres, amerikanisches, amerikanischste, amerikanischstem, amerikanischsten, amerikanischster, amerikanischstes
+nummer, nummern
+beginnes, beginns
+dauern, dauer, dauere, dauerest, daueret, dauernd, dauerst, dauert, dauerte, dauerten, dauertest, dauertet, daure, daurest, dauret, gedauert, gedauerte, gedauertem, gedauerten, gedauerter, gedauertes
+daten, dat, date, datend, datest, datet, datete, dateten, datetest, datetet, gedated, gedatet
+wahrheit, wahrheiten
+kommentar, kommentare, kommentaren, kommentares, kommentars
+annehmen, angenommen, annahm, annahmen, annahmst, annahmt, annehme, annehmend, annehmest, annehmet, annehmt, annimmst, annimmt, annähme, annähmen, annähmest, annähmet, annähmst, annähmt, anzunehmen
+notwendig, notwendige, notwendigem, notwendigen, notwendiger, notwendigere, notwendigerem, notwendigeren, notwendigerer, notwendigeres, notwendiges, notwendigste, notwendigstem, notwendigsten, notwendigster, notwendigstes
+berliner
+entfernt, entfernte, entferntem, entfernten, entfernter, entferntere, entfernterem, entfernteren, entfernterer, entfernteres, entferntes, entfernteste, entferntestem, entferntesten, entferntester, entferntestes
+zustand, zustande, zustandes, zustands, zustände, zuständen
+lediglich
+zusammenhang, zusammenhange, zusammenhanges, zusammenhangs, zusammenhänge, zusammenhängen
+soweit
+genauso
+facebooken, facebook, facebooke, facebookend, facebookest, facebooket, facebookst, facebookt, facebookte, facebookten, facebooktest, facebooktet, gefacebookt
+on
+samstag, samstage, samstagen, samstages, samstags
+cool, coole, coolem, coolen, cooler, coolere, coolerem, cooleren, coolerer, cooleres, cooles, coolste, coolstem, coolsten, coolster, coolstes
+breit, breite, breitem, breiten, breiter, breitere, breiterem, breiteren, breiterer, breiteres, breites, breiteste, breitestem, breitesten, breitester, breitestes
+frank, franke, frankem, franken, franker, frankes
+unterstützung, unterstützungen
+scheiss, scheisses
+sieben
+dran
+amt, amte, amtes, amts, ämter, ämtern
+gekämpft, kämpf, kämpfend, kämpfest, kämpfet, kämpfst, kämpft, kämpfte, kämpften, kämpftest, kämpftet
+entwickeln, entwickel, entwickele, entwickelest, entwickelet, entwickelnd, entwickelst, entwickelt, entwickelte, entwickelten, entwickeltest, entwickeltet, entwickle, entwicklest, entwicklet
+deins
+aktion, aktionen
+trotzdem
+liefern, geliefert, liefer, liefere, lieferest, lieferet, liefernd, lieferst, liefert, lieferte, lieferten, liefertest, liefertet, liefre, liefrest, liefret
+inzwischen
+niemals
+geregelt, regele, regelest, regelet, regelnd, regelnde, regelndem, regelnden, regelnder, regelndes, regelst, regelt, regelte, regelten, regeltest, regeltet, regle, reglest, reglet
+betrieb, betriebe, betrieben, betriebes, betriebs
+verfügung, verfügungen
+durchaus
+normal, normale, normalem, normalen, normaler, normalere, normalerem, normaleren, normalerer, normaleres, normales, normalste, normalstem, normalsten, normalster, normalstes
+ordnung, ordnungen
+natur, naturen
+organisation, organisationen
+verlassen
+verhalten, verhalt, verhalte, verhaltend, verhaltest, verhaltet, verhielt, verhielte, verhielten, verhieltest, verhieltet, verhieltst, verhält, verhältst
+funktion, funktionen
+kollege, kollegen
+gebiet, gebiete, gebieten, gebietes, gebiets
+baues, baus
+verantwortlich, verantwortliche, verantwortlichem, verantwortlichen, verantwortlicher, verantwortlichere, verantwortlicherem, verantwortlicheren, verantwortlicherer, verantwortlicheres, verantwortliches, verantwortlichste, verantwortlichstem, verantwortlichsten, verantwortlichster, verantwortlichstes
+modell, modelle, modellen, modelles, modells
+geschäft, geschäfte, geschäften, geschäftes, geschäfts
+erneut
+gewählte, gewähltem, gewählten, gewählter, gewähltere, gewählterem, gewählteren, gewählterer, gewählteres, gewähltes, gewählteste, gewähltestem, gewähltesten, gewähltester, gewähltestes
+live
+wald, walde, waldes, walds, wälder, wäldern
+freitag, freitage, freitagen, freitages, freitags
+fahrzeug, fahrzeuge, fahrzeugen, fahrzeuges, fahrzeugs
+dollar, dollars
+erde, erden
+russisch, russische, russischem, russischen, russischer, russischere, russischerem, russischeren, russischerer, russischeres, russisches, russischste, russischstem, russischsten, russischster, russischstes
+töten, getötet, getötete, getötetem, getöteten, getöteter, getötetes, töt, töte, tötend, tötende, tötendem, tötenden, tötender, tötendes, tötest, tötet, tötete, töteten, tötetest, tötetet
+ausser
+knapp
+grenze, grenzen
+frühe, frühem, frühen, frühere, früherem, früheren, früherer, früheres, frühes, früheste, frühestem, frühesten, frühester, frühestes, frühste, frühstem, frühster, frühstes
+günstig, günstige, günstigem, günstigen, günstiger, günstigere, günstigerem, günstigeren, günstigerer, günstigeres, günstiges, günstigste, günstigstem, günstigsten, günstigster, günstigstes
+aufs
+vermutlich
+fenster, fenstern, fensters
+national, nationale, nationalem, nationalen, nationaler, nationalere, nationalerem, nationaleren, nationalerer, nationaleres, nationales, nationalste, nationalstem, nationalsten, nationalster, nationalstes
+total
+patient, patienten
+schicken, geschickt, schick, schicke, schickend, schickest, schicket, schickst, schickt, schickte, schickten, schicktest, schicktet
+freiheit, freiheiten
+teuer, teuerste, teuerstem, teuersten, teuerster, teuerstes, teure, teurem, teuren, teurer, teurere, teurerem, teureren, teurerer, teureres, teures
+retten, gerettet, gerettete, gerettetem, geretteten, geretteter, gerettetes, rett, rette, rettend, rettende, rettendem, rettenden, rettender, rettendes, rettest, rettet, rettete, retteten, rettetest, rettetet
+grösse, grössen
+schutz, schutze, schutzen, schutzes, schütze, schützen
+kraft
+weisem, weiser, weisere, weiserem, weiseren, weiserer, weiseres, weises, weiseste, weisestem, weisesten, weisester, weisestes
+gebären, gebar, gebaren, gebarst, gebart, gebier, gebierst, gebiert, geboren, geborene, geborenem, geborenen, geborener, geborenes, gebär, gebäre, gebärend, gebärende, gebärendem, gebärenden, gebärender, gebärendes, gebärest, gebäret, gebärst, gebärt
+sammeln, gesammelt, gesammelte, gesammeltem, gesammelten, gesammelter, gesammeltes, sammel, sammele, sammelest, sammelet, sammelnd, sammelst, sammelt, sammelte, sammelten, sammeltest, sammeltet, sammle, sammlest, sammlet
+wissenschaftlich, wissenschaftliche, wissenschaftlichem, wissenschaftlichen, wissenschaftlicher, wissenschaftlichere, wissenschaftlicherem, wissenschaftlicheren, wissenschaftlicherer, wissenschaftlicheres, wissenschaftliches, wissenschaftlichste, wissenschaftlichstem, wissenschaftlichsten, wissenschaftlichster, wissenschaftlichstes
+unterscheiden, unterscheid, unterscheide, unterscheidend, unterscheidest, unterscheidet, unterschied, unterschiede, unterschieden, unterschiedest, unterschiedet, unterschiedst
+berichtes, berichts
+hintergrund, hintergrunde, hintergrundes, hintergrunds, hintergründe, hintergründen
+aufnehmen, aufgenommen, aufnahm, aufnahmen, aufnahmst, aufnahmt, aufnehme, aufnehmend, aufnehmest, aufnehmet, aufnehmt, aufnimmst, aufnimmt, aufnähme, aufnähmen, aufnähmest, aufnähmet, aufnähmst, aufnähmt, aufzunehmen
+übrig, übrige, übrigem, übrigen, übriger, übriges
+beziehen, bezieh, beziehe, beziehend, beziehest, beziehet, beziehst, bezieht, bezog, bezogen, bezogst, bezogt, bezöge, bezögen, bezögest, bezöget, bezögst, bezögt
+entweder
+blau, blaue, blauem, blauen, blauer, blauere, blauerem, blaueren, blauerer, blaueres, blaues, blaueste, blauestem, blauesten, blauester, blauestes, blauste, blaustem, blausten, blauster, blaustes
+montag, montage, montagen, montages, montags
+gold, golde, goldes, golds
+dame, damen
+handy, handies, handys
+moment, momente, momenten, momentes, moments
+wege, weges, wegs
+richten, gerichtet, richt, richte, richtend, richtest, richtet, richtete, richteten, richtetest, richtetet
+gegenüber
+gesund, gesunde, gesundem, gesunden, gesunder, gesundes, gesünder, gesündere, gesünderem, gesünderen, gesünderer, gesünderes, gesündeste, gesündestem, gesündesten, gesündester, gesündestes
+wunsch, wunsche, wunsches, wunschs
+liebem
+stolz, stolze, stolzem, stolzen, stolzer, stolzere, stolzerem, stolzeren, stolzerer, stolzeres, stolzes, stolzeste, stolzestem, stolzesten, stolzester, stolzestes
+versuches, versuchs
+hinweis, hinweise, hinweisen, hinweises
+ansehen, angesehen, ansah, ansahen, ansahst, ansaht, ansehe, ansehend, ansehest, ansehet, anseht, ansiehst, ansieht, ansähe, ansähen, ansähest, ansähet, ansähst, ansäht, anzusehen
+speziell, spezielle, speziellem, speziellen, spezieller, speziellere, speziellerem, spezielleren, speziellerer, spezielleres, spezielles, speziellste, speziellstem, speziellsten, speziellster, speziellstes
+jedenfalls
+geplant, geplante, geplantem, geplanten, geplanter, geplantere, geplanterem, geplanteren, geplanterer, geplanteres, geplantes, geplanteste, geplantestem, geplantesten, geplantester, geplantestes
+gucken, geguckt, geguckte, gegucktem, geguckten, geguckter, gegucktes, guck, gucke, guckend, guckende, guckendem, guckenden, guckender, guckendes, guckest, gucket, guckst, guckt, guckte, guckten, gucktest, gucktet
+verbunden, verbundene, verbundenem, verbundenen, verbundener, verbundenere, verbundenerem, verbundeneren, verbundenerer, verbundeneres, verbundenes, verbundenste, verbundenstem, verbundensten, verbundenster, verbundenstes
+tisch, tische, tischen, tisches, tischs
+waffe, waffen
+fangen, fang, fange, fangend, fangest, fanget, fangt, fing, finge, fingen, fingest, finget, fingst, fingt, fängst, fängt, gefangen
+sekunde, sekunden
+club, clubs
+app, apps
+dienste, diensten, dienstes, diensts
+gewalt, gewalten
+geschützt, schütz, schützend, schützest, schützet, schützt, schützte, schützten, schütztest, schütztet
+weltweit, weltweite, weltweitem, weltweiten, weltweiter, weltweites
+diskussion, diskussionen
+erfüllen, erfüll, erfülle, erfüllend, erfüllest, erfüllet, erfüllst, erfüllt, erfüllte, erfüllten, erfülltest, erfülltet
+wechseln, gewechselt, wechsel, wechsele, wechselest, wechselet, wechselnd, wechselst, wechselt, wechselte, wechselten, wechseltest, wechseltet, wechsle, wechslest, wechslet
+ursprünglich, ursprüngliche, ursprünglichem, ursprünglichen, ursprünglicher, ursprünglichere, ursprünglicherem, ursprünglicheren, ursprünglicherer, ursprünglicheres, ursprüngliches, ursprünglichste, ursprünglichstem, ursprünglichsten, ursprünglichster, ursprünglichstes
+anspruch, anspruche, anspruches, anspruchs, ansprüche, ansprüchen
+gefährlich, gefährliche, gefährlichem, gefährlichen, gefährlicher, gefährlichere, gefährlicherem, gefährlicheren, gefährlicherer, gefährlicheres, gefährliches, gefährlichste, gefährlichstem, gefährlichsten, gefährlichster, gefährlichstes
+anlass, anlasse, anlasses, anlässe, anlässen
+reisen, gereist, geriesen, reis, reise, reisend, reisest, reiset, reist, reiste, reisten, reistest, reistet, ries, riese, riesen, riesest, rieset, riest
+betroffen, betroffene, betroffenem, betroffenen, betroffener, betroffenes
+verwendetem, verwendeter, verwendetes
+betragen, betrag, betrage, betragend, betragest, betraget, betragt, betrug, betrugen, betrugst, betrugt, beträgst, beträgt, betrüge, betrügen, betrügest, betrüget, betrügst, betrügt
+hart, harte, hartem, harten, harter, hartes, härter, härtere, härterem, härteren, härterer, härteres, härteste, härtestem, härtesten, härtester, härtestes
+acht
+freude, freuden
+nix
+bank, banken, bänke, bänken
+brief, briefe, briefen, briefes, briefs
+startes, starts
+schaden, geschadet, schad, schade, schadend, schadest, schadet, schadete, schadeten, schadetest, schadetet
+schiff, schiffe, schiffen, schiffes, schiffs
+künstler, künstlern, künstlers
+dunkel, dunkele, dunkelem, dunkelen, dunkeler, dunkelere, dunkelerem, dunkeleren, dunkelerer, dunkeleres, dunkeles, dunkelste, dunkelstem, dunkelsten, dunkelster, dunkelstes, dunkle, dunklem, dunklen, dunkler, dunklere, dunklerem, dunkleren, dunklerer, dunkleres, dunkles, dünkler, dünklere, dünklerem, dünkleren, dünklerer, dünkleres
+singen, gesungen, sang, sangen, sangst, sangt, sing, singe, singend, singende, singendem, singenden, singender, singendes, singest, singet, singst, singt, sänge, sängen, sängest, sänget, sängst, sängt
+zeichen, zeichens
+geteilt, teilend, teilest, teilet, teilst, teilt, teilte, teilten, teiltest, teiltet
+dorf, dorfe, dorfes, dorfs, dörfer, dörfern
+greifen, gegriffen, greif, greife, greifend, greifest, greifet, greifst, greift, griff, griffe, griffen, griffest, griffet, griffst, grifft
+genaue, genauem, genauen, genauer, genauere, genauerem, genaueren, genauerer, genaueres, genaues, genaueste, genauestem, genauesten, genauester, genauestes, genauste, genaustem, genausten, genauster, genaustes
+niedrig, niedrige, niedrigem, niedrigen, niedriger, niedrigere, niedrigerem, niedrigeren, niedrigerer, niedrigeres, niedriges, niedrigste, niedrigstem, niedrigsten, niedrigster, niedrigstes
+bezeichnet, bezeichnete, bezeichnetem, bezeichneten, bezeichneter, bezeichnetes
+energie, energien
+sichern, gesichert, gesicherte, gesichertem, gesicherten, gesicherter, gesichertes, sichere, sicherest, sicheret, sichernd, sichernde, sicherndem, sichernden, sichernder, sicherndes, sicherst, sichert, sicherte, sicherten, sichertest, sichertet, sichre, sichrest, sichret
+teilnehmer, teilnehmern, teilnehmers
+bildung, bildungen
+beschreiben, beschreib, beschreibe, beschreibend, beschreibest, beschreibet, beschreibst, beschreibt, beschrieb, beschriebe, beschrieben, beschriebest, beschriebet, beschriebst, beschriebt
+anteil, anteile, anteilen, anteiles, anteils
+bevor
+offenbar
+irgendwann
+vertreten, vertrat, vertraten, vertratest, vertratet, vertratst, vertrete, vertretend, vertretest, vertretet, vertritt, vertrittst, vertrittt, verträte, verträten, verträtest, verträtet
+verdient, verdiente, verdientem, verdienten, verdienter, verdientes
+szene, szenen
+wirtschaftlich, wirtschaftliche, wirtschaftlichem, wirtschaftlichen, wirtschaftlicher, wirtschaftlichere, wirtschaftlicherem, wirtschaftlicheren, wirtschaftlicherer, wirtschaftlicheres, wirtschaftliches, wirtschaftlichste, wirtschaftlichstem, wirtschaftlichsten, wirtschaftlichster, wirtschaftlichstes
+ehe
+erwähnt, erwähnte, erwähntem, erwähnten, erwähnter, erwähntes
+insel, inseln
+zerstören, zerstör, zerstöre, zerstörend, zerstörest, zerstöret, zerstörst, zerstört, zerstörte, zerstörten, zerstörtest, zerstörtet
+laden, geladen, lad, lade, ladend, ladest, ladet, lud, luden, ludest, ludet, ludst, lädst, lädt, lüde, lüden, lüdest, lüdet
+kilometer, kilometern, kilometers
+version, versionen
+sparen, gespart, spar, spare, sparend, sparest, sparet, sparst, spart, sparte, sparten, spartest, spartet
+bestellen, bestell, bestelle, bestellend, bestellest, bestellet, bestellst, bestellt, bestellte, bestellten, bestellter, bestelltest, bestelltet
+beobachten, beobacht, beobachte, beobachtend, beobachtest, beobachtet, beobachtete, beobachteten, beobachtetest, beobachtetet
+schwester, schwestern
+rechnen, gerechnet, rechne, rechnend, rechnest, rechnet, rechnete, rechneten, rechnetest, rechnetet
+soldat, soldaten
+froh, frohe, frohem, frohen, froher, frohere, froherem, froheren, froherer, froheres, frohes, froheste, frohestem, frohesten, frohester, frohestes, frohste, frohstem, frohsten, frohster, frohstes
+unterschiedes, unterschieds
+technik, techniken
+studie
+informieren, informier, informiere, informierend, informierest, informieret, informierst, informiert, informierte, informierten, informiertest, informiertet
+entsprechen, entsprach, entsprachen, entsprachst, entspracht, entspreche, entsprechest, entsprechet, entsprecht, entsprich, entspriche, entsprichst, entspricht, entsprochen, entspräche, entsprächen, entsprächest, entsprächet, entsprächst, entsprächt
+gewiss, gewisse, gewissem, gewissen, gewisser, gewissere, gewisserem, gewisseren, gewisserer, gewisseres, gewisses, gewisseste, gewissestem, gewissesten, gewissester, gewissestes
+anlage, anlagen
+klassisch, klassische, klassischem, klassischen, klassischer, klassischere, klassischerem, klassischeren, klassischerer, klassischeres, klassisches, klassischste, klassischstem, klassischsten, klassischster, klassischstes
+eröffnen, eröffne, eröffnend, eröffnest, eröffnet, eröffnete, eröffneten, eröffnetest, eröffnetet
+stammen, gestammt, stamm, stamme, stammend, stammest, stammet, stammst, stammt, stammte, stammten, stammtest, stammtet
+zuletzt
+drin
+end, endend, endest, endet, endete, endeten, endetest, endetet, geendet
+interessiert, interessierte, interessiertem, interessierten, interessierter, interessiertere, interessierterem, interessierteren, interessierterer, interessierteres, interessiertes, interessierteste, interessiertestem, interessiertesten, interessiertester, interessiertestes
+entwickeltem, entwickelter, entwickeltes
+verhältnis, verhältnisse, verhältnissen, verhältnisses
+absolut
+partner, partnern, partners
+rat, rate, rates, rats, räte, räten
+klare, klarem, klaren, klarer, klarere, klarerem, klareren, klarerer, klareres, klares, klarste, klarstem, klarsten, klarster, klarstes
+konzept, konzepte, konzepten, konzeptes, konzepts
+fassen, fass, fasse, fassend, fassest, fasset, fasst, fasste, fassten, fasstest, fasstet, fässt, gefasst
+passieren, passier, passiere, passierend, passierest, passieret, passierst, passierte, passierten, passiertest, passiertet
+krank, kranke, krankem, kranken, kranker, krankere, krankerem, krankeren, krankerer, krankeres, krankes, krankeste, krankestem, krankesten, krankester, krankestes, krankste, krankstem, kranksten, krankster, krankstes, kränker, kränkere, kränkerem, kränkeren, kränkerer, kränkeres, kränkeste, kränkestem, kränkesten, kränkester, kränkestes, kränkste, kränkstem, kränksten, kränkster, kränkstes
+sicht, sichten
+bein, beine, beinen, beines, beins
+ruhe
+auswahl, auswahlen
+grundlage, grundlagen
+hoffnung, hoffnungen
+erinnerung, erinnerungen
+institut, institute, instituten, institutes, instituts
+vorteil, vorteile, vorteilen, vorteiles, vorteils
+zeitpunkt, zeitpunkte, zeitpunkten, zeitpunktes, zeitpunkts
+verletzt, verletzte, verletztem, verletzten, verletzter, verletztes
+verlangen, verlang, verlange, verlangend, verlangest, verlanget, verlangst, verlangt, verlangte, verlangten, verlangtest, verlangtet
+ausgabe, ausgaben
+derzeit
+beschäftigt, beschäftigte, beschäftigtem, beschäftigten, beschäftigter, beschäftigtere, beschäftigterem, beschäftigteren, beschäftigterer, beschäftigteres, beschäftigtes, beschäftigtste, beschäftigtstem, beschäftigtsten, beschäftigtster, beschäftigtstes
+website, websites
+song, songs
+tipp, tip, tipps, tips
+top
+essens
+himmel, himmeln, himmels
+interview, interviews
+kamera, kameras
+museum, museen, museums
+party, parties, partys
+stein, steine, steinen, steines, steins
+winter, wintern, winters
+schwach, schwache, schwachem, schwachen, schwacher, schwaches, schwächer, schwächere, schwächerem, schwächeren, schwächerer, schwächeres, schwächste, schwächstem, schwächsten, schwächster, schwächstes
+wollene, wollenem, wollenen, wollener, wollenes, wollne, wollnem, wollnen, wollner, wollnes
+wagen, gewagt, wag, wage, wagend, wagest, waget, wagst, wagt, wagte, wagten, wagtest, wagtet
+fliessen, fliess, fliesse, fliessend, fliessende, fliessendem, fliessenden, fliessender, fliessendes, fliessest, fliesset, fliesst, floss, flossen, flossest, flosst, flösse, flössen, flössest, flösset, flösst, geflossen
+treiben, getrieben, treib, treibe, treibend, treibest, treibet, treibst, treibt, trieb, triebe, trieben, triebest, triebet, triebst, triebt
+innerhalb
+liebere, lieberem, lieberen, lieberer, lieberes, liebes, liebgehabt, liebhabe, liebhaben, liebhabend, liebhabest, liebhabet, liebhabt, liebhast, liebhat, liebhatte, liebhatten, liebhattest, liebhattet, liebhätte, liebhätten, liebhättest, liebhättet, liebste, liebstem, liebster, liebstes, liebzuhaben
+bewegung
+begrüssen, begrüss, begrüsse, begrüssend, begrüssest, begrüsset, begrüsst, begrüsste, begrüssten, begrüsstest, begrüsstet
+interessant, interessante, interessantem, interessanten, interessanter, interessantere, interessanterem, interessanteren, interessanterer, interessanteres, interessantes, interessanteste, interessantestem, interessantesten, interessantester, interessantestes
+einsetzen, eingesetzt, einsetze, einsetzend, einsetzest, einsetzet, einsetzt, einsetzte, einsetzten, einsetztest, einsetztet, einzusetzen
+erstmals
+relativ, relative, relativem, relativen, relativer, relativere, relativerem, relativeren, relativerer, relativeres, relatives, relativste, relativstem, relativsten, relativster, relativstes
+einrichtung, einrichtungen
+show, shows
+bitten, bat, baten, batest, batet, batst, bitt, bittend, bittest, bittet, bäte, bäten, bätest, bätet, gebeten
+reine, reinem, reinen, reiner, reinere, reinerem, reineren, reinerer, reineres, reines, reinste, reinstem, reinsten, reinster, reinstes
+plan, plane, planem, planen, planer, planere, planerem, planeren, planerer, planeres, planes, planste, planstem, plansten, planster, planstes
+beenden, beend, beende, beendend, beendest, beendet, beendete, beendeten, beendetest, beendetet
+wild, wilde, wildem, wilden, wilder, wildere, wilderem, wilderen, wilderer, wilderes, wildes, wildeste, wildestem, wildesten, wildester, wildestes
+baum, baume, baumes, baums, bäume, bäumen
+volle, vollem, vollen, voller, vollere, vollerem, volleren, vollerer, volleres, volles, vollste, vollstem, vollsten, vollster, vollstes
+lust, lüste, lüsten
+male, malen, males, mals, mäler
+mare, maren, mares, maria
+material, materialien, materials
+stern, sterne, sternen, sternes, sterns
+typ, typen, typs
+krankenhaus, krankenhause, krankenhauses, krankenhäuser, krankenhäusern
+verdienen, verdien, verdiene, verdienend, verdienest, verdienet, verdienst, verdientest, verdientet
+quelle, quellen
+brechen, brach, brachen, brachst, bracht, brech, breche, brechend, brechest, brechet, brecht, brich, brichst, bricht, bräche, brächen, brächest, brächet, brächst, brächt, gebrochen
+urlaub, urlaube, urlauben, urlaubes, urlaubs
+euere, euerem, eueren, euerer, eueres, euerm, euers, eurem, euren, eurer, eures
+gerät, geräte, geräten, gerätes, geräts
+angriff, angriffe, angriffen, angriffes, angriffs
+polizist, polizisten
+versprechen, versprach, versprachen, versprachst, verspracht, verspreche, versprechend, versprechest, versprechet, versprecht, versprich, versprichst, verspricht, versprochen, verspräche, versprächen, versprächest, versprächet, versprächst, versprächt
+österreichisch, österreichische, österreichischem, österreichischen, österreichischer, österreichischere, österreichischerem, österreichischeren, österreichischerer, österreichischeres, österreichisches, österreichischste, österreichischstem, österreichischsten, österreichischster, österreichischstes
+anzahl
+sobald
+beweisen, beweis, beweise, beweisend, beweisest, beweiset, beweist, bewies, bewiese, bewiesen, bewiesest, bewieset, bewiest
+derselbe, dasselbe, demselben, denselben, derselben, desselben, dieselbe, dieselben
+derjenige, dasjenige, demjenigen, denjenigen, derjenigen, desjenigen, diejenige, diejenigen
+immerhin
+präsentieren, präsentier, präsentiere, präsentierend, präsentierest, präsentieret, präsentierst, präsentiert, präsentierte, präsentierten, präsentiertest, präsentiertet
+erstmal
+warm, warme, warmem, warmen, warmer, warmes, wärmer, wärmere, wärmerem, wärmeren, wärmerer, wärmeres, wärmste, wärmstem, wärmsten, wärmster, wärmstes
+eng, enge, engem, engen, enger, engere, engerem, engeren, engerer, engeres, enges, engste, engstem, engsten, engster, engstes
+rennen, gerannt, rannte, rannten, ranntest, ranntet, renn, renne, rennend, rennende, rennendem, rennenden, rennender, rennendes, rennest, rennet, rennst, rennt, rennte, rennten, renntest, renntet
+kaffee, kaffees
+bier, biere, bieren, bieres, biern, biers
+richter, richtern, richters
+netz, netze, netzen, netzes
+verlag, verlage, verlagen, verlages, verlags, verläge, verlägen
+werbung, werbungen
+hängen, gehangen, gehängt, hing, hinge, hingen, hingest, hinget, hingst, hingt, häng, hänge, hängend, hängende, hängendem, hängenden, hängender, hängendes, hängest, hänget, hängst, hängt, hängte, hängten, hängtest, hängtet
+qualität, qualitäten
+kontrolle, kontrollen
+auftrag, auftrage, auftrages, auftrags, aufträge, aufträgen
+zusätzlich
+darstellen, dargestellt, darstelle, darstellend, darstellest, darstellet, darstellst, darstellt, darstellte, darstellten, darstelltest, darstelltet, darzustellen
+rücken, gerückt, rück, rücke, rückend, rückest, rücket, rückst, rückt, rückte, rückten, rücktest, rücktet
+ausschliessen, ausgeschlossen, ausgeschlossene, ausgeschlossenem, ausgeschlossenen, ausgeschlossener, ausgeschlossenes, ausschliesse, ausschliessend, ausschliessest, ausschliesset, ausschliesst, ausschloss, ausschlossen, ausschlossest, ausschlosst, ausschlösse, ausschlössen, ausschlössest, ausschlösset, ausschlösst, auszuschliessen
+typisch, typische, typischem, typischen, typischer, typischere, typischerem, typischeren, typischerer, typischeres, typisches, typischste, typischstem, typischsten, typischster, typischstes
+eindruck, eindrucke, eindruckes, eindrucks, eindrücke, eindrücken
+staatlich, staatliche, staatlichem, staatlichen, staatlicher, staatliches
+gelangen, gelang, gelange, gelangend, gelangest, gelanget, gelangst, gelangt, gelangte, gelangten, gelangtest, gelangtet
+garten, gartens, gärten
+regen, geregt, reg, rege, regend, regest, reget, regst, regt, regte, regten, regtest, regtet
+traum, traume, traumes, traums, träume, träumen
+nazi, nazis
+trainer, trainern, trainers
+union, unionen
+wand, wände, wänden
+bus, busse, bussen, busses
+fluss, flusse, flusses, flüsse, flüssen
+reissen, gerissen, reiss, reisse, reissend, reissest, reisset, reisst, riss, risse, rissen, rissest, risset, risst
+betreiben, betreib, betreibe, betreibend, betreibest, betreibet, betreibst, betreibt, betriebest, betriebet, betriebst, betriebt
+fein, feine, feinem, feinen, feiner, feinere, feinerem, feineren, feinerer, feineres, feines, feinste, feinstem, feinsten, feinster, feinstes
+ankommen, angekommen, ankam, ankamen, ankamst, ankamt, ankomme, ankommend, ankommest, ankommet, ankommst, ankommt, ankäme, ankämen, ankämest, ankämet, ankämst, ankämt, anzukommen
+erwartetem, erwarteter, erwartetes
+vertrauen, vertrau, vertraue, vertrauend, vertrauest, vertrauet, vertraust, vertraut, vertraute, vertrauten, vertrautest, vertrautet
+vorstellung, vorstellungen
+naja
+geburtstag, geburtstage, geburtstagen, geburtstages, geburtstags
+gruss, grusse, grusses, grüsse, grüssen
+generation, generationen
+park, parke, parken, parkes, parks, pärke, pärken
+gericht, gerichte, gerichten, gerichtes, gerichts
+feld, felde, felder, feldern, feldes, felds
+zweck, zwecke, zwecken, zweckes, zwecks
+jugend
+klassen
+müller, müllern, müllers
+komisch, komische, komischem, komischen, komischer, komischere, komischerem, komischeren, komischerer, komischeres, komisches, komischste, komischstem, komischsten, komischster, komischstes
+fürs
+maschine, maschinegeschrieben, maschinen, maschineschreibe, maschineschreiben, maschineschreibend, maschineschreibest, maschineschreibet, maschineschreibst, maschineschreibt, maschineschrieb, maschineschriebe, maschineschrieben, maschineschriebest, maschineschriebet, maschineschriebst, maschineschriebt, maschinezuschreiben
+untersuchung, untersuchungen
+unfall, unfalle, unfalles, unfalls, unfälle, unfällen
+menschlich, menschliche, menschlichem, menschlichen, menschlicher, menschlichere, menschlicherem, menschlicheren, menschlicherer, menschlicheres, menschliches, menschlichste, menschlichstem, menschlichsten, menschlichster, menschlichstes
+benötigen, benötig, benötige, benötigend, benötigende, benötigendem, benötigenden, benötigender, benötigendes, benötigest, benötiget, benötigst, benötigt, benötigte, benötigtem, benötigten, benötigter, benötigtes, benötigtest, benötigtet
+geglichen, gleichend, gleichest, gleichet, gleichst, gleicht, glich, gliche, glichen, glichest, glichet, glichst, glicht
+feststellen, festgestellt, feststelle, feststellend, feststellest, feststellet, feststellst, feststellt, feststellte, feststellten, feststelltest, feststelltet, festzustellen
+kümmern, gekümmert, kümmer, kümmere, kümmerest, kümmeret, kümmernd, kümmerst, kümmert, kümmerte, kümmerten, kümmertest, kümmertet, kümmre, kümmrest, kümmret
+möglichst
+willkommen
+steuern, gesteuert, steuer, steuere, steuerest, steueret, steuernd, steuerst, steuert, steuerte, steuerten, steuertest, steuertet, steure, steurest, steuret
+album, alben, albums
+basis, basen
+professor, professoren, professors
+verkehr, verkehre, verkehren, verkehres, verkehrs
+türkisch, türkische, türkischem, türkischen, türkischer, türkisches
+flughafen, flughafens, flughäfen
+reaktion, reaktionen
+kochen, gekocht, koch, koche, kochend, kochende, kochendem, kochenden, kochender, kochendes, kochest, kochet, kochst, kocht, kochte, kochten, kochtest, kochtet
+schuss, schusse, schusses, schüsse, schüssen
+gegner, gegnern, gegners
+urteil, urteile, urteilen, urteiles, urteils
+runde, rundem, runder, rundere, runderem, runderen, runderer, runderes, rundes, rundeste, rundestem, rundesten, rundester, rundestes
+direkte, direktem, direkten, direkter, direktere, direkterem, direkteren, direkterer, direkteres, direktes, direkteste, direktestem, direktesten, direktester, direktestes
+negativ, negative, negativem, negativen, negativer, negativere, negativerem, negativeren, negativerer, negativeres, negatives, negativste, negativstem, negativsten, negativster, negativstes
+kurs, kurse, kursen, kurses
+geschlossene, geschlossenem, geschlossenen, geschlossener, geschlossenere, geschlossenerem, geschlosseneren, geschlossenerer, geschlosseneres, geschlossenes, geschlossenste, geschlossenstem, geschlossensten, geschlossenster, geschlossenstes
+konzert, konzerte, konzerten, konzertes, konzerts
+zusammenarbeit, zusammenarbeiten
+zufrieden, zufriedene, zufriedenem, zufriedenen, zufriedener, zufriedenere, zufriedenerem, zufriedeneren, zufriedenerer, zufriedeneres, zufriedenes, zufriedenste, zufriedenstem, zufriedensten, zufriedenster, zufriedenstes
+landkreis, landkreise, landkreisen, landkreises
+vorschlag, vorschlage, vorschlages, vorschlags, vorschläge, vorschlägen
+gegrenzt, grenz, grenzend, grenzest, grenzet, grenzt, grenzte, grenzten, grenztest, grenztet
+spannend, spannende, spannendem, spannenden, spannender, spannendere, spannenderem, spannenderen, spannenderer, spannenderes, spannendes, spannendste, spannendstem, spannendsten, spannendster, spannendstes
+tatsächlich
+stets
+vergangen, vergangene, vergangenem, vergangenen, vergangener, vergangenes
+rom, roma, roms
+wissenschaft, wissenschaften
+baden, badend, badest, badet, badete, badeten, badetest, badetet, gebadet
+täglich
+baby, babies, babys
+juli, julis
+roman, romane, romanen, romanes, romans
+stress, stresse, stressen, stresses
+finanziell, finanzielle, finanziellem, finanziellen, finanzieller, finanzielles
+pferd, pferde, pferden, pferdes, pferds, wallach
+leiten, geleitet, leit, leite, leitend, leitest, leitet, leitete, leiteten, leitetest, leitetet
+hass, hasse, hasses
+prüfen, geprüft, prüf, prüfe, prüfend, prüfest, prüfet, prüfst, prüft, prüfte, prüften, prüftest, prüftet
+büro, büros
+kritisch, kritische, kritischem, kritischen, kritischer, kritischere, kritischerem, kritischeren, kritischerer, kritischeres, kritisches, kritischste, kritischstem, kritischsten, kritischster, kritischstes
+risiko, risiken, risikos, risken
+nötig
+methode, methoden
+irgendwo
+verschwinden, verschwand, verschwanden, verschwandest, verschwandet, verschwandst, verschwind, verschwinde, verschwindend, verschwindest, verschwindet, verschwunden, verschwände, verschwänden, verschwändest, verschwändet
+vertreter, vertretern, vertreters
+figur, figuren
+reagieren, reagier, reagiere, reagierend, reagierest, reagieret, reagierst, reagiert, reagierte, reagierten, reagiertest, reagiertet
+dahin
+info, infos
+digital, digitale, digitalem, digitalen, digitaler, digitales
+sicherem, sicheren, sicherer, sicherere, sichererem, sichereren, sichererer, sichereres, sicheres, sicherste, sicherstem, sichersten, sicherster, sicherstes, sichrer, sichrere, sichrerem, sichreren, sichrerer, sichreres
+real, reale, realem, realen, realer, realere, realerem, realeren, realerer, realeres, reales, realste, realstem, realsten, realster, realstes
+feuer, feuern, feuers
+kaiser, kaisern, kaisers
+religion, religionen
+telefon, telefone, telefonen, telefones, telefons, telephon, telephone, telephonen, telephons
+tour, touren
+messen, gemessen, massest, masst, messe, messend, messende, messendem, messenden, messender, messendes, messest, messet, messt, miss, misst, mässe, mässen, mässest, mässet, mässt
+behörde, behörden
+schlimm, schlimme, schlimmem, schlimmen, schlimmer, schlimmere, schlimmerem, schlimmeren, schlimmerer, schlimmeres, schlimmes, schlimmste, schlimmstem, schlimmsten, schlimmster, schlimmstes
+hinten
+drücken, drück, drücke, drückend, drückest, drücket, drückst, drückt, drückte, drückten, drücktest, drücktet, gedrückt
+ermöglichen, ermöglich, ermögliche, ermöglichend, ermöglichest, ermöglichet, ermöglichst, ermöglicht, ermöglichte, ermöglichten, ermöglichtest, ermöglichtet
+vergangenheit
+kategorie, kategorien
+riesig, riesige, riesigem, riesigen, riesiger, riesigere, riesigerem, riesigeren, riesigerer, riesigeres, riesiges, riesigste, riesigstem, riesigsten, riesigster, riesigstes
+termin, termine, terminen, termines, termins
+zwingen, gezwungen, zwang, zwangen, zwangst, zwangt, zwing, zwinge, zwingend, zwingest, zwinget, zwingst, zwingt, zwänge, zwängen, zwängest, zwänget, zwängst, zwängt
+angeben, angab, angaben, angabst, angabt, angebe, angebend, angebest, angebet, angebt, angegeben, angibst, angibt, angäbe, angäben, angäbest, angäbet, angäbst, angäbt, anzugeben
+umgebung, umgebungen
+gegensatz, gegensatze, gegensatzes, gegensätze, gegensätzen
+üblich, übliche, üblichem, üblichen, üblicher, üblichere, üblicherem, üblicheren, üblicherer, üblicheres, übliches, üblichste, üblichstem, üblichsten, üblichster, üblichstes
+ausschliesslich
+oberer, obere, oberem, oberen, oberere, obererem, obereren, obererer, obereres, oberes, oberste, oberstem, obersten, oberster, oberstes
+geist, geiste, geisten, geister, geistern, geistes, geists
+seele, seelen
+fort
+altern, alters
+meer, meere, meeren, meeres, meers
+post, posten, posts
+ecke, ecken
+hof, hofe, hofes, hofs, höfe, höfen
+gefall, gefalle, gefallend, gefallest, gefallet, gefallt, gefiel, gefiele, gefielen, gefielest, gefielet, gefielst, gefielt, gefällst
+spiegel, spiegeln, spiegels
+jude, juden
+stattfinden, stattfand, stattfanden, stattfandest, stattfandet, stattfandst, stattfinde, stattfindend, stattfindest, stattfindet, stattfände, stattfänden, stattfändest, stattfändet, stattgefunden, stattzufinden
+leitung, leitungen
+geschehen, geschah, geschahen, geschahst, geschaht, geschehe, geschehend, geschehest, geschehet, gescheht, geschieh, geschiehst, geschieht, geschähe, geschähen, geschähest, geschähet, geschähst, geschäht
+gegebene, gegebenem, gegebenen, gegebener, gegebenes
+literatur, literaturen
+forschung, forschungen
+bezeichnen, bezeichne, bezeichnend, bezeichnest, bezeichnetest, bezeichnetet
+behalten, behalt, behalte, behaltend, behaltest, behaltet, behielt, behielte, behielten, behieltest, behieltet, behieltst, behält, behältst
+verhindern, verhinder, verhindere, verhinderest, verhinderet, verhindernd, verhinderst, verhindert, verhinderte, verhinderten, verhindertest, verhindertet, verhindre, verhindrest, verhindret
+organisieren, organisier, organisiere, organisierend, organisierest, organisieret, organisierst, organisiert, organisierte, organisierten, organisiertest, organisiertet
+witz, witze, witzen, witzes
+leer, leere, leerem, leeren, leerer, leerere, leererem, leereren, leererer, leereres, leeres, leerste, leerstem, leersten, leerster, leerstes
+schuh, schuhe, schuhen, schuhes, schuhs
+blut, blute, bluten, blutes, bluts
+general, generale, generalen, generales, generals, generäle, generälen
+haut, häute, häuten
+praxis, praxen
+temperatur, temperaturen
+theater, theatern, theaters
+osten, ostens
+behandlung, behandlungen
+scharf, scharfe, scharfem, scharfen, scharfer, scharfes, schärfer, schärfere, schärferem, schärferen, schärferer, schärferes, schärfste, schärfstem, schärfsten, schärfster, schärfstes
+mitteln, mittels
+gelb, gelbe, gelbem, gelben, gelber, gelbere, gelberem, gelberen, gelberer, gelberes, gelbes, gelbste, gelbstem, gelbsten, gelbster, gelbstes
+vierte, viertem, vierten, vierter, viertes
+begleiten, begleit, begleite, begleitend, begleitest, begleitet, begleitete, begleiteten, begleitetest, begleitetet, beglitten
+kunde, kunden
+krankheit, krankheiten
+heiligen, geheiligt, heilig, heilige, heiligend, heiligest, heiliget, heiligst, heiligt, heiligte, heiligten, heiligtest, heiligtet
+zentrum, zentren, zentrums
+verbinden, verband, verbanden, verbandest, verbandet, verbandst, verbind, verbinde, verbindend, verbindest, verbindet, verbände, verbänden, verbändest, verbändet
+ersetzen, ersetz, ersetze, ersetzend, ersetzest, ersetzet, ersetzt, ersetzte, ersetzten, ersetztest, ersetztet
+armee, armeen
+unmittelbar, unmittelbare, unmittelbarem, unmittelbaren, unmittelbarer, unmittelbarere, unmittelbarerem, unmittelbareren, unmittelbarerer, unmittelbareres, unmittelbares, unmittelbarste, unmittelbarstem, unmittelbarsten, unmittelbarster, unmittelbarstes
+ausstellung, ausstellungen
+wunderbar, wunderbare, wunderbarem, wunderbaren, wunderbarer, wunderbarere, wunderbarerem, wunderbareren, wunderbarerer, wunderbareres, wunderbares, wunderbarste, wunderbarstem, wunderbarsten, wunderbarster, wunderbarstes
+bürgermeister, bürgermeistern, bürgermeisters
+bezug, bezuge, bezuges, bezugs, bezüge, bezügen
+miteinander
+grossteil, grossteile, grossteilen, grossteiles, grossteils
+beteiligt, beteiligte, beteiligtem, beteiligten, beteiligter, beteiligtes
+grundsätzlich
+russen, gerusst, russ, russe, russend, russest, russet, russt, russte, russten, russtest, russtet
+bisschens
+dick, dicke, dickem, dicken, dicker, dickere, dickerem, dickeren, dickerer, dickeres, dickes, dickste, dickstem, dicksten, dickster, dickstes
+ans
+nerven, genervt, nerv, nerve, nervend, nervest, nervet, nervst, nervt, nervte, nervten, nervtest, nervtet
+eh
+berg, berge, bergen, berges, bergs
+strom, strome, stromes, stroms, ströme, strömen
+student, studenten
+halle, hallen
+demokratie, demokratien
+druck, drucke, drucken, druckes, drucks
+zugleich
+fläche, flächen
+existieren, existier, existiere, existierend, existierest, existieret, existierst, existiert, existierte, existierten, existiertest, existiertet
+ruhig
+wundern, gewundert, wunder, wundere, wunderest, wunderet, wundernd, wunderst, wundert, wunderte, wunderten, wundertest, wundertet, wundre, wundrest, wundret
+einheit, einheiten
+geeignet, geeignete, geeignetem, geeigneten, geeigneter, geeignetere, geeigneterem, geeigneteren, geeigneterer, geeigneteres, geeignetes, geeignetste, geeignetstem, geeignetsten, geeignetster, geeignetstes
+bedingung, bedingungen
+diskutieren, diskutier, diskutiere, diskutierend, diskutierest, diskutieret, diskutierst, diskutiert, diskutierte, diskutierten, diskutiertest, diskutiertet
+wirkung, wirkungen
+erklärung, erklärungen
+erhöhen, erhöh, erhöhe, erhöhend, erhöhest, erhöhet, erhöhst, erhöht, erhöhte, erhöhten, erhöhtest, erhöhtet
+führung, führungen
+vorbereiten, vorbereite, vorbereitend, vorbereitest, vorbereitet, vorbereitete, vorbereiteten, vorbereitetest, vorbereitetet, vorzubereiten
+liga, ligen
+ansicht, ansichten
+zusätzliche, zusätzlichem, zusätzlichen, zusätzlicher, zusätzliches
+sendung, sendungen
+verpassen, verpass, verpasse, verpassend, verpassest, verpasset, verpasst, verpasste, verpassten, verpasstest, verpasstet
+verkauftem, verkaufter, verkauftes
+ausgehen, ausgegangen, ausgehe, ausgehend, ausgehest, ausgehet, ausgehst, ausgeht, ausging, ausginge, ausgingen, ausgingest, ausginget, ausgingst, ausgingt, auszugehen
+hingegen
+krass, krasse, krassem, krassen, krasser, krassere, krasserem, krasseren, krasserer, krasseres, krasses, krasseste, krassestem, krassesten, krassester, krassestes
+wiederum
+entdeckt, entdeckte, entdecktem, entdeckten, entdeckter, entdecktes
+entstandene, entstandenem, entstandenen, entstandener, entstandenes
+langend, langest, langet, langst, langt, langte, langten, langtest, langtet
+dar
+herbst, herbste, herbsten, herbstes, herbsts
+kostenlos
+standard, standards
+bahnhof, bahnhofe, bahnhofes, bahnhofs, bahnhöfe, bahnhöfen
+verlass, verlasse, verlassend, verlassest, verlasset, verlasst, verliess, verliesse, verliessen, verliessest, verliesset, verliesst, verlässt
+hassen, gehasst, hassend, hassest, hasset, hasst, hasste, hassten, hasstest, hasstet
+wetter, wettern, wetters
+genug
+änderung, änderungen
+mehrheit, mehrheiten
+geschenk, geschenke, geschenken, geschenkes, geschenks
+jahrzehnt, jahrzehnte, jahrzehnten, jahrzehntes, jahrzehnts
+umstand, umstande, umstandes, umstands, umstände, umständen
+zuschauer, zuschauern, zuschauers
+angabe
+ausland, auslande, auslandes, auslands
+abgeschlossen, abgeschlossene, abgeschlossenem, abgeschlossenen, abgeschlossener, abgeschlossenere, abgeschlossenerem, abgeschlosseneren, abgeschlossenerer, abgeschlosseneres, abgeschlossenes, abgeschlossenste, abgeschlossenstem, abgeschlossensten, abgeschlossenster, abgeschlossenstes, abgeschlossner, abgeschlossnere, abgeschlossnerem, abgeschlossneren, abgeschlossnerer, abgeschlossneres
+beliebt, beliebte, beliebtem, beliebten, beliebter, beliebtere, beliebterem, beliebteren, beliebterer, beliebteres, beliebtes, beliebteste, beliebtestem, beliebtesten, beliebtester, beliebtestes
+längst
+bundesliga, bundesligen
+wenns
+irgendein, irgendeine, irgendeinem, irgendeinen, irgendeiner, irgendeines
+rahmen, gerahmt, gerahmte, gerahmtem, gerahmten, gerahmter, gerahmtes, rahm, rahme, rahmend, rahmest, rahmet, rahmst, rahmt, rahmte, rahmten, rahmtest, rahmtet
+parlament, parlamente, parlamenten, parlamentes, parlaments
+braun, braune, braunem, braunen, brauner, braunere, braunerem, brauneren, braunerer, brauneres, braunes, braunste, braunstem, braunsten, braunster, braunstes, bräuner, bräunere, bräunerem, bräuneren, bräunerer, bräuneres, bräunste, bräunstem, bräunsten, bräunster, bräunstes
+wein, weine, weinen, weines, weins
+absolute, absolutem, absoluten, absoluter, absolutere, absoluterem, absoluteren, absoluterer, absoluteres, absolutes, absoluteste, absolutestem, absolutesten, absolutester, absolutestes
+katze, katzen
+haar, haare, haaren, haares, haars
+ring, ringe, ringen, ringes, rings
+van, vans
+italienisch, italienische, italienischem, italienischen, italienischer, italienisches
+schneiden, geschnitten, geschnittene, geschnittenem, geschnittenen, geschnittener, geschnittenes, schneid, schneide, schneidend, schneidest, schneidet, schnitt, schnitte, schnitten, schnittest, schnittet, schnittst
+springen, gesprungen, sprang, sprangen, sprangst, sprangt, spring, springe, springend, springende, springendem, springenden, springender, springendes, springest, springet, springst, springt, spränge, sprängen, sprängest, spränget, sprängst, sprängt
+gelegenheit, gelegenheiten
+frieden, friedens
+nachbar, nachbarn, nachbars
+erlaubt, erlaubte, erlaubtem, erlaubten, erlaubter, erlaubtes
+gewonnene, gewonnenem, gewonnenen, gewonnener, gewonnenes
+betreffen, betraf, betrafen, betrafst, betraft, betreffe, betreffend, betreffest, betreffet, betrefft, betriff, betriffst, betrifft, beträfe, beträfen, beträfest, beträfet, beträfst, beträft
+extrem
+traditionell, traditionelle, traditionellem, traditionellen, traditioneller, traditionellere, traditionellerem, traditionelleren, traditionellerer, traditionelleres, traditionelles, traditionellste, traditionellstem, traditionellsten, traditionellster, traditionellstes
+interessieren, interessier, interessiere, interessierend, interessierest, interessieret, interessierst, interessiertest, interessiertet
+milliarde, milliarden
+hoffentlich
+veränderung, veraenderung, veraenderungen, veränderungen
+verantwortung, verantwortungen
+tätigkeit, tätigkeiten
+bisherig, bisherige, bisherigem, bisherigen, bisheriger, bisheriges
+abgeben, abgab, abgaben, abgabst, abgabt, abgebe, abgebend, abgebest, abgebet, abgebt, abgegeben, abgibst, abgibt, abgäbe, abgäben, abgäbest, abgäbet, abgäbst, abgäbt, abzugeben
+aufhören, aufgehört, aufhöre, aufhörend, aufhörest, aufhöret, aufhörst, aufhört, aufhörte, aufhörten, aufhörtest, aufhörtet, aufzuhören
+prinzip, prinzipe, prinzipen, prinzipia, prinzipien, prinzips
+industrie, industrien
+schuld, schulder
+verfahren, verfahr, verfahre, verfahrend, verfahrest, verfahret, verfahrt, verfuhr, verfuhren, verfuhrst, verfuhrt, verfährst, verfährt, verführe, verführen, verführest, verführet, verführst, verführt
+antrag, antrage, antrages, antrags, anträge, anträgen
+doppelt, doppelte, doppeltem, doppelten, doppelter, doppeltes
+jeweilig, jeweilige, jeweiligem, jeweiligen, jeweiliger, jeweiliges
+diesmal
+plus
+spur, spuren
+verbringen, verbracht, verbrachte, verbrachten, verbrachtest, verbrachtet, verbring, verbringe, verbringend, verbringest, verbringet, verbringst, verbringt, verbrächte, verbrächten, verbrächtest, verbrächtet
+heimat, heimaten
+achten, achte, achtend, achtende, achtendem, achtenden, achtender, achtendes, achtest, achtet, achtete, achteten, achtetest, achtetet, geachtet
+zeug, zeuge, zeugen, zeuges, zeugs
+brücke, brücken
+innen
+prüfung, prüfungen
+verwaltung, verwaltungen
+offensichtlich
+produktion, produktionen
+rechtlich, rechtliche, rechtlichem, rechtlichen, rechtlicher, rechtliches
+unglaublich
+ereignis, ereignisse, ereignissen, ereignisses
+verwendung, verwendungen
+forderung, forderungen
+lohnen, gelohnt, lohn, lohne, lohnend, lohnest, lohnet, lohnst, lohnt, lohnte, lohnten, lohntest, lohntet
+vorne
+verzichten, verzicht, verzichte, verzichtend, verzichtest, verzichtet, verzichtete, verzichteten, verzichtetest, verzichtetet
+standort, standorte, standorten, standortes, standorts
+ordentlich, ordentliche, ordentlichem, ordentlichen, ordentlicher, ordentlichere, ordentlicherem, ordentlicheren, ordentlicherer, ordentlicheres, ordentliches, ordentlichste, ordentlichstem, ordentlichsten, ordentlichster, ordentlichstes
+zuständig, zuständige, zuständigem, zuständigen, zuständiger, zuständiges
+freiend, freiest, freiet, freist, freit, freite, freiten, freitest, freitet, gefreit
+bestehende, bestehendem, bestehenden, bestehender, bestehendes
+ohr, ohre, ohren, ohres, ohrs
+be
+element, elemente, elementen, elementes, elements
+information
+fahrer, fahrern, fahrers
+bewegen, beweg, bewege, bewegend, bewegest, beweget, bewegst, bewegt, bewegte, bewegten, bewegtest, bewegtet, bewog, bewogen, bewogst, bewogt, bewöge, bewögen, bewögest, bewöget
+gegend, gegenden
+verändern, veränder, verändere, veränderest, veränderet, verändernd, veränderst, verändert, veränderte, veränderten, verändertest, verändertet, verändre, verändrest, verändret
+wachsen, gewachsen, gewachst, wachs, wachse, wachsend, wachsest, wachset, wachst, wachste, wachsten, wachstest, wachstet, wuchs, wuchsen, wuchsest, wuchst, wächst, wüchse, wüchsen, wüchsest, wüchset, wüchst
+fremd, fremde, fremdem, fremden, fremder, fremdere, fremderem, fremderen, fremderer, fremderes, fremdes, fremdeste, fremdestem, fremdesten, fremdester, fremdestes
+freundlich, freundliche, freundlichem, freundlichen, freundlicher, freundlichere, freundlicherem, freundlicheren, freundlicherer, freundlicheres, freundliches, freundlichste, freundlichstem, freundlichsten, freundlichster, freundlichstes
+dang, dangen, dangst, dangt, dingend, dingest, dinget, dingst, dingt, dingte, dingten, dingtest, dingtet, dänge, dängen, dängest, dänget, dängst, dängt, gedingt, gedungen
+katholisch, katholische, katholischem, katholischen, katholischer, katholischere, katholischerem, katholischeren, katholischerer, katholischeres, katholisches, katholischste, katholischstem, katholischsten, katholischster, katholischstes
+häufige, häufigem, häufigen, häufiger, häufigere, häufigerem, häufigeren, häufigerer, häufigeres, häufiges, häufigste, häufigstem, häufigsten, häufigster, häufigstes
+ausnahme, ausnahmen
+verlust, verluste, verlusten, verlustes, verlusts
+besucher, besuchern, besuchers
+struktur, strukturen
+anwendung, anwendungen
+erweitern, erweiter, erweitere, erweiterest, erweiteret, erweiternd, erweiterst, erweitert, erweiterte, erweitertem, erweiterten, erweiterter, erweitertes, erweitertest, erweitertet, erweitre, erweitrest, erweitret
+überzeugen, überzeug, überzeuge, überzeugend, überzeugest, überzeuget, überzeugst, überzeugt, überzeugte, überzeugten, überzeugtest, überzeugtet
+aufgeben, aufgab, aufgabst, aufgabt, aufgebe, aufgebend, aufgebest, aufgebet, aufgebt, aufgegeben, aufgibst, aufgibt, aufgäbe, aufgäben, aufgäbest, aufgäbet, aufgäbst, aufgäbt, aufzugeben
+darstellung, darstellungen
+herzlich, herzliche, herzlichem, herzlichen, herzlicher, herzlichere, herzlicherem, herzlicheren, herzlicherer, herzlicheres, herzliches, herzlichste, herzlichstem, herzlichsten, herzlichster, herzlichstes
+aufgenommene, aufgenommenem, aufgenommenen, aufgenommener, aufgenommenes
+vorsitzender, vorsitzende, vorsitzendem, vorsitzenden
+britisch, britische, britischem, britischen, britischer, britischere, britischerem, britischeren, britischerer, britischeres, britisches, britischste, britischstem, britischsten, britischster, britischstes
+twittern, getwittert, twitter, twittere, twitterest, twitteret, twitternd, twitterst, twittert, twitterte, twitterten, twittertest, twittertet, twittre, twittrest, twittret
+wow
+regional, regionale, regionalem, regionalen, regionaler, regionales
+mittwoch, mittwoche, mittwochen, mittwoches, mittwochs
+computer, computern, computers
+detail, details
+gang, gange, ganges, gangs, gänge, gängen
+journalist, journalisten
+tradition, traditionen
+wind, winde, winden, windes, winds
+theorie, theorien
+neun
+rechnung, rechnungen
+drohen, droh, drohe, drohend, drohest, drohet, drohst, droht, drohte, drohten, drohtest, drohtet, gedroht
+anbieten, anbiete, anbietend, anbietest, anbietet, anbot, anboten, anbotest, anbotet, anbotst, anböte, anböten, anbötest, anbötet, anzubieten
+natürliche, natürlichem, natürlichen, natürlicher, natürlichere, natürlicherem, natürlicheren, natürlicherer, natürlicheres, natürliches, natürlichste, natürlichstem, natürlichsten, natürlichster, natürlichstes
+stil, stile, stilen, stiles, stils
+automatisch, automatische, automatischem, automatischen, automatischer, automatischere, automatischerem, automatischeren, automatischerer, automatischeres, automatisches, automatischste, automatischstem, automatischsten, automatischster, automatischstes
+studieren, etalierest, studier, studiere, studierend, studierest, studieret, studierst, studiert, studierte, studierten, studiertest, studiertet
+untersuchen, untersuch, untersuche, untersuchend, untersuchest, untersuchet, untersuchst, untersucht, untersuchte, untersuchten, untersuchtest, untersuchtet
+anzeigen, angezeigt, angezeigte, angezeigtem, angezeigten, angezeigter, angezeigtes, anzeige, anzeigend, anzeigest, anzeiget, anzeigst, anzeigt, anzeigte, anzeigten, anzeigtest, anzeigtet, anzuzeigen
+stiftung, stiftungen
+karriere, karrieren
+klappen, geklappt, klapp, klappe, klappend, klappest, klappet, klappst, klappt, klappte, klappten, klapptest, klapptet
+auftreten, aufgetreten, aufgetretene, aufgetretenem, aufgetretenen, aufgetretener, aufgetretenes, auftrat, auftraten, auftratest, auftratet, auftratst, auftrete, auftretend, auftretest, auftretet, auftritt, auftrittst, aufträte, aufträten, aufträtest, aufträtet, aufzutreten
+berühmt, berühmte, berühmtem, berühmten, berühmter, berühmtere, berühmterem, berühmteren, berühmterer, berühmteres, berühmtes, berühmteste, berühmtestem, berühmtesten, berühmtester, berühmtestes
+aufnahme
+herum
+pc, pcs
+raums, räume, räumen
+küche, küchen
+golden, goldene, goldenem, goldenen, goldener, goldenere, goldenerem, goldeneren, goldenerer, goldeneres, goldenes, goldenste, goldenstem, goldensten, goldenster, goldenstes
+analyse, analysen
+mama, mamas
+papier, papiere, papieren, papieres, papiers
+see, seen, sees
+wolf, wolfe, wolfes, wolfs, wölfe, wölfen
+polen, gepolt, pol, pole, polend, polest, polet, polst, polt, polte, polten, poltest, poltet
+schmecken, geschmeckt, schmeck, schmecke, schmeckend, schmeckest, schmecket, schmeckst, schmeckt, schmeckte, schmeckten, schmecktest, schmecktet
+demokratisch, demokratische, demokratischem, demokratischen, demokratischer, demokratischere, demokratischerem, demokratischeren, demokratischerer, demokratischeres, demokratisches, demokratischste, demokratischstem, demokratischsten, demokratischster, demokratischstes
+christlich, christliche, christlichem, christlichen, christlicher, christlichere, christlicherem, christlicheren, christlicherer, christlicheres, christliches, christlichste, christlichstem, christlichsten, christlichster, christlichstes
+verbessern, verbesser, verbessere, verbesserest, verbesseret, verbessernd, verbesserst, verbessert, verbesserte, verbesserten, verbessertest, verbessertet, verbessre, verbessrest, verbessret
+unbekannt, unbekannte, unbekanntem, unbekannten, unbekannter, unbekanntere, unbekannterem, unbekannteren, unbekannterer, unbekannteres, unbekanntes, unbekannteste, unbekanntestem, unbekanntesten, unbekanntester, unbekanntestes
+kino, kinos
+abstand, abstande, abstandes, abstands, abstände, abständen
+kräfte, kräften
+streit, streite, streiten, streites, streits
+blöd, blöde, blödem, blöden, blöder, blödere, blöderem, blöderen, blöderer, blöderes, blödes, blödeste, blödestem, blödesten, blödester, blödestes, blödste, blödstem, blödsten, blödster, blödstes
+konkret, konkrete, konkretem, konkreten, konkreter, konkretere, konkreterem, konkreteren, konkreterer, konkreteres, konkretes, konkreteste, konkretestem, konkretesten, konkretester, konkretestes
+kritisieren, kritisier, kritisiere, kritisierend, kritisierest, kritisieret, kritisierst, kritisiert, kritisierte, kritisierten, kritisiertest, kritisiertet
+ungefähr
+mehrfach, mehrfache, mehrfachem, mehrfachen, mehrfacher, mehrfaches
+erforderlich, erforderliche, erforderlichem, erforderlichen, erforderlicher, erforderlichere, erforderlicherem, erforderlicheren, erforderlicherer, erforderlicheres, erforderliches, erforderlichste, erforderlichstem, erforderlichsten, erforderlichster, erforderlichstes
+täter, tätern, täters
+unterer, untere, unterem, unteren, unterere, untererem, untereren, untererer, untereres, unteres, unterste, unterstem, untersten, unterster, unterstes
+westen, westens
+spanisch, spanische, spanischem, spanischen, spanischer, spanischere, spanischerem, spanischeren, spanischerer, spanischeres, spanisches, spanischste, spanischstem, spanischsten, spanischster, spanischstes
+jüdisch, jüdische, jüdischem, jüdischen, jüdischer, jüdischere, jüdischerem, jüdischeren, jüdischerer, jüdischeres, jüdisches, jüdischste, jüdischstem, jüdischsten, jüdischster, jüdischstes
+bedarf, bedarfe, bedarfen, bedarfes, bedarfs
+radio, radios
+rum, rums
+west, wests
+decken, deck, decke, deckend, deckende, deckendem, deckenden, deckender, deckendes, deckest, decket, deckst, deckt, deckte, deckten, decktest, decktet, gedeckt
+wenden, gewandt, gewendet, wandte, wandten, wandtest, wandtet, wend, wende, wendend, wendest, wendet, wendete, wendeten, wendetest, wendetet
+gelingen, geling, gelinge, gelingend, gelingest, gelinget, gelingst, gelingt, gelungen, gelänge, gelängen, gelängest, gelänget, gelängst, gelängt
+billig, billige, billigem, billigen, billiger, billigere, billigerem, billigeren, billigerer, billigeres, billiges, billigste, billigstem, billigsten, billigster, billigstes
+fördern, förder, fördere, förderest, förderet, fördernd, förderst, fördert, förderte, förderten, fördertest, fördertet, fördre, fördrest, fördret, gefördert
+sammlung, sammlungen
+auftritte, auftritten, auftrittes, auftritts
+heftig, heftige, heftigem, heftigen, heftiger, heftigere, heftigerem, heftigeren, heftigerer, heftigeres, heftiges, heftigste, heftigstem, heftigsten, heftigster, heftigstes
+zweifel, zweifeln, zweifels
+presse, pressen
+medizinisch, medizinische, medizinischem, medizinischen, medizinischer, medizinisches
+gesellschaftlich, gesellschaftliche, gesellschaftlichem, gesellschaftlichen, gesellschaftlicher, gesellschaftliches
+beruf, berufe, berufen, berufes, berufs
+konflikt, konflikte, konflikten, konfliktes, konflikts
+westlich, westliche, westlichem, westlichen, westlicher, westlichere, westlicherem, westlicheren, westlicherer, westlicheres, westliches, westlichste, westlichstem, westlichsten, westlichster, westlichstes
+schwede, schweden
+gestalten, gestalt, gestalte, gestaltend, gestaltest, gestaltet, gestaltete, gestalteten, gestaltetest, gestaltetet
+ursache, ursachen
+öffentlichkeit
+bemerken, bemerk, bemerke, bemerkend, bemerkest, bemerket, bemerkst, bemerkt, bemerkte, bemerkten, bemerktest, bemerktet
+betrachten, betracht, betrachte, betrachtend, betrachtest, betrachtet, betrachtete, betrachteten, betrachtetest, betrachtetet
+hauptsächlich
+beschluss, beschlusse, beschlusses, beschlüsse, beschlüssen
+aussage, aussagen
+individuell, individuelle, individuellem, individuellen, individueller, individuellere, individuellerem, individuelleren, individuellerer, individuelleres, individuelles, individuellste, individuellstem, individuellsten, individuellster, individuellstes
+sinnvoll, sinnvolle, sinnvollem, sinnvollen, sinnvoller, sinnvollere, sinnvollerem, sinnvolleren, sinnvollerer, sinnvolleres, sinnvolles, sinnvollste, sinnvollstem, sinnvollsten, sinnvollster, sinnvollstes
+aufbauen, aufbaue, aufbauend, aufbauest, aufbauet, aufbaust, aufbaut, aufbaute, aufbauten, aufbautest, aufbautet, aufgebaut, aufzubauen
+möglicherweise
+gelinkt, linkend, linkest, linket, linkst, linkt, linkte, linkten, linktest, linktet
+hinzu
+sachs, sachse, sachsen, sachses
+game, games
+at, ats
+sorry
+ha
+böse
+ma
+extra
+vogel, vogels, vögel, vögeln
+blatt, blatte, blattes, blatts, blätter, blättern
+bühne, bühnen
+schrift, schriften
+fett, fette, fettem, fetten, fetter, fettere, fetterem, fetteren, fetterer, fetteres, fettes, fetteste, fettestem, fettesten, fettester, fettestes
+heben, gehoben, heb, hebe, hebend, hebest, hebet, hebst, hebt, hob, hoben, hobst, hobt, höbe, höben, höbest, höbet, höbst, höbt, hübe, hüben, hübest, hübet
+holz, holze, holzes, hölzer, hölzern
+timen, getimed, getimet, getimt, tim, time, timend, timest, timet, timete, timeten, timetest, timetet, timst, timt, timte, timten, timtest, timtet
+sinken, gesunken, sank, sanken, sankst, sankt, sink, sinke, sinkend, sinkest, sinket, sinkst, sinkt, sänke, sänken, sänkest, sänket, sänkst, sänkt
+spüren, gespürt, spür, spüre, spürend, spürest, spüret, spürst, spürt, spürte, spürten, spürtest, spürtet
+klaus, klausen
+schätzen, geschätzt, schätz, schätze, schätzend, schätzest, schätzet, schätzt, schätzte, schätzten, schätztest, schätztet
+einführung, einführungen
+aufstellen, aufgestellt, aufstelle, aufstellend, aufstellest, aufstellet, aufstellst, aufstellt, aufstellte, aufstellten, aufstelltest, aufstelltet, aufzustellen
+freiwillig, freiwillige, freiwilligem, freiwilligen, freiwilliger, freiwilligere, freiwilligerem, freiwilligeren, freiwilligerer, freiwilligeres, freiwilliges, freiwilligste, freiwilligstem, freiwilligsten, freiwilligster, freiwilligstes
+packen, gepackt, pack, packe, packend, packest, packet, packst, packt, packte, packten, packtest, packtet
+wettbewerb, wettbewerbe, wettbewerben, wettbewerbes, wettbewerbs
+selbstverständlich
+vortrag, vortrage, vortrages, vortrags, vorträge, vorträgen
+vollkommen
+ansprechen, angesprochen, angesprochene, angesprochenem, angesprochenen, angesprochener, angesprochenes, ansprach, ansprachen, ansprachst, anspracht, anspreche, ansprechend, ansprechest, ansprechet, ansprecht, ansprichst, anspricht, anspräche, ansprächen, ansprächest, ansprächet, ansprächst, ansprächt, anzusprechen
+mailen, gemailt, mail, maile, mailend, mailest, mailet, mailst, mailt, mailte, mailten, mailtest, mailtet
+zunehmend, zunehmende, zunehmendem, zunehmenden, zunehmender, zunehmendes
+sicherlich
+lauten, gelautet, laute, lautend, lautest, lautet, lautete, lauteten, lautetest, lautetet
+intensiv, intensive, intensivem, intensiven, intensiver, intensivere, intensiverem, intensiveren, intensiverer, intensiveres, intensives, intensivste, intensivstem, intensivsten, intensivster, intensivstes
+vieles, vielem
+preusse, preussen, preussin
+gelandet, landend, landest, landet, landete, landeten, landetest, landetet
+pflanzen, gepflanzt, pflanz, pflanze, pflanzend, pflanzest, pflanzet, pflanzt, pflanzte, pflanzten, pflanztest, pflanztet
+fleisch, fleische, fleisches, fleischs
+nase, nasen
+donnerstag, donnerstage, donnerstagen, donnerstages, donnerstags
+lied, liede, lieder, liedern, liedes, lieds
+variante, varianten
+männlich, männliche, männlichem, männlichen, männlicher, männlichere, männlicherem, männlicheren, männlicherer, männlicheres, männliches, männlichste, männlichstem, männlichsten, männlichster, männlichstes
+netzwerk, netzwerke, netzwerken, netzwerkes, netzwerks
+norden, nordens
+halb, halbe, halbem, halben, halber, halbes, halbvoll, halbvolle, halbvollem, halbvollen, halbvoller, halbvolles
+flugzeug, flugzeuge, flugzeugen, flugzeuges, flugzeugs
+verfolgen, verfolg, verfolge, verfolgend, verfolgest, verfolget, verfolgst, verfolgt, verfolgte, verfolgten, verfolgtest, verfolgtet
+strecke, strecken
+weltkrieg, weltkriege, weltkriegen, weltkrieges, weltkriegs
+lügen, gelogen, log, logen, logst, logt, löge, lögen, lögest, löget, lögst, lögt, lüg, lüge, lügend, lügest, lüget, lügst, lügt
+stören, gestört, stör, störe, störend, störest, störet, störst, stört, störte, störten, störtest, störtet
+anwalt, anwalte, anwaltes, anwalts, anwälte, anwälten
+dringend, dringende, dringendem, dringenden, dringender, dringendere, dringenderem, dringenderen, dringenderer, dringenderes, dringendes, dringendste, dringendstem, dringendsten, dringendster, dringendstes
+vollständig
+könnens
+gesetzlich, gesetzliche, gesetzlichem, gesetzlichen, gesetzlicher, gesetzliches
+unmöglich
+beweises
+voraussetzung, voraussetzungen
+verurteilen, verurteil, verurteile, verurteilend, verurteilest, verurteilet, verurteilst, verurteilt, verurteilte, verurteilten, verurteiltest, verurteiltet
+nachdenken, nachdachte, nachdachten, nachdachtest, nachdachtet, nachdenke, nachdenkend, nachdenkest, nachdenket, nachdenkst, nachdenkt, nachdächte, nachdächten, nachdächtest, nachdächtet, nachgedacht, nachzudenken
+verdammt
+verursachen, verursach, verursache, verursachend, verursachest, verursachet, verursachst, verursacht, verursachte, verursachten, verursachter, verursachtest, verursachtet
+anschauen, angeschaut, anschaue, anschauend, anschauest, anschauet, anschaust, anschaut, anschaute, anschauten, anschautest, anschautet, anzuschauen
+verlaufen, verlauf, verlaufe, verlaufend, verlaufest, verlaufet, verlauft, verlief, verliefe, verliefen, verliefest, verliefet, verliefst, verlieft, verloffen, verläufst, verläuft
+solange
+wunderschön, wunderschöne, wunderschönem, wunderschönen, wunderschöner, wunderschönere, wunderschönerem, wunderschöneren, wunderschönerer, wunderschöneres, wunderschönes, wunderschönste, wunderschönstem, wunderschönsten, wunderschönster, wunderschönstes
+training, trainings
+station, stationen
+durchgeführt, durchgeführte, durchgeführtem, durchgeführten, durchgeführter, durchgeführtes
+alternative, alternativen
+smartphone, smartphones
+geherzt, herzend, herzest, herzet, herzt, herzte, herzten, herztest, herztet
+ah
+abteilung, abteilungen
+gesundheit
+charakter, charaktere, charakteren, charaktern, charakters
+erheben, erheb, erhebe, erhebend, erhebest, erhebet, erhebst, erhebt, erhob, erhoben, erhobst, erhobt, erhöbe, erhöben, erhöbest, erhöbet, erhöbst, erhöbt, erhübe, erhüben, erhübest, erhübet
+dienstag, dienstage, dienstagen, dienstages, dienstags
+unabhängig
+boot, boote, booten, bootes, boots
+restaurant, restaurants
+tasche, taschen
+dach, dache, daches, dachs, dächer, dächern
+chinesisch, chinesische, chinesischem, chinesischen, chinesischer, chinesisches
+flug, fluge, fluges, flugs, flüge, flügen
+stoff, stoffe, stoffen, stoffes, stoffs
+mord, morde, morden, mordes, mords
+hübsch, hübsche, hübschem, hübschen, hübscher, hübschere, hübscherem, hübscheren, hübscherer, hübscheres, hübsches, hübscheste, hübschestem, hübschesten, hübschester, hübschestes
+maximal, maximale, maximalem, maximalen, maximaler, maximales
+alkohol, alkohole, alkoholen, alkohols
+zugang, zugange, zuganges, zugangs, zugänge, zugängen
+einstellung, einstellungen
+spenden, gespendet, spend, spende, spendend, spendest, spendet, spendete, spendeten, spendetest, spendetet
+hässlich, hässliche, hässlichem, hässlichen, hässlicher, hässlichere, hässlicherem, hässlicheren, hässlicherer, hässlicheres, hässliches, hässlichste, hässlichstem, hässlichsten, hässlichster, hässlichstes
+stimmung, stimmungen
+teilnehmen, teilgenommen, teilnahm, teilnahmen, teilnahmst, teilnahmt, teilnehme, teilnehmend, teilnehmende, teilnehmendem, teilnehmenden, teilnehmender, teilnehmendes, teilnehmest, teilnehmet, teilnehmt, teilnimmst, teilnimmt, teilnähme, teilnähmen, teilnähmest, teilnähmet, teilnähmst, teilnähmt, teilzunehmen
+kanal, kanale, kanales, kanals, kanäle, kanälen
+publikum, publika, publikums
+hersteller, herstellern, herstellers
+behaupten, behaupt, behaupte, behauptend, behauptest, behauptet, behauptete, behaupteten, behauptetest, behauptetet
+mio, mios
+religiös, religiöse, religiösem, religiösen, religiöser, religiösere, religiöserem, religiöseren, religiöserer, religiöseres, religiöses, religiöseste, religiösestem, religiösesten, religiösester, religiösestes
+eigentliche, eigentlichem, eigentlichen, eigentlicher, eigentlichere, eigentlicherem, eigentlicheren, eigentlicherer, eigentlicheres, eigentliches, eigentlichste, eigentlichstem, eigentlichsten, eigentlichster, eigentlichstes
+nutzer, nutzern, nutzers
+beschäftigen, beschäftig, beschäftige, beschäftigend, beschäftigest, beschäftiget, beschäftigst, beschäftigtest, beschäftigtet
+genutzte, genutztem, genutzten, genutzter, genutztes
+ausgesagt, aussagend, aussagest, aussaget, aussagst, aussagt, aussagte, aussagten, aussagtest, aussagtet, auszusagen
+kaputt, kaputte, kaputtem, kaputten, kaputter, kaputtere, kaputterem, kaputteren, kaputterer, kaputteres, kaputtes, kaputteste, kaputtestem, kaputtesten, kaputtester, kaputtestes
+heinz, heinzen
+nation, nationen
+phase, phasen
+rand, rande, randes, rands, ränder, rändern
+behandeln, behandel, behandele, behandelest, behandelet, behandelnd, behandelst, behandelt, behandelte, behandelten, behandeltest, behandeltet, behandle, behandlest, behandlet
+klären, geklärt, klär, kläre, klärend, klärest, kläret, klärst, klärt, klärte, klärten, klärtest, klärtet
+länge, längen
+sperren, gesperrt, gesperrte, gesperrtem, gesperrten, gesperrter, gesperrtes, sperr, sperre, sperrend, sperrende, sperrendem, sperrenden, sperrender, sperrendes, sperrest, sperret, sperrst, sperrt, sperrte, sperrten, sperrtest, sperrtet
+sauber, saubere, sauberem, sauberen, sauberer, sauberere, saubererem, saubereren, saubererer, saubereres, sauberes, sauberste, sauberstem, saubersten, sauberster, sauberstes
+senden, gesandt, gesendet, sandte, sandten, sandtest, sandtet, send, sende, sendend, sendest, sendet, sendete, sendeten, sendetest, sendetet
+widerstand, widerstande, widerstandes, widerstands, widerstände, widerständen
+warnen, gewarnt, warn, warne, warnend, warnest, warnet, warnst, warnt, warnte, warnten, warntest, warntet
+fähigkeit, fähigkeiten
+kulturell, kulturelle, kulturellem, kulturellen, kultureller, kulturellere, kulturellerem, kulturelleren, kulturellerer, kulturelleres, kulturelles, kulturellste, kulturellstem, kulturellsten, kulturellster, kulturellstes
+kommission, kommissionen
+objekt, objekte, objekten, objektes, objekts
+verbande, verbandes, verbands
+angenehm, angenehme, angenehmem, angenehmen, angenehmer, angenehmere, angenehmerem, angenehmeren, angenehmerer, angenehmeres, angenehmes, angenehmste, angenehmstem, angenehmsten, angenehmster, angenehmstes
+beschreibung, beschreibungen
+auflage, auflagen
+anhänger, anhängern, anhängers
+belegen, beleg, belege, belegend, belegende, belegendem, belegenden, belegender, belegendes, belegest, beleget, belegst, belegt, belegte, belegten, belegtest, belegtet
+eingehen, eingegangen, eingehe, eingehend, eingehest, eingehet, eingehst, eingeht, einging, einginge, eingingen, eingingest, einginget, eingingst, eingingt, einzugehen
+tätig, tätige, tätigem, tätigen, tätiger, tätiges
+kennenlernen, kennengelernt, kennenlerne, kennenlernend, kennenlernest, kennenlernet, kennenlernst, kennenlernt, kennenlernte, kennenlernten, kennenlerntest, kennenlerntet, kennenzulernen
+getagt, tagend, tagest, taget, tagst, tagt, tagte, tagten, tagtest, tagtet
+hell, helle, hellem, hellen, heller, hellere, hellerem, helleren, hellerer, helleres, helles, hellste, hellstem, hellsten, hellster, hellstes
+not
+kalt, kalte, kaltem, kalten, kalter, kaltes, kälter, kältere, kälterem, kälteren, kälterer, kälteres, kälteste, kältestem, kältesten, kältester, kältestes
+aufmerksamkeit, aufmerksamkeiten
+divers, diverse, diversem, diversen, diverser, diversere, diverserem, diverseren, diverserer, diverseres, diverses, diverseste, diversestem, diversesten, diversester, diversestes
+traurig
+adresse, adressen
+forum, fora, foren, forums
+motor, motoren, motors
+ps
+rang, range, ranges, rangs, ränge, rängen
+fischer, fischern, fischers
+ehre, ehren
+bedenken, bedacht, bedachte, bedachten, bedachtest, bedachtet, bedenk, bedenke, bedenkend, bedenkest, bedenket, bedenkst, bedenkt, bedächte, bedächten, bedächtest, bedächtet
+woher
+witzig, witzige, witzigem, witzigen, witziger, witzigere, witzigerem, witzigeren, witzigerer, witzigeres, witziges, witzigste, witzigstem, witzigsten, witzigster, witzigstes
+bezirk, bezirke, bezirken, bezirkes, bezirks
+aktie, aktien
+runter
+beschliessen, beschliess, beschliesse, beschliessend, beschliessest, beschliesset, beschliesst, beschloss, beschlossen, beschlossest, beschlosst, beschlösse, beschlössen, beschlössest, beschlösset, beschlösst
+vermitteln, vermittel, vermittele, vermittelest, vermittelet, vermittelnd, vermittelst, vermittelt, vermittelte, vermittelten, vermitteltest, vermitteltet, vermittle, vermittlest, vermittlet
+sodass
+verstärken, verstärk, verstärke, verstärkend, verstärkender, verstärkest, verstärket, verstärkst, verstärkt, verstärkte, verstärkten, verstärktest, verstärktet
+meistens
+überrascht, überraschte, überraschtem, überraschten, überraschter, überraschtere, überraschterem, überraschteren, überraschterer, überraschteres, überraschtes, überraschteste, überraschtestem, überraschtesten, überraschtester, überraschtestes
+herrschen, geherrscht, herrsch, herrsche, herrschend, herrschest, herrschet, herrschst, herrscht, herrschte, herrschten, herrschtest, herrschtet
+hochschule, hochschulen
+verändertem, veränderter, verändertes
+sämtlich, sämtliche, sämtlichem, sämtlichen, sämtlicher, sämtliches
+vereinend, vereinest, vereinet, vereinst, vereint, vereinte, vereinten, vereintest, vereintet
+preussisch, preussische, preussischem, preussischen, preussischer, preussisches
+bundesregierung, bundesregierungen
+gewicht, gewichte, gewichten, gewichtes, gewichts
+hose, hosen
+test, teste, testen, testes, tests
+graf, grafe, grafen, grafs
+geschlecht, geschlechte, geschlechten, geschlechter, geschlechtern, geschlechtes, geschlechts
+laufes, laufs, läufe, läufen
+fernsehen, ferngesehen, fernsah, fernsahen, fernsahst, fernsaht, fernsehe, fernsehend, fernsehest, fernsehet, fernseht, fernsiehst, fernsieht, fernsähe, fernsähen, fernsähest, fernsähet, fernsähst, fernsäht, fernzusehen
+rauchen, geraucht, rauch, rauche, rauchend, rauchende, rauchendem, rauchenden, rauchender, rauchendes, rauchest, rauchet, rauchst, raucht, rauchte, rauchten, rauchtest, rauchtet
+johannes, johannesse, johannessen
+brennen, brannte, brannten, branntest, branntet, brenn, brenne, brennend, brennest, brennet, brennst, brennt, brennte, brennten, brenntest, brenntet, gebrannt
+umwelt, umwelten
+einwohner, einwohnern, einwohners
+massiv, massive, massivem, massiven, massiver, massivere, massiverem, massiveren, massiverer, massiveres, massives, massivste, massivstem, massivsten, massivster, massivstes
+eigenschaft, eigenschaften
+tatsache
+förderung, förderungen
+probieren, probier, probiere, probierend, probierest, probieret, probierst, probiert, probierte, probierten, probiertest, probiertet
+deutliche, deutlichem, deutlichen, deutlicher, deutlichere, deutlicherem, deutlicheren, deutlicherer, deutlicheres, deutliches, deutlichste, deutlichstem, deutlichsten, deutlichster, deutlichstes
+bewusstsein, bewusstseins
+geraten, gerat, gerate, geratend, geratest, geratet, geriet, geriete, gerieten, gerietest, gerietet, gerietst, gerätst
+schweizer
+aussergewöhnlich, aussergewöhnliche, aussergewöhnlichem, aussergewöhnlichen, aussergewöhnlicher, aussergewöhnlichere, aussergewöhnlicherem, aussergewöhnlicheren, aussergewöhnlicherer, aussergewöhnlicheres, aussergewöhnliches, aussergewöhnlichste, aussergewöhnlichstem, aussergewöhnlichsten, aussergewöhnlichster, aussergewöhnlichstes
+erfassen, erfass, erfasse, erfassend, erfassest, erfasset, erfasst, erfasste, erfassten, erfasstest, erfasstet
+lags
+umgang, umgange, umganges, umgangs, umgänge, umgängen
+sonstig, sonstige, sonstigem, sonstigen, sonstiger, sonstiges
+nem
+barg, bargen, bargst, bargt, bergend, bergest, berget, bergt, birg, birgst, birgt, bärge, bärgen, bärgest, bärget, bärgst, bärgt, bürge, bürgen, bürgest, bürget, bürgst, bürgt, geborgen
+fair, faire, fairem, fairen, fairer, fairere, fairerem, faireren, fairerer, faireres, faires, fairste, fairstem, fairsten, fairster, fairstes
+bunt, bunte, buntem, bunten, bunter, buntere, bunterem, bunteren, bunterer, bunteres, buntes, bunteste, buntestem, buntesten, buntester, buntestes
+übersetzung, übersetzungen
+arms
+city, citys
+held, helden
+übertragen, übertrag, übertrage, übertragend, übertragest, übertraget, übertragt, übertrug, übertrugen, übertrugst, übertrugt, überträgst, überträgt, übertrüge, übertrügen, übertrügest, übertrüget, übertrügst, übertrügt
+bundestag, bundestage, bundestagen, bundestages, bundestags
+tanzen, getanzt, tanz, tanze, tanzend, tanzest, tanzet, tanzt, tanzte, tanzten, tanztest, tanztet
+verrückt, verrückte, verrücktem, verrückten, verrückter, verrücktere, verrückterem, verrückteren, verrückterer, verrückteres, verrücktes, verrückteste, verrücktestem, verrücktesten, verrücktester, verrücktestes
+geräumt, räum, räumend, räumest, räumet, räumst, räumt, räumte, räumten, räumtest, räumtet
+nachmittag, nachmittage, nachmittagen, nachmittages, nachmittags
+mächtig, mächtige, mächtigem, mächtigen, mächtiger, mächtigere, mächtigerem, mächtigeren, mächtigerer, mächtigeres, mächtiges, mächtigste, mächtigstem, mächtigsten, mächtigster, mächtigstes
+verteidigen, verteidig, verteidige, verteidigend, verteidigest, verteidiget, verteidigst, verteidigt, verteidigte, verteidigten, verteidigtest, verteidigtet
+planend, planest, planet, planst, plant, plante, planten, plantest, plantet
+praktisch
+investieren, investier, investiere, investierend, investierest, investieret, investierst, investiert, investierte, investierten, investiertest, investiertet
+erfahrene, erfahrenem, erfahrenen, erfahrener, erfahrenes
+debatte, debatten
+unterhalten, unterhalt, unterhalte, unterhaltend, unterhaltest, unterhaltet, unterhielt, unterhielte, unterhielten, unterhieltest, unterhieltet, unterhieltst, unterhält, unterhältst, unterhältt
+einstellen, eingestellt, einstelle, einstellend, einstellest, einstellet, einstellst, einstellt, einstellte, einstellten, einstelltest, einstelltet, einzustellen
+überzeugtem, überzeugter, überzeugtere, überzeugterem, überzeugteren, überzeugterer, überzeugteres, überzeugtes, überzeugteste, überzeugtestem, überzeugtesten, überzeugtester, überzeugtestes
+realität, realitäten
+angeblich
+entscheidende, entscheidendem, entscheidenden, entscheidender, entscheidendere, entscheidenderem, entscheidenderen, entscheidenderer, entscheidenderes, entscheidendes, entscheidendste, entscheidendstem, entscheidendsten, entscheidendster, entscheidendstes
+statistik, statistiken
+bislang
+leser, lesern, lesers
+erzielen, erziel, erziele, erzielend, erzielest, erzielet, erzielst, erzielt, erzielte, erzielten, erzieltest, erzieltet
+angehen, angegangen, angehe, angehend, angehest, angehet, angehst, angeht, anging, anginge, angingen, angingest, anginget, angingst, angingt, anzugehen
+behandeltem, behandelter, behandeltes
+staffel, staffeln
+verständnis, verständnisse, verständnissen, verständnisses
+einrichten, eingerichtet, einrichte, einrichtend, einrichtest, einrichtet, einrichtete, einrichteten, einrichtetest, einrichtetet, einzurichten
+abgesehen
+damalig, damalige, damaligem, damaligen, damaliger, damaliges
+äusserung, äusserungen
+zwölf
+nackt, nackte, nacktem, nackten, nackter, nacktere, nackterem, nackteren, nackterer, nackteres, nacktes, nackteste, nacktestem, nacktesten, nacktester, nacktestes
+sichtbar, sichtbare, sichtbarem, sichtbaren, sichtbarer, sichtbarere, sichtbarerem, sichtbareren, sichtbarerer, sichtbareres, sichtbares, sichtbarste, sichtbarstem, sichtbarsten, sichtbarster, sichtbarstes
+entdecken, entdeck, entdecke, entdeckend, entdeckest, entdecket, entdeckst, entdecktest, entdecktet
+argument, argumente, argumenten, argumentes, arguments
+design, designs
+engel, engeln, engels
+glas, glase, glasen, glases, gläser, gläsern
+instrument, instrumente, instrumenten, instrumentes, instruments
+minister, ministern, ministers
+ton, tone, tonen, tones, tons, töne, tönen
+trend, trends
+kreuz, kreuze, kreuzen, kreuzes
+handlung, handlungen
+fressen, frass, frassen, frassest, frasst, fress, fresse, fressend, fressendes, fressest, fresset, fresst, friss, frisst, frässe, frässen, frässest, frässet, frässt, gefressen
+unterricht, unterrichte, unterrichten, unterrichtes, unterrichts
+schwanz, schwanze, schwanzes, schwänze, schwänzen
+mund, munde, mundes, munds, münder, mündern
+scheitern, gescheitert, scheiter, scheitere, scheiterest, scheiteret, scheiternd, scheiterst, scheitert, scheiterte, scheiterten, scheitertest, scheitertet, scheitre, scheitrest, scheitret
+pflicht, pflichten
+zeichnen, gezeichnet, zeichne, zeichnend, zeichnest, zeichnet, zeichnete, zeichneten, zeichnetest, zeichnetet
+aspekt, aspekte, aspekten, aspektes, aspekts
+weshalb
+zeitschrift, zeitschriften
+bedienen, bedien, bediene, bedienend, bedienest, bedienet, bedienst, bedient, bediente, bedienten, bedientest, bedientet
+motiv, motive, motiven, motivs
+verhandlung, verhandlungen
+ausschuss, ausschusse, ausschusses, ausschüsse, ausschüssen
+einnehmen, eingenommen, einnahm, einnahmen, einnahmst, einnahmt, einnehme, einnehmend, einnehmest, einnehmet, einnehmt, einnimmst, einnimmt, einnähme, einnähmen, einnähmest, einnähmet, einnähmst, einnähmt, einzunehmen
+webseite, webseiten
+republik, republiken
+respekt
+besitzes
+bewohner, bewohnern, bewohners
+a
+abfahren
+abfahrt
+abfahrten
+abflug
+abflüge
+abholen
+afghane
+afghanin
+afghanistan
+afrikaans
+albaner
+albanerin
+albanien
+albanisch
+algerien
+algerier
+algerierin
+allergie
+allergisch
+amerikaner
+amerikanerin
+amharisch
+ampel
+ampeln
+andorra
+andorraner
+andorranerin
+angerufen
+angola
+angolaner
+angolanerin
+anklicken
+ankreuzen
+ankunft
+ankünfte
+anmachen
+anmelden
+anprobieren
+anrufen
+ansage
+ansagen
+antigua
+antiguaner
+antiguanerin
+anziehen
+apfel
+apfelkuchen
+apotheke
+apotheken
+appetit
+arabisch
+arabischen
+arbeitsplatz
+arbeitsplätze
+argentinien
+argentinier
+argentinierin
+armenien
+armenier
+armenierin
+armenisch
+aserbaidschan
+aserbaidschaner
+aserbaidschanerin
+aserbaidschanisch
+aufmachen
+aufstehen
+aufwachen
+aufwachsen
+aufzug
+aufzüge
+ausflug
+ausflüge
+ausfüllen
+ausgang
+ausgänge
+ausmachen
+aussteigen
+australien
+australier
+australierin
+ausweis
+ausziehen
+backen
+bahamaer
+bahamaerin
+bahamas
+bahnsteig
+bahnsteige
+bahrain
+bahrainer
+bahrainerin
+balkon
+balkone
+ball
+bambara
+bangladesch
+bangladescher
+bangladescherin
+bar
+barbadier
+barbadierin
+barbados
+barbuda
+bauch
+belarus
+belarusse
+belarussin
+belarussisch
+belgien
+belgier
+belgierin
+belize
+belizer
+belizerin
+bemba
+bengalisch
+benin
+beniner
+beninerin
+berlin
+beruflich
+besetzt
+besserung
+bestätigung
+bhutan
+bhutaner
+bhutanerin
+bin's
+birmanisch
+bislama
+bleistift
+bleistifte
+blume
+blumen
+bolivianer
+bolivianerin
+bolivien
+bosnien
+bosnier
+bosnierin
+bosnisch
+botsuana
+botsuaner
+botsuanerin
+brasilianer
+brasilianerin
+brasilien
+brettspiel
+briefkasten
+briefkästen
+briefmarke
+briefmarken
+brite
+britin
+brot
+brote
+brunei
+bruneier
+bruneierin
+brötchen
+buchstabiere
+buchstabieren
+bulgare
+bulgarien
+bulgarin
+bulgarisch
+burkina
+burkiner
+burkinerin
+burundi
+burundier
+burundierin
+bäckerei
+bälle
+bäuche
+cabo
+caboverdier
+caboverdierin
+café
+cappuccino
+chefin
+chefinnen
+chichewa
+chile
+chilene
+chilenin
+china
+chinese
+chinesin
+costa
+costa-ricaner
+costa-ricanerin
+d
+danken
+dari
+deniz
+deutschkurs
+deutschland
+deutschlandticket
+dhivehi
+dominica
+dominicaner
+dominicanerin
+dominikaner
+dominikanerin
+dominikanische
+doppel
+doppel-d
+dose
+dosen
+dreissig
+dreizehn
+drüben
+dschibuti
+dschibutier
+dschibutierin
+durchgehend
+durchsage
+durchsagen
+durst
+duzen
+dzongkha
+däne
+dänemark
+dänin
+dänisch
+e-mail
+e-mail-adresse
+e-mail-adressen
+e-mails
+ecuador
+ecuadorianer
+ecuadorianerin
+ei
+eier
+eingang
+eingekauft
+eingänge
+einkaufen
+einladen
+einladung
+einschlafen
+einschreiben
+einsteigen
+einundzwanzig
+einzelfahrschein
+einzelkind
+einzelzimmer
+el
+elfenbeinküste
+emilia
+emirate
+emirater
+emiraterin
+entschuldige
+entschuldigen
+entschuldigung
+erdgeschoss
+eritrea
+eritreer
+eritreerin
+erkältet
+erlauben
+este
+estin
+estland
+estnisch
+eswatiner
+eswatinerin
+eswatini
+ewe
+fahrkarte
+fahrkarten
+fahrrad
+fahrräder
+familienname
+familiennamen
+familienstand
+faso
+feierabend
+feierabende
+feuerwehr
+fidschi
+fidschianer
+fidschianerin
+fidschianisch
+fieber
+filipino
+finne
+finnin
+finnisch
+finnland
+fisch
+fische
+flasche
+flaschen
+fon
+formular
+formulare
+fotografieren
+frankfurt
+frankreich
+franzose
+franzosen
+französin
+freiburg
+freizeit
+frühling
+frühstück
+frühstücke
+frühstücken
+futter
+fülle
+füllen
+fünften
+fünfundzwanzig
+füttern
+gabel
+gabeln
+gabun
+gabuner
+gabunerin
+gambia
+gambier
+gambierin
+gebacken
+geburtsdatum
+geburtsort
+geburtsorte
+geehrte
+geehrter
+geht's
+geldautomat
+geldautomaten
+gemüse
+georgien
+georgier
+georgierin
+georgisch
+geradeaus
+geschieden
+geschwister
+gestohlen
+getrennt
+gewitter
+ghana
+ghanaer
+ghanaerin
+gitarre
+gleichfalls
+gleis
+gleise
+glutenfrei
+glückwunsch
+gramm
+gratulieren
+grau
+grenada
+grenader
+grenaderin
+grenadinen
+grieche
+griechenland
+griechin
+griechisch
+grillen
+grossbritannien
+grossmutter
+grossmütter
+grossvater
+grossväter
+guaraní
+guatemala
+guatemalteke
+guatemaltekin
+guinea
+guinea-bissau
+guinea-bissauer
+guinea-bissauerin
+guineer
+guineerin
+guyana
+guyaner
+guyanerin
+h
+haddad
+haiti
+haitianer
+haitianerin
+halbmarathon
+haltestelle
+haltestellen
+hamburg
+hausa
+hausaufgabe
+hausaufgaben
+hausnummer
+hausnummern
+haustier
+haustiere
+haustür
+hebräisch
+heft
+hefte
+heiraten
+hemd
+hemden
+herd
+herde
+herzegowina
+hindi
+hobby
+hobbys
+honduraner
+honduranerin
+honduras
+huhn
+hundert
+hunger
+hühner
+inder
+inderin
+indien
+indonesien
+indonesier
+indonesierin
+indonesisch
+irak
+iraker
+irakerin
+iran
+iraner
+iranerin
+ire
+irin
+irland
+island
+isländer
+isländerin
+isländisch
+israel
+israeli
+italien
+italiener
+italienerin
+ivorer
+ivorerin
+jacke
+jacken
+jahreszeit
+jahreszeiten
+jamaika
+jamaikaner
+jamaikanerin
+japan
+japaner
+japanerin
+japanisch
+jemen
+jemenit
+jemenitin
+jordanien
+jordanier
+jordanierin
+journalistin
+julia
+kabine
+kambodscha
+kambodschaner
+kambodschanerin
+kamerun
+kameruner
+kamerunerin
+kanada
+kanadier
+kanadierin
+kartoffel
+kartoffeln
+kartons
+kasache
+kasachin
+kasachisch
+kasachstan
+kasse
+kassen
+kassenbon
+katalanisch
+katar
+katarer
+katarerin
+kenia
+kenianer
+kenianerin
+khmer
+kilo
+kinyarwanda
+kirgise
+kirgisin
+kirgisisch
+kirgisistan
+kiribati
+kiribatier
+kiribatierin
+kiribatisch
+kirundi
+kitts
+kleid
+kleider
+kleidung
+koffer
+kollegin
+kolleginnen
+kolumbianer
+kolumbianerin
+kolumbien
+komoren
+komorer
+komorerin
+komorisch
+kongo
+kongolese
+kongolesin
+konten
+konto
+koreanisch
+kosovare
+kosovarin
+kosovo
+krankenwagen
+kreolisch
+krio
+kroate
+kroatien
+kroatin
+kroatisch
+kuba
+kubaner
+kubanerin
+kuchen
+kugelschreiber
+kuh
+kurdisch
+kuwait
+kuwaiter
+kuwaiterin
+käse
+köln
+kühe
+kühl
+kühlschrank
+kühlschränke
+lampe
+lana
+langsamer
+lanka
+laos
+laote
+laotin
+laotisch
+ledig
+lehmann
+lehrerin
+lehrerinnen
+leipzig
+leone
+lesother
+lesotherin
+lesotho
+lette
+lettin
+lettisch
+lettland
+libanese
+libanesin
+libanon
+liberia
+liberianer
+liberianerin
+libyen
+libyer
+libyerin
+liechtenstein
+liechtensteiner
+liechtensteinerin
+lila
+lina
+lingala
+litauen
+litauer
+litauerin
+litauisch
+liter
+lucia
+lucianer
+lucianerin
+luganda
+lukas
+luxemburg
+luxemburger
+luxemburgerin
+luxemburgisch
+löffel
+mach's
+madagaskar
+madagasse
+madagassin
+madagassisch
+mailbox
+malaiisch
+malawi
+malawier
+malawierin
+malaysia
+malaysier
+malaysierin
+malediven
+malediver
+malediverin
+mali
+malier
+malierin
+malta
+malteser
+malteserin
+maltesisch
+mandinka
+mantel
+maori
+marino
+marokkaner
+marokkanerin
+marokko
+marshaller
+marshallerin
+marshallesisch
+marshallinseln
+mauretanien
+mauretanier
+mauretanierin
+mauritier
+mauritierin
+mauritius
+maus
+mazedonisch
+medikament
+medikamente
+mehta
+messer
+mexikaner
+mexikanerin
+mexiko
+miete
+mieten
+mikronesien
+mikronesier
+mikronesierin
+milch
+mitbringen
+mitkommen
+mitmachen
+mitnehmen
+mittags
+moldau
+moldauer
+moldauerin
+monaco
+monegasse
+monegassin
+mongole
+mongolei
+mongolin
+mongolisch
+montenegriner
+montenegrinerin
+montenegrinisch
+montenegro
+mooré
+morgens
+mosambik
+mosambikaner
+mosambikanerin
+myanmar
+myanmare
+myanmarin
+mäntel
+mäuse
+möbel
+müde
+mütze
+mützen
+nachtzug
+namibia
+namibier
+namibierin
+nauru
+nauruisch
+nepal
+nepalese
+nepalesin
+nepali
+neumann
+neunzehnhundert
+neuseeland
+neuseeländer
+neuseeländerin
+nevis
+nicaragua
+nicaraguaner
+nicaraguanerin
+niederlande
+niederländer
+niederländerin
+niederländisch
+niger
+nigeria
+nigerianer
+nigerianerin
+nigrer
+nigrerin
+nordkorea
+nordkoreaner
+nordkoreanerin
+nordmazedonien
+nordmazedonier
+nordmazedonierin
+norwegen
+norweger
+norwegerin
+norwegisch
+notfall
+obst
+ofen
+oman
+omaner
+omanerin
+orange
+oromo
+ostern
+packung
+packungen
+paket
+pakete
+pakistan
+pakistaner
+pakistanerin
+palau
+palauer
+palauerin
+palauisch
+palästina
+palästinenser
+palästinenserin
+panama
+panamaer
+panamaerin
+pandschabi
+papua-neuguinea
+papua-neuguineer
+papua-neuguineerin
+paraguay
+paraguayer
+paraguayerin
+paschtu
+pasta
+pause
+pausen
+persisch
+peru
+peruaner
+peruanerin
+pfanne
+pfannen
+pfund
+philippinen
+philippiner
+philippinerin
+pijin
+pisin
+pizza
+pläne
+polin
+polnisch
+portugal
+portugiese
+portugiesin
+portugiesisch
+postkarte
+postkarten
+postleitzahl
+postleitzahlen
+príncipe
+pullover
+putzen
+quadratmeter
+quechua
+quittung
+rad
+rathaus
+rathäuser
+regenschirm
+regenschirme
+regnen
+regnet
+reiten
+reservieren
+reserviert
+rica
+rock
+rosa
+ruanda
+ruander
+ruanderin
+rumäne
+rumänien
+rumänin
+rumänisch
+russin
+russland
+rutsch
+röcke
+saft
+salomonen
+salomoner
+salomonerin
+salvador
+salvadorianer
+salvadorianerin
+sambia
+sambier
+sambierin
+samoa
+samoaner
+samoanerin
+samoanisch
+san
+san-marinese
+san-marinesin
+sango
+satt
+saudi-araber
+saudi-araberin
+saudi-arabien
+schaf
+schafe
+schalter
+schild
+schilder
+schlafzimmer
+schlüssel
+schmerzen
+schnee
+schneien
+schneit
+schrank
+schränke
+schwedin
+schwedisch
+schwein
+schweine
+schweiz
+schweizerin
+schwimmbad
+schwimmbäder
+schwimmen
+schülerin
+schülerinnen
+schüssel
+schüsseln
+sechzehn
+sechzig
+senegal
+senegalese
+senegalesin
+serbe
+serbien
+serbin
+serbisch
+sesotho
+setswana
+seychellen
+seycheller
+seychellerin
+shona
+siebenundvierzig
+siebzehn
+siebzig
+sierra
+sierra-leoner
+sierra-leonerin
+simbabwe
+simbabwer
+simbabwerin
+singapur
+singapurer
+singapurerin
+singhalesisch
+siswati
+slowake
+slowakei
+slowakin
+slowakisch
+slowene
+slowenien
+slowenin
+slowenisch
+sms
+socke
+socken
+sofa
+sofas
+somali
+somalia
+somalier
+somalierin
+sonne
+sonnig
+spanien
+spanier
+spanierin
+spanierinnen
+spazieren
+spaziergang
+spaziergänge
+spülen
+sri
+sri-lanker
+sri-lankerin
+st
+stock
+strand
+strände
+stuhl
+stühle
+suaheli
+sudan
+sudanese
+sudanesin
+supermarkt
+suppe
+suriname
+surinamer
+surinamerin
+syrer
+syrerin
+syrien
+são
+são-toméer
+são-toméerin
+säfte
+südafrika
+südafrikaner
+südafrikanerin
+südkorea
+südkoreaner
+südkoreanerin
+südsudan
+südsudanese
+südsudanesin
+t-shirt
+t-shirts
+tablette
+tabletten
+tadschike
+tadschikin
+tadschikisch
+tadschikistan
+tageskarte
+taiwan
+taiwaner
+taiwanerin
+tamil
+tansania
+tansanier
+tansanierin
+tante
+tasse
+tassen
+tee
+tees
+telefonieren
+telefonnummer
+telefonnummern
+teller
+tennis
+tetum
+thailand
+thailänder
+thailänderin
+thailändisch
+tierarzt
+tierärzte
+tigrinya
+timor-leste
+timorese
+timoresin
+tobago
+tobias
+togo
+togoer
+togoerin
+toilette
+toiletten
+tok
+tomé
+tonga
+tongaer
+tongaerin
+tongaisch
+topf
+trainieren
+treppe
+treppen
+trinidad
+tschad
+tschader
+tschaderin
+tscheche
+tschechien
+tschechin
+tschechisch
+tschüss
+tunesien
+tunesier
+tunesierin
+turkmene
+turkmenin
+turkmenisch
+turkmenistan
+tuvalu
+tuvaluer
+tuvaluerin
+tuvaluisch
+twi
+töpfe
+türke
+türkei
+türkin
+tüte
+tüten
+u-bahn
+uganda
+ugander
+uganderin
+ukraine
+ukrainer
+ukrainerin
+ukrainisch
+umsteigen
+umtauschen
+umziehen
+ungar
+ungarin
+ungarisch
+ungarn
+uni
+unterschreiben
+unterschrift
+unterschriften
+urdu
+urlaubstage
+uruguay
+uruguayer
+uruguayerin
+usa
+usbeke
+usbekin
+usbekisch
+usbekistan
+vanuatu
+vanuatuer
+vanuatuerin
+vatikanstadt
+vegetarisch
+venezolaner
+venezolanerin
+venezuela
+verboten
+verde
+vereinigten
+verheiratet
+verspätung
+verspätungen
+vietnam
+vietnamese
+vietnamesin
+vietnamesisch
+vincent
+vincenter
+vincenterin
+volkshochschule
+vorname
+vornamen
+vorsicht
+waage
+waagen
+wandern
+waschen
+weber
+weh
+wehen
+wehtun
+weihnachten
+weserstrasse
+wiederholen
+wiederhören
+wiedersehen
+wiegen
+wievielte
+windig
+wlan
+wohin
+wohnort
+wohnorte
+wohnzimmer
+wolke
+wolken
+wolof
+zahn
+zentimeter
+zentralafrikaner
+zentralafrikanerin
+zentralafrikanische
+zoo
+zoos
+zulu
+zumachen
+zurückbleiben
+zurückrufen
+zurückschicken
+zwanzig
+zweitausend
+zweiundzwanzig
+zypern
+zyprer
+zyprerin
+zähne
+ägypten
+ägypter
+ägypterin
+äpfel
+äquatorialguinea
+äquatorialguineer
+äquatorialguineerin
+äthiopien
+äthiopier
+äthiopierin
+öfen
+österreich
+österreicher
+österreicherin
+ü
+üben
+achtundachtzig
+achtunddreissig
+achtunddreißig
+achtundfünfzig
+achtundneunzig
+achtundsechzig
+achtundsiebzig
+achtundvierzig
+achtundzwanzig
+achtzehn
+achtzig
+alexanderplatz
+arun
+asien
+b
+basel
+berger
+brandt
+c
+damaskus
+dreiundachtzig
+dreiunddreissig
+dreiunddreißig
+dreiundfünfzig
+dreiundneunzig
+dreiundsechzig
+dreiundsiebzig
+dreiundvierzig
+dreiundzwanzig
+dreißig
+e
+einhundert
+eintausend
+einundachtzig
+einunddreissig
+einunddreißig
+einundfünfzig
+einundneunzig
+einundsechzig
+einundsiebzig
+einundvierzig
+elf
+elif
+europa
+f
+fünfundachtzig
+fünfunddreissig
+fünfunddreißig
+fünfundfünfzig
+fünfundneunzig
+fünfundsechzig
+fünfundsiebzig
+fünfundvierzig
+fünfzehn
+fünfzig
+g
+goethestrasse
+hauptbahnhof
+i
+j
+k
+kreuzberg
+l
+lichtenberg
+m
+max
+moabit
+müggelsee
+münchen
+n
+neukölln
+neunundachtzig
+neununddreissig
+neununddreißig
+neunundfünfzig
+neunundneunzig
+neunundsechzig
+neunundsiebzig
+neunundvierzig
+neunundzwanzig
+neunzehn
+neunzig
+null
+o
+ostsee
+p
+petrenko
+potsdam
+q
+r
+s
+sam
+sarah
+schmitt
+schöneberg
+sechsundachtzig
+sechsunddreissig
+sechsunddreißig
+sechsundfünfzig
+sechsundneunzig
+sechsundsechzig
+sechsundsiebzig
+sechsundvierzig
+sechsundzwanzig
+siebenundachtzig
+siebenunddreissig
+siebenunddreißig
+siebenundfünfzig
+siebenundneunzig
+siebenundsechzig
+siebenundsiebzig
+siebenundzwanzig
+stuttgart
+südamerika
+t
+tausend
+tempelhof
+tempelhofer
+u
+v
+vierundachtzig
+vierunddreissig
+vierunddreißig
+vierundfünfzig
+vierundneunzig
+vierundsechzig
+vierundsiebzig
+vierundvierzig
+vierundzwanzig
+vierzehn
+vierzig
+w
+wien
+x
+y
+z
+zweiundachtzig
+zweiunddreissig
+zweiunddreißig
+zweiundfünfzig
+zweiundneunzig
+zweiundsechzig
+zweiundsiebzig
+zweiundvierzig
+zwo
+ß
+ä
+ö
