@@ -132,10 +132,6 @@ A *Bescheid* is the official decision in writing.
 | {stack}`Das dauert etwa … Wochen. \| That takes about … weeks.` | the usual answer to "how long?" |
 | {stack}`Bitte füllen Sie das Formular aus. \| Please fill in the form.` | *ausfüllen* is separable |
 
-:::{culture-note}
-Many offices in Germany usually give appointments online and many see people only with one. Walk-in hours exist, but they vary and can be short. The office's website normally says which rule applies.
-:::
-
 :::{audio-examples}
 :track: b1/how-to/deal-with-an-office-official
 :mode: examples

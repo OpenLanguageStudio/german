@@ -259,10 +259,6 @@ Nobody has to sign on the spot. Asking for time is normal and a polite *Kann ich
 | {stack}`Kann ich den Vertrag erst mal in Ruhe durchlesen? \| Can I read the contract through in peace first?` | *erst mal* means "first, for now" |
 | {stack}`Habe ich ein Widerrufsrecht? \| Do I have a right of withdrawal?` | *widerrufen* is "to withdraw"; ask for the period too |
 
-:::{culture-note}
-At the time of writing, a contract made online or by phone can usually be withdrawn within 14 days. This often does not apply to a lease signed in person or to a membership signed at the gym. After the minimum term, many contracts can be cancelled monthly. The rules change, so check the current conditions in the contract.
-:::
-
 :::{audio-examples}
 :track: b2/how-to/ask-about-a-contract-signing
 :mode: examples

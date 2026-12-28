@@ -39,10 +39,6 @@ Ich {verb}`steige` in Frankfurt {verb}`um`.
 : I change in Frankfurt.
 :::
 
-:::{culture-note}
-Long-distance trains in Germany are often a few minutes late, so *Verspätung* is a word often heard on platforms. Station announcements give the new time and sometimes a new platform. [Understand signs and announcements](#a1-how-to-understand-signs-and-announcements) has the typical wording.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/use-buses-and-trains
 :mode: examples

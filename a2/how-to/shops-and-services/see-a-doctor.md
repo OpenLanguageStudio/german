@@ -189,10 +189,6 @@ The doctor asks about the problem, examines you, then explains the treatment. *S
 | {stack}`Nehmen Sie … täglich. \| Take … a day.` | It tells you how often: *dreimal täglich*. |
 | {stack}`Ich schreibe Sie … krank. \| I'll sign you off sick …` | It tells you until when: *bis Freitag*. |
 
-:::{culture-note}
-In Germany, employees usually need a sick note from the fourth day of illness, but some employers ask for one from the first day. Many practices now send the note to the health insurer electronically. Most medicines, even simple painkillers, are sold only in a pharmacy, an *Apotheke*.
-:::
-
 :::{audio-examples}
 :track: a2/how-to/see-a-doctor-doctor
 :mode: examples

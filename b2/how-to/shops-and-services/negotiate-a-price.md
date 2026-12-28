@@ -29,7 +29,7 @@ The first move is a question, not an offer. *Ist der Preis noch verhandelbar?* i
 | {stack}`Was ist Ihre Preisvorstellung? \| What price do you have in mind?` | with *du*: *Was ist deine Preisvorstellung?* |
 
 :::{culture-note}
-On online classifieds, the seller and the buyer often use *du* from the first message. This page keeps to *Sie*, which is right with a stranger in person. Where *du* is likely, the notes give the form. Prices in shops are normally fixed, so this page is for private sales, markets and quotes.
+On online classifieds, the seller and the buyer often use *du* from the first message. This page keeps to *Sie*, which is right with a stranger in person. Where *du* is likely, the notes give the form.
 :::
 
 :::{audio-examples}
@@ -260,7 +260,7 @@ Schade, da kommen wir wohl nicht zusammen.
 | {stack}`die Ablöse \| payment for furniture taken over` | feminine; *Wie hoch ist die Ablöse?* |
 
 :::{culture-note}
-*Die Ablöse* is a payment to the previous tenant for furniture or a fitted kitchen left in the flat. It is agreed between the two people and the amount often depends on the age of the items. Ask for a list of what is included and get it in writing.
+*Die Ablöse* is a payment to the previous tenant for furniture or a fitted kitchen left in the flat. Ask for a list of what is included and get it in writing.
 :::
 
 :::{audio-examples}

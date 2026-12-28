@@ -147,10 +147,6 @@ After the evidence comes the deadline. *Ich setze Ihnen eine Frist bis …* give
 | {stack}`Ich wende mich an die Verbraucherzentrale. \| I'll turn to the consumer advice centre.` | *sich wenden an* plus the accusative |
 | {stack}`Ich behalte mir rechtliche Schritte vor. \| I reserve the right to take legal action.` | *sich etwas vorbehalten*; the last and strongest step |
 
-:::{culture-note}
-A Verbraucherzentrale is a consumer advice centre. At the time of writing, there is one in every federal state, with advice offices in many towns. Some advice is free and some costs a small fee. Services and costs differ by region and change, so look up the current ones.
-:::
-
 :::{audio-examples}
 :track: b2/how-to/claim-compensation-deadline
 :mode: examples

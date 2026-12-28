@@ -47,7 +47,7 @@ Guten Tag, {noun}`Herr Mehta`!
 and the reply repeats the greeting.
 
 :::{culture-note}
-In a doctor's waiting room or a small lift, greet the whole room with *Guten Tag* and say *Wiedersehen* on the way out. In small shops, a hello and a goodbye to the staff are part of every visit.
+In a doctor's waiting room or a small lift, greet the whole room with *Guten Tag* and say *Wiedersehen* on the way out.
 :::
 
 :::{audio-examples}

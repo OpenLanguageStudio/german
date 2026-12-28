@@ -320,10 +320,6 @@ Das sollten wir im kleineren Kreis klären.
 : We should sort that out in a smaller group.
 :::
 
-:::{culture-note}
-In many German workplaces the minutes (*das Protokoll*) go out after the meeting. A point often counts as decided once it appears there.
-:::
-
 :::{audio-examples}
 :track: b2/how-to/take-part-in-a-meeting-agenda
 :mode: examples

@@ -188,10 +188,6 @@ A repairer says what has to be done, using the [passive](#b1-grammar-passiv). Th
 | {stack}`Das lohnt sich nicht mehr. \| It isn't worth it any more.` | the repairer's advice not to repair |
 | {stack}`Das kann ich so nicht sagen. \| I can't say that just like that.` | the repairer has to open the device first |
 
-:::{culture-note}
-In Germany, a repair shop will often give a price only after a look at the device. Many shops charge a small fee for the estimate and take it off the bill if the repair goes ahead. It is worth asking first.
-:::
-
 :::{audio-examples}
 :track: b1/how-to/get-something-repaired-repairer
 :mode: examples

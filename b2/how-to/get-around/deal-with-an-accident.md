@@ -27,10 +27,6 @@ The first step is to make the place safe. *Die Unfallstelle absichern* covers ev
 | {stack}`die Unfallstelle absichern / das Warndreieck aufstellen \| to secure the scene / to put up the warning triangle` | *absichern* and *aufstellen* are separable; *die Warnweste* is the vest |
 | {stack}`Ich möchte die Polizei hinzuziehen. \| I'd like to call the police in.` | *hinzuziehen* is separable and formal; *rufen* is the everyday verb |
 
-:::{culture-note}
-At the time of writing, a car in Germany has to carry a warning triangle and a high-visibility vest. The distance to put the triangle at depends on the road. The police are often called when someone is hurt, when the damage is large or when the drivers disagree. Rules change, so check the current ones for your situation.
-:::
-
 :::{audio-examples}
 :track: b2/how-to/deal-with-an-accident
 :mode: examples

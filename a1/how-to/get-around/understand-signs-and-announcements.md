@@ -125,7 +125,7 @@ Der Zug nach Leipzig {verb}`fällt` heute {verb}`aus`.
 :::
 
 :::{culture-note}
-On trams, buses and trains, the line number and the last stop tell you the direction. *Linie 5 Richtung Hauptbahnhof* is line 5 heading for the main station. The next stop is announced in the carriage and shown on the display.
+On trams and buses, the line number and the last stop tell you the direction. *Linie 5 Richtung Hauptbahnhof* is line 5 heading for the main station.
 :::
 
 :::{audio-examples}

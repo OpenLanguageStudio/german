@@ -114,10 +114,6 @@ After the facts comes the question about options. *Können Sie mich umbuchen?* i
 | {stack}`Ich brauche eine Bestätigung über die Verspätung. \| I need confirmation of the delay.` | *über* + accusative; the paper is needed for a claim |
 | {stack}`… wegen der Verspätung. \| … because of the delay.` | *wegen* + genitive: *der Verspätung*, *des Streiks* |
 
-:::{culture-note}
-In Germany, rail passengers can, as a rule, get part of the fare back after a long delay. The form is online or at the travel centre. Airlines have their own rules, so it helps to keep the boarding pass and the confirmation.
-:::
-
 :::{audio-examples}
 :track: b1/how-to/deal-with-travel-trouble-options
 :mode: examples

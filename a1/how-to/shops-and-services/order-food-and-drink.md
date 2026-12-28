@@ -248,7 +248,7 @@ Was {verb}`möchtest` {pronoun}`du` trinken?
 The staff's lines follow a restaurant visit, from the door to the dessert. The last two are counter questions from a café. *Was darf es sein?* is a set phrase for "What would you like?", heard at counters and tables alike.
 
 :::{culture-note}
-In a restaurant in Germany, staff come to the table to take the order. People catch their eye or say *Entschuldigung!* rather than waving or calling across the room.
+To get a waiter's attention, say *Entschuldigung!* rather than waving or calling across the room.
 :::
 
 :::{audio-examples}

@@ -39,10 +39,6 @@ After a {term}`clause` with *als*, the {term}`main clause` starts with its verb.
 : When I was little, we lived in a house with a garden.
 :::
 
-:::{culture-note}
-On the first day of school, children in Germany get a *Schultüte*, a big paper cone filled with sweets and small presents. Many adults remember theirs.
-:::
-
 :::{audio-examples}
 :track: a2/how-to/talk-about-your-childhood
 :mode: examples

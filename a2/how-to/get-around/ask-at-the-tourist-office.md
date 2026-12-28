@@ -121,10 +121,6 @@ Vielen Dank, das hilft mir sehr.
 | {stack}`Es gibt nur noch … \| There are only … left.` | *nur noch* means "only … left". |
 | {stack}`Schönen Aufenthalt! \| Enjoy your stay!` | You hear it as a goodbye at a tourist office or a hotel. |
 
-:::{culture-note}
-Most German towns have a *Touristeninformation*, often signed *Tourist-Information* or with a large *i*. Many sell tickets for tours and events. Some help to find a room. In spa and seaside towns, a hotel often gives its guests a *Gästekarte* (guest card), which can mean free buses or cheaper museum tickets.
-:::
-
 The staff often answer with the three facts a tour needs: the time, the meeting point and the price. *Am besten* turns a fact into advice. It counts as the first part of the sentence, so the verb follows it at once and *Sie* comes after the verb,
 
 :::{ol-examples}

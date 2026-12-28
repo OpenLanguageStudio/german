@@ -199,10 +199,6 @@ arun: Ich suche {article}`einen` leichten Laptop.
 
 with the adjective between *einen* and the noun.
 
-:::{culture-note}
-In many large electronics and furniture stores, customers look around alone and go to a staff member when they need help. A sign saying *Beratung* often marks the desk where staff give advice.
-:::
-
 :::{audio-examples}
 :track: a2/how-to/ask-for-advice-in-a-shop-staff
 :mode: examples

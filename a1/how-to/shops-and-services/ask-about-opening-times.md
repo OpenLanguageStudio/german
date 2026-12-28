@@ -183,10 +183,6 @@ Ist die Bibliothek am Samstag offen?
 
 Official times use the 24-hour clock, *bis achtzehn Uhr*. In speech the 12-hour clock is just as common. [Tell the time and day](#a1-how-to-tell-the-time-and-day) has the clock times.
 
-:::{culture-note}
-Shops in Germany are generally not allowed to open on Sundays and public holidays, though the exceptions differ from state to state. Shops in large stations, petrol stations and many bakeries often open for some hours anyway. In big cities a *Kiosk*, a small shop for drinks and basics, is often open late, and many are open on Sunday too.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/ask-about-opening-times-answers
 :mode: examples

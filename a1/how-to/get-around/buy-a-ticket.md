@@ -45,10 +45,6 @@ Ich hätte gern {article}`eine` Fahrkarte nach Hamburg.
 
 *Fahrkarte* and *Ticket* are both everyday German and *Fahrschein* is a word on many machines.
 
-:::{culture-note}
-In some cities, a paper ticket has to be stamped (*entwerten*) in a small machine on the platform or in the bus before the trip. Tickets from a machine or a phone are often valid at once. The ticket or the machine says which applies and an unstamped ticket that needed a stamp can count as no ticket.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/buy-a-ticket
 :mode: examples

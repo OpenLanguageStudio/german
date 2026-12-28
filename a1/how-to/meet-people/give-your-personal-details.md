@@ -212,10 +212,6 @@ Ich {verb}`fülle` das Formular {verb}`aus`.
 
 while *unterschreiben* stays in one piece.
 
-:::{culture-note}
-Under German law, a new address has to be registered at the citizens' office, the *Bürgeramt*. The deadline is short, currently two weeks. The registration form asks for most of the details on this page. In big cities, the appointment is often booked online, sometimes weeks ahead.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/give-your-personal-details-form
 :mode: examples

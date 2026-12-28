@@ -117,10 +117,6 @@ Ich {verb}`hole` das Paket für meine Schwester {verb}`ab`.
 : I'm collecting the parcel for my sister.
 :::
 
-:::{culture-note}
-In Germany, a parcel often waits in a *Paketshop*, a small shop that takes in parcels for the delivery firms. Take the card from your letterbox and an ID with you.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/send-a-letter-or-parcel-parcels
 :mode: examples

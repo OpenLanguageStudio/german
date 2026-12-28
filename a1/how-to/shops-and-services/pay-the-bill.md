@@ -5,7 +5,7 @@ skills: [a1-shops-and-services]
 myst:
   html_meta:
     description: "How to pay the bill in German: Wir würden gern zahlen, Zusammen oder getrennt? and Stimmt so, with the tip and paying by card or phone."
-    keywords: "pay the bill, wir würden gern zahlen, zusammen oder getrennt, stimmt so, tipping in germany, pay by card"
+    keywords: "pay the bill, wir würden gern zahlen, zusammen oder getrennt, stimmt so, pay by card"
     "property=og:title": "Pay the bill"
     "property=og:description": "How to pay the bill in German: Wir würden gern zahlen, Zusammen oder getrennt? and Stimmt so, with the tip and paying by card or phone."
     "property=og:type": "article"
@@ -129,10 +129,6 @@ You name the total with the tip and the staff take that amount. For a bill of �
 :presenters: sam
 {verb}`Machen` Sie fünfundzwanzig.
 : Make it twenty-five.
-:::
-
-:::{culture-note}
-Tipping in Germany is usual but not fixed. In a restaurant about five to ten percent is common. In a café or a bar, people often round up to the next euro or two. Service is not usually added to the bill.
 :::
 
 :::{audio-examples}

@@ -219,7 +219,7 @@ A landlord or an agent gives you the costs and the date, then asks about your wo
 | {stack}`Ich melde mich bis … bei Ihnen. \| I'll get back to you by …` | You often get the answer a few days later. |
 
 :::{culture-note}
-In Germany, a flat is often let without a kitchen, so *Ist die Küche dabei?* is a real question. Landlords often ask for a *Schufa-Auskunft*, a credit report, and recent payslips. In big cities, many other people may come to the same viewing.
+*Ist die Küche dabei?* is a real question, because a flat is often let without a kitchen. A credit report is a *Schufa-Auskunft*.
 :::
 
 :::{audio-examples}

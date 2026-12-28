@@ -120,7 +120,7 @@ Ich {verb}`wohne` {prep}`seit` acht Jahren in Berlin.
 :::
 
 :::{culture-note}
-Many people in Germany grew up somewhere else, so the answer to *Woher kommst du?* is often another German town or region, or another country. People often name the town they grew up in or the region, such as *aus Bayern* or *aus dem Ruhrgebiet*.
+The answer to *Woher kommst du?* can be a town, a region such as *aus Bayern* or *aus dem Ruhrgebiet*, or a country.
 :::
 
 :::{audio-examples}

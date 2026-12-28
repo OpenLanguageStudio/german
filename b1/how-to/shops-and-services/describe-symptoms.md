@@ -192,10 +192,6 @@ Die Tabletten {verb}`werden` vor dem Essen {verb}`genommen`.
 : The tablets are taken before eating.
 :::
 
-:::{culture-note}
-In Germany, the family doctor (*der Hausarzt*) often refers a patient to a specialist with an *Überweisung*. Outside practice hours, the number 116 117 usually reaches the medical on-call service. In an emergency the number is 112.
-:::
-
 :::{audio-examples}
 :track: b1/how-to/describe-symptoms-doctor
 :mode: examples

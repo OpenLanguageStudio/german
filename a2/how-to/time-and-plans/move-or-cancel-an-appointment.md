@@ -199,10 +199,6 @@ A practice or an office answers with a few set phrases. Most of them offer the n
 | {stack}`Danke, dass Sie Bescheid sagen. \| Thanks for letting us know.` | You hear it after you cancel. *Bescheid sagen* means "let someone know". |
 | {stack}`Dann streiche ich den Termin. \| Then I'll cancel the appointment.` | You hear it when your appointment is cancelled. *Streichen* means "cross out". |
 
-:::{culture-note}
-Many practices ask patients to cancel at least 24 hours before the appointment. Some charge a fee for an appointment missed without notice, so a short call helps even on the day itself.
-:::
-
 :::{audio-examples}
 :track: a2/how-to/move-or-cancel-an-appointment-practice
 :mode: examples
