@@ -16,7 +16,7 @@ myst:
 (a1-topics-on-a-train)=
 # On a train
 
-Max is on the train to Stuttgart to see his mother for Christmas. His suitcase is heavy, so he asks the woman next to him for help.
+Max is on the train to Stuttgart to see his mother for Christmas. He asks the woman in the next seat to help with his heavy suitcase.
 
 :::{audio-examples}
 :track: a1/topics/on-a-train
