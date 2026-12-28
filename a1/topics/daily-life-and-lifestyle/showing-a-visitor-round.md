@@ -67,7 +67,7 @@ deniz: Ja, bitte. Tee ist gut.
 - *Wie viele Zimmer hat sie?* asks the size. *Drei Zimmer. Wir sind eine WG.* answers it.
 - *Sie ist klein, aber hell.* says what the kitchen is like with *sein* and two adjectives.
 - *Gibt es auch einen Balkon?* asks what there is. *Ja, dort hinten. Aber die Straße ist laut.* answers with a place and a flaw.
-- *Das Zimmer gefällt mir.* says it with the room first.
+- *Das Zimmer gefällt mir.* says that Deniz likes the room. The room comes first and *gefällt* agrees with it.
 
 ## Related articles
 
