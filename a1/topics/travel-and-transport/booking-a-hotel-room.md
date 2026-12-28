@@ -3,7 +3,7 @@ target-title: "Ein Hotelzimmer buchen"
 how-to:
   - /a1/how-to/shops-and-services/book-a-room.md
   - /a1/how-to/meet-people/spell-names-and-words-aloud.md
-skills: [a1-everyday-words, a1-meet-people]
+skills: [a1-shops-and-services, a1-meet-people]
 tags: [travel, phone calls, formal]
 myst:
   html_meta:
