@@ -16,7 +16,7 @@ myst:
 (a1-topics-at-a-ticket-machine)=
 # At a ticket machine
 
-Arun wants a single ticket from the machine at a station. Tobias, who knows the machine, helps him choose the ticket and pay.
+Arun wants a single ticket from the machine at a station, but the German words on the screen are new to him. His colleague Tobias helps him choose the ticket and pay.
 
 :::{audio-examples}
 :track: a1/topics/at-a-ticket-machine
@@ -26,8 +26,8 @@ Arun wants a single ticket from the machine at a station. Tobias, who knows the 
 :presenters: arun, tobias
 :tags: travel, shopping
 
-arun: Tobias, kannst du mir helfen? Ich verstehe den Automaten nicht.
-: Tobias, can you help me? I don't understand the machine.
+arun: Tobias, kannst du mir helfen? Ich verstehe die Wörter hier nicht.
+: Tobias, can you help me? I don't understand the words here.
 tobias: Klar. Wohin willst du fahren?
 : Sure. Where do you want to go?
 arun: Zum Hauptbahnhof. Nur eine Fahrt.
@@ -58,10 +58,10 @@ arun: Ich übe zu Hause.
 
 ## What to listen for
 
-- *Wohin willst du fahren?* is the machine's first question. Arun answers with the place and the number of journeys: *Zum Hauptbahnhof. Nur eine Fahrt.*
+- Tobias asks *Wohin willst du fahren?* first. Arun answers with the place and the number of journeys: *Zum Hauptbahnhof. Nur eine Fahrt.*
 - *Einzelfahrschein* is the button for one journey. *Drei Euro fünfzig* is the price on the screen.
 - *Kann ich hier mit Karte zahlen?* is answered with *Ja, der Automat nimmt Karten.*
-- Arun and Tobias are colleagues and say *du*, so Arun asks *Kannst du mir helfen?*
+- Arun and Tobias are colleagues. They say *du* to each other, as in *Kannst du mir helfen?*
 
 ## Related articles
 
