@@ -3,7 +3,7 @@ target-title: "Das Vorstellungsgespräch"
 how-to:
   - /a1/how-to/talk-about-your-life/say-what-you-can-do.md
 skills: [a1-talk-about-life]
-tags: [work, personal details, formal]
+tags: [work, personal details]
 myst:
   html_meta:
     description: "A1 German situation: Lana talks to Sarah Neumann about a summer job at her practice and says what she can and cannot do yet."
@@ -24,7 +24,7 @@ Lana is sixteen and wants to work at Sarah's practice in the summer. Sarah talks
 :title-en: Job interview
 :mode: dialogue
 :presenters: sarah, lana
-:tags: work, personal details, formal
+:tags: work, personal details
 
 sarah: Hallo, Lana. Komm rein.
 : Hello, Lana. Come in.
@@ -50,14 +50,10 @@ lana: Ja, sehr gut. Blut abnehmen kann ich noch nicht.
 
 sarah: Das musst du auch nicht. Kannst du um acht anfangen?
 : You don't have to. Can you start at eight?
-lana: Ja. Aber am Samstag kann ich leider nicht.
-: Yes. But unfortunately I can't on Saturday.
-sarah: Warum nicht?
-: Why not?
-lana: Da habe ich Fußball.
-: I have football then.
-sarah: Kein Problem. Dann sehen wir uns im Sommer.
-: No problem. Then we'll see each other in the summer.
+lana: Ja, das geht.
+: Yes, that works.
+sarah: Gut. Dann sehen wir uns im Sommer.
+: Good. Then we'll see each other in the summer.
 lana: Danke, Frau Neumann! Auf Wiedersehen.
 : Thank you, Ms Neumann! Goodbye.
 :::
@@ -67,7 +63,6 @@ lana: Danke, Frau Neumann! Auf Wiedersehen.
 - *Was kannst du gut?* is answered with *Ich kann gut zuhören.*, with the skill at the end.
 - *Ich kann Arabisch und Englisch.* names languages with *kann* and no second verb.
 - *Blut abnehmen kann ich noch nicht.* says *noch nicht* for something she cannot do yet.
-- *Aber am Samstag kann ich leider nicht.* is a polite no with *leider*.
 
 ## Related articles
 

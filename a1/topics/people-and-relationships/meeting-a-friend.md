@@ -21,7 +21,7 @@ Roman phones his friend Tobias on Thursday. The two say few words and still fix 
 :::{audio-examples}
 :track: a1/topics/meeting-a-friend
 :title: Ein Treffen mit Tobias
-:title-en: Meeting Tobias
+:title-en: Meeting a friend
 :mode: dialogue
 :presenters: roman, tobias
 :tags: appointments, time and dates

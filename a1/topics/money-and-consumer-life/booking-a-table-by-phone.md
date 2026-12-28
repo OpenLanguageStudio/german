@@ -54,8 +54,8 @@ roman: Ja, genau.
 : Yes, exactly.
 lukas: Und Ihre Telefonnummer, bitte?
 : And your phone number, please?
-roman: Null eins sieben sechs, drei vier fünf, acht neun.
-: Zero one seven six, three four five, eight nine.
+roman: Null eins sieben zwei, vier vier null, sieben eins eins.
+: Zero one seven two, four four zero, seven one one.
 lukas: Danke. Also Samstag um sieben, vier Personen. Bis Samstag!
 : Thanks. So Saturday at seven, four people. See you Saturday!
 roman: Danke, bis Samstag!
@@ -67,7 +67,7 @@ roman: Danke, bis Samstag!
 - *Für Samstag, um sieben.* answers *Für wann?* with the day and then the time.
 - *Für vier Personen.* answers *Für wie viele Personen?* with a number.
 - *Können Sie das bitte buchstabieren?* asks for the name letter by letter. Roman answers with the letters of *Petrenko*. *Ist das richtig?* checks them back.
-- The phone number comes in short groups of digits: *null eins sieben sechs, drei vier fünf, acht neun*.
+- The phone number comes in short groups of digits: *null eins sieben zwei, vier vier null, sieben eins eins*.
 
 ## Related articles
 

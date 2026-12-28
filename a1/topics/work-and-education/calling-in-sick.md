@@ -2,6 +2,7 @@
 target-title: "Ich bin krank"
 how-to:
   - /a1/how-to/talk-about-your-life/say-how-you-feel.md
+  - /a1/how-to/get-things-done/make-a-phone-call.md
 skills: [a1-talk-about-life]
 tags: [health, phone calls, work]
 myst:

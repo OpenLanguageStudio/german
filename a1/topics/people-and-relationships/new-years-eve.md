@@ -21,7 +21,7 @@ Lina, Tobias and her daughter Lana wait for midnight at home in Neukölln. They 
 :::{audio-examples}
 :track: a1/topics/new-years-eve
 :title: Silvester zu Hause
-:title-en: New Year's Eve at home
+:title-en: New Year's Eve
 :mode: dialogue
 :presenters: lana, lina, tobias
 :tags: celebrations, greetings

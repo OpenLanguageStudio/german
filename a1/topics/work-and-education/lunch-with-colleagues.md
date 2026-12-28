@@ -23,48 +23,48 @@ Roman has brought his photos to the newspaper. He and Julia eat together in the 
 :title: Mittagessen mit den Kollegen
 :title-en: Lunch with colleagues
 :mode: dialogue
-:presenters: julia, roman
+:presenters: emilia, roman
 :tags: daily routine, time and dates, work
 
-julia: Hallo Roman! Hier ist noch ein Platz.
+emilia: Hallo Roman! Hier ist noch ein Platz.
 : Hello Roman! There's a seat here.
 roman: Danke, Julia. Wie ist das Essen heute?
 : Thanks, Julia. How's the food today?
-julia: Gut! Ich esse jeden Tag um halb eins hier.
+emilia: Gut! Ich esse jeden Tag um halb eins hier.
 : Good! I eat here every day at half past twelve.
 roman: Du arbeitest viel. Wann beginnt dein Tag?
 : You work a lot. When does your day begin?
 
-julia: Zuerst mache ich um sechs Yoga.
+emilia: Zuerst mache ich um sechs Yoga.
 : First I do yoga at six.
 roman: Und dann?
 : And then?
-julia: Dann fahre ich mit dem Fahrrad ins Büro.
+emilia: Dann fahre ich mit dem Fahrrad ins Büro.
 : Then I cycle to the office.
 roman: Auch bei Regen?
 : Even in the rain?
-julia: Ja, bei jedem Wetter! Und du?
+emilia: Ja, bei jedem Wetter! Und du?
 : Yes, in any weather! And you?
 roman: Ich stehe um fünf auf. Dann gehe ich zum See.
 : I get up at five. Then I go to the lake.
-julia: Um fünf! Und dann?
+emilia: Um fünf! Und dann?
 : At five! And then?
-roman: Danach fotografiere ich bis acht. Später komme ich ins Büro.
-: After that I take photos until eight. Later I come to the office.
+roman: Danach fotografiere ich bis acht. Später arbeite ich am Computer.
+: After that I take photos until eight. Later I work at the computer.
 
-julia: Und am Abend?
+emilia: Und am Abend?
 : And in the evening?
 roman: Zu Hause arbeite ich mit meinen Filmen.
 : At home I work with my films.
-julia: Und dann?
+emilia: Und dann?
 : And then?
 roman: Dann rufe ich meine Mutter an.
 : Then I call my mother.
-julia: Das ist nett.
+emilia: Das ist nett.
 : That's nice.
 roman: Nein, sie ruft immer zuerst an!
 : No, she always calls first!
-julia: Es ist schon eins. Ich habe um zwei ein Treffen.
+emilia: Es ist schon eins. Ich habe um zwei ein Treffen.
 : It's already one o'clock. I have a meeting at two.
 roman: Dann zeige ich dir schnell die Fotos.
 : Then I'll quickly show you the photos.
@@ -74,7 +74,7 @@ roman: Dann zeige ich dir schnell die Fotos.
 
 - *Zuerst mache ich um sechs Yoga. Dann fahre ich mit dem Fahrrad ins Büro.* puts the morning in order with *zuerst* and *dann*.
 - *Ich stehe um fünf auf.* is a [separable verb](#a1-grammar-verbs-trennbare-verben) with *auf* at the end.
-- *Danach fotografiere ich bis acht. Später komme ich ins Büro.* carries on with *danach* and *später*.
+- *Danach fotografiere ich bis acht. Später arbeite ich am Computer.* carries on with *danach* and *später*.
 - *Dann rufe ich meine Mutter an.* closes the day with another separable verb, *anrufen*.
 
 ## Related articles

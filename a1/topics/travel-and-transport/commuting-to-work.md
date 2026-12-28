@@ -23,38 +23,38 @@ On the U-Bahn platform Julia meets her brother Lukas by chance. Her bike is brok
 :title: Auf dem Weg zur Arbeit
 :title-en: Commuting to work
 :mode: dialogue
-:presenters: lukas, julia
+:presenters: lukas, emilia
 :tags: travel, directions, work
 
 lukas: Julia? Du hier? Wo ist dein Fahrrad?
 : Julia? You here? Where's your bike?
-julia: Kaputt. Heute fahre ich mit der U-Bahn.
+emilia: Kaputt. Heute fahre ich mit der U-Bahn.
 : Broken. Today I'm taking the U-Bahn.
 lukas: Ach so! Ich fahre jeden Tag mit der U-Bahn.
 : Oh, I see! I take the U-Bahn every day.
-julia: Gut. Dann sag mir: Muss ich umsteigen?
+emilia: Gut. Dann sag mir: Muss ich umsteigen?
 : Good. Then tell me: do I have to change?
 
 lukas: Ja, nach drei Stationen. Ich steige auch dort um.
 : Yes, after three stops. I'm changing there too.
-julia: Super. Wann fährt die nächste Bahn?
+emilia: Super. Wann fährt die nächste Bahn?
 : Great. When is the next train?
 lukas: In zwei Minuten. Aber sie hat vier Minuten Verspätung.
 : In two minutes. But it's four minutes late.
-julia: Typisch! Mit dem Fahrrad bin ich nie zu spät.
+emilia: Typisch! Mit dem Fahrrad bin ich nie zu spät.
 : Typical! On my bike I'm never late.
 
 lukas: Wie lange fährst du sonst?
 : How long do you usually take?
-julia: Zwanzig Minuten. Und du?
+emilia: Zwanzig Minuten. Und du?
 : Twenty minutes. And you?
 lukas: Dreißig. Aber ich höre Musik.
 : Thirty. But I listen to music.
-julia: Da kommt sie!
+emilia: Da kommt sie!
 : Here it comes!
 lukas: Los, einsteigen!
 : Come on, get on!
-julia: Danke, kleiner Bruder!
+emilia: Danke, kleiner Bruder!
 : Thanks, little brother!
 :::
 

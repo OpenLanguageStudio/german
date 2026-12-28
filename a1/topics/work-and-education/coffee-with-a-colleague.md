@@ -51,8 +51,8 @@ lina: Lieber nicht. Nur wir zwei!
 : I'd rather not. Just the two of us!
 sarah: Ha! Okay. Ich suche einen Film.
 : Ha! Okay. I'll find a film.
-lina: Aber keinen traurigen Film, bitte.
-: But not a sad film, please.
+lina: Aber bitte eine Komödie!
+: But a comedy, please!
 :::
 
 ## What to listen for

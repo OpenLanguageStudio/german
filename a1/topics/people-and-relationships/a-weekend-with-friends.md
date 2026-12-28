@@ -22,7 +22,7 @@ On Friday afternoon Sam and Lukas sit next to each other at work. They plan a ba
 :::{audio-examples}
 :track: a1/topics/a-weekend-with-friends
 :title: Ein Wochenende mit Freunden
-:title-en: A weekend with friends
+:title-en: Weekend with friends
 :mode: dialogue
 :presenters: sam, lukas
 :tags: plans and invitations, leisure

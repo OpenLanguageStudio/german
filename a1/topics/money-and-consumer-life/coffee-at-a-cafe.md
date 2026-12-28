@@ -8,7 +8,7 @@ tags: [food and drink, politeness]
 myst:
   html_meta:
     description: "A1 German situation: Julia orders a cappuccino and a piece of apple cake from Deniz, the barista, and pays in cash with a small tip."
-    keywords: "coffee at a café, ich hätte gern einen cappuccino, für hier oder zum mitnehmen, bar oder mit karte, machen sie sieben"
+    keywords: "coffee at a café, ich hätte gern einen cappuccino, bar oder mit karte, machen sie sieben"
     "property=og:title": "Coffee at a café"
     "property=og:description": "A1 German situation: Julia orders a cappuccino and a piece of apple cake from Deniz, the barista, and pays in cash with a small tip."
     "property=og:type": "article"
@@ -31,10 +31,6 @@ deniz: Guten Morgen! Was darf es sein?
 : Good morning! What can I get you?
 emilia: Guten Morgen! Ich hätte gern einen Cappuccino.
 : Good morning! I'd like a cappuccino.
-deniz: Für hier oder zum Mitnehmen?
-: To have here or to take away?
-emilia: Für hier, bitte.
-: To have here, please.
 deniz: Gern. Sonst noch etwas?
 : Of course. Anything else?
 emilia: Ja, ein Stück Kuchen, bitte. Was haben Sie?
@@ -59,7 +55,6 @@ emilia: Danke, gleichfalls!
 ## What to listen for
 
 - *Was darf es sein?* is Deniz's first question and *Ich hätte gern einen Cappuccino.* answers it.
-- *Für hier oder zum Mitnehmen?* is answered with *Für hier, bitte.*
 - *Dann nehme ich den Apfelkuchen.* chooses the cake with *den*. *Der Apfelkuchen* is {term}`masculine`. After *nehmen* a masculine *der* becomes *den* (the [accusative](#a1-grammar-cases-akkusativ)).
 - *Bar oder mit Karte?* is answered with *Bar, bitte.* and *Machen Sie sieben.* names the total with the tip: six euros forty becomes seven.
 

@@ -9,20 +9,20 @@ myst:
   html_meta:
     description: "A1 German situation: Max meets Julia's mother Maria for the first time at Sunday lunch. He is introduced, brings flowers and talks about his family."
     keywords: "meeting a partner's parents, das ist meine mutter, freut mich, meine eltern wohnen, ich habe eine schwester, wir sagen du"
-    "property=og:title": "Meeting a partner's parents"
+    "property=og:title": "Meeting a partner's mother"
     "property=og:description": "A1 German situation: Max meets Julia's mother Maria for the first time at Sunday lunch. He is introduced, brings flowers and talks about his family."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-topics-meeting-a-partners-parents)=
-# Meeting a partner's parents
+# Meeting a partner's mother
 
 Max comes to Sunday lunch at Maria's flat in Schöneberg. It is the first time he meets the mother of his partner Julia. He has brought flowers.
 
 :::{audio-examples}
 :track: a1/topics/meeting-a-partners-parents
 :title: Zu Besuch bei Julias Mutter
-:title-en: Visiting Julia's mother
+:title-en: Meeting a partner's mother
 :mode: dialogue
 :presenters: emilia, max, maria
 :tags: family, introductions

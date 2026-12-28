@@ -22,7 +22,7 @@ Deniz and Lukas want to skate on Tempelhofer Feld. They check the weather, pick 
 :::{audio-examples}
 :track: a1/topics/planning-a-day-out
 :title: Ein Tag draußen
-:title-en: A day outside
+:title-en: Planning a day out
 :mode: dialogue
 :presenters: lukas, deniz
 :tags: weather, plans and invitations
