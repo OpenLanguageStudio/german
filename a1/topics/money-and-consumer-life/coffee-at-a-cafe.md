@@ -17,7 +17,7 @@ myst:
 (a1-topics-coffee-at-a-cafe)=
 # Coffee at a café
 
-Julia has a cappuccino and a piece of cake at the café where Deniz works as a barista. He asks the questions and she answers them.
+Julia has a cappuccino and a piece of cake at the café where Deniz works as a barista. She pays in cash and adds a small tip.
 
 :::{audio-examples}
 :track: a1/topics/coffee-at-a-cafe
@@ -58,9 +58,9 @@ emilia: Danke, gleichfalls!
 
 ## What to listen for
 
-- *Was darf es sein?* is the first question at the counter and *Ich hätte gern einen Cappuccino.* answers it.
+- *Was darf es sein?* is Deniz's first question and *Ich hätte gern einen Cappuccino.* answers it.
 - *Für hier oder zum Mitnehmen?* is answered with *Für hier, bitte.*
-- *Dann nehme ich den Apfelkuchen.* chooses the cake with *den*, because *der Apfelkuchen* is {term}`masculine`.
+- *Dann nehme ich den Apfelkuchen.* chooses the cake with *den*. *Der Apfelkuchen* is {term}`masculine`. After *nehmen* a masculine *der* becomes *den* (the [accusative](#a1-grammar-cases-akkusativ)).
 - *Bar oder mit Karte?* is answered with *Bar, bitte.* and *Machen Sie sieben.* names the total with the tip: six euros forty becomes seven.
 
 ## Related articles
