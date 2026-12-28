@@ -6,17 +6,17 @@ skills: [a1-shops-and-services]
 tags: [post, shopping]
 myst:
   html_meta:
-    description: "A1 German situation: Julia sends a letter to her aunt in Breslau and buys stamps for two postcards. She asks the price and where the sender goes."
+    description: "A1 German situation: Julia sends a letter to her aunt in Breslau and buys stamps for two postcards. She asks the price and where the sender's address goes."
     keywords: "at the post office, ich möchte diesen brief nach polen schicken, briefmarken für postkarten, wo ist hier der briefkasten"
     "property=og:title": "At the post office"
-    "property=og:description": "A1 German situation: Julia sends a letter to her aunt in Breslau and buys stamps for two postcards. She asks the price and where the sender goes."
+    "property=og:description": "A1 German situation: Julia sends a letter to her aunt in Breslau and buys stamps for two postcards. She asks the price and where the sender's address goes."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-topics-at-the-post-office)=
 # At the post office
 
-Julia wants to send a letter to her aunt in Breslau. At the counter Tobias sells her the stamp. She buys two more for postcards to Italy.
+Julia wants to send a letter to her aunt in Breslau. At the counter Tobias sells her the stamp and two more for postcards to Italy.
 
 :::{audio-examples}
 :track: a1/topics/at-the-post-office
