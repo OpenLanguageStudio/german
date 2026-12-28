@@ -18,13 +18,6 @@ German signs and announcements say very little: a word or two on a door, one fix
 
 These phrases are for reading and listening, not for saying. Nobody expects you to say *Zurückbleiben, bitte!* (stand back, please). You only step back when you hear it. Spot the one word that carries the message, such as the platform number or *verboten* (not allowed). Let the rest go by.
 
-:::{admonition} When to use it
-:class: note
-- [Closed shop door](#a1-topics-closed-shop-door)
-- [At the station](#a1-topics-at-the-station)
-- [On the U-Bahn](#a1-topics-on-the-u-bahn)
-:::
-
 ## Reading signs on doors and in shops
 
 | Phrase | Notes |

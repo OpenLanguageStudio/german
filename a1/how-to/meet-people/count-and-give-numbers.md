@@ -18,14 +18,6 @@ You can count to a hundred in German with about twenty words and one pattern. Yo
 
 The teens are built as in English: *dreizehn* is "three-ten", like *thirteen*. From 21, English puts the ten first and German does not. *Dreiundzwanzig* is "three-and-twenty", where English says *twenty-three*.
 
-:::{admonition} When to use it
-:class: note
-- [Registering at the doctor's](#a1-topics-registering-at-the-doctors)
-- [Booking a table by phone](#a1-topics-booking-a-table-by-phone)
-- [Waiting at the bus stop](#a1-topics-at-the-bus-stop)
-- [Small talk with a neighbour](#a1-topics-small-talk-with-a-neighbour)
-:::
-
 ## Counting to a hundred
 
 To count in German, start with 0 to 12. Each of these numbers is its own word. The teens add *zehn* to the unit and most tens end in *-zig*.

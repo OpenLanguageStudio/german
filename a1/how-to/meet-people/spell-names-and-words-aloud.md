@@ -18,14 +18,6 @@ You often have to spell your name aloud at reception desks and on the phone, som
 
 To spell a name in German, say the letters one by one. Also name what one letter cannot show: a double letter or an {term}`umlaut` (the two dots on *ä*, *ö* and *ü*). The question that starts it all is *Wie schreibt man das?* (how is that written?).
 
-:::{admonition} When to use it
-:class: note
-- [Registering at the doctor's](#a1-topics-registering-at-the-doctors)
-- [Booking a table by phone](#a1-topics-booking-a-table-by-phone)
-- [Meeting a new colleague](#a1-topics-meeting-a-new-colleague)
-- [Booking a hotel room](#a1-topics-booking-a-hotel-room)
-:::
-
 ## Saying the letters
 
 Most consonants sound close to English. The vowels do not. A few consonants catch English speakers out.
