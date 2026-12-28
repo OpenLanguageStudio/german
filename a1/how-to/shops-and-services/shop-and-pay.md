@@ -18,13 +18,6 @@ When you shop in German, the exchange is short: what something costs, how much y
 
 Who leads changes along the way. At the counter you ask about prices and order, with *Ich hätte gern …* or *Ich nehme …*. At the till the staff ask the questions. You only have to answer them, mostly with a word or two.
 
-:::{admonition} When to use it
-:class: note
-- [Weekly market](#a1-topics-at-the-market)
-- [Rolls at the bakery](#a1-topics-at-a-bakery)
-- [Supermarket till](#a1-topics-at-the-supermarket)
-:::
-
 ## Buying at the counter
 
 | Phrase | Notes |

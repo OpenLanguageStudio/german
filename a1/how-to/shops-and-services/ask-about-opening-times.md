@@ -18,12 +18,6 @@ When you ask about opening times in German, a short question is enough, in a sho
 
 There are two ways to ask. *Wann haben Sie geöffnet?* asks about the hours. *Wann machen Sie auf?* asks about the moment the doors open and *Wann machen Sie zu?* about the moment they close. Both work everywhere.
 
-:::{admonition} When to use it
-:class: note
-- [Hours at the pharmacy](#a1-topics-at-the-pharmacy)
-- [Sunday at the kiosk](#a1-topics-at-a-kiosk)
-:::
-
 ## Asking a shop
 
 | Phrase | Notes |
