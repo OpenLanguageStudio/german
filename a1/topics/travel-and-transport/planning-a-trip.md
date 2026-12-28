@@ -6,10 +6,10 @@ skills: [a1-talk-about-life]
 tags: [travel, opinions, plans and invitations]
 myst:
   html_meta:
-    description: "A1 German situation: Julia and her brother Lukas plan a trip to see their aunt in Breslau. Julia wants the train, Lukas says it takes too long."
+    description: "A1 German situation: Julia and her brother Lukas plan a trip to see their aunt in Breslau. Julia wants the train but Lukas says it takes too long."
     keywords: "eine reise planen, ich finde, mit dem zug, was meinst du, das finde ich nicht lang, stimmt"
     "property=og:title": "Planning a trip"
-    "property=og:description": "A1 German situation: Julia and her brother Lukas plan a trip to see their aunt in Breslau. Julia wants the train, Lukas says it takes too long."
+    "property=og:description": "A1 German situation: Julia and her brother Lukas plan a trip to see their aunt in Breslau. Julia wants the train but Lukas says it takes too long."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
@@ -34,8 +34,8 @@ emilia: Ich finde, wir fahren mit dem Zug.
 : I think we should go by train.
 lukas: Mit dem Zug? Wie lange dauert das?
 : By train? How long does that take?
-emilia: Etwa sechs Stunden. Das finde ich nicht lang.
-: About six hours. I don't think that's long.
+emilia: Etwa fünf Stunden. Das finde ich nicht lang.
+: About five hours. I don't think that's long.
 
 lukas: Ich finde das lang. Fliegen ist schneller.
 : I think that's long. Flying is faster.
@@ -61,7 +61,7 @@ lukas: Und ich kaufe die Snacks.
 ## What to listen for
 
 - *Ich finde, wir fahren mit dem Zug.* gives an opinion with a whole sentence after *finde*.
-- *Das finde ich nicht lang.* and *Ich finde das lang.* are two opinions about the same six hours.
+- *Das finde ich nicht lang.* and *Ich finde das lang.* are two opinions about the same five hours.
 - *Stimmt.* agrees with *Ich fliege nicht.* *Was meinst du?* asks the other for an opinion.
 - *Mama findet die Idee toll.* tells what a third person thinks. The plan is settled.
 
