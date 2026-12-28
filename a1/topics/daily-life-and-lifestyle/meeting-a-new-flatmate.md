@@ -16,7 +16,7 @@ myst:
 (a1-topics-meeting-a-new-flatmate)=
 # Meeting a new flatmate
 
-Deniz carries his last box into Max's shared flat in Neukölln. The two friends are flatmates from today, so they check who can do what in the kitchen.
+Deniz carries his last box into Max's shared flat in Neukölln. From today the two friends share a flat. First they check who can do what in the kitchen.
 
 :::{audio-examples}
 :track: a1/topics/meeting-a-new-flatmate
