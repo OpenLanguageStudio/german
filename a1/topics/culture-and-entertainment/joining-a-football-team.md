@@ -6,10 +6,10 @@ skills: [a1-talk-about-life]
 tags: [modal verb, leisure]
 myst:
   html_meta:
-    description: "A1 German situation: Lukas brings Deniz to his Sunday football team. Sam asks what Deniz can do, and Deniz answers with ein bisschen, noch nicht and sehr gut."
+    description: "A1 German situation: Lukas brings Deniz to his Sunday football team. Sam asks what Deniz can do, and Deniz answers with nicht so gut, noch nicht and sehr gut."
     keywords: "joining a football team, kannst du gut fußball spielen, ich kann schnell laufen, noch nicht, sehr gut"
     "property=og:title": "Joining a football team"
-    "property=og:description": "A1 German situation: Lukas brings Deniz to his Sunday football team. Sam asks what Deniz can do, and Deniz answers with ein bisschen, noch nicht and sehr gut."
+    "property=og:description": "A1 German situation: Lukas brings Deniz to his Sunday football team. Sam asks what Deniz can do, and Deniz answers with nicht so gut, noch nicht and sehr gut."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
