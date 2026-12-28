@@ -18,13 +18,6 @@ When you describe your home in German, you use three verbs. *Haben* counts the r
 
 German counts only the living room and the bedrooms as *Zimmer*. *Meine Wohnung hat zwei Zimmer* usually means a living room and one bedroom, plus a kitchen and a bathroom. Such a flat is a *Zweizimmerwohnung*, a two-room flat.
 
-:::{admonition} When to use it
-:class: note
-- [Showing a visitor round](#a1-topics-showing-a-visitor-round)
-- [Looking for a flatmate](#a1-topics-looking-for-a-flatmate)
-- [Flat viewing](#a1-topics-flat-viewing)
-:::
-
 ## Size & rooms
 
 | Phrase | Notes |
