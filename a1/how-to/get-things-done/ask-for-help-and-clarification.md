@@ -18,13 +18,6 @@ When a conversation runs too fast or a word is new, ask for clarification. *Wie 
 
 Don't nod along. A clear signal and a short request work better, because a missed time or name only causes trouble later. Most people are glad to slow down once they know you have a problem.
 
-:::{admonition} When to use it
-:class: note
-- [Evening German course](#a1-topics-evening-german-course)
-- [At the citizens' office](#a1-topics-at-the-citizens-office)
-- [Coffee at a café](#a1-topics-coffee-at-a-cafe)
-:::
-
 ## Asking for a repeat
 
 | Phrase | Notes |

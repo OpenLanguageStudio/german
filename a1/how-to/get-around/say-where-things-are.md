@@ -18,13 +18,6 @@ To say where things are in German, start with one question, *Wo ist …?* You an
 
 A place phrase is a small word for the position, such as *auf* (on) or *neben* (next to), and then the thing with its article. Learn the phrases whole, as ready-made pieces. Your answer is often the phrase alone, with no full sentence around it.
 
-:::{admonition} When to use it
-:class: note
-- [Searching the flat](#a1-topics-searching-the-flat)
-- [Dinner at a friend's home](#a1-topics-dinner-at-a-friends-home)
-- [Showing a visitor round](#a1-topics-showing-a-visitor-round)
-:::
-
 ## Finding things at home
 
 | Phrase | Notes |

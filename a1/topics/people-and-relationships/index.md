@@ -10,6 +10,7 @@ Family, friends, introductions and where people come from.
 ```{toctree}
 :maxdepth: 1
 :hidden:
+:caption: Word packs
 
 countries-and-languages/index
 family-1
@@ -40,3 +41,11 @@ Parents, children, grandparents and the rest of the family.
 Name, address, birthday and the words on a form.
 :::
 ::::
+
+```{toctree}
+:maxdepth: 1
+:caption: Situations
+
+birthday-party
+meeting-the-neighbours
+```

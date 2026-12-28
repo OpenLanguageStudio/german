@@ -18,13 +18,6 @@ myst:
 
 Two of these words do two jobs. *Bitte* means "please" and it is also the usual reply to *Danke*, the German "you're welcome". *Entschuldigung* says sorry for something small and it also opens a question to a stranger. Use *Tut mir leid* for real regret.
 
-:::{admonition} When to use it
-:class: note
-- [Shopping for clothes](#a1-topics-shopping-for-clothes)
-- [Birthday party](#a1-topics-birthday-party)
-- [On the U-Bahn](#a1-topics-on-the-u-bahn)
-:::
-
 ## Thanking and replying
 
 | Phrase | Notes |

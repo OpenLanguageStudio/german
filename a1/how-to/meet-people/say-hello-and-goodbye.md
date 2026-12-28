@@ -18,14 +18,6 @@ Greetings open almost every exchange in Germany, at a bakery counter as much as 
 
 Use *Guten Tag* and *Auf Wiedersehen* at offices, at doctors and at first meetings, where you say *Sie*. Use *Hallo* and *Tschüss* with friends and family. In shops and cafés you hear them with *Sie* too. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers that choice in full.
 
-:::{admonition} When to use it
-:class: note
-- [Lunch at a bakery](#a1-topics-at-a-bakery)
-- [At the doctor's](#a1-topics-at-the-doctors)
-- [Meeting the neighbours](#a1-topics-meeting-the-neighbours)
-- [Dinner at a friend's home](#a1-topics-dinner-at-a-friends-home)
-:::
-
 ## Greetings with *Sie*
 
 :::{subtitle} Begrüßung mit „Sie“

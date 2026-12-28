@@ -18,13 +18,6 @@ When you tell the time in German, you start with *Wie spät ist es?* The answer 
 
 Each kind of time takes its own small word in front. *Um* goes before a clock time, *am* before a day or a date, and *im* before a month or a season. These are the [temporal prepositions](#a1-grammar-prepositions-temporale-praepositionen) and saying a time or a day is mostly a matter of choosing the right one.
 
-:::{admonition} When to use it
-:class: note
-- [Asking the time in the street](#a1-topics-asking-the-time-in-the-street)
-- [At the station](#a1-topics-at-the-station)
-- [Birthday party](#a1-topics-birthday-party)
-:::
-
 ## Asking and telling the time
 
 | Phrase | Notes |

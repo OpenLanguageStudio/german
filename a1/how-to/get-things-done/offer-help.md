@@ -18,13 +18,6 @@ When you offer help in German, start with *Kann ich Ihnen helfen?* To offer one 
 
 You can offer help with a job, such as a heavy bag, or offer a thing, such as a drink or a seat. For help, use *helfen* and *sollen*. For things, use *Möchten Sie …?*, the same polite *möchten* as in [ordering food and drink](#a1-how-to-order-food-and-drink).
 
-:::{admonition} When to use it
-:class: note
-- [Meeting the neighbours](#a1-topics-meeting-the-neighbours)
-- [On a train](#a1-topics-on-a-train)
-- [Dinner at a friend's home](#a1-topics-dinner-at-a-friends-home)
-:::
-
 ## Offering help
 
 | Phrase | Notes |

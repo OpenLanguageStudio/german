@@ -18,13 +18,6 @@ When you are learning German, almost every conversation turns to it. People ask 
 
 The answers use a few verbs that every learner knows: *lernen* (learn), *machen* (do), *sprechen* (speak) and *verstehen* (understand). How long takes *seit* with the present tense, as in *Ich lerne seit drei Monaten Deutsch*. A course takes *machen*, so in a class you say *Ich mache einen Deutschkurs*.
 
-:::{admonition} When to use it
-:class: note
-- [Evening German course](#a1-topics-evening-german-course)
-- [Meeting the neighbours](#a1-topics-meeting-the-neighbours)
-- [Signing up for a course](#a1-topics-signing-up-for-a-course)
-:::
-
 ## Saying how long & where
 
 | Phrase | Notes |

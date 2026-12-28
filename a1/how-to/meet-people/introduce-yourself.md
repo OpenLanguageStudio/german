@@ -18,13 +18,6 @@ When you introduce yourself in German, you give your name, where you're from and
 
 Who you're talking to decides the questions. Use the formal *Sie* with adults you meet for the first time, with staff in offices and shops, and with new colleagues. Use the informal *du* with friends, family, children and the other people on your course. What you say about yourself stays the same either way. [Choose between du and Sie](#a1-how-to-choose-between-du-and-sie) covers the choice in full.
 
-:::{admonition} When to use it
-:class: note
-- [Evening German course](#a1-topics-evening-german-course)
-- [First day at a new job](#a1-topics-first-day-at-a-new-job)
-- [Birthday party](#a1-topics-birthday-party)
-:::
-
 ## Name, origin and home
 
 | Phrase | Notes |
