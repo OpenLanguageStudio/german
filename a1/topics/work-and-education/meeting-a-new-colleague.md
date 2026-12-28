@@ -6,10 +6,10 @@ skills: [a1-meet-people]
 tags: [introductions, work, personal details]
 myst:
   html_meta:
-    description: "A1 German situation: on his second day at a startup, Lukas spells his name for the team list and Sam spells his own for the door."
+    description: "A1 German situation: on his second day at a startup, Lukas spells his name for the team list and Sam spells his own."
     keywords: "meeting a new colleague, wie schreibt man berger, ich buchstabiere, ist das richtig, doppel-l, nicht mit k"
     "property=og:title": "Meeting a new colleague"
-    "property=og:description": "A1 German situation: on his second day at a startup, Lukas spells his name for the team list and Sam spells his own for the door."
+    "property=og:description": "A1 German situation: on his second day at a startup, Lukas spells his name for the team list and Sam spells his own."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
