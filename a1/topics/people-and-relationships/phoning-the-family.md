@@ -18,7 +18,7 @@ myst:
 (a1-topics-phoning-the-family)=
 # Phoning the family
 
-Julia is in Vienna for a newspaper story and calls her mother in Berlin. The line breaks off once, so she has to call back.
+Julia is in Vienna for a newspaper story and calls her mother in Berlin. The line gets bad, so she says she will call back.
 
 :::{audio-examples}
 :track: a1/topics/phoning-the-family
