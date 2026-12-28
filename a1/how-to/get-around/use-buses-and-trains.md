@@ -18,13 +18,6 @@ For the train, the bus or the U-Bahn (underground), you need only a few short qu
 
 When you go by bus, train or U-Bahn, use *fahren* (to go, to travel), not *gehen*, which is for going on foot. Buses stop at a *Haltestelle* (stop) and trains leave from a *Gleis* (platform). With those three words, you can ask most questions at a stop or a station and understand the answers.
 
-:::{admonition} When to use it
-:class: note
-- [At the bus stop](#a1-topics-at-the-bus-stop)
-- [At the station](#a1-topics-at-the-station)
-- [Commuting to work](#a1-topics-commuting-to-work)
-:::
-
 ## Asking at the stop and the station
 
 | Phrase | Notes |
