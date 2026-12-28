@@ -18,13 +18,6 @@ Two polite phrases, *Ich hätte gern …* and *Ich möchte …*, are all you nee
 
 The staff ask most of the questions, so ordering is mostly answering them. The questions usually come in the same order: something to drink, something to eat, whether it tastes good, whether anything else is wanted. Restaurants use *Sie*. In many cafés, above all with regulars and young people, staff say *du*, and the questions change only in their endings.
 
-:::{admonition} When to use it
-:class: note
-- [Dinner in a restaurant](#a1-topics-dinner-in-a-restaurant)
-- [Coffee at a café](#a1-topics-coffee-at-a-cafe)
-- [Lunch at a bakery](#a1-topics-at-a-bakery)
-:::
-
 ## Giving the order
 
 | Phrase | Notes |
