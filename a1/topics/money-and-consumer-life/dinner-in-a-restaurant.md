@@ -8,7 +8,7 @@ tags: [food and drink, politeness]
 myst:
   html_meta:
     description: "A1 German situation: Sarah and Sam order drinks and dinner from the waiter Lukas, ask whether the soup is vegetarian, and pay together with a tip."
-    keywords: "dinner in a restaurant, ist die suppe vegetarisch, ich würde gern die suppe nehmen, wir würden gern zahlen, zusammen oder getrennt"
+    keywords: "dinner in a restaurant, ist die suppe vegetarisch, würde ich gern die suppe nehmen, wir würden gern zahlen, zusammen oder getrennt"
     "property=og:title": "Dinner in a restaurant"
     "property=og:description": "A1 German situation: Sarah and Sam order drinks and dinner from the waiter Lukas, ask whether the soup is vegetarian, and pay together with a tip."
     "property=og:type": "article"
@@ -53,6 +53,7 @@ lukas: Schmeckt es?
 : Is it good?
 sam: Ja, sehr gut, danke!
 : Yes, very good, thanks!
+
 sam: Wir würden gern zahlen.
 : We'd like to pay.
 lukas: Zusammen oder getrennt?
@@ -63,13 +64,15 @@ lukas: Das macht siebenunddreißig Euro.
 : That comes to thirty-seven euros.
 sam: Machen Sie vierzig.
 : Make it forty.
+lukas: Vielen Dank! Schönen Abend noch!
+: Thank you very much! Have a nice evening!
 :::
 
 ## What to listen for
 
 - *Für mich ein Wasser, bitte.* and *Und für mich ein Bier.* order drinks one person at a time.
-- *Ist die Suppe vegetarisch?* asks about the dish. *Ich würde gern die Suppe nehmen.* is Sarah's order.
-- *Ich nehme den Fisch mit Reis.* is Sam's order. It has *den* because *der Fisch* is {term}`masculine`.
+- *Ist die Suppe vegetarisch?* asks about the dish. *Dann würde ich gern die Suppe nehmen.* is Sarah's order.
+- *Ich nehme den Fisch mit Reis.* is Sam's order. It has *den* because *der Fisch* is {term}`masculine`. After *nehmen* a masculine *der* becomes *den* (the [accusative](#a1-grammar-cases-akkusativ)).
 - *Wir würden gern zahlen.* asks for the bill. *Zusammen oder getrennt?* is answered with *Zusammen, bitte.* *Machen Sie vierzig.* adds the tip to thirty-seven euros.
 
 ## Related articles
