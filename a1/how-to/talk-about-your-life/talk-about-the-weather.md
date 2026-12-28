@@ -18,13 +18,6 @@ When you talk about the weather in German, you use *Wie ist das Wetter?*, a few 
 
 *Wie ist das Wetter?* (What's the weather like?) opens most weather small talk, at a bus stop, on the stairs or on the phone. The answers use *es* where English uses *it*, so the patterns are close to English. The differences are in the verb.
 
-:::{admonition} When to use it
-:class: note
-- [Small talk with a neighbour](#a1-topics-small-talk-with-a-neighbour)
-- [Planning a day out](#a1-topics-planning-a-day-out)
-- [Phoning the family](#a1-topics-phoning-the-family)
-:::
-
 ## Describing the weather
 
 | Phrase | Notes |
