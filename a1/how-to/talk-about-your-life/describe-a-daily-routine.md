@@ -41,7 +41,7 @@ Danach {verb}`kaufe` ich {verb}`ein`.
 :::
 
 :::{culture-note}
-*Mittagessen* is the midday meal and *Abendbrot* is the evening meal of bread, cheese and cold meat, even when it is not eaten at a table. *Feierabend* is the end of the working day.
+*Mittagessen* is the midday meal. *Abendbrot* is the evening meal of bread, cheese and cold meat. *Feierabend* is the end of the working day.
 :::
 
 :::{audio-examples}
