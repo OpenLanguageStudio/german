@@ -16,7 +16,7 @@ myst:
 (a1-topics-lunch-with-colleagues)=
 # Lunch with colleagues
 
-Roman has brought his photos to the newspaper, so he and Julia eat together in the canteen. They talk about how each of them starts the day.
+Roman has brought his photos to the newspaper. He and Julia eat together in the canteen. They talk about how each of them starts the day.
 
 :::{audio-examples}
 :track: a1/topics/lunch-with-colleagues
