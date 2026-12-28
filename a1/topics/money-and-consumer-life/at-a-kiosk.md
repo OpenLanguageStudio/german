@@ -32,14 +32,14 @@ tobias: Guten Morgen. Ich hätte gern eine Zeitung und ein stilles Wasser.
 : Good morning. I'd like a newspaper and a still water.
 max: Gern. Das macht drei Euro zwanzig.
 : Of course. That comes to three euros twenty.
-tobias: Bitte. Haben Sie am Sonntag geöffnet?
-: Here you are. Are you open on Sunday?
+tobias: Bitte. Wann machen Sie morgens auf?
+: Here you are. When do you open in the morning?
+max: Montag bis Samstag um sechs.
+: Monday to Saturday at six.
+tobias: Und haben Sie am Sonntag geöffnet?
+: And are you open on Sunday?
 max: Ja, aber nur von zehn bis vierzehn Uhr.
 : Yes, but only from ten to two.
-tobias: Und wann machen Sie morgens auf?
-: And when do you open in the morning?
-max: Montag bis Samstag um sechs. Am Sonntag um zehn.
-: Monday to Saturday at six. On Sunday at ten.
 tobias: Gut. Dann komme ich morgen wieder.
 : Good. Then I'll come back tomorrow.
 max: Alles klar. Bis morgen!
@@ -51,8 +51,8 @@ tobias: Bis morgen. Tschüs!
 ## What to listen for
 
 - *Ich hätte gern eine Zeitung und ein stilles Wasser.* orders two things at once.
-- *Haben Sie am Sonntag geöffnet?* is answered with hours: *von zehn bis vierzehn Uhr*.
-- *Wann machen Sie morgens auf?* asks for the opening time and gets two answers, *um sechs* on weekdays and *um zehn* on Sunday.
+- *Wann machen Sie morgens auf?* asks for the moment the kiosk opens and gets a time: *um sechs*.
+- *Und haben Sie am Sonntag geöffnet?* is answered with hours: *von zehn bis vierzehn Uhr*.
 - *Bis morgen!* ends the scene.
 
 ## Related articles
