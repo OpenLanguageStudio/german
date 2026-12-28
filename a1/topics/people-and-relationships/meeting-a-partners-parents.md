@@ -8,7 +8,7 @@ tags: [family, introductions]
 myst:
   html_meta:
     description: "A1 German situation: Max meets Julia's mother Maria for the first time at Sunday lunch. He is introduced, brings flowers and talks about his family."
-    keywords: "meeting a partner's parents, das ist meine mutter, freut mich, meine eltern wohnen, ich habe eine schwester, wir sagen du"
+    keywords: "meeting a partner's mother, das ist meine mutter, freut mich, meine eltern wohnen, ich habe eine schwester, wir sagen du"
     "property=og:title": "Meeting a partner's mother"
     "property=og:description": "A1 German situation: Max meets Julia's mother Maria for the first time at Sunday lunch. He is introduced, brings flowers and talks about his family."
     "property=og:type": "article"

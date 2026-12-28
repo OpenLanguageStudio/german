@@ -6,10 +6,10 @@ skills: [a1-get-around]
 tags: [directions]
 myst:
   html_meta:
-    description: "A1 German situation: Arun does not know this part of Neukölln and asks Lana for Weserstraße. He catches the route, asks again and checks it back before he thanks her."
+    description: "A1 German situation: Arun does not know this part of Neukölln and asks Lana for Weserstraße. He asks again and checks the route back."
     keywords: "lost in a new town, ich suche die weserstraße, geradeaus, an der ampel links, wie bitte"
     "property=og:title": "Lost in a new town"
-    "property=og:description": "A1 German situation: Arun does not know this part of Neukölln and asks Lana for Weserstraße. He catches the route, asks again and checks it back before he thanks her."
+    "property=og:description": "A1 German situation: Arun does not know this part of Neukölln and asks Lana for Weserstraße. He asks again and checks the route back."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
