@@ -68,7 +68,7 @@ sam: Gute Besserung, Herr Mehta!
 ## What to listen for
 
 - *Ich habe Halsschmerzen.* tells the pharmacist the problem in three words.
-- *Wie bitte? Noch einmal, bitte.* asks for the dose again, and Sam gives it again, shorter.
+- *Wie bitte? Noch einmal, bitte.* asks for the dose again, and Sam gives it again, now with the number of tablets.
 - *Haben Sie am Samstag geöffnet?* is answered with hours, *von neun bis dreizehn Uhr*. Sunday is *geschlossen*.
 - *Wann machen Sie heute zu?* is answered with *Um achtzehn Uhr.*
 
