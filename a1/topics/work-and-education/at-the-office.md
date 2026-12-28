@@ -59,7 +59,7 @@ tobias: Danke, Arun! Bis später.
 
 - *Schmitt, guten Tag.* is how Tobias answers at work, with only his surname.
 - *Hier ist Arun. Hast du kurz Zeit?* gives the name first and then asks whether it is a good moment.
-- *Kannst du mir bitte die Zahlen schicken?* is a request and *Natürlich.* and *Kein Problem.* answer it.
+- *Kannst du mir bitte die Zahlen für die Schule schicken?* is a request and *Natürlich.* and *Kein Problem.* answer it.
 - *Kannst du mich um eins zurückrufen?* is a second request, this time from Tobias.
 
 ## Related articles
