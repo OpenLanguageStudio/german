@@ -18,12 +18,6 @@ When you shop for clothes in German, you ask for a size or a colour, try somethi
 
 Two {term}`verbs <verb>` do the judging. *Passen* says whether the size is right and *stehen* says whether something looks good on someone. English splits "fit" and "suit" the same way. Both verbs name the person in the dative, *mir* or *dir*, like the [top dative verbs](#a1-vocabulary-dative-verbs-1).
 
-:::{admonition} When to use it
-:class: note
-- [Clothes shop](#a1-topics-in-a-clothes-shop)
-- [Shopping with a friend](#a1-topics-shopping-with-a-friend)
-:::
-
 ## Asking for a size or colour
 
 | Phrase | Notes |
