@@ -6,17 +6,17 @@ skills: [a1-get-around]
 tags: [directions]
 myst:
   html_meta:
-    description: "A1 German situation: Arun does not know Neukölln and asks Lana for Weserstraße. He catches the route, asks again and checks it back before he thanks her."
+    description: "A1 German situation: Arun does not know this part of Neukölln and asks Lana for Weserstraße. He catches the route, asks again and checks it back before he thanks her."
     keywords: "lost in a new town, ich suche die weserstraße, geradeaus, an der ampel links, wie bitte"
     "property=og:title": "Lost in a new town"
-    "property=og:description": "A1 German situation: Arun does not know Neukölln and asks Lana for Weserstraße. He catches the route, asks again and checks it back before he thanks her."
+    "property=og:description": "A1 German situation: Arun does not know this part of Neukölln and asks Lana for Weserstraße. He catches the route, asks again and checks it back before he thanks her."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-topics-lost-in-a-new-town)=
 # Lost in a new town
 
-Arun is in Neukölln for the first time and cannot find Weserstraße. Lana, who lives nearby, knows the way.
+Arun is in a part of Neukölln he does not know and cannot find Weserstraße. Lana, who lives nearby, knows the way.
 
 :::{audio-examples}
 :track: a1/topics/lost-in-a-new-town
@@ -30,8 +30,8 @@ arun: Entschuldigung, ich suche die Weserstraße.
 : Excuse me, I'm looking for Weserstraße.
 lana: Die Weserstraße? Hm, ja, die kenne ich.
 : Weserstraße? Hm, yes, I know it.
-arun: Ich kenne Neukölln nicht. Ich wohne in Treptow.
-: I don't know Neukölln. I live in Treptow.
+arun: Ich kenne die Straße nicht. Ich wohne in Treptow.
+: I don't know the street. I live in Treptow.
 lana: Ach so. Gehen Sie hier geradeaus.
 : I see. Go straight ahead here.
 arun: Geradeaus. Und dann?

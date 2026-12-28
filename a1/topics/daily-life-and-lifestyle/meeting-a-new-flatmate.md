@@ -6,17 +6,17 @@ skills: [a1-talk-about-life]
 tags: [home, modal verb]
 myst:
   html_meta:
-    description: "A1 German situation: Deniz moves into Max's shared flat in Neukölln. They find out what each of them can do in the kitchen and what not."
+    description: "A1 German situation: Deniz moves from Kreuzberg into Max's shared flat in Neukölln. They find out what each of them can do in the kitchen and what not."
     keywords: "meeting a new flatmate, willkommen in der wg, ich kann gut, ich kann nur nudeln kochen, kannst du kochen"
     "property=og:title": "Meeting a new flatmate"
-    "property=og:description": "A1 German situation: Deniz moves into Max's shared flat in Neukölln. They find out what each of them can do in the kitchen and what not."
+    "property=og:description": "A1 German situation: Deniz moves from Kreuzberg into Max's shared flat in Neukölln. They find out what each of them can do in the kitchen and what not."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-topics-meeting-a-new-flatmate)=
 # Meeting a new flatmate
 
-Deniz carries his last box into Max's shared flat in Neukölln. From today the two friends share a flat. First they check who can do what in the kitchen.
+Deniz is leaving his flat in Kreuzberg and carries his last box into Max's shared flat in Neukölln. From today the two friends share a flat. First they check who can do what in the kitchen.
 
 :::{audio-examples}
 :track: a1/topics/meeting-a-new-flatmate

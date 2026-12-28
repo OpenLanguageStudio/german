@@ -33,10 +33,10 @@ lina: Guten Abend! Danke, es geht schon.
 : Good evening! Thanks, I can manage.
 max: Die Taschen sind doch schwer. Soll ich eine nehmen?
 : The bags are heavy, though. Shall I take one?
-lina: Ja, bitte. Das ist sehr nett. Ich wohne ganz oben.
-: Yes, please. That's very kind. I live right at the top.
-max: Ich wohne auch hier, unten links. Ich bin Max.
-: I live here too, downstairs on the left. I'm Max.
+lina: Ja, bitte. Das ist sehr nett. Ich wohne im dritten Stock.
+: Yes, please. That's very kind. I live on the third floor.
+max: Ich wohne auch hier, im ersten Stock. Ich bin Max.
+: I live here too, on the first floor. I'm Max.
 lina: Ach so! Ich bin Lina. Freut mich.
 : Oh, I see! I'm Lina. Nice to meet you.
 

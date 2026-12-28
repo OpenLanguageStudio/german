@@ -43,12 +43,12 @@ max: Lehmann. L, E, H, M, A, N, N.
 
 lina: Danke. Wie ist Ihre Adresse?
 : Thanks. What's your address?
-max: Ich wohne in der Weserstraße zwölf.
-: I live at Weserstraße 12.
+max: Ich wohne in der Hermannstraße zwanzig.
+: I live at Hermannstraße 20.
 lina: Und die Postleitzahl?
 : And the postcode?
-max: Eins, zwei, null, vier, fünf.
-: One, two, zero, four, five.
+max: Eins, zwei, null, vier, neun.
+: One, two, zero, four, nine.
 lina: Wann sind Sie geboren?
 : When were you born?
 max: Am vierten März neunzehnhundertsechsundneunzig.
@@ -69,7 +69,7 @@ lina: Genau. Dann nehmen Sie bitte Platz.
 ## What to listen for
 
 - *Wie schreibt man das?* is answered with the letters one by one: *L, E, H, M, A, N, N.*
-- *Eins, zwei, null, vier, fünf.* gives the postcode digit by digit.
+- *Eins, zwei, null, vier, neun.* gives the postcode digit by digit.
 - *Am vierten März neunzehnhundertsechsundneunzig.* gives the date of birth: day, month and year.
 - *Füllen Sie bitte das Formular aus.* hands Max the form. *Nehmen Sie bitte Platz.* ends the desk part.
 

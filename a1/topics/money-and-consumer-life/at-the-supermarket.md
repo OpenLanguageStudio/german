@@ -6,49 +6,49 @@ skills: [a1-shops-and-services, a1-everyday-words]
 tags: [shopping, numbers]
 myst:
   html_meta:
-    description: "A1 German situation: Arun pays at the supermarket till. Max the cashier says the total, Arun's card fails once, and he pays by card on the second try."
+    description: "A1 German situation: Arun pays at the supermarket till. Lina the cashier says the total, Arun's card fails once, and he pays by card on the second try."
     keywords: "at the supermarket, das macht, bar oder mit karte, brauchen sie eine tüte, möchten sie den kassenbon"
     "property=og:title": "At the supermarket"
-    "property=og:description": "A1 German situation: Arun pays at the supermarket till. Max the cashier says the total, Arun's card fails once, and he pays by card on the second try."
+    "property=og:description": "A1 German situation: Arun pays at the supermarket till. Lina the cashier says the total, Arun's card fails once, and he pays by card on the second try."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-topics-at-the-supermarket)=
 # At the supermarket
 
-Arun pays for his shopping at the supermarket till, where Max is the cashier. His card does not work the first time.
+Arun pays for his shopping at the supermarket till, where Lina is the cashier. His card does not work the first time.
 
 :::{audio-examples}
 :track: a1/topics/at-the-supermarket
 :title: Im Supermarkt
 :title-en: At the supermarket
 :mode: dialogue
-:presenters: max, arun
+:presenters: lina, arun
 :tags: shopping, numbers
 
-max: Hallo! Brauchen Sie eine Tüte?
+lina: Hallo! Brauchen Sie eine Tüte?
 : Hello! Do you need a bag?
 arun: Nein, danke. Ich habe eine Tasche.
 : No, thanks. I have a bag.
-max: Gut. Das macht dreiundzwanzig Euro fünfzehn.
+lina: Gut. Das macht dreiundzwanzig Euro fünfzehn.
 : Good. That comes to twenty-three euros fifteen.
-max: Bar oder mit Karte?
+lina: Bar oder mit Karte?
 : Cash or card?
 arun: Mit Karte, bitte.
 : By card, please.
-max: Bitte hier.
+lina: Bitte hier.
 : Here, please.
 arun: Hm, es geht nicht.
 : Hm, it doesn't work.
-max: Noch einmal, bitte.
+lina: Noch einmal, bitte.
 : Once more, please.
 arun: Ah, jetzt geht es!
 : Ah, now it works!
-max: Möchten Sie den Kassenbon?
+lina: Möchten Sie den Kassenbon?
 : Would you like the receipt?
 arun: Ja, bitte. Danke!
 : Yes, please. Thanks!
-max: Bitte schön. Schönen Tag noch!
+lina: Bitte schön. Schönen Tag noch!
 : Here you are. Have a nice day!
 arun: Danke, Ihnen auch!
 : Thanks, you too!

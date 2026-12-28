@@ -17,7 +17,7 @@ myst:
 (a1-topics-at-a-bakery)=
 # At a bakery
 
-Maria buys six rolls and a loaf of bread on Saturday morning from Lana, who is serving behind the counter. The bakery takes cash only.
+Maria buys six rolls and a loaf of bread on a weekday afternoon from Lana, who serves behind the counter after school. The bakery takes cash only.
 
 :::{audio-examples}
 :track: a1/topics/at-a-bakery

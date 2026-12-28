@@ -34,21 +34,21 @@ max: Max Lehmann. L, E, H, M, A, N, N.
 : Max Lehmann. L, E, H, M, A, N, N.
 lana: Danke. Wie ist Ihre Adresse?
 : Thanks. What's your address?
-max: Ich wohne in der Sonnenallee vierzehn.
-: I live at Sonnenallee fourteen.
+max: Ich wohne in der Hermannstraße zwanzig.
+: I live at Hermannstraße twenty.
 lana: Und die Postleitzahl?
 : And the postcode?
 
-max: Die Postleitzahl ist eins zwei, null vier fünf.
-: The postcode is one two, zero four five.
-lana: Wie bitte? Zwölf null vier fünf?
-: Sorry? Twelve zero four five?
+max: Die Postleitzahl ist eins zwei, null vier neun.
+: The postcode is one two, zero four nine.
+lana: Wie bitte? Zwölf null vier neun?
+: Sorry? Twelve zero four nine?
 max: Genau. Berlin.
 : Exactly. Berlin.
 lana: Und Ihre Telefonnummer?
 : And your phone number?
-max: Null eins fünf eins, drei vier fünf, sechs sieben.
-: Zero one five one, three four five, six seven.
+max: Null eins sieben sechs, fünf fünf vier, drei zwei eins.
+: Zero one seven six, five five four, three two one.
 
 lana: Wann sind Sie geboren?
 : When were you born?
@@ -67,8 +67,8 @@ max: Prima. Bis morgen!
 ## What to listen for
 
 - *Wie ist Ihr Name, bitte?* and *Wie ist Ihre Adresse?* are the desk questions. Max answers the first with his name alone and the second with a full sentence.
-- *Ich wohne in der Sonnenallee vierzehn.* gives the street and then the number. *Die Postleitzahl ist …* gives five digits.
-- *Wie bitte? Zwölf null vier fünf?* checks the postcode back as a number.
+- *Ich wohne in der Hermannstraße zwanzig.* gives the street and then the number. *Die Postleitzahl ist …* gives five digits.
+- *Wie bitte? Zwölf null vier neun?* checks the postcode back as a number.
 - *Wann sind Sie geboren?* is answered with *am* and an ordinal: *Am vierten März …*
 
 ## Related articles

@@ -16,51 +16,51 @@ myst:
 (a1-topics-on-a-train)=
 # On a train
 
-Max is on the train to Stuttgart to see his mother for Christmas. He asks the woman in the next seat to help with his heavy suitcase.
+Max is on the train to Stuttgart to see his mother for Christmas. He asks Lana, the girl in the next seat, to help with his heavy suitcase.
 
 :::{audio-examples}
 :track: a1/topics/on-a-train
 :title: Im Zug
 :title-en: On a train
 :mode: dialogue
-:presenters: max, maria
+:presenters: max, lana
 :tags: travel, politeness, asking for help
 
 max: Entschuldigung, ist hier noch frei?
 : Excuse me, is this seat free?
-maria: Ja, bitte.
+lana: Ja, bitte.
 : Yes, please.
 max: Danke. Können Sie mir helfen? Mein Koffer ist schwer.
 : Thanks. Can you help me? My suitcase is heavy.
-maria: Natürlich. Hier nach oben?
+lana: Natürlich. Hier nach oben?
 : Of course. Up here?
 max: Ja, genau. Das ist sehr nett.
 : Yes, exactly. That's very kind.
-maria: Kein Problem.
+lana: Kein Problem.
 : No problem.
 
-maria: Fahren Sie weit?
+lana: Fahren Sie weit?
 : Are you going far?
 max: Ja, nach Stuttgart. Zu meiner Mutter, zu Weihnachten.
 : Yes, to Stuttgart. To my mother, for Christmas.
-maria: Wie schön. Könnten Sie bitte das Fenster zumachen?
+lana: Wie schön. Könnten Sie bitte das Fenster zumachen?
 : How nice. Could you close the window, please?
 max: Klar, natürlich. So?
 : Sure, of course. Like this?
-maria: Ja, danke. Es ist kalt.
+lana: Ja, danke. Es ist kalt.
 : Yes, thanks. It's cold.
 
 max: Haben Sie vielleicht ein Ladekabel? Mein Handy ist leer.
 : Do you happen to have a charger? My phone is dead.
-maria: Tut mir leid, leider nicht.
+lana: Tut mir leid, leider nicht.
 : I'm sorry, I'm afraid not.
 max: Schade. Na ja.
 : Too bad. Oh well.
-maria: Aber unter dem Sitz ist eine Steckdose.
+lana: Aber unter dem Sitz ist eine Steckdose.
 : But there's a socket under the seat.
 max: Echt? Super, danke! Die sehe ich nie.
 : Really? Great, thanks! I never see it.
-maria: Gute Reise!
+lana: Gute Reise!
 : Have a good trip!
 :::
 
@@ -68,8 +68,8 @@ maria: Gute Reise!
 
 - *Können Sie mir helfen? Mein Koffer ist schwer.* is a request with its reason. *Natürlich.* is the yes.
 - *Könnten Sie bitte das Fenster zumachen?* is the softer form of the request. Max answers *Klar, natürlich.*
-- *Haben Sie vielleicht ein Ladekabel?* asks for a thing. *Tut mir leid, leider nicht.* is the no, and Maria points to the socket instead.
-- Max and Maria say *Sie* to each other, as strangers do.
+- *Haben Sie vielleicht ein Ladekabel?* asks for a thing. *Tut mir leid, leider nicht.* is the no, and Lana points to the socket instead.
+- Max and Lana say *Sie* to each other, as strangers do.
 
 ## Related articles
 

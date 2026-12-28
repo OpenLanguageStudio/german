@@ -23,40 +23,40 @@ Lina wants to take her daughter Lana to Hamburg for a weekend. At the counter sh
 :title: Am Fahrkartenschalter
 :title-en: At the ticket counter
 :mode: dialogue
-:presenters: lina, max
+:presenters: lina, roman
 :tags: travel, shopping, formal
 
-max: Guten Tag. Wohin möchten Sie fahren?
+roman: Guten Tag. Wohin möchten Sie fahren?
 : Hello. Where would you like to go?
 lina: Guten Tag. Ich hätte gern zwei Fahrkarten nach Hamburg.
 : Hello. I'd like two tickets to Hamburg.
-max: Einfach oder hin und zurück?
+roman: Einfach oder hin und zurück?
 : One way or return?
 lina: Hin und zurück, bitte.
 : Return, please.
 
-max: Wann möchten Sie fahren?
+roman: Wann möchten Sie fahren?
 : When would you like to travel?
 lina: Am Samstagmorgen. Und zurück am Sonntag.
 : On Saturday morning. And back on Sunday.
-max: Es gibt einen Zug um acht Uhr zwölf.
+roman: Es gibt einen Zug um acht Uhr zwölf.
 : There's a train at eight twelve.
 lina: Gut. Kann ich auch zwei Plätze reservieren?
 : Good. Can I reserve two seats too?
-max: Ja. Am Fenster oder am Gang?
+roman: Ja. Am Fenster oder am Gang?
 : Yes. By the window or on the aisle?
 lina: Am Fenster, bitte. Meine Tochter sitzt gern dort.
 : By the window, please. My daughter likes to sit there.
 
-max: Zusammen hundertvierzig Euro. Bar oder mit Karte?
+roman: Zusammen hundertvierzig Euro. Bar oder mit Karte?
 : A hundred and forty euros together. Cash or card?
 lina: Mit Karte, bitte.
 : By card, please.
-max: Einen Moment, bitte. Hier sind Ihre Fahrkarten.
+roman: Einen Moment, bitte. Hier sind Ihre Fahrkarten.
 : Just a moment, please. Here are your tickets.
 lina: Vielen Dank. Auf Wiedersehen!
 : Thank you very much. Goodbye!
-max: Gute Reise!
+roman: Gute Reise!
 : Have a good trip!
 :::
 

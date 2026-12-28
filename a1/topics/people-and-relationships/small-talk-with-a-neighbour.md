@@ -39,8 +39,8 @@ max: Hoffentlich! Wohnen Sie schon lange hier?
 : Hopefully! Have you lived here long?
 tobias: Seit acht Jahren. Im dritten Stock. Und Sie?
 : For eight years. On the third floor. And you?
-max: Ich wohne im Hinterhaus, im ersten Stock. Seit fünf Jahren.
-: I live in the back building, on the first floor. For five years.
+max: Ich wohne im ersten Stock. Seit fünf Jahren.
+: I live on the first floor. For five years.
 tobias: Ach so, Sie sind der Max mit der WG!
 : Oh, I see, you're Max from the shared flat!
 max: Genau. Ist die Musik zu laut?

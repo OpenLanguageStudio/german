@@ -16,59 +16,59 @@ myst:
 (a1-topics-at-the-pharmacy)=
 # At the pharmacy
 
-Arun has a sore throat and stops at the pharmacy on his way home. Sam, the pharmacist, gives him tablets and tells him the opening hours.
+Arun has a sore throat and stops at the pharmacy on his way home. Sarah, the pharmacist, gives him tablets and tells him the opening hours.
 
 :::{audio-examples}
 :track: a1/topics/at-the-pharmacy
 :title: In der Apotheke
 :title-en: At the pharmacy
 :mode: dialogue
-:presenters: arun, sam
+:presenters: arun, sarah
 :tags: health, time and dates
 
-sam: Guten Tag. Was kann ich für Sie tun?
+sarah: Guten Tag. Was kann ich für Sie tun?
 : Hello. What can I do for you?
 arun: Guten Tag. Ich habe Halsschmerzen.
 : Hello. I have a sore throat.
-sam: Haben Sie auch Fieber?
+sarah: Haben Sie auch Fieber?
 : Do you have a temperature too?
 arun: Nein, nur Halsschmerzen. Und ich bin müde.
 : No, just a sore throat. And I'm tired.
 
-sam: Dann nehmen Sie diese Tabletten. Dreimal am Tag.
+sarah: Dann nehmen Sie diese Tabletten. Dreimal am Tag.
 : Then take these tablets. Three times a day.
 arun: Wie bitte? Noch einmal, bitte.
 : Sorry? Once more, please.
-sam: Eine Tablette, dreimal am Tag.
+sarah: Eine Tablette, dreimal am Tag.
 : One tablet, three times a day.
 arun: Ach so! Was kostet das?
 : I see! How much is that?
-sam: Sechs Euro fünfzig.
+sarah: Sechs Euro fünfzig.
 : Six euros fifty.
 
 arun: Bitte schön. Haben Sie am Samstag geöffnet?
 : Here you are. Are you open on Saturday?
-sam: Ja, von neun bis dreizehn Uhr.
+sarah: Ja, von neun bis dreizehn Uhr.
 : Yes, from nine to one.
 arun: Und am Sonntag?
 : And on Sunday?
-sam: Am Sonntag ist geschlossen.
+sarah: Am Sonntag ist geschlossen.
 : On Sunday we're closed.
 
 arun: Und wann machen Sie heute zu?
 : And when do you close today?
-sam: Um achtzehn Uhr. Sie haben noch Zeit.
+sarah: Um achtzehn Uhr. Sie haben noch Zeit.
 : At six. You've still got time.
 arun: Gut, danke. Auf Wiedersehen!
 : Good, thanks. Goodbye!
-sam: Gute Besserung, Herr Mehta!
+sarah: Gute Besserung, Herr Mehta!
 : Get well soon, Mr Mehta!
 :::
 
 ## What to listen for
 
 - *Ich habe Halsschmerzen.* tells the pharmacist the problem in three words.
-- *Wie bitte? Noch einmal, bitte.* asks for the dose again, and Sam gives it again, now with the number of tablets.
+- *Wie bitte? Noch einmal, bitte.* asks for the dose again, and Sarah gives it again, now with the number of tablets.
 - *Haben Sie am Samstag geöffnet?* is answered with hours, *von neun bis dreizehn Uhr*. Sunday is *geschlossen*.
 - *Wann machen Sie heute zu?* is answered with *Um achtzehn Uhr.*
 

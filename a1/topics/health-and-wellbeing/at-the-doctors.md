@@ -7,55 +7,55 @@ skills: [a1-talk-about-life, a1-time-and-plans]
 tags: [health, the body]
 myst:
   html_meta:
-    description: "A1 German situation: Lukas has a sore throat and a headache. At the practice he says what hurts, how long, and hears what to do."
+    description: "A1 German situation: Max has a sore throat and a headache. At the practice he says what hurts, how long, and hears what to do."
     keywords: "at the doctor's, ich habe um halb neun einen termin, mein hals tut weh, ich habe kopfschmerzen, gute besserung"
     "property=og:title": "At the doctor's"
-    "property=og:description": "A1 German situation: Lukas has a sore throat and a headache. At the practice he says what hurts, how long, and hears what to do."
+    "property=og:description": "A1 German situation: Max has a sore throat and a headache. At the practice he says what hurts, how long, and hears what to do."
     "property=og:type": "article"
     author: "Open Language - German"
 ---
 (a1-topics-at-the-doctors)=
 # At the doctor's
 
-Lukas has had a sore throat and a headache since Monday. At half past eight he sees Dr Neumann, who looks at his throat and tells him what to do.
+Max has had a sore throat and a headache since Monday. At half past eight he sees Dr Neumann, who looks at his throat and tells him what to do.
 
 :::{audio-examples}
 :track: a1/topics/at-the-doctors
 :title: Beim Arzt
 :title-en: At the doctor's
 :mode: dialogue
-:presenters: lukas, sarah
+:presenters: max, sarah
 :tags: health, the body
 
-lukas: Guten Morgen. Ich habe um halb neun einen Termin.
+max: Guten Morgen. Ich habe um halb neun einen Termin.
 : Good morning. I have an appointment at half past eight.
-sarah: Guten Morgen, Herr Berger. Nehmen Sie bitte Platz.
-: Good morning, Mr Berger. Please take a seat.
+sarah: Guten Morgen, Herr Lehmann. Nehmen Sie bitte Platz.
+: Good morning, Mr Lehmann. Please take a seat.
 sarah: Was ist denn los? Wie geht es Ihnen?
 : What's wrong, then? How are you?
-lukas: Nicht so gut. Mein Hals tut weh.
+max: Nicht so gut. Mein Hals tut weh.
 : Not so good. My throat hurts.
 sarah: Haben Sie auch Fieber?
 : Do you have a temperature too?
-lukas: Ja, ein bisschen. Und ich habe Kopfschmerzen.
+max: Ja, ein bisschen. Und ich habe Kopfschmerzen.
 : Yes, a little. And I have a headache.
 
 sarah: Seit wann haben Sie das?
 : Since when have you had it?
-lukas: Seit Montag.
+max: Seit Montag.
 : Since Monday.
 sarah: Ach so. Machen Sie bitte den Mund auf.
 : I see. Open your mouth, please.
-lukas: So?
+max: So?
 : Like this?
 sarah: Ja. Der Hals ist rot. Sie sind erkältet.
 : Yes. Your throat is red. You have a cold.
 
-lukas: Muss ich zu Hause bleiben?
+max: Muss ich zu Hause bleiben?
 : Do I have to stay at home?
 sarah: Ja, drei Tage. Und trinken Sie viel Tee.
 : Yes, three days. And drink plenty of tea.
-lukas: Danke, Frau Doktor. Auf Wiedersehen!
+max: Danke, Frau Doktor. Auf Wiedersehen!
 : Thank you, doctor. Goodbye!
 sarah: Auf Wiedersehen! Gute Besserung!
 : Goodbye! Get well soon!

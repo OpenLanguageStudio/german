@@ -39,12 +39,12 @@ sam: Das ist schon viel! Und schießen?
 deniz: Noch nicht. Aber ich lerne schnell.
 : Not yet. But I learn fast.
 
-sam: Okay. Wir trainieren sonntags um neun.
-: Okay. We train on Sundays at nine.
-deniz: Um neun? Am Sonntag? Da schlafe ich noch!
-: At nine? On a Sunday? I'm still asleep then!
-sam: Wir spielen bis elf. Kommst du?
-: We play until eleven. Are you coming?
+sam: Okay. Wir trainieren sonntags um zehn.
+: Okay. We train on Sundays at ten.
+deniz: Um zehn? Am Sonntag? Da schlafe ich noch!
+: At ten? On a Sunday? I'm still asleep then!
+sam: Wir spielen bis zwölf. Kommst du?
+: We play until twelve. Are you coming?
 deniz: Ich bin dabei. Ich kann Kaffee mitbringen.
 : I'm in. I can bring coffee.
 sam: Kannst du Kaffee machen?
