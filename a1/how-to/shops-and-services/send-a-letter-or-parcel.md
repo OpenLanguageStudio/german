@@ -18,12 +18,6 @@ When you send a letter or parcel from a German post office, you need a few phras
 
 A post office in Germany is often a counter inside another shop, such as a newsagent or a supermarket. The phrases are the same everywhere. Most of them name the thing, *der Brief* (letter), *die Postkarte* (postcard) or *das Paket* (parcel), and the place it goes to.
 
-:::{admonition} When to use it
-:class: note
-- [Stamps at the post office](#a1-topics-at-the-post-office)
-- [Collecting a parcel](#a1-topics-collecting-a-parcel)
-:::
-
 ## Sending a letter or postcard
 
 | Phrase | Notes |

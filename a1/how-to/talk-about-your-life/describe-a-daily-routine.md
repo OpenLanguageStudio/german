@@ -18,12 +18,6 @@ When you describe your daily routine in German, you tell it in short steps. Each
 
 A sentence can start with the time or with *dann*. The verb still comes second and the person moves behind it. Starting with the time is how a routine usually sounds, so start most of your sentences that way.
 
-:::{admonition} When to use it
-:class: note
-- [Life in a shared flat](#a1-topics-life-in-a-shared-flat)
-- [Lunch with colleagues](#a1-topics-lunch-with-colleagues)
-:::
-
 ## Saying when
 
 | Phrase | Notes |

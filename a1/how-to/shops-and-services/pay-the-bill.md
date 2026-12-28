@@ -18,13 +18,6 @@ In a café or a restaurant, say *Zahlen, bitte* when you want to pay the bill. T
 
 You ask for the bill and the staff usually take the money at the table. Two questions follow in most places: whether you pay together or separately and whether by cash or card. You don't usually leave the tip on the table. It goes into the amount you name while paying.
 
-:::{admonition} When to use it
-:class: note
-- [Dinner in a restaurant](#a1-topics-dinner-in-a-restaurant)
-- [Coffee at a café](#a1-topics-coffee-at-a-cafe)
-- [Drinks with friends](#a1-topics-drinks-with-friends)
-:::
-
 ## Asking for the bill
 
 | Phrase | Notes |

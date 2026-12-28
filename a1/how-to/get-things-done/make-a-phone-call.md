@@ -18,13 +18,6 @@ When you make a phone call in German, start with names. The person answering giv
 
 On the phone there is no face to help. A few fixed phrases carry the call: who is speaking, who you want, and a number to call you back on. A bad line is normal, so *Ich höre Sie schlecht* (I can hardly hear you) is as useful as any other sentence here.
 
-:::{admonition} When to use it
-:class: note
-- [Calling a doctor's practice](#a1-topics-calling-a-doctors-practice)
-- [At the office](#a1-topics-at-the-office)
-- [Phoning the family](#a1-topics-phoning-the-family)
-:::
-
 ## Formal calls
 
 | Phrase | Notes |

@@ -18,13 +18,6 @@ When you say what you can do in German, you use one verb: *können*, the word fo
 
 *Ich kann* works like English *I can*: the skill follows in its base form. The difference is the place of that base form. It goes to the end of the sentence, after every other word, so *how well* stands just before it.
 
-:::{admonition} When to use it
-:class: note
-- [Job interview](#a1-topics-job-interview)
-- [Joining a football team](#a1-topics-joining-a-football-team)
-- [Meeting a new flatmate](#a1-topics-meeting-a-new-flatmate)
-:::
-
 ## Skills with *können*
 
 :::{subtitle} Fähigkeiten mit „können“

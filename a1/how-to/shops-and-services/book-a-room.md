@@ -18,12 +18,6 @@ When you book a hotel room in German, start with one question: *Haben Sie noch e
 
 The hotel needs a few facts from you before anything else: the nights, the number of people and the kind of room. Most of the questions on the phone ask for one of them. The two kinds of room are the *Einzelzimmer* (single room) and the *Doppelzimmer* (double room) and the price is usually given per night.
 
-:::{admonition} When to use it
-:class: note
-- [Booking a hotel room](#a1-topics-booking-a-hotel-room)
-- [Hotel reception](#a1-topics-at-the-hotel-reception)
-:::
-
 ## Booking on the phone
 
 | Phrase | Notes |
