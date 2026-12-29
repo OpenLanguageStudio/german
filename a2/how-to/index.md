@@ -2,13 +2,13 @@
 myst:
   html_meta:
     description: "A2 German how-tos: one everyday task per page, from planning an activity together and seeing a doctor to describing a route and passing on a message."
-    keywords: "german, a2, how to, plan an activity, see a doctor, describe a route, indirect questions, give advice"
+    keywords: "a2, how to, indirect questions"
 html_theme.sidebar_secondary.remove:
 ---
 (a2-how-to-index)=
 # How to
 
-Each page covers one everyday task that needs more than the A1 basics, such as planning an activity together or seeing a doctor. The tasks are grouped by what they help with, and any page can be read first.
+Each page covers one everyday task that needs more than the A1 basics, such as planning an activity together or seeing a doctor. Any page can be read first. The tasks are grouped by what they help with.
 
 ```{toctree}
 :maxdepth: 1
@@ -43,7 +43,7 @@ Describing people, comparing, explaining a choice, childhood, education and care
 :link: shops-and-services/index
 :link-type: doc
 
-Advice in a shop, pointing out a problem, the doctor, the bank and viewing a flat.
+Advice in a shop, a problem, the doctor, the bank and viewing a flat.
 :::
 
 :::{grid-item-card} Get around
@@ -57,7 +57,7 @@ Describing a route, the tourist office, and delays and changes on the way.
 :link: time-and-plans/index
 :link-type: doc
 
-Planning an activity together, and moving or cancelling an appointment.
+Planning an activity together and moving or cancelling an appointment.
 :::
 
 :::{grid-item-card} Get things done
